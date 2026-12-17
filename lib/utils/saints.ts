@@ -32,11 +32,49 @@ export function vaticanNewsSaintsUrl(date: Date): string {
   return `https://www.vaticannews.va/en/saints/${mm}/${dd}.html`
 }
 
+/**
+ * Feasts whose calendar name leads Wikipedia to a disambiguation page or a different
+ * subject ("Epiphany", "Corpus Christi", "All Saints"), mapped to the article about the feast.
+ * Keys are short celebration names, lower case. Each title was checked to be an article.
+ */
+const FEAST_ARTICLES: Record<string, string> = {
+  epiphany: 'Epiphany (holiday)',
+  'conversion of saint paul': 'Conversion of Paul the Apostle',
+  'presentation of the lord': 'Presentation of Jesus',
+  'joseph, husband of mary': "Saint Joseph's Day",
+  'holy thursday': 'Maundy Thursday',
+  'easter tuesday': 'Octave of Easter',
+  'easter wednesday': 'Octave of Easter',
+  'easter thursday': 'Octave of Easter',
+  'easter friday': 'Octave of Easter',
+  'easter saturday': 'Octave of Easter',
+  annunciation: 'Feast of the Annunciation',
+  'ascension of the lord': 'Feast of the Ascension',
+  'pentecost sunday': 'Pentecost',
+  'corpus christi': 'Feast of Corpus Christi',
+  'visitation of the blessed virgin mary': 'Visitation (Christianity)',
+  'sacred heart of jesus': 'Feast of the Sacred Heart',
+  'birth of john the baptist': 'Nativity of John the Baptist',
+  'dedication of the basilica of saint mary major': 'Santa Maria Maggiore',
+  transfiguration: 'Transfiguration of Jesus',
+  'assumption of the blessed virgin mary': 'Assumption of Mary',
+  'birth of the blessed virgin mary': 'Nativity of Mary',
+  'exaltation of the holy cross': 'Feast of the Cross',
+  'guardian angels': 'Memorial of the Holy Guardian Angels',
+  'all saints': "All Saints' Day",
+  'all souls': "All Souls' Day",
+  'christ the king': 'Feast of Christ the King',
+  'holy family': 'Feast of the Holy Family',
+  'holy innocents': 'Massacre of the Innocents',
+  'mary, mother of god': 'Solemnity of Mary, Mother of God',
+}
+
 /** Wikipedia titles to try for a celebration, best first. */
 export function wikipediaCandidates(name: string): string[] {
   const short = shortCelebrationName(name)
   const bare = short.replace(/^(?:Pope Saint|Saints?|Blessed)\s+/i, '')
-  return [...new Set([short, bare])]
+  const article = FEAST_ARTICLES[short.toLowerCase()]
+  return [...new Set([...(article ? [article] : []), short, bare])]
 }
 
 /** First sentences of an excerpt, cut at a sentence end, at most `max` characters. */

@@ -36,6 +36,14 @@ describe('celebration names', () => {
     expect(wikipediaCandidates('Immaculate Conception')).toEqual(['Immaculate Conception'])
   })
 
+  it('tries the article about the feast first when the plain name is ambiguous', () => {
+    expect(wikipediaCandidates('Epiphany')[0]).toBe('Epiphany (holiday)')
+    expect(wikipediaCandidates('Corpus Christi')[0]).toBe('Feast of Corpus Christi')
+    expect(wikipediaCandidates('All Saints')).toEqual(["All Saints' Day", 'All Saints'])
+    expect(wikipediaCandidates('The Assumption of the Blessed Virgin Mary')[0]).toBe('Assumption of Mary')
+    expect(wikipediaCandidates('Holy Innocents, Martyrs')[0]).toBe('Massacre of the Innocents')
+  })
+
   it('excerpts whole sentences', () => {
     expect(excerpt(johnOfTheCross.extract, 120)).toBe('John of the Cross was a Spanish Catholic priest, mystic, and Carmelite friar of converso origin.')
   })

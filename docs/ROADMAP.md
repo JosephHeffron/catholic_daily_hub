@@ -79,6 +79,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - **Readings:** USCCB's bot check blocks most requests from Vercel, so the card showed only the link. Retry the bot check, then fall back to a saved table of citations (`data/readings.json`, built by `scripts/harvest-readings.mjs`).
   - **Parish search:** Overpass never answers from Vercel, so each new search waited about 24 s for the backup. Skip a failed server for 10 minutes.
   - **Rosary:** the Joyful mysteries every day of the Christmas Octave.
+  - **Saint card:** major feasts (Epiphany, Corpus Christi, All Saints…) got no summary, because their plain names are Wikipedia disambiguation pages. Map them to the feast's article.
 
 ## Phase 4 — Look and everyday use
 
