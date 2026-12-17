@@ -80,6 +80,60 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - **Parish search:** Overpass never answers from Vercel, so each new search waited about 24 s for the backup. Skip a failed server for 10 minutes.
   - **Rosary:** the Joyful mysteries every day of the Christmas Octave.
 
+## Phase 4 — Look and everyday use
+
+Ground rules from Phase 1 still apply: no copyrighted text, adapters never throw, CI green,
+new cards checked against real data on the Vercel preview. Also:
+- **Offline first:** prefer data we already compute (romcal, holy days, saved parish) over new fetches.
+- **Privacy:** anything personal (saved parish, hidden cards, reminders) stays in the browser (`localStorage`); nothing about visitors is stored on the server.
+- **Accessibility:** every new colour pair passes WCAG AA contrast, and axe stays clean in CI.
+
+- [ ] **Unit 12 — Liturgical look: colour theme, hero card, typography.** (M)
+  - **Colour theme:** CSS variables set from the day's liturgical colour (violet, rose, white, red, green, black), with rose on Gaudete and Laetare Sundays. Applied to the header band, links and card accents. Each colour pair passes contrast checks.
+  - **Hero card:** at the top of Today, the celebration in large type, the season and week, the rank, the colour band and the date. Readings and saint follow, then the other cards.
+  - **Typography:** a serif for headings, prayers and the rosary (e.g. EB Garamond or Cormorant), served with `next/font` so the CSP needs no change. Keep a sans for the rest, with more line height for prayer text.
+  - **Dark mode:** follows `prefers-color-scheme`, and the liturgical colours have dark variants.
+  - **Done when:** the home page, calendar pages, widgets and OG image share the theme, and axe passes in light and dark mode.
+
+- [ ] **Unit 13 — My parish on the home page.** (M)
+  - A client card on Today shows the parish saved on `/parishes`: name, next Mass and next confession worked out from its saved schedule, and the next holy day with its times if known.
+  - It reads `GET /api/parishes/[id]` (cached 7 days). With no saved parish, a short "Find your parish" prompt links to `/parishes`.
+  - It shows the "may be wrong" notice for `method: 'rules'`, and the link to the parish website.
+  - **Done when:** the e2e test mocks a saved parish and checks "Next Mass" against a fixed clock.
+
+- [ ] **Unit 14 — Reminders for Mass and holy days.** (S)
+  - Opt-in browser notifications, built on the Angelus notification code: a reminder the evening before a holy day of obligation, and an optional one an hour before the saved parish's Sunday Mass.
+  - They work only while the site or PWA is open, like the Angelus; true background push is out of scope.
+  - Settings live in `localStorage`.
+
+- [ ] **Unit 15 — Calendar month view and fasting days.** (M)
+  - `/calendar/[yyyy]/[mm]`: a month grid coloured by liturgical colour, with solemnities, feasts, holy days of obligation and the season marked. Each day links to the existing day page.
+  - **Fasting and abstinence (US rules):** Ash Wednesday and Good Friday (fast and abstinence), and the Fridays of Lent (abstinence). Shown on the grid and as a notice on Today.
+  - Computed offline from romcal and `holyDays.ts`. Add the month pages to the sitemap.
+
+- [ ] **Unit 16 — Rosary step-through.** (S)
+  - An optional "Pray the Rosary" mode: one mystery at a time, with our meditation, the scripture reference, the fruit, and a decade bead counter that works with touch and keyboard.
+  - It uses our own meditations and public-domain prayers (Our Father, Hail Mary, Glory Be, Fatima Prayer, Hail Holy Queen).
+
+- [ ] **Unit 17 — Pray with today's Gospel.** (S)
+  - The readings card gets a short guided flow: the Gospel reference with a link to USCCB, our reflection, and one question to think about (our own writing, chosen by season like the reflections).
+  - Never the Gospel text itself.
+
+- [ ] **Unit 18 — Customise the page.** (S)
+  - Hide or show cards (quote, catechism, history, news, widgets), saved in `localStorage`, with a "Reset layout" button.
+  - The order stays fixed for now.
+
+- [ ] **Unit 19 — Daily sacred art.** (M)
+  - One public-domain or CC-licensed painting per major feast and season, from Wikimedia Commons, chosen by hand in `data/art.json`: file URL, artist, title, licence and link.
+  - Credit is shown under the image, and `images.remotePatterns` allows only `upload.wikimedia.org`.
+  - The fallback is a season image, or no image.
+
+- [ ] **Unit 20 — Confession guide and saint index.** (M)
+  - `/confession`: our own examination of conscience (by the Ten Commandments) and a step-by-step guide to the rite, linked from parish confession times.
+  - `/saints`: a searchable index of the year's saints and feasts from romcal, each linking to its date page (Wikipedia summary and Vatican News link as today).
+
 ## Not planned yet
 
 - **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation, so it needs an architecture decision first.
+- **Weekly email digest.** Needs an email provider and subscriber storage, so an architecture decision first.
+- **Times submitted by visitors or parishes.** Needs storage and moderation.
