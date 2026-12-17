@@ -1,5 +1,5 @@
 import { easterSunday } from '@/lib/utils/easter'
-import { addDays, toISODate } from '@/lib/utils/date'
+import { addDays, dayNumber, toISODate } from '@/lib/utils/date'
 import type { Novena } from '@/lib/types'
 
 type NovenaDef = { name: string; feast: string; feastDate: (year: number) => Date }
@@ -23,12 +23,6 @@ const NOVENAS: NovenaDef[] = [
   { name: 'Christmas Novena', feast: 'Christmas', feastDate: y => new Date(y, 11, 25) },
 ]
 
-const DAY_MS = 86_400_000
-
-function dayNumber(d: Date): number {
-  // Whole days since the epoch for the local calendar date (DST-safe).
-  return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY_MS)
-}
 
 /** Novenas running on `date`, with the day (1–9) each is on, in feast order. */
 export function activeNovenas(date: Date): Novena[] {

@@ -46,7 +46,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - **Novenas:** work out which are running from the liturgical calendar.
   - **Liturgy of the Hours:** link to the real page for the date and remove the fake audio links.
   - **Rosary:** add meditations we write ourselves.
-- [ ] **Unit 7 — Widgets and "On this day".** (M)
+- [x] **Unit 7 — Widgets and "On this day".** (M)
   - Make the `/widgets` tiles real, using live data.
   - **History:** dated entries in `data/history.json`.
   - Add more quotes and catechism entries.
