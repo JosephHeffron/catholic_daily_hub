@@ -77,6 +77,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
 - [ ] **Unit 11 — Reliability review.** (M)
   - Check every card against the live site and its sources.
   - **Readings:** USCCB's bot check blocks most requests from Vercel, so the card showed only the link. Retry the bot check, then fall back to a saved table of citations (`data/readings.json`, built by `scripts/harvest-readings.mjs`).
+    - **Where the table stops:** it covers **2026-12-01 to 2027-05-03**. **Later:** extend it before May 2027 with `NODE_USE_ENV_PROXY=1 node scripts/harvest-readings.mjs 2027-05-04 2028-01-31` (USCCB publishes about a year ahead; the run takes a few hours because of the bot check). After 2027-05-03, until it is extended, a blocked day shows the link only.
   - **Parish search:** Overpass never answers from Vercel, so each new search waited about 24 s for the backup. Skip a failed server for 10 minutes.
   - **Rosary:** the Joyful mysteries every day of the Christmas Octave.
   - **Saint card:** major feasts (Epiphany, Corpus Christi, All Saints…) got no summary, because their plain names are Wikipedia disambiguation pages. Map them to the feast's article.
