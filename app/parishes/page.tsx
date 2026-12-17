@@ -10,13 +10,13 @@ export default function ParishesPage() {
     <section className="space-y-6">
       <div>
         <h2 className="text-2xl font-semibold">Find a Parish</h2>
-        <p className="text-sm text-neutral-400">
+        <p className="text-sm text-muted">
           Search near you or by ZIP code, then open a parish to see its Mass, confession and holy-day times. Save
           one as your parish and it stays at the top of this page, in this browser only.
         </p>
       </div>
       <ParishFinder />
-      <p className="text-xs text-neutral-400">
+      <p className="text-xs text-muted">
         Parish directory ©{' '}
         <a className="underline hover:no-underline" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
           OpenStreetMap contributors
