@@ -162,3 +162,61 @@ test('without a saved parish, Today links to the parish finder', async ({ page }
   await card.getByRole('link', { name: 'Find your parish' }).click()
   await expect(page).toHaveURL(/\/parishes$/)
 })
+
+// Reminders card: a stand-in Notification records what would be shown, and the clock is fixed.
+async function fakeNotifications(page: Page) {
+  await page.addInitScript(() => {
+    const w = window as unknown as { __shown: string[]; Notification: unknown }
+    w.__shown = []
+    class FakeNotification {
+      static permission: NotificationPermission = 'default'
+      static async requestPermission() {
+        FakeNotification.permission = 'granted'
+        return 'granted' as const
+      }
+      constructor(title: string, opts?: { body?: string }) {
+        w.__shown.push(`${title} | ${opts?.body ?? ''}`)
+      }
+    }
+    // A reminder saved earlier implies permission was granted then.
+    if (localStorage.getItem('reminders')) FakeNotification.permission = 'granted'
+    w.Notification = FakeNotification
+  })
+}
+const shown = (page: Page) => page.evaluate(() => (window as unknown as { __shown: string[] }).__shown)
+
+test('reminds me the evening before a holy day of obligation', async ({ page }) => {
+  await fakeNotifications(page)
+  await page.clock.install({ time: new Date(2026, 11, 24, 18, 58) })
+  await page.goto('/')
+  const card = page.getByRole('region', { name: 'Reminders' })
+  await expect(card.getByText('Next: Thu, Dec 24, for Nativity of the Lord (Christmas)')).toBeVisible()
+  await card.getByLabel(/The evening before a holy day of obligation/).check()
+  await expect(card.getByLabel(/The evening before a holy day of obligation/)).toBeChecked()
+  await page.clock.runFor(3 * 60_000)
+  expect(await shown(page)).toEqual(['Tomorrow is a holy day of obligation | The Nativity of the Lord (Christmas)'])
+  await expect(card.getByRole('link', { name: 'Save your parish' })).toBeVisible()
+
+  const { violations } = await new AxeBuilder({ page })
+    .include('[aria-labelledby="reminders"]')
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+    .analyze()
+  expect(violations.map(v => `${v.id}: ${v.help}`)).toEqual([])
+})
+
+test('reminds me an hour before the Sunday Mass I choose at my parish', async ({ page }) => {
+  await saveParish(page)
+  await mockApis(page)
+  await fakeNotifications(page)
+  await page.clock.install({ time: new Date(2026, 11, 20, 6, 58) })
+  await page.goto('/')
+  const card = page.getByRole('region', { name: 'Reminders' })
+  await card.getByLabel('Which Mass').selectOption({ label: 'Sunday 8:00 AM' })
+  await card.getByLabel('An hour before Sunday Mass at St. Example Church').check()
+  await page.clock.runFor(3 * 60_000)
+  expect(await shown(page)).toEqual(['Mass in an hour | St. Example Church, 8:00 AM'])
+
+  await page.reload()
+  await expect(card.getByLabel('An hour before Sunday Mass at St. Example Church')).toBeChecked()
+  await expect(card.getByLabel('Which Mass')).toHaveValue('Sunday|08:00|false')
+})

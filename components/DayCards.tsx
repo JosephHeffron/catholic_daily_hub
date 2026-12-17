@@ -1,5 +1,6 @@
 import AngelusCountdown from '@/components/AngelusCountdown'
 import MyParishCard from '@/components/MyParishCard'
+import RemindersCard from '@/components/RemindersCard'
 import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
 import { siteTimeZone } from '@/lib/utils/date'
 import { angelusPrayer } from '@/lib/utils/prayers'
@@ -154,6 +155,8 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
       </section>
 
       {isToday && <AngelusCountdown prayer={angelusPrayer(liturgical.season)} />}
+
+      {isToday && <RemindersCard />}
 
       <section className="card p-4" aria-labelledby="rosary">
         <h2 id="rosary" className="text-xl font-semibold">Rosary Mysteries{isToday ? ' Today' : ''} — {rosary.set}</h2>

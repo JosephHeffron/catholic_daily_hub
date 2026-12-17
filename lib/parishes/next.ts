@@ -26,6 +26,16 @@ function labelFor(offset: number, when: Date): DayLabel {
   return DAYS[when.getDay()]
 }
 
+/**
+ * The first time on or after `from` that a weekly `day` + `time` (HH:MM) comes round,
+ * on the local clock. `from` itself counts.
+ */
+export function nextOccurrence(day: (typeof DAYS)[number], time: string, from: Date): Date {
+  const offset = (DAYS.indexOf(day) - from.getDay() + 7) % 7
+  const when = at(from, offset, time)
+  return when >= from ? when : at(from, offset + 7, time)
+}
+
 /** Occurrences of weekly entries from `now` over the next 7 days, soonest first. */
 function upcoming<T extends { day: (typeof DAYS)[number] }>(
   entries: T[],
