@@ -1,5 +1,21 @@
 import type { MetadataRoute } from 'next'
 import { siteUrl } from '@/lib/config/site'
+import { todayInZone } from '@/lib/utils/date'
+import { monthPath, shiftMonth } from '@/lib/utils/month'
+
+// Rebuilt daily so the window of months moves.
+export const revalidate = 86400
+
+/** Month pages from a year back to a year ahead. */
+function monthUrls(base: string): MetadataRoute.Sitemap {
+  const now = todayInZone()
+  const out: MetadataRoute.Sitemap = []
+  for (let delta = -12; delta <= 12; delta++) {
+    const m = shiftMonth(now.getFullYear(), now.getMonth() + 1, delta)
+    if (m) out.push({ url: `${base}${monthPath(m.year, m.month)}`, changeFrequency: 'yearly', priority: delta === 0 ? 0.6 : 0.4 })
+  }
+  return out
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteUrl()
@@ -10,5 +26,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/terms`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.2 },
     { url: `${base}/parishes`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/widgets`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.5 },
+    ...monthUrls(base),
   ]
 }

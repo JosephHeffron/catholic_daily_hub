@@ -108,7 +108,7 @@ new cards checked against real data on the Vercel preview. Also:
   - They work only while the site or PWA is open, like the Angelus; true background push is out of scope.
   - Settings live in `localStorage`.
 
-- [ ] **Unit 15 — Calendar month view and fasting days.** (M)
+- [x] **Unit 15 — Calendar month view and fasting days.** (M)
   - `/calendar/[yyyy]/[mm]`: a month grid coloured by liturgical colour, with solemnities, feasts, holy days of obligation and the season marked. Each day links to the existing day page.
   - **Fasting and abstinence (US rules):** Ash Wednesday and Good Friday (fast and abstinence), and the Fridays of Lent (abstinence). Shown on the grid and as a notice on Today.
   - Computed offline from romcal and `holyDays.ts`. Add the month pages to the sitemap.

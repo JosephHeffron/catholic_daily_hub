@@ -71,3 +71,30 @@ test('the hero card names the day and takes its liturgical colour', async ({ pag
   const headings = await page.locator('main h2').allTextContents()
   expect(headings.slice(0, 3)).toEqual(['3rd Sunday of Advent', 'Mass Readings', 'Saint / Feast of the Day'])
 })
+
+test('month view marks Lent, fasting and holy days, and links to each day', async ({ page }) => {
+  await page.goto('/calendar/2027/02')
+  await expect(page.getByRole('heading', { level: 1, name: 'February 2027' })).toBeVisible()
+  const ash = page.getByRole('link', { name: /Wednesday, February 10.*Ash Wednesday.*Lent begins.*Fast and abstinence/ })
+  await expect(ash).toBeVisible()
+  await expect(page.getByRole('link', { name: /Friday, February 12.*Abstinence/ })).toBeVisible()
+
+  await ash.click()
+  await expect(page).toHaveURL(/\/calendar\/2027\/02\/10$/)
+  await expect(page.getByText('Day of fasting and abstinence.')).toBeVisible()
+  await page.getByRole('link', { name: 'Month view' }).click()
+  await expect(page).toHaveURL(/\/calendar\/2027\/02$/)
+
+  await page.goto('/calendar/2026/12')
+  await expect(page.getByRole('link', { name: /Tuesday, December 8.*Holy day of obligation/ })).toBeVisible()
+  await page.getByRole('link', { name: '← November 2026' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'November 2026' })).toBeVisible()
+})
+
+test('calendar redirects to this month and rejects bad months', async ({ page, request }) => {
+  await page.goto('/calendar')
+  await expect(page).toHaveURL(/\/calendar\/\d{4}\/\d{2}$/)
+  await expect(page.locator('a[aria-current="date"]')).toHaveCount(1)
+  expect((await request.get('/calendar/2027/13')).status()).toBe(404)
+  expect((await request.get('/calendar/1899/12')).status()).toBe(404)
+})
