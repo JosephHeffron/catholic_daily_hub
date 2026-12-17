@@ -4,7 +4,7 @@ This project is a Next.js 16 (App Router) + TypeScript + Tailwind app.
 
 ## Prerequisites
 - Node.js 22.x (LTS) — check with `node -v`
-- (Optional) Redis URL if you want rate limiting and caching beyond in-memory
+- (Optional) Upstash Redis REST URL + token if you want a cache shared across instances
 
 ## 1) Clone & Install
 git clone <YOUR_REPO_URL>.git
@@ -16,15 +16,17 @@ Copy the example and fill in values you have:
 cp .env.example .env.local
 
 Required (typical):
+- SITE_TIMEZONE= # optional; default America/New_York
+- CRON_SECRET=   # optional locally; required in production
 - RATE_LIMIT= # leave empty to disable limiter locally, e.g., "100/m"
-- REDIS_URL=  # optional; if not set, in-memory cache/limiter is used
+- UPSTASH_REDIS_REST_URL= / UPSTASH_REDIS_REST_TOKEN= # optional; if not set, in-memory cache is used
 - SOURCE_LITURGICAL_API_URL=
 - SOURCE_READINGS_BASE_URL=
 - SOURCE_SAINTS_BASE_URL=
 - SOURCE_HOURS_BASE_URL=
 - (Optional) SENTRY_DSN=
 
-> The app validates env on boot; missing critical variables will be reported with a clear error.
+> The app validates env on boot (`instrumentation.ts`): an invalid value stops the server with a clear error, and a missing `CRON_SECRET` in production logs a warning.
 
 ## 3) Run in Development
 npm run dev
@@ -42,8 +44,9 @@ npm run dev
 Some widgets can render without external sources. Check `/data/*` for sample quotes, catechism snippets, and novena templates.
 
 ## 6) Cron Prewarmer (Optional)
-If you want to simulate the daily prewarm locally:
+If you want to simulate the daily prewarm locally (with `npm run dev` no secret is needed; with `npm start`, set `CRON_SECRET` and send it):
 curl -sS http://localhost:3000/api/cron/prewarm
+curl -sS -H "Authorization: Bearer $CRON_SECRET" http://localhost:3000/api/cron/prewarm
 
 ## 7) Troubleshooting
 - **Build fails**: run `npm run typecheck` and `npm run lint` for details.
@@ -55,7 +58,7 @@ curl -sS http://localhost:3000/api/cron/prewarm
 ## 8) Next Steps (Production)
 - Push to a GitHub repo and import into Vercel.
 - Add Env Vars in Vercel Project Settings (match `.env.example`).
-- Add a Vercel Cron Job to hit `/api/cron/prewarm` daily.
+- Add `CRON_SECRET` in Vercel; the daily cron itself is defined in `vercel.json`.
 - Wait for Preview Deployment checks to pass; then promote to Production.
 
 

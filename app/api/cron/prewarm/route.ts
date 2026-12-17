@@ -1,38 +1,32 @@
 import { NextResponse } from 'next/server'
-import { getByDate as getLiturgical } from '@/lib/adapters/liturgical'
-import { getByDate as getReadings } from '@/lib/adapters/readings'
-import { getByDate as getSaint } from '@/lib/adapters/saint'
-import { getByDate as getHours } from '@/lib/adapters/hours'
-import { getByDate as getHistory } from '@/lib/adapters/history'
-import { getByDate as getQuote } from '@/lib/adapters/quote'
-import { getByDate as getCatechism } from '@/lib/adapters/catechism'
-import { getActive as getNovenas } from '@/lib/adapters/novenas'
-import { mysteriesForDate } from '@/lib/utils/rosary'
+import { revalidatePath } from 'next/cache'
+import { isAuthorizedCron } from '@/lib/cron'
+import { getTodayBundle } from '@/lib/today'
+import { addDays, toISODate, todayInZone } from '@/lib/utils/date'
 
 export const dynamic = 'force-dynamic'
 
-export async function GET() {
-  const start = new Date()
-  const results: { date: string; ok: boolean }[] = []
-  for (let i = 0; i < 7; i++) {
-    const d = new Date(start)
-    d.setDate(start.getDate() + i)
-    try {
-      await Promise.all([
-        getLiturgical(d),
-        getReadings(d),
-        getSaint(d),
-        getHours(d),
-        getHistory(d),
-        getQuote(d),
-        getCatechism(d),
-        getNovenas(d),
-        (async () => mysteriesForDate(d))(),
-      ])
-      results.push({ date: d.toISOString().slice(0, 10), ok: true })
-    } catch {
-      results.push({ date: d.toISOString().slice(0, 10), ok: false })
-    }
+const DAYS_AHEAD = 7
+
+/**
+ * Called by Vercel Cron (see vercel.json) just after midnight in SITE_TIMEZONE.
+ * Warms the adapter caches for today and the next week, then regenerates the
+ * home page so it shows the new day without waiting for ISR.
+ */
+export async function GET(req: Request) {
+  if (!isAuthorizedCron(req.headers.get('authorization'))) {
+    return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401 })
   }
-  return NextResponse.json({ ok: true, results })
+
+  const start = todayInZone()
+  const results: { date: string; ok: boolean; degraded?: string[] }[] = []
+  for (let i = 0; i < DAYS_AHEAD; i++) {
+    const d = addDays(start, i)
+    const { failed } = await getTodayBundle(d)
+    results.push(failed.length ? { date: toISODate(d), ok: false, degraded: failed } : { date: toISODate(d), ok: true })
+  }
+
+  revalidatePath('/')
+
+  return NextResponse.json({ ok: results.every(r => r.ok), today: toISODate(start), results })
 }

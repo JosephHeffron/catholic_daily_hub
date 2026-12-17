@@ -26,8 +26,10 @@ Prereqs: Node 22.x, npm (pnpm optional)
 
 Copy .env.example to .env.local and set values for your environment:
 
-- RATE_LIMIT=          # e.g., "100/m" to enable API rate limiting (optional)
-- REDIS_URL=           # optional; enables shared cache/limiter
+- SITE_TIMEZONE=       # IANA zone that decides what "today" is (default America/New_York)
+- CRON_SECRET=         # required in production for the daily refresh (see below)
+- RATE_LIMIT=          # e.g., "100/m" to enable per-IP rate limiting on /api/* (optional)
+- UPSTASH_REDIS_REST_URL= / UPSTASH_REDIS_REST_TOKEN=  # optional; shared cache across instances
 - SOURCE_LITURGICAL_API_URL=
 - SOURCE_READINGS_BASE_URL=https://bible.usccb.org
 - SOURCE_SAINTS_BASE_URL=
@@ -41,20 +43,16 @@ Copy .env.example to .env.local and set values for your environment:
 - Build Command: npm ci && npm run build
 - Output: .next
 
-### Vercel Cron Setup
+### Daily refresh (Vercel Cron)
 
-Configure a cron job in Vercel to prewarm cache daily.
+`vercel.json` schedules `GET /api/cron/prewarm` at `10 5 * * *` (05:10 UTC, just after midnight in New York; 01:10 during daylight saving time). It warms the caches for the next 7 days and regenerates the home page, so the site shows the new day without a redeploy. Pages also revalidate every 15 minutes as a fallback.
 
-- Go to: Project Settings → Functions → Cron Jobs → Add Cron Job
-- Schedule: 5 0 * * *
-- Endpoint: /api/cron/prewarm
+One-time setup:
+1. Generate a secret: `openssl rand -hex 32`
+2. In Vercel → Project Settings → Environment Variables, add `CRON_SECRET` (Production) with that value.
+3. Redeploy. Vercel Cron sends it as `Authorization: Bearer <CRON_SECRET>`; requests without it get 401.
 
-Example screenshot steps:
-1. Click Add Cron Job
-2. Enter Schedule: `5 0 * * *`
-3. Select Environment: Production
-4. Enter Path: `/api/cron/prewarm`
-5. Save
+If you change `SITE_TIMEZONE`, change the cron hour in `vercel.json` to match (cron times are UTC).
 
 ## Licensing & Sources
 
