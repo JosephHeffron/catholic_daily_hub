@@ -2,7 +2,10 @@ import AngelusCountdown from '@/components/AngelusCountdown'
 import MyParishCard from '@/components/MyParishCard'
 import RemindersCard from '@/components/RemindersCard'
 import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
+import Link from 'next/link'
 import { siteTimeZone } from '@/lib/utils/date'
+import { fastingFor } from '@/lib/utils/fasting'
+import { monthPath } from '@/lib/utils/month'
 import { angelusPrayer } from '@/lib/utils/prayers'
 import { historyLabel, monthDay } from '@/lib/utils/history'
 import { sources } from '@/lib/config/sources'
@@ -27,6 +30,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
   const novenas = bundle.devotions.novenas
 
   const [main, ...others] = liturgical.celebrations
+  const fasting = fastingFor(date)
   const when = LONG_DATE.format(new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate())))
 
   return (
@@ -58,7 +62,17 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
                 <span>Sunday readings: {liturgical.cycle}</span>
               </>
             )}
+            <span aria-hidden="true">·</span>
+            <Link className="text-link underline-offset-4 hover:underline" href={monthPath(date.getFullYear(), date.getMonth() + 1)}>
+              Month view
+            </Link>
           </p>
+          {fasting && (
+            <p className="mt-4 rounded-lg border border-line bg-inset p-3 text-sm">
+              <strong className="font-semibold">{fasting.fast ? 'Day of fasting and abstinence.' : 'Day of abstinence.'}</strong>{' '}
+              <span className="text-soft">{fasting.note}</span>
+            </p>
+          )}
         </div>
       </section>
 
