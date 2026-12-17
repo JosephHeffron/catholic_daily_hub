@@ -76,7 +76,7 @@ Unit tests run with `fetch` stubbed to fail (`vitest.setup.ts`), so a test that 
 
 ## Roadmap
 
-Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Every unit of Phase 1 is done. Phase 2 starts with the parish finder (Unit 9). "Not planned yet" lists what needs a decision first.
+Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Every unit of Phase 1 is done. Phase 2 so far: the parish finder (Unit 9) and its no-API fallback (Unit 10), both done. "Not planned yet" lists what needs a decision first.
 
 ## Repo conventions / gotchas
 

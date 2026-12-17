@@ -66,7 +66,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - **My parish:** saved in the browser and shown at the top of the page.
   - **Navigation:** Today / Find a Parish / Widgets.
   - Before merging, check real parishes on the Vercel preview, with `ANTHROPIC_API_KEY` set.
-- [ ] **Unit 10 — Parish times without the Anthropic API.** (M)
+- [x] **Unit 10 — Parish times without the Anthropic API.** (M)
   - **Pattern-matching fallback (`lib/parishes/ruleExtract.ts`):** used when there is no key, the hourly cap is reached, or Claude can't read the pages. Results are marked `method: 'rules'` and come with a "may be wrong" notice.
   - **MassTimes.org:** a link on every parish card. Link only; nothing is copied.
   - Check against real parishes on the live page with no key set.
