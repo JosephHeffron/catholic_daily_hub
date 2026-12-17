@@ -53,7 +53,14 @@ Outbound requests go through `fetchWithTimeout` (`lib/utils/http.ts`), which add
 - `POST /api/parishes/search` takes `{lat, lon, radius}` or `{q, radius}`. It is a POST so that locations stay out of URLs and logs. Coordinates are rounded to 2 decimals. ZIP/city lookups use Nominatim (`geocode.ts`: at most 1 request a second, cached 30 days), and the churches come from Overpass (`directory.ts`: `denomination=catholic|roman_catholic`, sorted by distance, cached 24 hours).
 - `GET /api/parishes/[id]` takes an OSM id such as `way-123` and calls `getParishDetails` (`details.ts`). That re-reads the church from OSM and fetches **only the website OSM lists for it**, never a URL from the request. It then reads up to 2 schedule pages plus the home page (`html.ts`), the bulletin link and RSS headlines (`parseFeed`). Claude extracts the times (`extract.ts`: `claude-haiku-5-5`, `messages.parse` with the zod schema in `schema.ts`, effort `low`), and `cleanSchedule` validates them again.
 
-Results are cached for 7 days (1 day for failures), and new extractions are capped at `EXTRACTIONS_PER_HOUR`. Without `ANTHROPIC_API_KEY`, or with `features.sources.parishSchedules` off, the status is `disabled` and the page still works.
+Results are cached for 7 days (1 day for failures), and new extractions are capped at `EXTRACTIONS_PER_HOUR`. When Claude isn't used, `ruleExtract.ts` reads the same page texts with plain patterns instead. That happens with no `ANTHROPIC_API_KEY`, with `features.sources.parishSchedules` off, when the hourly cap is reached, or when Claude returns an error. It works like this:
+- A time counts only when it has a day and a section that says what it is (Mass, confession or holy day). Lines with dates or one-off events are skipped, and so are office hours, rosary and similar.
+- Its confidence is never `high`.
+- `ParishDetails.method` is `'ai'` or `'rules'`, and the UI shows a "may be wrong" notice for `'rules'`.
+- Rule results are cached for 7 days, like AI results.
+- If the rules find nothing either, the status stays `disabled`, `busy` or `unreadable`.
+
+Each parish card also links to MassTimes.org's home page, as a link only.
 
 Every parish-site request goes through `safeFetch` (`fetchSite.ts`). It accepts only http(s) on the default ports, checks addresses in the socket's own DNS lookup (`guardedLookup`, which blocks private, loopback and link-local ranges), follows at most 3 redirects (each re-checked), stops after 6 s or 1.5 MB, accepts only the expected content types, and honours robots.txt (`robots.ts`). Keep all of that when you change it.
 

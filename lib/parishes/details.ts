@@ -7,6 +7,7 @@ import { extractSchedule, extractionAvailable, takeBudget, type Page } from './e
 import { safeFetch, type Getter } from './fetchSite'
 import { MAX_TEXT, findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from './html'
 import { allowedByRobots } from './robots'
+import { ruleExtract } from './ruleExtract'
 import type { Parish, ParishDetails, ParishStatus } from './types'
 
 // One parish's page: its OSM record, then its website (schedule pages, bulletin link, RSS
@@ -65,9 +66,6 @@ export async function readParishSite(parish: Parish, get?: Getter): Promise<Pari
   const news = await readNews(findFeedLink(home.html, home.url), parish.name, get)
   const base = { bulletinUrl, news }
 
-  if (!features.sources.parishSchedules || !extractionAvailable())
-    return result(parish, 'disabled', base)
-
   // Schedule pages first, then the home page (many parishes put times in the footer).
   const pages: Page[] = []
   for (const link of findScheduleLinks(home.html, home.url)) {
@@ -83,16 +81,22 @@ export async function readParishSite(parish: Parish, get?: Getter): Promise<Pari
       return { ...p, text }
     })
     .filter(p => p.text.length > 0)
+  const sources = trimmed.map(p => p.url)
 
-  if (!(await takeBudget())) return result(parish, 'busy', base)
+  // Without Claude (no key, switched off, hourly cap reached, or it couldn't read the
+  // pages) fall back to plain pattern matching before giving up.
+  const byRules = (otherwise: ParishStatus): ParishDetails => {
+    const schedule = ruleExtract(trimmed)
+    return schedule
+      ? result(parish, 'ok', { ...base, schedule, sources, method: 'rules' })
+      : result(parish, otherwise, otherwise === 'unreadable' ? { ...base, sources } : base)
+  }
+
+  if (!features.sources.parishSchedules || !extractionAvailable()) return byRules('disabled')
+  if (!(await takeBudget())) return byRules('busy')
   const extracted = await extractSchedule(parish.name, trimmed)
-  if ('error' in extracted)
-    return result(parish, 'unreadable', { ...base, sources: trimmed.map(p => p.url) })
-  return result(parish, 'ok', {
-    ...base,
-    schedule: extracted.schedule,
-    sources: trimmed.map(p => p.url),
-  })
+  if ('error' in extracted) return byRules('unreadable')
+  return result(parish, 'ok', { ...base, schedule: extracted.schedule, sources, method: 'ai' })
 }
 
 function ttl(status: ParishStatus): number {

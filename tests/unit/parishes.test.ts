@@ -435,7 +435,7 @@ describe('parish details', () => {
     setExtractionClient(client)
     const site = fakeSite(sitePages)
     const d = await readParishSite(parish, site.get)
-    expect(d.status).toBe('ok')
+    expect(d).toMatchObject({ status: 'ok', method: 'ai' })
     expect(d.schedule?.masses.length).toBe(5)
     expect(d.sources).toEqual(['https://stexample.test/mass-times', 'https://stexample.test/'])
     expect(d.bulletinUrl).toBe('https://bulletins.example.org/st-example/2026-12-13.pdf')
@@ -459,14 +459,45 @@ describe('parish details', () => {
     expect(site.requested).toEqual(['https://blocked.test/robots.txt'])
   })
 
-  it('still gives the parish, bulletin and news without an API key', async () => {
+  it('without an API key, reads the times by pattern matching', async () => {
     setExtractionClient(null)
-    const d = await readParishSite({ ...parish, website: 'https://nokey.test/' }, fakeSite({
-      'https://nokey.test/': html(HOME.replace(/\/news\/feed\//, 'https://nokey.test/news/feed/')),
-    }).get)
-    expect(d.status).toBe('disabled')
+    const site = fakeSite({ ...sitePages, 'https://stexample.test/': html(HOME) })
+    const d = await readParishSite(parish, site.get)
+    expect(d).toMatchObject({ status: 'ok', method: 'rules' })
+    expect(d.schedule?.confidence).not.toBe('high')
+    expect(d.schedule?.masses.map(m => `${m.day} ${m.time}${m.vigil ? ' vigil' : ''}${m.language ? ` ${m.language}` : ''}`)).toEqual([
+      'Sunday 08:00',
+      'Sunday 10:30',
+      'Sunday 13:00 Spanish',
+      'Monday 07:00',
+      'Tuesday 07:00',
+      'Wednesday 07:00',
+      'Thursday 07:00',
+      'Friday 07:00',
+      'Saturday 17:00 vigil',
+    ])
+    expect(d.schedule?.confessions).toEqual([{ day: 'Saturday', start: '15:30', end: '16:30', note: undefined }])
     expect(d.bulletinUrl).toBeDefined()
+    expect(d.news).toHaveLength(2)
+  })
+
+  it('without an API key or a readable schedule, still gives the parish, bulletin and news', async () => {
+    setExtractionClient(null)
+    const d = await readParishSite(
+      { ...parish, website: 'https://nokey.test/' },
+      fakeSite({ 'https://nokey.test/': html('<p>Welcome</p><a href="/bulletin.pdf">Bulletin</a>') }).get,
+    )
+    expect(d.status).toBe('disabled')
+    expect(d.bulletinUrl).toBe('https://nokey.test/bulletin.pdf')
     expect(d.schedule).toBeUndefined()
+  })
+
+  it('falls back to pattern matching when Claude cannot read the pages', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    setExtractionClient(fakeClient(new Error('overloaded')).client)
+    const d = await readParishSite(parish, fakeSite(sitePages).get)
+    expect(d).toMatchObject({ status: 'ok', method: 'rules' })
+    warn.mockRestore()
   })
 
   it('handles a church without a website, and an extraction that finds nothing', async () => {

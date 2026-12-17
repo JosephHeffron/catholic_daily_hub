@@ -43,6 +43,8 @@ export type ParishDetails = {
   parish: Parish
   status: ParishStatus
   schedule?: ParishSchedule
+  /** How `schedule` was read: by Claude, or by the pattern-matching fallback (less reliable). */
+  method?: 'ai' | 'rules'
   /** Pages the times were read from. */
   sources: string[]
   bulletinUrl?: string
