@@ -6,6 +6,7 @@ import { todayInZone } from '@/lib/utils/date'
 import { historyLabel } from '@/lib/utils/history'
 import { angelusPrayer } from '@/lib/utils/prayers'
 import { firstSentence } from '@/lib/utils/text'
+import { gospelRef } from '@/lib/utils/gospel'
 
 export const metadata = { title: 'Widgets — Catholic Daily Hub' }
 
@@ -20,7 +21,7 @@ export default async function WidgetsPage() {
   const { bundle } = await getTodayBundle(date)
   const { liturgical, readings, saint: saints, rosary, history } = bundle
   const saint = saints[0]
-  const gospel = readings.refs.find(r => r.kind === 'gospel' && !r.alternative)
+  const gospel = gospelRef(readings)
   const event = history[0]
 
   return (

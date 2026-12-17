@@ -5,6 +5,7 @@ import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
 import Link from 'next/link'
 import { siteTimeZone } from '@/lib/utils/date'
 import { fastingFor } from '@/lib/utils/fasting'
+import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
 import { monthPath } from '@/lib/utils/month'
 import { angelusPrayer } from '@/lib/utils/prayers'
 import { historyLabel, monthDay } from '@/lib/utils/history'
@@ -31,6 +32,8 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
 
   const [main, ...others] = liturgical.celebrations
   const fasting = fastingFor(date)
+  const gospel = gospelRef(readings)
+  const question = gospelQuestionFor(date, liturgical.season)
   const when = LONG_DATE.format(new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate())))
 
   return (
@@ -108,8 +111,32 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
             ))}
           </p>
         )}
-        <p className="mt-2 text-sm text-soft">{readings.reflection}</p>
         <a className="mt-2 inline-block text-link hover:underline text-sm" href={readings.link} target="_blank" rel="noreferrer">Read the readings at USCCB</a>
+
+        <h3 id="pray-gospel" className="mt-4 border-t border-line pt-3 text-lg font-semibold">Pray with {isToday ? 'today’s' : 'the'} Gospel</h3>
+        <ol className="mt-2 space-y-2 text-sm" aria-labelledby="pray-gospel">
+          <li>
+            <span className="font-medium">Be still.</span>{' '}
+            <span className="text-soft">Take a moment of quiet and ask the Holy Spirit to open your heart.</span>
+          </li>
+          <li>
+            <span className="font-medium">Read.</span>{' '}
+            <a className="text-link underline hover:no-underline" href={readings.link} target="_blank" rel="noreferrer">
+              {gospel ? `${gospel.ref} at USCCB` : 'The Gospel at USCCB'}
+            </a>
+            <span className="text-soft">, slowly, perhaps twice.</span>
+          </li>
+          <li>
+            <span className="font-medium">Reflect.</span> <span className="text-soft">{readings.reflection}</span>
+          </li>
+          <li>
+            <span className="font-medium">Ponder.</span> <span className="prayer italic">{question}</span>
+          </li>
+          <li>
+            <span className="font-medium">Respond.</span>{' '}
+            <span className="text-soft">Speak to the Lord in your own words, and end with an Our Father.</span>
+          </li>
+        </ol>
       </section>
 
       <section className="card p-4" aria-labelledby="saint">

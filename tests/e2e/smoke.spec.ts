@@ -142,3 +142,18 @@ test('the rosary card links to today’s mysteries', async ({ page }) => {
   await page.goto('/rosary')
   await expect(page).toHaveURL(/\/rosary\/(joyful|sorrowful|glorious|luminous)$/)
 })
+
+test('the readings card guides prayer with the Gospel, linking to it and never quoting it', async ({ page }) => {
+  // Palm Sunday 2027: the Mass Gospel, not the procession Gospel (Mark 11:1-10).
+  await page.goto('/calendar/2027/03/21')
+  const card = page.locator('section[aria-labelledby="readings"]')
+  await expect(card.getByRole('heading', { level: 3, name: 'Pray with the Gospel' })).toBeVisible()
+  const read = card.getByRole('link', { name: 'Mark 14:1-15:47 at USCCB' })
+  await expect(read).toHaveAttribute('href', /bible\.usccb\.org\/bible\/readings\/032127\.cfm$/)
+  const steps = card.getByRole('list', { name: 'Pray with the Gospel' }).getByRole('listitem')
+  await expect(steps).toHaveCount(5)
+  await expect(steps.nth(3)).toContainText(/^Ponder\. .+\?/)
+
+  await page.goto('/')
+  await expect(page.getByRole('heading', { level: 3, name: 'Pray with today’s Gospel' })).toBeVisible()
+})
