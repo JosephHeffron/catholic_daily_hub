@@ -3,10 +3,11 @@ import http from 'node:http'
 import type { AddressInfo } from 'node:net'
 import zlib from 'node:zlib'
 import path from 'node:path'
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { getParishDetails, readParishSite } from '@/lib/parishes/details'
 import {
   findParishes,
+  fromNominatim,
   getParish,
   idQuery,
   isParishId,
@@ -34,6 +35,7 @@ import {
   type RawResponse,
 } from '@/lib/parishes/fetchSite'
 import { geocode, parseNominatim } from '@/lib/parishes/geocode'
+import { setNominatimSpacing } from '@/lib/parishes/nominatim'
 import { findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from '@/lib/parishes/html'
 import { robotsAllows } from '@/lib/parishes/robots'
 import { cleanSchedule, normalizeTime, type ModelSchedule } from '@/lib/parishes/schema'
@@ -128,6 +130,7 @@ describe('parish directory (OpenStreetMap)', () => {
   it('builds radius and id queries for Catholic places of worship', () => {
     const q = radiusQuery(40.75, -73.99, 5)
     expect(q).toContain('around:8047,40.75,-73.99')
+    expect(q).toMatch(/out center tags;$/) // no count cap: it would cut before sorting by distance
     expect(q).toContain('"denomination"~"^(catholic|roman_catholic)$"')
     expect(idQuery('way-202')).toBe('[out:json][timeout:10];way(202);out center tags;')
     expect(idQuery('node-1;out')).toBeNull()
@@ -160,25 +163,122 @@ describe('parish directory (OpenStreetMap)', () => {
     expect(() => parseOverpass({}, { lat: 0, lon: 0 })).toThrow()
   })
 
-  it('searches Overpass with rounded coordinates and caches the result', async () => {
-    const fetchMock = vi.fn(async () => Response.json(OVERPASS))
-    vi.stubGlobal('fetch', fetchMock)
+  /** fetch stub that answers by host; records each request's URL and body. */
+  function routeFetch(byHost: Record<string, () => Response | Promise<Response>>) {
+    const calls: { url: string; body?: string; method?: string }[] = []
+    const mock = vi.fn(async (input: unknown, init?: RequestInit) => {
+      const url = String(input)
+      calls.push({ url, body: init?.body ? String(init.body) : undefined, method: init?.method })
+      const handler = byHost[new URL(url).hostname]
+      if (!handler) throw new TypeError(`no route for ${url}`)
+      return handler()
+    })
+    vi.stubGlobal('fetch', mock)
+    return calls
+  }
+  const htmlError = () => new Response('<html>runtime error</html>', { status: 200, headers: { 'Content-Type': 'text/html' } })
+  const reset = () => Promise.reject(new TypeError('fetch failed'))
+
+  const nominatimHit = (over: Record<string, unknown> = {}) => ({
+    osm_type: 'way',
+    osm_id: 202,
+    lat: '40.751',
+    lon: '-73.991',
+    name: 'St. Example',
+    category: 'amenity',
+    type: 'place_of_worship',
+    address: { house_number: '1', road: 'Main Street', city: 'Springfield', 'ISO3166-2-lvl4': 'US-NY', state: 'New York', postcode: '10001' },
+    extratags: { denomination: 'roman_catholic', website: 'https://stexample.test/', phone: '+1 555 0100' },
+    ...over,
+  })
+
+  beforeEach(() => setNominatimSpacing(0))
+
+  it('POSTs the query to Overpass with rounded coordinates and caches the result', async () => {
+    const calls = routeFetch({ 'overpass-api.de': () => Response.json(OVERPASS) })
     const a = await findParishes(40.751234, -73.991234, 10)
     const b = await findParishes(40.7512, -73.9912, 10)
     expect(a).toEqual(b)
-    expect(fetchMock).toHaveBeenCalledTimes(1)
-    expect(decodeURIComponent(String((fetchMock.mock.calls[0] as unknown[])[0]))).toContain('around:16093,40.75,-73.99')
+    expect(a.partial).toBeUndefined()
+    expect(a.parishes[0].id).toBe('way-202')
+    expect(calls).toHaveLength(1)
+    expect(calls[0].method).toBe('POST')
+    expect(decodeURIComponent(calls[0].body!.replace(/\+/g, ' '))).toContain('around:16093,40.75,-73.99')
   })
 
-  it('looks up one church by id and refuses anything that is not a Catholic church', async () => {
-    vi.stubGlobal('fetch', vi.fn(async () => Response.json({ elements: [OVERPASS.elements[1]] })))
-    expect(await getParish('way-202')).toMatchObject({ name: 'St. Example' })
-    vi.stubGlobal(
-      'fetch',
-      vi.fn(async () => Response.json({ elements: [{ type: 'node', id: 9, lat: 1, lon: 1, tags: { name: 'Cafe', amenity: 'cafe' } }] })),
-    )
+  it('tries the next Overpass server after a refused connection or an HTML error page', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const calls = routeFetch({
+      'overpass-api.de': reset,
+      'overpass.private.coffee': htmlError,
+      'maps.mail.ru': () => Response.json(OVERPASS),
+    })
+    const r = await findParishes(41.11, -74.11, 5)
+    expect(r.parishes.map(p => p.id)).toContain('way-202')
+    expect(r.partial).toBeUndefined()
+    expect(calls.map(c => new URL(c.url).hostname)).toEqual(['overpass-api.de', 'overpass.private.coffee', 'maps.mail.ru'])
+    expect(warn).not.toHaveBeenCalled()
+    warn.mockRestore()
+  })
+
+  it('falls back to a shorter Nominatim search when every Overpass server fails', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const calls = routeFetch({
+      'overpass-api.de': reset,
+      'overpass.private.coffee': htmlError,
+      'maps.mail.ru': () => new Response('Gateway Time-out', { status: 504 }),
+      'nominatim.openstreetmap.org': () =>
+        Response.json([
+          nominatimHit({ lat: '42.221', lon: '-75.221' }),
+          nominatimHit({ osm_id: 2, name: 'First Baptist', extratags: { denomination: 'baptist' } }),
+          nominatimHit({ osm_id: 3, name: "St. Mary's Catholic Church", lat: '42.25', lon: '-75.25', extratags: {} }),
+          nominatimHit({ osm_id: 4, name: 'Far Catholic Church', lat: '43.5', extratags: {} }),
+        ]),
+    })
+    const r = await findParishes(42.22, -75.22, 10)
+    expect(r.partial).toBe(true)
+    expect(r.parishes.map(p => p.name)).toEqual(['St. Example', "St. Mary's Catholic Church"])
+    expect(r.parishes[0]).toMatchObject({ address: '1 Main Street, Springfield, NY 10001', website: 'https://stexample.test/' })
+    const search = new URL(calls.at(-1)!.url)
+    expect(search.searchParams.get('q')).toBe('catholic church')
+    expect(search.searchParams.get('bounded')).toBe('1')
+    expect(warn.mock.calls[0][0]).toMatch(/overpass unavailable \(overpass-api.de TypeError; overpass.private.coffee SyntaxError; maps.mail.ru 504\)/)
+    warn.mockRestore()
+  })
+
+  it('throws when neither Overpass nor Nominatim answers', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    routeFetch({})
+    await expect(findParishes(43.33, -76.33, 5)).rejects.toThrow(/fetch|route/)
+    warn.mockRestore()
+  })
+
+  it('looks up one church by id with Nominatim, refusing anything that is not a Catholic church', async () => {
+    const calls = routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([nominatimHit()]) })
+    expect(await getParish('way-202')).toMatchObject({ id: 'way-202', name: 'St. Example', website: 'https://stexample.test/' })
+    expect(new URL(calls[0].url).searchParams.get('osm_ids')).toBe('W202')
+    routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ osm_type: 'node', osm_id: 9, name: 'Cafe', type: 'cafe' })]) })
     expect(await getParish('node-9')).toBeNull()
     expect(await getParish('bogus')).toBeNull()
+  })
+
+  it('uses Overpass for a single church when Nominatim fails', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    routeFetch({
+      'nominatim.openstreetmap.org': () => new Response('rate limited', { status: 429 }),
+      'overpass-api.de': () => Response.json({ elements: [OVERPASS.elements[0]] }),
+    })
+    expect(await getParish('node-101')).toMatchObject({ name: 'Far Church' })
+    warn.mockRestore()
+  })
+
+  it('maps a Nominatim result to the Overpass shape', () => {
+    expect(fromNominatim(nominatimHit())).toMatchObject({
+      type: 'way',
+      id: 202,
+      tags: { name: 'St. Example', amenity: 'place_of_worship', 'addr:state': 'NY', 'addr:city': 'Springfield' },
+    })
+    expect(fromNominatim({ osm_type: 'node' })).toBeNull()
   })
 })
 

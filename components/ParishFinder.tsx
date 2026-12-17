@@ -94,12 +94,11 @@ export default function ParishFinder() {
         return
       }
       setResult(json)
-      setStatus(
-        json.message ??
-          (json.parishes.length
-            ? `${json.parishes.length} ${json.parishes.length === 1 ? 'church' : 'churches'} within ${json.radiusMiles} miles${json.center.label ? ` of ${json.center.label}` : ''}.`
-            : `No Catholic churches found within ${json.radiusMiles} miles. Try a larger radius.`),
-      )
+      const count = json.parishes.length
+        ? `${json.parishes.length} ${json.parishes.length === 1 ? 'church' : 'churches'} within ${json.radiusMiles} miles${json.center.label ? ` of ${json.center.label}` : ''}.`
+        : `No Catholic churches found within ${json.radiusMiles} miles. Try a larger radius.`
+      // A message with results is a caveat (backup search); without results it is the error.
+      setStatus(json.message ? (json.parishes.length ? `${count} ${json.message}` : json.message) : count)
     } catch {
       setStatus('Search failed. Check your connection and try again.')
     } finally {

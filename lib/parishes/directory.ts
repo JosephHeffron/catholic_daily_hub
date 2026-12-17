@@ -1,14 +1,27 @@
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { fetchWithTimeout } from '@/lib/utils/http'
 import { MILES_TO_METERS, haversineMiles, roundCoord } from './distance'
+import { nominatim } from './nominatim'
 import type { Parish } from './types'
 
-// Catholic churches from OpenStreetMap (data © OpenStreetMap contributors, ODbL), via the
-// public Overpass API. The page credits OpenStreetMap wherever these results are shown.
+// Catholic churches from OpenStreetMap (data © OpenStreetMap contributors, ODbL). The page
+// credits OpenStreetMap wherever these results are shown.
+//
+// Public Overpass servers are often down, overloaded or refusing cloud addresses (and
+// report some errors as HTML with status 200), so a search tries several in turn, then
+// falls back to a shorter Nominatim search. Single churches come from Nominatim's lookup,
+// which is fast and dependable, with Overpass as the backup.
 
-export const OVERPASS_URL = 'https://overpass-api.de/api/interpreter'
+export const OVERPASS_ENDPOINTS = [
+  'https://overpass-api.de/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
+  'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
+]
+/** Overall time for one Overpass query across all endpoints (the route allows 30 s). */
+export const OVERPASS_BUDGET_MS = 22_000
 export const MAX_RESULTS = 50
 const SEARCH_TTL = 24 * 3600
+const PARTIAL_TTL = 3600
 const PARISH_TTL = 7 * 24 * 3600
 
 const CATHOLIC =
@@ -16,7 +29,7 @@ const CATHOLIC =
 
 export function radiusQuery(lat: number, lon: number, radiusMiles: number): string {
   const meters = Math.round(radiusMiles * MILES_TO_METERS)
-  return `[out:json][timeout:20];nwr${CATHOLIC}(around:${meters},${lat},${lon});out center tags 300;`
+  return `[out:json][timeout:20];nwr${CATHOLIC}(around:${meters},${lat},${lon});out center tags;`
 }
 
 const ID_RE = /^(node|way|relation)-(\d{1,15})$/
@@ -102,47 +115,147 @@ export function parseOverpass(
   return out.sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0)).slice(0, limit)
 }
 
-async function overpass(query: string): Promise<unknown> {
-  const res = await fetchWithTimeout(`${OVERPASS_URL}?${new URLSearchParams({ data: query })}`, {
-    timeoutMs: 25_000,
-    accept: 'application/json',
-  })
-  if (!res.ok) throw new Error(`overpass ${res.status}`)
-  return res.json()
+/** Runs a query on the first Overpass endpoint that gives a real JSON answer. */
+export async function overpass(query: string, budgetMs = OVERPASS_BUDGET_MS): Promise<{ elements: OsmElement[] }> {
+  const deadline = Date.now() + budgetMs
+  const errors: string[] = []
+  for (const endpoint of OVERPASS_ENDPOINTS) {
+    const left = deadline - Date.now()
+    if (left < 1000) break
+    const host = new URL(endpoint).hostname
+    try {
+      const res = await fetchWithTimeout(endpoint, {
+        form: { data: query },
+        timeoutMs: Math.min(left, 15_000),
+        accept: 'application/json',
+      })
+      if (!res.ok) {
+        errors.push(`${host} ${res.status}`)
+        continue
+      }
+      const json = (await res.json()) as { elements?: OsmElement[] }
+      if (!Array.isArray(json?.elements)) {
+        errors.push(`${host} no elements`)
+        continue
+      }
+      return json as { elements: OsmElement[] }
+    } catch (err) {
+      // Includes Overpass's "200 + HTML error page", which fails to parse as JSON.
+      errors.push(`${host} ${err instanceof Error ? err.name : 'error'}`)
+    }
+  }
+  throw new Error(`overpass unavailable (${errors.join('; ') || 'no time left'})`)
 }
 
-/** Catholic churches within `radiusMiles`. Throws when Overpass is unreachable. */
-export async function findParishes(
-  lat: number,
-  lon: number,
-  radiusMiles: number,
-): Promise<Parish[]> {
+type NominatimHit = {
+  osm_type?: string
+  osm_id?: number
+  lat?: string
+  lon?: string
+  name?: string
+  category?: string
+  type?: string
+  address?: Record<string, string>
+  extratags?: Record<string, string> | null
+}
+
+/** A Nominatim result (with addressdetails and extratags) in Overpass's shape, so toParish reads both. */
+export function fromNominatim(hit: NominatimHit): OsmElement | null {
+  const lat = Number(hit.lat)
+  const lon = Number(hit.lon)
+  if (!hit.osm_type || !hit.osm_id || !Number.isFinite(lat) || !Number.isFinite(lon)) return null
+  const a = hit.address ?? {}
+  const state = /^US-([A-Z]{2})$/.exec(a['ISO3166-2-lvl4'] ?? '')?.[1] ?? a.state
+  const tags: Record<string, string> = { ...(hit.extratags ?? {}) }
+  const put = (k: string, v: string | undefined) => {
+    if (v && !tags[k]) tags[k] = v
+  }
+  put('name', hit.name)
+  if (hit.category === 'amenity') put('amenity', hit.type)
+  put('addr:housenumber', a.house_number)
+  put('addr:street', a.road)
+  put('addr:city', a.city ?? a.town ?? a.village ?? a.hamlet)
+  put('addr:state', state)
+  put('addr:postcode', a.postcode)
+  return { type: hit.osm_type, id: hit.osm_id, lat, lon, tags }
+}
+
+const isCatholic = (tags: Record<string, string>) =>
+  tags.amenity === 'place_of_worship' && /^(catholic|roman_catholic)$/.test(tags.denomination ?? '')
+
+/** The backup search: Nominatim's best 40 "catholic church" matches in the area. */
+async function nominatimSearch(center: { lat: number; lon: number }, radiusMiles: number): Promise<Parish[]> {
+  const dLat = radiusMiles / 69
+  const dLon = radiusMiles / (69 * Math.cos((center.lat * Math.PI) / 180))
+  const hits = await nominatim('search', {
+    q: 'catholic church',
+    viewbox: [center.lon - dLon, center.lat + dLat, center.lon + dLon, center.lat - dLat].map(n => n.toFixed(4)).join(','),
+    bounded: '1',
+    limit: '40',
+    countrycodes: 'us',
+    extratags: '1',
+    addressdetails: '1',
+  })
+  if (!Array.isArray(hits)) throw new Error('nominatim: unexpected response')
+  const elements = (hits as NominatimHit[])
+    .map(fromNominatim)
+    .filter((el): el is OsmElement => {
+      if (!el?.tags) return false
+      // Keep tagged Catholic churches, and untagged ones that call themselves Catholic.
+      return el.tags.denomination ? isCatholic(el.tags) : el.tags.amenity === 'place_of_worship' && /catholic/i.test(el.tags.name ?? '')
+    })
+  return parseOverpass({ elements }, center).filter(p => (p.distanceMiles ?? 0) <= radiusMiles)
+}
+
+export type DirectoryResult = {
+  parishes: Parish[]
+  /** True when only the shorter backup search worked: some parishes may be missing. */
+  partial?: boolean
+}
+
+/** Catholic churches within `radiusMiles`. Throws only when every source is unreachable. */
+export async function findParishes(lat: number, lon: number, radiusMiles: number): Promise<DirectoryResult> {
   const center = { lat: roundCoord(lat), lon: roundCoord(lon) }
   const key = `parishes:${center.lat}:${center.lon}:${radiusMiles}`
-  const cached = await cacheGet<Parish[]>(key)
+  const cached = await cacheGet<DirectoryResult>(key)
   if (cached) return cached
-  const parishes = parseOverpass(
-    await overpass(radiusQuery(center.lat, center.lon, radiusMiles)),
-    center,
-  )
-  await cacheSet(key, parishes, SEARCH_TTL)
-  return parishes
+  let result: DirectoryResult
+  try {
+    result = { parishes: parseOverpass(await overpass(radiusQuery(center.lat, center.lon, radiusMiles)), center) }
+  } catch (err) {
+    console.warn(`[parishes] ${err instanceof Error ? err.message : String(err)}; using the Nominatim backup`)
+    result = { parishes: await nominatimSearch(center, radiusMiles), partial: true }
+  }
+  // A backup answer is kept only briefly, so the full directory is tried again soon.
+  await cacheSet(key, result, result.partial ? PARTIAL_TTL : SEARCH_TTL)
+  return result
 }
 
-/** One church by OSM id, or null if OSM has no such Catholic church. Throws when Overpass is unreachable. */
+const OSM_LETTER = { node: 'N', way: 'W', relation: 'R' } as const
+
+async function lookupElement(id: string): Promise<OsmElement | null> {
+  const m = /^(node|way|relation)-(\d+)$/.exec(id)!
+  try {
+    const hits = await nominatim('lookup', {
+      osm_ids: `${OSM_LETTER[m[1] as keyof typeof OSM_LETTER]}${m[2]}`,
+      extratags: '1',
+      addressdetails: '1',
+    })
+    if (Array.isArray(hits)) return hits.length ? fromNominatim(hits[0] as NominatimHit) : null
+  } catch (err) {
+    console.warn(`[parishes] nominatim lookup failed: ${err instanceof Error ? err.message : String(err)}; trying Overpass`)
+  }
+  return (await overpass(idQuery(id)!)).elements[0] ?? null
+}
+
+/** One church by OSM id, or null if OSM has no such Catholic church. Throws when no source answers. */
 export async function getParish(id: string): Promise<Parish | null> {
-  const query = idQuery(id)
-  if (!query) return null
+  if (!isParishId(id)) return null
   const key = `osm:${id}`
   const cached = await cacheGet<Parish | { none: true }>(key)
   if (cached) return 'none' in cached ? null : cached
-  const json = (await overpass(query)) as { elements?: OsmElement[] }
-  const el = json?.elements?.[0]
-  const tags = el?.tags ?? {}
-  const catholic =
-    tags.amenity === 'place_of_worship' &&
-    /^(catholic|roman_catholic)$/.test(tags.denomination ?? '')
-  const parish = el && catholic ? toParish(el) : null
+  const el = await lookupElement(id)
+  const parish = el?.tags && isCatholic(el.tags) ? toParish(el) : null
   await cacheSet(key, parish ?? { none: true }, parish ? PARISH_TTL : 24 * 3600)
   return parish
 }
