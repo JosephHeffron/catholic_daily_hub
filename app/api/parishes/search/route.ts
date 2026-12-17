@@ -8,6 +8,9 @@ import type { ParishSearchResult } from '@/lib/parishes/types'
 export const dynamic = 'force-dynamic'
 export const maxDuration = 30
 
+const PARTIAL_MESSAGE =
+  "OpenStreetMap's full parish directory is busy, so this is a shorter list from a backup search; some parishes may be missing."
+
 // POST, not GET, so a visitor's location never sits in a URL (and so in request logs).
 const Radius = z.number().refine(r => (RADIUS_OPTIONS as readonly number[]).includes(r))
 const Body = z.union([
@@ -55,11 +58,12 @@ export async function POST(req: Request) {
   }
 
   try {
-    const parishes = await findParishes(center.lat, center.lon, body.radius)
+    const { parishes, partial } = await findParishes(center.lat, center.lon, body.radius)
     return NextResponse.json({
       center,
       radiusMiles: body.radius,
       parishes,
+      ...(partial ? { message: PARTIAL_MESSAGE } : {}),
     } satisfies ParishSearchResult)
   } catch (err) {
     console.warn(

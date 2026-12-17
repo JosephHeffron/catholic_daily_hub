@@ -1,22 +1,12 @@
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
-import { fetchWithTimeout } from '@/lib/utils/http'
+import { nominatim } from './nominatim'
 
-// ZIP code or city → coordinates, with OpenStreetMap's Nominatim. Its usage policy asks for
-// an identifying User-Agent, at most one request a second, no autocomplete, and caching:
-// we call it only when a visitor submits the form, space calls out, and cache for 30 days.
+// ZIP code or city → coordinates, with OpenStreetMap's Nominatim, only when a visitor
+// submits the form, cached for 30 days.
 
-export const NOMINATIM_URL = 'https://nominatim.openstreetmap.org/search'
 const TTL = 30 * 24 * 3600
 
 export type Place = { lat: number; lon: number; label: string }
-
-let lastCall = 0
-
-async function politeWait() {
-  const wait = lastCall + 1100 - Date.now()
-  lastCall = Math.max(Date.now(), lastCall + 1100)
-  if (wait > 0) await new Promise(r => setTimeout(r, wait))
-}
 
 export function normalizeQuery(q: string): string {
   return q.trim().replace(/\s+/g, ' ').toLowerCase()
@@ -49,11 +39,7 @@ export async function geocode(query: string): Promise<Place | null> {
   const cached = await cacheGet<Place | { none: true }>(key)
   if (cached) return 'none' in cached ? null : cached
 
-  await politeWait()
-  const url = `${NOMINATIM_URL}?${new URLSearchParams({ q, format: 'jsonv2', countrycodes: 'us', limit: '1' })}`
-  const res = await fetchWithTimeout(url, { timeoutMs: 5000, accept: 'application/json' })
-  if (!res.ok) throw new Error(`nominatim ${res.status}`)
-  const place = parseNominatim(await res.json())
+  const place = parseNominatim(await nominatim('search', { q, countrycodes: 'us', limit: '1' }))
   await cacheSet(key, place ?? { none: true }, place ? TTL : 24 * 3600)
   return place
 }
