@@ -27,9 +27,12 @@ test('home page shows the devotions cards', async ({ page }) => {
 
 test('widgets page shows compact tiles', async ({ page }) => {
   await page.goto('/widgets')
-  await expect(page.getByRole('heading', { name: 'Saint of the Day (Compact)' })).toBeVisible()
-  await expect(page.getByRole('heading', { name: 'Daily Gospel (Compact)' })).toBeVisible()
-  await expect(page.getByRole('heading', { name: 'Rosary Today' })).toBeVisible()
+  for (const name of ['Saint of the Day', 'Daily Gospel', 'Rosary Today', 'Liturgical Color', 'On This Day']) {
+    await expect(page.getByRole('heading', { name, exact: true })).toBeVisible()
+  }
+  await expect(page.getByRole('heading', { name: /^(The Angelus|Regina Caeli)$/ })).toBeVisible()
+  // Live data, not the old placeholder descriptions.
+  await expect(page.getByText('Name + 1-line virtue.')).toHaveCount(0)
 })
 
 test('health endpoint and cron prewarm respond', async ({ request }) => {

@@ -1,23 +1,20 @@
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { toISODate } from '@/lib/utils/date'
+import { pickForDate } from '@/lib/utils/daily'
 import quotes from '@/data/quotes.json'
+import type { TodayBundle } from '@/lib/types'
 
-const TTL = 3600
+const TTL = 86_400
 
-export async function getByDate(date: Date): Promise<{ text: string; author: string; source?: string }> {
+type Quote = TodayBundle['quote']
+
+/** Quote of the day, rotating through `data/quotes.json`. */
+export async function getByDate(date: Date): Promise<Quote> {
   const key = `quote:${toISODate(date)}`
-  const cached = await cacheGet<{ text: string; author: string; source?: string }>(key)
+  const cached = await cacheGet<Quote>(key)
   if (cached) return cached
 
-  const idx = Math.abs(hash(toISODate(date))) % quotes.length
-  const picked = quotes[idx]
-
+  const picked: Quote = pickForDate(quotes as Quote[], date)
   await cacheSet(key, picked, TTL)
   return picked
-}
-
-function hash(s: string) {
-  let h = 0
-  for (let i = 0; i < s.length; i++) h = (h << 5) - h + s.charCodeAt(i)
-  return h
 }

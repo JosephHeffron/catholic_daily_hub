@@ -1,16 +1,10 @@
 import AngelusCountdown from '@/components/AngelusCountdown'
+import { COLOR_SWATCH } from '@/components/liturgicalColors'
 import { siteTimeZone, toISODate } from '@/lib/utils/date'
 import { angelusPrayer } from '@/lib/utils/prayers'
+import { historyLabel, monthDay } from '@/lib/utils/history'
+import { sources } from '@/lib/config/sources'
 import type { TodayBundle } from '@/lib/types'
-
-const COLOR_DOT: Record<TodayBundle['liturgical']['color'], string> = {
-  green: 'bg-green-600',
-  white: 'bg-white',
-  red: 'bg-red-600',
-  violet: 'bg-violet-600',
-  rose: 'bg-pink-400',
-  black: 'bg-black border border-neutral-600',
-}
 
 const FEAST_DATE = new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' })
 
@@ -38,7 +32,7 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
         </h2>
         <p className="text-sm text-neutral-400">
           {showDate ? `${toISODate(date)} • ` : ''}
-          <span className={`inline-block h-3 w-3 rounded-full align-middle mr-1 ${COLOR_DOT[liturgical.color]}`} aria-hidden="true" />
+          <span className={`inline-block h-3 w-3 rounded-full align-middle mr-1 ${COLOR_SWATCH[liturgical.color]}`} aria-hidden="true" />
           Color: {liturgical.color}
           {liturgical.cycle ? ` • Sunday readings: ${liturgical.cycle}` : ''}
         </p>
@@ -176,11 +170,23 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
 
       <section className="card p-4" aria-labelledby="history">
         <h2 id="history" className="text-xl font-semibold">On This Day in Church History</h2>
-        <ul className="mt-2 space-y-1">
-          {history.map((h, i) => (
-            <li key={i} className="text-sm"><span className="text-neutral-400">{h.year}:</span> {h.text} {h.link && <a className="text-emerald-400 hover:underline" href={h.link} target="_blank" rel="noreferrer">Learn more</a>}</li>
-          ))}
-        </ul>
+        {history.length === 0 ? (
+          <p className="mt-2 text-sm text-neutral-400">Nothing recorded for this week yet.</p>
+        ) : (
+          <>
+            {history[0].date !== monthDay(date) && (
+              <p className="mt-1 text-xs text-neutral-400">Nothing recorded for this date; here is the nearest.</p>
+            )}
+            <ul className="mt-2 space-y-1">
+              {history.map((h, i) => (
+                <li key={i} className="text-sm">
+                  <span className="text-neutral-400">{historyLabel(h, date)}:</span> {h.text}{' '}
+                  {h.link && <a className="text-emerald-400 hover:underline" href={h.link} target="_blank" rel="noreferrer">Learn more</a>}
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </section>
 
       <section className="card p-4" aria-labelledby="quote">
@@ -191,8 +197,15 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
 
       <section className="card p-4" aria-labelledby="catechism">
         <h2 id="catechism" className="text-xl font-semibold">Daily Catechism Insight</h2>
-        <p className="mt-2 text-sm text-neutral-300">{catechism.paragraph}</p>
-        {catechism.number && <p className="text-xs text-neutral-400 mt-1">CCC {catechism.number}{catechism.source ? ` — ${catechism.source}` : ''}</p>}
+        {catechism.paragraph ? (
+          <>
+            <p className="mt-2 text-sm text-neutral-300">{catechism.paragraph}</p>
+            {catechism.number && <p className="text-xs text-neutral-400 mt-1">Our summary of CCC {catechism.number}</p>}
+          </>
+        ) : (
+          <p className="mt-2 text-sm text-neutral-400">Unavailable right now.</p>
+        )}
+        <a className="mt-2 inline-block text-emerald-400 hover:underline text-sm" href={sources.catechism} target="_blank" rel="noreferrer">Read the Catechism (Vatican)</a>
       </section>
 
       <section className="card p-4" aria-labelledby="novenas">

@@ -65,3 +65,10 @@ export function addDays(d: Date, days: number): Date {
   nd.setDate(d.getDate() + days)
   return nd
 }
+
+const DAY_MS = 86_400_000
+
+/** Whole days since the epoch for the local calendar date of `d` (DST-safe). */
+export function dayNumber(d: Date): number {
+  return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY_MS)
+}

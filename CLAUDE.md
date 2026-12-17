@@ -47,6 +47,8 @@ Outbound requests go through `fetchWithTimeout` (`lib/utils/http.ts`), which add
 
 **Prayers and devotions** are computed offline, with no fetch. Prayer of the day: `prayerForDate` (`lib/utils/prayers.ts`) picks from `data/prayers.json` (public-domain texts or our own translations only; never a modern copyrighted translation such as ICEL), a seasonal prayer every other day. `AngelusCountdown` (client component, home page only) counts down to 6:00/12:00/18:00 in the visitor's time (`nextAngelus`), offers an opt-in browser notification while the tab is open, and becomes the Regina Caeli in Easter. Novenas (`lib/utils/novenas.ts`) are the nine days before each feast in its list, movable ones counted from Easter. Hours (`lib/adapters/hours.ts`) link to Universalis's US pages per date, but its free site serves only yesterday to a week ahead, so dates outside today..today+6 get its `today.htm` link and a note. Rosary meditations in `lib/utils/rosary.ts` are our own; Sundays of Advent/Christmas are Joyful and of Lent Sorrowful.
 
+**History, quote, catechism and widgets.** These are static data, rotated or looked up offline. History (`lib/utils/history.ts`) shows the `data/history.json` entries for the date's `MM-DD`, or else those on the nearest date within a week (the card then shows their date). The texts are our own one-line summaries. Quote and catechism rotate one entry per day with `pickForDate` (`lib/utils/daily.ts`). Catechism entries are our own summaries with a paragraph number, never the Catechism's copyrighted text, and the card links to the Vatican's edition (`sources.catechism`). `/widgets` renders compact tiles from the same `getTodayBundle`.
+
 Unit tests run with `fetch` stubbed to fail (`vitest.setup.ts`), so a test that needs a response must mock it.
 
 **Caching (`lib/utils/cache.ts`):** in-memory Map, plus Upstash Redis lazily imported only when `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` are set. Pages/routes also use ISR (`revalidate = 900`).
@@ -55,7 +57,7 @@ Unit tests run with `fetch` stubbed to fail (`vitest.setup.ts`), so a test that 
 
 ## Roadmap
 
-Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Units 7 (widgets, "On this day" history) and 8 (PWA, OG image, RSS export, axe + Playwright `webServer` in CI) are still open.
+Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Unit 8 (PWA, OG image, RSS export, axe + Playwright `webServer` in CI) is still open.
 
 ## Repo conventions / gotchas
 

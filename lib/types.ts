@@ -81,7 +81,14 @@ export type Novena = {
 
 export type Prayer = { id: string; title: string; text: string; source?: string }
 
-export type HistoryEvent = { year: number; text: string; link?: string }
+export type HistoryEvent = {
+  /** Month and day, "MM-DD". */
+  date: string
+  year: number
+  /** Our own one-line summary. */
+  text: string
+  link?: string
+}
 
 export type NewsItem = {
   title: string
