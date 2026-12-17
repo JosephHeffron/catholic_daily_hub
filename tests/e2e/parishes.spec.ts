@@ -111,3 +111,54 @@ test('the main navigation links to the parish finder', async ({ page }) => {
   await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Find a Parish' }).click()
   await expect(page).toHaveURL(/\/parishes$/)
 })
+
+// My Parish card on Today: the saved parish comes from localStorage, the times from the
+// mocked details, and "next" is worked out on a fixed clock (Saturday, December 19, 2026, 2 PM).
+async function saveParish(page: Page) {
+  const saved = { ...parish } as Partial<typeof parish>
+  delete saved.distanceMiles
+  await page.addInitScript(p => localStorage.setItem('myParish', p), JSON.stringify(saved))
+}
+
+test('Today shows the next Mass, confession and holy day at my parish', async ({ page }) => {
+  await saveParish(page)
+  await mockApis(page)
+  await page.clock.install({ time: new Date(2026, 11, 19, 14, 0) })
+  await page.goto('/')
+  const card = page.getByRole('region', { name: 'My Parish' })
+  await expect(card.getByText('St. Example Church')).toBeVisible()
+  const next = (label: string) => card.locator('dt', { hasText: label }).locator('xpath=following-sibling::dd[1]')
+  await expect(next('Next Mass')).toHaveText('Today, 5:00 PM (vigil)')
+  await expect(next('Confession')).toHaveText('Today, 3:30 PM–4:30 PM')
+  await expect(next('Holy day')).toContainText('Nativity of the Lord (Christmas), Fri, Dec 25')
+  await expect(next('Holy day')).toContainText('Masses: 7:00 PM')
+  await expect(card.getByRole('link', { name: 'Parish website' })).toHaveAttribute('href', 'https://stexample.test/')
+  await expect(card.getByText(/pattern matching/)).toHaveCount(0)
+
+  // An hour and three quarters later confession is going on and the vigil is still next.
+  await page.clock.runFor(105 * 60_000)
+  await expect(next('Confession')).toHaveText('Now, until 4:30 PM')
+
+  const { violations } = await new AxeBuilder({ page })
+    .include('[aria-labelledby="my-parish-card"]')
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+    .analyze()
+  expect(violations.map(v => `${v.id}: ${v.help}`)).toEqual([])
+})
+
+test('the My Parish card warns about times found by pattern matching', async ({ page }) => {
+  await saveParish(page)
+  await page.route('**/api/parishes/way-202', route => route.fulfill({ json: { ...details, method: 'rules' } }))
+  await page.clock.install({ time: new Date(2026, 11, 20, 9, 0) })
+  await page.goto('/')
+  const card = page.getByRole('region', { name: 'My Parish' })
+  await expect(card.getByText(/picked out of the website by simple pattern matching/)).toBeVisible()
+  await expect(card.locator('dt', { hasText: 'Next Mass' }).locator('xpath=following-sibling::dd[1]')).toHaveText('Today, 1:00 PM (Spanish)')
+})
+
+test('without a saved parish, Today links to the parish finder', async ({ page }) => {
+  await page.goto('/')
+  const card = page.getByRole('region', { name: 'My Parish' })
+  await card.getByRole('link', { name: 'Find your parish' }).click()
+  await expect(page).toHaveURL(/\/parishes$/)
+})

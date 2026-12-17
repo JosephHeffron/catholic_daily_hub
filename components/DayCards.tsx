@@ -1,4 +1,5 @@
 import AngelusCountdown from '@/components/AngelusCountdown'
+import MyParishCard from '@/components/MyParishCard'
 import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
 import { siteTimeZone } from '@/lib/utils/date'
 import { angelusPrayer } from '@/lib/utils/prayers'
@@ -59,6 +60,8 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
           </p>
         </div>
       </section>
+
+      {isToday && <MyParishCard />}
 
       <section className="card p-4" aria-labelledby="readings">
         <h2 id="readings" className="text-xl font-semibold">Mass Readings</h2>

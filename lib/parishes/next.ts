@@ -1,0 +1,75 @@
+import { DAYS, type Confession, type Mass, type ParishSchedule } from './schema'
+import type { HolyDay } from '@/lib/utils/holyDays'
+
+// "What's next" at the saved parish, from its weekly schedule. Times are the parish's
+// local times; we read them on the visitor's own clock, which is right when the visitor
+// is near their parish (the usual case for "my parish").
+
+export type DayLabel = string // 'Today' | 'Tomorrow' | a weekday name
+
+export type NextMass = Mass & { when: Date; dayLabel: DayLabel }
+export type NextConfession = Confession & { when: Date; dayLabel: DayLabel; inProgress: boolean }
+export type NextHolyDay = HolyDay & {
+  /** The parish's holy-day Mass times, when its schedule gives them. */
+  masses: ParishSchedule['holyDayMasses']
+  parishNote?: string
+}
+
+function at(base: Date, dayOffset: number, hhmm: string): Date {
+  const [h, m] = hhmm.split(':').map(Number)
+  return new Date(base.getFullYear(), base.getMonth(), base.getDate() + dayOffset, h, m, 0, 0)
+}
+
+function labelFor(offset: number, when: Date): DayLabel {
+  if (offset === 0) return 'Today'
+  if (offset === 1) return 'Tomorrow'
+  return DAYS[when.getDay()]
+}
+
+/** Occurrences of weekly entries from `now` over the next 7 days, soonest first. */
+function upcoming<T extends { day: (typeof DAYS)[number] }>(
+  entries: T[],
+  now: Date,
+  start: (e: T) => string,
+  end?: (e: T) => string | undefined,
+): (T & { when: Date; dayLabel: DayLabel; inProgress: boolean })[] {
+  const out: (T & { when: Date; dayLabel: DayLabel; inProgress: boolean })[] = []
+  for (let offset = 0; offset <= 7; offset++) {
+    const dow = (now.getDay() + offset) % 7
+    for (const e of entries) {
+      if (DAYS.indexOf(e.day) !== dow) continue
+      const when = at(now, offset, start(e))
+      const finish = end?.(e)
+      const endsAt = finish ? at(now, offset, finish) : when
+      const inProgress = when < now && now < endsAt
+      if (when >= now || inProgress) out.push({ ...e, when, dayLabel: labelFor(offset, when), inProgress })
+    }
+  }
+  return out.sort((a, b) => a.when.getTime() - b.when.getTime())
+}
+
+/** The next Mass at or after `now` (a Mass starting this minute still counts). */
+export function nextMass(schedule: ParishSchedule | undefined, now: Date): NextMass | null {
+  if (!schedule?.masses.length) return null
+  const first = upcoming(schedule.masses, now, m => m.time)[0]
+  if (!first) return null
+  const { inProgress: _inProgress, ...rest } = first
+  return rest
+}
+
+/** The next confession time, or the one going on now (`inProgress`). */
+export function nextConfession(schedule: ParishSchedule | undefined, now: Date): NextConfession | null {
+  if (!schedule?.confessions.length) return null
+  return upcoming(schedule.confessions, now, c => c.start, c => c.end)[0] ?? null
+}
+
+/** The first holy day of obligation on or after `todayISO`, with the parish's times for it. */
+export function nextHolyDay(
+  holyDays: HolyDay[],
+  todayISO: string,
+  schedule?: ParishSchedule,
+): NextHolyDay | null {
+  const h = holyDays.find(d => d.obligation && d.date >= todayISO)
+  if (!h) return null
+  return { ...h, masses: schedule?.holyDayMasses ?? [], parishNote: schedule?.holyDayNote }
+}

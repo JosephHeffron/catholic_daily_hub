@@ -1,71 +1,13 @@
 'use client'
 
-import { useEffect, useId, useState, useSyncExternalStore, type FormEvent } from 'react'
-import type { Parish, ParishDetails, ParishSearchResult } from '@/lib/parishes/types'
-import type { HolyDay } from '@/lib/utils/holyDays'
+import { useId, useState, useSyncExternalStore, type FormEvent } from 'react'
+import { STATUS_TEXT, formatDate, formatTime } from '@/components/parishText'
+import { parseStored, readStored, setStored, subscribe, useDetails } from '@/lib/parishes/client'
+import type { Parish, ParishSearchResult } from '@/lib/parishes/types'
 
-const STORAGE_KEY = 'myParish'
 // The site's home page: its search link format could not be checked, so we don't build one.
 const MASS_TIMES_DIRECTORY = 'https://masstimes.org/'
 const RADII = [5, 10, 25, 50]
-
-type DetailsResponse = ParishDetails & { holyDays: HolyDay[] }
-
-// "My parish" lives only in this browser's localStorage. Read it as an external store so
-// the server render (no storage) and the first client render agree.
-const listeners = new Set<() => void>()
-function subscribe(listener: () => void) {
-  listeners.add(listener)
-  window.addEventListener('storage', listener)
-  return () => {
-    listeners.delete(listener)
-    window.removeEventListener('storage', listener)
-  }
-}
-function readStored(): string | null {
-  try {
-    return localStorage.getItem(STORAGE_KEY)
-  } catch {
-    return null
-  }
-}
-function setStored(parish: Parish | null) {
-  try {
-    if (parish) {
-      const saved: Parish = { ...parish }
-      delete saved.distanceMiles
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(saved))
-    } else localStorage.removeItem(STORAGE_KEY)
-  } catch {}
-  listeners.forEach(l => l())
-}
-function parseStored(raw: string | null): Parish | null {
-  if (!raw) return null
-  try {
-    const p = JSON.parse(raw) as Parish
-    return typeof p?.id === 'string' && typeof p?.name === 'string' ? p : null
-  } catch {
-    return null
-  }
-}
-
-/** "17:30" → "5:30 PM" */
-export function formatTime(t: string): string {
-  const [h, m] = t.split(':').map(Number)
-  const suffix = h >= 12 ? 'PM' : 'AM'
-  const hour = h % 12 === 0 ? 12 : h % 12
-  return `${hour}:${String(m).padStart(2, '0')} ${suffix}`
-}
-
-function formatDate(iso: string): string {
-  const [y, m, d] = iso.split('-').map(Number)
-  return new Date(y, m - 1, d).toLocaleDateString('en-US', {
-    weekday: 'short',
-    month: 'short',
-    day: 'numeric',
-    year: 'numeric',
-  })
-}
 
 const round = (n: number) => Math.round(n * 100) / 100
 
@@ -304,51 +246,6 @@ function ParishCard({
       </div>
     </article>
   )
-}
-
-const detailsCache = new Map<string, Promise<DetailsResponse | { error: string }>>()
-
-function loadDetails(id: string): Promise<DetailsResponse | { error: string }> {
-  let p = detailsCache.get(id)
-  if (!p) {
-    p = fetch(`/api/parishes/${encodeURIComponent(id)}`)
-      .then(r => r.json() as Promise<DetailsResponse | { error: string }>)
-      .catch(() => ({ error: 'Could not load this parish. Check your connection and try again.' }))
-    detailsCache.set(id, p)
-    // Let a failed or not-yet-ready answer be fetched again next time.
-    void p.then(d => {
-      if ('error' in d || d.status !== 'ok') detailsCache.delete(id)
-    })
-  }
-  return p
-}
-
-function useDetails(id: string) {
-  const [state, setState] = useState<{
-    id: string
-    data: DetailsResponse | { error: string }
-  } | null>(null)
-  useEffect(() => {
-    let live = true
-    void loadDetails(id).then(data => {
-      if (live) setState({ id, data })
-    })
-    return () => {
-      live = false
-    }
-  }, [id])
-  return state?.id === id ? state.data : null
-}
-
-const STATUS_TEXT: Record<Exclude<ParishDetails['status'], 'ok'>, string> = {
-  'no-website':
-    'OpenStreetMap lists no website for this church, so we could not look up its times.',
-  unreachable:
-    "We couldn't read this parish's website just now (it may be down, or it asks automated readers not to). Please check it directly.",
-  unreadable:
-    "We read this parish's website but couldn't find a weekly schedule. Please check the website or bulletin.",
-  disabled: 'Reading Mass times from parish websites is not switched on for this site yet.',
-  busy: 'Many parishes are being looked up right now. Please try again in a few minutes.',
 }
 
 function ParishDetailsPanel({ parish }: { parish: Parish }) {
