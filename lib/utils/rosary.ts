@@ -1,6 +1,9 @@
-type RosarySet = 'Joyful' | 'Sorrowful' | 'Glorious' | 'Luminous'
+import prayers from '@/data/prayers.json'
+import type { Prayer } from '@/lib/types'
 
-type Mystery = { title: string; meditation: string; scriptureRef?: string; fruit?: string }
+export type RosarySet = 'Joyful' | 'Sorrowful' | 'Glorious' | 'Luminous'
+
+export type Mystery = { title: string; meditation: string; scriptureRef?: string; fruit?: string }
 
 // Meditations are our own; the fruit of each mystery is the traditional one.
 const sets: Record<RosarySet, Mystery[]> = {
@@ -72,4 +75,58 @@ export function rosaryForDate(d: Date, season?: string) {
 // Backward-compatible alias used by pages and API
 export function mysteriesForDate(d: Date, season?: string) {
   return rosaryForDate(d, season)
+}
+
+export const ROSARY_SETS: RosarySet[] = ['Joyful', 'Luminous', 'Sorrowful', 'Glorious']
+
+/** "joyful" in a URL → "Joyful"; null for anything else. */
+export function rosarySetFromSlug(slug: string): RosarySet | null {
+  return ROSARY_SETS.find(s => s.toLowerCase() === slug) ?? null
+}
+
+/** The public-domain prayers of the Rosary (data/prayers.json). */
+export const ROSARY_PRAYERS = prayers.rosary satisfies Record<string, Prayer>
+
+const ORDINAL = ['First', 'Second', 'Third', 'Fourth', 'Fifth']
+
+export type RosaryStep = {
+  id: string
+  title: string
+  mystery?: Mystery
+  /** The prayers of the step, in order. */
+  prayers: Prayer[]
+  /** Hail Marys counted on the beads in this step (3 to open, 10 in a decade). */
+  beads: number
+  /** What the beads are offered for, if anything. */
+  beadsNote?: string
+}
+
+/**
+ * The Rosary as seven steps: the opening prayers, the five decades, and the closing.
+ * Each decade is an Our Father, ten Hail Marys, the Glory Be and the Fatima Prayer.
+ */
+export function rosarySteps(set: RosarySet): RosaryStep[] {
+  const p = ROSARY_PRAYERS
+  return [
+    {
+      id: 'opening',
+      title: 'Opening prayers',
+      prayers: [p.signOfTheCross, p.creed, p.ourFather, p.hailMary, p.gloryBe],
+      beads: 3,
+      beadsNote: 'Three Hail Marys, for an increase of faith, hope and charity.',
+    },
+    ...sets[set].map((mystery, i) => ({
+      id: `decade-${i + 1}`,
+      title: `${ORDINAL[i]} ${set} Mystery: ${mystery.title}`,
+      mystery,
+      prayers: [p.ourFather, p.hailMary, p.gloryBe, p.fatima],
+      beads: 10,
+    })),
+    {
+      id: 'closing',
+      title: 'Closing prayers',
+      prayers: [p.hailHolyQueen, p.closing, p.signOfTheCross],
+      beads: 0,
+    },
+  ]
 }

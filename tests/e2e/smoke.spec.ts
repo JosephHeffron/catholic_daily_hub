@@ -98,3 +98,47 @@ test('calendar redirects to this month and rejects bad months', async ({ page, r
   expect((await request.get('/calendar/2027/13')).status()).toBe(404)
   expect((await request.get('/calendar/1899/12')).status()).toBe(404)
 })
+
+test('rosary step-through counts beads with the keyboard and moves through the decades', async ({ page }) => {
+  await page.goto('/rosary/joyful')
+  await expect(page.getByRole('heading', { level: 1, name: 'Pray the Rosary: the Joyful Mysteries' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 2, name: 'Opening prayers' })).toBeVisible()
+
+  const counter = page.getByRole('button', { name: /^Hail Mary \d+$/ })
+  await counter.focus()
+  for (let i = 0; i < 3; i++) await page.keyboard.press('Space')
+  await expect(page.getByText('3 of 3 Hail Marys, done.')).toBeVisible()
+  await expect(counter).toBeDisabled()
+  const next = page.getByRole('button', { name: 'Next: The Annunciation →' })
+  await expect(next).toBeFocused()
+
+  await page.keyboard.press('Enter')
+  const heading = page.getByRole('heading', { level: 2, name: 'First Joyful Mystery: The Annunciation' })
+  await expect(heading).toBeFocused()
+  await expect(page.getByText('Lk 1:26-38 · Fruit: Humility')).toBeVisible()
+  await expect(page.getByText('0 of 10 Hail Marys')).toBeVisible()
+  await page.getByRole('button', { name: 'Hail Mary 1' }).click()
+  await page.getByRole('button', { name: 'Hail Mary 2' }).click()
+  await page.getByRole('button', { name: 'Undo' }).click()
+  await expect(page.getByText('1 of 10 Hail Marys')).toBeVisible()
+
+  await page.getByText('The Fatima Prayer').click()
+  await expect(page.getByText(/^O my Jesus, forgive us our sins/)).toBeVisible()
+
+  // Back keeps the opening's count.
+  await page.getByRole('button', { name: '← Previous' }).click()
+  await expect(page.getByText('3 of 3 Hail Marys, done.')).toBeVisible()
+
+  await page.getByRole('link', { name: 'Sorrowful' }).click()
+  await expect(page).toHaveURL(/\/rosary\/sorrowful$/)
+  await expect(page.getByRole('heading', { level: 2, name: 'Opening prayers' })).toBeVisible()
+  expect((await page.request.get('/rosary/sad')).status()).toBe(404)
+})
+
+test('the rosary card links to today’s mysteries', async ({ page }) => {
+  await page.goto(calendarPath)
+  await page.getByRole('link', { name: 'Pray the Rosary step by step' }).click()
+  await expect(page).toHaveURL(/\/rosary\/joyful$/)
+  await page.goto('/rosary')
+  await expect(page).toHaveURL(/\/rosary\/(joyful|sorrowful|glorious|luminous)$/)
+})

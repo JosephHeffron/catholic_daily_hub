@@ -113,7 +113,7 @@ new cards checked against real data on the Vercel preview. Also:
   - **Fasting and abstinence (US rules):** Ash Wednesday and Good Friday (fast and abstinence), and the Fridays of Lent (abstinence). Shown on the grid and as a notice on Today.
   - Computed offline from romcal and `holyDays.ts`. Add the month pages to the sitemap.
 
-- [ ] **Unit 16 — Rosary step-through.** (S)
+- [x] **Unit 16 — Rosary step-through.** (S)
   - An optional "Pray the Rosary" mode: one mystery at a time, with our meditation, the scripture reference, the fruit, and a decade bead counter that works with touch and keyboard.
   - It uses our own meditations and public-domain prayers (Our Father, Hail Mary, Glory Be, Fatima Prayer, Hail Holy Queen).
 
