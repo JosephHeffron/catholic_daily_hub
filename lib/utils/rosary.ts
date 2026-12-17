@@ -37,8 +37,11 @@ const sets: Record<RosarySet, Mystery[]> = {
 /**
  * The usual weekly cycle. With a season given, Sundays follow the custom of
  * praying the Joyful mysteries in Advent and Christmas and the Sorrowful in Lent.
+ * The Octave of Christmas (Dec 25 – Jan 1) is Joyful every day.
  */
 export function rosarySetForDate(d: Date, season?: string): RosarySet {
+  const month = d.getMonth() + 1
+  if ((month === 12 && d.getDate() >= 25) || (month === 1 && d.getDate() === 1)) return 'Joyful'
   const day = d.getDay() // 0 Sun - 6 Sat
   switch (day) {
     case 0:

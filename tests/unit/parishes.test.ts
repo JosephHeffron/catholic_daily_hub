@@ -9,6 +9,7 @@ import {
   findParishes,
   fromNominatim,
   getParish,
+  OVERPASS_ENDPOINTS,
   idQuery,
   isParishId,
   normalizeWebsite,
@@ -39,6 +40,7 @@ import { setNominatimSpacing } from '@/lib/parishes/nominatim'
 import { findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from '@/lib/parishes/html'
 import { robotsAllows } from '@/lib/parishes/robots'
 import { cleanSchedule, normalizeTime, type ModelSchedule } from '@/lib/parishes/schema'
+import { cacheDelete } from '@/lib/utils/cache'
 import type { Parish } from '@/lib/parishes/types'
 
 const fixture = (name: string) => readFileSync(path.join(__dirname, '../fixtures/parishes', name), 'utf8')
@@ -192,7 +194,10 @@ describe('parish directory (OpenStreetMap)', () => {
     ...over,
   })
 
-  beforeEach(() => setNominatimSpacing(0))
+  beforeEach(async () => {
+    setNominatimSpacing(0)
+    for (const e of OVERPASS_ENDPOINTS) await cacheDelete(`overpass:down:${new URL(e).hostname}`)
+  })
 
   it('POSTs the query to Overpass with rounded coordinates and caches the result', async () => {
     const calls = routeFetch({ 'overpass-api.de': () => Response.json(OVERPASS) })
@@ -243,6 +248,29 @@ describe('parish directory (OpenStreetMap)', () => {
     expect(search.searchParams.get('q')).toBe('catholic church')
     expect(search.searchParams.get('bounded')).toBe('1')
     expect(warn.mock.calls[0][0]).toMatch(/overpass unavailable \(overpass-api.de TypeError; overpass.private.coffee SyntaxError; maps.mail.ru 504\)/)
+    warn.mockRestore()
+  })
+
+  it('skips Overpass servers that failed in the last few minutes', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    routeFetch({
+      'overpass-api.de': reset,
+      'overpass.private.coffee': reset,
+      'maps.mail.ru': reset,
+      'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ lat: '44.441', lon: '-77.441' })]),
+    })
+    await findParishes(44.44, -77.44, 5)
+    // A different search soon after goes straight to the backup, without waiting on Overpass.
+    const calls = routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ lat: '45.551', lon: '-78.551' })]) })
+    const r = await findParishes(45.55, -78.55, 5)
+    expect(r.partial).toBe(true)
+    expect(calls.map(c => new URL(c.url).hostname)).toEqual(['nominatim.openstreetmap.org'])
+    expect(warn.mock.calls.at(-1)![0]).toMatch(/overpass-api.de skipped \(failed recently\)/)
+    // A server that recovered is tried again once its mark expires.
+    await cacheDelete('overpass:down:overpass-api.de')
+    const again = routeFetch({ 'overpass-api.de': () => Response.json(OVERPASS) })
+    expect((await findParishes(46.66, -79.66, 5)).partial).toBeUndefined()
+    expect(again.map(c => new URL(c.url).hostname)).toEqual(['overpass-api.de'])
     warn.mockRestore()
   })
 

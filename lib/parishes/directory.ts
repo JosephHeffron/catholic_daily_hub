@@ -19,6 +19,8 @@ export const OVERPASS_ENDPOINTS = [
 ]
 /** Overall time for one Overpass query across all endpoints (the route allows 30 s). */
 export const OVERPASS_BUDGET_MS = 22_000
+/** After a server fails, skip it for this long, so searches don't keep waiting on a server that is down. */
+export const OVERPASS_DOWN_TTL = 600
 export const MAX_RESULTS = 50
 const SEARCH_TTL = 24 * 3600
 const PARTIAL_TTL = 3600
@@ -123,6 +125,15 @@ export async function overpass(query: string, budgetMs = OVERPASS_BUDGET_MS): Pr
     const left = deadline - Date.now()
     if (left < 1000) break
     const host = new URL(endpoint).hostname
+    const downKey = `overpass:down:${host}`
+    if (await cacheGet<boolean>(downKey)) {
+      errors.push(`${host} skipped (failed recently)`)
+      continue
+    }
+    const failed = async (why: string) => {
+      errors.push(`${host} ${why}`)
+      await cacheSet(downKey, true, OVERPASS_DOWN_TTL)
+    }
     try {
       const res = await fetchWithTimeout(endpoint, {
         form: { data: query },
@@ -130,18 +141,18 @@ export async function overpass(query: string, budgetMs = OVERPASS_BUDGET_MS): Pr
         accept: 'application/json',
       })
       if (!res.ok) {
-        errors.push(`${host} ${res.status}`)
+        await failed(String(res.status))
         continue
       }
       const json = (await res.json()) as { elements?: OsmElement[] }
       if (!Array.isArray(json?.elements)) {
-        errors.push(`${host} no elements`)
+        await failed('no elements')
         continue
       }
       return json as { elements: OsmElement[] }
     } catch (err) {
       // Includes Overpass's "200 + HTML error page", which fails to parse as JSON.
-      errors.push(`${host} ${err instanceof Error ? err.name : 'error'}`)
+      await failed(err instanceof Error ? err.name : 'error')
     }
   }
   throw new Error(`overpass unavailable (${errors.join('; ') || 'no time left'})`)

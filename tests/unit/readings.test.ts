@@ -118,20 +118,65 @@ describe('readings adapter', () => {
     expect(reflections.Christmas).toContain(r.reflection)
   })
 
-  it('falls back to the link when USCCB serves its bot check', async () => {
-    vi.spyOn(globalThis, 'fetch').mockResolvedValue(html(CHALLENGE, 403))
-    const { getByDate } = await import('@/lib/adapters/readings')
+  it('retries when USCCB serves its bot check', async () => {
+    const fetchSpy = vi
+      .spyOn(globalThis, 'fetch')
+      .mockResolvedValueOnce(html(CHALLENGE, 403))
+      .mockResolvedValueOnce(html(fixture('121726')))
+    const { getByDate, setRetryPause } = await import('@/lib/adapters/readings')
+    setRetryPause(0)
     const r = await getByDate(parseYMD(2026, 12, 17))
+    expect(fetchSpy).toHaveBeenCalledTimes(2)
+    expect(r.refs).toHaveLength(3)
+  })
+
+  it('uses the saved citations when the bot check keeps coming back', async () => {
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockImplementation(async () => html(CHALLENGE, 403))
+    vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const { getByDate, savedReadingsFor, setRetryPause } = await import('@/lib/adapters/readings')
+    setRetryPause(0)
+    const r = await getByDate(parseYMD(2026, 12, 25))
+    expect(fetchSpy).toHaveBeenCalledTimes(3)
+    const saved = savedReadingsFor('2026-12-25')!
+    expect(r).toMatchObject({ title: saved.title, refs: saved.refs, restricted: true, canDisplayFullText: false })
+    expect(r.refs.find(x => x.kind === 'gospel')?.ref).toMatch(/^John 1:1/)
+    expect(r.link).toBe('https://bible.usccb.org/bible/readings/122526.cfm')
+  })
+
+  it('falls back to the link when the bot check keeps coming back and no citations are saved', async () => {
+    vi.spyOn(globalThis, 'fetch').mockImplementation(async () => html(CHALLENGE, 403))
+    vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const { getByDate, setRetryPause } = await import('@/lib/adapters/readings')
+    setRetryPause(0)
+    const r = await getByDate(parseYMD(2035, 6, 1))
     expect(r.refs).toEqual([])
-    expect(r.link).toBe('https://bible.usccb.org/bible/readings/121726.cfm')
+    expect(r.link).toBe('https://bible.usccb.org/bible/readings/060135.cfm')
     expect(r.canDisplayFullText).toBe(false)
+  })
+
+  it('does not retry an ordinary error page', async () => {
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockImplementation(async () => html('<h1>Not found</h1>', 404))
+    vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const { getByDate } = await import('@/lib/adapters/readings')
+    await getByDate(parseYMD(2035, 6, 2))
+    expect(fetchSpy).toHaveBeenCalledTimes(1)
+  })
+
+  it('every saved day has citations and no reading text', async () => {
+    const saved = (await import('@/data/readings.json')).default as Record<string, { title?: string; refs: { kind: string; ref: string }[] }>
+    expect(Object.keys(saved).length).toBeGreaterThan(0)
+    for (const [date, entry] of Object.entries(saved)) {
+      expect(date).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+      expect(entry.refs.length).toBeGreaterThan(0)
+      for (const r of entry.refs) expect(r.ref.length).toBeLessThan(120) // a citation, not a passage
+    }
   })
 
   it('falls back to the link when the network fails', async () => {
     vi.spyOn(globalThis, 'fetch').mockRejectedValue(new TypeError('fetch failed'))
     const { getByDate } = await import('@/lib/adapters/readings')
-    const r = await getByDate(parseYMD(2026, 3, 4))
-    expect(r).toMatchObject({ refs: [], restricted: true, link: 'https://bible.usccb.org/bible/readings/030426.cfm' })
+    const r = await getByDate(parseYMD(2035, 3, 7))
+    expect(r).toMatchObject({ refs: [], restricted: true, link: 'https://bible.usccb.org/bible/readings/030735.cfm' })
     expect(reflections.Lent).toContain(r.reflection)
   })
 })
