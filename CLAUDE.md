@@ -31,14 +31,15 @@ Next.js 16 (React 19) App Router app that assembles a daily bundle of Catholic c
 
 **Content licensing rule:** copyrighted sources (USCCB readings, Universalis hours, etc.) must not be republished. Adapters return references + an outbound link + an original reflection, with `canDisplayFullText: false` / `restricted: true`. Preserve this when touching adapters; unit tests in `tests/unit/adapters.test.ts` assert it.
 
-**Consumers of the adapters** each call all adapters in parallel independently (there is no shared aggregator function): `app/page.tsx` (today), `app/calendar/[yyyy]/[mm]/[dd]/page.tsx`, `app/api/today/route.ts` (JSON; returns 206 with partial data on failure), and `app/api/cron/prewarm/route.ts` (warms the next 7 days; intended for a Vercel cron at `5 0 * * *`). Adding a new content source means updating all of these plus `TodayBundle`.
+**`getTodayBundle(date)` in `lib/today.ts` is the only caller of the adapters.** It runs them in parallel, swaps in a per-section fallback if one throws, and returns `{ bundle, failed }`. Everything else uses it: `app/page.tsx` and `app/calendar/[yyyy]/[mm]/[dd]/page.tsx` (both render `components/DayCards.tsx`), `app/api/today/route.ts` (JSON; 206 + `degraded` when a section fell back, 400 for a bad `?date=`), `app/health/route.ts`, and `app/api/cron/prewarm/route.ts`. Adding a content source means: adapter → `lib/today.ts` → `TodayBundle` in `lib/types.ts` → a card in `DayCards.tsx`.
+
+**"Today" and the daily refresh.** Dates are calendar days in `SITE_TIMEZONE` (default `America/New_York`): use `todayInZone()` / `parseISODate()` / `parseCalendarDate()` from `lib/utils/date.ts`, never `new Date()` or `new Date('YYYY-MM-DD')` (the server runs in UTC). `vercel.json` runs `/api/cron/prewarm` at `10 5 * * *` UTC; it requires `Authorization: Bearer $CRON_SECRET` (`lib/cron.ts`; without a secret it is open only outside production), warms 7 days of caches and calls `revalidatePath('/')`. Pages also `revalidate = 900`.
 
 **Pure utilities** in `lib/utils/` (`easter.ts`, `seasons.ts`, `rosary.ts`, `date.ts`) hold the liturgical-calendar logic and are what most unit tests cover.
 
 **Caching (`lib/utils/cache.ts`):** in-memory Map, plus Upstash Redis lazily imported only when `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` are set (`REDIS_URL` is not used by the cache despite what the README says). Pages/routes also use ISR (`revalidate = 900`).
 
-**Things that look wired up but aren't:**
-- `lib/config/env.ts` (zod env validation) is not imported anywhere.
+**Env validation:** `instrumentation.ts` validates env with zod (`lib/config/env.ts`) when the server starts; an invalid value (e.g. a bad `SITE_TIMEZONE`) stops startup, and a missing `CRON_SECRET` in production logs a warning.
 
 ## Repo conventions / gotchas
 

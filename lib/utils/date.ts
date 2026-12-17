@@ -9,6 +9,57 @@ export function parseYMD(yyyy: string | number, mm: string | number, dd: string 
   return new Date(Number(yyyy), Number(mm) - 1, Number(dd))
 }
 
+/**
+ * Strictly parse a calendar date. Returns a Date at local midnight whose
+ * year/month/day match the input, or null for anything that is not a real date
+ * (e.g. "2026-02-30", "26-1-1", "2026-13-01").
+ */
+export function parseCalendarDate(yyyy: string, mm: string, dd: string): Date | null {
+  if (!/^\d{4}$/.test(yyyy) || !/^\d{1,2}$/.test(mm) || !/^\d{1,2}$/.test(dd)) return null
+  const d = parseYMD(yyyy, mm, dd)
+  if (d.getFullYear() !== Number(yyyy) || d.getMonth() !== Number(mm) - 1 || d.getDate() !== Number(dd)) return null
+  return d
+}
+
+/** Parse "YYYY-MM-DD" as a calendar date (not as UTC midnight, which `new Date(str)` does). */
+export function parseISODate(s: string): Date | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s)
+  return m ? parseCalendarDate(m[1], m[2], m[3]) : null
+}
+
+export const DEFAULT_TIMEZONE = 'America/New_York'
+
+/** The IANA time zone that decides what "today" is on the site. */
+export function siteTimeZone(): string {
+  const tz = process.env.SITE_TIMEZONE || DEFAULT_TIMEZONE
+  return isValidTimeZone(tz) ? tz : DEFAULT_TIMEZONE
+}
+
+export function isValidTimeZone(tz: string): boolean {
+  try {
+    new Intl.DateTimeFormat('en-US', { timeZone: tz })
+    return true
+  } catch {
+    return false
+  }
+}
+
+/**
+ * Today's calendar date in `tz`, returned as a Date at local midnight with that
+ * year/month/day. Adapters read dates with getFullYear/getMonth/getDate, so this
+ * gives the same day whatever time zone the server runs in (UTC on Vercel).
+ */
+export function todayInZone(tz: string = siteTimeZone(), now: Date = new Date()): Date {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: tz,
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(now)
+  const get = (type: string) => parts.find(p => p.type === type)?.value ?? ''
+  return parseYMD(get('year'), get('month'), get('day'))
+}
+
 export function addDays(d: Date, days: number): Date {
   const nd = new Date(d)
   nd.setDate(d.getDate() + days)

@@ -23,7 +23,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
     - Fill in the `SECURITY.md` contact.
   - Automation: add Dependabot for npm and Actions, run CI on pushes to `master`, and fail CI on `npm audit --omit=dev --audit-level=high`.
   - **Done when:** `npm audit --omit=dev` shows no high or critical issues.
-- [ ] **Unit 2 — The site refreshes itself daily.** (M)
+- [x] **Unit 2 — The site refreshes itself daily.** (M)
   - Add `getTodayBundle(date)` in `lib/today.ts` and use it on every page and route that currently copies the adapter calls.
   - Work out "today" in `SITE_TIMEZONE` (default `America/New_York`), and read `?date=` as a local date.
   - Add a `vercel.json` cron that calls `/api/cron/prewarm`, protected by `CRON_SECRET`. After warming the caches it calls `revalidatePath('/')`.

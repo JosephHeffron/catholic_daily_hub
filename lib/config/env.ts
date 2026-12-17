@@ -1,9 +1,9 @@
 import { z } from 'zod'
+import { isValidTimeZone } from '@/lib/utils/date'
 
 const EnvSchema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
   RATE_LIMIT: z.string().optional().default(''),
-  REDIS_URL: z.string().optional(),
   UPSTASH_REDIS_REST_URL: z.string().optional(),
   UPSTASH_REDIS_REST_TOKEN: z.string().optional(),
   SOURCE_LITURGICAL_API_URL: z.string().optional().default(''),
@@ -11,6 +11,13 @@ const EnvSchema = z.object({
   SOURCE_SAINTS_BASE_URL: z.string().optional().default(''),
   SOURCE_HOURS_BASE_URL: z.string().optional().default('https://universalis.com'),
   SENTRY_DSN: z.string().optional(),
+  // Decides what "today" is. Any IANA zone, e.g. America/Chicago.
+  SITE_TIMEZONE: z
+    .string()
+    .optional()
+    .refine(tz => !tz || isValidTimeZone(tz), { message: 'must be an IANA time zone such as America/New_York' }),
+  // Required in production for /api/cron/prewarm; Vercel Cron sends it as a Bearer token.
+  CRON_SECRET: z.string().optional(),
 })
 
 let parsed: z.infer<typeof EnvSchema> | null = null
@@ -28,7 +35,10 @@ export function getEnv() {
   return parsed
 }
 
-// Eager validate at import time in server contexts
-if (typeof window === 'undefined') {
-  getEnv()
+/** Validate at server start (called from instrumentation.ts) and warn about missing production settings. */
+export function validateEnvAtStartup() {
+  const env = getEnv()
+  if (env.NODE_ENV === 'production' && !env.CRON_SECRET) {
+    console.warn('[env] CRON_SECRET is not set: /api/cron/prewarm will refuse every request, so the daily refresh will not run.')
+  }
 }

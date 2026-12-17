@@ -1,34 +1,21 @@
 import { NextResponse } from 'next/server'
-import { getByDate as getLiturgical } from '@/lib/adapters/liturgical'
-import { getByDate as getReadings } from '@/lib/adapters/readings'
-import { getByDate as getSaint } from '@/lib/adapters/saint'
-import { getByDate as getHours } from '@/lib/adapters/hours'
-import { getByDate as getHistory } from '@/lib/adapters/history'
-import { getByDate as getQuote } from '@/lib/adapters/quote'
-import { getByDate as getCatechism } from '@/lib/adapters/catechism'
-import { getByDate as getNovenas } from '@/lib/adapters/novenas'
+import { getTodayBundle } from '@/lib/today'
+import { siteTimeZone, toISODate, todayInZone } from '@/lib/utils/date'
 
 export const revalidate = 300
 
+const SECTIONS = ['liturgical', 'readings', 'saint', 'hours', 'history', 'quote', 'catechism', 'novenas'] as const
+
 export async function GET() {
-  const date = new Date()
-  const checks = await Promise.allSettled([
-    getLiturgical(date),
-    getReadings(date),
-    getSaint(date),
-    getHours(date),
-    getHistory(date),
-    getQuote(date),
-    getCatechism(date),
-    getNovenas(),
-  ])
+  const date = todayInZone()
+  const { failed } = await getTodayBundle(date)
 
-  const labels = ['liturgical', 'readings', 'saint', 'hours', 'history', 'quote', 'catechism', 'novenas']
-  const status: Record<string, { ok: boolean; detail?: string }> = {}
-  checks.forEach((res, i) => {
-    status[labels[i]] = res.status === 'fulfilled' ? { ok: true } : { ok: false, detail: String(res.reason) }
-  })
+  const status: Record<string, { ok: boolean }> = {}
+  for (const s of SECTIONS) status[s] = { ok: !failed.includes(s) }
 
-  const ok = Object.values(status).every(s => s.ok)
-  return NextResponse.json({ ok, status, time: new Date().toISOString() }, { status: ok ? 200 : 207 })
+  const ok = failed.length === 0
+  return NextResponse.json(
+    { ok, status, today: toISODate(date), timeZone: siteTimeZone(), time: new Date().toISOString() },
+    { status: ok ? 200 : 207 },
+  )
 }

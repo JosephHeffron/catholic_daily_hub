@@ -1,72 +1,21 @@
 import { NextResponse } from 'next/server'
-import { getByDate as getLiturgical } from '@/lib/adapters/liturgical'
-import { getByDate as getReadings } from '@/lib/adapters/readings'
-import { getByDate as getSaint } from '@/lib/adapters/saint'
-import { getByDate as getHours } from '@/lib/adapters/hours'
-import { getByDate as getHistory } from '@/lib/adapters/history'
-import { getByDate as getQuote } from '@/lib/adapters/quote'
-import { getByDate as getCatechism } from '@/lib/adapters/catechism'
-import { getActive as getNovenas } from '@/lib/adapters/novenas'
-import { mysteriesForDate } from '@/lib/utils/rosary'
-import { toISODate } from '@/lib/utils/date'
-import type { TodayBundle } from '@/lib/types'
-
-function parseDateFromRequest(req: Request): Date {
-  const url = new URL(req.url)
-  const d = url.searchParams.get('date')
-  if (!d) return new Date()
-  const parsed = new Date(d)
-  if (isNaN(parsed.getTime())) return new Date()
-  return parsed
-}
+import { getTodayBundle } from '@/lib/today'
+import { parseISODate, toISODate, todayInZone } from '@/lib/utils/date'
 
 export const revalidate = 900
 
+/** GET /api/today[?date=YYYY-MM-DD] — the daily bundle as JSON. "Today" is in SITE_TIMEZONE. */
 export async function GET(req: Request) {
-  const date = parseDateFromRequest(req)
-
-  try {
-    const [liturgical, readings, saints, hours, history, quote, catechism] = await Promise.all([
-      getLiturgical(date),
-      getReadings(date),
-      getSaint(date),
-      getHours(date),
-      getHistory(date),
-      getQuote(date),
-      getCatechism(date)
-    ])
-
-    const rosary = mysteriesForDate(date)
-    const novenas = await getNovenas(date)
-
-    const bundle: TodayBundle = {
-      liturgical,
-      readings,
-      saint: saints,
-      rosary,
-      hours,
-      history,
-      quote,
-      catechism,
-      devotions: { novenas }
-    }
-
-    return NextResponse.json(bundle, { status: 200 })
-  } catch {
-    // On failure, try to still return whatever parts we can individually fetch one-by-one
-    try {
-      const liturgical = await getLiturgical(date)
-      const rosary = mysteriesForDate(date)
-      const fallback: Partial<TodayBundle> = {
-        liturgical,
-        rosary
-      }
-      return NextResponse.json(
-        { date: toISODate(date), ...fallback, error: 'Partial data due to upstream error' },
-        { status: 206 }
-      )
-    } catch {
-      return NextResponse.json({ date: toISODate(date), error: 'Failed to assemble today bundle' }, { status: 500 })
-    }
+  const param = new URL(req.url).searchParams.get('date')
+  const date = param ? parseISODate(param) : todayInZone()
+  if (!date) {
+    return NextResponse.json({ error: 'date must be a real date in YYYY-MM-DD format' }, { status: 400 })
   }
+
+  const { bundle, failed } = await getTodayBundle(date)
+  if (failed.length > 0) {
+    // Every section is still present (with fallbacks); 206 tells clients some are degraded.
+    return NextResponse.json({ date: toISODate(date), ...bundle, degraded: failed }, { status: 206 })
+  }
+  return NextResponse.json({ date: toISODate(date), ...bundle }, { status: 200 })
 }

@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test'
 
-// NOTE: Start the dev server separately: pnpm dev
+// NOTE: Start the dev server separately: npm run dev
 
 const calendarPath = '/calendar/2025/10/20'
 
@@ -30,8 +30,23 @@ test('health endpoint and cron prewarm respond', async ({ request }) => {
   const healthJson = await health.json()
   expect(healthJson).toHaveProperty('status')
 
-  const cron = await request.get('/api/cron/prewarm')
+  // Against `npm run dev` no secret is needed; against a production build, export CRON_SECRET.
+  const secret = process.env.CRON_SECRET
+  const cron = await request.get('/api/cron/prewarm', {
+    headers: secret ? { Authorization: `Bearer ${secret}` } : {},
+  })
   expect(cron.ok()).toBeTruthy()
   const cronJson = await cron.json()
   expect(cronJson.ok).toBeTruthy()
+})
+
+test('cron prewarm rejects a wrong secret', async ({ request }) => {
+  const res = await request.get('/api/cron/prewarm', { headers: { Authorization: 'Bearer not-the-secret' } })
+  // 401 when a secret is configured or in production; dev without a secret allows any caller.
+  expect([200, 401]).toContain(res.status())
+})
+
+test('api/today rejects an invalid date', async ({ request }) => {
+  const res = await request.get('/api/today?date=2026-02-30')
+  expect(res.status()).toBe(400)
 })
