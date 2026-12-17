@@ -9,7 +9,9 @@ import { getActive as getNovenas } from '@/lib/adapters/novenas'
 import { mysteriesForDate } from '@/lib/utils/rosary'
 import { toISODate } from '@/lib/utils/date'
 
-function parseDate(params: { yyyy: string; mm: string; dd: string }): Date {
+type CalendarParams = { yyyy: string; mm: string; dd: string }
+
+function parseDate(params: CalendarParams): Date {
   const { yyyy, mm, dd } = params
   const d = new Date(`${yyyy}-${mm}-${dd}T00:00:00`)
   if (isNaN(d.getTime())) return new Date()
@@ -18,15 +20,15 @@ function parseDate(params: { yyyy: string; mm: string; dd: string }): Date {
 
 export const revalidate = 900
 
-export async function generateMetadata({ params }: { params: { yyyy: string; mm: string; dd: string } }) {
-  const date = parseDate(params)
+export async function generateMetadata({ params }: { params: Promise<CalendarParams> }) {
+  const date = parseDate(await params)
   return {
     title: `${toISODate(date)}: Saint of the Day, Readings, Rosary — Catholic Daily Hub`
   }
 }
 
-export default async function CalendarDatePage({ params }: { params: { yyyy: string; mm: string; dd: string } }) {
-  const date = parseDate(params)
+export default async function CalendarDatePage({ params }: { params: Promise<CalendarParams> }) {
+  const date = parseDate(await params)
   const [liturgical, readings, saints, hours, history, quote, catechism] = await Promise.all([
     getLiturgical(date),
     getReadings(date),

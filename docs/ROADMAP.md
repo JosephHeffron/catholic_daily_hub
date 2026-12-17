@@ -12,7 +12,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
 3 requests → 9 units.
 
 - [x] **Unit 0 — Roadmap in the repo.** This file and the triage log.
-- [ ] **Unit 1 — Security and framework upgrade.** (L)
+- [x] **Unit 1 — Security and framework upgrade.** (L)
   - Upgrade to Next 16 and React 19. Use a flat ESLint config, since `next lint` is removed. Bump Vitest and Testing Library to match.
   - Changes the upgrade forces: calendar route params become a Promise, and `middleware.ts` becomes `proxy.ts`. Remove `swcMinify` and `experimental.serverActions` from `next.config.mjs`.
   - Remove the unused `next-pwa`, `next-intl` and `zustand`.

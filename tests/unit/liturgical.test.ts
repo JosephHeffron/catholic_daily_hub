@@ -7,7 +7,7 @@ function makeRes({ ok, status = 200, contentType = 'application/json', body = '{
     headers: new Headers({ 'content-type': contentType }),
     json: async () => JSON.parse(body),
     text: async () => body,
-  } as any
+  } as unknown as Response
 }
 
 const d1 = new Date(2031, 0, 1)
@@ -23,7 +23,7 @@ describe('liturgical adapter handles non-JSON/502 upstream', () => {
 
   it('falls back when upstream returns 502 HTML', async () => {
     process.env.SOURCE_LITURGICAL_API_URL = 'https://example.com/liturgical'
-    const fetchSpy = vi.spyOn(globalThis as any, 'fetch').mockResolvedValue(
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue(
       makeRes({ ok: false, status: 502, contentType: 'text/html', body: '<html>bad gateway</html>' })
     )
     const { getByDate } = await import('@/lib/adapters/liturgical')
@@ -35,7 +35,7 @@ describe('liturgical adapter handles non-JSON/502 upstream', () => {
 
   it('falls back when upstream returns 200 but text/html', async () => {
     process.env.SOURCE_LITURGICAL_API_URL = 'https://example.com/liturgical'
-    const fetchSpy = vi.spyOn(globalThis as any, 'fetch').mockResolvedValue(
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue(
       makeRes({ ok: true, status: 200, contentType: 'text/html', body: '<html>ok but html</html>' })
     )
     const { getByDate } = await import('@/lib/adapters/liturgical')

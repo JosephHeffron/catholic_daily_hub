@@ -1,5 +1,8 @@
-// Lazy optional Redis import to avoid breaking runtime when module/env is unavailable
-let redis: any | undefined
+import type { Redis } from '@upstash/redis'
+
+// Lazy optional Redis import to avoid breaking runtime when module/env is unavailable.
+// undefined = not yet checked, null = not configured or failed to load.
+let redis: Redis | null | undefined
 
 async function ensureRedis() {
   if (redis !== undefined) return
@@ -10,14 +13,8 @@ async function ensureRedis() {
     return
   }
   try {
-    const mod = await import('@upstash/redis') as any
-    const R = (mod.Redis || mod.default?.Redis || mod.default)
-    if (R) {
-      // eslint-disable-next-line new-cap
-      redis = new R({ url, token } as any)
-    } else {
-      redis = null
-    }
+    const { Redis } = await import('@upstash/redis')
+    redis = new Redis({ url, token })
   } catch {
     redis = null
   }
@@ -32,7 +29,7 @@ export async function cacheGet<T>(key: string): Promise<T | null> {
   await ensureRedis()
   if (redis) {
     try {
-      const v = await redis.get(key as any) as T | null
+      const v = await redis.get<T>(key)
       if (v) return v
     } catch {}
   }
@@ -45,7 +42,7 @@ export async function cacheSet<T>(key: string, value: T, ttlSeconds: number) {
   await ensureRedis()
   if (redis) {
     try {
-      await redis.set(key as any, value as any, { ex: ttlSeconds } as any)
+      await redis.set(key, value, { ex: ttlSeconds })
     } catch {}
   }
 }

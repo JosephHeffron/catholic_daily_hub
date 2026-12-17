@@ -52,7 +52,7 @@ export async function GET(req: Request) {
     }
 
     return NextResponse.json(bundle, { status: 200 })
-  } catch (e) {
+  } catch {
     // On failure, try to still return whatever parts we can individually fetch one-by-one
     try {
       const liturgical = await getLiturgical(date)

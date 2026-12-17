@@ -1,6 +1,6 @@
 # Catholic Daily Hub
 
-A production-ready Next.js 14 (App Router) + TypeScript + Tailwind web app that aggregates daily Catholic content with graceful fallbacks.
+A production-ready Next.js 16 (App Router) + TypeScript + Tailwind web app that aggregates daily Catholic content with graceful fallbacks.
 
 Planned work is tracked in [docs/ROADMAP.md](docs/ROADMAP.md).
 
@@ -63,15 +63,13 @@ Example screenshot steps:
 
 ## Tech Highlights
 
-- Next.js 14 App Router, server components and route handlers
+- Next.js 16 App Router + React 19, server components and route handlers
 - Tailwind CSS + simple UI primitives compatible with shadcn patterns
 - ISR and fetch cache with revalidate headers
 - Adapters with graceful fallbacks and `restricted` flags
-- PWA manifest and basic offline placeholder
-- i18n with next-intl (English baseline)
-- Zustand for lightweight preferences
-- Vitest + RTL and Playwright smoke test
-- GitHub Actions CI (lint, type-check, unit tests)
+- PWA manifest (service worker planned; see docs/ROADMAP.md)
+- Vitest + React Testing Library and a Playwright smoke test
+- GitHub Actions CI (audit, lint, type-check, unit tests, build) and weekly Dependabot updates
 
 ## Run Tests
 
