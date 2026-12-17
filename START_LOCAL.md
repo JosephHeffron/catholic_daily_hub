@@ -3,7 +3,7 @@
 This project is a Next.js 14 (App Router) + TypeScript + Tailwind app.
 
 ## Prerequisites
-- Node.js 20.x (LTS) — check with `node -v`
+- Node.js 22.x (LTS) — check with `node -v`
 - (Optional) Redis URL if you want rate limiting and caching beyond in-memory
 
 ## 1) Clone & Install

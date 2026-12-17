@@ -5,7 +5,7 @@ Prepared by: Release QA
 
 ## Environment
 - OS: __________
-- Node: __________ (target 20.x)
+- Node: __________ (target 22.x)
 - pnpm: __________ (target 9.x)
 - Browser(s): Chrome ______, Edge ______
 
