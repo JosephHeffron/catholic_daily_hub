@@ -1,0 +1,483 @@
+import { readFileSync } from 'node:fs'
+import http from 'node:http'
+import type { AddressInfo } from 'node:net'
+import zlib from 'node:zlib'
+import path from 'node:path'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { getParishDetails, readParishSite } from '@/lib/parishes/details'
+import {
+  findParishes,
+  getParish,
+  idQuery,
+  isParishId,
+  normalizeWebsite,
+  parseOverpass,
+  radiusQuery,
+} from '@/lib/parishes/directory'
+import { haversineMiles, roundCoord } from '@/lib/parishes/distance'
+import {
+  EXTRACTIONS_PER_HOUR,
+  extractSchedule,
+  setExtractionClient,
+  takeBudget,
+  type ParseClient,
+} from '@/lib/parishes/extract'
+import {
+  MAX_BYTES,
+  checkUrl,
+  createGetter,
+  guardedLookup,
+  nodeGet,
+  isBlockedAddress,
+  safeFetch,
+  type Getter,
+  type RawResponse,
+} from '@/lib/parishes/fetchSite'
+import { geocode, parseNominatim } from '@/lib/parishes/geocode'
+import { findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from '@/lib/parishes/html'
+import { robotsAllows } from '@/lib/parishes/robots'
+import { cleanSchedule, normalizeTime, type ModelSchedule } from '@/lib/parishes/schema'
+import type { Parish } from '@/lib/parishes/types'
+
+const fixture = (name: string) => readFileSync(path.join(__dirname, '../fixtures/parishes', name), 'utf8')
+const HOME = fixture('home.html')
+const SCHEDULE = fixture('schedule.html')
+const FEED = fixture('feed.xml')
+const OVERPASS = JSON.parse(fixture('overpass.json'))
+
+const html = (body: string): RawResponse => ({ status: 200, contentType: 'text/html; charset=utf-8', body })
+const notFound: RawResponse = { status: 404, contentType: 'text/html', body: '' }
+
+/** A fake site: URL → response; anything else is a 404. Records what was requested. */
+function fakeSite(pages: Record<string, RawResponse>) {
+  const requested: string[] = []
+  const get: Getter = async url => {
+    requested.push(url.toString())
+    return pages[url.toString()] ?? notFound
+  }
+  return { get, requested }
+}
+
+const modelOutput: ModelSchedule = {
+  masses: [
+    { day: 'Sunday', time: '10:30', vigil: false, language: null, note: null },
+    { day: 'Sunday', time: '8:00', vigil: false, language: null, note: null },
+    { day: 'Saturday', time: '17:00', vigil: true, language: null, note: null },
+    { day: 'Sunday', time: '13:00', vigil: false, language: 'Spanish', note: null },
+    { day: 'Monday', time: '7:00', vigil: false, language: null, note: null },
+    { day: 'Tuesday', time: '25:00', vigil: false, language: null, note: null },
+    { day: 'Sunday', time: '8:00', vigil: false, language: null, note: null },
+  ],
+  confessions: [{ day: 'Saturday', start: '15:30', end: '16:30', note: null }],
+  confessionNote: 'Or by appointment',
+  holyDayMasses: [],
+  holyDayNote: null,
+  adoration: null,
+  officeHours: null,
+  confidence: 'high',
+}
+
+function fakeClient(response: Partial<{ stop_reason: string; parsed_output: unknown }> | Error) {
+  const parse = vi.fn(async () => {
+    if (response instanceof Error) throw response
+    return { stop_reason: 'end_turn', parsed_output: null, ...response }
+  })
+  return { client: { messages: { parse } } as unknown as ParseClient, parse }
+}
+
+afterEach(() => setExtractionClient(undefined))
+
+describe('distance', () => {
+  it('measures miles between two points', () => {
+    // Times Square to the Empire State Building is about 0.8 miles.
+    expect(haversineMiles({ lat: 40.758, lon: -73.9855 }, { lat: 40.7484, lon: -73.9857 })).toBeCloseTo(0.66, 1)
+    expect(haversineMiles({ lat: 0, lon: 0 }, { lat: 0, lon: 0 })).toBe(0)
+  })
+  it('rounds coordinates to two decimals', () => {
+    expect(roundCoord(40.758912)).toBe(40.76)
+    expect(roundCoord(-73.98549)).toBe(-73.99)
+  })
+})
+
+describe('geocoding', () => {
+  it('parses a Nominatim answer and shortens the label', () => {
+    expect(parseNominatim([{ lat: '41.25', lon: '-95.93', display_name: 'Omaha, Douglas County, Nebraska, United States' }])).toEqual({
+      lat: 41.25,
+      lon: -95.93,
+      label: 'Omaha, Douglas County, Nebraska',
+    })
+    expect(parseNominatim([])).toBeNull()
+    expect(parseNominatim({})).toBeNull()
+    expect(parseNominatim([{ lat: 'x', lon: '1' }])).toBeNull()
+  })
+
+  it('asks Nominatim once with our User-Agent and caches the answer', async () => {
+    const fetchMock = vi.fn(async () => Response.json([{ lat: '41.25', lon: '-95.93', display_name: 'Omaha' }]))
+    vi.stubGlobal('fetch', fetchMock)
+    expect(await geocode('  Omaha,   NE ')).toMatchObject({ lat: 41.25, lon: -95.93 })
+    expect(await geocode('omaha, ne')).toMatchObject({ lat: 41.25 })
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+    const [url, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit]
+    expect(url).toContain('countrycodes=us')
+    expect(url).toContain('q=omaha%2C+ne')
+    expect((init.headers as Record<string, string>)['User-Agent']).toMatch(/CatholicDailyHub/)
+  })
+})
+
+describe('parish directory (OpenStreetMap)', () => {
+  it('builds radius and id queries for Catholic places of worship', () => {
+    const q = radiusQuery(40.75, -73.99, 5)
+    expect(q).toContain('around:8047,40.75,-73.99')
+    expect(q).toContain('"denomination"~"^(catholic|roman_catholic)$"')
+    expect(idQuery('way-202')).toBe('[out:json][timeout:10];way(202);out center tags;')
+    expect(idQuery('node-1;out')).toBeNull()
+    expect(isParishId('relation-5')).toBe(true)
+    expect(isParishId('../etc')).toBe(false)
+  })
+
+  it('normalizes website tags to http(s) URLs only', () => {
+    expect(normalizeWebsite('stexample.test')).toBe('https://stexample.test/')
+    expect(normalizeWebsite('http://a.test/x; https://b.test')).toBe('http://a.test/x')
+    expect(normalizeWebsite('javascript:alert(1)')).toBeUndefined()
+    expect(normalizeWebsite('ftp://a.test')).toBeUndefined()
+    expect(normalizeWebsite('https://user:pw@a.test')).toBeUndefined()
+    expect(normalizeWebsite(undefined)).toBeUndefined()
+  })
+
+  it('maps Overpass elements to parishes, nearest first, skipping unnamed ones', () => {
+    const parishes = parseOverpass(OVERPASS, { lat: 40.75, lon: -73.99 })
+    expect(parishes.map(p => p.id)).toEqual(['way-202', 'node-404', 'node-101'])
+    const st = parishes[0]
+    expect(st).toMatchObject({
+      name: 'St. Example',
+      address: '1 Main Street, Springfield, NY 10001',
+      website: 'https://stexample.test/',
+      phone: '+1 555 0100',
+      serviceTimes: 'Su 08:00,10:30',
+    })
+    expect(st.distanceMiles).toBeCloseTo(0.1, 1)
+    expect(parishes[1].website).toBeUndefined()
+    expect(() => parseOverpass({}, { lat: 0, lon: 0 })).toThrow()
+  })
+
+  it('searches Overpass with rounded coordinates and caches the result', async () => {
+    const fetchMock = vi.fn(async () => Response.json(OVERPASS))
+    vi.stubGlobal('fetch', fetchMock)
+    const a = await findParishes(40.751234, -73.991234, 10)
+    const b = await findParishes(40.7512, -73.9912, 10)
+    expect(a).toEqual(b)
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+    expect(decodeURIComponent(String((fetchMock.mock.calls[0] as unknown[])[0]))).toContain('around:16093,40.75,-73.99')
+  })
+
+  it('looks up one church by id and refuses anything that is not a Catholic church', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => Response.json({ elements: [OVERPASS.elements[1]] })))
+    expect(await getParish('way-202')).toMatchObject({ name: 'St. Example' })
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => Response.json({ elements: [{ type: 'node', id: 9, lat: 1, lon: 1, tags: { name: 'Cafe', amenity: 'cafe' } }] })),
+    )
+    expect(await getParish('node-9')).toBeNull()
+    expect(await getParish('bogus')).toBeNull()
+  })
+})
+
+describe('safe fetching of parish websites', () => {
+  it('blocks private, loopback, link-local and other non-public addresses', () => {
+    for (const ip of ['127.0.0.1', '10.1.2.3', '172.16.0.1', '192.168.1.1', '169.254.169.254', '100.64.0.1', '0.0.0.0', '::1', 'fe80::1', 'fd00::1', '::ffff:127.0.0.1', '::ffff:7f00:1', 'not-an-ip']) {
+      expect(isBlockedAddress(ip), ip).toBe(true)
+    }
+    for (const ip of ['93.184.216.34', '8.8.8.8', '2606:4700::1111']) expect(isBlockedAddress(ip), ip).toBe(false)
+  })
+
+  it('accepts only plain http(s) URLs to public hosts', () => {
+    expect(checkUrl('https://stexample.test/mass')).not.toBeNull()
+    expect(checkUrl('http://stexample.test:80/')).not.toBeNull()
+    for (const bad of [
+      'file:///etc/passwd',
+      'ftp://stexample.test',
+      'https://user:pw@stexample.test',
+      'https://stexample.test:8080/',
+      'http://localhost/',
+      'http://127.0.0.1/',
+      'http://[::1]/',
+      'http://169.254.169.254/latest/meta-data',
+      'http://printer.local/',
+      'not a url',
+    ]) {
+      expect(checkUrl(bad), bad).toBeNull()
+    }
+  })
+
+  it('refuses a hostname that resolves to any internal address', async () => {
+    const lookup = (addresses: { address: string; family: number }[]) =>
+      new Promise<{ err: Error | null; result: unknown }>(resolve =>
+        guardedLookup((_h, cb) => cb(null, addresses))('site.test', { all: true }, ((err: Error | null, result: unknown) =>
+          resolve({ err, result })) as never),
+      )
+    expect((await lookup([{ address: '93.184.216.34', family: 4 }])).err).toBeNull()
+    expect((await lookup([{ address: '93.184.216.34', family: 4 }, { address: '10.0.0.1', family: 4 }])).err?.message).toMatch(/blocked/)
+    expect((await lookup([])).err).not.toBeNull()
+  })
+
+  it('follows a few redirects, checking each one', async () => {
+    const site = fakeSite({
+      'https://a.test/': { status: 301, location: 'https://www.a.test/', contentType: '', body: '' },
+      'https://www.a.test/': html('<p>hello</p>'),
+      'https://evil.test/': { status: 302, location: 'http://127.0.0.1/admin', contentType: '', body: '' },
+      'https://loop.test/': { status: 302, location: '/', contentType: '', body: '' },
+      'https://pdf.test/': { status: 200, contentType: 'application/pdf', body: '%PDF' },
+    })
+    expect(await safeFetch('https://a.test/', { get: site.get })).toMatchObject({ url: 'https://www.a.test/', body: '<p>hello</p>' })
+    expect(await safeFetch('https://evil.test/', { get: site.get })).toBeNull()
+    expect(site.requested).not.toContain('http://127.0.0.1/admin')
+    expect(await safeFetch('https://loop.test/', { get: site.get })).toBeNull()
+    expect(site.requested.filter(u => u === 'https://loop.test/')).toHaveLength(4)
+    expect(await safeFetch('https://pdf.test/', { get: site.get })).toBeNull()
+    expect(await safeFetch('https://missing.test/', { get: site.get })).toBeNull()
+  })
+})
+
+describe('the HTTP getter', () => {
+  // A local server stands in for a parish site. The real address guard refuses it (loopback);
+  // the other tests swap in a lookup that allows it, to exercise decompression and limits.
+  async function withServer(handler: http.RequestListener, run: (base: string) => Promise<void>) {
+    const server = http.createServer(handler)
+    await new Promise<void>(r => server.listen(0, '127.0.0.1', r))
+    try {
+      await run(`http://parish.test:${(server.address() as AddressInfo).port}`)
+    } finally {
+      server.closeAllConnections()
+      await new Promise(r => server.close(r))
+    }
+  }
+  const loopback = ((_h: string, opts: { all?: boolean }, cb: (...a: unknown[]) => void) =>
+    opts?.all ? cb(null, [{ address: '127.0.0.1', family: 4 }]) : cb(null, '127.0.0.1', 4)) as never
+
+  it('refuses to connect to a loopback address', async () => {
+    await withServer(
+      (_req, res) => res.end('secret'),
+      async base => {
+        const port = new URL(base).port
+        await expect(nodeGet(new URL(`http://localhost:${port}/`), 'text/html')).rejects.toThrow(/blocked/)
+      },
+    )
+  })
+
+  it('decompresses gzip, sends our User-Agent and reports redirects', async () => {
+    let ua = ''
+    await withServer(
+      (req, res) => {
+        ua = String(req.headers['user-agent'])
+        if (req.url === '/old') {
+          res.writeHead(301, { Location: '/new' })
+          return res.end()
+        }
+        res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Content-Encoding': 'gzip' })
+        res.end(zlib.gzipSync('<p>Messe à 9h</p>'))
+      },
+      async base => {
+        const get = createGetter({ lookup: loopback })
+        expect(await get(new URL(`${base}/`), 'text/html')).toMatchObject({ status: 200, body: '<p>Messe à 9h</p>' })
+        expect(await get(new URL(`${base}/old`), 'text/html')).toMatchObject({ status: 301, location: '/new' })
+        expect(ua).toMatch(/CatholicDailyHub/)
+      },
+    )
+  })
+
+  it('stops reading at the size cap and gives up on a slow server', async () => {
+    await withServer(
+      (req, res) => {
+        if (req.url === '/slow') return // never answers
+        res.writeHead(200, { 'Content-Type': 'text/html' })
+        res.end('x'.repeat(MAX_BYTES + 50_000))
+      },
+      async base => {
+        const get = createGetter({ lookup: loopback, timeoutMs: 300 })
+        expect((await get(new URL(`${base}/big`), 'text/html')).body.length).toBe(MAX_BYTES)
+        await expect(get(new URL(`${base}/slow`), 'text/html')).rejects.toThrow(/timeout/)
+      },
+    )
+  })
+})
+
+describe('robots.txt', () => {
+  const txt = `
+User-agent: *
+Disallow: /private/
+Allow: /private/mass-times
+
+User-agent: BadBot
+Disallow: /
+`
+  it('applies the * group with longest-match rules', () => {
+    expect(robotsAllows(txt, '/mass-times')).toBe(true)
+    expect(robotsAllows(txt, '/private/x')).toBe(false)
+    expect(robotsAllows(txt, '/private/mass-times')).toBe(true)
+    expect(robotsAllows('', '/anything')).toBe(true)
+  })
+  it('prefers a group naming us, and understands wildcards', () => {
+    const ours = `User-agent: *\nDisallow:\n\nUser-agent: CatholicDailyHub\nDisallow: /*.php$\n`
+    expect(robotsAllows(ours, '/index.php')).toBe(false)
+    expect(robotsAllows(ours, '/index.php?x=1')).toBe(true)
+    expect(robotsAllows('User-agent: *\nDisallow: /', '/')).toBe(false)
+  })
+})
+
+describe('reading parish pages', () => {
+  it('keeps visible text, one block per line, and drops scripts and styles', () => {
+    const text = htmlToText(HOME)
+    expect(text).toContain('Welcome to St. Example')
+    expect(text).toContain('A parish family since 1900.')
+    expect(text).toContain('Weekend Masses: Sat 5:00 PM, Sun 8:00 AM & 10:30 AM')
+    expect(text).not.toMatch(/tracking|console|color: red/)
+    expect(htmlToText(HOME, 40).length).toBeLessThanOrEqual(40)
+  })
+
+  it('finds same-site schedule pages, best first', () => {
+    expect(findScheduleLinks(HOME, 'https://stexample.test/')).toEqual([
+      'https://stexample.test/mass-times',
+      'https://stexample.test/sacraments/reconciliation',
+    ])
+  })
+
+  it('finds the bulletin and the news feed', () => {
+    expect(findBulletinLink(HOME, 'https://stexample.test/')).toBe('https://bulletins.example.org/st-example/2026-12-13.pdf')
+    expect(findFeedLink(HOME, 'https://stexample.test/')).toBe('https://stexample.test/news/feed/')
+    expect(findFeedLink('<html><link href="/wp-content/x.css"></html>', 'https://wp.test/')).toBe('https://wp.test/feed/')
+    expect(findFeedLink('<html></html>', 'https://plain.test/')).toBeUndefined()
+  })
+})
+
+describe('schedule cleanup', () => {
+  it('normalizes times', () => {
+    expect(normalizeTime('7:30')).toBe('07:30')
+    expect(normalizeTime('19:05')).toBe('19:05')
+    expect(normalizeTime('24:00')).toBeNull()
+    expect(normalizeTime('7:30 PM')).toBeNull()
+    expect(normalizeTime(null)).toBeNull()
+  })
+
+  it('drops bad times and duplicates and sorts by day and time', () => {
+    const s = cleanSchedule(modelOutput)
+    expect(s.masses.map(m => `${m.day} ${m.time}${m.vigil ? ' vigil' : ''}${m.language ? ` ${m.language}` : ''}`)).toEqual([
+      'Sunday 08:00',
+      'Sunday 10:30',
+      'Sunday 13:00 Spanish',
+      'Monday 07:00',
+      'Saturday 17:00 vigil',
+    ])
+    expect(s.confessions).toEqual([{ day: 'Saturday', start: '15:30', end: '16:30', note: undefined }])
+    expect(s.confessionNote).toBe('Or by appointment')
+  })
+
+  it('keeps a vigil flag only on Saturday and trims long notes', () => {
+    const s = cleanSchedule({
+      ...modelOutput,
+      masses: [{ day: 'Friday', time: '18:00', vigil: true, language: null, note: 'x'.repeat(500) }],
+    })
+    expect(s.masses[0].vigil).toBe(false)
+    expect(s.masses[0].note!.length).toBeLessThanOrEqual(120)
+  })
+})
+
+describe('extraction with Claude', () => {
+  const pages = [{ url: 'https://stexample.test/mass-times', text: 'Sunday: 8:00 AM' }]
+
+  it('returns a cleaned schedule from the structured output', async () => {
+    const { client, parse } = fakeClient({ parsed_output: modelOutput })
+    setExtractionClient(client)
+    const res = await extractSchedule('St. Example', pages)
+    expect('schedule' in res && res.schedule.masses).toHaveLength(5)
+    const params = (parse.mock.calls[0] as unknown[])[0] as Record<string, unknown>
+    expect(params.model).toBe('claude-haiku-5-5')
+    expect(params.output_config).toMatchObject({ effort: 'low', format: { type: 'json_schema' } })
+    expect((params.messages as { content: string }[])[0].content).toContain('<page url="https://stexample.test/mass-times">')
+  })
+
+  it('treats refusals, truncation, empty answers and API errors as unreadable', async () => {
+    setExtractionClient(fakeClient({ stop_reason: 'refusal' }).client)
+    expect(await extractSchedule('x', pages)).toEqual({ error: 'refusal' })
+    setExtractionClient(fakeClient({ stop_reason: 'max_tokens' }).client)
+    expect(await extractSchedule('x', pages)).toEqual({ error: 'truncated' })
+    setExtractionClient(fakeClient({ parsed_output: { ...modelOutput, masses: [], confessions: [] } }).client)
+    expect(await extractSchedule('x', pages)).toEqual({ error: 'empty' })
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    setExtractionClient(fakeClient(new Error('boom')).client)
+    expect(await extractSchedule('x', pages)).toEqual({ error: 'api' })
+    expect(warn).toHaveBeenCalled()
+    warn.mockRestore()
+  })
+
+  it('does nothing without an API key', async () => {
+    setExtractionClient(null)
+    expect(await extractSchedule('x', pages)).toEqual({ error: 'no-client' })
+  })
+
+  it('caps extractions per hour', async () => {
+    const hour = new Date('2031-01-01T05:10:00Z')
+    for (let i = 0; i < EXTRACTIONS_PER_HOUR; i++) expect(await takeBudget(hour)).toBe(true)
+    expect(await takeBudget(hour)).toBe(false)
+    expect(await takeBudget(new Date('2031-01-01T06:10:00Z'))).toBe(true)
+  })
+})
+
+describe('parish details', () => {
+  const parish: Parish = { id: 'way-202', name: 'St. Example', lat: 40.75, lon: -73.99, website: 'https://stexample.test/' }
+  const sitePages = {
+    'https://stexample.test/': html(HOME),
+    'https://stexample.test/mass-times': html(SCHEDULE),
+    'https://stexample.test/news/feed/': { status: 200, contentType: 'application/rss+xml', body: FEED },
+  }
+
+  it('reads the schedule pages, bulletin and news headlines', async () => {
+    const { client, parse } = fakeClient({ parsed_output: modelOutput })
+    setExtractionClient(client)
+    const site = fakeSite(sitePages)
+    const d = await readParishSite(parish, site.get)
+    expect(d.status).toBe('ok')
+    expect(d.schedule?.masses.length).toBe(5)
+    expect(d.sources).toEqual(['https://stexample.test/mass-times', 'https://stexample.test/'])
+    expect(d.bulletinUrl).toBe('https://bulletins.example.org/st-example/2026-12-13.pdf')
+    expect(d.news.map(n => n.title)).toEqual(['Christmas Mass schedule', 'Advent penance service'])
+    expect(JSON.stringify(d.news)).not.toContain('Full text')
+    // Only the parish's own site was fetched (plus its robots.txt): never the bulletin host or other links.
+    expect(site.requested.every(u => u.startsWith('https://stexample.test/'))).toBe(true)
+    expect(site.requested).toContain('https://stexample.test/robots.txt')
+    const sent = JSON.stringify((parse.mock.calls[0] as unknown[])[0])
+    expect(sent).toContain('Saturday Vigil: 5:00 PM')
+  })
+
+  it('respects robots.txt', async () => {
+    setExtractionClient(fakeClient({ parsed_output: modelOutput }).client)
+    const site = fakeSite({
+      'https://blocked.test/robots.txt': { status: 200, contentType: 'text/plain', body: 'User-agent: *\nDisallow: /' },
+      'https://blocked.test/': html(HOME),
+    })
+    const d = await readParishSite({ ...parish, website: 'https://blocked.test/' }, site.get)
+    expect(d.status).toBe('unreachable')
+    expect(site.requested).toEqual(['https://blocked.test/robots.txt'])
+  })
+
+  it('still gives the parish, bulletin and news without an API key', async () => {
+    setExtractionClient(null)
+    const d = await readParishSite({ ...parish, website: 'https://nokey.test/' }, fakeSite({
+      'https://nokey.test/': html(HOME.replace(/\/news\/feed\//, 'https://nokey.test/news/feed/')),
+    }).get)
+    expect(d.status).toBe('disabled')
+    expect(d.bulletinUrl).toBeDefined()
+    expect(d.schedule).toBeUndefined()
+  })
+
+  it('handles a church without a website, and an extraction that finds nothing', async () => {
+    expect((await readParishSite({ ...parish, website: undefined })).status).toBe('no-website')
+    setExtractionClient(fakeClient({ parsed_output: { ...modelOutput, masses: [], confessions: [] } }).client)
+    const d = await readParishSite({ ...parish, website: 'https://empty.test/' }, fakeSite({ 'https://empty.test/': html('<p>Welcome</p>') }).get)
+    expect(d.status).toBe('unreadable')
+  })
+
+  it('rejects ids that are not OSM elements without any request', async () => {
+    expect(await getParishDetails('http://127.0.0.1')).toBeNull()
+    expect(fetch).not.toHaveBeenCalled()
+  })
+})

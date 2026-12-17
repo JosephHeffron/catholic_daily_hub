@@ -1,0 +1,8 @@
+{
+  "elements": [
+    { "type": "node", "id": 101, "lat": 40.76, "lon": -73.98, "tags": { "amenity": "place_of_worship", "religion": "christian", "denomination": "roman_catholic", "name": "Far Church", "website": "farchurch.test" } },
+    { "type": "way", "id": 202, "center": { "lat": 40.751, "lon": -73.991 }, "tags": { "amenity": "place_of_worship", "religion": "christian", "denomination": "catholic", "name": "St. Example", "addr:housenumber": "1", "addr:street": "Main Street", "addr:city": "Springfield", "addr:state": "NY", "addr:postcode": "10001", "contact:website": "https://stexample.test/", "phone": "+1 555 0100", "service_times": "Su 08:00,10:30" } },
+    { "type": "node", "id": 303, "lat": 40.75, "lon": -73.99, "tags": { "amenity": "place_of_worship", "religion": "christian", "denomination": "roman_catholic" } },
+    { "type": "node", "id": 404, "lat": 40.755, "lon": -73.995, "tags": { "amenity": "place_of_worship", "religion": "christian", "denomination": "catholic", "name": "Chapel", "website": "javascript:alert(1)" } }
+  ]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<rss version="2.0"><channel><title>St. Example News</title>
+<item><title>Christmas Mass schedule</title><link>https://stexample.test/news/christmas</link><pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate><description>Full text that must not be kept.</description></item>
+<item><title>Advent penance service</title><link>https://stexample.test/news/penance</link><pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate></item>
+<item><title>Offsite link</title><link>https://elsewhere.test/x</link></item>
+</channel></rss>

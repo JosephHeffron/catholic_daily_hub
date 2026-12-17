@@ -34,6 +34,7 @@ Copy .env.example to .env.local and set values for your environment:
 - SOURCE_HOURS_BASE_URL=https://universalis.com
 - SITE_URL=            # absolute links in metadata, sitemap and RSS (default https://catholicdailyhub.vercel.app)
 - SENTRY_DSN=          # optional; when set, server errors are reported to Sentry (no visitor data)
+- ANTHROPIC_API_KEY=   # optional; lets /parishes read Mass and confession times from parish websites with Claude
 
 ## Deploy to Vercel
 
@@ -41,6 +42,10 @@ Copy .env.example to .env.local and set values for your environment:
 - Set Environment Variables from .env.example as needed.
 - Build Command: npm ci && npm run build
 - Output: .next
+
+### Parish finder (/parishes)
+
+The parish directory comes from OpenStreetMap and needs no setup. To show Mass and confession times, add `ANTHROPIC_API_KEY` (Production and Preview) in Vercel → Project Settings → Environment Variables; without it the page still lists parishes with their addresses and websites. Each parish is read at most once a week and new readings are capped at 200 an hour, so the cost stays at a fraction of a cent per parish per week. Set the Upstash variables too, so that cache and cap are shared by all serverless instances.
 
 ### Daily refresh (Vercel Cron)
 

@@ -2,6 +2,7 @@ import './globals.css'
 import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
 import { SerwistProvider } from '@serwist/turbopack/react'
+import SiteNav from '@/components/SiteNav'
 import { features } from '@/lib/config/features'
 import { SITE_DESCRIPTION, SITE_NAME, siteUrl } from '@/lib/config/site'
 
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <header className="mb-6">
               <h1 className="text-3xl md:text-4xl font-semibold">{SITE_NAME}</h1>
               <p className="text-sm text-neutral-400">Pray, learn, and live the liturgical day.</p>
+              <SiteNav />
             </header>
             <main id="main">{children}</main>
             <footer className="mt-16 text-sm text-neutral-400">

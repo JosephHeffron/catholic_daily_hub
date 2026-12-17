@@ -57,6 +57,16 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - **Testing:** axe accessibility checks in Playwright, and `webServer` in the Playwright config so the end-to-end tests run in CI.
   - **Error tracking:** Sentry stays optional, behind `SENTRY_DSN`.
 
+## Phase 2 — Owner requests (2026-12)
+
+- [ ] **Unit 9 — Parish finder.** (L)
+  - `/parishes`: search with "Use my location" or a ZIP code/city, within 5, 10, 25 or 50 miles. Results come from OpenStreetMap.
+  - **Times:** for each parish, Claude (Haiku) reads the parish's own website for Mass, confession and holy-day times, cached for a week.
+  - **More:** the parish's RSS headlines and bulletin link, and the US holy days of obligation.
+  - **My parish:** saved in the browser and shown at the top of the page.
+  - **Navigation:** Today / Find a Parish / Widgets.
+  - Before merging, check real parishes on the Vercel preview, with `ANTHROPIC_API_KEY` set.
+
 ## Not planned yet
 
 - **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation, so it needs an architecture decision first.
