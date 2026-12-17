@@ -1,4 +1,4 @@
-import { toISODate } from '@/lib/utils/date'
+import { siteTimeZone, toISODate } from '@/lib/utils/date'
 import type { TodayBundle } from '@/lib/types'
 
 const COLOR_DOT: Record<TodayBundle['liturgical']['color'], string> = {
@@ -9,6 +9,8 @@ const COLOR_DOT: Record<TodayBundle['liturgical']['color'], string> = {
   rose: 'bg-pink-400',
   black: 'bg-black border border-neutral-600',
 }
+
+const NEWS_DATE = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: siteTimeZone() })
 
 type Props = {
   bundle: TodayBundle
@@ -105,6 +107,25 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
         )}
         <p className="mt-2 text-sm text-neutral-300">{readings.reflection}</p>
         <a className="mt-2 inline-block text-emerald-400 hover:underline text-sm" href={readings.link} target="_blank" rel="noreferrer">Read the readings at USCCB</a>
+      </section>
+
+      <section className="card p-4" aria-labelledby="news">
+        <h2 id="news" className="text-xl font-semibold">Latest Catholic News</h2>
+        {bundle.news.length === 0 ? (
+          <p className="mt-2 text-sm text-neutral-400">Headlines are unavailable right now.</p>
+        ) : (
+          <ul className="mt-2 space-y-2">
+            {bundle.news.map(n => (
+              <li key={n.link} className="text-sm">
+                <a className="hover:underline" href={n.link} target="_blank" rel="noreferrer">{n.title}</a>
+                <span className="block text-xs text-neutral-400">
+                  {n.source}
+                  {n.published ? ` • ${NEWS_DATE.format(new Date(n.published))}` : ''}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
 
       <section className="card p-4" aria-labelledby="rosary">

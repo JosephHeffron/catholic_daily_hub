@@ -4,7 +4,7 @@ import { siteTimeZone, toISODate, todayInZone } from '@/lib/utils/date'
 
 export const revalidate = 300
 
-const SECTIONS = ['liturgical', 'readings', 'saint', 'hours', 'history', 'quote', 'catechism', 'novenas'] as const
+const SECTIONS = ['liturgical', 'readings', 'saint', 'hours', 'history', 'quote', 'catechism', 'novenas', 'news'] as const
 
 export async function GET() {
   const date = todayInZone()

@@ -36,7 +36,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - Read the day's citations from the USCCB readings page: first reading, psalm and refrain, second reading, Gospel.
   - Link to that exact page. Never store or show the verse text.
   - The reflection stays our own writing, rotated by season from `data/reflections.json`.
-- [ ] **Unit 5 — Catholic news headlines.** (M)
+- [x] **Unit 5 — Catholic news headlines.** (M)
   - Add `lib/adapters/news.ts`, which reads RSS from Vatican News, CNA and National Catholic Register (confirm the feed URLs while building).
   - Show headline, source, date and link only, de-duplicated, the 6–8 newest, cached for an hour.
   - Add a "Catholic News" card.

@@ -67,6 +67,16 @@ export type HoursSummary = {
 
 export type HistoryEvent = { year: number; text: string; link?: string }
 
+export type NewsItem = {
+  title: string
+  /** Link to the article on the publisher's site. */
+  link: string
+  /** Publisher, e.g. "Vatican News". */
+  source: string
+  /** ISO timestamp. */
+  published?: string
+}
+
 export type TodayBundle = {
   liturgical: LiturgicalDay
   readings: MassReadings
@@ -80,4 +90,6 @@ export type TodayBundle = {
   quote: { text: string; author: string; source?: string }
   catechism: { paragraph: string; number?: string; source?: string; restricted?: boolean }
   devotions: { novenas: { name: string; day: number; link?: string }[] }
+  /** Latest headlines (not tied to the date). */
+  news: NewsItem[]
 }
