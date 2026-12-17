@@ -29,6 +29,8 @@ Next.js 16 (React 19) App Router app that assembles a daily bundle of Catholic c
 3. On any error, return a safe fallback object — adapters should never throw. Fallback/link-only results set `restricted: true`.
 4. `cacheSet` with a per-adapter TTL.
 
+Outbound requests go through `fetchWithTimeout` (`lib/utils/http.ts`), which adds a timeout and the site's `User-Agent` (Wikimedia requires one).
+
 **Content licensing rule:** copyrighted sources (USCCB readings, Universalis hours, etc.) must not be republished. Adapters return references + an outbound link + an original reflection, with `canDisplayFullText: false` / `restricted: true`. Preserve this when touching adapters; unit tests in `tests/unit/adapters.test.ts` assert it.
 
 **`getTodayBundle(date)` in `lib/today.ts` is the only caller of the adapters.** It runs them in parallel, swaps in a per-section fallback if one throws, and returns `{ bundle, failed }`. Everything else uses it: `app/page.tsx` and `app/calendar/[yyyy]/[mm]/[dd]/page.tsx` (both render `components/DayCards.tsx`), `app/api/today/route.ts` (JSON; 206 + `degraded` when a section fell back, 400 for a bad `?date=`), `app/health/route.ts`, and `app/api/cron/prewarm/route.ts`. Adding a content source means: adapter → `lib/today.ts` → `TodayBundle` in `lib/types.ts` → a card in `DayCards.tsx`.
@@ -47,13 +49,17 @@ Next.js 16 (React 19) App Router app that assembles a daily bundle of Catholic c
 
 Unit tests run with `fetch` stubbed to fail (`vitest.setup.ts`), so a test that needs a response must mock it.
 
-**Caching (`lib/utils/cache.ts`):** in-memory Map, plus Upstash Redis lazily imported only when `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` are set (`REDIS_URL` is not used by the cache despite what the README says). Pages/routes also use ISR (`revalidate = 900`).
+**Caching (`lib/utils/cache.ts`):** in-memory Map, plus Upstash Redis lazily imported only when `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` are set. Pages/routes also use ISR (`revalidate = 900`).
 
 **Env validation:** `instrumentation.ts` validates env with zod (`lib/config/env.ts`) when the server starts; an invalid value (e.g. a bad `SITE_TIMEZONE`) stops startup, and a missing `CRON_SECRET` in production logs a warning.
 
+## Roadmap
+
+Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Units 7 (widgets, "On this day" history) and 8 (PWA, OG image, RSS export, axe + Playwright `webServer` in CI) are still open.
+
 ## Repo conventions / gotchas
 
-- Use `next.config.mjs` only — `next.config.ts` breaks the Next 14 build and is gitignored to prevent reintroduction.
+- Use `next.config.mjs` only; `next.config.ts` is gitignored to keep it from coming back.
 - `proxy.ts` (Next 16's name for middleware) rate-limits `/api/*` per IP when `RATE_LIMIT` is set; in-memory only, so limits are per serverless instance.
 - Route `params` are a `Promise` in Next 16 — `await params` in pages and `generateMetadata`.
 - `next-env.d.ts` is generated and gitignored; `npm run typecheck` regenerates it via `next typegen`.
