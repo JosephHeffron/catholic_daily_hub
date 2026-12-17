@@ -4,6 +4,9 @@ import path from 'node:path'
 import { parseYMD } from '@/lib/utils/date'
 import { isChallengePage, parseReadingsPage, usccbReadingsUrl } from '@/lib/utils/usccb'
 import reflections from '@/data/reflections.json'
+import gospelQuestions from '@/data/gospelQuestions.json'
+import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
+import type { MassReadings } from '@/lib/types'
 
 // Real USCCB pages with the reading texts removed (tests/fixtures/usccb).
 const fixture = (name: string) => fs.readFileSync(path.join(import.meta.dirname, '../fixtures/usccb', `${name}.html`), 'utf8')
@@ -178,5 +181,32 @@ describe('readings adapter', () => {
     const r = await getByDate(parseYMD(2035, 3, 7))
     expect(r).toMatchObject({ refs: [], restricted: true, link: 'https://bible.usccb.org/bible/readings/030735.cfm' })
     expect(reflections.Lent).toContain(r.reflection)
+  })
+})
+
+describe('pray with the Gospel', () => {
+  const base = { date: '2027-03-21', reflection: 'r', link: 'l', canDisplayFullText: false }
+
+  it('uses the Gospel of the Mass, not the procession with palms or an alternative', () => {
+    const palmSunday = {
+      ...base,
+      refs: [
+        { kind: 'gospel', label: 'At the Procession with Palms - Gospel', ref: 'Mark 11:1-10' },
+        { kind: 'first', label: 'At the Mass - Reading I', ref: 'Isaiah 50:4-7' },
+        { kind: 'gospel', label: 'Gospel', ref: 'Mark 14:1-15:47' },
+        { kind: 'gospel', label: 'Gospel', ref: 'Mark 15:1-39', alternative: true },
+      ],
+    } as MassReadings
+    expect(gospelRef(palmSunday)?.ref).toBe('Mark 14:1-15:47')
+    expect(gospelRef({ ...base, refs: [] })).toBeUndefined()
+  })
+
+  it('asks one question a day, by season, from our own list', () => {
+    for (const season of ['Advent', 'Christmas', 'Lent', 'Triduum', 'Easter', 'Ordinary Time'] as const) {
+      expect(gospelQuestions[season]).toContain(gospelQuestionFor(new Date(2027, 2, 21), season))
+    }
+    expect(gospelQuestions['Ordinary Time']).toContain(gospelQuestionFor(new Date(2027, 2, 21), 'Unknown'))
+    const week = Array.from({ length: 6 }, (_, i) => gospelQuestionFor(new Date(2026, 11, 1 + i), 'Advent'))
+    expect(new Set(week).size).toBe(6)
   })
 })

@@ -117,7 +117,7 @@ new cards checked against real data on the Vercel preview. Also:
   - An optional "Pray the Rosary" mode: one mystery at a time, with our meditation, the scripture reference, the fruit, and a decade bead counter that works with touch and keyboard.
   - It uses our own meditations and public-domain prayers (Our Father, Hail Mary, Glory Be, Fatima Prayer, Hail Holy Queen).
 
-- [ ] **Unit 17 — Pray with today's Gospel.** (S)
+- [x] **Unit 17 — Pray with today's Gospel.** (S)
   - The readings card gets a short guided flow: the Gospel reference with a link to USCCB, our reflection, and one question to think about (our own writing, chosen by season like the reflections).
   - Never the Gospel text itself.
 
