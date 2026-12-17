@@ -85,6 +85,14 @@ describe('saint adapter', () => {
     expect(s.bio).toMatch(/Saint Agnes/)
   })
 
+  it('stops after a rate limit instead of trying more titles', async () => {
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue(new Response('too many requests', { status: 429 }))
+    const { getByDate } = await import('@/lib/adapters/saint')
+    const [s] = await getByDate(parseYMD(2026, 12, 14))
+    expect(s.attribution).toBeUndefined()
+    expect(fetchSpy).toHaveBeenCalledTimes(1)
+  })
+
   it('lists each optional memorial when there is a choice', async () => {
     vi.spyOn(globalThis, 'fetch').mockResolvedValue(summaryResponse({}, 404))
     const { getByDate } = await import('@/lib/adapters/saint')

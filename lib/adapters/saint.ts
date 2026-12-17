@@ -19,7 +19,8 @@ type Summary = { text: string; title: string; url: string }
 /** Days on which no saint or feast is kept: the day itself is the celebration. */
 const NO_SAINT_TYPES = new Set(['FERIA', 'SUNDAY', 'HOLY_WEEK', 'TRIDUUM'])
 
-async function fetchSummary(title: string): Promise<Summary | null> {
+/** 'unavailable': Wikipedia did not answer (rate limit, error, timeout), so trying another title is pointless. */
+async function fetchSummary(title: string): Promise<Summary | null | 'unavailable'> {
   const controller = new AbortController()
   const timeout = setTimeout(() => controller.abort(), 4000)
   try {
@@ -28,7 +29,8 @@ async function fetchSummary(title: string): Promise<Summary | null> {
       signal: controller.signal,
       next: { revalidate: TTL },
     })
-    if (!res.ok) return null
+    if (res.status === 404) return null
+    if (!res.ok) return 'unavailable'
     const json = (await res.json()) as {
       type?: string
       title?: string
@@ -39,7 +41,7 @@ async function fetchSummary(title: string): Promise<Summary | null> {
     if (json.type !== 'standard' || !json.extract || !url || !RELEVANT.test(json.extract)) return null
     return { text: excerpt(json.extract), title: json.title || title, url }
   } catch {
-    return null
+    return 'unavailable'
   } finally {
     clearTimeout(timeout)
   }
@@ -49,6 +51,7 @@ async function fetchSummary(title: string): Promise<Summary | null> {
 export async function wikipediaSummary(name: string): Promise<Summary | null> {
   for (const title of wikipediaCandidates(name)) {
     const summary = await fetchSummary(title)
+    if (summary === 'unavailable') return null
     if (summary) return summary
   }
   return null
