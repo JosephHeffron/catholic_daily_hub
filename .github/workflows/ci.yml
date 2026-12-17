@@ -20,3 +20,16 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      # End-to-end and accessibility (axe) tests against the production build;
+      # playwright.config.ts starts `npm run start` itself when CI is set.
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+        env:
+          # A throwaway value so the cron prewarm test can authenticate; not a real secret.
+          CRON_SECRET: ci-only-not-secret
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-results
+          path: tests/e2e/results
+          retention-days: 7

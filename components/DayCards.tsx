@@ -56,9 +56,9 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
                 {s.attribution && (
                   <p className="text-xs text-neutral-400 mt-1">
                     From{' '}
-                    <a className="hover:underline" href={s.attribution.url} target="_blank" rel="noreferrer">{s.attribution.source}: {s.attribution.title}</a>
+                    <a className="underline hover:no-underline" href={s.attribution.url} target="_blank" rel="noreferrer">{s.attribution.source}: {s.attribution.title}</a>
                     , licensed under{' '}
-                    <a className="hover:underline" href={s.attribution.licenseUrl} target="_blank" rel="license noreferrer">{s.attribution.license}</a>
+                    <a className="underline hover:no-underline" href={s.attribution.licenseUrl} target="_blank" rel="license noreferrer">{s.attribution.license}</a>
                   </p>
                 )}
                 {s.prayer && <p className="text-sm italic mt-1">“{s.prayer}”</p>}
@@ -98,7 +98,7 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
             {readings.alternatives.map((a, i) => (
               <span key={a.link}>
                 {i > 0 && ' · '}
-                <a className="text-emerald-400 hover:underline" href={a.link} target="_blank" rel="noreferrer">{a.title}</a>
+                <a className="text-emerald-400 underline hover:no-underline" href={a.link} target="_blank" rel="noreferrer">{a.title}</a>
               </span>
             ))}
           </p>
@@ -181,7 +181,7 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
               {history.map((h, i) => (
                 <li key={i} className="text-sm">
                   <span className="text-neutral-400">{historyLabel(h, date)}:</span> {h.text}{' '}
-                  {h.link && <a className="text-emerald-400 hover:underline" href={h.link} target="_blank" rel="noreferrer">Learn more</a>}
+                  {h.link && <a className="text-emerald-400 underline hover:no-underline" href={h.link} target="_blank" rel="noreferrer">Learn more</a>}
                 </li>
               ))}
             </ul>

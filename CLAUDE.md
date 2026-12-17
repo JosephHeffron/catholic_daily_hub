@@ -10,14 +10,14 @@ Node 22.x is required (`engines: >=22 <23`). Use npm (`npm ci`).
 npm run dev          # Next.js dev server on http://localhost:3000
 npm run build        # production build (CI runs this too)
 npm run lint         # eslint . (flat config in eslint.config.mjs)
-npm run typecheck    # next typegen && tsc --noEmit
+npm run typecheck    # next typegen && tsc --noEmit, then the service worker (sw/tsconfig.json)
 npm test             # vitest run (unit tests only: tests/unit/**/*.test.ts)
 npx vitest run tests/unit/easter.test.ts      # single test file
 npx vitest run -t "readings returns"          # single test by name
-npm run test:e2e     # Playwright; needs `npm run dev` running in another terminal (no webServer configured)
+npm run test:e2e     # Playwright + axe; starts `npm run dev` itself (or reuses one); with CI=1 it runs `npm run start`, so build first
 ```
 
-CI (`.github/workflows/ci.yml`, on pull requests and pushes to `master`) runs: `npm ci` → `npm audit --omit=dev --audit-level=high` → lint → typecheck → test → build. The Husky `pre-push` hook runs lint + typecheck + test. Husky install is skipped in CI via `is-ci` in the `prepare` script.
+CI (`.github/workflows/ci.yml`, on pull requests and pushes to `master`) runs: `npm ci` → `npm audit --omit=dev --audit-level=high` → lint → typecheck → test → build → Playwright e2e + axe accessibility checks against the production build (`CRON_SECRET` set to a throwaway value). The Husky `pre-push` hook runs lint + typecheck + test. Husky install is skipped in CI via `is-ci` in the `prepare` script.
 
 ## Architecture
 
@@ -51,13 +51,15 @@ Outbound requests go through `fetchWithTimeout` (`lib/utils/http.ts`), which add
 
 Unit tests run with `fetch` stubbed to fail (`vitest.setup.ts`), so a test that needs a response must mock it.
 
+**Site, PWA, sharing and feed.** Absolute URLs come from `siteUrl()` (`lib/config/site.ts`: `SITE_URL`, default `https://catholicdailyhub.vercel.app`), used by `metadataBase`, `app/sitemap.ts`, `app/robots.ts` and the feed. The manifest is `app/manifest.ts`, with icons in `public/icons/` (drawn from `public/icons/icon.svg`; `app/icon.svg` and `app/apple-icon.png` are the favicons). The service worker is `sw/sw.ts` (Serwist, network-first pages, `/offline` as the fallback). `app/serwist/[path]/route.ts` bundles it with esbuild and serves it at `/serwist/sw.js`. Only production registers it (`SerwistProvider` in `app/layout.tsx`), so test offline behaviour with `npm run build && npm run start`. `app/opengraph-image.tsx` draws today's celebration in its colour with `next/og`. `/feed.xml` (`features.ui.rssExport`, `lib/utils/feed.ts`) lists the last 7 days. It is built offline from the calendar and our own data, with only a link to the readings. Outside `getTodayBundle`, use the offline helpers (`liturgicalDayOffline`, `pickForDate`, `historyForDate`), not the adapters. Sentry (`instrumentation.ts`) loads only when `SENTRY_DSN` is set, reports server errors only, and collects nothing about visitors.
+
 **Caching (`lib/utils/cache.ts`):** in-memory Map, plus Upstash Redis lazily imported only when `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` are set. Pages/routes also use ISR (`revalidate = 900`).
 
 **Env validation:** `instrumentation.ts` validates env with zod (`lib/config/env.ts`) when the server starts; an invalid value (e.g. a bad `SITE_TIMEZONE`) stops startup, and a missing `CRON_SECRET` in production logs a warning.
 
 ## Roadmap
 
-Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Unit 8 (PWA, OG image, RSS export, axe + Playwright `webServer` in CI) is still open.
+Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Every unit of Phase 1 is done; "Not planned yet" lists what needs a decision first.
 
 ## Repo conventions / gotchas
 

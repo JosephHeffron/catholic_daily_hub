@@ -1,7 +1,5 @@
 import { test, expect } from '@playwright/test'
 
-// NOTE: Start the dev server separately: npm run dev
-
 const calendarPath = '/calendar/2025/10/20'
 
 test('homepage renders core cards', async ({ page }) => {

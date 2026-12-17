@@ -50,7 +50,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - Make the `/widgets` tiles real, using live data.
   - **History:** dated entries in `data/history.json`.
   - Add more quotes and catechism entries.
-- [ ] **Unit 8 — PWA, sharing image, RSS export, accessibility in CI.** (M)
+- [x] **Unit 8 — PWA, sharing image, RSS export, accessibility in CI.** (M)
   - **PWA:** real icons, plus a Serwist service worker with an offline page.
   - **Link sharing:** an OpenGraph image, and `metadataBase` set to the production domain.
   - **RSS:** `/feed.xml`, controlled by `features.ui.rssExport`.

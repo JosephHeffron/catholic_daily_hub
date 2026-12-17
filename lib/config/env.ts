@@ -9,6 +9,8 @@ const EnvSchema = z.object({
   SOURCE_READINGS_BASE_URL: z.string().optional().default('https://bible.usccb.org'),
   SOURCE_HOURS_BASE_URL: z.string().optional().default('https://universalis.com'),
   SENTRY_DSN: z.string().optional(),
+  // Absolute links (metadata, sitemap, RSS). Defaults to the production address.
+  SITE_URL: z.union([z.literal(''), z.string().url()]).optional(),
   // Decides what "today" is. Any IANA zone, e.g. America/Chicago.
   SITE_TIMEZONE: z
     .string()

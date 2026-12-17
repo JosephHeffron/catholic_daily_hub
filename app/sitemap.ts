@@ -1,7 +1,8 @@
 import type { MetadataRoute } from 'next'
+import { siteUrl } from '@/lib/config/site'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = 'https://catholic-daily-hub.example'
+  const base = siteUrl()
   return [
     { url: `${base}/`, lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
     { url: `${base}/about`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.3 },

@@ -11,7 +11,7 @@
     "build": "next build",
     "start": "next start -p 3000",
     "lint": "eslint .",
-    "typecheck": "next typegen && tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit && tsc --noEmit -p sw",
     "test": "vitest run",
     "test:unit": "vitest run",
     "test:e2e": "playwright test",
@@ -21,15 +21,19 @@
     "prepare": "node -e \"const isCI=require('is-ci'); if(isCI){console.log('husky install skipped in CI')}else{require('child_process').execSync('husky install',{stdio:'inherit'})}\""
   },
   "dependencies": {
+    "@sentry/nextjs": "11.28.0",
+    "@serwist/turbopack": "9.6.0",
     "@upstash/redis": "1.41.1",
     "fast-xml-parser": "^5.12.1",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "romcal": "1.3.0",
+    "serwist": "9.6.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.66.0",
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "16.3.3",
@@ -39,6 +43,7 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "5.2.0",
     "autoprefixer": "10.4.23",
+    "esbuild": "0.28.2",
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.3",
     "husky": "^9.1.6",
