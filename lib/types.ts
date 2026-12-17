@@ -56,14 +56,30 @@ export type SaintDay = {
   restricted?: boolean
 }
 
+export type HourLink = { name: string; link: string }
+
 export type HoursSummary = {
   date: string
-  lauds?: { title?: string; psalms?: string[]; antiphon?: string }
-  vespers?: { title?: string; psalms?: string[]; antiphon?: string }
-  audio?: { lauds?: string; vespers?: string }
+  /** Links to each Hour for the date (empty when the source does not serve the date yet). */
+  hours: HourLink[]
+  /** The main link: Morning Prayer for the date, or the source's page for today. */
   link?: string
+  /** Shown when there are no per-date links. */
+  note?: string
   restricted?: boolean
 }
+
+export type Novena = {
+  name: string
+  /** Day of the novena, 1–9. */
+  day: number
+  /** The feast it prepares for. */
+  feast: string
+  /** ISO date of the feast. */
+  feastDate: string
+}
+
+export type Prayer = { id: string; title: string; text: string; source?: string }
 
 export type HistoryEvent = { year: number; text: string; link?: string }
 
@@ -83,13 +99,15 @@ export type TodayBundle = {
   saint: SaintDay[]
   rosary: {
     set: 'Joyful' | 'Sorrowful' | 'Glorious' | 'Luminous'
-    items: { title: string; meditation: string; scriptureRef?: string }[]
+    items: { title: string; meditation: string; scriptureRef?: string; fruit?: string }[]
   }
   hours: HoursSummary
   history: HistoryEvent[]
   quote: { text: string; author: string; source?: string }
   catechism: { paragraph: string; number?: string; source?: string; restricted?: boolean }
-  devotions: { novenas: { name: string; day: number; link?: string }[] }
+  devotions: { novenas: Novena[] }
+  /** Prayer of the day (public-domain text). */
+  prayer: Prayer
   /** Latest headlines (not tied to the date). */
   news: NewsItem[]
 }

@@ -8,6 +8,7 @@ import { getByDate as getCatechism } from '@/lib/adapters/catechism'
 import { getActive as getNovenas } from '@/lib/adapters/novenas'
 import { getLatest as getNews } from '@/lib/adapters/news'
 import { mysteriesForDate } from '@/lib/utils/rosary'
+import { prayerForDate } from '@/lib/utils/prayers'
 import { simpleLiturgicalDay } from '@/lib/utils/seasons'
 import { usccbReadingsUrl } from '@/lib/utils/usccb'
 import { sources } from '@/lib/config/sources'
@@ -52,7 +53,7 @@ export async function getTodayBundle(date: Date): Promise<BundleResult> {
       restricted: true,
     })),
     section('saint', () => getSaint(date), () => []),
-    section('hours', () => getHours(date), () => ({ date: iso, restricted: true })),
+    section('hours', () => getHours(date), () => ({ date: iso, hours: [], restricted: true })),
     section('history', () => getHistory(date), () => []),
     section('quote', () => getQuote(date), () => ({ text: 'Pray, hope, and don’t worry.', author: 'St. Padre Pio' })),
     section('catechism', () => getCatechism(date), () => ({ paragraph: '', restricted: true })),
@@ -65,12 +66,13 @@ export async function getTodayBundle(date: Date): Promise<BundleResult> {
       liturgical,
       readings,
       saint,
-      rosary: mysteriesForDate(date),
+      rosary: mysteriesForDate(date, liturgical.season),
       hours,
       history,
       quote,
       catechism,
       devotions: { novenas },
+      prayer: prayerForDate(date, liturgical.season),
       news,
     },
     failed,

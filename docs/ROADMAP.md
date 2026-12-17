@@ -40,7 +40,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - Add `lib/adapters/news.ts`, which reads RSS from Vatican News, CNA and National Catholic Register (confirm the feed URLs while building).
   - Show headline, source, date and link only, de-duplicated, the 6–8 newest, cached for an hour.
   - Add a "Catholic News" card.
-- [ ] **Unit 6 — Prayers and devotions.** (M)
+- [x] **Unit 6 — Prayers and devotions.** (M)
   - **Prayer of the day:** public-domain prayers chosen by season.
   - **Angelus:** a countdown with an optional notification.
   - **Novenas:** work out which are running from the liturgical calendar.

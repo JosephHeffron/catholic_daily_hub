@@ -1,40 +1,49 @@
 type RosarySet = 'Joyful' | 'Sorrowful' | 'Glorious' | 'Luminous'
 
-const sets: Record<RosarySet, { title: string; meditation: string; scriptureRef?: string }[]> = {
+type Mystery = { title: string; meditation: string; scriptureRef?: string; fruit?: string }
+
+// Meditations are our own; the fruit of each mystery is the traditional one.
+const sets: Record<RosarySet, Mystery[]> = {
   Joyful: [
-    { title: 'The Annunciation', meditation: 'Mary says yes to God’s plan with humble faith.', scriptureRef: 'Lk 1:26-38' },
-    { title: 'The Visitation', meditation: 'Elizabeth rejoices; we serve with joy.', scriptureRef: 'Lk 1:39-56' },
-    { title: 'The Nativity', meditation: 'Christ is born in poverty—embrace simplicity.', scriptureRef: 'Lk 2:1-20' },
-    { title: 'The Presentation', meditation: 'Jesus is offered to the Father; we offer our lives.', scriptureRef: 'Lk 2:22-38' },
-    { title: 'Finding in the Temple', meditation: 'Seek Jesus diligently; find Him in the Father’s house.', scriptureRef: 'Lk 2:41-52' },
+    { title: 'The Annunciation', meditation: 'Mary hears the angel and says yes before she understands everything. Ask for the grace to say yes to God today.', scriptureRef: 'Lk 1:26-38', fruit: 'Humility' },
+    { title: 'The Visitation', meditation: 'Carrying Christ, Mary hurries to serve her cousin, and John leaps for joy. Bring Christ to someone who needs help.', scriptureRef: 'Lk 1:39-56', fruit: 'Love of neighbor' },
+    { title: 'The Nativity', meditation: 'The Son of God is laid in a manger. God comes close in poverty and in small things.', scriptureRef: 'Lk 2:1-20', fruit: 'Poverty of spirit' },
+    { title: 'The Presentation', meditation: 'Mary and Joseph keep the law and offer Jesus to the Father; Simeon sees the salvation he waited for.', scriptureRef: 'Lk 2:22-38', fruit: 'Obedience' },
+    { title: 'The Finding in the Temple', meditation: 'After three days of searching, they find Jesus in his Father’s house. Seek him there when he seems lost.', scriptureRef: 'Lk 2:41-52', fruit: 'Piety' },
   ],
   Sorrowful: [
-    { title: 'Agony in the Garden', meditation: 'Stay with Jesus in His hour of trial.', scriptureRef: 'Mt 26:36-46' },
-    { title: 'Scourging at the Pillar', meditation: 'He bears wounds for our healing.', scriptureRef: 'Jn 19:1' },
-    { title: 'Crowning with Thorns', meditation: 'The King embraces mockery to redeem pride.', scriptureRef: 'Mt 27:27-31' },
-    { title: 'Carrying of the Cross', meditation: 'Take up your cross daily and follow Him.', scriptureRef: 'Lk 23:26-32' },
-    { title: 'Crucifixion', meditation: 'Love to the end; mercy flows from the Cross.', scriptureRef: 'Lk 23:33-49' },
+    { title: 'The Agony in the Garden', meditation: 'Jesus prays, “not my will but yours,” while his friends sleep. Stay awake with him one hour.', scriptureRef: 'Mt 26:36-46', fruit: 'Conformity to God’s will' },
+    { title: 'The Scourging at the Pillar', meditation: 'He bears the blows in silence; by his wounds we are healed.', scriptureRef: 'Jn 19:1', fruit: 'Purity' },
+    { title: 'The Crowning with Thorns', meditation: 'The King of kings is mocked with a crown of thorns. Offer him the pride that wants to be admired.', scriptureRef: 'Mt 27:27-31', fruit: 'Courage' },
+    { title: 'The Carrying of the Cross', meditation: 'Jesus falls and rises again; Simon helps him carry the cross. Take up today’s cross and follow.', scriptureRef: 'Lk 23:26-32', fruit: 'Patience' },
+    { title: 'The Crucifixion', meditation: 'Jesus forgives his executioners and gives us his Mother. Love goes all the way to the end.', scriptureRef: 'Lk 23:33-49', fruit: 'Perseverance' },
   ],
   Glorious: [
-    { title: 'Resurrection', meditation: 'Christ is risen; hope prevails.', scriptureRef: 'Mt 28' },
-    { title: 'Ascension', meditation: 'Our homeland is in heaven.', scriptureRef: 'Acts 1:6-11' },
-    { title: 'Descent of the Spirit', meditation: 'Come, Holy Spirit—ignite the Church.', scriptureRef: 'Acts 2' },
-    { title: 'Assumption of Mary', meditation: 'Mary shares in her Son’s victory.', scriptureRef: '' },
-    { title: 'Coronation of Mary', meditation: 'Queen of Heaven, lead us to Jesus.', scriptureRef: '' },
+    { title: 'The Resurrection', meditation: 'The tomb is empty: death does not have the last word. Live today in that hope.', scriptureRef: 'Mt 28:1-10', fruit: 'Faith' },
+    { title: 'The Ascension', meditation: 'Jesus returns to the Father and sends his disciples out. Our home is with him.', scriptureRef: 'Acts 1:6-11', fruit: 'Hope' },
+    { title: 'The Descent of the Holy Spirit', meditation: 'With Mary in the upper room, the frightened apostles receive the Spirit and go out to preach.', scriptureRef: 'Acts 2:1-13', fruit: 'Love of God' },
+    { title: 'The Assumption of Mary', meditation: 'Mary is taken body and soul into heaven: what God promises us, he has done for her.', scriptureRef: 'Lk 1:46-55', fruit: 'Grace of a happy death' },
+    { title: 'The Coronation of Mary', meditation: 'The Mother of the King is crowned Queen of heaven and earth. She prays for us still.', scriptureRef: 'Rev 12:1', fruit: 'Trust in Mary’s intercession' },
   ],
   Luminous: [
-    { title: 'Baptism in the Jordan', meditation: 'Beloved children in the Son.', scriptureRef: 'Mt 3:13-17' },
-    { title: 'Wedding at Cana', meditation: 'Do whatever He tells you.', scriptureRef: 'Jn 2:1-12' },
-    { title: 'Proclamation of the Kingdom', meditation: 'Repent, believe, and live the Beatitudes.', scriptureRef: 'Mk 1:14-15' },
-    { title: 'Transfiguration', meditation: 'Listen to Him—the Beloved Son.', scriptureRef: 'Lk 9:28-36' },
-    { title: 'Institution of the Eucharist', meditation: 'This is my Body—love poured out.', scriptureRef: 'Lk 22:14-20' },
+    { title: 'The Baptism in the Jordan', meditation: 'The Father calls Jesus his beloved Son. In baptism we too are his beloved children.', scriptureRef: 'Mt 3:13-17', fruit: 'Openness to the Holy Spirit' },
+    { title: 'The Wedding at Cana', meditation: 'Mary notices what is missing and tells the servants, “Do whatever he tells you.”', scriptureRef: 'Jn 2:1-12', fruit: 'To Jesus through Mary' },
+    { title: 'The Proclamation of the Kingdom', meditation: 'Jesus calls everyone to repent and believe the good news. Turn back to him today.', scriptureRef: 'Mk 1:14-15', fruit: 'Repentance' },
+    { title: 'The Transfiguration', meditation: 'On the mountain the disciples see his glory and hear, “Listen to him.”', scriptureRef: 'Lk 9:28-36', fruit: 'Desire for holiness' },
+    { title: 'The Institution of the Eucharist', meditation: 'At the Last Supper Jesus gives himself as food: “This is my body, given for you.”', scriptureRef: 'Lk 22:14-20', fruit: 'Adoration' },
   ],
 }
 
-export function rosarySetForDate(d: Date): RosarySet {
+/**
+ * The usual weekly cycle. With a season given, Sundays follow the custom of
+ * praying the Joyful mysteries in Advent and Christmas and the Sorrowful in Lent.
+ */
+export function rosarySetForDate(d: Date, season?: string): RosarySet {
   const day = d.getDay() // 0 Sun - 6 Sat
   switch (day) {
     case 0:
+      if (season === 'Advent' || season === 'Christmas') return 'Joyful'
+      if (season === 'Lent') return 'Sorrowful'
       return 'Glorious'
     case 1:
       return 'Joyful'
@@ -52,12 +61,12 @@ export function rosarySetForDate(d: Date): RosarySet {
   }
 }
 
-export function rosaryForDate(d: Date) {
-  const set = rosarySetForDate(d)
+export function rosaryForDate(d: Date, season?: string) {
+  const set = rosarySetForDate(d, season)
   return { set, items: sets[set] }
 }
 
 // Backward-compatible alias used by pages and API
-export function mysteriesForDate(d: Date) {
-  return rosaryForDate(d)
+export function mysteriesForDate(d: Date, season?: string) {
+  return rosaryForDate(d, season)
 }
