@@ -184,6 +184,9 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
             </li>
           ))}
         </ol>
+        <Link className="mt-3 inline-block text-link hover:underline text-sm" href={`/rosary/${rosary.set.toLowerCase()}`}>
+          Pray the Rosary step by step
+        </Link>
       </section>
 
       <section className="card p-4" aria-labelledby="hours">

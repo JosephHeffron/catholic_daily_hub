@@ -82,5 +82,6 @@ describe('month paths', () => {
   it('the sitemap lists 25 months around today', () => {
     const months = sitemap().filter(e => /\/calendar\/\d{4}\/\d{2}$/.test(e.url))
     expect(months).toHaveLength(25)
+    expect(sitemap().filter(e => e.url.includes('/rosary/'))).toHaveLength(4)
   })
 })
