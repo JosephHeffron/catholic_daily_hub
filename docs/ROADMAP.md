@@ -1,0 +1,62 @@
+# Roadmap
+
+Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons behind each unit, and the owner's request word for word, are in [`docs/owner-requests/2026-12-17.md`](owner-requests/2026-12-17.md).
+
+**Ground rules for every unit**
+- **Copyright:** show references, headlines, links and our own writing only. Never republish copyrighted verse text, bios or articles. Open-licence summaries (such as Wikipedia, CC BY-SA) must show attribution and a link.
+- **Fallbacks:** adapters never throw. If a source is down, the card shows a fallback with `restricted: true` and the site still renders.
+- **Checks:** CI (lint, typecheck, test, build) must pass, and new cards are checked against real data on the Vercel preview before merging.
+
+## Phase 1 — Owner requests (2026-12)
+
+3 requests → 9 units.
+
+- [x] **Unit 0 — Roadmap in the repo.** This file and the triage log.
+- [ ] **Unit 1 — Security and framework upgrade.** (L)
+  - Upgrade to Next 16 and React 19. Use a flat ESLint config, since `next lint` is removed. Bump Vitest and Testing Library to match.
+  - Changes the upgrade forces: calendar route params become a Promise, and `middleware.ts` becomes `proxy.ts`. Remove `swcMinify` and `experimental.serverActions` from `next.config.mjs`.
+  - Remove the unused `next-pwa`, `next-intl` and `zustand`.
+  - Hardening:
+    - Limit `images.remotePatterns` to an explicit list of hosts.
+    - Remove `'unsafe-eval'` from the CSP in production.
+    - Give the rate limiter a real `matcher` (`/api/:path*`).
+    - Fill in the `SECURITY.md` contact.
+  - Automation: add Dependabot for npm and Actions, run CI on pushes to `master`, and fail CI on `npm audit --omit=dev --audit-level=high`.
+  - **Done when:** `npm audit --omit=dev` shows no high or critical issues.
+- [ ] **Unit 2 — The site refreshes itself daily.** (M)
+  - Add `getTodayBundle(date)` in `lib/today.ts` and use it on every page and route that currently copies the adapter calls.
+  - Work out "today" in `SITE_TIMEZONE` (default `America/New_York`), and read `?date=` as a local date.
+  - Add a `vercel.json` cron that calls `/api/cron/prewarm`, protected by `CRON_SECRET`. After warming the caches it calls `revalidatePath('/')`.
+  - Wire `lib/config/env.ts` into startup.
+  - Fix the README, which documents `REDIS_URL` although the cache uses the `UPSTASH_*` variables.
+- [ ] **Unit 3 — Real liturgical day and saint of the day.** (M)
+  - Compute season, rank, colour and feasts with `romcal`. Keep `simpleLiturgicalDay` as the fallback, and fix its Advent start.
+  - The saint comes from the day's celebration, with an attributed Wikipedia summary and a link to a Catholic source. A weekday with no saint shows "Weekday in <season>".
+- [ ] **Unit 4 — Real reading references.** (M)
+  - Read the day's citations from the USCCB readings page: first reading, psalm and refrain, second reading, Gospel.
+  - Link to that exact page. Never store or show the verse text.
+  - The reflection stays our own writing, rotated by season from `data/reflections.json`.
+- [ ] **Unit 5 — Catholic news headlines.** (M)
+  - Add `lib/adapters/news.ts`, which reads RSS from Vatican News, CNA and National Catholic Register (confirm the feed URLs while building).
+  - Show headline, source, date and link only, de-duplicated, the 6–8 newest, cached for an hour.
+  - Add a "Catholic News" card.
+- [ ] **Unit 6 — Prayers and devotions.** (M)
+  - **Prayer of the day:** public-domain prayers chosen by season.
+  - **Angelus:** a countdown with an optional notification.
+  - **Novenas:** work out which are running from the liturgical calendar.
+  - **Liturgy of the Hours:** link to the real page for the date and remove the fake audio links.
+  - **Rosary:** add meditations we write ourselves.
+- [ ] **Unit 7 — Widgets and "On this day".** (M)
+  - Make the `/widgets` tiles real, using live data.
+  - **History:** dated entries in `data/history.json`.
+  - Add more quotes and catechism entries.
+- [ ] **Unit 8 — PWA, sharing image, RSS export, accessibility in CI.** (M)
+  - **PWA:** real icons, plus a Serwist service worker with an offline page.
+  - **Link sharing:** an OpenGraph image, and `metadataBase` set to the production domain.
+  - **RSS:** `/feed.xml`, controlled by `features.ui.rssExport`.
+  - **Testing:** axe accessibility checks in Playwright, and `webServer` in the Playwright config so the end-to-end tests run in CI.
+  - **Error tracking:** Sentry stays optional, behind `SENTRY_DSN`.
+
+## Not planned yet
+
+- **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation, so it needs an architecture decision first.

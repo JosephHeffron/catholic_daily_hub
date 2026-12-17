@@ -1,6 +1,8 @@
 # Catholic Daily Hub
 
-A production-ready Next.js 14 (App Router) + TypeScript + Tailwind web app that aggregates daily Catholic content with graceful fallbacks. 
+A production-ready Next.js 14 (App Router) + TypeScript + Tailwind web app that aggregates daily Catholic content with graceful fallbacks.
+
+Planned work is tracked in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Getting Started
 
