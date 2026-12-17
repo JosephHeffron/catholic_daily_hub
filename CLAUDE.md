@@ -35,7 +35,9 @@ Next.js 16 (React 19) App Router app that assembles a daily bundle of Catholic c
 
 **"Today" and the daily refresh.** Dates are calendar days in `SITE_TIMEZONE` (default `America/New_York`): use `todayInZone()` / `parseISODate()` / `parseCalendarDate()` from `lib/utils/date.ts`, never `new Date()` or `new Date('YYYY-MM-DD')` (the server runs in UTC). `vercel.json` runs `/api/cron/prewarm` at `10 5 * * *` UTC; it requires `Authorization: Bearer $CRON_SECRET` (`lib/cron.ts`; without a secret it is open only outside production), warms 7 days of caches and calls `revalidatePath('/')`. Pages also `revalidate = 900`.
 
-**Pure utilities** in `lib/utils/` (`easter.ts`, `seasons.ts`, `rosary.ts`, `date.ts`) hold the liturgical-calendar logic and are what most unit tests cover.
+**Pure utilities** in `lib/utils/` (`easter.ts`, `seasons.ts`, `rosary.ts`, `date.ts`, `calendar.ts`, `saints.ts`) hold the liturgical-calendar logic and are what most unit tests cover.
+
+**Liturgical calendar.** `lib/utils/calendar.ts` computes the US General Roman Calendar offline with `romcal` 1.3 (pinned; v3 is still pre-release; local types in `types/romcal.d.ts`), with Ascension moved to Sunday. It feeds the liturgical adapter and the saint adapter. `simpleLiturgicalDay` (`seasons.ts`) is the season-only fallback; a unit test checks it agrees with romcal on every day of 2025–2027. The saint adapter adds a Wikipedia REST summary excerpt, which is CC BY-SA, so it must keep its `attribution` (shown on the card), and links to Vatican News's saints page for the date. A day with no saint returns one `kind: 'day'` entry ("Weekday in <season>", or the Sunday's name).
 
 **Caching (`lib/utils/cache.ts`):** in-memory Map, plus Upstash Redis lazily imported only when `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` are set (`REDIS_URL` is not used by the cache despite what the README says). Pages/routes also use ISR (`revalidate = 900`).
 

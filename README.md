@@ -30,9 +30,7 @@ Copy .env.example to .env.local and set values for your environment:
 - CRON_SECRET=         # required in production for the daily refresh (see below)
 - RATE_LIMIT=          # e.g., "100/m" to enable per-IP rate limiting on /api/* (optional)
 - UPSTASH_REDIS_REST_URL= / UPSTASH_REDIS_REST_TOKEN=  # optional; shared cache across instances
-- SOURCE_LITURGICAL_API_URL=
 - SOURCE_READINGS_BASE_URL=https://bible.usccb.org
-- SOURCE_SAINTS_BASE_URL=
 - SOURCE_HOURS_BASE_URL=https://universalis.com
 - SENTRY_DSN=          # optional
 

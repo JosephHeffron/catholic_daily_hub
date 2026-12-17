@@ -6,9 +6,7 @@ const EnvSchema = z.object({
   RATE_LIMIT: z.string().optional().default(''),
   UPSTASH_REDIS_REST_URL: z.string().optional(),
   UPSTASH_REDIS_REST_TOKEN: z.string().optional(),
-  SOURCE_LITURGICAL_API_URL: z.string().optional().default(''),
   SOURCE_READINGS_BASE_URL: z.string().optional().default('https://bible.usccb.org'),
-  SOURCE_SAINTS_BASE_URL: z.string().optional().default(''),
   SOURCE_HOURS_BASE_URL: z.string().optional().default('https://universalis.com'),
   SENTRY_DSN: z.string().optional(),
   // Decides what "today" is. Any IANA zone, e.g. America/Chicago.

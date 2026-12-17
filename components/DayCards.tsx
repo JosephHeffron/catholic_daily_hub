@@ -1,6 +1,15 @@
 import { toISODate } from '@/lib/utils/date'
 import type { TodayBundle } from '@/lib/types'
 
+const COLOR_DOT: Record<TodayBundle['liturgical']['color'], string> = {
+  green: 'bg-green-600',
+  white: 'bg-white',
+  red: 'bg-red-600',
+  violet: 'bg-violet-600',
+  rose: 'bg-pink-400',
+  black: 'bg-black border border-neutral-600',
+}
+
 type Props = {
   bundle: TodayBundle
   date: Date
@@ -18,11 +27,18 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
       <section className="card p-4" aria-labelledby="liturgical">
-        <h2 id="liturgical" className="text-xl font-semibold">{liturgical.season} — {liturgical.rank}</h2>
-        <p className="text-sm text-neutral-400">{showDate ? `${toISODate(date)} • ` : ''}Color: {liturgical.color}</p>
+        <h2 id="liturgical" className="text-xl font-semibold">
+          {liturgical.season}{liturgical.week ? ` · Week ${liturgical.week}` : ''}
+        </h2>
+        <p className="text-sm text-neutral-400">
+          {showDate ? `${toISODate(date)} • ` : ''}
+          <span className={`inline-block h-3 w-3 rounded-full align-middle mr-1 ${COLOR_DOT[liturgical.color]}`} aria-hidden="true" />
+          Color: {liturgical.color}
+          {liturgical.cycle ? ` • Sunday readings: ${liturgical.cycle}` : ''}
+        </p>
         <ul className="mt-2 list-disc pl-5">
           {liturgical.celebrations.map((c, i) => (
-            <li key={i}>{c.title}{c.type ? ` — ${c.type}` : ''}</li>
+            <li key={i}>{c.title}{c.type ? <span className="text-sm text-neutral-400"> — {c.type}</span> : null}</li>
           ))}
         </ul>
       </section>
@@ -37,9 +53,19 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
               <li key={i} className="border-t border-neutral-800 pt-2 first:border-t-0 first:pt-0">
                 <p className="font-medium">{s.name}</p>
                 <p className="text-sm text-neutral-300">{s.bio}</p>
+                {s.attribution && (
+                  <p className="text-xs text-neutral-400 mt-1">
+                    From{' '}
+                    <a className="hover:underline" href={s.attribution.url} target="_blank" rel="noreferrer">{s.attribution.source}: {s.attribution.title}</a>
+                    , licensed under{' '}
+                    <a className="hover:underline" href={s.attribution.licenseUrl} target="_blank" rel="license noreferrer">{s.attribution.license}</a>
+                  </p>
+                )}
                 {s.prayer && <p className="text-sm italic mt-1">“{s.prayer}”</p>}
                 {s.link && (
-                  <a className="text-emerald-400 hover:underline text-sm" href={s.link} target="_blank" rel="noreferrer">Read more</a>
+                  <a className="text-emerald-400 hover:underline text-sm" href={s.link} target="_blank" rel="noreferrer">
+                    {s.kind === 'day' ? 'Saints remembered today (Vatican News)' : 'Read more at Vatican News'}
+                  </a>
                 )}
               </li>
             ))}

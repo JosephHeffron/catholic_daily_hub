@@ -29,7 +29,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - Add a `vercel.json` cron that calls `/api/cron/prewarm`, protected by `CRON_SECRET`. After warming the caches it calls `revalidatePath('/')`.
   - Wire `lib/config/env.ts` into startup.
   - Fix the README, which documents `REDIS_URL` although the cache uses the `UPSTASH_*` variables.
-- [ ] **Unit 3 — Real liturgical day and saint of the day.** (M)
+- [x] **Unit 3 — Real liturgical day and saint of the day.** (M)
   - Compute season, rank, colour and feasts with `romcal`. Keep `simpleLiturgicalDay` as the fallback, and fix its Advent start.
   - The saint comes from the day's celebration, with an attributed Wikipedia summary and a link to a Catholic source. A weekday with no saint shows "Weekday in <season>".
 - [ ] **Unit 4 — Real reading references.** (M)
