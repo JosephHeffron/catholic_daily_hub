@@ -1,7 +1,9 @@
 import { ImageResponse } from 'next/og'
 import { SITE_NAME } from '@/lib/config/site'
 import { todayInZone } from '@/lib/utils/date'
-import { COLOR_HEX, liturgicalDayOffline } from '@/lib/utils/liturgicalDay'
+import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
+import { LITURGICAL, NEUTRALS } from '@/lib/theme'
+import { liturgicalDayOffline } from '@/lib/utils/liturgicalDay'
 
 export const alt = `${SITE_NAME}: today's liturgical day`
 export const size = { width: 1200, height: 630 }
@@ -16,12 +18,14 @@ export default function OpengraphImage() {
   const date = todayInZone()
   const day = liturgicalDayOffline(date)
   const title = day.celebrations[0]?.title ?? day.season
-  const color = COLOR_HEX[day.color]
+  // The site's dark theme, with the band in the day's colour (as on the site's header).
+  const lit = LITURGICAL.light[day.color]
+  const n = NEUTRALS.dark
   const when = DATE.format(new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate())))
 
   return new ImageResponse(
     (
-      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: '#0a0a0a', color: '#f5f5f5', padding: 72, borderLeft: `24px solid ${color}` }}>
+      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: n.page, color: n.fg, padding: 72, borderLeft: `24px solid ${lit.band}` }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 24 }}>
           <div style={{ display: 'flex', position: 'relative', width: 64, height: 64 }}>
             <div style={{ position: 'absolute', left: 24, top: 0, width: 16, height: 64, background: '#d4a72c', borderRadius: 3 }} />
@@ -30,14 +34,14 @@ export default function OpengraphImage() {
           <div style={{ fontSize: 44, fontWeight: 700 }}>{SITE_NAME}</div>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-          <div style={{ fontSize: 32, color: '#a3a3a3' }}>{when}</div>
+          <div style={{ fontSize: 32, color: n.muted }}>{when}</div>
           <div style={{ fontSize: title.length > 48 ? 56 : 68, fontWeight: 700, lineHeight: 1.1 }}>{title}</div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 30, color: '#d4d4d4' }}>
-            <div style={{ width: 28, height: 28, borderRadius: 14, background: color, border: '2px solid #525252' }} />
-            <div style={{ textTransform: 'capitalize' }}>{`${day.season} · ${day.color}`}</div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 20, fontSize: 30, color: n.soft }}>
+            <div style={{ display: 'flex', background: lit.band, color: lit.ink, borderRadius: 999, padding: '6px 22px', fontWeight: 700 }}>{COLOR_LABEL[day.color]}</div>
+            <div>{`${RANK_LABEL[day.rank]} · ${day.season}`}</div>
           </div>
         </div>
-        <div style={{ fontSize: 28, color: '#a3a3a3' }}>Readings, saints, prayers and news, refreshed every morning.</div>
+        <div style={{ fontSize: 28, color: n.muted }}>Readings, saints, prayers and news, refreshed every morning.</div>
       </div>
     ),
     size,

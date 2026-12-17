@@ -8,5 +8,5 @@ export const revalidate = 900
 export default async function TodayPage() {
   const date = todayInZone()
   const { bundle } = await getTodayBundle(date)
-  return <DayCards bundle={bundle} date={date} isToday showDate />
+  return <DayCards bundle={bundle} date={date} isToday />
 }

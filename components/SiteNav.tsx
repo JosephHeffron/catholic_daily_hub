@@ -12,7 +12,7 @@ export default function SiteNav() {
       <ul className="flex flex-wrap gap-4 text-sm">
         {LINKS.map(l => (
           <li key={l.href}>
-            <Link href={l.href} className="text-emerald-400 underline-offset-4 hover:underline">
+            <Link href={l.href} className="text-link underline-offset-4 hover:underline">
               {l.label}
             </Link>
           </li>

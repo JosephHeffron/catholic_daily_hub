@@ -59,3 +59,15 @@ test('api/today rejects an invalid date', async ({ request }) => {
   const res = await request.get('/api/today?date=2026-02-30')
   expect(res.status()).toBe(400)
 })
+
+test('the hero card names the day and takes its liturgical colour', async ({ page }) => {
+  await page.goto('/calendar/2026/12/13') // Gaudete Sunday
+  const hero = page.getByRole('region', { name: '3rd Sunday of Advent' })
+  await expect(hero).toBeVisible()
+  await expect(hero.getByText('Sunday, December 13, 2026')).toBeVisible()
+  await expect(hero.getByText('Rose', { exact: true })).toBeVisible()
+  await expect(page.locator('[data-lit="rose"]').first()).toBeVisible()
+  // Readings come straight after the hero.
+  const headings = await page.locator('main h2').allTextContents()
+  expect(headings.slice(0, 3)).toEqual(['3rd Sunday of Advent', 'Mass Readings', 'Saint / Feast of the Day'])
+})

@@ -2,14 +2,26 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Colours come from lib/theme.ts (injected in app/layout.tsx). */
 :root {
-  color-scheme: dark;
+  color-scheme: light dark;
+}
+
+@layer base {
+  h1, h2, h3 {
+    @apply font-serif;
+  }
 }
 
 .card {
-  @apply bg-neutral-900/70 backdrop-blur rounded-2xl border border-neutral-800 shadow-lg;
+  @apply bg-surface rounded-2xl border border-line shadow-sm;
+}
+
+/* Prayer texts, the rosary and quotes: the serif, with room to breathe. */
+.prayer {
+  @apply font-serif text-[1.05rem] leading-relaxed;
 }
 
 .skeleton {
-  @apply animate-pulse bg-neutral-800 rounded;
+  @apply animate-pulse bg-inset rounded;
 }

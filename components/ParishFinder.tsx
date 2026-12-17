@@ -149,7 +149,7 @@ export default function ParishFinder() {
         </h3>
         <form onSubmit={onSubmit} className="flex flex-wrap items-end gap-3">
           <div className="flex flex-col">
-            <label htmlFor="parish-q" className="text-sm text-neutral-300">
+            <label htmlFor="parish-q" className="text-sm text-soft">
               ZIP code or city
             </label>
             <input
@@ -162,18 +162,18 @@ export default function ParishFinder() {
               value={query}
               onChange={e => setQuery(e.target.value)}
               maxLength={100}
-              className="mt-1 w-56 rounded-lg border border-neutral-700 bg-neutral-950 px-3 py-2"
+              className="mt-1 w-56 rounded-lg border border-line bg-page px-3 py-2"
             />
           </div>
           <div className="flex flex-col">
-            <label htmlFor="parish-radius" className="text-sm text-neutral-300">
+            <label htmlFor="parish-radius" className="text-sm text-soft">
               Within
             </label>
             <select
               id="parish-radius"
               value={radius}
               onChange={e => setRadius(Number(e.target.value))}
-              className="mt-1 rounded-lg border border-neutral-700 bg-neutral-950 px-3 py-2"
+              className="mt-1 rounded-lg border border-line bg-page px-3 py-2"
             >
               {RADII.map(r => (
                 <option key={r} value={r}>
@@ -185,7 +185,7 @@ export default function ParishFinder() {
           <button
             type="submit"
             disabled={busy}
-            className="rounded-lg bg-emerald-700 px-4 py-2 font-medium text-white hover:bg-emerald-600 disabled:opacity-60"
+            className="rounded-lg bg-lit px-4 py-2 font-medium text-lit-ink hover:opacity-90 disabled:opacity-60"
           >
             Search
           </button>
@@ -193,18 +193,18 @@ export default function ParishFinder() {
             type="button"
             disabled={busy}
             onClick={useLocation}
-            className="rounded-lg border border-neutral-600 px-4 py-2 hover:bg-neutral-800 disabled:opacity-60"
+            className="rounded-lg border border-line px-4 py-2 hover:bg-inset disabled:opacity-60"
           >
             Use my location
           </button>
         </form>
-        <p className="text-xs text-neutral-400">
+        <p className="text-xs text-muted">
           Your location is used once for this search, rounded to about a kilometre, and never
           stored.
         </p>
       </section>
 
-      <p role="status" aria-live="polite" className="text-sm text-neutral-300">
+      <p role="status" aria-live="polite" className="text-sm text-soft">
         {status}
       </p>
 
@@ -245,14 +245,14 @@ function ParishCard({
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <Heading className="font-semibold">{parish.name}</Heading>
         {typeof parish.distanceMiles === 'number' && (
-          <span className="text-sm text-neutral-400">{parish.distanceMiles} mi</span>
+          <span className="text-sm text-muted">{parish.distanceMiles} mi</span>
         )}
       </div>
-      {parish.address && <p className="text-sm text-neutral-300">{parish.address}</p>}
+      {parish.address && <p className="text-sm text-soft">{parish.address}</p>}
       <p className="text-sm">
         {parish.website && (
           <a
-            className="text-emerald-400 underline hover:no-underline"
+            className="text-link underline hover:no-underline"
             href={parish.website}
             target="_blank"
             rel="noreferrer"
@@ -260,19 +260,19 @@ function ParishCard({
             Parish website
           </a>
         )}
-        {parish.website && parish.phone && <span className="text-neutral-500"> · </span>}
+        {parish.website && parish.phone && <span className="text-muted"> · </span>}
         {parish.phone && (
           <a
-            className="text-emerald-400 underline hover:no-underline"
+            className="text-link underline hover:no-underline"
             href={`tel:${parish.phone.replace(/[^\d+]/g, '')}`}
           >
             {parish.phone}
           </a>
         )}
-        {(parish.website || parish.phone) && <span className="text-neutral-500"> · </span>}
+        {(parish.website || parish.phone) && <span className="text-muted"> · </span>}
         {/* Link only: we never copy MassTimes.org's listings. */}
         <a
-          className="text-emerald-400 underline hover:no-underline"
+          className="text-link underline hover:no-underline"
           href={MASS_TIMES_DIRECTORY}
           target="_blank"
           rel="noreferrer"
@@ -286,7 +286,7 @@ function ParishCard({
           aria-expanded={open}
           aria-controls={panelId}
           onClick={() => setOpen(o => !o)}
-          className="rounded-lg border border-neutral-600 px-3 py-1.5 text-sm hover:bg-neutral-800"
+          className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset"
         >
           {open ? 'Hide times' : 'Mass & confession times'}
         </button>
@@ -294,7 +294,7 @@ function ParishCard({
           type="button"
           onClick={() => setStored(isMine ? null : parish)}
           aria-pressed={isMine}
-          className="rounded-lg border border-neutral-600 px-3 py-1.5 text-sm hover:bg-neutral-800"
+          className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset"
         >
           {isMine ? '★ My parish (remove)' : 'Set as my parish'}
         </button>
@@ -355,14 +355,14 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
   const data = useDetails(parish.id)
   if (!data) {
     return (
-      <p role="status" className="text-sm text-neutral-300">
+      <p role="status" className="text-sm text-soft">
         Reading the parish website… (the first look can take up to half a minute)
       </p>
     )
   }
   if ('error' in data)
     return (
-      <p role="status" className="text-sm text-neutral-300">
+      <p role="status" className="text-sm text-soft">
         {data.error}
       </p>
     )
@@ -379,9 +379,9 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
 
   return (
     <div className="space-y-4 text-sm">
-      {data.status !== 'ok' && <p className="text-neutral-300">{STATUS_TEXT[data.status]}</p>}
+      {data.status !== 'ok' && <p className="text-soft">{STATUS_TEXT[data.status]}</p>}
       {data.parish.serviceTimes && (
-        <p className="text-neutral-300">
+        <p className="text-soft">
           <span className="font-medium">Listed in OpenStreetMap:</span> {data.parish.serviceTimes}
         </p>
       )}
@@ -389,7 +389,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
       {s && (
         <>
           {(byRules || s.confidence === 'low') && (
-            <p className="rounded-lg border border-amber-700 bg-amber-950/40 p-2 text-amber-200">
+            <p className="rounded-lg border border-amber-600 bg-amber-50 p-2 text-amber-900 dark:border-amber-700 dark:bg-amber-950/40 dark:text-amber-200">
               {byRules
                 ? 'These times were picked out of the website by simple pattern matching, so they may be incomplete or wrong.'
                 : 'The website was unclear about its schedule, so these times may be incomplete.'}
@@ -427,7 +427,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
       <div>
         <h5 className="font-medium">Holy days of obligation</h5>
         {s && (s.holyDayMasses.length > 0 || s.holyDayNote) && (
-          <p className="text-neutral-300">
+          <p className="text-soft">
             This parish:{' '}
             {[
               s.holyDayMasses
@@ -442,8 +442,8 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
         <ul className="mt-1 space-y-1">
           {nextHolyDays.map(h => (
             <li key={h.date}>
-              <span className="text-neutral-300">{formatDate(h.date)}:</span> {h.name}
-              {h.note && <span className="block text-xs text-neutral-400">{h.note}</span>}
+              <span className="text-soft">{formatDate(h.date)}:</span> {h.name}
+              {h.note && <span className="block text-xs text-muted">{h.note}</span>}
             </li>
           ))}
         </ul>
@@ -456,7 +456,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
             {data.news.map(n => (
               <li key={n.link}>
                 <a
-                  className="text-emerald-400 underline hover:no-underline"
+                  className="text-link underline hover:no-underline"
                   href={n.link}
                   target="_blank"
                   rel="noreferrer"
@@ -471,7 +471,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
       {data.bulletinUrl && (
         <p>
           <a
-            className="text-emerald-400 underline hover:no-underline"
+            className="text-link underline hover:no-underline"
             href={data.bulletinUrl}
             target="_blank"
             rel="noreferrer"
@@ -482,7 +482,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
       )}
 
       {data.status === 'ok' && (
-        <p className="text-xs text-neutral-400">
+        <p className="text-xs text-muted">
           {byRules ? 'Found automatically on' : 'Read automatically by an AI model from'}{' '}
           {data.sources.map((u, i) => (
             <span key={u}>
@@ -528,13 +528,13 @@ function TimeList({
         <dl className="mt-1 grid grid-cols-[auto_1fr] gap-x-4 gap-y-0.5">
           {days.map(([day, texts]) => (
             <div key={day} className="contents">
-              <dt className="text-neutral-400">{day}</dt>
+              <dt className="text-muted">{day}</dt>
               <dd>{texts.join(', ')}</dd>
             </div>
           ))}
         </dl>
       )}
-      {note && <p className="text-neutral-300">{note}</p>}
+      {note && <p className="text-soft">{note}</p>}
     </div>
   )
 }

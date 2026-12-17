@@ -84,7 +84,7 @@ export default function AngelusCountdown({ prayer }: Props) {
   return (
     <section className="card p-4" aria-labelledby="angelus">
       <h2 id="angelus" className="text-xl font-semibold">{prayer.title}</h2>
-      <p className="mt-2 text-sm text-neutral-300" aria-live="polite">
+      <p className="mt-2 text-sm text-soft" aria-live="polite">
         {next ? (
           <>Next at <span className="font-medium">{next.label}</span> — in {formatWait(next.msUntil)}</>
         ) : (
@@ -93,17 +93,17 @@ export default function AngelusCountdown({ prayer }: Props) {
       </p>
       {permission !== 'unsupported' && (
         permission === 'denied' ? (
-          <p className="mt-2 text-xs text-neutral-400">Notifications are blocked for this site in your browser.</p>
+          <p className="mt-2 text-xs text-muted">Notifications are blocked for this site in your browser.</p>
         ) : (
-          <button type="button" onClick={toggle} className="mt-2 rounded border border-neutral-700 px-2 py-1 text-sm hover:bg-neutral-800">
+          <button type="button" onClick={toggle} className="mt-2 rounded border border-line px-2 py-1 text-sm hover:bg-inset">
             {reminders ? 'Stop reminders' : 'Remind me'}
           </button>
         )
       )}
-      {reminders && <p className="mt-1 text-xs text-neutral-400">You’ll be reminded while this page is open.</p>}
+      {reminders && <p className="mt-1 text-xs text-muted">You’ll be reminded while this page is open.</p>}
       <details className="mt-2 text-sm">
-        <summary className="cursor-pointer text-emerald-400">Show the prayer</summary>
-        <p className="mt-2 whitespace-pre-line text-neutral-300">{prayer.text}</p>
+        <summary className="cursor-pointer text-link">Show the prayer</summary>
+        <p className="prayer mt-2 whitespace-pre-line text-soft">{prayer.text}</p>
       </details>
     </section>
   )

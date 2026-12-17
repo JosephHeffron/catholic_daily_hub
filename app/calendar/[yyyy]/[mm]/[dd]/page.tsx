@@ -26,7 +26,7 @@ export default async function CalendarDatePage({ params }: { params: Promise<Cal
 
   return (
     <div>
-      <h1 className="text-2xl font-semibold mb-4">{toISODate(date)}</h1>
+      <h1 className="sr-only">{toISODate(date)}</h1>
       <DayCards bundle={bundle} date={date} />
     </div>
   )
