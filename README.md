@@ -4,7 +4,7 @@ A production-ready Next.js 14 (App Router) + TypeScript + Tailwind web app that 
 
 ## Getting Started
 
-Prereqs: Node 20+, npm (pnpm optional)
+Prereqs: Node 22.x, npm (pnpm optional)
 
 1. Install dependencies
 

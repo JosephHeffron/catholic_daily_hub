@@ -2,7 +2,7 @@
 
 This document lists manual steps to quickly validate core flows. Use it before releases.
 
-Environment: Node 20.x, npm 10.x, fresh build
+Environment: Node 22.x, npm 10.x, fresh build
 
 Prereq:
 - npm ci
