@@ -1,0 +1,30 @@
+import type { ParishDetails } from '@/lib/parishes/types'
+
+/** "17:30" → "5:30 PM" */
+export function formatTime(t: string): string {
+  const [h, m] = t.split(':').map(Number)
+  const suffix = h >= 12 ? 'PM' : 'AM'
+  const hour = h % 12 === 0 ? 12 : h % 12
+  return `${hour}:${String(m).padStart(2, '0')} ${suffix}`
+}
+
+export function formatDate(iso: string): string {
+  const [y, m, d] = iso.split('-').map(Number)
+  return new Date(y, m - 1, d).toLocaleDateString('en-US', {
+    weekday: 'short',
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+  })
+}
+
+export const STATUS_TEXT: Record<Exclude<ParishDetails['status'], 'ok'>, string> = {
+  'no-website':
+    'OpenStreetMap lists no website for this church, so we could not look up its times.',
+  unreachable:
+    "We couldn't read this parish's website just now (it may be down, or it asks automated readers not to). Please check it directly.",
+  unreadable:
+    "We read this parish's website but couldn't find a weekly schedule. Please check the website or bulletin.",
+  disabled: 'Reading Mass times from parish websites is not switched on for this site yet.',
+  busy: 'Many parishes are being looked up right now. Please try again in a few minutes.',
+}

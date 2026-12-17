@@ -90,14 +90,14 @@ new cards checked against real data on the Vercel preview. Also:
 - **Privacy:** anything personal (saved parish, hidden cards, reminders) stays in the browser (`localStorage`); nothing about visitors is stored on the server.
 - **Accessibility:** every new colour pair passes WCAG AA contrast, and axe stays clean in CI.
 
-- [ ] **Unit 12 — Liturgical look: colour theme, hero card, typography.** (M)
+- [x] **Unit 12 — Liturgical look: colour theme, hero card, typography.** (M)
   - **Colour theme:** CSS variables set from the day's liturgical colour (violet, rose, white, red, green, black), with rose on Gaudete and Laetare Sundays. Applied to the header band, links and card accents. Each colour pair passes contrast checks.
   - **Hero card:** at the top of Today, the celebration in large type, the season and week, the rank, the colour band and the date. Readings and saint follow, then the other cards.
   - **Typography:** a serif for headings, prayers and the rosary (e.g. EB Garamond or Cormorant), served with `next/font` so the CSP needs no change. Keep a sans for the rest, with more line height for prayer text.
   - **Dark mode:** follows `prefers-color-scheme`, and the liturgical colours have dark variants.
   - **Done when:** the home page, calendar pages, widgets and OG image share the theme, and axe passes in light and dark mode.
 
-- [ ] **Unit 13 — My parish on the home page.** (M)
+- [x] **Unit 13 — My parish on the home page.** (M)
   - A client card on Today shows the parish saved on `/parishes`: name, next Mass and next confession worked out from its saved schedule, and the next holy day with its times if known.
   - It reads `GET /api/parishes/[id]` (cached 7 days). With no saved parish, a short "Find your parish" prompt links to `/parishes`.
   - It shows the "may be wrong" notice for `method: 'rules'`, and the link to the parish website.
