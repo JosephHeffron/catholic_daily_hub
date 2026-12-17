@@ -121,7 +121,7 @@ new cards checked against real data on the Vercel preview. Also:
   - The readings card gets a short guided flow: the Gospel reference with a link to USCCB, our reflection, and one question to think about (our own writing, chosen by season like the reflections).
   - Never the Gospel text itself.
 
-- [ ] **Unit 18 — Customise the page.** (S)
+- [x] **Unit 18 — Customise the page.** (S)
   - Hide or show cards (quote, catechism, history, news, widgets), saved in `localStorage`, with a "Reset layout" button.
   - The order stays fixed for now.
 
