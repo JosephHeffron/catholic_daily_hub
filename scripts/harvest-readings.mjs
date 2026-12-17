@@ -11,7 +11,8 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { parseReadingsPage, usccbReadingsUrl, isChallengePage } from '../lib/utils/usccb.ts'
 
-const OUT = new URL('../data/readings.json', import.meta.url)
+// READINGS_OUT writes elsewhere (e.g. a scratch copy while a long run is going).
+const OUT = process.env.READINGS_OUT ?? new URL('../data/readings.json', import.meta.url)
 const BASE = 'https://bible.usccb.org'
 const USER_AGENT = 'CatholicDailyHub/1.0 (daily Catholic calendar site)'
 const PACE_MS = 3000
