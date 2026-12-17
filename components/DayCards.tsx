@@ -1,4 +1,5 @@
 import AngelusCountdown from '@/components/AngelusCountdown'
+import CustomiseCard from '@/components/CustomiseCard'
 import MyParishCard from '@/components/MyParishCard'
 import RemindersCard from '@/components/RemindersCard'
 import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
@@ -11,12 +12,17 @@ import { angelusPrayer } from '@/lib/utils/prayers'
 import { historyLabel, monthDay } from '@/lib/utils/history'
 import { sources } from '@/lib/config/sources'
 import type { TodayBundle } from '@/lib/types'
+import { HIDEABLE_CARDS, type CardId } from '@/lib/layout/cards'
 
 const FEAST_DATE = new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' })
 
 const LONG_DATE = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
 
 const NEWS_DATE = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: siteTimeZone() })
+
+// The Angelus, reminders and My Parish appear on Today only.
+const ALL_CARDS: CardId[] = HIDEABLE_CARDS.map(c => c.id)
+const DAY_CARDS = ALL_CARDS.filter(id => !['my-parish', 'angelus', 'reminders'].includes(id))
 
 type Props = {
   bundle: TodayBundle
@@ -79,7 +85,11 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         </div>
       </section>
 
-      {isToday && <MyParishCard />}
+      {isToday && (
+        <div className="contents" data-card="my-parish">
+          <MyParishCard />
+        </div>
+      )}
 
       <section className="card p-4" aria-labelledby="readings">
         <h2 id="readings" className="text-xl font-semibold">Mass Readings</h2>
@@ -169,7 +179,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         )}
       </section>
 
-      <section className="card p-4" aria-labelledby="news">
+      <section className="card p-4" aria-labelledby="news" data-card="news">
         <h2 id="news" className="text-xl font-semibold">Latest Catholic News</h2>
         {bundle.news.length === 0 ? (
           <p className="mt-2 text-sm text-muted">Headlines are unavailable right now.</p>
@@ -195,9 +205,17 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         {prayer.source && <p className="mt-1 text-xs text-muted">— {prayer.source}</p>}
       </section>
 
-      {isToday && <AngelusCountdown prayer={angelusPrayer(liturgical.season)} />}
+      {isToday && (
+        <div className="contents" data-card="angelus">
+          <AngelusCountdown prayer={angelusPrayer(liturgical.season)} />
+        </div>
+      )}
 
-      {isToday && <RemindersCard />}
+      {isToday && (
+        <div className="contents" data-card="reminders">
+          <RemindersCard />
+        </div>
+      )}
 
       <section className="card p-4" aria-labelledby="rosary">
         <h2 id="rosary" className="text-xl font-semibold">Rosary Mysteries{isToday ? ' Today' : ''} — {rosary.set}</h2>
@@ -216,7 +234,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         </Link>
       </section>
 
-      <section className="card p-4" aria-labelledby="hours">
+      <section className="card p-4" aria-labelledby="hours" data-card="hours">
         <h2 id="hours" className="text-xl font-semibold">Liturgy of the Hours</h2>
         {hours.hours.length > 0 ? (
           <ul className="mt-2 space-y-1 text-sm">
@@ -235,7 +253,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         <p className="mt-2 text-xs text-muted">Texts at Universalis (US calendar).</p>
       </section>
 
-      <section className="card p-4" aria-labelledby="history">
+      <section className="card p-4" aria-labelledby="history" data-card="history">
         <h2 id="history" className="text-xl font-semibold">On This Day in Church History</h2>
         {history.length === 0 ? (
           <p className="mt-2 text-sm text-muted">Nothing recorded for this week yet.</p>
@@ -256,13 +274,13 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         )}
       </section>
 
-      <section className="card p-4" aria-labelledby="quote">
+      <section className="card p-4" aria-labelledby="quote" data-card="quote">
         <h2 id="quote" className="text-xl font-semibold">Quote of the Day</h2>
         <blockquote className="prayer mt-2 text-xl">“{quote.text}”</blockquote>
         <p className="text-sm text-muted">— {quote.author}{quote.source ? `, ${quote.source}` : ''}</p>
       </section>
 
-      <section className="card p-4" aria-labelledby="catechism">
+      <section className="card p-4" aria-labelledby="catechism" data-card="catechism">
         <h2 id="catechism" className="text-xl font-semibold">Daily Catechism Insight</h2>
         {catechism.paragraph ? (
           <>
@@ -275,7 +293,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         <a className="mt-2 inline-block text-link hover:underline text-sm" href={sources.catechism} target="_blank" rel="noreferrer">Read the Catechism (Vatican)</a>
       </section>
 
-      <section className="card p-4" aria-labelledby="novenas">
+      <section className="card p-4" aria-labelledby="novenas" data-card="novenas">
         <h2 id="novenas" className="text-xl font-semibold">Novenas</h2>
         {novenas.length === 0 ? (
           <p className="mt-2 text-sm text-muted">No novena is running{isToday ? ' today' : ' on this day'}.</p>
@@ -292,6 +310,8 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
           </ul>
         )}
       </section>
+
+      <CustomiseCard cards={isToday ? ALL_CARDS : DAY_CARDS} />
     </div>
   )
 }

@@ -7,13 +7,14 @@ import SiteNav from '@/components/SiteNav'
 import { liturgicalDayOffline } from '@/lib/utils/liturgicalDay'
 import { todayInZone } from '@/lib/utils/date'
 import { THEME_COLOR, themeCss } from '@/lib/theme'
+import { HIDE_SCRIPT, hideCss } from '@/lib/layout/cards'
 import { features } from '@/lib/config/features'
 import { SITE_DESCRIPTION, SITE_NAME, siteUrl } from '@/lib/config/site'
 
 // Self-hosted by next/font at build time, so the CSP's font-src 'self' covers it.
 const serif = EB_Garamond({ subsets: ['latin'], variable: '--font-serif', display: 'swap' })
 
-const THEME_CSS = themeCss()
+const THEME_CSS = themeCss() + hideCss()
 
 // The header band shows today's colour, so even otherwise static pages are rebuilt hourly.
 export const revalidate = 3600
@@ -42,9 +43,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   // The header follows today's liturgical colour; a day page sets its own on its cards.
   const today = liturgicalDayOffline(todayInZone())
   return (
-    <html lang="en" className={serif.variable} data-lit={today.color}>
+    // suppressHydrationWarning: HIDE_SCRIPT sets data-hide on <html> before React hydrates.
+    <html lang="en" className={serif.variable} data-lit={today.color} suppressHydrationWarning>
       <head>
         <style>{THEME_CSS}</style>
+        {/* Hidden cards (lib/layout/cards.ts), applied before paint. */}
+        <script dangerouslySetInnerHTML={{ __html: HIDE_SCRIPT }} />
       </head>
       <body className="bg-page text-fg antialiased">
         {/* The service worker is production-only, so the dev server always serves fresh code. */}

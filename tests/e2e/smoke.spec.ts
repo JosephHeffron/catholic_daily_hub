@@ -157,3 +157,33 @@ test('the readings card guides prayer with the Gospel, linking to it and never q
   await page.goto('/')
   await expect(page.getByRole('heading', { level: 3, name: 'Pray with today’s Gospel' })).toBeVisible()
 })
+
+test('cards can be hidden, stay hidden after a reload without flashing, and the layout resets', async ({ page }) => {
+  await page.goto('/')
+  const news = page.getByRole('heading', { level: 2, name: 'Latest Catholic News' })
+  const quote = page.getByRole('heading', { level: 2, name: 'Quote of the Day' })
+  await expect(news).toBeVisible()
+
+  await page.getByText('Customise this page').click()
+  await page.getByRole('checkbox', { name: 'Latest Catholic News' }).uncheck()
+  await page.getByRole('checkbox', { name: 'Quote of the Day' }).uncheck()
+  await expect(news).toBeHidden()
+  await expect(quote).toBeHidden()
+  await expect(page.getByText('Customise this page (2 hidden)')).toBeVisible()
+
+  // Hidden in the first paint: the head script sets data-hide before the body is drawn.
+  await page.reload({ waitUntil: 'commit' })
+  await page.waitForSelector('main')
+  expect(await page.locator('html').getAttribute('data-hide')).toBe('news quote')
+  await expect(news).toBeHidden()
+  // Day pages honour it too.
+  await page.goto('/calendar/2025/10/20')
+  await expect(page.getByRole('heading', { level: 2, name: 'Latest Catholic News' })).toBeHidden()
+  await expect(page.getByRole('heading', { level: 2, name: /Rosary Mysteries/ })).toBeVisible()
+
+  await page.getByText('Customise this page (2 hidden)').click()
+  await page.getByRole('button', { name: 'Reset layout' }).click()
+  await expect(page.getByRole('heading', { level: 2, name: 'Latest Catholic News' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Reset layout' })).toBeDisabled()
+  expect(await page.evaluate(() => localStorage.getItem('hiddenCards'))).toBeNull()
+})
