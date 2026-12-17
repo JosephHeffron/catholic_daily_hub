@@ -32,7 +32,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
 - [x] **Unit 3 — Real liturgical day and saint of the day.** (M)
   - Compute season, rank, colour and feasts with `romcal`. Keep `simpleLiturgicalDay` as the fallback, and fix its Advent start.
   - The saint comes from the day's celebration, with an attributed Wikipedia summary and a link to a Catholic source. A weekday with no saint shows "Weekday in <season>".
-- [ ] **Unit 4 — Real reading references.** (M)
+- [x] **Unit 4 — Real reading references.** (M)
   - Read the day's citations from the USCCB readings page: first reading, psalm and refrain, second reading, Gospel.
   - Link to that exact page. Never store or show the verse text.
   - The reflection stays our own writing, rotated by season from `data/reflections.json`.
