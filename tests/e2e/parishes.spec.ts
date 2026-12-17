@@ -1,0 +1,95 @@
+import { test, expect, type Page } from '@playwright/test'
+import AxeBuilder from '@axe-core/playwright'
+
+// The parish APIs are mocked: CI must not depend on OpenStreetMap, parish sites or the Claude API.
+// page.route can't see requests a service worker makes, and the production build registers one.
+test.use({ serviceWorkers: 'block' })
+
+const parish = {
+  id: 'way-202',
+  name: 'St. Example Church',
+  lat: 40.75,
+  lon: -73.99,
+  address: '1 Main Street, Springfield, NY 10001',
+  website: 'https://stexample.test/',
+  phone: '+1 555 0100',
+  distanceMiles: 0.4,
+}
+
+const details = {
+  parish,
+  status: 'ok',
+  schedule: {
+    masses: [
+      { day: 'Sunday', time: '08:00', vigil: false },
+      { day: 'Sunday', time: '13:00', vigil: false, language: 'Spanish' },
+      { day: 'Monday', time: '07:00', vigil: false },
+      { day: 'Saturday', time: '17:00', vigil: true },
+    ],
+    confessions: [{ day: 'Saturday', start: '15:30', end: '16:30' }],
+    confessionNote: 'Or by appointment',
+    holyDayMasses: [{ time: '19:00' }],
+    confidence: 'high',
+  },
+  sources: ['https://stexample.test/mass-times'],
+  bulletinUrl: 'https://bulletins.example.org/st-example.pdf',
+  news: [{ title: 'Christmas Mass schedule', link: 'https://stexample.test/news/christmas', source: 'St. Example Church' }],
+  checkedAt: '2026-12-17T12:00:00.000Z',
+  holyDays: [{ date: '2026-12-25', name: 'The Nativity of the Lord (Christmas)', obligation: true }],
+}
+
+async function mockApis(page: Page) {
+  await page.route('**/api/parishes/search', async route => {
+    const body = route.request().postDataJSON() as { q?: string; radius: number }
+    if (body.q === 'nowhere') return route.fulfill({ status: 404, json: { error: 'We couldn\'t find "nowhere".' } })
+    await route.fulfill({
+      json: { center: { lat: 40.75, lon: -73.99, label: 'Springfield, NY' }, radiusMiles: body.radius, parishes: [parish] },
+    })
+  })
+  await page.route('**/api/parishes/way-202', route => route.fulfill({ json: details }))
+}
+
+test('search by ZIP, read the times and save a parish', async ({ page }) => {
+  await mockApis(page)
+  await page.goto('/parishes')
+  await expect(page.getByRole('heading', { name: 'Find a Parish' })).toBeVisible()
+
+  await page.getByLabel('ZIP code or city').fill('10001')
+  await page.getByLabel('Within').selectOption('25')
+  await page.getByRole('button', { name: 'Search', exact: true }).click()
+  await expect(page.getByRole('status').filter({ hasText: '1 church within 25 miles of Springfield, NY' })).toBeVisible()
+
+  const card = page.getByRole('article').filter({ hasText: 'St. Example Church' })
+  await card.getByRole('button', { name: 'Mass & confession times' }).click()
+  await expect(card.getByText('Saturday (vigil)')).toBeVisible()
+  await expect(card.getByText('5:00 PM', { exact: true })).toBeVisible()
+  await expect(card.getByText('8:00 AM, 1:00 PM (Spanish)')).toBeVisible()
+  await expect(card.getByText('3:30 PM–4:30 PM')).toBeVisible()
+  await expect(card.getByRole('link', { name: 'Christmas Mass schedule' })).toBeVisible()
+  await expect(card.getByRole('link', { name: 'Latest bulletin' })).toBeVisible()
+
+  const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()
+  expect(violations.map(v => `${v.id}: ${v.help}`)).toEqual([])
+
+  await card.getByRole('button', { name: 'Set as my parish' }).click()
+  await page.reload()
+  const mine = page.getByRole('region', { name: 'My parish' })
+  await expect(mine.getByRole('heading', { name: 'St. Example Church' })).toBeVisible()
+  await expect(mine.getByText('Saturday (vigil)')).toBeVisible()
+  await mine.getByRole('button', { name: /My parish \(remove\)/ }).click()
+  await expect(page.getByRole('region', { name: 'My parish' })).toHaveCount(0)
+})
+
+test('shows a message for a place that cannot be found', async ({ page }) => {
+  await mockApis(page)
+  await page.goto('/parishes')
+  await page.getByLabel('ZIP code or city').fill('nowhere')
+  await page.getByRole('button', { name: 'Search', exact: true }).click()
+  await expect(page.getByRole('status').filter({ hasText: 'We couldn\'t find "nowhere".' })).toBeVisible()
+})
+
+test('the main navigation links to the parish finder', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Find a Parish' }).click()
+  await expect(page).toHaveURL(/\/parishes$/)
+})

@@ -9,6 +9,8 @@ export const features = {
     catechism: true,
     novenas: true,
     news: true,
+    // Parish finder: read Mass/confession times from parish websites with Claude (needs ANTHROPIC_API_KEY).
+    parishSchedules: true,
   },
   ui: {
     prayerIntentions: false,
