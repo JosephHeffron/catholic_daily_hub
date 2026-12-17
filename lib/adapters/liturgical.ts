@@ -35,7 +35,7 @@ export async function getByDate(date: Date): Promise<LiturgicalDay> {
           week: json.week || undefined,
           rank: json.rank || 'feria',
           color: json.color || 'green',
-          celebrations: (json.celebrations || []).map((c: any) => ({ title: String(c.title), type: c.type })),
+          celebrations: ((json.celebrations || []) as { title?: unknown; type?: string }[]).map(c => ({ title: String(c.title), type: c.type })),
         }
       } finally {
         clearTimeout(timeout)

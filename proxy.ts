@@ -2,7 +2,7 @@ import { NextResponse, NextRequest } from 'next/server'
 
 // Simple token bucket / fixed window hybrid per-IP for /api/*
 // Enabled only when RATE_LIMIT is set (e.g., "100/m" or "100/60s").
-// Optional Redis via REDIS_URL for multi-instance coherence; otherwise in-memory Map.
+// In-memory Map per instance (not shared across serverless instances).
 
 const rate = process.env.RATE_LIMIT || ''
 
@@ -31,7 +31,7 @@ function parseRate(input: string): { limit: number; windowMs: number } | null {
   return { limit, windowMs }
 }
 
-export async function middleware(req: NextRequest) {
+export async function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl
   if (!rate) return NextResponse.next() // disabled
   if (!pathname.startsWith('/api/')) return NextResponse.next()
@@ -45,10 +45,11 @@ export async function middleware(req: NextRequest) {
     })
   }
 
-  const ip = req.ip || req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown'
+  // NextRequest.ip was removed in Next 15; Vercel sets x-real-ip / x-forwarded-for.
+  const ip =
+    req.headers.get('x-real-ip') || req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown'
   const key = `rl:${ip}`
   const now = Date.now()
-
 
   const rec = memory.get(key)
   if (!rec || rec.reset < now) {
@@ -67,5 +68,5 @@ export async function middleware(req: NextRequest) {
 }
 
 export const config = {
-  matcher: [],
+  matcher: ['/api/:path*'],
 }

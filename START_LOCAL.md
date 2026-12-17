@@ -1,6 +1,6 @@
 # Start the App Locally
 
-This project is a Next.js 14 (App Router) + TypeScript + Tailwind app.
+This project is a Next.js 16 (App Router) + TypeScript + Tailwind app.
 
 ## Prerequisites
 - Node.js 22.x (LTS) — check with `node -v`

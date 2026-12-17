@@ -1,7 +1,9 @@
-/** @type {import('next').NextConfig} */
+const isDev = process.env.NODE_ENV !== 'production'
+
+// 'unsafe-eval' is only needed by the dev server (React Refresh), never in production.
 const csp = `
 default-src 'self';
-script-src 'self' 'unsafe-inline' 'unsafe-eval' https://vitals.vercel-insights.com;
+script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''};
 style-src 'self' 'unsafe-inline';
 img-src 'self' blob: data: https:;
 font-src 'self' data:;
@@ -9,21 +11,17 @@ connect-src 'self' https:;
 frame-ancestors 'none';
 base-uri 'self';
 form-action 'self';
-`.trim()
+`
+  .replace(/\s*\n\s*/g, " ")
+  .trim()
 
+/** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
-  experimental: {
-    serverActions: {
-      bodySizeLimit: '2mb',
-    },
-  },
+  // The app renders no remote images yet. Add exact hosts here when one is needed;
+  // a wildcard lets anyone use the image optimizer as an open proxy.
   images: {
-    remotePatterns: [{ protocol: 'https', hostname: '**' }],
-  },
-  eslint: {
-    ignoreDuringBuilds: false,
+    remotePatterns: [],
   },
   async headers() {
     return [
