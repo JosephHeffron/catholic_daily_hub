@@ -119,6 +119,14 @@ describe('rosary', () => {
     expect(rosarySetForDate(d(2026, 12, 22), 'Advent')).toBe('Sorrowful')
   })
 
+  it('prays the Joyful mysteries every day of the Christmas Octave', () => {
+    expect(rosarySetForDate(d(2026, 12, 25), 'Christmas')).toBe('Joyful') // a Friday
+    expect(rosarySetForDate(d(2026, 12, 29), 'Christmas')).toBe('Joyful') // a Tuesday
+    expect(rosarySetForDate(d(2027, 1, 1), 'Christmas')).toBe('Joyful') // a Friday
+    expect(rosarySetForDate(d(2027, 1, 5), 'Christmas')).toBe('Sorrowful') // a Tuesday after the Octave
+    expect(rosarySetForDate(d(2026, 12, 24), 'Advent')).toBe('Luminous') // Thursday before Christmas
+  })
+
   it('has a meditation, a reference and a fruit for every mystery', () => {
     for (const set of ['Joyful', 'Sorrowful', 'Glorious', 'Luminous'] as const) {
       const day = { Joyful: 1, Sorrowful: 2, Glorious: 3, Luminous: 4 }[set]

@@ -72,6 +72,14 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
   - Check against real parishes on the live page with no key set.
   - **Later:** a link that searches MassTimes.org near the parish. Its search link format couldn't be checked from the dev sandbox, so for now the link goes to the home page.
 
+## Phase 3 — Reliability
+
+- [ ] **Unit 11 — Reliability review.** (M)
+  - Check every card against the live site and its sources.
+  - **Readings:** USCCB's bot check blocks most requests from Vercel, so the card showed only the link. Retry the bot check, then fall back to a saved table of citations (`data/readings.json`, built by `scripts/harvest-readings.mjs`).
+  - **Parish search:** Overpass never answers from Vercel, so each new search waited about 24 s for the backup. Skip a failed server for 10 minutes.
+  - **Rosary:** the Joyful mysteries every day of the Christmas Octave.
+
 ## Not planned yet
 
 - **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation, so it needs an architecture decision first.

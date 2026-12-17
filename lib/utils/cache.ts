@@ -46,3 +46,13 @@ export async function cacheSet<T>(key: string, value: T, ttlSeconds: number) {
     } catch {}
   }
 }
+
+export async function cacheDelete(key: string) {
+  memory.delete(key)
+  await ensureRedis()
+  if (redis) {
+    try {
+      await redis.del(key)
+    } catch {}
+  }
+}

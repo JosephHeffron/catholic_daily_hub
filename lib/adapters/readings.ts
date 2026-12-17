@@ -2,14 +2,31 @@ import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { toISODate } from '@/lib/utils/date'
 import { fetchWithTimeout } from '@/lib/utils/http'
 import { liturgicalSeasonForDate } from '@/lib/utils/seasons'
-import { parseReadingsPage, usccbReadingsUrl, type ParsedReadings } from '@/lib/utils/usccb'
+import { isChallengePage, parseReadingsPage, usccbReadingsUrl, type ParsedReadings } from '@/lib/utils/usccb'
 import type { MassReadings } from '@/lib/types'
 import { features } from '@/lib/config/features'
 import { sources } from '@/lib/config/sources'
 import reflections from '@/data/reflections.json'
+import savedReadings from '@/data/readings.json'
 
 const TTL = 86400 // the day's readings don't change
 const TTL_FALLBACK = 3600 // retry sooner when the citations could not be read
+const ATTEMPTS = 3 // USCCB shows its bot check to some requests at random, so a retry often gets through
+const RETRY_PAUSE_MS = 1000
+
+/** Citations saved by scripts/harvest-readings.mjs, used when USCCB can't be read live. */
+const saved = savedReadings as unknown as Record<string, ParsedReadings>
+
+export function savedReadingsFor(iso: string): ParsedReadings | null {
+  const entry = saved[iso]
+  return entry?.refs?.length ? entry : null
+}
+
+/** Test hook: no pauses between retries. */
+let retryPauseMs = RETRY_PAUSE_MS
+export function setRetryPause(ms: number) {
+  retryPauseMs = ms
+}
 
 // Licensing: the USCCB's readings are copyrighted. We keep only the citations and link
 // to the page; the text is never read, stored or shown (canDisplayFullText: false).
@@ -23,11 +40,22 @@ export function reflectionFor(date: Date): string {
 }
 
 async function fetchReadings(url: string): Promise<ParsedReadings | null> {
-  // Next caches 200 responses only; an hour bounds the damage if a bot check ever comes back as a 200.
-  const res = await fetchWithTimeout(url, { timeoutMs: 6000, accept: 'text/html', revalidate: TTL_FALLBACK })
-  const page = res.ok ? parseReadingsPage(await res.text(), sources.readingsBase) : null
-  if (!page) console.warn(`[readings] no citations from ${url} (HTTP ${res.status}); showing the link only`)
-  return page
+  for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
+    // Next caches 200 responses only; an hour bounds the damage if a bot check ever comes back as a 200.
+    const res = await fetchWithTimeout(url, { timeoutMs: 6000, accept: 'text/html', revalidate: TTL_FALLBACK })
+    const html = await res.text()
+    if (res.ok) {
+      const page = parseReadingsPage(html, sources.readingsBase)
+      if (page) return page
+    }
+    const botCheck = isChallengePage(html)
+    if (!botCheck || attempt === ATTEMPTS) {
+      console.warn(`[readings] no citations from ${url} (HTTP ${res.status}${botCheck ? ', bot check' : ''})`)
+      return null
+    }
+    await new Promise(r => setTimeout(r, retryPauseMs * attempt))
+  }
+  return null
 }
 
 export async function getByDate(date: Date): Promise<MassReadings> {
@@ -58,11 +86,21 @@ export async function getByDate(date: Date): Promise<MassReadings> {
           const mass = await fetchReadings(main.link)
           if (mass) data = { ...data, refs: mass.refs, lectionary: mass.lectionary ?? data.lectionary }
         }
-        if (data.refs.length > 0) ttl = TTL
       }
     } catch (err) {
       console.warn(`[readings] could not fetch ${link}: ${err instanceof Error ? err.message : String(err)}`)
       data = base
+    }
+    if (data.refs.length > 0) {
+      ttl = TTL
+    } else {
+      // USCCB couldn't be read: use the citations saved from its page, still linking to it.
+      const entry = savedReadingsFor(data.date)
+      if (entry) {
+        console.warn(`[readings] using saved citations for ${data.date}`)
+        data = { ...base, ...entry }
+        ttl = TTL
+      }
     }
   }
 
