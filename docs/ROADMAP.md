@@ -59,13 +59,18 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
 
 ## Phase 2 — Owner requests (2026-12)
 
-- [ ] **Unit 9 — Parish finder.** (L)
+- [x] **Unit 9 — Parish finder.** (L)
   - `/parishes`: search with "Use my location" or a ZIP code/city, within 5, 10, 25 or 50 miles. Results come from OpenStreetMap.
   - **Times:** for each parish, Claude (Haiku) reads the parish's own website for Mass, confession and holy-day times, cached for a week.
   - **More:** the parish's RSS headlines and bulletin link, and the US holy days of obligation.
   - **My parish:** saved in the browser and shown at the top of the page.
   - **Navigation:** Today / Find a Parish / Widgets.
   - Before merging, check real parishes on the Vercel preview, with `ANTHROPIC_API_KEY` set.
+- [ ] **Unit 10 — Parish times without the Anthropic API.** (M)
+  - **Pattern-matching fallback (`lib/parishes/ruleExtract.ts`):** used when there is no key, the hourly cap is reached, or Claude can't read the pages. Results are marked `method: 'rules'` and come with a "may be wrong" notice.
+  - **MassTimes.org:** a link on every parish card. Link only; nothing is copied.
+  - Check against real parishes on the live page with no key set.
+  - **Later:** a link that searches MassTimes.org near the parish. Its search link format couldn't be checked from the dev sandbox, so for now the link goes to the home page.
 
 ## Not planned yet
 

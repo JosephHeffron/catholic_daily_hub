@@ -80,6 +80,24 @@ test('search by ZIP, read the times and save a parish', async ({ page }) => {
   await expect(page.getByRole('region', { name: 'My parish' })).toHaveCount(0)
 })
 
+test('marks times found by pattern matching and links to a Mass-times directory', async ({ page }) => {
+  await mockApis(page)
+  await page.route('**/api/parishes/way-202', route =>
+    route.fulfill({ json: { ...details, method: 'rules', schedule: { ...details.schedule, confidence: 'medium' } } }),
+  )
+  await page.goto('/parishes')
+  await page.getByLabel('ZIP code or city').fill('10001')
+  await page.getByRole('button', { name: 'Search', exact: true }).click()
+  const card = page.getByRole('article').filter({ hasText: 'St. Example Church' })
+  await expect(card.getByRole('link', { name: 'Search MassTimes.org' })).toHaveAttribute('href', 'https://masstimes.org/')
+  await card.getByRole('button', { name: 'Mass & confession times' }).click()
+  await expect(card.getByText(/picked out of the website by simple pattern matching/)).toBeVisible()
+  await expect(card.getByText(/^Found automatically on/)).toBeVisible()
+  await expect(card.getByText('Saturday (vigil)')).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()
+  expect(violations.map(v => `${v.id}: ${v.help}`)).toEqual([])
+})
+
 test('shows a message for a place that cannot be found', async ({ page }) => {
   await mockApis(page)
   await page.goto('/parishes')

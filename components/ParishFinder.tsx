@@ -5,6 +5,8 @@ import type { Parish, ParishDetails, ParishSearchResult } from '@/lib/parishes/t
 import type { HolyDay } from '@/lib/utils/holyDays'
 
 const STORAGE_KEY = 'myParish'
+// The site's home page: its search link format could not be checked, so we don't build one.
+const MASS_TIMES_DIRECTORY = 'https://masstimes.org/'
 const RADII = [5, 10, 25, 50]
 
 type DetailsResponse = ParishDetails & { holyDays: HolyDay[] }
@@ -268,6 +270,16 @@ function ParishCard({
             {parish.phone}
           </a>
         )}
+        {(parish.website || parish.phone) && <span className="text-neutral-500"> · </span>}
+        {/* Link only: we never copy MassTimes.org's listings. */}
+        <a
+          className="text-emerald-400 underline hover:no-underline"
+          href={MASS_TIMES_DIRECTORY}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Search MassTimes.org
+        </a>
       </p>
       <div className="mt-3 flex flex-wrap gap-2">
         <button
@@ -364,10 +376,12 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
   const mass = (m: { time: string; language?: string; note?: string }) =>
     formatTime(m.time) + (m.language || m.note ? ` (${[m.language, m.note].filter(Boolean).join(', ')})` : '')
 
+  const byRules = data.method === 'rules'
+
   return (
     <div className="space-y-4 text-sm">
       {data.status !== 'ok' && <p className="text-neutral-300">{STATUS_TEXT[data.status]}</p>}
-      {data.parish.serviceTimes && data.status !== 'ok' && (
+      {data.parish.serviceTimes && (
         <p className="text-neutral-300">
           <span className="font-medium">Listed in OpenStreetMap:</span> {data.parish.serviceTimes}
         </p>
@@ -375,9 +389,11 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
 
       {s && (
         <>
-          {s.confidence === 'low' && (
+          {(byRules || s.confidence === 'low') && (
             <p className="rounded-lg border border-amber-700 bg-amber-950/40 p-2 text-amber-200">
-              The website was unclear about its schedule, so these times may be incomplete.
+              {byRules
+                ? 'These times were picked out of the website by simple pattern matching, so they may be incomplete or wrong.'
+                : 'The website was unclear about its schedule, so these times may be incomplete.'}
             </p>
           )}
           {weekend.length > 0 && (
@@ -468,7 +484,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
 
       {data.status === 'ok' && (
         <p className="text-xs text-neutral-400">
-          Read automatically by an AI model from{' '}
+          {byRules ? 'Found automatically on' : 'Read automatically by an AI model from'}{' '}
           {data.sources.map((u, i) => (
             <span key={u}>
               {i > 0 && ', '}
@@ -477,7 +493,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
               </a>
             </span>
           ))}{' '}
-          on{' '}
+          {byRules ? 'by pattern matching ' : ''}on{' '}
           {new Date(data.checkedAt).toLocaleDateString('en-US', {
             month: 'short',
             day: 'numeric',
