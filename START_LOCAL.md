@@ -20,9 +20,7 @@ Required (typical):
 - CRON_SECRET=   # optional locally; required in production
 - RATE_LIMIT= # leave empty to disable limiter locally, e.g., "100/m"
 - UPSTASH_REDIS_REST_URL= / UPSTASH_REDIS_REST_TOKEN= # optional; if not set, in-memory cache is used
-- SOURCE_LITURGICAL_API_URL=
 - SOURCE_READINGS_BASE_URL=
-- SOURCE_SAINTS_BASE_URL=
 - SOURCE_HOURS_BASE_URL=
 - (Optional) SENTRY_DSN=
 
