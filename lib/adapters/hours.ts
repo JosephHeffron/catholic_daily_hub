@@ -1,41 +1,32 @@
-import { cacheGet, cacheSet } from '@/lib/utils/cache'
-import { toISODate } from '@/lib/utils/date'
+import { todayInZone, toISODate } from '@/lib/utils/date'
+import { inUniversalisWindow, universalisHourLinks, universalisTodayUrl } from '@/lib/utils/hours'
 import type { HoursSummary } from '@/lib/types'
 import { features } from '@/lib/config/features'
 import { sources } from '@/lib/config/sources'
 
-const TTL = 3600
+/**
+ * Links to the Liturgy of the Hours for `date` on Universalis. The texts are
+ * copyrighted, so we only link to them. Universalis's free site shows a date only
+ * from yesterday to a week ahead, so other dates get a general link and a note.
+ * Pure computation (no fetch), so nothing is cached.
+ */
+export async function getByDate(date: Date, today: Date = todayInZone()): Promise<HoursSummary> {
+  const iso = toISODate(date)
+  const base = sources.hoursBase
+  const general = universalisTodayUrl(base)
 
-export async function getByDate(date: Date): Promise<HoursSummary> {
-  const key = `hours:${toISODate(date)}`
-  const cached = await cacheGet<HoursSummary>(key)
-  if (cached) return cached
+  if (!features.sources.hours) return { date: iso, hours: [], link: general, restricted: true }
 
-  let data: HoursSummary
-  try {
-    if (features.sources.hours) {
-      data = {
-        date: toISODate(date),
-        lauds: { title: 'Morning Prayer', psalms: ['Psalm 63'], antiphon: 'Come, let us adore.' },
-        vespers: { title: 'Evening Prayer', psalms: ['Psalm 141'], antiphon: 'Let my prayer rise.' },
-        audio: {
-          lauds: `${sources.hoursBase}/lauds.mp3`,
-          vespers: `${sources.hoursBase}/vespers.mp3`,
-        },
-        link: sources.hoursBase,
-        restricted: true,
-      }
-    } else {
-      data = {
-        date: toISODate(date),
-        link: sources.hoursBase || '#',
-        restricted: true,
-      }
-    }
-  } catch {
-    data = { date: toISODate(date), restricted: true, link: sources.hoursBase || '#' }
+  if (inUniversalisWindow(date, today)) {
+    const hours = universalisHourLinks(base, date)
+    return { date: iso, hours, link: hours[1].link, restricted: true }
   }
 
-  await cacheSet(key, data, TTL)
-  return data
+  return {
+    date: iso,
+    hours: [],
+    link: general,
+    note: 'Universalis shows the Hours from today to a week ahead. Come back closer to this date, or pray today’s Office.',
+    restricted: true,
+  }
 }

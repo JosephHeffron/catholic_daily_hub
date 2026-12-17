@@ -14,10 +14,12 @@ describe('adapters fallbacks', () => {
     expect(r.reflection.length).toBeGreaterThan(0)
   })
 
-  it('hours returns restricted summary or link', async () => {
-    const h = await getHours(today)
+  it('hours returns restricted links only', async () => {
+    const h = await getHours(today, today)
     expect(h.restricted).toBe(true)
-    expect(typeof h.date).toBe('string')
+    expect(h.date).toBe('2025-10-20')
+    expect(h.hours.length).toBe(5)
+    expect(JSON.stringify(h)).not.toMatch(/\.mp3/)
   })
 
   it('liturgical returns a safe day object', async () => {

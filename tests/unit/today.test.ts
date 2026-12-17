@@ -13,6 +13,8 @@ describe('getTodayBundle', () => {
     expect(bundle.liturgical.date).toBe('2026-12-25')
     expect(bundle.readings.canDisplayFullText).toBe(false)
     expect(bundle.rosary.set).toBe('Sorrowful') // Dec 25, 2026 is a Friday
+    expect(bundle.devotions.novenas).toEqual([])
+    expect(bundle.prayer.title.length).toBeGreaterThan(0)
   })
 
   it('replaces a section whose adapter throws with a fallback and reports it', async () => {

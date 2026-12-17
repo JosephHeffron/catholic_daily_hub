@@ -14,7 +14,15 @@ test('homepage renders core cards', async ({ page }) => {
 
 test('calendar date renders and shows correct rosary set', async ({ page }) => {
   await page.goto(calendarPath)
-  await expect(page.getByRole('heading', { name: /Rosary Mystery — Joyful/ })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /Rosary Mysteries — Joyful/ })).toBeVisible()
+})
+
+test('home page shows the devotions cards', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByRole('heading', { name: 'Prayer of the Day' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /^(The Angelus|Regina Caeli)$/ })).toBeVisible()
+  await expect(page.getByText(/^Next at \d\d:00/)).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Novenas' })).toBeVisible()
 })
 
 test('widgets page shows compact tiles', async ({ page }) => {

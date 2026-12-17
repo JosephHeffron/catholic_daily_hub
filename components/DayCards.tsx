@@ -1,4 +1,6 @@
+import AngelusCountdown from '@/components/AngelusCountdown'
 import { siteTimeZone, toISODate } from '@/lib/utils/date'
+import { angelusPrayer } from '@/lib/utils/prayers'
 import type { TodayBundle } from '@/lib/types'
 
 const COLOR_DOT: Record<TodayBundle['liturgical']['color'], string> = {
@@ -9,6 +11,8 @@ const COLOR_DOT: Record<TodayBundle['liturgical']['color'], string> = {
   rose: 'bg-pink-400',
   black: 'bg-black border border-neutral-600',
 }
+
+const FEAST_DATE = new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' })
 
 const NEWS_DATE = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: siteTimeZone() })
 
@@ -23,7 +27,7 @@ type Props = {
 
 /** The grid of daily cards, shared by the home page and the calendar date page. */
 export default function DayCards({ bundle, date, isToday = false, showDate = false }: Props) {
-  const { liturgical, readings, saint: saints, hours, history, quote, catechism, rosary } = bundle
+  const { liturgical, readings, saint: saints, hours, history, quote, catechism, rosary, prayer } = bundle
   const novenas = bundle.devotions.novenas
 
   return (
@@ -128,12 +132,24 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
         )}
       </section>
 
+      <section className="card p-4" aria-labelledby="prayer">
+        <h2 id="prayer" className="text-xl font-semibold">Prayer of the Day</h2>
+        <p className="mt-2 font-medium">{prayer.title}</p>
+        <p className="mt-1 whitespace-pre-line text-sm text-neutral-300">{prayer.text}</p>
+        {prayer.source && <p className="mt-1 text-xs text-neutral-400">— {prayer.source}</p>}
+      </section>
+
+      {isToday && <AngelusCountdown prayer={angelusPrayer(liturgical.season)} />}
+
       <section className="card p-4" aria-labelledby="rosary">
-        <h2 id="rosary" className="text-xl font-semibold">Rosary Mystery{isToday ? ' Today' : ''} — {rosary.set}</h2>
-        <ol className="mt-2 list-decimal pl-5 space-y-1">
+        <h2 id="rosary" className="text-xl font-semibold">Rosary Mysteries{isToday ? ' Today' : ''} — {rosary.set}</h2>
+        <ol className="mt-2 list-decimal pl-5 space-y-2">
           {rosary.items.map((m, i) => (
             <li key={i}>
-              <span className="font-medium">{m.title}:</span> <span className="text-sm text-neutral-300">{m.meditation}</span>
+              <span className="font-medium">{m.title}</span>
+              {m.scriptureRef && <span className="text-xs text-neutral-400"> ({m.scriptureRef})</span>}
+              <span className="block text-sm text-neutral-300">{m.meditation}</span>
+              {m.fruit && <span className="block text-xs text-neutral-400">Fruit: {m.fruit}</span>}
             </li>
           ))}
         </ol>
@@ -141,29 +157,21 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
 
       <section className="card p-4" aria-labelledby="hours">
         <h2 id="hours" className="text-xl font-semibold">Liturgy of the Hours</h2>
-        <div className="mt-2 grid grid-cols-1 gap-3">
-          <div>
-            <p className="font-medium">Lauds (Morning)</p>
-            {hours.lauds ? (
-              <ul className="text-sm text-neutral-300 list-disc pl-5">
-                {hours.lauds.title && <li>{hours.lauds.title}</li>}
-                {hours.lauds.antiphon && <li>Antiphon: {hours.lauds.antiphon}</li>}
-                {hours.lauds.psalms?.map((p, i) => <li key={i}>Psalm: {p}</li>)}
-              </ul>
-            ) : <p className="text-sm text-neutral-400">Summary unavailable</p>}
-          </div>
-          <div>
-            <p className="font-medium">Vespers (Evening)</p>
-            {hours.vespers ? (
-              <ul className="text-sm text-neutral-300 list-disc pl-5">
-                {hours.vespers.title && <li>{hours.vespers.title}</li>}
-                {hours.vespers.antiphon && <li>Antiphon: {hours.vespers.antiphon}</li>}
-                {hours.vespers.psalms?.map((p, i) => <li key={i}>Psalm: {p}</li>)}
-              </ul>
-            ) : <p className="text-sm text-neutral-400">Summary unavailable</p>}
-          </div>
-        </div>
-        {hours.link && <a className="mt-2 inline-block text-emerald-400 hover:underline text-sm" href={hours.link} target="_blank" rel="noreferrer">Pray now</a>}
+        {hours.hours.length > 0 ? (
+          <ul className="mt-2 space-y-1 text-sm">
+            {hours.hours.map(h => (
+              <li key={h.name}>
+                <a className="text-emerald-400 hover:underline" href={h.link} target="_blank" rel="noreferrer">{h.name}</a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <>
+            {hours.note && <p className="mt-2 text-sm text-neutral-400">{hours.note}</p>}
+            {hours.link && <a className="mt-2 inline-block text-emerald-400 hover:underline text-sm" href={hours.link} target="_blank" rel="noreferrer">Today’s Office at Universalis</a>}
+          </>
+        )}
+        <p className="mt-2 text-xs text-neutral-400">Texts at Universalis (US calendar).</p>
       </section>
 
       <section className="card p-4" aria-labelledby="history">
@@ -188,15 +196,17 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
       </section>
 
       <section className="card p-4" aria-labelledby="novenas">
-        <h2 id="novenas" className="text-xl font-semibold">Novenas & Devotions</h2>
+        <h2 id="novenas" className="text-xl font-semibold">Novenas</h2>
         {novenas.length === 0 ? (
-          <p className="text-neutral-400">No active novenas.</p>
+          <p className="mt-2 text-sm text-neutral-400">No novena is running{isToday ? ' today' : ' on this day'}.</p>
         ) : (
           <ul className="mt-2 space-y-1">
-            {novenas.map((n, i) => (
-              <li key={i} className="text-sm">
-                <span className="font-medium">{n.name}</span> — Day {n.day}
-                {n.link && <a className="ml-2 text-emerald-400 hover:underline" href={n.link} target="_blank" rel="noreferrer">Open</a>}
+            {novenas.map(n => (
+              <li key={n.name} className="text-sm">
+                <span className="font-medium">{n.name}</span> — Day {n.day} of 9
+                <span className="block text-xs text-neutral-400">
+                  For {n.feast}, {FEAST_DATE.format(new Date(`${n.feastDate}T00:00:00Z`))}
+                </span>
               </li>
             ))}
           </ul>

@@ -1,0 +1,110 @@
+{
+  "_note": "Traditional prayers in the public domain. English versions of the Latin Marian antiphons and of Christus factus est are our own translations. Only add texts that are public domain or our own; never paste modern copyrighted translations (e.g. ICEL).",
+  "angelus": {
+    "id": "angelus",
+    "title": "The Angelus",
+    "text": "V. The Angel of the Lord declared unto Mary.\nR. And she conceived of the Holy Spirit.\nHail Mary…\nV. Behold the handmaid of the Lord.\nR. Be it done unto me according to thy word.\nHail Mary…\nV. And the Word was made flesh.\nR. And dwelt among us.\nHail Mary…\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ.\nLet us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts; that we, to whom the Incarnation of Christ thy Son was made known by the message of an angel, may by his Passion and Cross be brought to the glory of his Resurrection. Through the same Christ our Lord. Amen."
+  },
+  "reginaCaeli": {
+    "id": "regina-caeli",
+    "title": "Regina Caeli",
+    "text": "V. Queen of Heaven, rejoice, alleluia.\nR. For he whom thou didst merit to bear, alleluia,\nV. Has risen, as he said, alleluia.\nR. Pray for us to God, alleluia.\nV. Rejoice and be glad, O Virgin Mary, alleluia.\nR. For the Lord has truly risen, alleluia.\nLet us pray. O God, who gave joy to the world through the resurrection of thy Son, our Lord Jesus Christ, grant, we beseech thee, that through the intercession of the Virgin Mary, his Mother, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen."
+  },
+  "daily": [
+    {
+      "id": "morning-offering",
+      "title": "Morning Offering",
+      "text": "O Jesus, through the Immaculate Heart of Mary, I offer thee my prayers, works, joys and sufferings of this day, for all the intentions of thy Sacred Heart, in union with the Holy Sacrifice of the Mass throughout the world, in reparation for my sins, for the intentions of all our associates, and in particular for the intentions of the Holy Father. Amen."
+    },
+    {
+      "id": "memorare",
+      "title": "The Memorare",
+      "source": "St. Bernard of Clairvaux (attributed)",
+      "text": "Remember, O most gracious Virgin Mary, that never was it known that anyone who fled to thy protection, implored thy help, or sought thine intercession, was left unaided. Inspired by this confidence, I fly unto thee, O Virgin of virgins, my Mother; to thee do I come, before thee I stand, sinful and sorrowful. O Mother of the Word Incarnate, despise not my petitions, but in thy mercy hear and answer me. Amen."
+    },
+    {
+      "id": "st-michael",
+      "title": "Prayer to St. Michael the Archangel",
+      "source": "Pope Leo XIII",
+      "text": "St. Michael the Archangel, defend us in battle. Be our protection against the wickedness and snares of the devil. May God rebuke him, we humbly pray; and do thou, O Prince of the heavenly host, by the power of God, thrust into hell Satan and all the evil spirits who prowl about the world seeking the ruin of souls. Amen."
+    },
+    {
+      "id": "anima-christi",
+      "title": "Anima Christi",
+      "text": "Soul of Christ, sanctify me. Body of Christ, save me. Blood of Christ, inebriate me. Water from the side of Christ, wash me. Passion of Christ, strengthen me. O good Jesus, hear me. Within thy wounds hide me. Suffer me not to be separated from thee. From the malicious enemy defend me. In the hour of my death call me, and bid me come to thee, that with thy saints I may praise thee for ever and ever. Amen."
+    },
+    {
+      "id": "come-holy-spirit",
+      "title": "Come, Holy Spirit",
+      "text": "Come, Holy Spirit, fill the hearts of thy faithful and kindle in them the fire of thy love.\nV. Send forth thy Spirit and they shall be created.\nR. And thou shalt renew the face of the earth.\nLet us pray. O God, who didst instruct the hearts of the faithful by the light of the Holy Spirit, grant that by the same Spirit we may be truly wise and ever rejoice in his consolation. Through Christ our Lord. Amen."
+    },
+    {
+      "id": "guardian-angel",
+      "title": "Prayer to the Guardian Angel",
+      "text": "Angel of God, my guardian dear, to whom God's love commits me here, ever this day be at my side, to light and guard, to rule and guide. Amen."
+    },
+    {
+      "id": "act-of-faith",
+      "title": "Act of Faith",
+      "text": "O my God, I firmly believe that thou art one God in three divine Persons, Father, Son, and Holy Spirit; I believe that thy divine Son became man and died for our sins, and that he will come to judge the living and the dead. I believe these and all the truths which the holy Catholic Church teaches, because thou hast revealed them, who canst neither deceive nor be deceived. Amen."
+    },
+    {
+      "id": "act-of-hope",
+      "title": "Act of Hope",
+      "text": "O my God, relying on thy almighty power and infinite mercy and promises, I hope to obtain pardon of my sins, the help of thy grace, and life everlasting, through the merits of Jesus Christ, my Lord and Redeemer. Amen."
+    },
+    {
+      "id": "act-of-love",
+      "title": "Act of Love",
+      "text": "O my God, I love thee above all things, with my whole heart and soul, because thou art all-good and worthy of all love. I love my neighbor as myself for the love of thee. I forgive all who have injured me, and ask pardon of all whom I have injured. Amen."
+    },
+    {
+      "id": "salve-regina",
+      "title": "Hail, Holy Queen (Salve Regina)",
+      "seasons": ["Ordinary Time"],
+      "text": "Hail, holy Queen, Mother of mercy, our life, our sweetness and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious advocate, thine eyes of mercy toward us; and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ."
+    },
+    {
+      "id": "alma-redemptoris-mater",
+      "title": "Alma Redemptoris Mater",
+      "seasons": ["Advent", "Christmas"],
+      "text": "Loving Mother of the Redeemer, open gate of heaven and star of the sea, help your people who have fallen and long to rise again. You who, to the wonder of all nature, gave birth to your holy Creator, Virgin before and after, who heard Gabriel's greeting: have mercy on us sinners."
+    },
+    {
+      "id": "st-andrew-christmas-novena",
+      "title": "St. Andrew Christmas Prayer",
+      "seasons": ["Advent"],
+      "text": "Hail and blessed be the hour and moment in which the Son of God was born of the most pure Virgin Mary, at midnight, in Bethlehem, in piercing cold. In that hour vouchsafe, O my God, to hear my prayer and grant my desires, through the merits of our Saviour Jesus Christ, and of his blessed Mother. Amen."
+    },
+    {
+      "id": "ave-regina-caelorum",
+      "title": "Ave Regina Caelorum",
+      "seasons": ["Lent"],
+      "text": "Hail, Queen of heaven; hail, Lady of the angels; hail, root and gate from whom the Light has risen on the world. Rejoice, glorious Virgin, lovely above all others. Farewell, most beautiful one, and pray to Christ for us."
+    },
+    {
+      "id": "act-of-contrition",
+      "title": "Act of Contrition",
+      "seasons": ["Lent"],
+      "text": "O my God, I am heartily sorry for having offended thee, and I detest all my sins because of thy just punishments, but most of all because they offend thee, my God, who art all-good and deserving of all my love. I firmly resolve, with the help of thy grace, to sin no more and to avoid the near occasion of sin. Amen."
+    },
+    {
+      "id": "we-adore-thee",
+      "title": "We Adore Thee, O Christ",
+      "seasons": ["Lent", "Triduum"],
+      "text": "We adore thee, O Christ, and we bless thee, because by thy holy Cross thou hast redeemed the world."
+    },
+    {
+      "id": "christus-factus-est",
+      "title": "Christus factus est",
+      "seasons": ["Triduum"],
+      "text": "For our sake Christ became obedient unto death, even death on a cross. Therefore God has highly exalted him and given him the name which is above every name."
+    },
+    {
+      "id": "regina-caeli-daily",
+      "title": "Regina Caeli",
+      "seasons": ["Easter"],
+      "text": "Queen of Heaven, rejoice, alleluia. For he whom thou didst merit to bear, alleluia, has risen, as he said, alleluia. Pray for us to God, alleluia."
+    }
+  ]
+}
