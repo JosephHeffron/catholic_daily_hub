@@ -3,7 +3,9 @@ import CustomiseCard from '@/components/CustomiseCard'
 import MyParishCard from '@/components/MyParishCard'
 import RemindersCard from '@/components/RemindersCard'
 import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
+import Image from 'next/image'
 import Link from 'next/link'
+import { artForDate } from '@/lib/utils/art'
 import { siteTimeZone } from '@/lib/utils/date'
 import { fastingFor } from '@/lib/utils/fasting'
 import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
@@ -38,6 +40,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
 
   const [main, ...others] = liturgical.celebrations
   const fasting = fastingFor(date)
+  const art = artForDate(date)
   const gospel = gospelRef(readings)
   const question = gospelQuestionFor(date, liturgical.season)
   const when = LONG_DATE.format(new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate())))
@@ -178,6 +181,36 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
           </ul>
         )}
       </section>
+
+      {art && (
+        <figure className="card overflow-hidden" aria-labelledby="art" data-card="art">
+          <h2 id="art" className="px-4 pt-4 text-xl font-semibold">Sacred Art</h2>
+          <Image
+            src={art.src}
+            width={art.width}
+            height={art.height}
+            alt={art.alt}
+            sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+            loading="lazy"
+            // Wikimedia serves the thumbnail itself; see next.config.mjs and lib/utils/art.ts.
+            unoptimized
+            className="mt-3 h-auto max-h-[32rem] w-full bg-inset object-contain"
+          />
+          <figcaption className="p-4 text-sm">
+            <span className="font-medium">{art.title}</span>
+            <span className="block text-soft">
+              {art.artist}
+              {art.year ? `, ${art.year}` : ''}
+            </span>
+            <span className="mt-1 block text-xs text-muted">
+              {art.licence}, via{' '}
+              <a className="underline hover:no-underline" href={art.page} target="_blank" rel="noreferrer">
+                Wikimedia Commons
+              </a>
+            </span>
+          </figcaption>
+        </figure>
+      )}
 
       <section className="card p-4" aria-labelledby="news" data-card="news">
         <h2 id="news" className="text-xl font-semibold">Latest Catholic News</h2>

@@ -125,7 +125,7 @@ new cards checked against real data on the Vercel preview. Also:
   - Hide or show cards (quote, catechism, history, news, widgets), saved in `localStorage`, with a "Reset layout" button.
   - The order stays fixed for now.
 
-- [ ] **Unit 19 — Daily sacred art.** (M)
+- [x] **Unit 19 — Daily sacred art.** (M)
   - One public-domain or CC-licensed painting per major feast and season, from Wikimedia Commons, chosen by hand in `data/art.json`: file URL, artist, title, licence and link.
   - Credit is shown under the image, and `images.remotePatterns` allows only `upload.wikimedia.org`.
   - The fallback is a season image, or no image.
