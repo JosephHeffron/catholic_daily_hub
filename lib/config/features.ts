@@ -8,6 +8,7 @@ export const features = {
     quotes: true,
     catechism: true,
     novenas: true,
+    news: true,
   },
   ui: {
     prayerIntentions: false,
