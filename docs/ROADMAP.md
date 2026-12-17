@@ -103,7 +103,7 @@ new cards checked against real data on the Vercel preview. Also:
   - It shows the "may be wrong" notice for `method: 'rules'`, and the link to the parish website.
   - **Done when:** the e2e test mocks a saved parish and checks "Next Mass" against a fixed clock.
 
-- [ ] **Unit 14 — Reminders for Mass and holy days.** (S)
+- [x] **Unit 14 — Reminders for Mass and holy days.** (S)
   - Opt-in browser notifications, built on the Angelus notification code: a reminder the evening before a holy day of obligation, and an optional one an hour before the saved parish's Sunday Mass.
   - They work only while the site or PWA is open, like the Angelus; true background push is out of scope.
   - Settings live in `localStorage`.

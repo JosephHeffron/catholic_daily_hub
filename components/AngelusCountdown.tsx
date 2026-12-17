@@ -1,6 +1,7 @@
 'use client'
 
-import { useEffect, useState, useSyncExternalStore } from 'react'
+import { useCallback, useEffect, useState } from 'react'
+import { createStoredValue, useNotificationPermission, useScheduledNotification } from '@/lib/reminders/notify'
 import { nextAngelus } from '@/lib/utils/notifications'
 import type { Prayer } from '@/lib/types'
 
@@ -15,25 +16,11 @@ function formatWait(ms: number): string {
   return h > 0 ? `${h} h ${m} min` : `${m} min`
 }
 
-type Permission = NotificationPermission | 'unsupported'
-
-// The reminder setting lives in localStorage; read it as an external store so the
-// server render (no storage) and the first client render agree.
-const listeners = new Set<() => void>()
-function subscribe(listener: () => void) {
-  listeners.add(listener)
-  window.addEventListener('storage', listener)
-  return () => {
-    listeners.delete(listener)
-    window.removeEventListener('storage', listener)
-  }
-}
-function setStoredReminder(on: boolean) {
-  if (on) localStorage.setItem(STORAGE_KEY, 'on')
-  else localStorage.removeItem(STORAGE_KEY)
-  listeners.forEach(l => l())
-}
-const noSubscribe = () => () => {}
+// The reminder setting lives in localStorage as the plain string "on" (kept as before).
+const reminderSetting = createStoredValue<boolean>(STORAGE_KEY, false, {
+  parse: raw => raw === 'on',
+  stringify: () => 'on',
+})
 
 /**
  * Countdown to the next Angelus (6:00, 12:00 and 18:00 in the visitor's own time),
@@ -42,10 +29,8 @@ const noSubscribe = () => () => {}
  */
 export default function AngelusCountdown({ prayer }: Props) {
   const [now, setNow] = useState<Date | null>(null)
-  const supported = useSyncExternalStore(noSubscribe, () => 'Notification' in window, () => false)
-  const [asked, setAsked] = useState<NotificationPermission | null>(null)
-  const permission: Permission = asked ?? (supported ? Notification.permission : 'unsupported')
-  const stored = useSyncExternalStore(subscribe, () => localStorage.getItem(STORAGE_KEY) === 'on', () => false)
+  const { permission, request } = useNotificationPermission()
+  const stored = reminderSetting.useValue()
   const reminders = stored && permission === 'granted'
 
   useEffect(() => {
@@ -55,28 +40,21 @@ export default function AngelusCountdown({ prayer }: Props) {
     return () => clearInterval(id)
   }, [])
 
-  useEffect(() => {
-    if (!reminders) return
-    let timer: ReturnType<typeof setTimeout>
-    const schedule = () => {
-      const { msUntil } = nextAngelus(new Date())
-      timer = setTimeout(() => {
-        new Notification(prayer.title, { body: prayer.text.split('\n')[0], tag: 'angelus' })
-        schedule()
-      }, msUntil)
-    }
-    schedule()
-    return () => clearTimeout(timer)
-  }, [reminders, prayer])
+  const nextReminder = useCallback(
+    (from: Date) => {
+      const { next } = nextAngelus(new Date(from.getTime() + 1000))
+      return { at: next, title: prayer.title, body: prayer.text.split('\n')[0], tag: `angelus-${next.getTime()}` }
+    },
+    [prayer],
+  )
+  useScheduledNotification(reminders, nextReminder)
 
   async function toggle() {
     if (reminders) {
-      setStoredReminder(false)
+      reminderSetting.write(null)
       return
     }
-    const result = await Notification.requestPermission()
-    setAsked(result)
-    if (result === 'granted') setStoredReminder(true)
+    if ((await request()) === 'granted') reminderSetting.write(true)
   }
 
   const next = now ? nextAngelus(now) : null
