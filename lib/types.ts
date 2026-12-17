@@ -11,14 +11,25 @@ export type LiturgicalDay = {
 }
 
 export type ReadingRef = {
-  kind: 'first' | 'psalm' | 'gospel' | 'second'
+  kind: 'first' | 'psalm' | 'second' | 'alleluia' | 'gospel' | 'reading'
+  /** The heading as the source prints it, e.g. "Reading 1", "Reading III", "Epistle". */
+  label: string
+  /** Citation only, e.g. "Genesis 49:2, 8-10". Never the text of the reading. */
   ref: string
-  refrain?: string
+  /** An alternative to the reading before it (the source's "Or"). */
+  alternative?: boolean
 }
 
 export type MassReadings = {
   date: string
+  /** The day as the lectionary names it, e.g. "Thursday of the Third Week of Advent". */
+  title?: string
+  /** Lectionary number, e.g. "193". */
+  lectionary?: string
   refs: ReadingRef[]
+  /** Other readings for the day: the Masses of Christmas, a memorial's proper readings. */
+  alternatives?: { title: string; link: string }[]
+  /** Our own short reflection, never the source's commentary. */
   reflection: string
   link: string
   canDisplayFullText: boolean

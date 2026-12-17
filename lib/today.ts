@@ -8,6 +8,8 @@ import { getByDate as getCatechism } from '@/lib/adapters/catechism'
 import { getActive as getNovenas } from '@/lib/adapters/novenas'
 import { mysteriesForDate } from '@/lib/utils/rosary'
 import { simpleLiturgicalDay } from '@/lib/utils/seasons'
+import { usccbReadingsUrl } from '@/lib/utils/usccb'
+import { sources } from '@/lib/config/sources'
 import { toISODate } from '@/lib/utils/date'
 import type { TodayBundle } from '@/lib/types'
 
@@ -44,7 +46,7 @@ export async function getTodayBundle(date: Date): Promise<BundleResult> {
       date: iso,
       refs: [],
       reflection: 'The readings could not be loaded right now. Please try again later.',
-      link: '#',
+      link: usccbReadingsUrl(sources.readingsBase, date),
       canDisplayFullText: false,
       restricted: true,
     })),

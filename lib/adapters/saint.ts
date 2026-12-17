@@ -4,12 +4,12 @@ import { calendarEntry, liturgicalDayFromCalendar, splitCelebrations } from '@/l
 import { excerpt, isSaintCelebration, shortCelebrationName, vaticanNewsSaintsUrl, wikipediaCandidates } from '@/lib/utils/saints'
 import type { SaintDay } from '@/lib/types'
 import { features } from '@/lib/config/features'
+import { fetchWithTimeout } from '@/lib/utils/http'
 
 const TTL = 86400 // the calendar can't change during the day
 const TTL_PARTIAL = 3600 // retry sooner when a summary could not be fetched
 
 const WIKIPEDIA_SUMMARY = 'https://en.wikipedia.org/api/rest_v1/page/summary/'
-const USER_AGENT = 'CatholicDailyHub/1.0 (daily Catholic calendar site)'
 
 // A summary must read like it is about a saint or a feast, not a namesake.
 const RELEVANT = /\b(saints?|church|catholic|christian|christianity|martyr(?:ed)?|bishop|priest|pope|nun|monk|friar|virgin|apostles?|religious|feast|jesus|christ|mary|canoni[sz]ed|beatified|liturg\w*|god)\b/i
@@ -21,13 +21,10 @@ const NO_SAINT_TYPES = new Set(['FERIA', 'SUNDAY', 'HOLY_WEEK', 'TRIDUUM'])
 
 /** 'unavailable': Wikipedia did not answer (rate limit, error, timeout), so trying another title is pointless. */
 async function fetchSummary(title: string): Promise<Summary | null | 'unavailable'> {
-  const controller = new AbortController()
-  const timeout = setTimeout(() => controller.abort(), 4000)
   try {
-    const res = await fetch(WIKIPEDIA_SUMMARY + encodeURIComponent(title.replace(/ /g, '_')), {
-      headers: { Accept: 'application/json', 'User-Agent': USER_AGENT },
-      signal: controller.signal,
-      next: { revalidate: TTL },
+    const res = await fetchWithTimeout(WIKIPEDIA_SUMMARY + encodeURIComponent(title.replace(/ /g, '_')), {
+      accept: 'application/json',
+      revalidate: TTL,
     })
     if (res.status === 404) return null
     if (!res.ok) return 'unavailable'
@@ -42,8 +39,6 @@ async function fetchSummary(title: string): Promise<Summary | null | 'unavailabl
     return { text: excerpt(json.extract), title: json.title || title, url }
   } catch {
     return 'unavailable'
-  } finally {
-    clearTimeout(timeout)
   }
 }
 

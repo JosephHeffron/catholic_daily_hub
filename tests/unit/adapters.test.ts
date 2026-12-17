@@ -6,12 +6,12 @@ import { getByDate as getLiturgical } from '@/lib/adapters/liturgical'
 const today = new Date(2025, 9, 20)
 
 describe('adapters fallbacks', () => {
-  it('readings returns restricted link-only structure', async () => {
+  it('readings returns a restricted link-only structure (network is off in unit tests)', async () => {
     const r = await getReadings(today)
     expect(r.canDisplayFullText).toBe(false)
     expect(r.restricted).toBe(true)
-    expect(r.refs.length).toBeGreaterThan(0)
-    expect(typeof r.reflection).toBe('string')
+    expect(r.link).toBe('https://bible.usccb.org/bible/readings/102025.cfm')
+    expect(r.reflection.length).toBeGreaterThan(0)
   })
 
   it('hours returns restricted summary or link', async () => {

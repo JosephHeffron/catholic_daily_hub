@@ -75,13 +75,36 @@ export default function DayCards({ bundle, date, isToday = false, showDate = fal
 
       <section className="card p-4" aria-labelledby="readings">
         <h2 id="readings" className="text-xl font-semibold">Mass Readings</h2>
-        <ul className="mt-2 space-y-1">
-          {readings.refs.map((r, i) => (
-            <li key={i} className="text-sm"><span className="font-medium capitalize">{r.kind}:</span> {r.ref}{r.refrain ? ` — ${r.refrain}` : ''}</li>
-          ))}
-        </ul>
+        {readings.title && (
+          <p className="text-sm text-neutral-400">
+            {readings.title}{readings.lectionary ? ` • Lectionary ${readings.lectionary}` : ''}
+          </p>
+        )}
+        {readings.refs.length > 0 ? (
+          <ul className="mt-2 space-y-1">
+            {readings.refs.map((r, i) => (
+              <li key={i} className={`text-sm${r.alternative ? ' pl-4 text-neutral-300' : ''}`}>
+                {r.alternative ? <span className="italic">or </span> : <span className="font-medium">{r.label}: </span>}
+                {r.ref}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="mt-2 text-sm text-neutral-400">The citations could not be loaded; the readings are on the USCCB site.</p>
+        )}
+        {readings.alternatives && readings.alternatives.length > 0 && (
+          <p className="mt-2 text-sm">
+            <span className="text-neutral-400">Also today: </span>
+            {readings.alternatives.map((a, i) => (
+              <span key={a.link}>
+                {i > 0 && ' · '}
+                <a className="text-emerald-400 hover:underline" href={a.link} target="_blank" rel="noreferrer">{a.title}</a>
+              </span>
+            ))}
+          </p>
+        )}
         <p className="mt-2 text-sm text-neutral-300">{readings.reflection}</p>
-        <a className="mt-2 inline-block text-emerald-400 hover:underline text-sm" href={readings.link} target="_blank" rel="noreferrer">Read on source</a>
+        <a className="mt-2 inline-block text-emerald-400 hover:underline text-sm" href={readings.link} target="_blank" rel="noreferrer">Read the readings at USCCB</a>
       </section>
 
       <section className="card p-4" aria-labelledby="rosary">
