@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-Node 20.x is required (`engines: >=20 <21`). Use npm (`npm ci`).
+Node 22.x is required (`engines: >=22 <23`). Use npm (`npm ci`).
 
 ```bash
 npm run dev          # Next.js dev server on http://localhost:3000
