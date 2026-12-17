@@ -1,3 +1,5 @@
+import { withSerwist } from '@serwist/turbopack'
+
 const isDev = process.env.NODE_ENV !== 'production'
 
 // 'unsafe-eval' is only needed by the dev server (React Refresh), never in production.
@@ -35,8 +37,14 @@ const nextConfig = {
           { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
         ],
       },
+      {
+        // Browsers check for a new service worker on each visit; never let a CDN serve a stale one.
+        source: '/serwist/:path*',
+        headers: [{ key: 'Cache-Control', value: 'no-cache, no-store, must-revalidate' }],
+      },
     ]
   },
 }
 
-export default nextConfig
+// withSerwist keeps esbuild out of the server bundle; it builds the service worker.
+export default withSerwist(nextConfig)

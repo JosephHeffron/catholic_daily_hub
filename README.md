@@ -32,7 +32,8 @@ Copy .env.example to .env.local and set values for your environment:
 - UPSTASH_REDIS_REST_URL= / UPSTASH_REDIS_REST_TOKEN=  # optional; shared cache across instances
 - SOURCE_READINGS_BASE_URL=https://bible.usccb.org
 - SOURCE_HOURS_BASE_URL=https://universalis.com
-- SENTRY_DSN=          # optional
+- SITE_URL=            # absolute links in metadata, sitemap and RSS (default https://catholicdailyhub.vercel.app)
+- SENTRY_DSN=          # optional; when set, server errors are reported to Sentry (no visitor data)
 
 ## Deploy to Vercel
 
@@ -63,14 +64,15 @@ If you change `SITE_TIMEZONE`, change the cron hour in `vercel.json` to match (c
 - Tailwind CSS + simple UI primitives compatible with shadcn patterns
 - ISR and fetch cache with revalidate headers
 - Adapters with graceful fallbacks and `restricted` flags
-- PWA manifest (service worker planned; see docs/ROADMAP.md)
-- Vitest + React Testing Library and a Playwright smoke test
-- GitHub Actions CI (audit, lint, type-check, unit tests, build) and weekly Dependabot updates
+- Installable PWA: manifest, icons, and a Serwist service worker with an offline page
+- Daily OpenGraph sharing image and an RSS feed at /feed.xml
+- Vitest + React Testing Library, Playwright end-to-end tests and axe accessibility checks
+- GitHub Actions CI (audit, lint, type-check, unit tests, build, e2e + accessibility) and weekly Dependabot updates
 
 ## Run Tests
 
 - Unit/Component: npm test
-- E2E: In one terminal run `npm run dev`, in another run `npm run test:e2e`
+- E2E and accessibility: `npm run test:e2e` (starts the dev server itself; run `npx playwright install chromium` once)
 
 ## Notes on Geo & Notifications
 

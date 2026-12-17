@@ -53,6 +53,7 @@
   "exclude": [
     "node_modules",
     "tests",
-    "playwright.config.ts"
+    "playwright.config.ts",
+    "sw"
   ]
 }

@@ -12,6 +12,6 @@ export const features = {
   },
   ui: {
     prayerIntentions: false,
-    rssExport: false,
+    rssExport: true,
   }
 }
