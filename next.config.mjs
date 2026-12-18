@@ -17,6 +17,10 @@ form-action 'self';
   .replace(/\s*\n\s*/g, " ")
   .trim()
 
+// The parish embed (/embed/*, lib/embed/today.ts) is the only thing other sites may frame. It
+// is plain HTML with one inline style block: no script, font, image or connection at all.
+const embedCsp = "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors *; base-uri 'none'; form-action 'none'"
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -30,13 +34,23 @@ const nextConfig = {
   async headers() {
     return [
       {
-        source: '/(.*)',
+        // Every page but the embed: never framed.
+        source: '/((?!embed/).*)',
         headers: [
           { key: 'Content-Security-Policy', value: csp },
           { key: 'X-Frame-Options', value: 'DENY' },
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
           { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(self)' },
+        ],
+      },
+      {
+        source: '/embed/:path+',
+        headers: [
+          { key: 'Content-Security-Policy', value: embedCsp },
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
         ],
       },
       {

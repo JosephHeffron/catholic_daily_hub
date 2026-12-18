@@ -246,7 +246,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The Phase 4 rules still apply: offline first, personal data only in `localStorage`, WCAG AA contrast (axe on every new page). No copyrighted text: the readings are citations and links only.
 
 - [x] **Unit 100 — The Phase 7 roadmap.** (S) This section and the owner's request.
-- [ ] **Unit 101 — Parish embed.** (M)
+- [x] **Unit 101 — Parish embed.** (M)
   - `/embed/today` is a small page with no nav or app JS: today's celebration, the saint, the Gospel citation (linked to USCCB), our Gospel question and a link to the daily quiz. `?tiles=` picks the parts and `?theme=` the scheme.
   - Only `/embed/*` may be framed (`frame-ancestors *`); every other page keeps `'none'` and `X-Frame-Options: DENY`.
   - `/embed` shows parish staff a preview and the `<iframe>` snippet to copy. The About page and the footer link to it.
