@@ -37,7 +37,7 @@ describe('question bank', () => {
   })
 
   // Phase 6: the books whose unit (20 or more questions of their own) has been done.
-  const BOOK_QUIZZES_DONE: string[] = []
+  const BOOK_QUIZZES_DONE: string[] = ['genesis']
   it.each(BOOK_QUIZZES_DONE)('has a full quiz on %s', slug => {
     expect(quizBooks().some(b => b.slug === slug)).toBe(true)
     for (let level = 1; level <= 5; level++) {
