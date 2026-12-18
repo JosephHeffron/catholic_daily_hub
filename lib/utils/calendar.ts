@@ -30,7 +30,8 @@ export function calendarEntry(date: Date): RomcalEntry {
   return entry
 }
 
-const RANKS: Record<RomcalType, LiturgicalDay['rank']> = {
+/** romcal's day types as LiturgicalDay ranks. */
+export const RANKS: Record<RomcalType, LiturgicalDay['rank']> = {
   SOLEMNITY: 'solemnity',
   TRIDUUM: 'triduum',
   SUNDAY: 'sunday',

@@ -65,6 +65,7 @@ test('search by ZIP, read the times and save a parish', async ({ page }) => {
   await expect(card.getByText('5:00 PM', { exact: true })).toBeVisible()
   await expect(card.getByText('8:00 AM, 1:00 PM (Spanish)')).toBeVisible()
   await expect(card.getByText('3:30 PM–4:30 PM')).toBeVisible()
+  await expect(card.getByRole('link', { name: 'How to go to Confession' })).toHaveAttribute('href', '/confession')
   await expect(card.getByRole('link', { name: 'Christmas Mass schedule' })).toBeVisible()
   await expect(card.getByRole('link', { name: 'Latest bulletin' })).toBeVisible()
 

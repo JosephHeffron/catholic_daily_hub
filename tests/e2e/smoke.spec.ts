@@ -209,3 +209,32 @@ test('the sacred art card shows the feast’s painting with its credit', async (
   await expect.poll(() => requested.length).toBeGreaterThan(0)
   expect(await img.getAttribute('src')).toMatch(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//)
 })
+
+test('the saint index filters as you type and links to each day', async ({ page }) => {
+  await page.goto('/saints')
+  await expect(page.getByRole('heading', { level: 1, name: /Saints and feasts of \d{4}/ })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 2, name: 'January' })).toBeVisible()
+  await page.getByLabel('Search saints and feasts').fill('joseph')
+  const joseph = page.getByRole('link', { name: /Joseph, Husband of Mary/ })
+  await expect(joseph).toBeVisible()
+  await expect(page.getByRole('link', { name: 'All Saints' })).toHaveCount(0)
+  await expect(page.getByText(/^\d+ match(es)?$/)).toBeVisible()
+  await joseph.click()
+  await expect(page).toHaveURL(/\/calendar\/\d{4}\/03\/(19|20)$/)
+
+  await page.goto('/saints')
+  await page.getByLabel('Search saints and feasts').fill('zzzz')
+  await expect(page.getByText('No saint or feast matches “zzzz”.', { exact: false })).toBeVisible()
+})
+
+test('the confession guide opens each commandment and walks through the rite', async ({ page }) => {
+  await page.goto('/confession')
+  await expect(page.getByRole('heading', { level: 1, name: 'How to go to Confession' })).toBeVisible()
+  const question = page.getByText('Have I missed Mass on a Sunday', { exact: false })
+  await expect(question).toBeHidden()
+  await page.getByText('3. Remember thou keep holy the Sabbath day.').click()
+  await expect(question).toBeVisible()
+  await expect(page.getByRole('heading', { level: 3, name: 'Pray an Act of Contrition' })).toBeVisible()
+  await expect(page.getByText('O my God, I am heartily sorry', { exact: false })).toBeVisible()
+  await expect(page.getByText('Bless me, Father, for I have sinned.', { exact: false })).toBeVisible()
+})

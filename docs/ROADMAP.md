@@ -130,7 +130,7 @@ new cards checked against real data on the Vercel preview. Also:
   - Credit is shown under the image, and `images.remotePatterns` allows only `upload.wikimedia.org`.
   - The fallback is a season image, or no image.
 
-- [ ] **Unit 20 — Confession guide and saint index.** (M)
+- [x] **Unit 20 — Confession guide and saint index.** (M)
   - `/confession`: our own examination of conscience (by the Ten Commandments) and a step-by-step guide to the rite, linked from parish confession times.
   - `/saints`: a searchable index of the year's saints and feasts from romcal, each linking to its date page (Wikipedia summary and Vatican News link as today).
 

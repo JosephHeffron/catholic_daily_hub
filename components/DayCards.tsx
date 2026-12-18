@@ -180,6 +180,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
             ))}
           </ul>
         )}
+        <Link href="/saints" className="mt-3 block text-sm text-link underline-offset-4 hover:underline">All saints and feasts of the year</Link>
       </section>
 
       {art && (
