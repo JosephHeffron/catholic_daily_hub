@@ -173,7 +173,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 30 — Numbers.** (S) `/bible/numbers`
 - [x] **Unit 31 — Deuteronomy.** (S) `/bible/deuteronomy`
 - [x] **Unit 32 — Joshua (Josue).** (S) `/bible/joshua`
-- [ ] **Unit 33 — Judges.** (S) `/bible/judges`
+- [x] **Unit 33 — Judges.** (S) `/bible/judges`
 - [ ] **Unit 34 — Ruth.** (S) `/bible/ruth`
 - [ ] **Unit 35 — 1 Samuel (1 Kings).** (S) `/bible/1-samuel`
 - [ ] **Unit 36 — 2 Samuel (2 Kings).** (S) `/bible/2-samuel`
