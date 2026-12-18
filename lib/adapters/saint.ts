@@ -1,7 +1,7 @@
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { toISODate } from '@/lib/utils/date'
 import { calendarEntry, liturgicalDayFromCalendar, splitCelebrations } from '@/lib/utils/calendar'
-import { excerpt, isSaintCelebration, shortCelebrationName, vaticanNewsSaintsUrl, wikipediaCandidates } from '@/lib/utils/saints'
+import { excerpt, isSaintCelebration, parseVaticanSaints, shortCelebrationName, vaticanNewsSaintsUrl, wikipediaCandidates } from '@/lib/utils/saints'
 import type { SaintDay } from '@/lib/types'
 import { features } from '@/lib/config/features'
 import { fetchWithTimeout } from '@/lib/utils/http'
@@ -104,6 +104,52 @@ function dayEntry(date: Date): SaintDay {
   }
 }
 
+const VATICAN_TTL = 30 * 86400 // the page for a date is the same every year
+
+/**
+ * The saints Vatican News names for the date (names only), for days with no saint in our
+ * calendar. Null when the page could not be read.
+ */
+export async function vaticanSaints(date: Date): Promise<string[] | null> {
+  const key = `vatican-saints:${toISODate(date).slice(5)}`
+  const cached = await cacheGet<string[]>(key)
+  if (cached) return cached
+  try {
+    const res = await fetchWithTimeout(vaticanNewsSaintsUrl(date), { accept: 'text/html', revalidate: TTL })
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    const names = parseVaticanSaints(await res.text())
+    if (names.length === 0) throw new Error('no names on the page')
+    await cacheSet(key, names, VATICAN_TTL)
+    return names
+  } catch (err) {
+    console.warn(`[saint] Vatican News saints for ${toISODate(date)}: ${err instanceof Error ? err.message : String(err)}`)
+    return null
+  }
+}
+
+/** "St. Malachy, Prophet" → "Saint Malachy". */
+function invocationName(name: string): string {
+  return name
+    .split(',')[0]
+    .replace(/^Sts?\.?\s+/, m => (/^Sts/.test(m) ? 'Saints ' : 'Saint '))
+    .replace(/^(?:Bd|Bl)\.?\s+/, 'Blessed ')
+    .trim()
+}
+
+/** Entries for the saints Vatican News names; we link to its page and copy only the names. */
+function vaticanEntries(date: Date, names: string[], color: SaintDay['color']): SaintDay[] {
+  return names.map(name => ({
+    date: toISODate(date),
+    name,
+    kind: 'saint' as const,
+    bio: 'Remembered today in the Church’s calendar of saints (the Roman Martyrology), as listed by Vatican News.',
+    prayer: `${invocationName(name)}, pray for us.`,
+    link: vaticanNewsSaintsUrl(date),
+    color,
+    restricted: false,
+  }))
+}
+
 export async function getByDate(date: Date): Promise<SaintDay[]> {
   const key = `saint:${toISODate(date)}`
   const cached = await cacheGet<SaintDay[]>(key)
@@ -114,7 +160,10 @@ export async function getByDate(date: Date): Promise<SaintDay[]> {
   try {
     const entry = calendarEntry(date)
     if (NO_SAINT_TYPES.has(entry.type)) {
-      saints = [dayEntry(date)]
+      const day = dayEntry(date)
+      const names = features.sources.saints ? await vaticanSaints(date) : []
+      if (names === null) ttl = TTL_PARTIAL
+      saints = [day, ...vaticanEntries(date, names ?? [], day.color)]
     } else {
       const { rank, color } = liturgicalDayFromCalendar(date)
       const results = await Promise.all(splitCelebrations(entry.name).map(name => celebrationEntry(name, date, rank, color)))
@@ -123,7 +172,8 @@ export async function getByDate(date: Date): Promise<SaintDay[]> {
     }
   } catch {
     ttl = TTL_PARTIAL
-    saints = [
+    const names = features.sources.saints ? await vaticanSaints(date) : null
+    saints = names?.length ? vaticanEntries(date, names, undefined) : [
       {
         date: toISODate(date),
         name: 'Saint information unavailable',

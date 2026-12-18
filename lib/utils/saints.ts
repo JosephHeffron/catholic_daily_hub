@@ -88,3 +88,23 @@ export function excerpt(text: string, max = 400): string {
   }
   return out.length > max ? `${out.slice(0, max - 1).trimEnd()}…` : out
 }
+
+const HTML_ENTITIES: Record<string, string> = { amp: '&', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', ndash: '–', mdash: '—' }
+
+/**
+ * The saints Vatican News names for a date: the headings of its saints page
+ * (<div class="section__head"><h2>…</h2>). Names only; its write-ups are not copied.
+ */
+export function parseVaticanSaints(html: string, max = 4): string[] {
+  const names: string[] = []
+  for (const m of html.matchAll(/<div class="section__head">\s*<h2[^>]*>([\s\S]*?)<\/h2>/g)) {
+    const name = m[1]
+      .replace(/<[^>]*>/g, ' ')
+      .replace(/&(#\d+|[a-z]+);/gi, (e, n: string) => (n[0] === '#' ? String.fromCodePoint(Number(n.slice(1))) : (HTML_ENTITIES[n.toLowerCase()] ?? e)))
+      .replace(/\s+/g, ' ')
+      .trim()
+    if (name && name.length <= 120 && !names.includes(name)) names.push(name)
+    if (names.length >= max) break
+  }
+  return names
+}

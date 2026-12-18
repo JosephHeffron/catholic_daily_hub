@@ -18,7 +18,15 @@ export type ReadingRef = {
   ref: string
   /** An alternative to the reading before it (the source's "Or"). */
   alternative?: boolean
+  /** Our short introduction to a reading or the psalm (never the Gospel's row). */
+  blurb?: ReadingBlurb
 }
+
+/**
+ * ai: our own summary, written by Claude from the public-domain Douay–Rheims text.
+ * challoner: Bishop Challoner's one-line summary of the chapter (public domain).
+ */
+export type ReadingBlurb = { text: string; source: 'ai' | 'challoner' }
 
 export type MassReadings = {
   date: string

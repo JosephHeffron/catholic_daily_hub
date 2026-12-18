@@ -103,12 +103,20 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
           </p>
         )}
         {readings.refs.length > 0 ? (
-          <ul className="mt-2 space-y-1">
+          <ul className="mt-2 space-y-2">
             {readings.refs.map((r, i) => (
               <li key={i} className={`text-sm${r.alternative ? ' pl-4 text-soft' : ''}`}>
                 {r.alternative ? <span className="italic">or </span> : <span className="font-medium">{r.label}: </span>}
                 {r.ref}
                 <BibleLink citation={r.ref} />
+                {r.blurb && (
+                  <p className="mt-0.5 text-soft">
+                    {r.blurb.text}
+                    <span className="text-xs text-muted">
+                      {r.blurb.source === 'challoner' ? ' (Challoner’s summary of the chapter, Douay–Rheims)' : ' (our summary)'}
+                    </span>
+                  </p>
+                )}
               </li>
             ))}
           </ul>

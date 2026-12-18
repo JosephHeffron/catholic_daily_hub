@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { fastingFor } from '@/lib/utils/fasting'
-import { monthCalendar, monthPath, parseMonth, shiftMonth } from '@/lib/utils/month'
+import { monthCalendar, monthPath, parseMonth, shiftMonth, isMarked } from '@/lib/utils/month'
 import sitemap from '@/app/sitemap'
 
 const label = (y: number, m: number, d: number) => fastingFor(new Date(y, m - 1, d))?.label ?? null
@@ -83,5 +83,17 @@ describe('month paths', () => {
     const months = sitemap().filter(e => /\/calendar\/\d{4}\/\d{2}$/.test(e.url))
     expect(months).toHaveLength(25)
     expect(sitemap().filter(e => e.url.includes('/rosary/'))).toHaveLength(4)
+  })
+})
+
+describe('isMarked', () => {
+  it('leaves out plain weekdays and keeps celebrations, fasts and season starts', () => {
+    const days = monthCalendar(2027, 2)
+    const marked = days.filter(isMarked).map(d => d.day)
+    expect(marked).toContain(10) // Ash Wednesday
+    expect(marked).toContain(12) // a Friday of Lent (abstinence)
+    expect(marked).toContain(7) // a Sunday
+    expect(marked).not.toContain(1) // Monday of the 5th week in Ordinary Time
+    for (const d of days.filter(d => !isMarked(d))) expect(d.liturgical.rank).toBe('feria')
   })
 })

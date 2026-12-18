@@ -1,6 +1,8 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import { parseYMD } from '@/lib/utils/date'
-import { excerpt, isSaintCelebration, shortCelebrationName, wikipediaCandidates } from '@/lib/utils/saints'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { excerpt, isSaintCelebration, parseVaticanSaints, shortCelebrationName, wikipediaCandidates } from '@/lib/utils/saints'
 
 function summaryResponse(body: object, status = 200) {
   return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } })
@@ -108,13 +110,31 @@ describe('saint adapter', () => {
     expect(saints.map(s => s.name)).toEqual(['Saint George, Martyr', 'Saint Adalbert, Bishop and Martyr'])
   })
 
-  it('shows "Weekday in <season>" when no saint is celebrated, without fetching', async () => {
-    const fetchSpy = vi.spyOn(globalThis, 'fetch')
+  it('shows "Weekday in <season>" and the saints Vatican News names when no saint is celebrated', async () => {
+    const html = readFileSync(join(process.cwd(), 'tests/fixtures/vaticannews/saints-1218.html'), 'utf8')
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue(new Response(html, { status: 200, headers: { 'content-type': 'text/html' } }))
+    const { getByDate } = await import('@/lib/adapters/saint')
+    const saints = await getByDate(parseYMD(2026, 12, 18))
+    expect(fetchSpy).toHaveBeenCalledTimes(1)
+    expect(String(fetchSpy.mock.calls[0][0])).toBe('https://www.vaticannews.va/en/saints/12/18.html')
+    expect(saints.map(s => s.name)).toEqual(['Weekday in Advent', 'St. Malachy, Prophet', 'St. Gatianus, Bishop of Tours'])
+    expect(saints[0]).toMatchObject({ kind: 'day', link: 'https://www.vaticannews.va/en/saints/12/18.html' })
+    expect(saints[1]).toMatchObject({ kind: 'saint', prayer: 'Saint Malachy, pray for us.', link: 'https://www.vaticannews.va/en/saints/12/18.html' })
+    expect(saints[1].bio).not.toMatch(/\[text removed\]/)
+  })
+
+  it('still shows the weekday when Vatican News cannot be read', async () => {
     const { getByDate } = await import('@/lib/adapters/saint')
     const saints = await getByDate(parseYMD(2026, 12, 17))
     expect(saints).toHaveLength(1)
     expect(saints[0]).toMatchObject({ name: 'Weekday in Advent', kind: 'day', link: 'https://www.vaticannews.va/en/saints/12/17.html' })
-    expect(fetchSpy).not.toHaveBeenCalled()
+  })
+
+  it('reads only the saints’ names from the Vatican News page', () => {
+    const html = readFileSync(join(process.cwd(), 'tests/fixtures/vaticannews/saints-1218.html'), 'utf8')
+    expect(parseVaticanSaints(html)).toEqual(['St. Malachy, Prophet', 'St. Gatianus, Bishop of Tours'])
+    expect(parseVaticanSaints('<div class="section__head"><h2>Pope St Miltiades &amp; Bd Gregory</h2></div>')).toEqual(['Pope St Miltiades & Bd Gregory'])
+    expect(parseVaticanSaints('<h2>Menu</h2>')).toEqual([])
   })
 
   it('a Sunday is the celebration itself', async () => {

@@ -78,6 +78,8 @@ test('month view marks Lent, fasting and holy days, and links to each day', asyn
   const ash = page.getByRole('link', { name: /Wednesday, February 10.*Ash Wednesday.*Lent begins.*Fast and abstinence/ })
   await expect(ash).toBeVisible()
   await expect(page.getByRole('link', { name: /Friday, February 12.*Abstinence/ })).toBeVisible()
+  // Plain weekdays are left out of the list.
+  await expect(page.getByRole('link', { name: /Monday, February 1\b/ })).toHaveCount(0)
 
   await ash.click()
   await expect(page).toHaveURL(/\/calendar\/2027\/02\/10$/)
@@ -345,4 +347,13 @@ test('the daily quiz never sends answers to the browser before they are checked'
   const html = await (await request.get('/quiz')).text()
   expect(html).not.toMatch(/"(explanation|answer)"\s*:/)
   expect(html).not.toContain('Source:')
+})
+
+test('install page explains adding the app on iPhone and Android', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('link', { name: 'Add to your home screen' }).click()
+  await expect(page).toHaveURL(/\/install$/)
+  await expect(page.getByRole('heading', { level: 2, name: 'iPhone and iPad' })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 2, name: 'Android' })).toBeVisible()
+  await expect(page.getByText('Add to Home Screen').first()).toBeVisible()
 })
