@@ -124,7 +124,13 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
             </li>
           ))}
         </ol>
-        <p className="mt-4 text-sm text-soft">Come back tomorrow for a new quiz.</p>
+        <p className="mt-4 text-sm text-soft">
+          Come back tomorrow for a new quiz. Want more now?{' '}
+          <Link href="/learn" className="text-link underline hover:no-underline">
+            Practise in Learn
+          </Link>
+          .
+        </p>
       </section>
     </div>
   )

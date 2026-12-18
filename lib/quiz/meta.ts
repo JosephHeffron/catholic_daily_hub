@@ -51,3 +51,8 @@ export const DIFFICULTY_LEVELS: Record<Difficulty, number[]> = {
   mixed: [1, 2, 3, 4, 5],
 }
 
+
+export const DIFFICULTY_LABELS: Record<Difficulty, string> = { easy: 'Easy', medium: 'Medium', hard: 'Hard', mixed: 'Mixed' }
+
+/** Learn's quiz lengths. */
+export const LEARN_LENGTHS = [5, 10, 15, 20] as const

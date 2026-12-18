@@ -341,6 +341,45 @@ test('the daily quiz asks five questions, explains each, keeps the result and sh
   await expect(page.getByText(/^Question \d of 5$/)).toHaveCount(0)
 })
 
+test('learn lets you choose topics, difficulty and length, then practise and try again', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Learn' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Learn' })).toBeVisible()
+
+  // Just Saints, Easy: 16 questions match, so 20 is not offered.
+  await page.getByRole('button', { name: 'Saints' }).click()
+  await expect(page.getByRole('button', { name: 'All topics' })).toHaveAttribute('aria-pressed', 'false')
+  await expect(page.getByRole('button', { name: 'Saints' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByRole('button', { name: 'Bible', exact: true })).toHaveAttribute('aria-pressed', 'false')
+  await page.getByText('Easy', { exact: true }).click()
+  await expect(page.getByText('16 questions match.')).toBeVisible()
+  await expect(page.getByRole('radio', { name: '20' })).toBeDisabled()
+  await page.getByText('5', { exact: true }).click()
+  await page.getByRole('button', { name: 'Start' }).click()
+
+  const seen: string[] = []
+  for (let i = 1; i <= 5; i++) {
+    await expect(page.getByText(`Question ${i} of 5`)).toBeVisible()
+    await expect(page.getByText(/^Saints · Easy/)).toBeVisible()
+    seen.push((await page.locator('h2').first().textContent())!)
+    await page.locator('.card ul button').first().click()
+    await expect(page.getByText(/^Source: /)).toBeVisible()
+    await page.getByRole('button', { name: i < 5 ? 'Next question' : 'See my results' }).click()
+  }
+  await expect(page.getByRole('heading', { name: 'Your results' })).toBeVisible()
+  await expect(page.getByText(/^[0-5]\/5$/)).toBeVisible()
+  expect(new Set(seen).size).toBe(5)
+
+  await page.getByRole('button', { name: 'Try again with new questions' }).click()
+  await expect(page.getByText('Question 1 of 5')).toBeVisible()
+  await page.locator('.card ul button').first().click()
+  await page.getByRole('button', { name: 'Next question' }).click()
+  await expect(page.getByText('Question 2 of 5')).toBeVisible()
+
+  await page.reload()
+  await expect(page.getByRole('button', { name: 'Start' })).toBeVisible()
+})
+
 test('the daily quiz never sends answers to the browser before they are checked', async ({ request }) => {
   const html = await (await request.get('/quiz')).text()
   expect(html).not.toMatch(/"(explanation|answer)"\s*:/)
