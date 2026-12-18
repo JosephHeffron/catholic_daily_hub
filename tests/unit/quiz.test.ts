@@ -139,13 +139,11 @@ describe('sharing', () => {
     expect(performance(20, 20)).toBe(performance(5))
   })
 
-  it('writes the message with the real score, date and link', () => {
-    expect(shareText(4, 5, '2026-12-18')).toBe(
-      'I scored 4/5 (80%) on the Catholic Daily Hub Quiz for Friday, December 18, 2026!\n\nThink you can beat my score?\n\nTake the daily Catholic quiz:',
-    )
-    expect(shareMessage(4, 5, '2026-12-18', 'https://catholicdailyhub.vercel.app/quiz')).toMatch(
-      /Take the daily Catholic quiz:\nhttps:\/\/catholicdailyhub\.vercel\.app\/quiz$/,
-    )
+  it('shares only the score, the ✅/❌ row and the link', () => {
+    const answers = [true, true, false, true, true].map(correct => ({ correct }))
+    expect(shareText(answers)).toBe('4/5\n✅✅❌✅✅')
+    expect(shareMessage(answers, 'https://catholicdailyhub.vercel.app/quiz')).toBe('4/5\n✅✅❌✅✅\nhttps://catholicdailyhub.vercel.app/quiz')
+    expect(shareMessage(answers, 'https://x')).not.toMatch(/%/)
   })
 })
 

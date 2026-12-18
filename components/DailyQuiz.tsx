@@ -94,7 +94,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
           </p>
           <p className="text-xl text-soft">{percent(got, total)}%</p>
           <p className="mx-auto max-w-prose text-lg">{performance(got, total)}</p>
-          <ShareButtons score={got} total={total} date={attempt.date} url={shareUrl} />
+          <ShareButtons answers={attempt.answers} url={shareUrl} />
         </div>
       </section>
 
@@ -141,11 +141,11 @@ async function copyText(text: string): Promise<boolean> {
   }
 }
 
-function ShareButtons({ score, total, date, url }: { score: number; total: number; date: string; url: string }) {
+function ShareButtons({ answers, url }: { answers: Attempt['answers']; url: string }) {
   const canShare = useCanShare()
   const [status, setStatus] = useState('')
   const [manual, setManual] = useState(false)
-  const message = shareMessage(score, total, date, url)
+  const message = shareMessage(answers, url)
 
   async function copy() {
     if (await copyText(message)) {
@@ -159,7 +159,7 @@ function ShareButtons({ score, total, date, url }: { score: number; total: numbe
 
   async function share() {
     try {
-      await navigator.share({ title: 'Catholic Daily Hub Quiz', text: shareText(score, total, date), url })
+      await navigator.share({ text: shareText(answers), url })
       setStatus('')
     } catch (e) {
       if (e instanceof DOMException && e.name === 'AbortError') return
@@ -192,7 +192,7 @@ function ShareButtons({ score, total, date, url }: { score: number; total: numbe
           readOnly
           value={message}
           aria-label="Your result, to copy"
-          rows={7}
+          rows={3}
           className="mt-2 w-full rounded-xl border border-line bg-inset p-3 text-left text-sm"
           onFocus={e => e.currentTarget.select()}
         />
