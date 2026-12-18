@@ -33,15 +33,13 @@ export function performance(score: number, total = 5): string {
   return PERFORMANCE[Math.min(Math.max(band, 0), 5)]
 }
 
-/** The shared or copied message. The URL is separate for navigator.share and joined here for copy. */
-export function shareText(score: number, total: number, isoDate: string): string {
-  return (
-    `I scored ${score}/${total} (${percent(score, total)}%) on the Catholic Daily Hub Quiz for ${longDate(isoDate)}!\n\n` +
-    `Think you can beat my score?\n\n` +
-    `Take the daily Catholic quiz:`
-  )
+/** The shared text: the score and one ✅ or ❌ per answer, in order (no percent, no date). */
+export function shareText(answers: readonly { correct: boolean }[]): string {
+  const score = answers.filter(a => a.correct).length
+  return `${score}/${answers.length}\n${answers.map(a => (a.correct ? '✅' : '❌')).join('')}`
 }
 
-export function shareMessage(score: number, total: number, isoDate: string, url: string): string {
-  return `${shareText(score, total, isoDate)}\n${url}`
+/** The copied message: the shared text and the link. navigator.share gets the URL separately. */
+export function shareMessage(answers: readonly { correct: boolean }[], url: string): string {
+  return `${shareText(answers)}\n${url}`
 }
