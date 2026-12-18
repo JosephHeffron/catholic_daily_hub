@@ -76,6 +76,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   About
                 </Link>{' '}
                 ·{' '}
+                <Link href="/plans" className="underline underline-offset-4 hover:no-underline">
+                  Seasonal plans
+                </Link>{' '}
+                ·{' '}
                 <Link href="/embed" className="underline underline-offset-4 hover:no-underline">
                   For parishes
                 </Link>

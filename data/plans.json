@@ -1,0 +1,40 @@
+{
+  "_note": "Seasonal plans (/plans), written for Catholic Daily Hub. Each day: a passage to read in our Douay–Rheims Bible (a citation in modern names, linked with bibleHref; give a chapter only where the Douay numbers verses differently), a prayer by its id in data/prayers.json, and one line of our own. Never paste Scripture text, the Lectionary or any copyrighted text here. Advent has 28 entries: the last 8 are always December 17–24 (the O Antiphons), and a shorter Advent leaves out entries from the middle.",
+  "plans": {
+    "advent": {
+      "title": "Advent: walking to Christmas",
+      "season": "Advent",
+      "summary": "A short passage, a prayer and a thought each day, from the first Sunday of Advent to Christmas Eve: the prophets' promises first, then the Gospels of the coming of Christ.",
+      "days": [
+        { "read": "Isaiah 2", "prayer": "st-andrew-christmas-novena", "line": "Advent begins with a vision of peace: the nations coming to the mountain of the Lord. Ask for the grace to walk toward him this season." },
+        { "read": "Isaiah 7", "prayer": "alma-redemptoris-mater", "line": "God offers a sign even to a king who will not ask for one: a virgin's child, Emmanuel. Where are you slow to ask God for help?" },
+        { "read": "Isaiah 9", "prayer": "act-of-hope", "line": "A people in darkness see a great light. Name one dark place in your life and invite the light of Christ into it." },
+        { "read": "Isaiah 11", "prayer": "come-holy-spirit", "line": "From the stump of Jesse a shoot will grow, and the Spirit of the Lord will rest on him. Pray for one of the gifts of the Spirit today." },
+        { "read": "Isaiah 35", "prayer": "memorare", "line": "The desert blooms and the lame leap. God's coming makes all things new. What would you like him to make new in you?" },
+        { "read": "Isaiah 40", "prayer": "st-andrew-christmas-novena", "line": "Be comforted, my people; prepare the way of the Lord. Make one small path straight today: a call, an apology, a kindness." },
+        { "read": "Isaiah 52", "prayer": "act-of-faith", "line": "How beautiful are the feet of those who bring good news. Who brought the faith to you? Thank God for them by name." },
+        { "read": "Isaiah 60", "prayer": "alma-redemptoris-mater", "line": "Arise, be enlightened, for your light is come. Advent is a season of rising: from sleep, from sin, from discouragement." },
+        { "read": "Isaiah 61", "prayer": "come-holy-spirit", "line": "The Spirit sends the Anointed One to the poor, the broken-hearted and the captive. Jesus read these words of himself. Where is he sending you?" },
+        { "read": "Genesis 3", "prayer": "act-of-contrition", "line": "The first promise of a Saviour comes straight after the first sin. God's plan to rescue us is as old as our need for it." },
+        { "read": "Genesis 12", "prayer": "act-of-faith", "line": "Abraham leaves everything at God's word, and in him all nations will be blessed. What is God asking you to leave behind?" },
+        { "read": "Genesis 22", "prayer": "act-of-love", "line": "God will provide. Abraham's beloved son is spared; God will not spare his own Son, for love of us." },
+        { "read": "2 Samuel 7", "prayer": "st-andrew-christmas-novena", "line": "David wants to build God a house; God promises to build David a house and a kingdom without end. God is always more generous than we are." },
+        { "read": "Micah 5", "prayer": "memorare", "line": "Little Bethlehem, least among the clans, will give Israel its ruler. God chooses small places and small people. Do not despise your littleness." },
+        { "read": "Jeremiah 23", "prayer": "act-of-hope", "line": "God promises a righteous Branch from David, a shepherd who will gather the scattered flock. Pray for someone who has wandered from the Church." },
+        { "read": "Jeremiah 31", "prayer": "act-of-love", "line": "A new covenant, written on the heart. Ask God to write his law not on paper but in you." },
+        { "read": "Baruch 5", "prayer": "alma-redemptoris-mater", "line": "Put off the garment of mourning and put on the beauty of glory. Joy is coming; let yourself be glad." },
+        { "read": "Zephaniah 3", "prayer": "act-of-hope", "line": "The Lord your God is in your midst, and he will rejoice over you. Imagine God rejoicing over you, because he does." },
+        { "read": "Malachi 3", "prayer": "act-of-contrition", "line": "A messenger will prepare the way, and the Lord will come to his temple like a refiner's fire. Consider going to Confession before Christmas." },
+        { "read": "Matthew 3", "prayer": "come-holy-spirit", "line": "John the Baptist cries out in the desert: do penance, for the kingdom of heaven is at hand. Advent's great preacher points away from himself to Christ." },
+        { "read": "Matthew 1:1-17", "prayer": "st-andrew-christmas-novena", "line": "December 17: O Sapientia, O Wisdom. The great O Antiphons begin. Christ's family tree is full of saints and sinners alike: he came into a real family, and into ours." },
+        { "read": "Matthew 1:18-25", "prayer": "memorare", "line": "December 18: O Adonai, O Lord of Israel. Joseph obeys without a word recorded. Ask St Joseph to help you trust God's plan when it surprises you." },
+        { "read": "Luke 1:5-25", "prayer": "act-of-faith", "line": "December 19: O Radix Jesse, O Root of Jesse. Zachary doubts and falls silent. Make some silence today, and let God speak." },
+        { "read": "Luke 1:26-38", "prayer": "alma-redemptoris-mater", "line": "December 20: O Clavis David, O Key of David. Mary says yes, and the door between heaven and earth opens. Pray the Angelus today, slowly." },
+        { "read": "Luke 1:39-45", "prayer": "act-of-love", "line": "December 21: O Oriens, O Dayspring. Mary hurries to serve Elizabeth, carrying Christ with her. Bring Christ to someone today by serving them." },
+        { "read": "Luke 1:46-56", "prayer": "act-of-hope", "line": "December 22: O Rex Gentium, O King of the nations. Mary's song praises God who lifts up the lowly. Make your own list of what God has done for you." },
+        { "read": "Luke 1:57-66", "prayer": "st-andrew-christmas-novena", "line": "December 23: O Emmanuel, God with us. John is born and Zachary's tongue is loosed in praise. Tomorrow is Christmas Eve: what is still undone in your heart?" },
+        { "read": "Luke 1:67-79", "prayer": "morning-offering", "line": "December 24: the dawn from on high is about to break upon us. Tonight the waiting ends. Go to Mass, and welcome him." }
+      ]
+    }
+  }
+}
