@@ -4,6 +4,7 @@ const LINKS = [
   { href: '/', label: 'Today' },
   { href: '/calendar', label: 'Calendar' },
   { href: '/rosary', label: 'Rosary' },
+  { href: '/latin', label: 'Latin' },
   { href: '/parishes', label: 'Find a Parish' },
   { href: '/widgets', label: 'Widgets' },
 ]

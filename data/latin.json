@@ -1,0 +1,2088 @@
+{
+  "_note": "Unit 21: /latin. The Latin texts are old and in the public domain. English is a traditional public-domain translation (as in data/prayers.json) or our own literal translation, never ICEL or another modern copyrighted version; Puer natus in Bethlehem's English was supplied by the site owner. Stanzas pair Latin and English verse by verse, so their line counts may differ. A stanza with refrain: true is a repeated refrain.",
+  "texts": [
+    {
+      "slug": "puer-natus-in-bethlehem",
+      "title": "Puer natus in Bethlehem",
+      "english": "A Child Is Born in Bethlehem",
+      "kind": "hymn",
+      "season": "Christmas",
+      "note": "A medieval Christmas carol, sung since at least the 14th century, with the refrain after each verse. The English is a sung translation, so it follows the Latin verse by verse rather than word for word.",
+      "translation": "Supplied by the site owner",
+      "stanzas": [
+        {
+          "la": [
+            "Puer natus in Bethlehem, Alleluia.",
+            "Unde gaudet Jerusalem. Alleluia."
+          ],
+          "en": [
+            "A Child is born in Bethlehem, Alleluia",
+            "Exult for joy, Jerusalem! Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Assumpsit carnem filius, Alleluia",
+            "Dei Patris altissimus, Alleluia, Alleluia"
+          ],
+          "en": [
+            "The Son of God the Father, Alleluia",
+            "In the highest has taken flesh, Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Per Gabrielem nuntium, Alleluia",
+            "Virgo concepit Filium, Alleluia, Alleluia"
+          ],
+          "en": [
+            "By angel Gabriel announced, Alleluia",
+            "The virgin has conceived the Son. Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Tamquam sponsus de thalamo, Alleluia",
+            "Processit Matris utero, Alleluia, Alleluia"
+          ],
+          "en": [
+            "Like a bridegroom from the chamber, Alleluia",
+            "He proceeds from the womb of the mother. Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Hic iacet in praesepio, Alleluia",
+            "Qui regnat sine termino, Alleluia, Alleluia"
+          ],
+          "en": [
+            "Lo He who reigns above the skies, Alleluia",
+            "There in a manger lowly, lies. Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Et Angelus pastoribus, Alleluia",
+            "Revelat quod sit Dominus, Alleluia, Alleluia"
+          ],
+          "en": [
+            "And the angel to the shepherds, Alleluia",
+            "Reveals that He is the Lord, Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Reges de Saba veniunt, Alleluia",
+            "Aurum thus myrrham offerunt, Alleluia, Alleluia"
+          ],
+          "en": [
+            "And kingly pilgrims, long foretold, Alleluia",
+            "From East bring incense, myrrh and gold, Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Intrantes domum invicem, Alleluia",
+            "Novum salutant Principem, Alleluia, Alleluia"
+          ],
+          "en": [
+            "And enter with their offerings, Alleluia",
+            "To hail the newborn King of Kings. Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "De Matre natus Virgine, Alleluia",
+            "Sine virili semine, Alleluia, Alleluia"
+          ],
+          "en": [
+            "Born of a Virgin Mother bright, Alleluia",
+            "Who is light from light; Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Sine serpentis vulnere, Alleluia",
+            "De nostro venit sanguine, Alleluia, Alleluia"
+          ],
+          "en": [
+            "And from the serpent's poison free, Alleluia",
+            "He owned our blood and pedigree, Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "In carne nobis similis, Alleluia",
+            "Peccato sed dissimilis, Alleluia, Alleluia"
+          ],
+          "en": [
+            "Our feeble flesh and His the same, Alleluia",
+            "Our sinless kinsman He became, Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Ut redderet nos homines, Alleluia",
+            "Deo et sibi similes, Alleluia, Alleluia"
+          ],
+          "en": [
+            "That we, from deadly thrall set free, Alleluia",
+            "Like Him, and so like God, should be. Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Puer natus est nobis",
+            "Et filius datus est nobis",
+            "Cuius imperium super humerum eius",
+            "Et vocabitur nomen eius",
+            "Magni consilii Angelus"
+          ],
+          "en": [
+            "A Child is born to us, and a Son is given to us:",
+            "Whose government is upon His shoulder:",
+            "And His Name shall be called,",
+            "The Angel of Great Council"
+          ]
+        },
+        {
+          "la": [
+            "In hoc natali gaudio, Alleluia",
+            "Benedicamus Domino, Alleluia, Alleluia"
+          ],
+          "en": [
+            "Come then, and on His natal day, Alleluia",
+            "Rejoice before the Lord and pray. Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Laudetur sancta Trinitas, Alleluia",
+            "Deo dicamus gratias, Alleluia, Alleluia"
+          ],
+          "en": [
+            "And to the holy One in Three. Alleluia",
+            "Give praise and thanks eternally. Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Cantate Domino canticum novum",
+            "Quia mirabilia fecit"
+          ],
+          "en": [
+            "Sing ye to the Lord a new canticle:",
+            "Because He hath done wonderful things."
+          ]
+        },
+        {
+          "la": [
+            "Gloria Patri, et Filio, et Spiritui Sancto",
+            "Sicut erat in principio, et nunc, et semper,",
+            "Et in secula seculorum. Amen."
+          ],
+          "en": [
+            "Glory be to the Father, and to the Son, and to the Holy Ghost.",
+            "As it was in the beginning, is now, and ever shall be",
+            "World without end, Amen."
+          ]
+        },
+        {
+          "la": [
+            "Puer natus in Bethlehem, Alleluia.",
+            "Unde gaudet Jerusalem. Alleluia."
+          ],
+          "en": [
+            "A Child is born in Bethlehem, Alleluia",
+            "Exult for joy, Jerusalem! Alleluia, Alleluia"
+          ]
+        },
+        {
+          "la": [
+            "In cordis jubilo, Christum natum adoremus,",
+            "Cum novo cantico"
+          ],
+          "en": [
+            "With an exultant heart,",
+            "let us adore the new-born Christ,",
+            "with a new song."
+          ],
+          "refrain": true
+        }
+      ]
+    },
+    {
+      "slug": "adeste-fideles",
+      "title": "Adeste Fideles",
+      "english": "O Come, All Ye Faithful",
+      "kind": "hymn",
+      "season": "Christmas",
+      "note": "An 18th-century Christmas hymn, usually credited to John Francis Wade. The familiar English “O Come, All Ye Faithful” is a looser, singable version.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Adeste fideles, laeti triumphantes,",
+            "venite, venite in Bethlehem.",
+            "Natum videte Regem angelorum."
+          ],
+          "en": [
+            "Come, you faithful, joyful and triumphant,",
+            "come, come to Bethlehem.",
+            "See the newborn King of the angels."
+          ]
+        },
+        {
+          "la": [
+            "Venite adoremus, venite adoremus,",
+            "venite adoremus Dominum."
+          ],
+          "en": [
+            "Come, let us adore him, come, let us adore him,",
+            "come, let us adore the Lord."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Deum de Deo, lumen de lumine,",
+            "gestant puellae viscera.",
+            "Deum verum, genitum non factum."
+          ],
+          "en": [
+            "God from God, light from light,",
+            "a maiden's womb bears him:",
+            "true God, begotten, not made."
+          ]
+        },
+        {
+          "la": [
+            "Venite adoremus, venite adoremus,",
+            "venite adoremus Dominum."
+          ],
+          "en": [
+            "Come, let us adore him, come, let us adore him,",
+            "come, let us adore the Lord."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Cantet nunc io chorus angelorum,",
+            "cantet nunc aula caelestium:",
+            "Gloria, gloria in excelsis Deo."
+          ],
+          "en": [
+            "Let the choir of angels now sing for joy,",
+            "let the court of heaven now sing:",
+            "Glory, glory to God in the highest."
+          ]
+        },
+        {
+          "la": [
+            "Venite adoremus, venite adoremus,",
+            "venite adoremus Dominum."
+          ],
+          "en": [
+            "Come, let us adore him, come, let us adore him,",
+            "come, let us adore the Lord."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Ergo qui natus die hodierna,",
+            "Iesu, tibi sit gloria:",
+            "Patris aeterni Verbum caro factum."
+          ],
+          "en": [
+            "So you who are born this very day,",
+            "Jesus, glory be to you:",
+            "Word of the eternal Father, made flesh."
+          ]
+        },
+        {
+          "la": [
+            "Venite adoremus, venite adoremus,",
+            "venite adoremus Dominum."
+          ],
+          "en": [
+            "Come, let us adore him, come, let us adore him,",
+            "come, let us adore the Lord."
+          ],
+          "refrain": true
+        }
+      ]
+    },
+    {
+      "slug": "veni-creator-spiritus",
+      "title": "Veni Creator Spiritus",
+      "english": "Come, Creator Spirit",
+      "kind": "hymn",
+      "season": "Pentecost",
+      "note": "A 9th-century hymn to the Holy Spirit, sung at Pentecost, at ordinations and at the start of a new undertaking.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Veni, Creator Spiritus,",
+            "mentes tuorum visita,",
+            "imple superna gratia,",
+            "quae tu creasti pectora."
+          ],
+          "en": [
+            "Come, Creator Spirit,",
+            "visit the minds of your own;",
+            "fill with grace from on high",
+            "the hearts that you have made."
+          ]
+        },
+        {
+          "la": [
+            "Qui diceris Paraclitus,",
+            "altissimi donum Dei,",
+            "fons vivus, ignis, caritas,",
+            "et spiritalis unctio."
+          ],
+          "en": [
+            "You who are called the Comforter,",
+            "gift of God most high,",
+            "living spring, fire, love,",
+            "and anointing of the soul."
+          ]
+        },
+        {
+          "la": [
+            "Tu septiformis munere,",
+            "digitus paternae dexterae,",
+            "tu rite promissum Patris,",
+            "sermone ditans guttura."
+          ],
+          "en": [
+            "You, sevenfold in your gifts,",
+            "finger of the Father's right hand,",
+            "you, the Father's sure promise,",
+            "enriching our tongues with speech."
+          ]
+        },
+        {
+          "la": [
+            "Accende lumen sensibus,",
+            "infunde amorem cordibus,",
+            "infirma nostri corporis",
+            "virtute firmans perpeti."
+          ],
+          "en": [
+            "Kindle a light in our senses,",
+            "pour love into our hearts,",
+            "and strengthen the weakness of our body",
+            "with your lasting power."
+          ]
+        },
+        {
+          "la": [
+            "Hostem repellas longius,",
+            "pacemque dones protinus;",
+            "ductore sic te praevio",
+            "vitemus omne noxium."
+          ],
+          "en": [
+            "Drive the enemy far away,",
+            "and give us peace at once;",
+            "with you as our guide going before us,",
+            "may we avoid all harm."
+          ]
+        },
+        {
+          "la": [
+            "Per te sciamus da Patrem,",
+            "noscamus atque Filium,",
+            "teque utriusque Spiritum",
+            "credamus omni tempore."
+          ],
+          "en": [
+            "Grant that through you we may know the Father,",
+            "and come to know the Son,",
+            "and believe in you, the Spirit of both,",
+            "at all times."
+          ]
+        },
+        {
+          "la": [
+            "Deo Patri sit gloria,",
+            "et Filio, qui a mortuis",
+            "surrexit, ac Paraclito,",
+            "in saeculorum saecula. Amen."
+          ],
+          "en": [
+            "Glory be to God the Father,",
+            "and to the Son, who rose",
+            "from the dead, and to the Comforter,",
+            "for ever and ever. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "veni-veni-emmanuel",
+      "title": "Veni, veni, Emmanuel",
+      "english": "O Come, O Come, Emmanuel",
+      "kind": "hymn",
+      "season": "Advent",
+      "note": "A hymn built on the “O Antiphons” sung before the Magnificat from December 17 to 23.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Veni, veni, Emmanuel;",
+            "captivum solve Israel,",
+            "qui gemit in exilio,",
+            "privatus Dei Filio."
+          ],
+          "en": [
+            "Come, come, Emmanuel;",
+            "set captive Israel free,",
+            "who mourns in exile,",
+            "deprived of the Son of God."
+          ]
+        },
+        {
+          "la": [
+            "Gaude! Gaude! Emmanuel",
+            "nascetur pro te, Israel!"
+          ],
+          "en": [
+            "Rejoice! Rejoice! Emmanuel",
+            "shall be born for you, O Israel!"
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Veni, O Iesse virgula,",
+            "ex hostis tuos ungula,",
+            "de specu tuos tartari",
+            "educ, et antro barathri."
+          ],
+          "en": [
+            "Come, O shoot of Jesse,",
+            "from the enemy's claw, your people,",
+            "from the cave of hell, your own",
+            "lead out, and from the pit of the abyss."
+          ]
+        },
+        {
+          "la": [
+            "Gaude! Gaude! Emmanuel",
+            "nascetur pro te, Israel!"
+          ],
+          "en": [
+            "Rejoice! Rejoice! Emmanuel",
+            "shall be born for you, O Israel!"
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Veni, veni, O Oriens;",
+            "solare nos adveniens,",
+            "noctis depelle nebulas,",
+            "dirasque noctis tenebras."
+          ],
+          "en": [
+            "Come, come, O Dayspring;",
+            "comfort us by your coming;",
+            "drive away the clouds of night",
+            "and the dread darkness of the night."
+          ]
+        },
+        {
+          "la": [
+            "Gaude! Gaude! Emmanuel",
+            "nascetur pro te, Israel!"
+          ],
+          "en": [
+            "Rejoice! Rejoice! Emmanuel",
+            "shall be born for you, O Israel!"
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Veni, Clavis Davidica,",
+            "regna reclude caelica,",
+            "fac iter tutum superum,",
+            "et claude vias inferum."
+          ],
+          "en": [
+            "Come, Key of David,",
+            "open wide the kingdom of heaven;",
+            "make safe the way on high,",
+            "and close the paths below."
+          ]
+        },
+        {
+          "la": [
+            "Gaude! Gaude! Emmanuel",
+            "nascetur pro te, Israel!"
+          ],
+          "en": [
+            "Rejoice! Rejoice! Emmanuel",
+            "shall be born for you, O Israel!"
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Veni, veni, Adonai,",
+            "qui populo in Sinai",
+            "legem dedisti vertice,",
+            "in maiestate gloriae."
+          ],
+          "en": [
+            "Come, come, Adonai,",
+            "who to your people on Sinai's height",
+            "gave the law",
+            "in the majesty of glory."
+          ]
+        },
+        {
+          "la": [
+            "Gaude! Gaude! Emmanuel",
+            "nascetur pro te, Israel!"
+          ],
+          "en": [
+            "Rejoice! Rejoice! Emmanuel",
+            "shall be born for you, O Israel!"
+          ],
+          "refrain": true
+        }
+      ]
+    },
+    {
+      "slug": "pange-lingua",
+      "title": "Pange Lingua",
+      "english": "Sing, My Tongue",
+      "kind": "hymn",
+      "season": "Holy Thursday and Corpus Christi",
+      "note": "St Thomas Aquinas's hymn for Corpus Christi (1264), sung in the procession on Holy Thursday. Its last two verses are the Tantum Ergo.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Pange, lingua, gloriosi",
+            "Corporis mysterium,",
+            "Sanguinisque pretiosi,",
+            "quem in mundi pretium",
+            "fructus ventris generosi",
+            "Rex effudit gentium."
+          ],
+          "en": [
+            "Sing, my tongue, the mystery",
+            "of the glorious Body,",
+            "and of the precious Blood",
+            "which, as the price of the world,",
+            "the King of the nations, fruit of a noble womb,",
+            "poured out."
+          ]
+        },
+        {
+          "la": [
+            "Nobis datus, nobis natus",
+            "ex intacta Virgine,",
+            "et in mundo conversatus,",
+            "sparso verbi semine,",
+            "sui moras incolatus",
+            "miro clausit ordine."
+          ],
+          "en": [
+            "Given to us, born for us",
+            "of a spotless Virgin,",
+            "he lived among us in the world,",
+            "sowing the seed of the word,",
+            "and closed his time of dwelling here",
+            "in a wondrous way."
+          ]
+        },
+        {
+          "la": [
+            "In supremae nocte cenae",
+            "recumbens cum fratribus,",
+            "observata lege plene",
+            "cibis in legalibus,",
+            "cibum turbae duodenae",
+            "se dat suis manibus."
+          ],
+          "en": [
+            "On the night of the Last Supper,",
+            "reclining with his brethren,",
+            "having fully kept the law",
+            "in the foods it prescribed,",
+            "to the band of twelve as food",
+            "he gives himself with his own hands."
+          ]
+        },
+        {
+          "la": [
+            "Verbum caro, panem verum",
+            "verbo carnem efficit:",
+            "fitque sanguis Christi merum,",
+            "et si sensus deficit,",
+            "ad firmandum cor sincerum",
+            "sola fides sufficit."
+          ],
+          "en": [
+            "The Word made flesh, by his word,",
+            "makes true bread into his flesh,",
+            "and wine becomes the Blood of Christ;",
+            "and if the senses fail,",
+            "to strengthen a sincere heart",
+            "faith alone is enough."
+          ]
+        },
+        {
+          "la": [
+            "Tantum ergo Sacramentum",
+            "veneremur cernui:",
+            "et antiquum documentum",
+            "novo cedat ritui:",
+            "praestet fides supplementum",
+            "sensuum defectui."
+          ],
+          "en": [
+            "So great a Sacrament, then,",
+            "let us venerate with bowed heads;",
+            "and let the old law",
+            "give way to the new rite;",
+            "let faith supply",
+            "what the senses lack."
+          ]
+        },
+        {
+          "la": [
+            "Genitori, Genitoque",
+            "laus et iubilatio,",
+            "salus, honor, virtus quoque",
+            "sit et benedictio:",
+            "procedenti ab utroque",
+            "compar sit laudatio. Amen."
+          ],
+          "en": [
+            "To the Father and the Son",
+            "be praise and jubilation,",
+            "salvation, honour and power too,",
+            "and blessing;",
+            "to the One who proceeds from both",
+            "be equal praise. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tantum-ergo",
+      "title": "Tantum Ergo",
+      "english": "So Great a Sacrament",
+      "kind": "hymn",
+      "note": "The last two verses of the Pange Lingua, sung at Benediction of the Blessed Sacrament.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Tantum ergo Sacramentum",
+            "veneremur cernui:",
+            "et antiquum documentum",
+            "novo cedat ritui:",
+            "praestet fides supplementum",
+            "sensuum defectui."
+          ],
+          "en": [
+            "So great a Sacrament, then,",
+            "let us venerate with bowed heads;",
+            "and let the old law",
+            "give way to the new rite;",
+            "let faith supply",
+            "what the senses lack."
+          ]
+        },
+        {
+          "la": [
+            "Genitori, Genitoque",
+            "laus et iubilatio,",
+            "salus, honor, virtus quoque",
+            "sit et benedictio:",
+            "procedenti ab utroque",
+            "compar sit laudatio. Amen."
+          ],
+          "en": [
+            "To the Father and the Son",
+            "be praise and jubilation,",
+            "salvation, honour and power too,",
+            "and blessing;",
+            "to the One who proceeds from both",
+            "be equal praise. Amen."
+          ]
+        },
+        {
+          "la": [
+            "V. Panem de caelo praestitisti eis.",
+            "R. Omne delectamentum in se habentem."
+          ],
+          "en": [
+            "V. You have given them bread from heaven.",
+            "R. Having within it all sweetness."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "o-salutaris-hostia",
+      "title": "O Salutaris Hostia",
+      "english": "O Saving Victim",
+      "kind": "hymn",
+      "note": "The last two verses of St Thomas Aquinas's hymn Verbum supernum, sung at the start of Benediction.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "O salutaris Hostia,",
+            "quae caeli pandis ostium:",
+            "bella premunt hostilia,",
+            "da robur, fer auxilium."
+          ],
+          "en": [
+            "O saving Victim,",
+            "who open wide the gate of heaven:",
+            "hostile wars press hard on us;",
+            "give strength, bring help."
+          ]
+        },
+        {
+          "la": [
+            "Uni trinoque Domino",
+            "sit sempiterna gloria,",
+            "qui vitam sine termino",
+            "nobis donet in patria. Amen."
+          ],
+          "en": [
+            "To the Lord, One and Three,",
+            "be everlasting glory;",
+            "may he give us life without end",
+            "in our true homeland. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ave-verum-corpus",
+      "title": "Ave Verum Corpus",
+      "english": "Hail, True Body",
+      "kind": "hymn",
+      "note": "A 14th-century Eucharistic hymn, sung at the elevation and at Benediction. Mozart's setting is the best known.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Ave verum corpus,",
+            "natum de Maria Virgine,"
+          ],
+          "en": [
+            "Hail, true Body,",
+            "born of the Virgin Mary,"
+          ]
+        },
+        {
+          "la": [
+            "vere passum, immolatum",
+            "in cruce pro homine,"
+          ],
+          "en": [
+            "who truly suffered and was sacrificed",
+            "on the cross for mankind,"
+          ]
+        },
+        {
+          "la": [
+            "cuius latus perforatum",
+            "fluxit aqua et sanguine:"
+          ],
+          "en": [
+            "whose pierced side",
+            "flowed with water and blood:"
+          ]
+        },
+        {
+          "la": [
+            "esto nobis praegustatum",
+            "mortis in examine."
+          ],
+          "en": [
+            "be for us a foretaste",
+            "in the trial of death."
+          ]
+        },
+        {
+          "la": [
+            "O Iesu dulcis, O Iesu pie,",
+            "O Iesu, fili Mariae."
+          ],
+          "en": [
+            "O sweet Jesus, O loving Jesus,",
+            "O Jesus, son of Mary."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "attende-domine",
+      "title": "Attende Domine",
+      "english": "Hear Us, O Lord",
+      "kind": "hymn",
+      "season": "Lent",
+      "note": "A Lenten hymn of repentance from the Mozarabic liturgy of Spain, with the refrain sung before each verse.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Attende, Domine, et miserere,",
+            "quia peccavimus tibi."
+          ],
+          "en": [
+            "Hear us, O Lord, and have mercy,",
+            "for we have sinned against you."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Ad te, Rex summe, omnium Redemptor,",
+            "oculos nostros sublevamus flentes:",
+            "exaudi, Christe, supplicantum preces."
+          ],
+          "en": [
+            "To you, highest King, Redeemer of all,",
+            "we lift up our eyes in weeping:",
+            "hear, O Christ, the prayers of those who beg you."
+          ]
+        },
+        {
+          "la": [
+            "Attende, Domine, et miserere,",
+            "quia peccavimus tibi."
+          ],
+          "en": [
+            "Hear us, O Lord, and have mercy,",
+            "for we have sinned against you."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Dextera Patris, lapis angularis,",
+            "via salutis, ianua caelestis,",
+            "ablue nostri maculas delicti."
+          ],
+          "en": [
+            "Right hand of the Father, cornerstone,",
+            "way of salvation, gate of heaven,",
+            "wash away the stains of our sin."
+          ]
+        },
+        {
+          "la": [
+            "Attende, Domine, et miserere,",
+            "quia peccavimus tibi."
+          ],
+          "en": [
+            "Hear us, O Lord, and have mercy,",
+            "for we have sinned against you."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Rogamus, Deus, tuam maiestatem:",
+            "auribus sacris gemitus exaudi:",
+            "crimina nostra placidus indulge."
+          ],
+          "en": [
+            "We beseech your majesty, O God:",
+            "with your holy ears hear our groaning:",
+            "graciously forgive our sins."
+          ]
+        },
+        {
+          "la": [
+            "Attende, Domine, et miserere,",
+            "quia peccavimus tibi."
+          ],
+          "en": [
+            "Hear us, O Lord, and have mercy,",
+            "for we have sinned against you."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Tibi fatemur crimina admissa:",
+            "contrito corde pandimus occulta:",
+            "tua, Redemptor, pietas ignoscat."
+          ],
+          "en": [
+            "To you we confess the sins we have committed:",
+            "with contrite hearts we lay bare what is hidden:",
+            "in your mercy, O Redeemer, forgive us."
+          ]
+        },
+        {
+          "la": [
+            "Attende, Domine, et miserere,",
+            "quia peccavimus tibi."
+          ],
+          "en": [
+            "Hear us, O Lord, and have mercy,",
+            "for we have sinned against you."
+          ],
+          "refrain": true
+        },
+        {
+          "la": [
+            "Innocens captus, nec repugnans ductus,",
+            "testibus falsis pro impiis damnatus:",
+            "quos redemisti, tu conserva, Christe."
+          ],
+          "en": [
+            "Seized though innocent, led away without resisting,",
+            "condemned by false witnesses for the sake of the wicked:",
+            "keep safe, O Christ, those whom you have redeemed."
+          ]
+        },
+        {
+          "la": [
+            "Attende, Domine, et miserere,",
+            "quia peccavimus tibi."
+          ],
+          "en": [
+            "Hear us, O Lord, and have mercy,",
+            "for we have sinned against you."
+          ],
+          "refrain": true
+        }
+      ]
+    },
+    {
+      "slug": "kyrie",
+      "title": "Kyrie",
+      "english": "Lord, Have Mercy",
+      "kind": "mass",
+      "note": "The Kyrie keeps its original Greek in the Latin Mass: the one part of the Ordinary not in Latin.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Kyrie, eleison."
+          ],
+          "en": [
+            "Lord, have mercy."
+          ]
+        },
+        {
+          "la": [
+            "Christe, eleison."
+          ],
+          "en": [
+            "Christ, have mercy."
+          ]
+        },
+        {
+          "la": [
+            "Kyrie, eleison."
+          ],
+          "en": [
+            "Lord, have mercy."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gloria",
+      "title": "Gloria in excelsis Deo",
+      "english": "Glory to God in the Highest",
+      "kind": "mass",
+      "note": "The hymn of the angels at Bethlehem (Luke 2:14), sung at Mass on Sundays outside Advent and Lent, and on feasts.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Gloria in excelsis Deo."
+          ],
+          "en": [
+            "Glory to God in the highest."
+          ]
+        },
+        {
+          "la": [
+            "Et in terra pax hominibus bonae voluntatis."
+          ],
+          "en": [
+            "And on earth peace to men of good will."
+          ]
+        },
+        {
+          "la": [
+            "Laudamus te. Benedicimus te.",
+            "Adoramus te. Glorificamus te."
+          ],
+          "en": [
+            "We praise thee. We bless thee.",
+            "We adore thee. We glorify thee."
+          ]
+        },
+        {
+          "la": [
+            "Gratias agimus tibi propter magnam gloriam tuam."
+          ],
+          "en": [
+            "We give thee thanks for thy great glory."
+          ]
+        },
+        {
+          "la": [
+            "Domine Deus, Rex caelestis, Deus Pater omnipotens."
+          ],
+          "en": [
+            "O Lord God, heavenly King, God the Father almighty."
+          ]
+        },
+        {
+          "la": [
+            "Domine Fili unigenite, Iesu Christe."
+          ],
+          "en": [
+            "O Lord Jesus Christ, the only-begotten Son."
+          ]
+        },
+        {
+          "la": [
+            "Domine Deus, Agnus Dei, Filius Patris."
+          ],
+          "en": [
+            "O Lord God, Lamb of God, Son of the Father."
+          ]
+        },
+        {
+          "la": [
+            "Qui tollis peccata mundi, miserere nobis."
+          ],
+          "en": [
+            "Who takest away the sins of the world, have mercy on us."
+          ]
+        },
+        {
+          "la": [
+            "Qui tollis peccata mundi, suscipe deprecationem nostram."
+          ],
+          "en": [
+            "Who takest away the sins of the world, receive our prayer."
+          ]
+        },
+        {
+          "la": [
+            "Qui sedes ad dexteram Patris, miserere nobis."
+          ],
+          "en": [
+            "Who sittest at the right hand of the Father, have mercy on us."
+          ]
+        },
+        {
+          "la": [
+            "Quoniam tu solus Sanctus. Tu solus Dominus.",
+            "Tu solus Altissimus, Iesu Christe."
+          ],
+          "en": [
+            "For thou alone art holy. Thou alone art the Lord.",
+            "Thou alone, O Jesus Christ, art most high."
+          ]
+        },
+        {
+          "la": [
+            "Cum Sancto Spiritu, in gloria Dei Patris. Amen."
+          ],
+          "en": [
+            "With the Holy Ghost, in the glory of God the Father. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "credo",
+      "title": "Credo",
+      "english": "The Nicene Creed",
+      "kind": "mass",
+      "note": "The Creed of the Councils of Nicaea and Constantinople, said or sung at Mass on Sundays and solemnities.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Credo in unum Deum,",
+            "Patrem omnipotentem, factorem caeli et terrae,",
+            "visibilium omnium et invisibilium."
+          ],
+          "en": [
+            "I believe in one God,",
+            "the Father almighty, maker of heaven and earth,",
+            "and of all things visible and invisible."
+          ]
+        },
+        {
+          "la": [
+            "Et in unum Dominum Iesum Christum,",
+            "Filium Dei unigenitum.",
+            "Et ex Patre natum ante omnia saecula."
+          ],
+          "en": [
+            "And in one Lord Jesus Christ,",
+            "the only-begotten Son of God.",
+            "Born of the Father before all ages."
+          ]
+        },
+        {
+          "la": [
+            "Deum de Deo, lumen de lumine, Deum verum de Deo vero.",
+            "Genitum, non factum, consubstantialem Patri:",
+            "per quem omnia facta sunt."
+          ],
+          "en": [
+            "God of God, Light of Light, true God of true God.",
+            "Begotten, not made, of one substance with the Father:",
+            "by whom all things were made."
+          ]
+        },
+        {
+          "la": [
+            "Qui propter nos homines et propter nostram salutem",
+            "descendit de caelis."
+          ],
+          "en": [
+            "Who for us men and for our salvation",
+            "came down from heaven."
+          ]
+        },
+        {
+          "la": [
+            "Et incarnatus est de Spiritu Sancto ex Maria Virgine:",
+            "et homo factus est."
+          ],
+          "en": [
+            "And was incarnate by the Holy Ghost of the Virgin Mary:",
+            "and was made man."
+          ]
+        },
+        {
+          "la": [
+            "Crucifixus etiam pro nobis: sub Pontio Pilato passus, et sepultus est."
+          ],
+          "en": [
+            "He was crucified also for us, suffered under Pontius Pilate, and was buried."
+          ]
+        },
+        {
+          "la": [
+            "Et resurrexit tertia die, secundum Scripturas.",
+            "Et ascendit in caelum: sedet ad dexteram Patris."
+          ],
+          "en": [
+            "And on the third day he rose again, according to the Scriptures.",
+            "And ascended into heaven, and sitteth at the right hand of the Father."
+          ]
+        },
+        {
+          "la": [
+            "Et iterum venturus est cum gloria, iudicare vivos et mortuos:",
+            "cuius regni non erit finis."
+          ],
+          "en": [
+            "And he shall come again with glory, to judge the living and the dead:",
+            "of whose kingdom there shall be no end."
+          ]
+        },
+        {
+          "la": [
+            "Et in Spiritum Sanctum, Dominum et vivificantem:",
+            "qui ex Patre Filioque procedit."
+          ],
+          "en": [
+            "And in the Holy Ghost, the Lord and giver of life:",
+            "who proceedeth from the Father and the Son."
+          ]
+        },
+        {
+          "la": [
+            "Qui cum Patre et Filio simul adoratur et conglorificatur:",
+            "qui locutus est per Prophetas."
+          ],
+          "en": [
+            "Who together with the Father and the Son is adored and glorified:",
+            "who spoke by the Prophets."
+          ]
+        },
+        {
+          "la": [
+            "Et unam, sanctam, catholicam et apostolicam Ecclesiam."
+          ],
+          "en": [
+            "And one, holy, catholic and apostolic Church."
+          ]
+        },
+        {
+          "la": [
+            "Confiteor unum baptisma in remissionem peccatorum."
+          ],
+          "en": [
+            "I confess one baptism for the remission of sins."
+          ]
+        },
+        {
+          "la": [
+            "Et exspecto resurrectionem mortuorum.",
+            "Et vitam venturi saeculi. Amen."
+          ],
+          "en": [
+            "And I look for the resurrection of the dead.",
+            "And the life of the world to come. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sanctus",
+      "title": "Sanctus",
+      "english": "Holy, Holy, Holy",
+      "kind": "mass",
+      "note": "The song of the seraphim (Isaiah 6:3) and the crowds of Palm Sunday (Matthew 21:9), sung at the end of the Preface.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth."
+          ],
+          "en": [
+            "Holy, holy, holy, Lord God of hosts."
+          ]
+        },
+        {
+          "la": [
+            "Pleni sunt caeli et terra gloria tua.",
+            "Hosanna in excelsis."
+          ],
+          "en": [
+            "Heaven and earth are full of thy glory.",
+            "Hosanna in the highest."
+          ]
+        },
+        {
+          "la": [
+            "Benedictus qui venit in nomine Domini.",
+            "Hosanna in excelsis."
+          ],
+          "en": [
+            "Blessed is he that cometh in the name of the Lord.",
+            "Hosanna in the highest."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pater-noster",
+      "title": "Pater Noster",
+      "english": "The Our Father",
+      "kind": "mass",
+      "note": "The prayer Jesus taught his disciples (Matthew 6:9–13), prayed at every Mass before Communion.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Pater noster, qui es in caelis,",
+            "sanctificetur nomen tuum."
+          ],
+          "en": [
+            "Our Father, who art in heaven,",
+            "hallowed be thy name."
+          ]
+        },
+        {
+          "la": [
+            "Adveniat regnum tuum.",
+            "Fiat voluntas tua, sicut in caelo et in terra."
+          ],
+          "en": [
+            "Thy kingdom come.",
+            "Thy will be done on earth as it is in heaven."
+          ]
+        },
+        {
+          "la": [
+            "Panem nostrum quotidianum da nobis hodie,",
+            "et dimitte nobis debita nostra,",
+            "sicut et nos dimittimus debitoribus nostris."
+          ],
+          "en": [
+            "Give us this day our daily bread,",
+            "and forgive us our trespasses,",
+            "as we forgive those who trespass against us."
+          ]
+        },
+        {
+          "la": [
+            "Et ne nos inducas in tentationem,",
+            "sed libera nos a malo. Amen."
+          ],
+          "en": [
+            "And lead us not into temptation,",
+            "but deliver us from evil. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agnus-dei",
+      "title": "Agnus Dei",
+      "english": "Lamb of God",
+      "kind": "mass",
+      "note": "John the Baptist's words (John 1:29), sung at the breaking of the Host.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Agnus Dei, qui tollis peccata mundi, miserere nobis."
+          ],
+          "en": [
+            "Lamb of God, who takest away the sins of the world, have mercy on us."
+          ]
+        },
+        {
+          "la": [
+            "Agnus Dei, qui tollis peccata mundi, miserere nobis."
+          ],
+          "en": [
+            "Lamb of God, who takest away the sins of the world, have mercy on us."
+          ]
+        },
+        {
+          "la": [
+            "Agnus Dei, qui tollis peccata mundi, dona nobis pacem."
+          ],
+          "en": [
+            "Lamb of God, who takest away the sins of the world, grant us peace."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "signum-crucis",
+      "title": "Signum Crucis",
+      "english": "The Sign of the Cross",
+      "kind": "prayer",
+      "note": "Said while signing oneself with the cross: forehead, breast, left shoulder, right shoulder.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "In nomine Patris, et Filii, et Spiritus Sancti. Amen."
+          ],
+          "en": [
+            "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ave-maria",
+      "title": "Ave Maria",
+      "english": "The Hail Mary",
+      "kind": "prayer",
+      "note": "The angel's greeting (Luke 1:28) and Elizabeth's (Luke 1:42), with the Church's petition.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Ave Maria, gratia plena, Dominus tecum."
+          ],
+          "en": [
+            "Hail Mary, full of grace, the Lord is with thee."
+          ]
+        },
+        {
+          "la": [
+            "Benedicta tu in mulieribus,",
+            "et benedictus fructus ventris tui, Iesus."
+          ],
+          "en": [
+            "Blessed art thou among women,",
+            "and blessed is the fruit of thy womb, Jesus."
+          ]
+        },
+        {
+          "la": [
+            "Sancta Maria, Mater Dei,",
+            "ora pro nobis peccatoribus,",
+            "nunc et in hora mortis nostrae. Amen."
+          ],
+          "en": [
+            "Holy Mary, Mother of God,",
+            "pray for us sinners,",
+            "now and at the hour of our death. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gloria-patri",
+      "title": "Gloria Patri",
+      "english": "The Glory Be",
+      "kind": "prayer",
+      "note": "The short doxology that ends the psalms and each decade of the Rosary.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Gloria Patri, et Filio, et Spiritui Sancto."
+          ],
+          "en": [
+            "Glory be to the Father, and to the Son, and to the Holy Spirit."
+          ]
+        },
+        {
+          "la": [
+            "Sicut erat in principio, et nunc, et semper,",
+            "et in saecula saeculorum. Amen."
+          ],
+          "en": [
+            "As it was in the beginning, is now, and ever shall be,",
+            "world without end. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "symbolum-apostolorum",
+      "title": "Symbolum Apostolorum",
+      "english": "The Apostles’ Creed",
+      "kind": "prayer",
+      "note": "The ancient baptismal creed of the Roman Church, said at the start of the Rosary.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Credo in Deum, Patrem omnipotentem,",
+            "Creatorem caeli et terrae."
+          ],
+          "en": [
+            "I believe in God, the Father almighty,",
+            "Creator of heaven and earth."
+          ]
+        },
+        {
+          "la": [
+            "Et in Iesum Christum, Filium eius unicum, Dominum nostrum,"
+          ],
+          "en": [
+            "And in Jesus Christ, his only Son, our Lord,"
+          ]
+        },
+        {
+          "la": [
+            "qui conceptus est de Spiritu Sancto,",
+            "natus ex Maria Virgine,",
+            "passus sub Pontio Pilato,",
+            "crucifixus, mortuus, et sepultus,"
+          ],
+          "en": [
+            "who was conceived by the Holy Spirit,",
+            "born of the Virgin Mary,",
+            "suffered under Pontius Pilate,",
+            "was crucified, died, and was buried."
+          ]
+        },
+        {
+          "la": [
+            "descendit ad inferos,",
+            "tertia die resurrexit a mortuis,",
+            "ascendit ad caelos,",
+            "sedet ad dexteram Dei Patris omnipotentis,",
+            "inde venturus est iudicare vivos et mortuos."
+          ],
+          "en": [
+            "He descended into hell;",
+            "the third day he rose again from the dead;",
+            "he ascended into heaven,",
+            "and sitteth at the right hand of God, the Father almighty;",
+            "from thence he shall come to judge the living and the dead."
+          ]
+        },
+        {
+          "la": [
+            "Credo in Spiritum Sanctum,",
+            "sanctam Ecclesiam catholicam,",
+            "sanctorum communionem,",
+            "remissionem peccatorum,",
+            "carnis resurrectionem,",
+            "vitam aeternam. Amen."
+          ],
+          "en": [
+            "I believe in the Holy Spirit,",
+            "the holy Catholic Church,",
+            "the communion of saints,",
+            "the forgiveness of sins,",
+            "the resurrection of the body,",
+            "and life everlasting. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "angelus",
+      "title": "Angelus",
+      "english": "The Angelus",
+      "kind": "prayer",
+      "note": "Prayed at 6 in the morning, at noon and at 6 in the evening, in honour of the Incarnation. In Eastertide the Regina Caeli takes its place.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "V. Angelus Domini nuntiavit Mariae.",
+            "R. Et concepit de Spiritu Sancto.",
+            "Ave Maria…"
+          ],
+          "en": [
+            "V. The Angel of the Lord declared unto Mary.",
+            "R. And she conceived of the Holy Spirit.",
+            "Hail Mary…"
+          ]
+        },
+        {
+          "la": [
+            "V. Ecce ancilla Domini.",
+            "R. Fiat mihi secundum verbum tuum.",
+            "Ave Maria…"
+          ],
+          "en": [
+            "V. Behold the handmaid of the Lord.",
+            "R. Be it done unto me according to thy word.",
+            "Hail Mary…"
+          ]
+        },
+        {
+          "la": [
+            "V. Et Verbum caro factum est.",
+            "R. Et habitavit in nobis.",
+            "Ave Maria…"
+          ],
+          "en": [
+            "V. And the Word was made flesh.",
+            "R. And dwelt among us.",
+            "Hail Mary…"
+          ]
+        },
+        {
+          "la": [
+            "V. Ora pro nobis, sancta Dei Genetrix.",
+            "R. Ut digni efficiamur promissionibus Christi."
+          ],
+          "en": [
+            "V. Pray for us, O holy Mother of God.",
+            "R. That we may be made worthy of the promises of Christ."
+          ]
+        },
+        {
+          "la": [
+            "Oremus. Gratiam tuam, quaesumus, Domine, mentibus nostris infunde;",
+            "ut qui, Angelo nuntiante, Christi Filii tui incarnationem cognovimus,",
+            "per passionem eius et crucem ad resurrectionis gloriam perducamur.",
+            "Per eundem Christum Dominum nostrum. Amen."
+          ],
+          "en": [
+            "Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts;",
+            "that we, to whom the Incarnation of Christ thy Son was made known by the message of an angel,",
+            "may by his Passion and Cross be brought to the glory of his Resurrection.",
+            "Through the same Christ our Lord. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "anima-christi",
+      "title": "Anima Christi",
+      "english": "Soul of Christ",
+      "kind": "prayer",
+      "note": "A 14th-century prayer, often said after Holy Communion.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Anima Christi, sanctifica me.",
+            "Corpus Christi, salva me.",
+            "Sanguis Christi, inebria me.",
+            "Aqua lateris Christi, lava me.",
+            "Passio Christi, conforta me."
+          ],
+          "en": [
+            "Soul of Christ, sanctify me.",
+            "Body of Christ, save me.",
+            "Blood of Christ, inebriate me.",
+            "Water from the side of Christ, wash me.",
+            "Passion of Christ, strengthen me."
+          ]
+        },
+        {
+          "la": [
+            "O bone Iesu, exaudi me.",
+            "Intra tua vulnera absconde me.",
+            "Ne permittas me separari a te.",
+            "Ab hoste maligno defende me."
+          ],
+          "en": [
+            "O good Jesus, hear me.",
+            "Within thy wounds hide me.",
+            "Suffer me not to be separated from thee.",
+            "From the malicious enemy defend me."
+          ]
+        },
+        {
+          "la": [
+            "In hora mortis meae voca me,",
+            "et iube me venire ad te,",
+            "ut cum Sanctis tuis laudem te",
+            "in saecula saeculorum. Amen."
+          ],
+          "en": [
+            "In the hour of my death call me,",
+            "and bid me come to thee,",
+            "that with thy saints I may praise thee",
+            "for ever and ever. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "actus-contritionis",
+      "title": "Actus Contritionis",
+      "english": "Act of Contrition",
+      "kind": "prayer",
+      "note": "Said in confession and at night. The usual English form is not a word-for-word translation of the Latin.",
+      "translation": "Traditional English form (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Deus meus, ex toto corde paenitet me omnium meorum peccatorum,",
+            "eaque detestor, quia peccando,",
+            "non solum poenas a te iuste statutas promeritus sum,",
+            "sed praesertim quia offendi te, summum bonum,",
+            "ac dignum qui super omnia diligaris."
+          ],
+          "en": [
+            "O my God, I am heartily sorry for having offended thee,",
+            "and I detest all my sins",
+            "because of thy just punishments,",
+            "but most of all because they offend thee, my God,",
+            "who art all-good and deserving of all my love."
+          ]
+        },
+        {
+          "la": [
+            "Ideo firmiter propono, adiuvante gratia tua,",
+            "de cetero me non peccaturum",
+            "peccandique occasiones proximas fugiturum. Amen."
+          ],
+          "en": [
+            "I firmly resolve, with the help of thy grace,",
+            "to sin no more",
+            "and to avoid the near occasion of sin. Amen."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "salve-regina",
+      "title": "Salve Regina",
+      "english": "Hail, Holy Queen",
+      "kind": "antiphon",
+      "note": "The Marian antiphon sung after Compline from Trinity Sunday to Advent, and prayed at the end of the Rosary.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Salve, Regina, mater misericordiae,",
+            "vita, dulcedo, et spes nostra, salve."
+          ],
+          "en": [
+            "Hail, holy Queen, Mother of mercy,",
+            "our life, our sweetness and our hope."
+          ]
+        },
+        {
+          "la": [
+            "Ad te clamamus, exsules filii Hevae.",
+            "Ad te suspiramus, gementes et flentes",
+            "in hac lacrimarum valle."
+          ],
+          "en": [
+            "To thee do we cry, poor banished children of Eve;",
+            "to thee do we send up our sighs, mourning and weeping",
+            "in this valley of tears."
+          ]
+        },
+        {
+          "la": [
+            "Eia ergo, advocata nostra,",
+            "illos tuos misericordes oculos ad nos converte."
+          ],
+          "en": [
+            "Turn then, most gracious advocate,",
+            "thine eyes of mercy toward us;"
+          ]
+        },
+        {
+          "la": [
+            "Et Iesum, benedictum fructum ventris tui,",
+            "nobis post hoc exsilium ostende."
+          ],
+          "en": [
+            "and after this our exile, show unto us",
+            "the blessed fruit of thy womb, Jesus."
+          ]
+        },
+        {
+          "la": [
+            "O clemens, O pia, O dulcis Virgo Maria."
+          ],
+          "en": [
+            "O clement, O loving, O sweet Virgin Mary."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "regina-caeli",
+      "title": "Regina Caeli",
+      "english": "Queen of Heaven",
+      "kind": "antiphon",
+      "season": "Easter",
+      "note": "The Easter antiphon of Our Lady, which takes the place of the Angelus from Easter to Pentecost.",
+      "translation": "Traditional English (public domain)",
+      "stanzas": [
+        {
+          "la": [
+            "Regina caeli, laetare, alleluia."
+          ],
+          "en": [
+            "Queen of Heaven, rejoice, alleluia."
+          ]
+        },
+        {
+          "la": [
+            "Quia quem meruisti portare, alleluia,"
+          ],
+          "en": [
+            "For he whom thou didst merit to bear, alleluia,"
+          ]
+        },
+        {
+          "la": [
+            "Resurrexit, sicut dixit, alleluia."
+          ],
+          "en": [
+            "has risen, as he said, alleluia."
+          ]
+        },
+        {
+          "la": [
+            "Ora pro nobis Deum, alleluia."
+          ],
+          "en": [
+            "Pray for us to God, alleluia."
+          ]
+        },
+        {
+          "la": [
+            "V. Gaude et laetare, Virgo Maria, alleluia.",
+            "R. Quia surrexit Dominus vere, alleluia."
+          ],
+          "en": [
+            "V. Rejoice and be glad, O Virgin Mary, alleluia.",
+            "R. For the Lord has truly risen, alleluia."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "alma-redemptoris-mater",
+      "title": "Alma Redemptoris Mater",
+      "english": "Loving Mother of the Redeemer",
+      "kind": "antiphon",
+      "season": "Advent and Christmas",
+      "note": "The Marian antiphon of Advent and Christmastide, sung after Compline until the Presentation (February 2).",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Alma Redemptoris Mater, quae pervia caeli",
+            "porta manes, et stella maris,"
+          ],
+          "en": [
+            "Loving Mother of the Redeemer, who remain",
+            "the open gate of heaven, and star of the sea,"
+          ]
+        },
+        {
+          "la": [
+            "succurre cadenti, surgere qui curat, populo:"
+          ],
+          "en": [
+            "help your people who have fallen and long to rise again:"
+          ]
+        },
+        {
+          "la": [
+            "tu quae genuisti, natura mirante,",
+            "tuum sanctum Genitorem,"
+          ],
+          "en": [
+            "you who, to the wonder of all nature,",
+            "gave birth to your holy Creator,"
+          ]
+        },
+        {
+          "la": [
+            "Virgo prius ac posterius,",
+            "Gabrielis ab ore sumens illud Ave,",
+            "peccatorum miserere."
+          ],
+          "en": [
+            "Virgin before and after,",
+            "who heard Gabriel's greeting, “Hail”:",
+            "have mercy on us sinners."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ave-regina-caelorum",
+      "title": "Ave Regina Caelorum",
+      "english": "Hail, Queen of Heaven",
+      "kind": "antiphon",
+      "season": "Lent",
+      "note": "The Marian antiphon from the Presentation (February 2) until Holy Thursday.",
+      "translation": "Our own literal translation",
+      "stanzas": [
+        {
+          "la": [
+            "Ave, Regina caelorum,",
+            "Ave, Domina Angelorum:"
+          ],
+          "en": [
+            "Hail, Queen of heaven;",
+            "hail, Lady of the angels;"
+          ]
+        },
+        {
+          "la": [
+            "Salve, radix, salve, porta,",
+            "ex qua mundo lux est orta:"
+          ],
+          "en": [
+            "hail, root and gate",
+            "from whom the Light has risen on the world."
+          ]
+        },
+        {
+          "la": [
+            "Gaude, Virgo gloriosa,",
+            "super omnes speciosa,"
+          ],
+          "en": [
+            "Rejoice, glorious Virgin,",
+            "lovely above all others."
+          ]
+        },
+        {
+          "la": [
+            "Vale, o valde decora,",
+            "et pro nobis Christum exora."
+          ],
+          "en": [
+            "Farewell, most beautiful one,",
+            "and pray to Christ for us."
+          ]
+        }
+      ]
+    }
+  ]
+}
