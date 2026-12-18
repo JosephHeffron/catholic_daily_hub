@@ -40,7 +40,7 @@ export default async function QuizPage() {
           {longDate(date)} · Five questions, from easy to very hard. One try a day; the quiz changes at midnight
           Eastern time. Want more?{' '}
           <Link href="/learn" className="text-link underline hover:no-underline">
-            Practise in Learn
+            Practice in Learn
           </Link>
           .
         </p>

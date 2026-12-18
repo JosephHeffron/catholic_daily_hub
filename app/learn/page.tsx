@@ -5,7 +5,7 @@ import { quizBooks } from '@/lib/quiz/bank'
 export const metadata = {
   title: 'Learn: Catholic Quizzes — Catholic Daily Hub',
   description:
-    'Practise with random questions on the Bible, prayers, the saints, Church history, Latin and Catholic teaching. Choose the categories or one book of the Bible, the length and the difficulty.',
+    'Practice with random questions on the Bible, prayers, the saints, Church history, Latin and Catholic teaching. Choose the categories or one book of the Bible, the length and the difficulty.',
 }
 
 export default function LearnPage() {
