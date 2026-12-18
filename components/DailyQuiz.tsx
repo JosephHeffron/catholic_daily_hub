@@ -106,7 +106,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
         <p className="mt-4 text-sm text-soft">
           Come back tomorrow for a new quiz, or{' '}
           <Link href="/learn" className="text-link underline hover:no-underline">
-            practise with as many questions as you like in Learn
+            practice with as many questions as you like in Learn
           </Link>
           .
         </p>
