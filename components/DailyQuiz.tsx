@@ -88,6 +88,9 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
           <p className="font-serif text-6xl font-semibold">
             {got}/{total}
           </p>
+          <p className="text-2xl tracking-widest" aria-hidden="true">
+            {attempt.answers.map(a => (a.correct ? '✅' : '❌')).join('')}
+          </p>
           <p className="text-xl text-soft">{percent(got, total)}%</p>
           <p className="mx-auto max-w-prose text-lg">{performance(got, total)}</p>
           <ShareButtons score={got} total={total} date={attempt.date} url={shareUrl} />
@@ -102,7 +105,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
           {attempt.answers.map((a, i) => (
             <li key={a.id} className="border-t border-line pt-3 first:border-t-0 first:pt-0">
               <p className="font-medium">
-                <span aria-hidden="true">{a.correct ? '✓' : '✗'} </span>
+                <span aria-hidden="true">{a.correct ? '✅' : '❌'} </span>
                 <span className="sr-only">{a.correct ? 'Correct: ' : 'Not correct: '}</span>
                 {i + 1}. {a.question}
               </p>
