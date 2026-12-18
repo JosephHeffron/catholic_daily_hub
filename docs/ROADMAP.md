@@ -224,7 +224,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 81 — Galatians.** (S) `/bible/galatians`
 - [x] **Unit 82 — Ephesians.** (S) `/bible/ephesians`
 - [x] **Unit 83 — Philippians.** (S) `/bible/philippians`
-- [ ] **Unit 84 — Colossians.** (S) `/bible/colossians`
+- [x] **Unit 84 — Colossians.** (S) `/bible/colossians`
 - [ ] **Unit 85 — 1 Thessalonians.** (S) `/bible/1-thessalonians`
 - [ ] **Unit 86 — 2 Thessalonians.** (S) `/bible/2-thessalonians`
 - [ ] **Unit 87 — 1 Timothy.** (S) `/bible/1-timothy`
