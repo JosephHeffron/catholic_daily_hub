@@ -15403,6 +15403,326 @@
    "explanation": "“This enrolling was first made by Cyrinus, the governor of Syria.”",
    "source": "Luke 2:2",
    "link": "/bible/luke/2"
+  },
+  {
+   "id": "bible-john-good-shepherd",
+   "category": "bible",
+   "level": 1,
+   "question": "“I am the good shepherd.” What does Jesus say the good shepherd gives for his sheep?",
+   "options": [
+    "His life",
+    "His staff",
+    "His bread",
+    "His cloak"
+   ],
+   "answer": 0,
+   "explanation": "“I am the good shepherd. The good shepherd giveth his life for his sheep.”",
+   "source": "John 10:11",
+   "link": "/bible/john/10"
+  },
+  {
+   "id": "bible-john-behold-the-lamb",
+   "category": "bible",
+   "level": 1,
+   "question": "Who pointed to Jesus and said, “Behold the lamb of God, behold him who taketh away the sins of the world”?",
+   "options": [
+    "Simon Peter",
+    "The angel Gabriel",
+    "Simeon in the temple",
+    "John the Baptist"
+   ],
+   "answer": 3,
+   "explanation": "“The next day John saw Jesus coming to him, and he saith: Behold the lamb of God.” The words are echoed before Communion at Mass.",
+   "source": "John 1:29",
+   "link": "/bible/john/1"
+  },
+  {
+   "id": "bible-john-washing-feet",
+   "category": "bible",
+   "level": 1,
+   "question": "At the Last Supper in John’s Gospel, what did Jesus do for his disciples, girded with a towel?",
+   "options": [
+    "He anointed their heads",
+    "He cut their hair",
+    "He washed their feet",
+    "He clothed them in white"
+   ],
+   "answer": 2,
+   "explanation": "“He poureth water into a basin, and began to wash the feet of the disciples, and to wipe them with the towel.”",
+   "source": "John 13:4–5",
+   "link": "/bible/john/13"
+  },
+  {
+   "id": "bible-john-true-vine",
+   "category": "bible",
+   "level": 1,
+   "question": "“I am the vine: you are the …” What?",
+   "options": [
+    "Grapes",
+    "Branches",
+    "Roots",
+    "Labourers"
+   ],
+   "answer": 1,
+   "explanation": "“I am the vine: you are the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing.”",
+   "source": "John 15:5",
+   "link": "/bible/john/15"
+  },
+  {
+   "id": "bible-john-behold-thy-mother",
+   "category": "bible",
+   "level": 2,
+   "question": "From the cross, to whom did Jesus say, “Behold thy mother”?",
+   "options": [
+    "Simon Peter",
+    "The disciple whom he loved",
+    "Joseph of Arimathea",
+    "Mary Magdalene"
+   ],
+   "answer": 1,
+   "explanation": "“Woman, Behold thy son. After that, he saith to the disciple; Behold thy mother. And from that hour the disciple took her to his own.”",
+   "source": "John 19:26–27",
+   "link": "/bible/john/19"
+  },
+  {
+   "id": "bible-john-gardener",
+   "category": "bible",
+   "level": 2,
+   "question": "On Easter morning, whom did Mary Magdalene at first take the risen Jesus to be?",
+   "options": [
+    "The gardener",
+    "An angel",
+    "A Roman soldier",
+    "Joseph of Arimathea"
+   ],
+   "answer": 0,
+   "explanation": "“She thinking that it was the gardener, saith to him; Sir, if thou hast taken him away, tell me where thou hast laid him.”",
+   "source": "John 20:15",
+   "link": "/bible/john/20"
+  },
+  {
+   "id": "bible-john-feed-my-sheep",
+   "category": "bible",
+   "level": 2,
+   "question": "After asking Peter three times, “Lovest thou me?”, what did the risen Jesus tell him?",
+   "options": [
+    "Go home to thy nets",
+    "Build me a temple",
+    "Wait in Jerusalem",
+    "Feed my lambs, feed my sheep"
+   ],
+   "answer": 3,
+   "explanation": "Each time Peter answered that he loved him, Jesus gave him charge: “Feed my lambs … Feed my sheep.”",
+   "source": "John 21:15–17",
+   "link": "/bible/john/21"
+  },
+  {
+   "id": "bible-john-nathanael-fig-tree",
+   "category": "bible",
+   "level": 2,
+   "question": "Where did Jesus tell Nathanael he had seen him, before Philip called him?",
+   "options": [
+    "By the well of Jacob",
+    "In the synagogue",
+    "Under the fig tree",
+    "On the roof of his house"
+   ],
+   "answer": 2,
+   "explanation": "“Before that Philip called thee, when thou wast under the fig-tree, I saw thee.”",
+   "source": "John 1:47–48",
+   "link": "/bible/john/1"
+  },
+  {
+   "id": "bible-john-bread-of-life",
+   "category": "bible",
+   "level": 3,
+   "question": "Complete Jesus’ saying: “I am the … of life: he that cometh to me, shall not hunger.”",
+   "options": [
+    "Water",
+    "Light",
+    "Bread",
+    "Way"
+   ],
+   "answer": 2,
+   "explanation": "“I am the bread of life: he that cometh to me, shall not hunger: and he that believeth in me, shall never thirst.”",
+   "source": "John 6:35",
+   "link": "/bible/john/6"
+  },
+  {
+   "id": "bible-john-without-sin",
+   "category": "bible",
+   "level": 3,
+   "question": "What did Jesus say to those who brought him the woman taken in adultery?",
+   "options": [
+    "“Take her to the priests”",
+    "“He that is without sin among you, let him first cast a stone at her”",
+    "“Let Moses judge her”",
+    "“She shall be stoned at the gate”"
+   ],
+   "answer": 1,
+   "explanation": "Stooping, he wrote on the ground; then he said, “He that is without sin among you, let him first cast a stone at her.”",
+   "source": "John 8:3–7",
+   "link": "/bible/john/8"
+  },
+  {
+   "id": "bible-john-three-languages",
+   "category": "bible",
+   "level": 3,
+   "question": "In which three languages was the title “Jesus of Nazareth, the King of the Jews” written on the cross?",
+   "options": [
+    "Hebrew, Greek and Latin",
+    "Hebrew, Aramaic and Egyptian",
+    "Greek, Latin and Syriac",
+    "Latin, Persian and Hebrew"
+   ],
+   "answer": 0,
+   "explanation": "Pilate wrote the title and put it on the cross, and “it was written in Hebrew, in Greek, and in Latin”.",
+   "source": "John 19:19–20",
+   "link": "/bible/john/19"
+  },
+  {
+   "id": "bible-john-seamless-coat",
+   "category": "bible",
+   "level": 3,
+   "question": "What did the soldiers do with Jesus’ coat, which was without seam?",
+   "options": [
+    "Tore it in four parts",
+    "Burned it",
+    "Gave it to his mother",
+    "Cast lots for it"
+   ],
+   "answer": 3,
+   "explanation": "“Let us not cut it, but let us cast lots for it”: so the Scripture was fulfilled, “upon my vesture they have cast lot”.",
+   "source": "John 19:23–24",
+   "link": "/bible/john/19"
+  },
+  {
+   "id": "bible-john-myrrh-aloes",
+   "category": "bible",
+   "level": 4,
+   "question": "What did Nicodemus bring for Jesus’ burial?",
+   "options": [
+    "A new tomb hewn in rock",
+    "Spices bought on the sabbath",
+    "A linen cloth and a jar of oil",
+    "About a hundred pound of myrrh and aloes"
+   ],
+   "answer": 3,
+   "explanation": "“Nicodemus also came; he who at the first came to Jesus by night, bringing a mixture of myrrh and aloes, about a hundred pound.”",
+   "source": "John 19:39",
+   "link": "/bible/john/19"
+  },
+  {
+   "id": "bible-john-noli-me-tangere",
+   "category": "bible",
+   "level": 4,
+   "question": "What did the risen Jesus say to Mary Magdalene after she recognised him and called him “Rabboni”?",
+   "options": [
+    "“Why seek ye the living with the dead?”",
+    "“Peace be to you”",
+    "“Do not touch me, for I have not yet ascended”",
+    "“Follow me”"
+   ],
+   "answer": 2,
+   "explanation": "“Do not touch me, for I have not yet ascended to my Father: but go to my brethren.” In Latin, “Noli me tangere”.",
+   "source": "John 20:16–17",
+   "link": "/bible/john/20"
+  },
+  {
+   "id": "bible-john-outran-peter",
+   "category": "bible",
+   "level": 4,
+   "question": "When Peter and the other disciple ran to the sepulchre, who arrived first?",
+   "options": [
+    "Peter",
+    "The other disciple, who outran Peter",
+    "Mary Magdalene, who ran with them",
+    "They arrived together"
+   ],
+   "answer": 1,
+   "explanation": "“They both ran together, and that other disciple out-ran Peter, and came first to the sepulchre.”",
+   "source": "John 20:4",
+   "link": "/bible/john/20"
+  },
+  {
+   "id": "bible-john-blood-and-water",
+   "category": "bible",
+   "level": 4,
+   "question": "What came out when a soldier opened Jesus’ side with a spear?",
+   "options": [
+    "Blood and water",
+    "Light",
+    "Only blood",
+    "Nothing, for he was dead"
+   ],
+   "answer": 0,
+   "explanation": "“One of the soldiers opened his side with a spear, and immediately there came out blood and water.”",
+   "source": "John 19:34",
+   "link": "/bible/john/19"
+  },
+  {
+   "id": "bible-john-forty-six-years",
+   "category": "bible",
+   "level": 5,
+   "question": "When Jesus said, “Destroy this temple, and in three days I will raise it up”, how long did the Jews say the temple had been in building?",
+   "options": [
+    "Seven years",
+    "Forty years",
+    "Forty-six years",
+    "Twenty years"
+   ],
+   "answer": 2,
+   "explanation": "“Six and forty years was this temple in building, and wilt thou raise it up in three days?” But he spoke of the temple of his body.",
+   "source": "John 2:19–21",
+   "link": "/bible/john/2"
+  },
+  {
+   "id": "bible-john-annas",
+   "category": "bible",
+   "level": 5,
+   "question": "To whom was Jesus first led after his arrest, according to John?",
+   "options": [
+    "Annas, the father-in-law of Caiphas",
+    "Pontius Pilate",
+    "Herod Antipas",
+    "Nicodemus"
+   ],
+   "answer": 0,
+   "explanation": "“They led him away to Annas first; for he was father-in-law to Caiphas, who was the high priest of that year.”",
+   "source": "John 18:13",
+   "link": "/bible/john/18"
+  },
+  {
+   "id": "bible-john-gabbatha",
+   "category": "bible",
+   "level": 5,
+   "question": "Where did Pilate sit in the judgment-seat when he brought Jesus forth, according to John?",
+   "options": [
+    "The pool of Bethesda",
+    "The court of the Gentiles",
+    "The tower of Siloe",
+    "The place called Lithostrotos, in Hebrew Gabbatha"
+   ],
+   "answer": 3,
+   "explanation": "Pilate “sat down in the judgment-seat, in the place that is called Lithostrotos, and in Hebrew, Gabbatha”.",
+   "source": "John 19:13",
+   "link": "/bible/john/19"
+  },
+  {
+   "id": "bible-john-behold-the-man",
+   "category": "bible",
+   "level": 5,
+   "question": "What did Pilate say when Jesus came forth wearing the crown of thorns and the purple garment?",
+   "options": [
+    "“Behold your God”",
+    "“Behold the man”",
+    "“I wash my hands of him”",
+    "“Crucify him”"
+   ],
+   "answer": 1,
+   "explanation": "“Jesus came forth bearing the crown of thorns, and the purple garment. And he saith to them; Behold the man.” In Latin, “Ecce homo”.",
+   "source": "John 19:5",
+   "link": "/bible/john/19"
   }
  ]
 }
