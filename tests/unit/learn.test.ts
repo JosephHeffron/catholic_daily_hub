@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { POST } from '@/app/api/learn/route'
-import { QUESTIONS, questionById } from '@/lib/quiz/bank'
+import { BOOKS } from '@/lib/bible/books'
+import { BOOK_QUIZ_MIN, QUESTIONS, bookOf, byBook, questionById, quizBooks } from '@/lib/quiz/bank'
 import { LearnSettingsSchema, pickLearn } from '@/lib/quiz/learn'
 import { CATEGORY_IDS, DEFAULT_SETTINGS, DIFFICULTIES, DIFFICULTY_LEVELS, parseSettings } from '@/lib/quiz/meta'
 
@@ -90,5 +91,47 @@ describe('POST /api/learn', () => {
   it('answers 400 to bad input', async () => {
     expect((await call('not json')).status).toBe(400)
     expect((await call(JSON.stringify({ categories: [], length: 5, difficulty: 'easy' }))).status).toBe(400)
+  })
+})
+
+describe('quizzes on one book of the Bible', () => {
+  it('reads the book from the question’s chapter link', () => {
+    expect(bookOf(questionById('bible-noah-ark')!)).toBe('genesis')
+    expect(bookOf({ ...questionById('bible-noah-ark')!, link: '/latin/credo' })).toBeNull()
+    expect(bookOf({ ...questionById('bible-noah-ark')!, link: '/bible/not-a-book/1' })).toBeNull()
+  })
+
+  it('offers only books with enough questions, in Bible order', () => {
+    const books = quizBooks()
+    expect(books.map(b => b.slug)).toContain('genesis')
+    for (const b of books) {
+      expect(b.count).toBeGreaterThanOrEqual(BOOK_QUIZ_MIN)
+      expect(byBook(b.slug, 'mixed')).toHaveLength(b.count)
+    }
+    const order = BOOKS.map(b => b.slug).filter(slug => books.some(b => b.slug === slug))
+    expect(books.map(b => b.slug)).toEqual(order)
+  })
+
+  it('keeps a book quiz to that book and the difficulty', () => {
+    for (const difficulty of DIFFICULTIES) {
+      const qs = pickLearn({ categories: [], length: 20, difficulty, book: 'genesis' })
+      expect(qs.length).toBeGreaterThan(0)
+      for (const q of qs) {
+        expect(bookOf(questionById(q.id)!)).toBe('genesis')
+        expect(DIFFICULTY_LEVELS[difficulty]).toContain(q.level)
+      }
+    }
+  })
+
+  it('accepts a ready book with no categories, and rejects other books', () => {
+    const base = { categories: [], length: 10, difficulty: 'mixed' }
+    expect(LearnSettingsSchema.safeParse({ ...base, book: 'genesis' }).success).toBe(true)
+    expect(LearnSettingsSchema.safeParse({ ...base, book: 'nowhere' }).success).toBe(false)
+    expect(LearnSettingsSchema.safeParse({ ...base, book: 42 }).success).toBe(false)
+  })
+
+  it('remembers a stored book', () => {
+    expect(parseSettings({ categories: ['bible'], length: 10, difficulty: 'easy', book: 'genesis' }).book).toBe('genesis')
+    expect(parseSettings({ categories: ['bible'], length: 10, difficulty: 'easy', book: '../x' }).book).toBeUndefined()
   })
 })

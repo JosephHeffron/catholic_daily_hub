@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { POST as check } from '@/app/api/quiz/check/route'
 import { bookBySlug } from '@/lib/bible/books'
 import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Answered } from '@/lib/quiz/attempt'
-import { QUESTIONS, QuestionSchema, byFilter, mark, publicQuestion, questionById } from '@/lib/quiz/bank'
+import { QUESTIONS, QuestionSchema, byBook, byFilter, mark, publicQuestion, questionById, quizBooks } from '@/lib/quiz/bank'
 import { cellOrder, dailyCategory, dailyQuiz } from '@/lib/quiz/daily'
 import { CATEGORIES, CATEGORY_IDS } from '@/lib/quiz/meta'
 import { longDate, percent, performance, shareMessage, shareText } from '@/lib/quiz/share'
@@ -34,6 +34,16 @@ describe('question bank', () => {
     for (const c of CATEGORY_IDS) {
       for (let level = 1; level <= 5; level++) expect(cellOrder(c, level).length, `${c} ${level}`).toBeGreaterThanOrEqual(16)
     }
+  })
+
+  // Phase 6: the books whose unit (20 or more questions of their own) has been done.
+  const BOOK_QUIZZES_DONE: string[] = []
+  it.each(BOOK_QUIZZES_DONE)('has a full quiz on %s', slug => {
+    expect(quizBooks().some(b => b.slug === slug)).toBe(true)
+    for (let level = 1; level <= 5; level++) {
+      expect(byBook(slug, 'mixed').filter(q => q.level === level).length, `level ${level}`).toBeGreaterThanOrEqual(3)
+    }
+    expect(QUESTIONS.filter(q => q.id.startsWith(`bible-${slug}-`)).length).toBeGreaterThanOrEqual(20)
   })
 
   it('asks about both Testaments at every Bible level', () => {

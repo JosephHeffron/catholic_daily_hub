@@ -157,6 +157,90 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 25 — Learn.** (M)
   - `/learn`: choose categories, length (5–20) and difficulty (Easy, Medium, Hard or Mixed). Random questions from the same bank, explanations after each, a summary, and "try again".
 
+## Phase 6 — The Bible book by book
+
+Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The Phase 4 and 5 rules still apply.
+
+- [ ] **Unit 26 — A quiz on one book.** (M)
+  - A question belongs to the book its `link` points into (`/bible/<book>/<chapter>`), whatever its category. A book gets a quiz of its own once it has 20 questions (`quizBooks`, `BOOK_QUIZ_MIN`).
+  - Learn: choose "One book of the Bible" instead of categories; `/learn?book=<slug>` preselects it. Each ready book's page links to its quiz.
+
+**Units 27–99: one book each**, in the Douay–Rheims order. Each unit adds at least 20 questions of our own on that book (ids `bible-<book>-<slug>`), at least 3 at each level and usually 4, every one linked to its chapter and checked against the Douay–Rheims text, and adds the book to `BOOK_QUIZZES_DONE` in `tests/unit/quiz.test.ts`. The same content rules as Unit 24: Scripture only in the Douay–Rheims, our own wording, no near-duplicates, the correct answers spread over A–D.
+
+- [ ] **Unit 27 — Genesis.** (S) `/bible/genesis`
+- [ ] **Unit 28 — Exodus.** (S) `/bible/exodus`
+- [ ] **Unit 29 — Leviticus.** (S) `/bible/leviticus`
+- [ ] **Unit 30 — Numbers.** (S) `/bible/numbers`
+- [ ] **Unit 31 — Deuteronomy.** (S) `/bible/deuteronomy`
+- [ ] **Unit 32 — Joshua (Josue).** (S) `/bible/joshua`
+- [ ] **Unit 33 — Judges.** (S) `/bible/judges`
+- [ ] **Unit 34 — Ruth.** (S) `/bible/ruth`
+- [ ] **Unit 35 — 1 Samuel (1 Kings).** (S) `/bible/1-samuel`
+- [ ] **Unit 36 — 2 Samuel (2 Kings).** (S) `/bible/2-samuel`
+- [ ] **Unit 37 — 1 Kings (3 Kings).** (S) `/bible/1-kings`
+- [ ] **Unit 38 — 2 Kings (4 Kings).** (S) `/bible/2-kings`
+- [ ] **Unit 39 — 1 Chronicles (1 Paralipomenon).** (S) `/bible/1-chronicles`
+- [ ] **Unit 40 — 2 Chronicles (2 Paralipomenon).** (S) `/bible/2-chronicles`
+- [ ] **Unit 41 — Ezra (1 Esdras).** (S) `/bible/ezra`
+- [ ] **Unit 42 — Nehemiah (2 Esdras).** (S) `/bible/nehemiah`
+- [ ] **Unit 43 — Tobit (Tobias).** (S) `/bible/tobit`
+- [ ] **Unit 44 — Judith.** (S) `/bible/judith`
+- [ ] **Unit 45 — Esther.** (S) `/bible/esther`
+- [ ] **Unit 46 — Job.** (S) `/bible/job`
+- [ ] **Unit 47 — Psalms.** (S) `/bible/psalms`
+- [ ] **Unit 48 — Proverbs.** (S) `/bible/proverbs`
+- [ ] **Unit 49 — Ecclesiastes.** (S) `/bible/ecclesiastes`
+- [ ] **Unit 50 — Song of Songs (Canticle of Canticles).** (S) `/bible/song-of-songs`
+- [ ] **Unit 51 — Wisdom.** (S) `/bible/wisdom`
+- [ ] **Unit 52 — Sirach (Ecclesiasticus).** (S) `/bible/sirach`
+- [ ] **Unit 53 — Isaiah (Isaias).** (S) `/bible/isaiah`
+- [ ] **Unit 54 — Jeremiah (Jeremias).** (S) `/bible/jeremiah`
+- [ ] **Unit 55 — Lamentations.** (S) `/bible/lamentations`
+- [ ] **Unit 56 — Baruch.** (S) `/bible/baruch`
+- [ ] **Unit 57 — Ezekiel (Ezechiel).** (S) `/bible/ezekiel`
+- [ ] **Unit 58 — Daniel.** (S) `/bible/daniel`
+- [ ] **Unit 59 — Hosea (Osee).** (S) `/bible/hosea`
+- [ ] **Unit 60 — Joel.** (S) `/bible/joel`
+- [ ] **Unit 61 — Amos.** (S) `/bible/amos`
+- [ ] **Unit 62 — Obadiah (Abdias).** (S) `/bible/obadiah`
+- [ ] **Unit 63 — Jonah (Jonas).** (S) `/bible/jonah`
+- [ ] **Unit 64 — Micah (Micheas).** (S) `/bible/micah`
+- [ ] **Unit 65 — Nahum.** (S) `/bible/nahum`
+- [ ] **Unit 66 — Habakkuk (Habacuc).** (S) `/bible/habakkuk`
+- [ ] **Unit 67 — Zephaniah (Sophonias).** (S) `/bible/zephaniah`
+- [ ] **Unit 68 — Haggai (Aggeus).** (S) `/bible/haggai`
+- [ ] **Unit 69 — Zechariah (Zacharias).** (S) `/bible/zechariah`
+- [ ] **Unit 70 — Malachi (Malachias).** (S) `/bible/malachi`
+- [ ] **Unit 71 — 1 Maccabees (1 Machabees).** (S) `/bible/1-maccabees`
+- [ ] **Unit 72 — 2 Maccabees (2 Machabees).** (S) `/bible/2-maccabees`
+- [ ] **Unit 73 — Matthew.** (S) `/bible/matthew`
+- [ ] **Unit 74 — Mark.** (S) `/bible/mark`
+- [ ] **Unit 75 — Luke.** (S) `/bible/luke`
+- [ ] **Unit 76 — John.** (S) `/bible/john`
+- [ ] **Unit 77 — Acts.** (S) `/bible/acts`
+- [ ] **Unit 78 — Romans.** (S) `/bible/romans`
+- [ ] **Unit 79 — 1 Corinthians.** (S) `/bible/1-corinthians`
+- [ ] **Unit 80 — 2 Corinthians.** (S) `/bible/2-corinthians`
+- [ ] **Unit 81 — Galatians.** (S) `/bible/galatians`
+- [ ] **Unit 82 — Ephesians.** (S) `/bible/ephesians`
+- [ ] **Unit 83 — Philippians.** (S) `/bible/philippians`
+- [ ] **Unit 84 — Colossians.** (S) `/bible/colossians`
+- [ ] **Unit 85 — 1 Thessalonians.** (S) `/bible/1-thessalonians`
+- [ ] **Unit 86 — 2 Thessalonians.** (S) `/bible/2-thessalonians`
+- [ ] **Unit 87 — 1 Timothy.** (S) `/bible/1-timothy`
+- [ ] **Unit 88 — 2 Timothy.** (S) `/bible/2-timothy`
+- [ ] **Unit 89 — Titus.** (S) `/bible/titus`
+- [ ] **Unit 90 — Philemon.** (S) `/bible/philemon`
+- [ ] **Unit 91 — Hebrews.** (S) `/bible/hebrews`
+- [ ] **Unit 92 — James.** (S) `/bible/james`
+- [ ] **Unit 93 — 1 Peter.** (S) `/bible/1-peter`
+- [ ] **Unit 94 — 2 Peter.** (S) `/bible/2-peter`
+- [ ] **Unit 95 — 1 John.** (S) `/bible/1-john`
+- [ ] **Unit 96 — 2 John.** (S) `/bible/2-john`
+- [ ] **Unit 97 — 3 John.** (S) `/bible/3-john`
+- [ ] **Unit 98 — Jude.** (S) `/bible/jude`
+- [ ] **Unit 99 — Revelation (Apocalypse).** (S) `/bible/revelation`
+
 ## Not planned yet
 
 - **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation, so it needs an architecture decision first.
