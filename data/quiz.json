@@ -10923,6 +10923,326 @@
    "explanation": "God told Moses to put Doctrine and Truth in the rational of judgment, which Aaron would wear on his breast before the Lord.",
    "source": "Exodus 28:30",
    "link": "/bible/exodus/28"
+  },
+  {
+   "id": "bible-leviticus-named-levites",
+   "category": "bible",
+   "level": 1,
+   "question": "The book of Leviticus takes its name from which tribe, set apart for the service of the sanctuary?",
+   "options": [
+    "Levi",
+    "Juda",
+    "Benjamin",
+    "Ephraim"
+   ],
+   "answer": 0,
+   "explanation": "Leviticus is mostly the law of worship carried out by the priests, Aaron and his sons, of the tribe of Levi.",
+   "source": "Leviticus 8; Numbers 3",
+   "link": "/bible/leviticus/8"
+  },
+  {
+   "id": "bible-leviticus-aaron-consecrated",
+   "category": "bible",
+   "level": 1,
+   "question": "Whom did Moses anoint and consecrate as priests in Leviticus 8?",
+   "options": [
+    "Josue and Caleb",
+    "The twelve heads of the tribes",
+    "All the firstborn of Israel",
+    "Aaron and his sons"
+   ],
+   "answer": 3,
+   "explanation": "Moses washed them, clothed Aaron in the holy vestments, anointed him, and they stayed at the door of the tabernacle seven days.",
+   "source": "Leviticus 8",
+   "link": "/bible/leviticus/8"
+  },
+  {
+   "id": "bible-leviticus-be-holy",
+   "category": "bible",
+   "level": 1,
+   "question": "What does God tell the people to be, “because I, the Lord your God, am holy”?",
+   "options": [
+    "Strong",
+    "Rich",
+    "Holy",
+    "Silent"
+   ],
+   "answer": 2,
+   "explanation": "The command to be holy as God is holy runs through Leviticus; St Peter repeats it to Christians (1 Peter 1:16).",
+   "source": "Leviticus 19:2",
+   "link": "/bible/leviticus/19"
+  },
+  {
+   "id": "bible-leviticus-day-of-atonement",
+   "category": "bible",
+   "level": 1,
+   "question": "What was the most solemn day of the year, when the high priest made atonement for the sins of the people?",
+   "options": [
+    "The Pasch",
+    "The day of atonement",
+    "The feast of weeks",
+    "The new moon"
+   ],
+   "answer": 1,
+   "explanation": "On the tenth day of the seventh month the people afflicted their souls, and the high priest entered the sanctuary with the blood of the sacrifice.",
+   "source": "Leviticus 16; 23:27",
+   "link": "/bible/leviticus/23"
+  },
+  {
+   "id": "bible-leviticus-emissary-goat",
+   "category": "bible",
+   "level": 2,
+   "question": "On the day of atonement, what was done with the “emissary goat” (the scapegoat)?",
+   "options": [
+    "It was offered as a holocaust",
+    "It was sent into the desert carrying the people’s sins",
+    "It was given to the priests to eat",
+    "It was set free in the camp"
+   ],
+   "answer": 1,
+   "explanation": "Aaron laid both hands on its head and confessed the sins of Israel over it, and it was sent away into the wilderness.",
+   "source": "Leviticus 16:8–10, 20–22",
+   "link": "/bible/leviticus/16"
+  },
+  {
+   "id": "bible-leviticus-strange-fire",
+   "category": "bible",
+   "level": 2,
+   "question": "Which two sons of Aaron died for offering “strange fire” before the Lord?",
+   "options": [
+    "Nadab and Abiu",
+    "Eleazar and Ithamar",
+    "Core and Dathan",
+    "Ophni and Phinees"
+   ],
+   "answer": 0,
+   "explanation": "Fire came out from the Lord and destroyed them, because they offered fire which was not commanded.",
+   "source": "Leviticus 10:1–2",
+   "link": "/bible/leviticus/10"
+  },
+  {
+   "id": "bible-leviticus-love-thy-friend",
+   "category": "bible",
+   "level": 2,
+   "question": "In Leviticus 19:18 (Douay), whom does God command you to love as yourself?",
+   "options": [
+    "Thy king",
+    "The stranger only",
+    "Thy firstborn",
+    "Thy friend (thy neighbour)"
+   ],
+   "answer": 3,
+   "explanation": "“Thou shalt love thy friend as thyself. I am the Lord.” Jesus names it the second great commandment.",
+   "source": "Leviticus 19:18; Matthew 22:39",
+   "link": "/bible/leviticus/19"
+  },
+  {
+   "id": "bible-leviticus-clean-beasts",
+   "category": "bible",
+   "level": 2,
+   "question": "Which land animals could the Israelites eat, according to Leviticus 11?",
+   "options": [
+    "Those with wings",
+    "Those that live near water",
+    "Those that divide the hoof and chew the cud",
+    "Any animal killed before sunset"
+   ],
+   "answer": 2,
+   "explanation": "So the ox and the sheep were clean, while the swine, which divides the hoof but does not chew the cud, was unclean.",
+   "source": "Leviticus 11:3–8",
+   "link": "/bible/leviticus/11"
+  },
+  {
+   "id": "bible-leviticus-holocaust",
+   "category": "bible",
+   "level": 3,
+   "question": "What kind of sacrifice was wholly burnt upon the altar?",
+   "options": [
+    "A peace offering",
+    "A sin offering eaten by the priests",
+    "A holocaust",
+    "A drink offering"
+   ],
+   "answer": 2,
+   "explanation": "In the holocaust the whole victim was burnt as a sweet savour to the Lord, a sign of complete offering to God.",
+   "source": "Leviticus 1",
+   "link": "/bible/leviticus/1"
+  },
+  {
+   "id": "bible-leviticus-leprosy-priest",
+   "category": "bible",
+   "level": 3,
+   "question": "To whom was a person with a sign of leprosy to be brought, under the Law?",
+   "options": [
+    "The king",
+    "The priest",
+    "The elders of the city",
+    "A physician from Egypt"
+   ],
+   "answer": 1,
+   "explanation": "The priest examined the sore and declared the person clean or unclean; Jesus sent the lepers he healed to show themselves to the priests.",
+   "source": "Leviticus 13; Luke 17:14",
+   "link": "/bible/leviticus/13"
+  },
+  {
+   "id": "bible-leviticus-land-sabbath",
+   "category": "bible",
+   "level": 3,
+   "question": "What did the Law command for every seventh year?",
+   "options": [
+    "A sabbath of rest for the land",
+    "A new king to be anointed",
+    "A census of the tribes",
+    "A journey to Egypt"
+   ],
+   "answer": 0,
+   "explanation": "For six years they sowed and pruned; in the seventh the land rested, and they did not sow the field or prune the vineyard.",
+   "source": "Leviticus 25:1–7",
+   "link": "/bible/leviticus/25"
+  },
+  {
+   "id": "bible-leviticus-jubilee",
+   "category": "bible",
+   "level": 3,
+   "question": "What was proclaimed in the fiftieth year, the year of jubilee?",
+   "options": [
+    "A new covenant",
+    "War against the Chanaanites",
+    "The building of the Temple",
+    "Remission: each man returned to his possession"
+   ],
+   "answer": 3,
+   "explanation": "After seven times seven years, the fiftieth was hallowed: land went back to its families and Hebrew slaves went free.",
+   "source": "Leviticus 25:8–13",
+   "link": "/bible/leviticus/25"
+  },
+  {
+   "id": "bible-leviticus-bowers",
+   "category": "bible",
+   "level": 4,
+   "question": "During the feast of tabernacles, where did the Israelites live for seven days?",
+   "options": [
+    "In the Temple courts",
+    "In tents in the desert",
+    "In the houses of the priests",
+    "In bowers (booths)"
+   ],
+   "answer": 3,
+   "explanation": "They dwelt in bowers so that their descendants would remember how God made them dwell in tabernacles when he brought them out of Egypt.",
+   "source": "Leviticus 23:39–43",
+   "link": "/bible/leviticus/23"
+  },
+  {
+   "id": "bible-leviticus-tenth-day",
+   "category": "bible",
+   "level": 4,
+   "question": "On which day was the day of atonement kept?",
+   "options": [
+    "The fourteenth day of the first month",
+    "The first day of every month",
+    "The tenth day of the seventh month",
+    "The fiftieth day after the Pasch"
+   ],
+   "answer": 2,
+   "explanation": "It was an everlasting ordinance: on that day the people afflicted their souls and did no work.",
+   "source": "Leviticus 16:29; 23:27",
+   "link": "/bible/leviticus/16"
+  },
+  {
+   "id": "bible-leviticus-ears-that-remain",
+   "category": "bible",
+   "level": 4,
+   "question": "What did the Law tell farmers to leave in their fields at harvest?",
+   "options": [
+    "A tenth of the grain for the king",
+    "The ears that remain, for the poor and the stranger",
+    "Nothing; all was to be gathered",
+    "The first sheaf, to rot"
+   ],
+   "answer": 1,
+   "explanation": "They were not to reap to the very ground or gather the ears that remain, nor the grapes that fall, but leave them for the poor and strangers.",
+   "source": "Leviticus 19:9–10",
+   "link": "/bible/leviticus/19"
+  },
+  {
+   "id": "bible-leviticus-blasphemer",
+   "category": "bible",
+   "level": 4,
+   "question": "What happened to the son of Salumith, who blasphemed the name of the Lord in the camp?",
+   "options": [
+    "He was stoned by the people outside the camp",
+    "He was sent back to Egypt",
+    "He was forgiven at once",
+    "He was made a servant of the priests"
+   ],
+   "answer": 0,
+   "explanation": "Those who heard laid their hands on his head and the people stoned him, as the Lord commanded Moses.",
+   "source": "Leviticus 24:10–23",
+   "link": "/bible/leviticus/24"
+  },
+  {
+   "id": "bible-leviticus-trumpets",
+   "category": "bible",
+   "level": 5,
+   "question": "What was kept on the first day of the seventh month?",
+   "options": [
+    "A sabbath, a memorial with the sound of trumpets",
+    "The feast of unleavened bread",
+    "The day of atonement",
+    "The feast of the firstfruits of barley"
+   ],
+   "answer": 0,
+   "explanation": "It was a holy day of rest, with no servile work, and an offering made by fire to the Lord.",
+   "source": "Leviticus 23:23–25",
+   "link": "/bible/leviticus/23"
+  },
+  {
+   "id": "bible-leviticus-life-in-blood",
+   "category": "bible",
+   "level": 5,
+   "question": "Why did the Law forbid eating blood?",
+   "options": [
+    "Because it was used in Egyptian magic",
+    "Because only kings could eat it",
+    "Because it spoiled quickly in the heat",
+    "Because the life of the flesh is in the blood"
+   ],
+   "answer": 3,
+   "explanation": "God gave the blood upon the altar to make atonement for souls; the life of the flesh is in the blood.",
+   "source": "Leviticus 17:10–14",
+   "link": "/bible/leviticus/17"
+  },
+  {
+   "id": "bible-leviticus-moloch",
+   "category": "bible",
+   "level": 5,
+   "question": "To which idol does Leviticus forbid giving one’s children, on pain of death?",
+   "options": [
+    "Baal",
+    "Dagon",
+    "Moloch",
+    "Astaroth"
+   ],
+   "answer": 2,
+   "explanation": "Whoever gave of his seed to the idol Moloch was to be put to death; God would set his face against him.",
+   "source": "Leviticus 20:1–5",
+   "link": "/bible/leviticus/20"
+  },
+  {
+   "id": "bible-leviticus-forty-nine",
+   "category": "bible",
+   "level": 5,
+   "question": "How many years were counted, seven times seven, before the year of jubilee?",
+   "options": [
+    "Seventy",
+    "Forty-nine",
+    "Forty",
+    "Twelve"
+   ],
+   "answer": 1,
+   "explanation": "They numbered seven weeks of years, seven times seven, making forty-nine years, and hallowed the fiftieth.",
+   "source": "Leviticus 25:8–10",
+   "link": "/bible/leviticus/25"
   }
  ]
 }
