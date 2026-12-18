@@ -10,7 +10,7 @@ import { dayNumber, toISODate } from '@/lib/utils/date'
 //   categories are always different, and they rotate from day to day;
 // - each (category, level) cell is therefore visited once every 8 days, and each visit
 //   takes the next question in the cell's fixed order (`cellOrder`), so nothing repeats
-//   until the whole cell has been asked (8 questions a cell = 64 days).
+//   until the whole cell has been asked (16 questions a cell = 128 days).
 
 const STEP = 3
 

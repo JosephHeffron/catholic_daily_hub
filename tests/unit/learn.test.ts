@@ -26,7 +26,7 @@ describe('pickLearn', () => {
 
   it('returns the whole pool when it is smaller than the length', () => {
     const qs = pickLearn({ categories: ['latin'], length: 20, difficulty: 'medium' })
-    expect(qs).toHaveLength(8)
+    expect(qs).toHaveLength(16)
   })
 
   it('is random', () => {
