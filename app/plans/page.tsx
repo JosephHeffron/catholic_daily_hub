@@ -1,0 +1,46 @@
+import Link from 'next/link'
+import { todayInZone } from '@/lib/utils/date'
+import { dateLabel } from '@/lib/utils/planView'
+import { PLAN_IDS, planById, planDays, planYearFor } from '@/lib/utils/plans'
+
+export const metadata = {
+  title: 'Seasonal plans — Catholic Daily Hub',
+  description: 'Day-by-day plans for the seasons of the Church: a passage of Scripture, a prayer and a thought each day, with your progress kept in your browser.',
+}
+
+export const revalidate = 900
+
+export default function PlansPage() {
+  const today = todayInZone()
+  return (
+    <section className="max-w-3xl space-y-4">
+      <div>
+        <h2 className="text-2xl md:text-3xl font-semibold">Seasonal plans</h2>
+        <p className="mt-1 text-soft">
+          A few minutes a day through the seasons of the Church: a passage of the Douay–Rheims Bible, a prayer and a thought of our
+          own, with a quiz to go further. Tick each day off as you go; your progress stays in this browser.
+        </p>
+      </div>
+      <ul className="space-y-3">
+        {PLAN_IDS.map(id => {
+          const plan = planById(id)!
+          const year = planYearFor(id, today)
+          const days = planDays(id, year)
+          return (
+            <li key={id} className="card p-4">
+              <h3 className="text-xl font-semibold">
+                <Link className="text-link underline-offset-4 hover:underline" href={`/plans/${id}`}>
+                  {plan.title}
+                </Link>
+              </h3>
+              <p className="text-sm text-muted">
+                {days.length} days, {dateLabel(days[0].date)} to {dateLabel(days.at(-1)!.date)}, {year}
+              </p>
+              <p className="mt-1 text-soft">{plan.summary}</p>
+            </li>
+          )
+        })}
+      </ul>
+    </section>
+  )
+}

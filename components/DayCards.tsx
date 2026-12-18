@@ -11,6 +11,8 @@ import { addDays, siteTimeZone, toISODate } from '@/lib/utils/date'
 import { fastingFor } from '@/lib/utils/fasting'
 import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
 import { monthPath } from '@/lib/utils/month'
+import { planDayFor } from '@/lib/utils/plans'
+import { bibleHref } from '@/lib/bible/cite'
 import { sundayPath } from '@/lib/utils/sundayPrep'
 import { angelusPrayer } from '@/lib/utils/prayers'
 import { historyLabel, monthDay } from '@/lib/utils/history'
@@ -45,6 +47,8 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
   const art = artForDate(date)
   const gospel = gospelRef(readings)
   const question = gospelQuestionFor(date, liturgical.season)
+  const plan = planDayFor(date)
+  const planRead = plan ? bibleHref(plan.day.entry.read) : null
   const when = LONG_DATE.format(new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate())))
 
   return (
@@ -286,6 +290,28 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
           Pray the Rosary step by step
         </Link>
       </section>
+
+      {plan && (
+        <section className="card p-4" aria-labelledby="plan" data-card="plan">
+          <h2 id="plan" className="text-xl font-semibold">
+            {plan.plan.title.split(':')[0]}, day {plan.day.day} of {plan.total}
+          </h2>
+          <p className="mt-2">{plan.day.entry.line}</p>
+          <p className="mt-2 text-sm">
+            <span className="font-medium">Read: </span>
+            {planRead ? (
+              <Link className="text-link underline hover:no-underline" href={planRead.href}>
+                {plan.day.entry.read}
+              </Link>
+            ) : (
+              plan.day.entry.read
+            )}
+          </p>
+          <Link className="mt-3 inline-block text-link hover:underline text-sm" href={`/plans/${plan.plan.id}#day-${plan.day.day}`}>
+            Open the day-by-day plan
+          </Link>
+        </section>
+      )}
 
       <section className="card p-4" aria-labelledby="hours" data-card="hours">
         <h2 id="hours" className="text-xl font-semibold">Liturgy of the Hours</h2>
