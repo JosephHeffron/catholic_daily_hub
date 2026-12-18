@@ -127,9 +127,13 @@ describe('dailyQuiz', () => {
     expect(dailyQuiz(parseYMD(2026, 12, 19)).ids).not.toEqual(a.ids)
   })
 
-  it('works every day for two years, never repeating a question within 128 days', () => {
+  it('asks every question in one full cycle, never repeating one within 128 days', () => {
+    // A cell is visited every 8 days, so the cycle is 8 × the largest cell (at least two years);
+    // the Bible cells outgrow two years as Phase 6 adds books.
+    const largest = Math.max(...CATEGORY_IDS.flatMap(c => [1, 2, 3, 4, 5].map(l => cellOrder(c, l).length)))
+    const days = Math.max(730, CATEGORY_IDS.length * largest)
     const lastSeen = new Map<string, number>()
-    for (let i = 0; i < 730; i++) {
+    for (let i = 0; i < days; i++) {
       const { ids } = dailyQuiz(addDays(start, i))
       const qs = ids.map(id => questionById(id)!)
       expect(qs.map(q => q.level)).toEqual([1, 2, 3, 4, 5])
@@ -140,7 +144,7 @@ describe('dailyQuiz', () => {
         lastSeen.set(id, i)
       }
     }
-    // Over two years every question is asked.
+    // Over the cycle every question is asked.
     expect(lastSeen.size).toBe(QUESTIONS.length)
   })
 
