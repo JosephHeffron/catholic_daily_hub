@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 
-const pages = ['/', '/parishes', '/widgets', '/calendar/2026/12/25', '/calendar/2026/12/13', '/calendar/2026/07/14', '/calendar/2027/03/26', '/calendar/2027/02', '/calendar/2027/02/10', '/rosary/joyful', '/saints', '/confession', '/latin', '/latin/puer-natus-in-bethlehem', '/bible', '/bible/genesis', '/bible/lamentations', '/bible/lamentations/5', '/bible/psalms/118', '/quiz', '/learn', '/install', '/embed', '/embed/today', '/bulletin/2026/12/20', '/bulletin/2027/03/21', '/about', '/privacy', '/terms', '/offline']
+const pages = ['/', '/parishes', '/widgets', '/calendar/2026/12/25', '/calendar/2026/12/13', '/calendar/2026/07/14', '/calendar/2027/03/26', '/calendar/2027/02', '/calendar/2027/02/10', '/rosary/joyful', '/saints', '/confession', '/latin', '/latin/puer-natus-in-bethlehem', '/bible', '/bible/genesis', '/bible/lamentations', '/bible/lamentations/5', '/bible/psalms/118', '/quiz', '/learn', '/install', '/embed', '/embed/today', '/bulletin/2026/12/20', '/bulletin/2027/03/21', '/sunday/2026/12/20', '/about', '/privacy', '/terms', '/offline']
 
 // Both colour schemes: the theme (lib/theme.ts) follows prefers-color-scheme.
 for (const colorScheme of ['light', 'dark'] as const) {
