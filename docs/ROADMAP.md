@@ -212,7 +212,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 69 — Zechariah (Zacharias).** (S) `/bible/zechariah`
 - [x] **Unit 70 — Malachi (Malachias).** (S) `/bible/malachi`
 - [x] **Unit 71 — 1 Maccabees (1 Machabees).** (S) `/bible/1-maccabees`
-- [ ] **Unit 72 — 2 Maccabees (2 Machabees).** (S) `/bible/2-maccabees`
+- [x] **Unit 72 — 2 Maccabees (2 Machabees).** (S) `/bible/2-maccabees`
 - [ ] **Unit 73 — Matthew.** (S) `/bible/matthew`
 - [ ] **Unit 74 — Mark.** (S) `/bible/mark`
 - [ ] **Unit 75 — Luke.** (S) `/bible/luke`
