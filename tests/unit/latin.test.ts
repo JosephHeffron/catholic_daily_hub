@@ -22,8 +22,16 @@ describe('Latin texts', () => {
     }
   })
 
-  it('cover every group', () => {
+  it('cover every group, carols included', () => {
+    expect(LATIN_KINDS.map(k => k.kind)).toEqual(['mass', 'prayer', 'antiphon', 'hymn', 'carol'])
     for (const { kind } of LATIN_KINDS) expect(LATIN_TEXTS.some(t => t.kind === kind)).toBe(true)
+    expect(latinBySlug('puer-natus-in-bethlehem')?.kind).toBe('carol')
+  })
+
+  it('include the longer texts whole', () => {
+    expect(latinBySlug('te-deum')?.stanzas[0].la[0]).toMatch(/^Te Deum laudamus/)
+    expect(latinBySlug('stabat-mater')?.stanzas).toHaveLength(20)
+    expect(latinBySlug('veni-sancte-spiritus')?.stanzas).toHaveLength(10)
   })
 
   it('include Puer natus with the owner’s English, verse by verse, and its refrain after the verses', () => {
@@ -50,7 +58,7 @@ describe('Latin texts', () => {
 
   it('never uses the modern copyrighted (ICEL) English', () => {
     const all = JSON.stringify(LATIN_TEXTS)
-    for (const phrase of ['And with your spirit', 'Lord God, heavenly King, O God, almighty Father', 'you take away the sins of the world', 'consubstantial with the Father', 'Lord God of hosts. Heaven and earth are full of your glory']) {
+    for (const phrase of ['And with your spirit', 'Lord God, heavenly King, O God, almighty Father', 'you take away the sins of the world', 'consubstantial with the Father', 'Lord God of hosts. Heaven and earth are full of your glory', 'that you should enter under my roof', 'We lift them up to the Lord', 'Go forth, the Mass is ended', 'to you, my brothers and sisters', 'behold him who takes away']) {
       expect(all).not.toContain(phrase)
     }
   })

@@ -142,6 +142,9 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
   - `/latin`: Catholic prayers, Mass parts, Marian antiphons and hymns in Latin with the English beside each verse, searchable, linked from the main menu.
   - Each text has its own static page, with a switch to hide the English and reveal it verse by verse. Nothing is stored.
   - The Latin is public domain; the English is a traditional public-domain translation or our own literal one, never ICEL. *Puer natus in Bethlehem* uses the English the owner supplied.
+- [x] **Unit 22 — More Latin prayers and songs.** (M)
+  - 37 more texts, 63 in all: Eucharistic and seasonal hymns (Adoro te, Stabat Mater, Victimae paschali, Te Deum…), Christmas carols in their own group (Gaudete, In dulci jubilo…), more everyday prayers (Memorare, St Michael, the Divine Praises, the Magnificat…), and more of the Mass and chant (Asperges, the Mass dialogues, In paradisum…).
+  - Same rules as Unit 21; the ICEL guard test covers the new Mass parts.
 
 ## Not planned yet
 
