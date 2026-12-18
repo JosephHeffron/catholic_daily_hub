@@ -168,7 +168,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 **Units 27–99: one book each**, in the Douay–Rheims order. Each unit adds at least 20 questions of our own on that book (ids `bible-<book>-<slug>`), at least 3 at each level and usually 4, every one linked to its chapter and checked against the Douay–Rheims text, and adds the book to `BOOK_QUIZZES_DONE` in `tests/unit/quiz.test.ts`. The same content rules as Unit 24: Scripture only in the Douay–Rheims, our own wording, no near-duplicates, the correct answers spread over A–D.
 
 - [x] **Unit 27 — Genesis.** (S) `/bible/genesis`
-- [ ] **Unit 28 — Exodus.** (S) `/bible/exodus`
+- [x] **Unit 28 — Exodus.** (S) `/bible/exodus`
 - [ ] **Unit 29 — Leviticus.** (S) `/bible/leviticus`
 - [ ] **Unit 30 — Numbers.** (S) `/bible/numbers`
 - [ ] **Unit 31 — Deuteronomy.** (S) `/bible/deuteronomy`
