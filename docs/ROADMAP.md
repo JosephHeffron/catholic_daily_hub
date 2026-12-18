@@ -222,7 +222,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 79 — 1 Corinthians.** (S) `/bible/1-corinthians`
 - [x] **Unit 80 — 2 Corinthians.** (S) `/bible/2-corinthians`
 - [x] **Unit 81 — Galatians.** (S) `/bible/galatians`
-- [ ] **Unit 82 — Ephesians.** (S) `/bible/ephesians`
+- [x] **Unit 82 — Ephesians.** (S) `/bible/ephesians`
 - [ ] **Unit 83 — Philippians.** (S) `/bible/philippians`
 - [ ] **Unit 84 — Colossians.** (S) `/bible/colossians`
 - [ ] **Unit 85 — 1 Thessalonians.** (S) `/bible/1-thessalonians`
