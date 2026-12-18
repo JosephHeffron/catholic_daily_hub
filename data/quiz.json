@@ -11243,6 +11243,326 @@
    "explanation": "They numbered seven weeks of years, seven times seven, making forty-nine years, and hallowed the fiftieth.",
    "source": "Leviticus 25:8–10",
    "link": "/bible/leviticus/25"
+  },
+  {
+   "id": "bible-numbers-census",
+   "category": "bible",
+   "level": 1,
+   "question": "The book of Numbers is named after what, with which it begins?",
+   "options": [
+    "A list of the kings of Israel",
+    "The ten commandments",
+    "A numbering (census) of the men of Israel",
+    "The measurements of the Temple"
+   ],
+   "answer": 2,
+   "explanation": "God told Moses and Aaron to number the men fit for war by their tribes; a second census comes near the end of the book.",
+   "source": "Numbers 1; 26",
+   "link": "/bible/numbers/1"
+  },
+  {
+   "id": "bible-numbers-twelve-spies",
+   "category": "bible",
+   "level": 1,
+   "question": "How many men did Moses send to view the land of Chanaan?",
+   "options": [
+    "Two",
+    "Twelve, one from every tribe",
+    "Seven",
+    "Forty"
+   ],
+   "answer": 1,
+   "explanation": "God told Moses to send men to view the land, one of every tribe, from among the rulers.",
+   "source": "Numbers 13:1–3",
+   "link": "/bible/numbers/13"
+  },
+  {
+   "id": "bible-numbers-caleb-josue",
+   "category": "bible",
+   "level": 1,
+   "question": "Which two spies urged the people to trust God and enter the Promised Land?",
+   "options": [
+    "Josue and Caleb",
+    "Aaron and Hur",
+    "Core and Dathan",
+    "Eleazar and Phinees"
+   ],
+   "answer": 0,
+   "explanation": "The others spread fear of the giants in the land; Josue, son of Nun, and Caleb, son of Jephone, alone said the Lord would bring them in.",
+   "source": "Numbers 14:6–9",
+   "link": "/bible/numbers/14"
+  },
+  {
+   "id": "bible-numbers-forty-years",
+   "category": "bible",
+   "level": 1,
+   "question": "Because they refused to enter the land, how long did God say the people would wander in the desert?",
+   "options": [
+    "Seven years",
+    "Twelve years",
+    "A hundred years",
+    "Forty years"
+   ],
+   "answer": 3,
+   "explanation": "Forty years, a year for each day the land was viewed, until that unbelieving generation had passed away.",
+   "source": "Numbers 14:33–34",
+   "link": "/bible/numbers/14"
+  },
+  {
+   "id": "bible-numbers-grapes-lever",
+   "category": "bible",
+   "level": 2,
+   "question": "What did the spies carry back from the land on a lever between two men?",
+   "options": [
+    "A captured giant’s sword",
+    "A golden idol",
+    "A jar of honey",
+    "A branch with its cluster of grapes"
+   ],
+   "answer": 3,
+   "explanation": "They cut down a branch with its cluster of grapes at the torrent of the cluster, with pomegranates and figs.",
+   "source": "Numbers 13:24",
+   "link": "/bible/numbers/13"
+  },
+  {
+   "id": "bible-numbers-aaron-rod-almonds",
+   "category": "bible",
+   "level": 2,
+   "question": "Among the twelve rods laid up before the Lord, what happened to Aaron’s?",
+   "options": [
+    "It turned into a serpent",
+    "It burst into flame",
+    "It budded, blossomed and bore almonds",
+    "It broke in two"
+   ],
+   "answer": 2,
+   "explanation": "So God showed whom he had chosen for the priesthood and quieted the people’s murmuring; the rod was kept as a sign.",
+   "source": "Numbers 17:1–10",
+   "link": "/bible/numbers/17"
+  },
+  {
+   "id": "bible-numbers-mary-leprosy",
+   "category": "bible",
+   "level": 2,
+   "question": "Who was struck with leprosy for speaking against Moses?",
+   "options": [
+    "Aaron",
+    "Mary (Miriam), his sister",
+    "Sephora",
+    "Josue"
+   ],
+   "answer": 1,
+   "explanation": "Mary appeared white as snow with leprosy; Moses prayed for her, and she was shut out of the camp seven days.",
+   "source": "Numbers 12",
+   "link": "/bible/numbers/12"
+  },
+  {
+   "id": "bible-numbers-core-swallowed",
+   "category": "bible",
+   "level": 2,
+   "question": "What happened to Core, Dathan and Abiron, who rebelled against Moses and Aaron?",
+   "options": [
+    "The earth opened and swallowed them",
+    "They were struck blind",
+    "They were driven back to Egypt",
+    "They were made servants of the Levites"
+   ],
+   "answer": 0,
+   "explanation": "The ground broke asunder under their feet and, opening her mouth, devoured them with their tents.",
+   "source": "Numbers 16",
+   "link": "/bible/numbers/16"
+  },
+  {
+   "id": "bible-numbers-quails",
+   "category": "bible",
+   "level": 3,
+   "question": "When the people tired of manna and wanted flesh to eat, what did the Lord send?",
+   "options": [
+    "Quails",
+    "Fish from the sea",
+    "Lambs from Madian",
+    "Locusts"
+   ],
+   "answer": 0,
+   "explanation": "A wind from the Lord brought quails from beyond the sea around the camp, but a plague struck those who craved them.",
+   "source": "Numbers 11:31–34",
+   "link": "/bible/numbers/11"
+  },
+  {
+   "id": "bible-numbers-struck-twice",
+   "category": "bible",
+   "level": 3,
+   "question": "At the water of contradiction, how did Moses bring water from the rock?",
+   "options": [
+    "He spoke to it once, as told",
+    "He dug at its foot",
+    "He poured oil on it",
+    "He struck it twice with the rod"
+   ],
+   "answer": 3,
+   "explanation": "God had told him to speak to the rock; Moses struck it twice, and for this God said he would not lead the people into the land.",
+   "source": "Numbers 20:7–12",
+   "link": "/bible/numbers/20"
+  },
+  {
+   "id": "bible-numbers-aaron-hor",
+   "category": "bible",
+   "level": 3,
+   "question": "On which mountain did Aaron die?",
+   "options": [
+    "Mount Nebo",
+    "Mount Sinai",
+    "Mount Hor",
+    "Mount Carmel"
+   ],
+   "answer": 2,
+   "explanation": "Moses took Aaron’s vestments and put them on Eleazar his son, and Aaron died there on the top of the mount.",
+   "source": "Numbers 20:22–29",
+   "link": "/bible/numbers/20"
+  },
+  {
+   "id": "bible-numbers-nazarite",
+   "category": "bible",
+   "level": 3,
+   "question": "What did one who took the vow of a Nazarite promise?",
+   "options": [
+    "To live in the desert for life",
+    "To abstain from wine and let no razor pass over his head",
+    "Never to marry",
+    "To give all his goods to the priests"
+   ],
+   "answer": 1,
+   "explanation": "For the time of his separation he kept from wine and all strong drink, let his hair grow and touched no dead body.",
+   "source": "Numbers 6:1–8",
+   "link": "/bible/numbers/6"
+  },
+  {
+   "id": "bible-numbers-priestly-blessing",
+   "category": "bible",
+   "level": 4,
+   "question": "Which blessing did God give Aaron and his sons to bless the people?",
+   "options": [
+    "“Peace be to this house”",
+    "“The Lord bless thee, and keep thee”",
+    "“Blessed is he that cometh”",
+    "“Arise, shine, O Jerusalem”"
+   ],
+   "answer": 1,
+   "explanation": "“The Lord bless thee, and keep thee. The Lord shew his face to thee, and have mercy on thee.” It is still used as a blessing, for example on 1 January.",
+   "source": "Numbers 6:22–27",
+   "link": "/bible/numbers/6"
+  },
+  {
+   "id": "bible-numbers-balac",
+   "category": "bible",
+   "level": 4,
+   "question": "Which king of Moab hired Balaam to curse Israel?",
+   "options": [
+    "Balac",
+    "Og",
+    "Sehon",
+    "Eglon"
+   ],
+   "answer": 0,
+   "explanation": "Balac, son of Sephor, feared Israel; but each time Balaam opened his mouth he blessed them, as the Lord put the words in his mouth.",
+   "source": "Numbers 22–24",
+   "link": "/bible/numbers/22"
+  },
+  {
+   "id": "bible-numbers-star-of-jacob",
+   "category": "bible",
+   "level": 4,
+   "question": "In Balaam’s prophecy, what “shall rise out of Jacob”?",
+   "options": [
+    "A great river",
+    "A golden temple",
+    "A lion",
+    "A star"
+   ],
+   "answer": 3,
+   "explanation": "“A star shall rise out of Jacob, and a sceptre shall spring up from Israel”: read by the Church as a prophecy of Christ.",
+   "source": "Numbers 24:17",
+   "link": "/bible/numbers/24"
+  },
+  {
+   "id": "bible-numbers-og-basan",
+   "category": "bible",
+   "level": 4,
+   "question": "Which giant king of Basan did Israel defeat on the way to the land?",
+   "options": [
+    "Agag",
+    "Goliath",
+    "Og",
+    "Adonibezec"
+   ],
+   "answer": 2,
+   "explanation": "Og, king of Basan, came out to fight at Edrai; God told Moses not to fear him, and Israel took his land.",
+   "source": "Numbers 21:33–35",
+   "link": "/bible/numbers/21"
+  },
+  {
+   "id": "bible-numbers-salphaad",
+   "category": "bible",
+   "level": 5,
+   "question": "Whose daughters asked Moses for an inheritance because their father had died without sons?",
+   "options": [
+    "Caleb’s",
+    "Jethro’s",
+    "Salphaad’s",
+    "Core’s"
+   ],
+   "answer": 2,
+   "explanation": "Moses brought their case before the Lord, who said they spoke rightly; daughters were then to inherit where there was no son.",
+   "source": "Numbers 27:1–11",
+   "link": "/bible/numbers/27"
+  },
+  {
+   "id": "bible-numbers-phinees",
+   "category": "bible",
+   "level": 5,
+   "question": "Whose zeal stopped the plague when Israel sinned with the Madianites at Settim?",
+   "options": [
+    "Josue, son of Nun",
+    "Phinees, son of Eleazar",
+    "Caleb, son of Jephone",
+    "Balaam, son of Beor"
+   ],
+   "answer": 1,
+   "explanation": "For his zeal God gave Phinees the covenant of the priesthood for ever, for him and his seed.",
+   "source": "Numbers 25:6–13",
+   "link": "/bible/numbers/25"
+  },
+  {
+   "id": "bible-numbers-cities-of-refuge",
+   "category": "bible",
+   "level": 5,
+   "question": "How many of the Levites’ cities were set apart as cities of refuge?",
+   "options": [
+    "Six",
+    "Twelve",
+    "Three",
+    "Forty-eight"
+   ],
+   "answer": 0,
+   "explanation": "Someone who had killed a person unawares could flee there and be safe from the avenger of blood until judged.",
+   "source": "Numbers 35:6–15",
+   "link": "/bible/numbers/35"
+  },
+  {
+   "id": "bible-numbers-eleazar-vested",
+   "category": "bible",
+   "level": 5,
+   "question": "Who received Aaron’s vestments and succeeded him as high priest?",
+   "options": [
+    "Phinees, his grandson",
+    "Moses",
+    "Nadab",
+    "Eleazar, his son"
+   ],
+   "answer": 3,
+   "explanation": "On Mount Hor Moses stripped Aaron of his vesture and put it on Eleazar, before Aaron was gathered to his people.",
+   "source": "Numbers 20:25–28",
+   "link": "/bible/numbers/20"
   }
  ]
 }
