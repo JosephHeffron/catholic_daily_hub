@@ -1,0 +1,5029 @@
+{
+ "_note": "Units 24-25: the shared question bank for /quiz and /learn. Questions and explanations are our own writing. Scripture is quoted only from the Douay-Rheims; the Catechism (CCC) is cited by paragraph, never quoted. level: 1 easy ... 5 very hard. answer: index of the correct option. Add questions here; no code change is needed.",
+ "questions": [
+  {
+   "id": "bible-noah-ark",
+   "category": "bible",
+   "level": 1,
+   "question": "Who built the ark that carried his family and the animals through the Flood?",
+   "options": [
+    "Elijah",
+    "Noah",
+    "Moses",
+    "Abraham"
+   ],
+   "answer": 1,
+   "explanation": "God told Noah, a just man, to build an ark for his family and pairs of every living creature before the Flood.",
+   "source": "Genesis 6–8",
+   "link": "/bible/genesis/6"
+  },
+  {
+   "id": "bible-adam-eve",
+   "category": "bible",
+   "level": 1,
+   "question": "Who were the first man and woman, according to Genesis?",
+   "options": [
+    "Jacob and Rachel",
+    "Abraham and Sarah",
+    "Isaac and Rebecca",
+    "Adam and Eve"
+   ],
+   "answer": 3,
+   "explanation": "Genesis tells how God formed Adam from the dust of the earth and made Eve from his side.",
+   "source": "Genesis 2",
+   "link": "/bible/genesis/2"
+  },
+  {
+   "id": "bible-twelve-apostles",
+   "category": "bible",
+   "level": 1,
+   "question": "How many apostles did Jesus choose?",
+   "options": [
+    "Ten",
+    "Seven",
+    "Seventy-two",
+    "Twelve"
+   ],
+   "answer": 3,
+   "explanation": "Jesus chose twelve apostles; the seventy-two were other disciples he sent out later to preach.",
+   "source": "Mark 3:13–19; Luke 10:1",
+   "link": "/bible/mark/3"
+  },
+  {
+   "id": "bible-jonah-fish",
+   "category": "bible",
+   "level": 1,
+   "question": "Which prophet was swallowed by a great fish?",
+   "options": [
+    "Job",
+    "Jonah",
+    "Daniel",
+    "Elisha"
+   ],
+   "answer": 1,
+   "explanation": "Jonah fled from God’s command to preach at Nineveh, was thrown overboard and spent three days and nights in the fish. Jesus called this “the sign of Jonas”.",
+   "source": "Jonah 1–2; Matthew 12:40",
+   "link": "/bible/jonah/1"
+  },
+  {
+   "id": "bible-david-goliath",
+   "category": "bible",
+   "level": 1,
+   "question": "Who defeated the Philistine giant Goliath with a sling and a stone?",
+   "options": [
+    "David",
+    "Jonathan",
+    "Saul",
+    "Samson"
+   ],
+   "answer": 0,
+   "explanation": "The young shepherd David faced Goliath trusting in the Lord, not in armour.",
+   "source": "1 Samuel 17 (Douay: 1 Kings 17)",
+   "link": "/bible/1-samuel/17"
+  },
+  {
+   "id": "bible-cana-wine",
+   "category": "bible",
+   "level": 1,
+   "question": "At the wedding at Cana, what did Jesus change water into?",
+   "options": [
+    "Vinegar",
+    "Oil",
+    "Milk",
+    "Wine"
+   ],
+   "answer": 3,
+   "explanation": "At his mother’s prompting Jesus turned water into wine: the first of his signs, John says.",
+   "source": "John 2:1–11",
+   "link": "/bible/john/2"
+  },
+  {
+   "id": "bible-peter-denial",
+   "category": "bible",
+   "level": 1,
+   "question": "Which apostle denied knowing Jesus three times before the cock crowed?",
+   "options": [
+    "Peter",
+    "John",
+    "Judas",
+    "Thomas"
+   ],
+   "answer": 0,
+   "explanation": "Jesus foretold Peter’s threefold denial; after the Resurrection he asked Peter three times, “Lovest thou me?”",
+   "source": "Luke 22:54–62; John 21:15–17",
+   "link": "/bible/luke/22"
+  },
+  {
+   "id": "bible-first-book",
+   "category": "bible",
+   "level": 1,
+   "question": "What is the first book of the Bible?",
+   "options": [
+    "Job",
+    "Leviticus",
+    "Exodus",
+    "Genesis"
+   ],
+   "answer": 3,
+   "explanation": "Genesis (“beginning”) opens with the creation of the world.",
+   "source": "Genesis 1",
+   "link": "/bible/genesis/1"
+  },
+  {
+   "id": "bible-moses-exodus",
+   "category": "bible",
+   "level": 2,
+   "question": "Who led the Israelites out of slavery in Egypt?",
+   "options": [
+    "Moses",
+    "Aaron",
+    "Joshua",
+    "Gideon"
+   ],
+   "answer": 0,
+   "explanation": "God called Moses from the burning bush to lead his people out of Egypt; Joshua later led them into the Promised Land.",
+   "source": "Exodus 3; 12–14",
+   "link": "/bible/exodus/14"
+  },
+  {
+   "id": "bible-thomas-doubt",
+   "category": "bible",
+   "level": 2,
+   "question": "Which apostle would not believe in the Resurrection until he saw Jesus’ wounds?",
+   "options": [
+    "Andrew",
+    "Thomas",
+    "Philip",
+    "Bartholomew"
+   ],
+   "answer": 1,
+   "explanation": "Thomas, absent at the first appearance, believed when he saw the risen Lord and said, “My Lord, and my God.”",
+   "source": "John 20:24–29",
+   "link": "/bible/john/20"
+  },
+  {
+   "id": "bible-zechariah-annunciation",
+   "category": "bible",
+   "level": 2,
+   "question": "To whom did the angel Gabriel announce the birth of John the Baptist?",
+   "options": [
+    "Simeon",
+    "Joachim",
+    "Zechariah",
+    "Joseph"
+   ],
+   "answer": 2,
+   "explanation": "Gabriel appeared to the priest Zechariah (Zachary) in the Temple; he was struck dumb until John was named.",
+   "source": "Luke 1:5–25",
+   "link": "/bible/luke/1"
+  },
+  {
+   "id": "bible-flood-forty",
+   "category": "bible",
+   "level": 2,
+   "question": "For how many days and nights did rain fall in the Flood?",
+   "options": [
+    "One hundred and fifty",
+    "Twelve",
+    "Forty",
+    "Seven"
+   ],
+   "answer": 2,
+   "explanation": "Rain fell forty days and forty nights; the waters then prevailed upon the earth for 150 days.",
+   "source": "Genesis 7:12, 24",
+   "link": "/bible/genesis/7"
+  },
+  {
+   "id": "bible-zacchaeus",
+   "category": "bible",
+   "level": 2,
+   "question": "Which chief tax collector climbed a sycamore tree to see Jesus?",
+   "options": [
+    "Bartimaeus",
+    "Nicodemus",
+    "Matthew",
+    "Zacchaeus"
+   ],
+   "answer": 3,
+   "explanation": "Zacchaeus was short of stature; Jesus called him down and stayed at his house, and he promised to repay fourfold.",
+   "source": "Luke 19:1–10",
+   "link": "/bible/luke/19"
+  },
+  {
+   "id": "bible-good-samaritan",
+   "category": "bible",
+   "level": 2,
+   "question": "In Jesus’ parable, who stopped to help the man beaten by robbers?",
+   "options": [
+    "A priest",
+    "A Levite",
+    "A Samaritan",
+    "A Pharisee"
+   ],
+   "answer": 2,
+   "explanation": "A priest and a Levite passed by; a Samaritan, from a people the Jews despised, showed mercy.",
+   "source": "Luke 10:25–37",
+   "link": "/bible/luke/10"
+  },
+  {
+   "id": "bible-joseph-sold",
+   "category": "bible",
+   "level": 2,
+   "question": "Who was sold into slavery in Egypt by his jealous brothers?",
+   "options": [
+    "Judah",
+    "Reuben",
+    "Benjamin",
+    "Joseph"
+   ],
+   "answer": 3,
+   "explanation": "Joseph, Jacob’s favoured son, rose to govern Egypt and later forgave his brothers.",
+   "source": "Genesis 37; 45",
+   "link": "/bible/genesis/37"
+  },
+  {
+   "id": "bible-hannah-samuel",
+   "category": "bible",
+   "level": 2,
+   "question": "Who prayed at Shiloh for a son and gave him, Samuel, to the Lord?",
+   "options": [
+    "Hannah",
+    "Elizabeth",
+    "Sarah",
+    "Rachel"
+   ],
+   "answer": 0,
+   "explanation": "Hannah (Anna in the Douay) prayed so earnestly that Eli thought she was drunk; her song is echoed in Mary’s Magnificat.",
+   "source": "1 Samuel 1–2 (Douay: 1 Kings 1–2)",
+   "link": "/bible/1-samuel/1"
+  },
+  {
+   "id": "bible-word-beginning",
+   "category": "bible",
+   "level": 3,
+   "question": "Which Gospel begins “In the beginning was the Word”?",
+   "options": [
+    "Luke",
+    "Matthew",
+    "Mark",
+    "John"
+   ],
+   "answer": 3,
+   "explanation": "John’s prologue proclaims the eternal Word who “was made flesh, and dwelt among us”.",
+   "source": "John 1:1–14",
+   "link": "/bible/john/1"
+  },
+  {
+   "id": "bible-stephen-martyr",
+   "category": "bible",
+   "level": 3,
+   "question": "Who was the first Christian martyr?",
+   "options": [
+    "Peter",
+    "Paul",
+    "Stephen",
+    "James"
+   ],
+   "answer": 2,
+   "explanation": "The deacon Stephen was stoned in Jerusalem, praying for his killers; Saul consented to his death.",
+   "source": "Acts 6–7",
+   "link": "/bible/acts/7"
+  },
+  {
+   "id": "bible-saul-damascus",
+   "category": "bible",
+   "level": 3,
+   "question": "Where was Saul travelling when the risen Christ appeared to him?",
+   "options": [
+    "To Damascus",
+    "To Jerusalem’s Temple",
+    "To Tarsus",
+    "To Rome"
+   ],
+   "answer": 0,
+   "explanation": "On the road to Damascus a light from heaven struck Saul down and Christ asked, “Saul, Saul, why persecutest thou me?”",
+   "source": "Acts 9:1–19",
+   "link": "/bible/acts/9"
+  },
+  {
+   "id": "bible-elijah-chariot",
+   "category": "bible",
+   "level": 3,
+   "question": "Which prophet was taken up into heaven in a whirlwind, with a chariot of fire?",
+   "options": [
+    "Enoch",
+    "Elijah",
+    "Elisha",
+    "Isaiah"
+   ],
+   "answer": 1,
+   "explanation": "Elisha watched Elijah (Elias) taken up and received a double portion of his spirit.",
+   "source": "2 Kings 2 (Douay: 4 Kings 2)",
+   "link": "/bible/2-kings/2"
+  },
+  {
+   "id": "bible-ruth-whither",
+   "category": "bible",
+   "level": 3,
+   "question": "Who said to her mother-in-law, “Whithersoever thou shalt go, I will go”?",
+   "options": [
+    "Orpah",
+    "Esther",
+    "Naomi",
+    "Ruth"
+   ],
+   "answer": 3,
+   "explanation": "Ruth the Moabite stayed with Naomi; she became the great-grandmother of King David.",
+   "source": "Ruth 1:16; 4:17",
+   "link": "/bible/ruth/1"
+  },
+  {
+   "id": "bible-ot-books",
+   "category": "bible",
+   "level": 3,
+   "question": "How many books are in the Catholic Old Testament?",
+   "options": [
+    "46",
+    "27",
+    "39",
+    "49"
+   ],
+   "answer": 0,
+   "explanation": "The Catholic canon includes Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees and parts of Esther and Daniel, which many Protestant Bibles leave out.",
+   "source": "CCC 120",
+   "link": "/bible"
+  },
+  {
+   "id": "bible-belshazzar-wall",
+   "category": "bible",
+   "level": 3,
+   "question": "Who read the writing on the wall at King Belshazzar’s feast?",
+   "options": [
+    "Mordecai",
+    "Ezekiel",
+    "Joseph",
+    "Daniel"
+   ],
+   "answer": 3,
+   "explanation": "Daniel read “Mane, Thecel, Phares”: the kingdom was numbered, weighed and divided. Belshazzar died that night.",
+   "source": "Daniel 5",
+   "link": "/bible/daniel/5"
+  },
+  {
+   "id": "bible-shortest-gospel",
+   "category": "bible",
+   "level": 3,
+   "question": "Which is the shortest of the four Gospels?",
+   "options": [
+    "Mark",
+    "John",
+    "Luke",
+    "Matthew"
+   ],
+   "answer": 0,
+   "explanation": "Mark has sixteen chapters; tradition links it to Peter’s preaching in Rome.",
+   "source": "Mark 1–16",
+   "link": "/bible/mark/1"
+  },
+  {
+   "id": "bible-raphael-tobias",
+   "category": "bible",
+   "level": 4,
+   "question": "Which book tells of the archangel Raphael guiding the young Tobias?",
+   "options": [
+    "Baruch",
+    "Tobit",
+    "Esther",
+    "Judith"
+   ],
+   "answer": 1,
+   "explanation": "In Tobit (Tobias in the Douay) Raphael travels with Tobias, then reveals that he is “one of the seven” who stand before the Lord.",
+   "source": "Tobit 5; 12:15",
+   "link": "/bible/tobit/5"
+  },
+  {
+   "id": "bible-caiaphas",
+   "category": "bible",
+   "level": 4,
+   "question": "Who was the high priest at Jesus’ trial before the Sanhedrin?",
+   "options": [
+    "Caiaphas",
+    "Annas",
+    "Gamaliel",
+    "Eleazar"
+   ],
+   "answer": 0,
+   "explanation": "Jesus was first questioned by Annas, Caiaphas’s father-in-law, then tried before Caiaphas, the high priest that year.",
+   "source": "Matthew 26:57; John 18:13",
+   "link": "/bible/matthew/26"
+  },
+  {
+   "id": "bible-nebuchadnezzar",
+   "category": "bible",
+   "level": 4,
+   "question": "Which king of Babylon destroyed Jerusalem and Solomon’s Temple in the 6th century BC?",
+   "options": [
+    "Darius",
+    "Nebuchadnezzar",
+    "Sennacherib",
+    "Cyrus"
+   ],
+   "answer": 1,
+   "explanation": "Nebuchadnezzar’s army burned the Temple and took the people into exile; Cyrus of Persia later let them return.",
+   "source": "2 Kings 25 (Douay: 4 Kings 25)",
+   "link": "/bible/2-kings/25"
+  },
+  {
+   "id": "bible-upon-this-rock",
+   "category": "bible",
+   "level": 4,
+   "question": "In which Gospel does Jesus say to Peter, “upon this rock I will build my church”?",
+   "options": [
+    "Luke",
+    "Matthew",
+    "John",
+    "Mark"
+   ],
+   "answer": 1,
+   "explanation": "Only Matthew records the promise of the keys of the kingdom of heaven given to Peter.",
+   "source": "Matthew 16:18–19",
+   "link": "/bible/matthew/16"
+  },
+  {
+   "id": "bible-matthias",
+   "category": "bible",
+   "level": 4,
+   "question": "Who was chosen by lot to take Judas’s place among the Twelve?",
+   "options": [
+    "Joseph Barsabas",
+    "Silas",
+    "Matthias",
+    "Barnabas"
+   ],
+   "answer": 2,
+   "explanation": "Two were put forward, Joseph called Barsabas and Matthias; the lot fell on Matthias.",
+   "source": "Acts 1:15–26",
+   "link": "/bible/acts/1"
+  },
+  {
+   "id": "bible-hosea-gomer",
+   "category": "bible",
+   "level": 4,
+   "question": "Which prophet was told by God to marry Gomer, as a sign of God’s faithful love for unfaithful Israel?",
+   "options": [
+    "Amos",
+    "Hosea",
+    "Micah",
+    "Jeremiah"
+   ],
+   "answer": 1,
+   "explanation": "Hosea’s (Osee’s) marriage became a living parable of the Lord’s love for his people.",
+   "source": "Hosea 1–3",
+   "link": "/bible/hosea/1"
+  },
+  {
+   "id": "bible-elijah-carmel",
+   "category": "bible",
+   "level": 4,
+   "question": "On which mountain did Elijah defeat the prophets of Baal?",
+   "options": [
+    "Mount Sinai",
+    "Mount Nebo",
+    "Mount Carmel",
+    "Mount Tabor"
+   ],
+   "answer": 2,
+   "explanation": "Fire from heaven consumed Elijah’s sacrifice after the prophets of Baal had called on their god all day.",
+   "source": "1 Kings 18 (Douay: 3 Kings 18)",
+   "link": "/bible/1-kings/18"
+  },
+  {
+   "id": "bible-dry-bones",
+   "category": "bible",
+   "level": 4,
+   "question": "Which prophet saw a valley of dry bones come to life?",
+   "options": [
+    "Zechariah",
+    "Ezekiel",
+    "Daniel",
+    "Jeremiah"
+   ],
+   "answer": 1,
+   "explanation": "God told Ezekiel to prophesy to the bones, a sign that he would restore Israel.",
+   "source": "Ezekiel 37",
+   "link": "/bible/ezekiel/37"
+  },
+  {
+   "id": "bible-enoch-methuselah",
+   "category": "bible",
+   "level": 5,
+   "question": "Who was the father of Methuselah, the longest-lived man in the Bible?",
+   "options": [
+    "Seth",
+    "Lamech",
+    "Enoch",
+    "Jared"
+   ],
+   "answer": 2,
+   "explanation": "Enoch (Henoch) begot Methuselah (Mathusala), who lived 969 years; Enoch “walked with God” and was taken.",
+   "source": "Genesis 5:21–27",
+   "link": "/bible/genesis/5"
+  },
+  {
+   "id": "bible-gallio",
+   "category": "bible",
+   "level": 5,
+   "question": "Which proconsul of Achaia refused to hear the case against Paul in Corinth?",
+   "options": [
+    "Sergius Paulus",
+    "Felix",
+    "Gallio",
+    "Festus"
+   ],
+   "answer": 2,
+   "explanation": "Gallio dismissed the charge as a dispute over Jewish law; an inscription found at Delphi helps date Paul’s stay in Corinth.",
+   "source": "Acts 18:12–17",
+   "link": "/bible/acts/18"
+  },
+  {
+   "id": "bible-cornelius",
+   "category": "bible",
+   "level": 5,
+   "question": "Which Roman centurion at Caesarea was baptised with his household by Peter?",
+   "options": [
+    "Longinus",
+    "Lysias",
+    "Julius",
+    "Cornelius"
+   ],
+   "answer": 3,
+   "explanation": "The Spirit fell on Cornelius’s household as Peter preached, and Peter baptised these first Gentile converts.",
+   "source": "Acts 10",
+   "link": "/bible/acts/10"
+  },
+  {
+   "id": "bible-josiah-law",
+   "category": "bible",
+   "level": 5,
+   "question": "Which king of Judah began a reform after the book of the law was found in the Temple?",
+   "options": [
+    "Uzziah",
+    "Hezekiah",
+    "Josiah",
+    "Jehoshaphat"
+   ],
+   "answer": 2,
+   "explanation": "During repairs the high priest Hilkiah found the book; Josiah renewed the covenant and kept the Passover.",
+   "source": "2 Kings 22–23 (Douay: 4 Kings 22–23)",
+   "link": "/bible/2-kings/22"
+  },
+  {
+   "id": "bible-obadiah",
+   "category": "bible",
+   "level": 5,
+   "question": "Which is the shortest book of the Old Testament?",
+   "options": [
+    "Haggai",
+    "Obadiah",
+    "Nahum",
+    "Joel"
+   ],
+   "answer": 1,
+   "explanation": "Obadiah (Abdias) has a single chapter of 21 verses, a prophecy against Edom.",
+   "source": "Obadiah 1",
+   "link": "/bible/obadiah/1"
+  },
+  {
+   "id": "bible-susanna",
+   "category": "bible",
+   "level": 5,
+   "question": "In Daniel 13, who was falsely accused by two elders and saved by the young Daniel?",
+   "options": [
+    "Susanna",
+    "Judith",
+    "Esther",
+    "Sarah"
+   ],
+   "answer": 0,
+   "explanation": "Daniel questioned the elders apart and their stories did not agree. This chapter is in the Catholic Bible but missing from many Protestant ones.",
+   "source": "Daniel 13",
+   "link": "/bible/daniel/13"
+  },
+  {
+   "id": "bible-candace",
+   "category": "bible",
+   "level": 5,
+   "question": "Philip baptised a court official of which queen on the road to Gaza?",
+   "options": [
+    "Candace, queen of the Ethiopians",
+    "Vashti",
+    "Jezebel",
+    "The queen of Sheba"
+   ],
+   "answer": 0,
+   "explanation": "The eunuch was reading Isaiah 53 in his chariot; Philip explained it and baptised him.",
+   "source": "Acts 8:26–39",
+   "link": "/bible/acts/8"
+  },
+  {
+   "id": "bible-anathoth-field",
+   "category": "bible",
+   "level": 5,
+   "question": "Which prophet bought a field at Anathoth while Jerusalem was under siege, as a sign of hope?",
+   "options": [
+    "Ezekiel",
+    "Isaiah",
+    "Jeremiah",
+    "Baruch"
+   ],
+   "answer": 2,
+   "explanation": "God told Jeremiah to buy the field: “houses and fields and vineyards shall be possessed again in this land.”",
+   "source": "Jeremiah 32",
+   "link": "/bible/jeremiah/32"
+  },
+  {
+   "id": "prayers-our-father-taught",
+   "category": "prayers",
+   "level": 1,
+   "question": "Who taught the Our Father to his disciples?",
+   "options": [
+    "St Augustine",
+    "Jesus",
+    "St Peter",
+    "St Paul"
+   ],
+   "answer": 1,
+   "explanation": "When the disciples asked how to pray, Jesus gave them the Lord’s Prayer.",
+   "source": "Matthew 6:9–13; Luke 11:1–4; CCC 2759",
+   "link": "/latin/pater-noster"
+  },
+  {
+   "id": "prayers-hail-mary-greeting",
+   "category": "prayers",
+   "level": 1,
+   "question": "Which prayer begins with the angel Gabriel’s greeting to Mary?",
+   "options": [
+    "The Hail Mary",
+    "The Glory Be",
+    "The Memorare",
+    "The Hail, Holy Queen"
+   ],
+   "answer": 0,
+   "explanation": "Its first words join Gabriel’s greeting with Elizabeth’s: “Blessed art thou among women, and blessed is the fruit of thy womb.”",
+   "source": "Luke 1:28, 42",
+   "link": "/latin/ave-maria"
+  },
+  {
+   "id": "prayers-decade-ten",
+   "category": "prayers",
+   "level": 1,
+   "question": "How many Hail Marys are prayed in one decade of the Rosary?",
+   "options": [
+    "Twelve",
+    "Five",
+    "Seven",
+    "Ten"
+   ],
+   "answer": 3,
+   "explanation": "Each decade is an Our Father, ten Hail Marys and a Glory Be, while meditating on one mystery.",
+   "source": "Rosarium Virginis Mariae 33",
+   "link": "/rosary"
+  },
+  {
+   "id": "prayers-glory-be",
+   "category": "prayers",
+   "level": 1,
+   "question": "Which short prayer praises “the Father, and the Son, and the Holy Spirit, as it was in the beginning”?",
+   "options": [
+    "The Apostles’ Creed",
+    "The Our Father",
+    "The Hail Mary",
+    "The Glory Be"
+   ],
+   "answer": 3,
+   "explanation": "The Glory Be (the lesser doxology) closes each decade of the Rosary and each psalm in the Divine Office.",
+   "source": "Traditional prayer",
+   "link": "/latin/gloria-patri"
+  },
+  {
+   "id": "prayers-grace-meals",
+   "category": "prayers",
+   "level": 1,
+   "question": "When is “Bless us, O Lord, and these thy gifts” traditionally prayed?",
+   "options": [
+    "Before meals",
+    "At the end of the Rosary",
+    "After Communion",
+    "At bedtime"
+   ],
+   "answer": 0,
+   "explanation": "It is the traditional grace before meals; another grace is said after.",
+   "source": "Traditional prayer",
+   "link": "/latin/benedic-domine"
+  },
+  {
+   "id": "prayers-guardian-angel",
+   "category": "prayers",
+   "level": 1,
+   "question": "Which children’s prayer asks a guardian angel to “light and guard, to rule and guide”?",
+   "options": [
+    "The Act of Contrition",
+    "The Memorare",
+    "The St Michael Prayer",
+    "Angel of God"
+   ],
+   "answer": 3,
+   "explanation": "The Church teaches that each person has an angel as protector and shepherd.",
+   "source": "CCC 336",
+   "link": "/latin/angele-dei"
+  },
+  {
+   "id": "prayers-large-bead",
+   "category": "prayers",
+   "level": 1,
+   "question": "Which prayer is said on the single bead before each decade of the Rosary?",
+   "options": [
+    "The Hail Mary",
+    "The Our Father",
+    "The Glory Be",
+    "The Hail, Holy Queen"
+   ],
+   "answer": 1,
+   "explanation": "Each decade begins with the Our Father on the larger or separate bead.",
+   "source": "Rosarium Virginis Mariae 32",
+   "link": "/rosary"
+  },
+  {
+   "id": "prayers-amen-meaning",
+   "category": "prayers",
+   "level": 1,
+   "question": "What does “Amen”, which ends most prayers, mean?",
+   "options": [
+    "So be it; it is true",
+    "Lord, have mercy",
+    "Peace be with you",
+    "Praise the Lord"
+   ],
+   "answer": 0,
+   "explanation": "“Amen” is a Hebrew word expressing firm faith and agreement: so it is, so be it.",
+   "source": "CCC 1062–1064"
+  },
+  {
+   "id": "prayers-angelus",
+   "category": "prayers",
+   "level": 2,
+   "question": "Which prayer, said morning, noon and evening, recalls the Incarnation?",
+   "options": [
+    "The Magnificat",
+    "The Memorare",
+    "The Angelus",
+    "The Te Deum"
+   ],
+   "answer": 2,
+   "explanation": "The Angelus recalls Gabriel’s message and the Word made flesh, traditionally at 6 a.m., noon and 6 p.m.",
+   "source": "Traditional prayer",
+   "link": "/latin/angelus"
+  },
+  {
+   "id": "prayers-memorare-begins",
+   "category": "prayers",
+   "level": 2,
+   "question": "Which prayer to Mary begins “Remember, O most gracious Virgin Mary”?",
+   "options": [
+    "The Regina Caeli",
+    "The Memorare",
+    "The Salve Regina",
+    "Sub tuum praesidium"
+   ],
+   "answer": 1,
+   "explanation": "Its name is its first Latin word, Memorare: “Remember”.",
+   "source": "Traditional prayer",
+   "link": "/latin/memorare"
+  },
+  {
+   "id": "prayers-regina-caeli-easter",
+   "category": "prayers",
+   "level": 2,
+   "question": "Which prayer replaces the Angelus during the Easter season?",
+   "options": [
+    "The Salve Regina",
+    "The Regina Caeli",
+    "The Alma Redemptoris Mater",
+    "The Ave Regina Caelorum"
+   ],
+   "answer": 1,
+   "explanation": "From Easter Sunday to Pentecost the Regina Caeli, “Queen of Heaven, rejoice, alleluia”, takes the Angelus’s place.",
+   "source": "Traditional practice",
+   "link": "/latin/regina-caeli"
+  },
+  {
+   "id": "prayers-end-rosary",
+   "category": "prayers",
+   "level": 2,
+   "question": "Which prayer is traditionally said at the end of the Rosary?",
+   "options": [
+    "The Hail, Holy Queen",
+    "The Magnificat",
+    "The Anima Christi",
+    "The Te Deum"
+   ],
+   "answer": 0,
+   "explanation": "The Salve Regina, “Hail, Holy Queen”, usually closes the Rosary.",
+   "source": "Traditional practice",
+   "link": "/latin/salve-regina"
+  },
+  {
+   "id": "prayers-michael-battle",
+   "category": "prayers",
+   "level": 2,
+   "question": "Which archangel is asked to “defend us in battle”?",
+   "options": [
+    "St Gabriel",
+    "St Michael",
+    "St Raphael",
+    "St Uriel"
+   ],
+   "answer": 1,
+   "explanation": "The prayer to St Michael was composed by Pope Leo XIII; Michael leads the heavenly host against Satan.",
+   "source": "Revelation 12:7",
+   "link": "/latin/sancte-michael"
+  },
+  {
+   "id": "prayers-contrition-confession",
+   "category": "prayers",
+   "level": 2,
+   "question": "The Act of Contrition is prayed especially in which sacrament?",
+   "options": [
+    "Confirmation",
+    "Holy Orders",
+    "Anointing of the Sick",
+    "Confession (Penance)"
+   ],
+   "answer": 3,
+   "explanation": "The penitent expresses sorrow for sin and resolves to sin no more before absolution.",
+   "source": "CCC 1451",
+   "link": "/confession"
+  },
+  {
+   "id": "prayers-five-decades",
+   "category": "prayers",
+   "level": 2,
+   "question": "How many decades make up one set of mysteries of the Rosary?",
+   "options": [
+    "Ten",
+    "Fifteen",
+    "Three",
+    "Five"
+   ],
+   "answer": 3,
+   "explanation": "Each set (Joyful, Sorrowful, Glorious, Luminous) has five mysteries, one per decade.",
+   "source": "Rosarium Virginis Mariae 19",
+   "link": "/rosary"
+  },
+  {
+   "id": "prayers-divine-mercy",
+   "category": "prayers",
+   "level": 2,
+   "question": "The Chaplet of Divine Mercy comes from the revelations to which saint?",
+   "options": [
+    "Bernadette Soubirous",
+    "Catherine of Siena",
+    "Faustina Kowalska",
+    "Margaret Mary Alacoque"
+   ],
+   "answer": 2,
+   "explanation": "St Faustina recorded the chaplet in her diary in the 1930s; John Paul II canonised her in 2000 and named the Sunday after Easter Divine Mercy Sunday.",
+   "source": "Canonisation of St Faustina, 2000",
+   "context": "An approved private revelation: Catholics are free, not bound, to accept it."
+  },
+  {
+   "id": "prayers-luminous",
+   "category": "prayers",
+   "level": 3,
+   "question": "Which mysteries of the Rosary did Pope John Paul II add in 2002?",
+   "options": [
+    "The Glorious Mysteries",
+    "The Joyful Mysteries",
+    "The Sorrowful Mysteries",
+    "The Luminous Mysteries"
+   ],
+   "answer": 3,
+   "explanation": "The Mysteries of Light cover Christ’s public life, from his Baptism to the institution of the Eucharist.",
+   "source": "Rosarium Virginis Mariae 19, 21",
+   "link": "/rosary/luminous"
+  },
+  {
+   "id": "prayers-sorrowful-days",
+   "category": "prayers",
+   "level": 3,
+   "question": "On which days are the Sorrowful Mysteries usually prayed?",
+   "options": [
+    "Wednesday and Sunday",
+    "Thursday only",
+    "Tuesday and Friday",
+    "Monday and Saturday"
+   ],
+   "answer": 2,
+   "explanation": "John Paul II suggested Joyful on Monday and Saturday, Sorrowful on Tuesday and Friday, Glorious on Wednesday and Sunday, Luminous on Thursday.",
+   "source": "Rosarium Virginis Mariae 38",
+   "link": "/rosary/sorrowful"
+  },
+  {
+   "id": "prayers-magnificat",
+   "category": "prayers",
+   "level": 3,
+   "question": "What is Mary’s song of praise, “My soul doth magnify the Lord”, called?",
+   "options": [
+    "The Magnificat",
+    "The Nunc Dimittis",
+    "The Benedictus",
+    "The Te Deum"
+   ],
+   "answer": 0,
+   "explanation": "Mary sang it on visiting Elizabeth; the Church prays it every evening at Vespers.",
+   "source": "Luke 1:46–55",
+   "link": "/latin/magnificat"
+  },
+  {
+   "id": "prayers-anima-christi",
+   "category": "prayers",
+   "level": 3,
+   "question": "Which prayer begins “Soul of Christ, sanctify me”?",
+   "options": [
+    "Adoro te devote",
+    "Ave verum corpus",
+    "O sacrum convivium",
+    "Anima Christi"
+   ],
+   "answer": 3,
+   "explanation": "A 14th-century prayer often said after Communion; St Ignatius placed it at the start of his Spiritual Exercises.",
+   "source": "Traditional prayer",
+   "link": "/latin/anima-christi"
+  },
+  {
+   "id": "prayers-benedictus",
+   "category": "prayers",
+   "level": 3,
+   "question": "The Benedictus, prayed every morning at Lauds, is the canticle of whom?",
+   "options": [
+    "Hannah",
+    "Zechariah",
+    "Simeon",
+    "Mary"
+   ],
+   "answer": 1,
+   "explanation": "Zechariah sang “Blessed be the Lord God of Israel” when his son John was named.",
+   "source": "Luke 1:68–79",
+   "link": "/bible/luke/1"
+  },
+  {
+   "id": "prayers-nunc-dimittis",
+   "category": "prayers",
+   "level": 3,
+   "question": "Which canticle, from the old man who held the infant Jesus in the Temple, is prayed at Night Prayer?",
+   "options": [
+    "The Benedictus",
+    "The Te Deum",
+    "The Nunc Dimittis",
+    "The Magnificat"
+   ],
+   "answer": 2,
+   "explanation": "Simeon prayed, “Now thou dost dismiss thy servant, O Lord, according to thy word in peace.”",
+   "source": "Luke 2:29–32",
+   "link": "/bible/luke/2"
+  },
+  {
+   "id": "prayers-rosary-53",
+   "category": "prayers",
+   "level": 3,
+   "question": "Counting the three said at the start, how many Hail Marys are in a five-decade Rosary?",
+   "options": [
+    "50",
+    "150",
+    "53",
+    "55"
+   ],
+   "answer": 2,
+   "explanation": "Three Hail Marys (for faith, hope and charity) plus five decades of ten make 53.",
+   "source": "Traditional practice",
+   "link": "/rosary"
+  },
+  {
+   "id": "prayers-fatima-prayer",
+   "category": "prayers",
+   "level": 3,
+   "question": "Which prayer is often added after the Glory Be in each decade of the Rosary?",
+   "options": [
+    "The Memorare",
+    "The Divine Praises",
+    "“O my Jesus, forgive us our sins”",
+    "Eternal rest"
+   ],
+   "answer": 2,
+   "explanation": "This short prayer is associated with Our Lady’s apparitions at Fátima in 1917.",
+   "source": "Traditional practice",
+   "link": "/latin/o-mi-iesu"
+  },
+  {
+   "id": "prayers-divine-praises",
+   "category": "prayers",
+   "level": 4,
+   "question": "When are the Divine Praises (“Blessed be God...”) traditionally said?",
+   "options": [
+    "At Benediction of the Blessed Sacrament",
+    "At a funeral",
+    "At a baptism",
+    "Before confession"
+   ],
+   "answer": 0,
+   "explanation": "They were composed in 1797 in reparation for blasphemy and are said before the Blessed Sacrament is returned to the tabernacle.",
+   "source": "Traditional practice",
+   "link": "/latin/laudes-divinae"
+  },
+  {
+   "id": "prayers-pange-lingua",
+   "category": "prayers",
+   "level": 4,
+   "question": "Which hymn did St Thomas Aquinas write for the feast of Corpus Christi?",
+   "options": [
+    "Pange lingua",
+    "Ave verum corpus",
+    "Anima Christi",
+    "Veni Creator Spiritus"
+   ],
+   "answer": 0,
+   "explanation": "Its last two verses, Tantum ergo, are sung at Benediction.",
+   "source": "Office of Corpus Christi, 1264",
+   "link": "/latin/pange-lingua"
+  },
+  {
+   "id": "prayers-hinge-hours",
+   "category": "prayers",
+   "level": 4,
+   "question": "Which two hours does Vatican II call the “hinges” of the daily Liturgy of the Hours?",
+   "options": [
+    "Terce and Sext",
+    "Morning Prayer and Evening Prayer",
+    "The Office of Readings and Night Prayer",
+    "Matins and Prime"
+   ],
+   "answer": 1,
+   "explanation": "Lauds and Vespers are the chief hours, by the Church’s venerable tradition.",
+   "source": "Sacrosanctum Concilium 89"
+  },
+  {
+   "id": "prayers-veni-creator",
+   "category": "prayers",
+   "level": 4,
+   "question": "Which hymn invoking the Holy Spirit is sung at Pentecost and at ordinations?",
+   "options": [
+    "Veni, veni, Emmanuel",
+    "Victimae paschali laudes",
+    "Veni Creator Spiritus",
+    "Te Deum"
+   ],
+   "answer": 2,
+   "explanation": "This 9th-century hymn is often attributed to Rabanus Maurus.",
+   "source": "Traditional hymn",
+   "link": "/latin/veni-creator-spiritus"
+  },
+  {
+   "id": "prayers-stations-14",
+   "category": "prayers",
+   "level": 4,
+   "question": "How many Stations of the Cross are there traditionally?",
+   "options": [
+    "Seven",
+    "Ten",
+    "Twelve",
+    "Fourteen"
+   ],
+   "answer": 3,
+   "explanation": "The fourteen stations run from Jesus’ condemnation to his burial; some add the Resurrection as a fifteenth.",
+   "source": "Traditional devotion"
+  },
+  {
+   "id": "prayers-leo-michael-1886",
+   "category": "prayers",
+   "level": 4,
+   "question": "Which prayer did Pope Leo XIII add in 1886 to the prayers said after Low Mass?",
+   "options": [
+    "The Regina Caeli",
+    "The Angelus",
+    "The Memorare",
+    "The Prayer to St Michael"
+   ],
+   "answer": 3,
+   "explanation": "These “Leonine prayers” were said after Low Mass until 1964.",
+   "source": "Leonine Prayers, 1884–1886",
+   "link": "/latin/sancte-michael"
+  },
+  {
+   "id": "prayers-sub-tuum",
+   "category": "prayers",
+   "level": 4,
+   "question": "Which prayer is the oldest known prayer to Mary, found on an Egyptian papyrus?",
+   "options": [
+    "The Angelus",
+    "The Memorare",
+    "“We fly to thy protection” (Sub tuum praesidium)",
+    "The Hail, Holy Queen"
+   ],
+   "answer": 2,
+   "explanation": "The papyrus is usually dated to the 3rd or 4th century; it already calls Mary Mother of God.",
+   "source": "Rylands Papyrus 470",
+   "link": "/latin/sub-tuum-praesidium"
+  },
+  {
+   "id": "prayers-te-deum",
+   "category": "prayers",
+   "level": 4,
+   "question": "On what kind of occasion is the Te Deum traditionally sung?",
+   "options": [
+    "In solemn thanksgiving",
+    "On Good Friday",
+    "At funerals",
+    "On Ash Wednesday"
+   ],
+   "answer": 0,
+   "explanation": "It is sung in thanksgiving, at the Office of Readings on Sundays and feasts outside Lent, and on 31 December.",
+   "source": "Traditional practice",
+   "link": "/latin/te-deum"
+  },
+  {
+   "id": "prayers-compline-antiphon",
+   "category": "prayers",
+   "level": 5,
+   "question": "Which hour of the Divine Office traditionally ends with a Marian antiphon?",
+   "options": [
+    "The Office of Readings",
+    "Night Prayer (Compline)",
+    "Morning Prayer",
+    "Midday Prayer"
+   ],
+   "answer": 1,
+   "explanation": "The day’s last prayer ends with the Salve Regina or another antiphon of Our Lady, by season.",
+   "source": "General Instruction of the Liturgy of the Hours 92"
+  },
+  {
+   "id": "prayers-alma-advent",
+   "category": "prayers",
+   "level": 5,
+   "question": "Which Marian antiphon is sung from Advent until the Presentation (2 February)?",
+   "options": [
+    "Alma Redemptoris Mater",
+    "Salve Regina",
+    "Regina caeli",
+    "Ave Regina caelorum"
+   ],
+   "answer": 0,
+   "explanation": "“Loving Mother of the Redeemer” suits the season of the Incarnation.",
+   "source": "Traditional practice",
+   "link": "/latin/alma-redemptoris-mater"
+  },
+  {
+   "id": "prayers-ave-regina-lent",
+   "category": "prayers",
+   "level": 5,
+   "question": "Which Marian antiphon is traditionally sung from 2 February until Holy Week?",
+   "options": [
+    "Alma Redemptoris Mater",
+    "Ave Regina caelorum",
+    "Regina caeli",
+    "Salve Regina"
+   ],
+   "answer": 1,
+   "explanation": "“Hail, Queen of Heaven” covers late winter and Lent; the Regina caeli follows at Easter.",
+   "source": "Traditional practice",
+   "link": "/latin/ave-regina-caelorum"
+  },
+  {
+   "id": "prayers-memorare-author",
+   "category": "prayers",
+   "level": 5,
+   "question": "To whom is the Memorare traditionally attributed?",
+   "options": [
+    "St Francis de Sales",
+    "St Bernard of Clairvaux",
+    "St Dominic",
+    "St Alphonsus Liguori"
+   ],
+   "answer": 1,
+   "explanation": "It was spread in the 17th century by the priest Claude Bernard; the link to St Bernard is a tradition, not proven.",
+   "source": "Traditional attribution",
+   "link": "/latin/memorare",
+   "context": "Traditional attribution"
+  },
+  {
+   "id": "prayers-suscipe",
+   "category": "prayers",
+   "level": 5,
+   "question": "Where does the prayer “Take, Lord, and receive all my liberty” (the Suscipe) come from?",
+   "options": [
+    "St John of the Cross’s Dark Night",
+    "St Teresa of Ávila’s Way of Perfection",
+    "St Ignatius of Loyola’s Spiritual Exercises",
+    "St Thérèse’s Story of a Soul"
+   ],
+   "answer": 2,
+   "explanation": "It closes the Exercises’ contemplation for obtaining love.",
+   "source": "Spiritual Exercises 234"
+  },
+  {
+   "id": "prayers-adoro-te",
+   "category": "prayers",
+   "level": 5,
+   "question": "Who is traditionally held to have written Adoro te devote?",
+   "options": [
+    "St Bernard of Clairvaux",
+    "St Bonaventure",
+    "St Gregory the Great",
+    "St Thomas Aquinas"
+   ],
+   "answer": 3,
+   "explanation": "The Eucharistic hymn is attributed to Aquinas, who wrote the Office of Corpus Christi.",
+   "source": "Traditional attribution",
+   "link": "/latin/adoro-te-devote",
+   "context": "Traditional attribution"
+  },
+  {
+   "id": "prayers-lorica",
+   "category": "prayers",
+   "level": 5,
+   "question": "The “Breastplate” (Lorica), “Christ with me, Christ before me”, is attributed to which saint?",
+   "options": [
+    "St Patrick",
+    "St Bede",
+    "St Columba",
+    "St Brigid"
+   ],
+   "answer": 0,
+   "explanation": "Tradition credits it to Patrick; scholars date the text later, to the 7th or 8th century.",
+   "source": "Traditional attribution",
+   "context": "Traditional attribution"
+  },
+  {
+   "id": "prayers-peace-prayer",
+   "category": "prayers",
+   "level": 5,
+   "question": "The “Peace Prayer” (“Lord, make me an instrument of your peace”) first appeared in print when?",
+   "options": [
+    "1226, at St Francis’s death",
+    "1550, in a Franciscan breviary",
+    "1912, in a French magazine",
+    "1850, in an Italian hymnal"
+   ],
+   "answer": 2,
+   "explanation": "It is popularly called the Prayer of St Francis, but its earliest known appearance is in La Clochette in 1912.",
+   "source": "La Clochette, 1912",
+   "context": "Popular attribution, not historical"
+  },
+  {
+   "id": "history-first-pope",
+   "category": "history",
+   "level": 1,
+   "question": "Who was the first pope?",
+   "options": [
+    "St James",
+    "St Peter",
+    "St Paul",
+    "St Linus"
+   ],
+   "answer": 1,
+   "explanation": "Christ made Peter the rock of his Church; the bishops of Rome are his successors. Linus was the second.",
+   "source": "Matthew 16:18; CCC 881–882",
+   "link": "/bible/matthew/16"
+  },
+  {
+   "id": "history-vatican-rome",
+   "category": "history",
+   "level": 1,
+   "question": "Vatican City, where the pope lives, lies within which city?",
+   "options": [
+    "Florence",
+    "Milan",
+    "Rome",
+    "Avignon"
+   ],
+   "answer": 2,
+   "explanation": "Vatican City is a small independent state inside Rome, built around St Peter’s tomb.",
+   "source": "Lateran Treaty, 1929"
+  },
+  {
+   "id": "history-edict-milan",
+   "category": "history",
+   "level": 1,
+   "question": "Which emperor ended the persecution of Christians with the Edict of Milan in 313?",
+   "options": [
+    "Constantine",
+    "Nero",
+    "Diocletian",
+    "Theodosius"
+   ],
+   "answer": 0,
+   "explanation": "Constantine and his co-emperor Licinius granted freedom of worship to Christians and others.",
+   "source": "Edict of Milan, AD 313"
+  },
+  {
+   "id": "history-john-paul-ii-poland",
+   "category": "history",
+   "level": 1,
+   "question": "Which pope from Poland was elected in 1978?",
+   "options": [
+    "Benedict XVI",
+    "Paul VI",
+    "John Paul II",
+    "Pius XII"
+   ],
+   "answer": 2,
+   "explanation": "Karol Wojtyła, archbishop of Kraków, was the first non-Italian pope in over 450 years. He was canonised in 2014.",
+   "source": "Conclave of October 1978"
+  },
+  {
+   "id": "history-vatican-ii-1962",
+   "category": "history",
+   "level": 1,
+   "question": "Which council opened in 1962 under Pope John XXIII?",
+   "options": [
+    "The Council of Trent",
+    "The First Vatican Council",
+    "The Second Vatican Council",
+    "The Fourth Lateran Council"
+   ],
+   "answer": 2,
+   "explanation": "Vatican II met from 1962 to 1965 and issued sixteen documents.",
+   "source": "Second Vatican Council, 1962–1965"
+  },
+  {
+   "id": "history-francis-americas",
+   "category": "history",
+   "level": 1,
+   "question": "Which pope, elected in 2013, was the first from the Americas?",
+   "options": [
+    "John XXIII",
+    "Francis",
+    "Benedict XVI",
+    "Paul VI"
+   ],
+   "answer": 1,
+   "explanation": "Jorge Mario Bergoglio, archbishop of Buenos Aires, was also the first Jesuit pope.",
+   "source": "Conclave of March 2013"
+  },
+  {
+   "id": "history-nero-persecution",
+   "category": "history",
+   "level": 1,
+   "question": "Under which emperor did Saints Peter and Paul die in Rome, according to tradition?",
+   "options": [
+    "Nero",
+    "Hadrian",
+    "Constantine",
+    "Augustus"
+   ],
+   "answer": 0,
+   "explanation": "After the great fire of Rome in 64, Nero blamed the Christians; Peter and Paul were martyred in the years that followed.",
+   "source": "Tacitus, Annals 15.44",
+   "context": "Their martyrdom in Rome is ancient tradition; the exact years are uncertain."
+  },
+  {
+   "id": "history-rule-benedict",
+   "category": "history",
+   "level": 1,
+   "question": "Who wrote the Rule followed by Benedictine monks?",
+   "options": [
+    "St Francis",
+    "St Dominic",
+    "St Benedict",
+    "St Ignatius"
+   ],
+   "answer": 2,
+   "explanation": "Benedict of Nursia wrote his Rule in the 6th century at Monte Cassino: “pray and work”.",
+   "source": "Rule of St Benedict, c. 530"
+  },
+  {
+   "id": "history-nicaea-325",
+   "category": "history",
+   "level": 2,
+   "question": "Which council, in 325, taught that the Son is “consubstantial” with the Father?",
+   "options": [
+    "The Council of Trent",
+    "The Council of Chalcedon",
+    "The Council of Ephesus",
+    "The First Council of Nicaea"
+   ],
+   "answer": 3,
+   "explanation": "Against Arius, Nicaea taught that the Son is of the same substance (homoousios) as the Father.",
+   "source": "First Council of Nicaea, AD 325; CCC 465"
+  },
+  {
+   "id": "history-trent",
+   "category": "history",
+   "level": 2,
+   "question": "Which council, held from 1545 to 1563, answered the Protestant Reformation?",
+   "options": [
+    "The First Vatican Council",
+    "The Fifth Lateran Council",
+    "The Council of Constance",
+    "The Council of Trent"
+   ],
+   "answer": 3,
+   "explanation": "Trent defined teaching on Scripture and Tradition, justification and the sacraments, and reformed the clergy.",
+   "source": "Council of Trent, 1545–1563"
+  },
+  {
+   "id": "history-jesuits-founded",
+   "category": "history",
+   "level": 2,
+   "question": "Who founded the Society of Jesus (the Jesuits), approved in 1540?",
+   "options": [
+    "St Dominic",
+    "St Francis de Sales",
+    "St Francis Xavier",
+    "St Ignatius of Loyola"
+   ],
+   "answer": 3,
+   "explanation": "Ignatius, a former soldier, gathered companions in Paris; Pope Paul III approved the order in 1540.",
+   "source": "Regimini militantis Ecclesiae, 1540"
+  },
+  {
+   "id": "history-luther-1517",
+   "category": "history",
+   "level": 2,
+   "question": "In what year did Martin Luther publish his Ninety-five Theses?",
+   "options": [
+    "1517",
+    "1492",
+    "1600",
+    "1545"
+   ],
+   "answer": 0,
+   "explanation": "Luther’s theses on indulgences (31 October 1517) are taken as the start of the Reformation.",
+   "source": "1517"
+  },
+  {
+   "id": "history-ephesus-theotokos",
+   "category": "history",
+   "level": 2,
+   "question": "Which council, in 431, proclaimed Mary “Theotokos”, Mother of God?",
+   "options": [
+    "The First Council of Nicaea",
+    "The First Council of Constantinople",
+    "The Council of Trent",
+    "The Council of Ephesus"
+   ],
+   "answer": 3,
+   "explanation": "Against Nestorius, Ephesus taught that Mary is Mother of God because her Son is God.",
+   "source": "Council of Ephesus, AD 431; CCC 466, 495"
+  },
+  {
+   "id": "history-jerome-vulgate",
+   "category": "history",
+   "level": 2,
+   "question": "Who translated most of the Bible into Latin, in the version called the Vulgate?",
+   "options": [
+    "St Augustine",
+    "St Ambrose",
+    "St Jerome",
+    "St Gregory the Great"
+   ],
+   "answer": 2,
+   "explanation": "Jerome worked from the Hebrew and Greek in the late 4th and early 5th centuries, much of it in Bethlehem.",
+   "source": "Vulgate, c. 382–405"
+  },
+  {
+   "id": "history-rerum-novarum",
+   "category": "history",
+   "level": 2,
+   "question": "Which pope’s 1891 encyclical Rerum Novarum began modern Catholic social teaching?",
+   "options": [
+    "Leo XIII",
+    "Pius X",
+    "Pius XI",
+    "John XXIII"
+   ],
+   "answer": 0,
+   "explanation": "It defended workers’ rights to a just wage and to form associations, and the right to private property.",
+   "source": "Rerum Novarum, 1891"
+  },
+  {
+   "id": "history-vatican-i-infallibility",
+   "category": "history",
+   "level": 2,
+   "question": "Which council defined papal infallibility in 1870?",
+   "options": [
+    "The Council of Trent",
+    "The Fourth Lateran Council",
+    "The First Vatican Council",
+    "The Second Vatican Council"
+   ],
+   "answer": 2,
+   "explanation": "Its constitution Pastor Aeternus taught that the pope is infallible when he defines a doctrine ex cathedra.",
+   "source": "Pastor Aeternus, 1870; CCC 891"
+  },
+  {
+   "id": "history-schism-1054",
+   "category": "history",
+   "level": 3,
+   "question": "In what year did the Great Schism between the Churches of East and West traditionally begin?",
+   "options": [
+    "1204",
+    "800",
+    "1054",
+    "1517"
+   ],
+   "answer": 2,
+   "explanation": "Papal legates and the patriarch of Constantinople excommunicated each other in 1054; the excommunications were lifted in 1965.",
+   "source": "1054; Joint Declaration of 1965"
+  },
+  {
+   "id": "history-charlemagne",
+   "category": "history",
+   "level": 3,
+   "question": "Who was crowned emperor by Pope Leo III on Christmas Day 800?",
+   "options": [
+    "Otto I",
+    "Charlemagne",
+    "Clovis",
+    "Constantine"
+   ],
+   "answer": 1,
+   "explanation": "The coronation in St Peter’s revived the title of emperor in the West.",
+   "source": "AD 800"
+  },
+  {
+   "id": "history-chalcedon",
+   "category": "history",
+   "level": 3,
+   "question": "Which council, in 451, taught that Christ is one person in two natures, divine and human?",
+   "options": [
+    "The Council of Chalcedon",
+    "The First Council of Nicaea",
+    "The Second Council of Constantinople",
+    "The Council of Ephesus"
+   ],
+   "answer": 0,
+   "explanation": "Chalcedon taught two natures “without confusion, change, division or separation”.",
+   "source": "Council of Chalcedon, AD 451; CCC 467"
+  },
+  {
+   "id": "history-avignon",
+   "category": "history",
+   "level": 3,
+   "question": "For about how long did the popes live at Avignon in the 14th century?",
+   "options": [
+    "About 70 years",
+    "About 150 years",
+    "About 10 years",
+    "About 300 years"
+   ],
+   "answer": 0,
+   "explanation": "From 1309 to 1377 seven popes in turn lived at Avignon, in what is now France.",
+   "source": "1309–1377"
+  },
+  {
+   "id": "history-catherine-gregory",
+   "category": "history",
+   "level": 3,
+   "question": "Which saint urged Pope Gregory XI to return from Avignon to Rome?",
+   "options": [
+    "St Hildegard of Bingen",
+    "St Joan of Arc",
+    "St Clare of Assisi",
+    "St Catherine of Siena"
+   ],
+   "answer": 3,
+   "explanation": "Catherine went to Avignon in 1376; Gregory XI returned to Rome in 1377.",
+   "source": "Letters of St Catherine of Siena"
+  },
+  {
+   "id": "history-gregory-augustine",
+   "category": "history",
+   "level": 3,
+   "question": "Which pope sent St Augustine of Canterbury to bring the faith to the English in 597?",
+   "options": [
+    "St Gregory the Great",
+    "St Leo the Great",
+    "St Sylvester I",
+    "Innocent III"
+   ],
+   "answer": 0,
+   "explanation": "Augustine and his monks landed in Kent and baptised King Æthelberht.",
+   "source": "Bede, Ecclesiastical History 1.23–26"
+  },
+  {
+   "id": "history-roman-catechism",
+   "category": "history",
+   "level": 3,
+   "question": "Under which pope was the Roman Catechism of the Council of Trent published in 1566?",
+   "options": [
+    "Paul III",
+    "Sixtus V",
+    "Gregory XIII",
+    "St Pius V"
+   ],
+   "answer": 3,
+   "explanation": "Trent asked for a catechism for parish priests; Pius V published it in 1566.",
+   "source": "Roman Catechism, 1566"
+  },
+  {
+   "id": "history-lateran-iv",
+   "category": "history",
+   "level": 3,
+   "question": "Which council, in 1215, used the word “transubstantiation” in its teaching on the Eucharist?",
+   "options": [
+    "The Second Council of Lyons",
+    "The Council of Trent",
+    "The Fourth Lateran Council",
+    "The Council of Florence"
+   ],
+   "answer": 2,
+   "explanation": "Lateran IV, under Innocent III, also required yearly confession and Easter Communion.",
+   "source": "Fourth Lateran Council, 1215"
+  },
+  {
+   "id": "history-constantinople-381",
+   "category": "history",
+   "level": 4,
+   "question": "Which council, in 381, completed the Nicene Creed’s article on the Holy Spirit?",
+   "options": [
+    "The First Council of Nicaea",
+    "The Council of Ephesus",
+    "The Council of Chalcedon",
+    "The First Council of Constantinople"
+   ],
+   "answer": 3,
+   "explanation": "It confessed the Holy Spirit “the Lord, the giver of life”, worshipped and glorified with the Father and the Son.",
+   "source": "First Council of Constantinople, AD 381; CCC 245"
+  },
+  {
+   "id": "history-arius",
+   "category": "history",
+   "level": 4,
+   "question": "The heresy condemned at Nicaea, which denied that the Son is fully God, is named after whom?",
+   "options": [
+    "Marcion",
+    "Pelagius",
+    "Arius",
+    "Nestorius"
+   ],
+   "answer": 2,
+   "explanation": "Arius, a priest of Alexandria, taught that the Son was a creature.",
+   "source": "First Council of Nicaea, AD 325; CCC 465"
+  },
+  {
+   "id": "history-pelagius",
+   "category": "history",
+   "level": 4,
+   "question": "Which heresy, opposed by St Augustine, held that people can be saved by their own efforts without grace?",
+   "options": [
+    "Nestorianism",
+    "Arianism",
+    "Donatism",
+    "Pelagianism"
+   ],
+   "answer": 3,
+   "explanation": "The Church teaches that grace is needed both to begin and to persevere in the life of faith.",
+   "source": "Council of Carthage, AD 418; CCC 406"
+  },
+  {
+   "id": "history-urban-ii",
+   "category": "history",
+   "level": 4,
+   "question": "Which pope called the First Crusade at Clermont in 1095?",
+   "options": [
+    "Innocent III",
+    "Eugene III",
+    "Gregory VII",
+    "Urban II"
+   ],
+   "answer": 3,
+   "explanation": "Urban answered the Byzantine emperor’s appeal for help.",
+   "source": "Council of Clermont, 1095"
+  },
+  {
+   "id": "history-constance",
+   "category": "history",
+   "level": 4,
+   "question": "Which council ended the Western Schism, when three men claimed to be pope?",
+   "options": [
+    "The Council of Constance",
+    "The Council of Trent",
+    "The Council of Florence",
+    "The Council of Basel"
+   ],
+   "answer": 0,
+   "explanation": "Constance (1414–1418) received Gregory XII’s resignation, deposed the other claimants and elected Martin V in 1417.",
+   "source": "Council of Constance, 1414–1418"
+  },
+  {
+   "id": "history-xavier-japan",
+   "category": "history",
+   "level": 4,
+   "question": "Which Jesuit was the first missionary to Japan, arriving in 1549?",
+   "options": [
+    "Matteo Ricci",
+    "St Francis Xavier",
+    "St Peter Claver",
+    "St Isaac Jogues"
+   ],
+   "answer": 1,
+   "explanation": "Xavier preached in India, Japan and the East Indies and died in 1552 off the coast of China.",
+   "source": "1549"
+  },
+  {
+   "id": "history-immaculate-1854",
+   "category": "history",
+   "level": 4,
+   "question": "In what year did Pope Pius IX define the Immaculate Conception?",
+   "options": [
+    "1858",
+    "1870",
+    "1950",
+    "1854"
+   ],
+   "answer": 3,
+   "explanation": "The bull Ineffabilis Deus defined that Mary was preserved from original sin from her conception.",
+   "source": "Ineffabilis Deus, 1854; CCC 491"
+  },
+  {
+   "id": "history-assumption-1950",
+   "category": "history",
+   "level": 4,
+   "question": "In what year did Pope Pius XII define the Assumption of Mary?",
+   "options": [
+    "1917",
+    "1950",
+    "1854",
+    "1962"
+   ],
+   "answer": 1,
+   "explanation": "Munificentissimus Deus defined that Mary was taken up body and soul into heavenly glory.",
+   "source": "Munificentissimus Deus, 1950; CCC 966"
+  },
+  {
+   "id": "history-paul-iii-trent",
+   "category": "history",
+   "level": 5,
+   "question": "Who was pope when the Council of Trent opened in 1545?",
+   "options": [
+    "Paul III",
+    "Pius IV",
+    "Julius III",
+    "Leo X"
+   ],
+   "answer": 0,
+   "explanation": "Paul III convoked the council and approved the Jesuits; Pius IV closed it in 1563.",
+   "source": "Council of Trent, 1545"
+  },
+  {
+   "id": "history-thessalonica-380",
+   "category": "history",
+   "level": 5,
+   "question": "Which emperor’s Edict of Thessalonica (380) made Nicene Christianity the faith of the Roman Empire?",
+   "options": [
+    "Julian",
+    "Theodosius I",
+    "Justinian",
+    "Constantine"
+   ],
+   "answer": 1,
+   "explanation": "Theodosius issued it with his co-emperors Gratian and Valentinian II.",
+   "source": "Edict of Thessalonica, AD 380"
+  },
+  {
+   "id": "history-thomas-more",
+   "category": "history",
+   "level": 5,
+   "question": "Which Lord Chancellor of England was beheaded in 1535 for refusing to accept Henry VIII’s break with Rome?",
+   "options": [
+    "St Thomas Becket",
+    "St Thomas More",
+    "St Edmund Campion",
+    "St John Fisher"
+   ],
+   "answer": 1,
+   "explanation": "More died “the king’s good servant, but God’s first”. John Fisher, a bishop, was executed the same year.",
+   "source": "1535"
+  },
+  {
+   "id": "history-irene-nicaea-ii",
+   "category": "history",
+   "level": 5,
+   "question": "Which empress called the Second Council of Nicaea (787), which restored the veneration of icons?",
+   "options": [
+    "Theodora",
+    "Pulcheria",
+    "Irene",
+    "Helena"
+   ],
+   "answer": 2,
+   "explanation": "Nicaea II taught that icons are venerated, not worshipped; the honour passes to the one they show. Theodora ended a later wave of iconoclasm in 843.",
+   "source": "Second Council of Nicaea, AD 787; CCC 2131"
+  },
+  {
+   "id": "history-lateran-treaty",
+   "category": "history",
+   "level": 5,
+   "question": "The Lateran Treaty of 1929, which created Vatican City, was signed by the government of which Italian leader?",
+   "options": [
+    "Alcide De Gasperi",
+    "Benito Mussolini",
+    "Giuseppe Garibaldi",
+    "Camillo Cavour"
+   ],
+   "answer": 1,
+   "explanation": "Cardinal Gasparri signed for Pius XI, settling the “Roman Question” left since 1870.",
+   "source": "Lateran Treaty, 1929"
+  },
+  {
+   "id": "history-paul-vi-closes",
+   "category": "history",
+   "level": 5,
+   "question": "Which pope continued the Second Vatican Council and closed it in 1965?",
+   "options": [
+    "John XXIII",
+    "Paul VI",
+    "Pius XII",
+    "John Paul I"
+   ],
+   "answer": 1,
+   "explanation": "John XXIII died in 1963 after the first session; Paul VI led the last three.",
+   "source": "Second Vatican Council, 1965"
+  },
+  {
+   "id": "history-gregory-xii",
+   "category": "history",
+   "level": 5,
+   "question": "Before Benedict XVI, who was the last pope to resign?",
+   "options": [
+    "Boniface VIII, in 1303",
+    "Gregory XII, in 1415",
+    "Pius VII, in 1814",
+    "Celestine V, in 1294"
+   ],
+   "answer": 1,
+   "explanation": "Gregory XII resigned to end the Western Schism. Celestine V resigned earlier, in 1294.",
+   "source": "Council of Constance, 1415"
+  },
+  {
+   "id": "history-city-of-god",
+   "category": "history",
+   "level": 5,
+   "question": "Which Church Father wrote The City of God after the sack of Rome in 410?",
+   "options": [
+    "St Augustine",
+    "St Ambrose",
+    "St Leo the Great",
+    "St Jerome"
+   ],
+   "answer": 0,
+   "explanation": "Augustine answered pagans who blamed Christianity for Rome’s fall, contrasting the earthly city with the city of God.",
+   "source": "De civitate Dei, 413–426"
+  },
+  {
+   "id": "saints-francis-assisi",
+   "category": "saints",
+   "level": 1,
+   "question": "Which saint, who loved all creation and lived in poverty, founded the Franciscans?",
+   "options": [
+    "St Anthony of Padua",
+    "St Benedict",
+    "St Francis of Assisi",
+    "St Dominic"
+   ],
+   "answer": 2,
+   "explanation": "Francis (1181–1226) embraced “Lady Poverty”; his Canticle of the Creatures praises God for Brother Sun and Sister Moon.",
+   "source": "Feast: 4 October",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-patrick-ireland",
+   "category": "saints",
+   "level": 1,
+   "question": "Which saint is the patron of Ireland?",
+   "options": [
+    "St Andrew",
+    "St Columba",
+    "St Brendan",
+    "St Patrick"
+   ],
+   "answer": 3,
+   "explanation": "Patrick was taken to Ireland as a slave, escaped, and returned as a bishop to preach the Gospel in the 5th century.",
+   "source": "Feast: 17 March",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-joseph-patron",
+   "category": "saints",
+   "level": 1,
+   "question": "Who is the foster father of Jesus and patron of the universal Church?",
+   "options": [
+    "St John",
+    "St Joachim",
+    "St Zechariah",
+    "St Joseph"
+   ],
+   "answer": 3,
+   "explanation": "Pius IX named Joseph Patron of the Universal Church in 1870. Joachim is Mary’s father by tradition.",
+   "source": "Quemadmodum Deus, 1870",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-mother-teresa",
+   "category": "saints",
+   "level": 1,
+   "question": "Which saint, known as Mother Teresa, served the poorest of the poor in Kolkata?",
+   "options": [
+    "St Teresa of Ávila",
+    "St Teresa of Calcutta",
+    "St Thérèse of Lisieux",
+    "St Frances Cabrini"
+   ],
+   "answer": 1,
+   "explanation": "She founded the Missionaries of Charity in 1950 and was canonised in 2016.",
+   "source": "Canonised 2016",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-anthony-lost",
+   "category": "saints",
+   "level": 1,
+   "question": "Which saint is traditionally invoked to find lost things?",
+   "options": [
+    "St Anthony of Padua",
+    "St Christopher",
+    "St Jude",
+    "St Nicholas"
+   ],
+   "answer": 0,
+   "explanation": "The custom comes from a story of a stolen book of psalms returned after Anthony prayed. St Jude is invoked in desperate causes.",
+   "source": "Popular tradition",
+   "link": "/saints",
+   "context": "Popular devotion"
+  },
+  {
+   "id": "saints-nicholas-santa",
+   "category": "saints",
+   "level": 1,
+   "question": "Which saint, whose feast is 6 December, inspired the figure of Santa Claus?",
+   "options": [
+    "St Stephen",
+    "St Nicholas",
+    "St Martin",
+    "St Lucy"
+   ],
+   "answer": 1,
+   "explanation": "Nicholas, a 4th-century bishop of Myra, was known for secret gifts to the poor.",
+   "source": "Feast: 6 December",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-march-19",
+   "category": "saints",
+   "level": 1,
+   "question": "Which saint does the Church celebrate on 19 March?",
+   "options": [
+    "St Peter",
+    "St Joachim",
+    "St Patrick",
+    "St Joseph"
+   ],
+   "answer": 3,
+   "explanation": "19 March is the Solemnity of St Joseph, Spouse of the Blessed Virgin Mary; St Patrick is two days earlier.",
+   "source": "General Roman Calendar",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-joan-arc",
+   "category": "saints",
+   "level": 1,
+   "question": "Which young French saint led armies to victory and was burned at the stake in 1431?",
+   "options": [
+    "St Bernadette",
+    "St Thérèse of Lisieux",
+    "St Joan of Arc",
+    "St Catherine Labouré"
+   ],
+   "answer": 2,
+   "explanation": "Joan was condemned by a church court allied to the English; the verdict was overturned in 1456 and she was canonised in 1920.",
+   "source": "Canonised 1920",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-little-flower",
+   "category": "saints",
+   "level": 2,
+   "question": "Which saint is called the “Little Flower”?",
+   "options": [
+    "St Rose of Lima",
+    "St Bernadette",
+    "St Kateri Tekakwitha",
+    "St Thérèse of Lisieux"
+   ],
+   "answer": 3,
+   "explanation": "Thérèse, a Carmelite who died at 24 in 1897, taught her “little way” of trust and love.",
+   "source": "Story of a Soul",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-andrew-scotland",
+   "category": "saints",
+   "level": 2,
+   "question": "Which apostle is the patron of Scotland?",
+   "options": [
+    "St Andrew",
+    "St Thomas",
+    "St Bartholomew",
+    "St James"
+   ],
+   "answer": 0,
+   "explanation": "Andrew, Peter’s brother, was by tradition crucified on an X-shaped cross, shown on Scotland’s flag.",
+   "source": "Feast: 30 November",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-matthew-tax",
+   "category": "saints",
+   "level": 2,
+   "question": "Which apostle was a tax collector before Jesus called him?",
+   "options": [
+    "St Matthew",
+    "St Bartholomew",
+    "St Jude",
+    "St Simon"
+   ],
+   "answer": 0,
+   "explanation": "Jesus saw Matthew sitting at the custom house and said, “Follow me.”",
+   "source": "Matthew 9:9",
+   "link": "/bible/matthew/9"
+  },
+  {
+   "id": "saints-dominic-preachers",
+   "category": "saints",
+   "level": 2,
+   "question": "Which saint founded the Order of Preachers, the Dominicans?",
+   "options": [
+    "St Dominic",
+    "St Norbert",
+    "St Bruno",
+    "St Francis of Assisi"
+   ],
+   "answer": 0,
+   "explanation": "Dominic founded the order to preach against the Albigensian heresy; it was approved in 1216.",
+   "source": "1216",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-kolbe",
+   "category": "saints",
+   "level": 2,
+   "question": "Which Polish priest gave his life at Auschwitz in place of another prisoner?",
+   "options": [
+    "St Edith Stein",
+    "St Maximilian Kolbe",
+    "St John Paul II",
+    "St Faustina Kowalska"
+   ],
+   "answer": 1,
+   "explanation": "In 1941 Kolbe offered to die in place of Franciszek Gajowniczek, a husband and father, who survived the war.",
+   "source": "Canonised 1982",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-seton",
+   "category": "saints",
+   "level": 2,
+   "question": "Who was the first person born a citizen of the United States to be canonised?",
+   "options": [
+    "St Elizabeth Ann Seton",
+    "St Kateri Tekakwitha",
+    "St Frances Cabrini",
+    "St Katharine Drexel"
+   ],
+   "answer": 0,
+   "explanation": "Seton, a widow and convert, founded the Sisters of Charity and was canonised in 1975. Cabrini, canonised in 1946, was born in Italy.",
+   "source": "Canonised 1975",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-valentine",
+   "category": "saints",
+   "level": 2,
+   "question": "Which martyr’s feast on 14 February gave its name to a popular day?",
+   "options": [
+    "St Agatha",
+    "St Agnes",
+    "St Valentine",
+    "St Blaise"
+   ],
+   "answer": 2,
+   "explanation": "Little is known for certain about Valentine, a Roman martyr; the link with romantic love came in the Middle Ages.",
+   "source": "Roman Martyrology",
+   "context": "Few historical details are certain."
+  },
+  {
+   "id": "saints-monica",
+   "category": "saints",
+   "level": 2,
+   "question": "Who was the mother of St Augustine, who prayed for years for his conversion?",
+   "options": [
+    "St Helena",
+    "St Monica",
+    "St Anne",
+    "St Scholastica"
+   ],
+   "answer": 1,
+   "explanation": "A bishop told her, “the son of these tears cannot perish”. Augustine was baptised in 387.",
+   "source": "Augustine, Confessions 3.12; 9",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-scholastica",
+   "category": "saints",
+   "level": 3,
+   "question": "Which saint was the twin sister of St Benedict, according to tradition?",
+   "options": [
+    "St Clare",
+    "St Brigid",
+    "St Gertrude",
+    "St Scholastica"
+   ],
+   "answer": 3,
+   "explanation": "St Gregory the Great tells how her prayer brought a storm so that Benedict had to stay and talk with her.",
+   "source": "Gregory the Great, Dialogues 2.33",
+   "link": "/saints",
+   "context": "Tradition"
+  },
+  {
+   "id": "saints-interior-castle",
+   "category": "saints",
+   "level": 3,
+   "question": "Which Doctor of the Church wrote The Interior Castle?",
+   "options": [
+    "St Hildegard of Bingen",
+    "St Teresa of Ávila",
+    "St Thérèse of Lisieux",
+    "St Catherine of Siena"
+   ],
+   "answer": 1,
+   "explanation": "Teresa describes the soul as a castle of many rooms, with God dwelling at its centre.",
+   "source": "The Interior Castle, 1577"
+  },
+  {
+   "id": "saints-apostle-gentiles",
+   "category": "saints",
+   "level": 3,
+   "question": "Which saint called himself the “apostle of the Gentiles”?",
+   "options": [
+    "St Timothy",
+    "St Peter",
+    "St Paul",
+    "St Barnabas"
+   ],
+   "answer": 2,
+   "explanation": "Paul carried the Gospel to non-Jews across the Roman world.",
+   "source": "Romans 11:13",
+   "link": "/bible/romans/11"
+  },
+  {
+   "id": "saints-kateri",
+   "category": "saints",
+   "level": 3,
+   "question": "Which saint, born to a Mohawk father and an Algonquin mother, was canonised in 2012?",
+   "options": [
+    "St Juan Diego",
+    "St Katharine Drexel",
+    "St Kateri Tekakwitha",
+    "St Rose of Lima"
+   ],
+   "answer": 2,
+   "explanation": "Kateri, the “Lily of the Mohawks”, was baptised at 20 and died in 1680 near Montreal.",
+   "source": "Canonised 2012",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-padre-pio",
+   "category": "saints",
+   "level": 3,
+   "question": "Which Capuchin friar bore the stigmata for fifty years and died in 1968?",
+   "options": [
+    "St Pio of Pietrelcina",
+    "St Anthony of Padua",
+    "St Bernardine of Siena",
+    "St Francis of Assisi"
+   ],
+   "answer": 0,
+   "explanation": "Padre Pio received the wounds in 1918 and spent long hours hearing confessions at San Giovanni Rotondo.",
+   "source": "Canonised 2002",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-cure-ars",
+   "category": "saints",
+   "level": 3,
+   "question": "Which saint, patron of parish priests, was the Curé of Ars?",
+   "options": [
+    "St Philip Neri",
+    "St John Bosco",
+    "St John Vianney",
+    "St Vincent de Paul"
+   ],
+   "answer": 2,
+   "explanation": "Vianney spent up to sixteen hours a day hearing confessions in his small French village.",
+   "source": "Feast: 4 August",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-bosco",
+   "category": "saints",
+   "level": 3,
+   "question": "Who founded the Salesians to teach and care for poor boys in Turin?",
+   "options": [
+    "St Dominic Savio",
+    "St Francis de Sales",
+    "St John Bosco",
+    "St Philip Neri"
+   ],
+   "answer": 2,
+   "explanation": "Don Bosco named his society after St Francis de Sales; Dominic Savio was one of his pupils.",
+   "source": "Feast: 31 January",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-missions-patron",
+   "category": "saints",
+   "level": 3,
+   "question": "Which saint was named patron of the missions in 1927, though she never left her convent?",
+   "options": [
+    "St Clare of Assisi",
+    "St Faustina Kowalska",
+    "St Thérèse of Lisieux",
+    "St Teresa of Ávila"
+   ],
+   "answer": 2,
+   "explanation": "Pius XI named Thérèse co-patron of the missions with St Francis Xavier, for her prayers for missionaries.",
+   "source": "1927",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-becket",
+   "category": "saints",
+   "level": 4,
+   "question": "Which archbishop of Canterbury was murdered in his cathedral in 1170?",
+   "options": [
+    "St Anselm",
+    "St Thomas More",
+    "St Dunstan",
+    "St Thomas Becket"
+   ],
+   "answer": 3,
+   "explanation": "Becket defended the Church’s freedom against King Henry II; four knights killed him at the altar.",
+   "source": "1170",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-angelic-doctor",
+   "category": "saints",
+   "level": 4,
+   "question": "Which Doctor of the Church is called the “Angelic Doctor”?",
+   "options": [
+    "St Thomas Aquinas",
+    "St Bonaventure",
+    "St Augustine",
+    "St Albert the Great"
+   ],
+   "answer": 0,
+   "explanation": "Aquinas wrote the Summa Theologiae; Bonaventure is the “Seraphic Doctor”.",
+   "source": "Feast: 28 January",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-lawrence",
+   "category": "saints",
+   "level": 4,
+   "question": "Which Roman deacon, martyred in 258, is said to have been roasted on a gridiron?",
+   "options": [
+    "St Vincent",
+    "St Lawrence",
+    "St Sebastian",
+    "St Stephen"
+   ],
+   "answer": 1,
+   "explanation": "Asked to hand over the Church’s treasures, Lawrence presented the poor. The gridiron comes from early tradition.",
+   "source": "Feast: 10 August",
+   "link": "/saints",
+   "context": "The gridiron is tradition."
+  },
+  {
+   "id": "saints-drexel",
+   "category": "saints",
+   "level": 4,
+   "question": "Which saint founded the Sisters of the Blessed Sacrament to serve Native American and Black communities?",
+   "options": [
+    "St Elizabeth Ann Seton",
+    "St Katharine Drexel",
+    "St Frances Cabrini",
+    "St Rose Philippine Duchesne"
+   ],
+   "answer": 1,
+   "explanation": "A Philadelphia heiress, Drexel gave her fortune to schools and missions, including Xavier University of Louisiana.",
+   "source": "Canonised 2000",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-martin-porres",
+   "category": "saints",
+   "level": 4,
+   "question": "Which Peruvian Dominican brother was known for caring for the sick and the poor of Lima?",
+   "options": [
+    "St Turibius of Mogrovejo",
+    "St Martin de Porres",
+    "St Peter Claver",
+    "St Francis Solano"
+   ],
+   "answer": 1,
+   "explanation": "Martin, son of a Spanish nobleman and a freed slave, was canonised in 1962.",
+   "source": "Canonised 1962",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-bede",
+   "category": "saints",
+   "level": 4,
+   "question": "Which English monk wrote the Ecclesiastical History of the English People?",
+   "options": [
+    "St Dunstan",
+    "St Anselm",
+    "Alcuin of York",
+    "St Bede the Venerable"
+   ],
+   "answer": 3,
+   "explanation": "Bede finished it at Jarrow in 731; he is the only English Doctor of the Church.",
+   "source": "Historia ecclesiastica, 731",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-bruno",
+   "category": "saints",
+   "level": 4,
+   "question": "Which saint founded the Carthusian order?",
+   "options": [
+    "St Bruno",
+    "St Romuald",
+    "St Norbert",
+    "St Bernard of Clairvaux"
+   ],
+   "answer": 0,
+   "explanation": "Bruno founded the Grande Chartreuse in the French Alps in 1084.",
+   "source": "1084",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-polycarp",
+   "category": "saints",
+   "level": 4,
+   "question": "Which bishop of Smyrna was martyred around 155, saying he had served Christ for eighty-six years?",
+   "options": [
+    "St Polycarp",
+    "St Ignatius of Antioch",
+    "St Clement of Rome",
+    "St Irenaeus"
+   ],
+   "answer": 0,
+   "explanation": "The Martyrdom of Polycarp is one of the oldest accounts of a Christian martyr.",
+   "source": "Martyrdom of Polycarp 9",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-first-woman-doctor",
+   "category": "saints",
+   "level": 5,
+   "question": "Who was the first woman declared a Doctor of the Church, in 1970?",
+   "options": [
+    "St Thérèse of Lisieux",
+    "St Catherine of Siena",
+    "St Teresa of Ávila",
+    "St Hildegard of Bingen"
+   ],
+   "answer": 2,
+   "explanation": "Paul VI declared Teresa a Doctor on 27 September 1970 and Catherine of Siena a week later, on 4 October.",
+   "source": "1970",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-benedict-europe",
+   "category": "saints",
+   "level": 5,
+   "question": "Which saint did Pope Paul VI name patron of Europe in 1964?",
+   "options": [
+    "St Columbanus",
+    "St Patrick",
+    "St Boniface",
+    "St Benedict"
+   ],
+   "answer": 3,
+   "explanation": "Benedictine monasteries kept learning alive across Europe. John Paul II later added co-patrons, among them Cyril and Methodius.",
+   "source": "Pacis Nuntius, 1964",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-escriva",
+   "category": "saints",
+   "level": 5,
+   "question": "Which saint founded Opus Dei in 1928?",
+   "options": [
+    "St Vincent Pallotti",
+    "St Philip Neri",
+    "St Ignatius of Loyola",
+    "St Josemaría Escrivá"
+   ],
+   "answer": 3,
+   "explanation": "Opus Dei teaches that ordinary work and daily life can be a path to holiness. Escrivá was canonised in 2002.",
+   "source": "Canonised 2002",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-ignatius-letters",
+   "category": "saints",
+   "level": 5,
+   "question": "Which early bishop wrote seven letters to churches while being taken to Rome to be martyred?",
+   "options": [
+    "St Clement of Rome",
+    "St Ignatius of Antioch",
+    "St Polycarp",
+    "St Justin Martyr"
+   ],
+   "answer": 1,
+   "explanation": "Around 107 Ignatius wrote of the Eucharist and the bishop; he is the first known writer to call the Church “catholic”.",
+   "source": "Letter to the Smyrnaeans 8",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-edith-stein",
+   "category": "saints",
+   "level": 5,
+   "question": "Which Carmelite philosopher, born into a Jewish family, died at Auschwitz in 1942?",
+   "options": [
+    "St Teresa Benedicta of the Cross (Edith Stein)",
+    "St Gianna Beretta Molla",
+    "Bl. Titus Brandsma",
+    "St Maximilian Kolbe"
+   ],
+   "answer": 0,
+   "explanation": "Edith Stein converted after reading St Teresa of Ávila’s life; she is a co-patron of Europe.",
+   "source": "Canonised 1998",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-otranto",
+   "category": "saints",
+   "level": 5,
+   "question": "Which pope canonised the Martyrs of Otranto, about 800 men killed in 1480, in 2013?",
+   "options": [
+    "Benedict XVI",
+    "Francis",
+    "Pius XII",
+    "John Paul II"
+   ],
+   "answer": 1,
+   "explanation": "They were killed for refusing to renounce their faith when Otranto fell to the Ottomans; Benedict XVI had approved the miracle.",
+   "source": "Canonised 12 May 2013"
+  },
+  {
+   "id": "saints-mellifluous",
+   "category": "saints",
+   "level": 5,
+   "question": "Which Doctor of the Church is called the “Mellifluous Doctor”, for his honey-sweet preaching?",
+   "options": [
+    "St Anselm",
+    "St Bonaventure",
+    "St Peter Damian",
+    "St Bernard of Clairvaux"
+   ],
+   "answer": 3,
+   "explanation": "Bernard (1090–1153) led the Cistercian reform and wrote much on the love of God and on Our Lady.",
+   "source": "Doctor Mellifluus, 1953",
+   "link": "/saints"
+  },
+  {
+   "id": "saints-clare-television",
+   "category": "saints",
+   "level": 5,
+   "question": "Which saint was named patron of television because she saw Mass on her wall when too ill to attend?",
+   "options": [
+    "St Rita of Cascia",
+    "St Catherine of Siena",
+    "St Clare of Assisi",
+    "St Agnes"
+   ],
+   "answer": 2,
+   "explanation": "Pius XII named Clare patron of television in 1958.",
+   "source": "1958",
+   "link": "/saints"
+  },
+  {
+   "id": "miracles-lourdes-town",
+   "category": "miracles",
+   "level": 1,
+   "question": "In which French town did Our Lady appear to St Bernadette in 1858?",
+   "options": [
+    "Fátima",
+    "Lisieux",
+    "Lourdes",
+    "La Salette"
+   ],
+   "answer": 2,
+   "explanation": "Mary appeared to Bernadette Soubirous eighteen times at the grotto of Massabielle. The bishop of Tarbes approved the apparitions in 1862.",
+   "source": "Bishop Laurence’s decree, 1862",
+   "context": "Approved apparition"
+  },
+  {
+   "id": "miracles-fatima-country",
+   "category": "miracles",
+   "level": 1,
+   "question": "In which country is Fátima?",
+   "options": [
+    "Portugal",
+    "Spain",
+    "Italy",
+    "France"
+   ],
+   "answer": 0,
+   "explanation": "Our Lady appeared to three shepherd children near the village of Fátima in 1917.",
+   "source": "Fátima, 1917",
+   "context": "Approved apparition"
+  },
+  {
+   "id": "miracles-guadalupe-seer",
+   "category": "miracles",
+   "level": 1,
+   "question": "To whom did Our Lady of Guadalupe appear in 1531?",
+   "options": [
+    "St Juan Diego",
+    "St Bernadette Soubirous",
+    "Lúcia dos Santos",
+    "St Catherine Labouré"
+   ],
+   "answer": 0,
+   "explanation": "Mary appeared to Juan Diego, an Aztec convert, on the hill of Tepeyac near Mexico City.",
+   "source": "Nican Mopohua",
+   "context": "Approved devotion"
+  },
+  {
+   "id": "miracles-fatima-three",
+   "category": "miracles",
+   "level": 1,
+   "question": "How many children saw Our Lady at Fátima in 1917?",
+   "options": [
+    "One",
+    "Three",
+    "Five",
+    "Two"
+   ],
+   "answer": 1,
+   "explanation": "Lúcia dos Santos and her cousins Francisco and Jacinta Marto.",
+   "source": "Fátima, 1917"
+  },
+  {
+   "id": "miracles-guadalupe-country",
+   "category": "miracles",
+   "level": 1,
+   "question": "In which country is the shrine of Our Lady of Guadalupe at Tepeyac?",
+   "options": [
+    "Portugal",
+    "Brazil",
+    "Peru",
+    "Mexico"
+   ],
+   "answer": 3,
+   "explanation": "The basilica in Mexico City is one of the most visited Catholic shrines in the world.",
+   "source": "Basilica of Guadalupe"
+  },
+  {
+   "id": "miracles-five-loaves",
+   "category": "miracles",
+   "level": 1,
+   "question": "With how many loaves did Jesus feed the five thousand?",
+   "options": [
+    "Twelve",
+    "Five",
+    "Three",
+    "Seven"
+   ],
+   "answer": 1,
+   "explanation": "Five loaves and two fish fed the crowd, with twelve baskets left over. The Church sees in it a sign of the Eucharist.",
+   "source": "Mark 6:35–44; CCC 1335",
+   "link": "/bible/mark/6"
+  },
+  {
+   "id": "miracles-tilma",
+   "category": "miracles",
+   "level": 1,
+   "question": "On what is the image of Our Lady of Guadalupe imprinted?",
+   "options": [
+    "A stone",
+    "A church wall",
+    "Juan Diego’s cloak (tilma)",
+    "A wooden panel"
+   ],
+   "answer": 2,
+   "explanation": "Juan Diego opened his tilma before the bishop, the roses fell out, and the image was on the cloth.",
+   "source": "Nican Mopohua",
+   "context": "Tradition of the apparition"
+  },
+  {
+   "id": "miracles-fatima-year",
+   "category": "miracles",
+   "level": 1,
+   "question": "In what year did Our Lady appear at Fátima?",
+   "options": [
+    "1531",
+    "1917",
+    "1945",
+    "1858"
+   ],
+   "answer": 1,
+   "explanation": "From 13 May to 13 October 1917, on the 13th of each month except August, when the children were held by the authorities.",
+   "source": "Fátima, 1917"
+  },
+  {
+   "id": "miracles-immaculate-name",
+   "category": "miracles",
+   "level": 2,
+   "question": "What name did the Lady at Lourdes give herself?",
+   "options": [
+    "“I am the Immaculate Conception”",
+    "“I am the Lady of the Rosary”",
+    "“I am the Mother of Mercy”",
+    "“I am the Queen of Heaven”"
+   ],
+   "answer": 0,
+   "explanation": "Bernadette did not understand the words; the dogma had been defined four years earlier, in 1854. “Lady of the Rosary” is Fátima.",
+   "source": "Lourdes, 25 March 1858"
+  },
+  {
+   "id": "miracles-miracle-sun",
+   "category": "miracles",
+   "level": 2,
+   "question": "What did a large crowd witness at Fátima on 13 October 1917?",
+   "options": [
+    "A bleeding Host",
+    "A spring appearing",
+    "An image on a cloak",
+    "The “Miracle of the Sun”"
+   ],
+   "answer": 3,
+   "explanation": "Tens of thousands saw the sun seem to dance and spin. The bishop of Leiria approved the apparitions in 1930.",
+   "source": "Bishop of Leiria, 1930",
+   "context": "Approved apparition; Catholics are free, not bound, to believe it."
+  },
+  {
+   "id": "miracles-spring-dig",
+   "category": "miracles",
+   "level": 2,
+   "question": "How did the spring at Lourdes appear?",
+   "options": [
+    "Bernadette dug in the ground where the Lady told her",
+    "Bernadette struck a rock with a stick",
+    "Rain filled the grotto",
+    "A priest blessed the grotto"
+   ],
+   "answer": 0,
+   "explanation": "On 25 February 1858 Bernadette scraped the earth; a muddy trickle became the spring that still flows.",
+   "source": "Lourdes, 1858"
+  },
+  {
+   "id": "miracles-lucia-carmelite",
+   "category": "miracles",
+   "level": 2,
+   "question": "Which of the Fátima seers lived longest and became a Carmelite nun?",
+   "options": [
+    "Bernadette Soubirous",
+    "Jacinta Marto",
+    "Francisco Marto",
+    "Lúcia dos Santos"
+   ],
+   "answer": 3,
+   "explanation": "Lúcia died in 2005 at 97; Francisco and Jacinta died young in the 1918–1920 flu epidemic.",
+   "source": "Fátima, 1917"
+  },
+  {
+   "id": "miracles-fatima-rosary",
+   "category": "miracles",
+   "level": 2,
+   "question": "What did Our Lady of Fátima ask the children to pray every day?",
+   "options": [
+    "The Divine Mercy Chaplet",
+    "The Stations of the Cross",
+    "The Rosary",
+    "The Angelus"
+   ],
+   "answer": 2,
+   "explanation": "She asked for the Rosary daily for peace in the world and the end of the war.",
+   "source": "Fátima, 13 May 1917",
+   "link": "/rosary"
+  },
+  {
+   "id": "miracles-marto-canonised",
+   "category": "miracles",
+   "level": 2,
+   "question": "Which two Fátima seers were canonised in 2017?",
+   "options": [
+    "Lúcia and Francisco",
+    "All three children",
+    "Lúcia and Jacinta",
+    "Francisco and Jacinta Marto"
+   ],
+   "answer": 3,
+   "explanation": "Pope Francis canonised them at Fátima on 13 May 2017, the centenary; they are the youngest non-martyr saints.",
+   "source": "Canonised 13 May 2017"
+  },
+  {
+   "id": "miracles-guadalupe-feast",
+   "category": "miracles",
+   "level": 2,
+   "question": "On which date is Our Lady of Guadalupe celebrated?",
+   "options": [
+    "8 December",
+    "12 December",
+    "7 October",
+    "13 May"
+   ],
+   "answer": 1,
+   "explanation": "12 December 1531 is the day the image appeared on the tilma.",
+   "source": "General Roman Calendar (US)"
+  },
+  {
+   "id": "miracles-miraculous-medal",
+   "category": "miracles",
+   "level": 2,
+   "question": "Which saint received the design of the Miraculous Medal from Our Lady in Paris in 1830?",
+   "options": [
+    "St Louise de Marillac",
+    "St Catherine Labouré",
+    "St Bernadette Soubirous",
+    "St Margaret Mary Alacoque"
+   ],
+   "answer": 1,
+   "explanation": "Catherine, a Daughter of Charity, saw the apparitions at the Rue du Bac chapel.",
+   "source": "Rue du Bac, 1830",
+   "context": "Approved apparition"
+  },
+  {
+   "id": "miracles-lanciano",
+   "category": "miracles",
+   "level": 3,
+   "question": "What does tradition say happened at Lanciano, Italy, in the 8th century?",
+   "options": [
+    "A statue of Mary wept",
+    "Bread multiplied for the poor",
+    "A blind monk was healed",
+    "During Mass the Host and wine visibly became flesh and blood"
+   ],
+   "answer": 3,
+   "explanation": "A monk who doubted the Real Presence saw the change at the consecration; the relics are still kept there.",
+   "source": "Lanciano, c. 750",
+   "context": "Traditional account; the relics are venerated."
+  },
+  {
+   "id": "miracles-zumarraga",
+   "category": "miracles",
+   "level": 3,
+   "question": "To which bishop did Juan Diego carry roses in his tilma?",
+   "options": [
+    "St Turibius of Mogrovejo",
+    "Juan de Zumárraga",
+    "Bartolomé de las Casas",
+    "Vasco de Quiroga"
+   ],
+   "answer": 1,
+   "explanation": "The bishop of Mexico had asked for a sign; Castilian roses in December became the sign, with the image.",
+   "source": "Nican Mopohua"
+  },
+  {
+   "id": "miracles-bolsena-corpus",
+   "category": "miracles",
+   "level": 3,
+   "question": "Which Eucharistic miracle is traditionally linked with Pope Urban IV establishing Corpus Christi in 1264?",
+   "options": [
+    "Lanciano",
+    "Bolsena",
+    "Santarém",
+    "Siena"
+   ],
+   "answer": 1,
+   "explanation": "In 1263 a priest at Bolsena saw blood flow from the Host. The feast also owes much to St Juliana of Liège’s visions.",
+   "source": "Transiturus, 1264",
+   "context": "Traditional link"
+  },
+  {
+   "id": "miracles-medal-words",
+   "category": "miracles",
+   "level": 3,
+   "question": "Which words surround Mary on the Miraculous Medal?",
+   "options": [
+    "“O Mary, conceived without sin, pray for us who have recourse to thee”",
+    "“Hail Mary, full of grace, the Lord is with thee”",
+    "“I am the Immaculate Conception”",
+    "“Holy Mary, Mother of God, pray for us”"
+   ],
+   "answer": 0,
+   "explanation": "The medal’s prayer spread devotion to the Immaculate Conception before the 1854 definition.",
+   "source": "Rue du Bac, 1830"
+  },
+  {
+   "id": "miracles-knock",
+   "category": "miracles",
+   "level": 3,
+   "question": "At which Irish village did a group of witnesses see a silent apparition of Mary, St Joseph and St John in 1879?",
+   "options": [
+    "Croagh Patrick",
+    "Lough Derg",
+    "Kildare",
+    "Knock"
+   ],
+   "answer": 3,
+   "explanation": "About fifteen people saw the apparition at the church gable on 21 August 1879. Nothing was said.",
+   "source": "Church inquiries, 1879 and 1936",
+   "context": "Recognised by the Church"
+  },
+  {
+   "id": "miracles-rosary-lady",
+   "category": "miracles",
+   "level": 3,
+   "question": "At Fátima, what title did Our Lady give herself on 13 October 1917?",
+   "options": [
+    "Our Lady of the Rosary",
+    "Our Lady of Peace",
+    "Our Lady of Sorrows",
+    "Our Lady of Mercy"
+   ],
+   "answer": 0,
+   "explanation": "She told the children, “I am the Lady of the Rosary”.",
+   "source": "Fátima, 13 October 1917"
+  },
+  {
+   "id": "miracles-bernadette-nevers",
+   "category": "miracles",
+   "level": 3,
+   "question": "What did St Bernadette do after the apparitions?",
+   "options": [
+    "She became a Poor Clare in Rome",
+    "She married and stayed at Lourdes",
+    "She became a Carmelite at Lisieux",
+    "She joined the Sisters of Charity of Nevers"
+   ],
+   "answer": 3,
+   "explanation": "She entered the convent at Nevers in 1866 and died there in 1879; she was canonised in 1933.",
+   "source": "Canonised 1933"
+  },
+  {
+   "id": "miracles-lourdes-feast",
+   "category": "miracles",
+   "level": 3,
+   "question": "On which date is Our Lady of Lourdes celebrated?",
+   "options": [
+    "8 December",
+    "13 October",
+    "16 July",
+    "11 February"
+   ],
+   "answer": 3,
+   "explanation": "11 February 1858 was the first apparition; it is also the World Day of the Sick.",
+   "source": "General Roman Calendar"
+  },
+  {
+   "id": "miracles-angel-peace",
+   "category": "miracles",
+   "level": 4,
+   "question": "Before Our Lady’s apparitions, an angel appeared to the Fátima children in 1916. What did he call himself?",
+   "options": [
+    "The Angel of Peace",
+    "St Michael",
+    "St Gabriel",
+    "St Raphael"
+   ],
+   "answer": 0,
+   "explanation": "The angel taught them prayers of adoration and gave them Communion.",
+   "source": "Lúcia’s Memoirs"
+  },
+  {
+   "id": "miracles-lourdes-cures",
+   "category": "miracles",
+   "level": 4,
+   "question": "About how many cures at Lourdes has the Church declared miraculous?",
+   "options": [
+    "About 7",
+    "About 7,000",
+    "About 70",
+    "About 700"
+   ],
+   "answer": 2,
+   "explanation": "Thousands of cures have been reported, but only about seventy have passed the medical bureau’s checks and a bishop’s declaration.",
+   "source": "Lourdes Medical Bureau"
+  },
+  {
+   "id": "miracles-consecration-1984",
+   "category": "miracles",
+   "level": 4,
+   "question": "Which pope, with the bishops of the world, consecrated the world to the Immaculate Heart of Mary in 1984?",
+   "options": [
+    "John Paul II",
+    "Pius XII",
+    "Paul VI",
+    "Benedict XVI"
+   ],
+   "answer": 0,
+   "explanation": "He did so on 25 March 1984. Pius XII had consecrated the world in 1942; Sr Lúcia said the 1984 act fulfilled the request.",
+   "source": "25 March 1984"
+  },
+  {
+   "id": "miracles-guadalupe-ribbon",
+   "category": "miracles",
+   "level": 4,
+   "question": "What on Our Lady of Guadalupe’s image is traditionally read as a sign that she is with child?",
+   "options": [
+    "The moon under her feet",
+    "The angel beneath her",
+    "The black ribbon at her waist",
+    "The stars on her mantle"
+   ],
+   "answer": 2,
+   "explanation": "In Aztec dress the black band was worn by expectant mothers.",
+   "source": "Traditional interpretation",
+   "context": "Traditional interpretation"
+  },
+  {
+   "id": "miracles-la-salette",
+   "category": "miracles",
+   "level": 4,
+   "question": "Which approved apparition took place in the French Alps in 1846, to two children herding cows?",
+   "options": [
+    "La Salette",
+    "Lourdes",
+    "Pellevoisin",
+    "Pontmain"
+   ],
+   "answer": 0,
+   "explanation": "Mélanie Calvat and Maximin Giraud saw a weeping Lady; the bishop of Grenoble approved it in 1851.",
+   "source": "Bishop of Grenoble, 1851",
+   "context": "Approved apparition"
+  },
+  {
+   "id": "miracles-banneux",
+   "category": "miracles",
+   "level": 4,
+   "question": "Which approved apparition is known as the “Virgin of the Poor”, seen by Mariette Beco in 1933?",
+   "options": [
+    "Knock",
+    "Beauraing",
+    "Banneux",
+    "Pontmain"
+   ],
+   "answer": 2,
+   "explanation": "In Banneux, Belgium, the Lady showed Mariette a spring “for all nations”. The bishop of Liège approved it in 1949.",
+   "source": "Bishop of Liège, 1949",
+   "context": "Approved apparition"
+  },
+  {
+   "id": "miracles-bolsena-doubt",
+   "category": "miracles",
+   "level": 4,
+   "question": "The priest at Bolsena in 1263 is said to have doubted what?",
+   "options": [
+    "The Resurrection",
+    "The Virgin Birth",
+    "The Trinity",
+    "The Real Presence of Christ in the Eucharist"
+   ],
+   "answer": 3,
+   "explanation": "Tradition says blood from the Host stained the corporal, which is now kept at Orvieto.",
+   "source": "Bolsena, 1263",
+   "context": "Traditional account"
+  },
+  {
+   "id": "miracles-third-secret",
+   "category": "miracles",
+   "level": 4,
+   "question": "In what year did the Vatican publish the third part of the “secret” of Fátima?",
+   "options": [
+    "2017",
+    "2000",
+    "1981",
+    "1960"
+   ],
+   "answer": 1,
+   "explanation": "The text was published in June 2000 with a theological commentary by Cardinal Ratzinger.",
+   "source": "The Message of Fátima, 2000"
+  },
+  {
+   "id": "miracles-orvieto-corporal",
+   "category": "miracles",
+   "level": 5,
+   "question": "In which cathedral is the bloodstained corporal of Bolsena kept?",
+   "options": [
+    "Orvieto",
+    "Assisi",
+    "Siena",
+    "Bolsena"
+   ],
+   "answer": 0,
+   "explanation": "It was brought to Urban IV, who was living in Orvieto; the cathedral was built partly to house it.",
+   "source": "Orvieto Cathedral",
+   "context": "Traditional account"
+  },
+  {
+   "id": "miracles-leiria-bishop",
+   "category": "miracles",
+   "level": 5,
+   "question": "Which bishop declared the Fátima apparitions worthy of belief in 1930?",
+   "options": [
+    "Pierre-Marie Théas",
+    "José Alves Correia da Silva",
+    "Juan de Zumárraga",
+    "Cardinal Manuel Cerejeira"
+   ],
+   "answer": 1,
+   "explanation": "Bishop da Silva of Leiria approved them on 13 October 1930.",
+   "source": "Bishop of Leiria, 1930"
+  },
+  {
+   "id": "miracles-laurence-bishop",
+   "category": "miracles",
+   "level": 5,
+   "question": "Which bishop of Tarbes approved the Lourdes apparitions in 1862?",
+   "options": [
+    "Pierre-Marie Théas",
+    "Louis-Édouard Pie",
+    "Bertrand-Sévère Laurence",
+    "José Alves Correia da Silva"
+   ],
+   "answer": 2,
+   "explanation": "His commission studied the cures and Bernadette’s account for four years.",
+   "source": "Bishop Laurence’s decree, 1862"
+  },
+  {
+   "id": "miracles-lanciano-tissue",
+   "category": "miracles",
+   "level": 5,
+   "question": "What tissue did a 1971 study report in the Lanciano relic of flesh?",
+   "options": [
+    "Skin",
+    "Bone",
+    "Liver",
+    "Heart muscle"
+   ],
+   "answer": 3,
+   "explanation": "Prof. Odoardo Linoli reported heart muscle and human blood of type AB.",
+   "source": "Linoli study, 1971",
+   "context": "A reported scientific study; the Church does not require belief in it."
+  },
+  {
+   "id": "miracles-juan-diego-canonised",
+   "category": "miracles",
+   "level": 5,
+   "question": "In what year was St Juan Diego canonised?",
+   "options": [
+    "1531",
+    "1754",
+    "2002",
+    "1990"
+   ],
+   "answer": 2,
+   "explanation": "John Paul II beatified him in 1990 and canonised him in Mexico City on 31 July 2002.",
+   "source": "Canonised 2002"
+  },
+  {
+   "id": "miracles-santarem",
+   "category": "miracles",
+   "level": 5,
+   "question": "Which Portuguese town is known for a 13th-century Eucharistic miracle?",
+   "options": [
+    "Fátima",
+    "Santarém",
+    "Coimbra",
+    "Braga"
+   ],
+   "answer": 1,
+   "explanation": "Tradition tells of a stolen Host that bled; it is kept in the Church of the Holy Miracle.",
+   "source": "Santarém, 13th century",
+   "context": "Traditional account"
+  },
+  {
+   "id": "miracles-lourdes-eighteen",
+   "category": "miracles",
+   "level": 5,
+   "question": "How many times did Our Lady appear to Bernadette at Lourdes?",
+   "options": [
+    "Twelve",
+    "Thirty-three",
+    "Eighteen",
+    "Six"
+   ],
+   "answer": 2,
+   "explanation": "The apparitions ran from 11 February to 16 July 1858.",
+   "source": "Lourdes, 1858"
+  },
+  {
+   "id": "miracles-first-saturdays",
+   "category": "miracles",
+   "level": 5,
+   "question": "The Fátima message asks for Communion of reparation on which days?",
+   "options": [
+    "The first Friday of nine months in a row",
+    "The 13th of each month",
+    "The first Saturday of five months in a row",
+    "Every Sunday of Lent"
+   ],
+   "answer": 2,
+   "explanation": "Our Lady spoke of it at Fátima in 1917 and asked for it in 1925 at Pontevedra, Spain; the nine First Fridays come from the Sacred Heart devotion.",
+   "source": "Pontevedra, 1925"
+  },
+  {
+   "id": "geography-bethlehem",
+   "category": "geography",
+   "level": 1,
+   "question": "In which town was Jesus born?",
+   "options": [
+    "Jerusalem",
+    "Capernaum",
+    "Bethlehem",
+    "Nazareth"
+   ],
+   "answer": 2,
+   "explanation": "Joseph went to Bethlehem, the city of David, for the census, and there Jesus was born, as Micah had foretold.",
+   "source": "Luke 2:1–7; Micah 5:2",
+   "link": "/bible/luke/2"
+  },
+  {
+   "id": "geography-nazareth",
+   "category": "geography",
+   "level": 1,
+   "question": "In which town did Jesus grow up?",
+   "options": [
+    "Nazareth",
+    "Jericho",
+    "Bethany",
+    "Bethlehem"
+   ],
+   "answer": 0,
+   "explanation": "After the return from Egypt the Holy Family lived in Nazareth in Galilee, so Jesus was called a Nazarene.",
+   "source": "Matthew 2:23; Luke 2:39–51",
+   "link": "/bible/luke/2"
+  },
+  {
+   "id": "geography-jordan-baptism",
+   "category": "geography",
+   "level": 1,
+   "question": "In which river was Jesus baptised by John?",
+   "options": [
+    "The Tigris",
+    "The Nile",
+    "The Euphrates",
+    "The Jordan"
+   ],
+   "answer": 3,
+   "explanation": "The Spirit descended like a dove and the Father’s voice was heard.",
+   "source": "Mark 1:9–11",
+   "link": "/bible/mark/1"
+  },
+  {
+   "id": "geography-david-capital",
+   "category": "geography",
+   "level": 1,
+   "question": "Which city did King David make his capital?",
+   "options": [
+    "Jerusalem",
+    "Damascus",
+    "Babylon",
+    "Nineveh"
+   ],
+   "answer": 0,
+   "explanation": "David took the stronghold of Sion and brought the Ark there.",
+   "source": "2 Samuel 5–6 (Douay: 2 Kings 5–6)",
+   "link": "/bible/2-samuel/5"
+  },
+  {
+   "id": "geography-flight-egypt",
+   "category": "geography",
+   "level": 1,
+   "question": "To which country did the Holy Family flee from King Herod?",
+   "options": [
+    "Egypt",
+    "Persia",
+    "Greece",
+    "Syria"
+   ],
+   "answer": 0,
+   "explanation": "An angel warned Joseph in a dream to take the child and his mother into Egypt.",
+   "source": "Matthew 2:13–15",
+   "link": "/bible/matthew/2"
+  },
+  {
+   "id": "geography-sinai",
+   "category": "geography",
+   "level": 1,
+   "question": "On which mountain did Moses receive the Ten Commandments?",
+   "options": [
+    "Mount Zion",
+    "Mount Carmel",
+    "Mount Sinai",
+    "Mount Tabor"
+   ],
+   "answer": 2,
+   "explanation": "God gave the Law on Sinai amid thunder, lightning and a thick cloud.",
+   "source": "Exodus 19–20",
+   "link": "/bible/exodus/19"
+  },
+  {
+   "id": "geography-red-sea",
+   "category": "geography",
+   "level": 1,
+   "question": "Which sea did the Israelites cross on dry ground?",
+   "options": [
+    "The Dead Sea",
+    "The Sea of Galilee",
+    "The Mediterranean",
+    "The Red Sea"
+   ],
+   "answer": 3,
+   "explanation": "The waters parted when Moses stretched out his hand, then closed over Pharaoh’s army.",
+   "source": "Exodus 14",
+   "link": "/bible/exodus/14"
+  },
+  {
+   "id": "geography-calming-storm",
+   "category": "geography",
+   "level": 1,
+   "question": "On which lake did Jesus calm a storm?",
+   "options": [
+    "The Mediterranean",
+    "The Red Sea",
+    "The Dead Sea",
+    "The Sea of Galilee"
+   ],
+   "answer": 3,
+   "explanation": "“Peace, be still,” he said to the sea, and there came a great calm.",
+   "source": "Mark 4:35–41",
+   "link": "/bible/mark/4"
+  },
+  {
+   "id": "geography-jericho",
+   "category": "geography",
+   "level": 2,
+   "question": "Whose walls fell when the Israelites marched around the city for seven days?",
+   "options": [
+    "Jerusalem",
+    "Ai",
+    "Jericho",
+    "Hebron"
+   ],
+   "answer": 2,
+   "explanation": "On the seventh day they circled it seven times, the priests blew the trumpets, and the walls fell.",
+   "source": "Joshua 6",
+   "link": "/bible/joshua/6"
+  },
+  {
+   "id": "geography-golgotha",
+   "category": "geography",
+   "level": 2,
+   "question": "Where was Jesus crucified?",
+   "options": [
+    "Gethsemane",
+    "Bethany",
+    "The Mount of Olives",
+    "Golgotha (Calvary)"
+   ],
+   "answer": 3,
+   "explanation": "Golgotha is the Aramaic name and Calvary the Latin one; both mean the place of a skull.",
+   "source": "John 19:17",
+   "link": "/bible/john/19"
+  },
+  {
+   "id": "geography-gethsemane",
+   "category": "geography",
+   "level": 2,
+   "question": "In which garden did Jesus pray on the night of his arrest?",
+   "options": [
+    "Bethsaida",
+    "Gethsemane",
+    "Golgotha",
+    "Eden"
+   ],
+   "answer": 1,
+   "explanation": "At the foot of the Mount of Olives he prayed, “not as I will, but as thou wilt.”",
+   "source": "Matthew 26:36–46",
+   "link": "/bible/matthew/26"
+  },
+  {
+   "id": "geography-bethany",
+   "category": "geography",
+   "level": 2,
+   "question": "Which village was home to Martha, Mary and Lazarus?",
+   "options": [
+    "Emmaus",
+    "Cana",
+    "Bethlehem",
+    "Bethany"
+   ],
+   "answer": 3,
+   "explanation": "Jesus raised Lazarus at Bethany, near Jerusalem.",
+   "source": "John 11",
+   "link": "/bible/john/11"
+  },
+  {
+   "id": "geography-emmaus",
+   "category": "geography",
+   "level": 2,
+   "question": "On the road to which village did the risen Jesus walk with two disciples?",
+   "options": [
+    "Jericho",
+    "Bethany",
+    "Damascus",
+    "Emmaus"
+   ],
+   "answer": 3,
+   "explanation": "They knew him in the breaking of bread.",
+   "source": "Luke 24:13–35",
+   "link": "/bible/luke/24"
+  },
+  {
+   "id": "geography-babel",
+   "category": "geography",
+   "level": 2,
+   "question": "Where did God confuse the language of the people building a tower?",
+   "options": [
+    "Nineveh",
+    "Babel",
+    "Ur",
+    "Sodom"
+   ],
+   "answer": 1,
+   "explanation": "The builders wanted to make a name for themselves; God scattered them over the earth.",
+   "source": "Genesis 11:1–9",
+   "link": "/bible/genesis/11"
+  },
+  {
+   "id": "geography-capernaum",
+   "category": "geography",
+   "level": 2,
+   "question": "Which town on the Sea of Galilee was Peter’s home and the centre of Jesus’ ministry there?",
+   "options": [
+    "Nazareth",
+    "Tiberias",
+    "Magdala",
+    "Capernaum"
+   ],
+   "answer": 3,
+   "explanation": "Jesus left Nazareth to live in Capernaum; he healed Peter’s mother-in-law there.",
+   "source": "Matthew 4:13; Mark 1:21–31",
+   "link": "/bible/mark/1"
+  },
+  {
+   "id": "geography-ur",
+   "category": "geography",
+   "level": 2,
+   "question": "Abraham’s family came from which city “of the Chaldeans”?",
+   "options": [
+    "Haran",
+    "Ur",
+    "Babylon",
+    "Nineveh"
+   ],
+   "answer": 1,
+   "explanation": "Terah took Abram from Ur toward Canaan; they stopped at Haran before God called Abram on.",
+   "source": "Genesis 11:31–12:5",
+   "link": "/bible/genesis/11"
+  },
+  {
+   "id": "geography-nineveh",
+   "category": "geography",
+   "level": 3,
+   "question": "To which city was Jonah sent to preach repentance?",
+   "options": [
+    "Tarshish",
+    "Joppa",
+    "Babylon",
+    "Nineveh"
+   ],
+   "answer": 3,
+   "explanation": "Jonah first sailed from Joppa toward Tarshish to escape; Nineveh, the Assyrian capital, repented at his preaching.",
+   "source": "Jonah 1:2; 3",
+   "link": "/bible/jonah/3"
+  },
+  {
+   "id": "geography-patmos",
+   "category": "geography",
+   "level": 3,
+   "question": "On which island did John receive the visions of the Book of Revelation?",
+   "options": [
+    "Crete",
+    "Malta",
+    "Patmos",
+    "Cyprus"
+   ],
+   "answer": 2,
+   "explanation": "John was on Patmos “for the word of God, and for the testimony of Jesus”.",
+   "source": "Revelation 1:9",
+   "link": "/bible/revelation/1"
+  },
+  {
+   "id": "geography-malta",
+   "category": "geography",
+   "level": 3,
+   "question": "On which island was Paul shipwrecked on his way to Rome?",
+   "options": [
+    "Crete",
+    "Malta",
+    "Cyprus",
+    "Sicily"
+   ],
+   "answer": 1,
+   "explanation": "The island, Melita in the Douay, welcomed the castaways, and Paul healed the father of Publius.",
+   "source": "Acts 27–28",
+   "link": "/bible/acts/28"
+  },
+  {
+   "id": "geography-dead-sea",
+   "category": "geography",
+   "level": 3,
+   "question": "Which sea, called the Salt Sea in the Bible, is the lowest place on land on earth?",
+   "options": [
+    "The Red Sea",
+    "The Sea of Galilee",
+    "The Dead Sea",
+    "The Caspian Sea"
+   ],
+   "answer": 2,
+   "explanation": "Its shore is more than 400 metres below sea level, and the water is too salty for fish.",
+   "source": "Genesis 14:3",
+   "link": "/bible/genesis/14"
+  },
+  {
+   "id": "geography-tabor",
+   "category": "geography",
+   "level": 3,
+   "question": "Which mountain is traditionally held to be the site of the Transfiguration?",
+   "options": [
+    "Mount Carmel",
+    "Mount Sinai",
+    "Mount Tabor",
+    "Mount Hermon"
+   ],
+   "answer": 2,
+   "explanation": "The Gospels say only “a high mountain”; tradition since the 4th century names Tabor, and some scholars propose Hermon.",
+   "source": "Matthew 17:1–9",
+   "link": "/bible/matthew/17",
+   "context": "Tradition"
+  },
+  {
+   "id": "geography-ararat",
+   "category": "geography",
+   "level": 3,
+   "question": "Where did Noah’s ark come to rest?",
+   "options": [
+    "On the mountains of Ararat",
+    "On Mount Zion",
+    "On Mount Sinai",
+    "On Mount Nebo"
+   ],
+   "answer": 0,
+   "explanation": "The ark rested “upon the mountains of Armenia” in the Douay, Ararat in the Hebrew.",
+   "source": "Genesis 8:4",
+   "link": "/bible/genesis/8"
+  },
+  {
+   "id": "geography-antioch-christians",
+   "category": "geography",
+   "level": 3,
+   "question": "In which city were the disciples first called Christians?",
+   "options": [
+    "Rome",
+    "Antioch",
+    "Corinth",
+    "Jerusalem"
+   ],
+   "answer": 1,
+   "explanation": "Barnabas and Paul taught there for a year; Antioch became the base for Paul’s journeys.",
+   "source": "Acts 11:26",
+   "link": "/bible/acts/11"
+  },
+  {
+   "id": "geography-naaman-jordan",
+   "category": "geography",
+   "level": 3,
+   "question": "In which river did Naaman the Syrian wash seven times to be healed of leprosy?",
+   "options": [
+    "The Abana",
+    "The Euphrates",
+    "The Jordan",
+    "The Pharpar"
+   ],
+   "answer": 2,
+   "explanation": "Naaman first scorned it: were not Abana and Pharpar, the rivers of Damascus, better?",
+   "source": "2 Kings 5 (Douay: 4 Kings 5)",
+   "link": "/bible/2-kings/5"
+  },
+  {
+   "id": "geography-nebo",
+   "category": "geography",
+   "level": 4,
+   "question": "From which mountain did Moses see the Promised Land before he died?",
+   "options": [
+    "Mount Nebo",
+    "Mount Hor",
+    "Mount Sinai",
+    "Mount Ebal"
+   ],
+   "answer": 0,
+   "explanation": "From Nebo, in Moab, God showed Moses the whole land. Aaron died on Mount Hor.",
+   "source": "Deuteronomy 34:1–5",
+   "link": "/bible/deuteronomy/34"
+  },
+  {
+   "id": "geography-bethesda",
+   "category": "geography",
+   "level": 4,
+   "question": "At which pool in Jerusalem with five porches did Jesus heal a man ill for 38 years?",
+   "options": [
+    "Bethesda",
+    "Gihon",
+    "The pool of Hezekiah",
+    "Siloam"
+   ],
+   "answer": 0,
+   "explanation": "The Douay calls it Probatica, “named Bethsaida” in Hebrew; its five porches have been excavated.",
+   "source": "John 5:2–9",
+   "link": "/bible/john/5"
+  },
+  {
+   "id": "geography-siloam",
+   "category": "geography",
+   "level": 4,
+   "question": "Where did Jesus send the man born blind to wash?",
+   "options": [
+    "Jacob’s well",
+    "The pool of Siloam",
+    "The pool of Bethesda",
+    "The Jordan"
+   ],
+   "answer": 1,
+   "explanation": "Siloam means “Sent”; the man went, washed and came back seeing.",
+   "source": "John 9:7",
+   "link": "/bible/john/9"
+  },
+  {
+   "id": "geography-sychar",
+   "category": "geography",
+   "level": 4,
+   "question": "Near which Samaritan town did Jesus speak with the woman at Jacob’s well?",
+   "options": [
+    "Sychar",
+    "Samaria",
+    "Hebron",
+    "Bethel"
+   ],
+   "answer": 0,
+   "explanation": "Jesus offered her living water; many Samaritans of the town believed.",
+   "source": "John 4:5–42",
+   "link": "/bible/john/4"
+  },
+  {
+   "id": "geography-tarsus",
+   "category": "geography",
+   "level": 4,
+   "question": "What was the home city of St Paul?",
+   "options": [
+    "Ephesus",
+    "Tarsus",
+    "Antioch",
+    "Damascus"
+   ],
+   "answer": 1,
+   "explanation": "Paul was born at Tarsus in Cilicia and studied in Jerusalem under Gamaliel.",
+   "source": "Acts 22:3",
+   "link": "/bible/acts/22"
+  },
+  {
+   "id": "geography-ephesus-riot",
+   "category": "geography",
+   "level": 4,
+   "question": "In which city did silversmiths riot against Paul over the goddess Diana?",
+   "options": [
+    "Ephesus",
+    "Philippi",
+    "Athens",
+    "Corinth"
+   ],
+   "answer": 0,
+   "explanation": "Demetrius feared for the trade in silver shrines: “Great is Diana of the Ephesians!”",
+   "source": "Acts 19:23–41",
+   "link": "/bible/acts/19"
+  },
+  {
+   "id": "geography-athens",
+   "category": "geography",
+   "level": 4,
+   "question": "In which city did Paul preach on the Areopagus about the “unknown god”?",
+   "options": [
+    "Thessalonica",
+    "Athens",
+    "Corinth",
+    "Rome"
+   ],
+   "answer": 1,
+   "explanation": "Paul found an altar “to the unknown God” and proclaimed him to the Athenians.",
+   "source": "Acts 17:16–34",
+   "link": "/bible/acts/17"
+  },
+  {
+   "id": "geography-gaza-samson",
+   "category": "geography",
+   "level": 4,
+   "question": "In which city did Samson pull down the temple of Dagon?",
+   "options": [
+    "Gath",
+    "Ekron",
+    "Ashdod",
+    "Gaza"
+   ],
+   "answer": 3,
+   "explanation": "Blinded and mocked, Samson prayed for strength once more and brought the house down on the Philistines.",
+   "source": "Judges 16:21–30",
+   "link": "/bible/judges/16"
+  },
+  {
+   "id": "geography-shiloh",
+   "category": "geography",
+   "level": 5,
+   "question": "Where was the Ark of the Covenant kept in the days of Eli the priest?",
+   "options": [
+    "Bethel",
+    "Kiriath-jearim",
+    "Shiloh",
+    "Gilgal"
+   ],
+   "answer": 2,
+   "explanation": "Samuel served the Lord at Shiloh before the Ark was taken by the Philistines.",
+   "source": "1 Samuel 1–4 (Douay: 1 Kings 1–4)",
+   "link": "/bible/1-samuel/3"
+  },
+  {
+   "id": "geography-ashdod-dagon",
+   "category": "geography",
+   "level": 5,
+   "question": "In which Philistine city did the idol Dagon fall before the captured Ark?",
+   "options": [
+    "Gaza",
+    "Gath",
+    "Ekron",
+    "Ashdod"
+   ],
+   "answer": 3,
+   "explanation": "Dagon was found fallen on his face before the Ark two mornings running.",
+   "source": "1 Samuel 5 (Douay: 1 Kings 5)",
+   "link": "/bible/1-samuel/5"
+  },
+  {
+   "id": "geography-moab-ruth",
+   "category": "geography",
+   "level": 5,
+   "question": "From which land did Ruth come?",
+   "options": [
+    "Moab",
+    "Edom",
+    "Midian",
+    "Ammon"
+   ],
+   "answer": 0,
+   "explanation": "Ruth the Moabitess, though a foreigner, became an ancestor of David and of Christ.",
+   "source": "Ruth 1:4; Matthew 1:5",
+   "link": "/bible/ruth/1"
+  },
+  {
+   "id": "geography-bethel",
+   "category": "geography",
+   "level": 5,
+   "question": "Where did Jacob dream of a ladder reaching up to heaven?",
+   "options": [
+    "Peniel",
+    "Bethel",
+    "Beersheba",
+    "Shechem"
+   ],
+   "answer": 1,
+   "explanation": "Jacob named the place Bethel, “house of God”; it had been called Luza.",
+   "source": "Genesis 28:10–19",
+   "link": "/bible/genesis/28"
+  },
+  {
+   "id": "geography-nain",
+   "category": "geography",
+   "level": 5,
+   "question": "At which Galilean town did Jesus raise a widow’s only son?",
+   "options": [
+    "Nain",
+    "Chorazin",
+    "Cana",
+    "Bethsaida"
+   ],
+   "answer": 0,
+   "explanation": "Jesus touched the bier and said, “Young man, I say to thee, arise.”",
+   "source": "Luke 7:11–17",
+   "link": "/bible/luke/7"
+  },
+  {
+   "id": "geography-philippi",
+   "category": "geography",
+   "level": 5,
+   "question": "In which city did Paul first preach in Europe, where Lydia was baptised?",
+   "options": [
+    "Thessalonica",
+    "Philippi",
+    "Berea",
+    "Neapolis"
+   ],
+   "answer": 1,
+   "explanation": "Paul landed at Neapolis and went on to Philippi, where Lydia, a seller of purple, believed.",
+   "source": "Acts 16:11–15",
+   "link": "/bible/acts/16"
+  },
+  {
+   "id": "geography-joppa",
+   "category": "geography",
+   "level": 5,
+   "question": "In which port was Peter staying when he saw a vision of a sheet full of animals?",
+   "options": [
+    "Tyre",
+    "Lydda",
+    "Joppa",
+    "Caesarea"
+   ],
+   "answer": 2,
+   "explanation": "The vision prepared Peter to go to the Gentile Cornelius at Caesarea.",
+   "source": "Acts 10:5–16",
+   "link": "/bible/acts/10"
+  },
+  {
+   "id": "geography-elah",
+   "category": "geography",
+   "level": 5,
+   "question": "In which valley did David fight Goliath?",
+   "options": [
+    "The Kidron Valley",
+    "The Valley of Jezreel",
+    "The Valley of Elah",
+    "The Valley of Hinnom"
+   ],
+   "answer": 2,
+   "explanation": "The Douay calls it “the valley of Terebinth” (elah means terebinth).",
+   "source": "1 Samuel 17:2 (Douay: 1 Kings 17:2)",
+   "link": "/bible/1-samuel/17"
+  },
+  {
+   "id": "latin-ave-maria",
+   "category": "latin",
+   "level": 1,
+   "question": "What does “Ave Maria” mean?",
+   "options": [
+    "Hail Mary",
+    "Pray, Mary",
+    "Holy Mary",
+    "Mother Mary"
+   ],
+   "answer": 0,
+   "explanation": "Ave is a greeting, “hail”; “Sancta Maria” is “Holy Mary”, later in the same prayer.",
+   "source": "Luke 1:28",
+   "link": "/latin/ave-maria"
+  },
+  {
+   "id": "latin-pater-noster",
+   "category": "latin",
+   "level": 1,
+   "question": "What does “Pater noster” mean?",
+   "options": [
+    "Father of all",
+    "Our Father",
+    "Holy Father",
+    "Father in heaven"
+   ],
+   "answer": 1,
+   "explanation": "Pater is “father” and noster “our”; Latin often puts the adjective after the noun.",
+   "source": "Matthew 6:9",
+   "link": "/latin/pater-noster"
+  },
+  {
+   "id": "latin-gloria-excelsis",
+   "category": "latin",
+   "level": 1,
+   "question": "What does “Gloria in excelsis Deo” mean?",
+   "options": [
+    "Glory to God in the highest",
+    "God in his glory",
+    "Glory to the Father",
+    "Praise God from heaven"
+   ],
+   "answer": 0,
+   "explanation": "The angels’ song at Christ’s birth begins the Gloria at Mass.",
+   "source": "Luke 2:14",
+   "link": "/latin/gloria"
+  },
+  {
+   "id": "latin-dominus-vobiscum",
+   "category": "latin",
+   "level": 1,
+   "question": "What does the priest’s greeting “Dominus vobiscum” mean?",
+   "options": [
+    "The Lord be with you",
+    "Thanks be to God",
+    "Lord, have mercy",
+    "Go in peace"
+   ],
+   "answer": 0,
+   "explanation": "The people answer “Et cum spiritu tuo”, “And with thy spirit”.",
+   "source": "Ruth 2:4",
+   "link": "/latin/dominus-vobiscum"
+  },
+  {
+   "id": "latin-agnus-dei",
+   "category": "latin",
+   "level": 1,
+   "question": "What does “Agnus Dei” mean?",
+   "options": [
+    "Word of God",
+    "Bread of God",
+    "Lamb of God",
+    "Son of God"
+   ],
+   "answer": 2,
+   "explanation": "John the Baptist pointed to Jesus and said, “Behold the Lamb of God.”",
+   "source": "John 1:29",
+   "link": "/latin/agnus-dei"
+  },
+  {
+   "id": "latin-deo-gratias",
+   "category": "latin",
+   "level": 1,
+   "question": "What does “Deo gratias” mean?",
+   "options": [
+    "Praise to God",
+    "Glory to God",
+    "God is great",
+    "Thanks be to God"
+   ],
+   "answer": 3,
+   "explanation": "It is the people’s answer to the dismissal “Ite, missa est” and to the readings.",
+   "source": "Roman Missal",
+   "link": "/latin/ite-missa-est"
+  },
+  {
+   "id": "latin-sanctus-holy",
+   "category": "latin",
+   "level": 1,
+   "question": "The Sanctus at Mass begins “Sanctus, Sanctus, Sanctus”. What does it mean?",
+   "options": [
+    "Peace, peace, peace",
+    "Glory, glory, glory",
+    "Lord, Lord, Lord",
+    "Holy, Holy, Holy"
+   ],
+   "answer": 3,
+   "explanation": "It echoes the seraphim’s cry in Isaiah’s vision.",
+   "source": "Isaiah 6:3",
+   "link": "/latin/sanctus"
+  },
+  {
+   "id": "latin-requiem",
+   "category": "latin",
+   "level": 1,
+   "question": "What does “Requiem aeternam” mean?",
+   "options": [
+    "Eternal light",
+    "Eternal peace",
+    "Eternal rest",
+    "Eternal life"
+   ],
+   "answer": 2,
+   "explanation": "It begins the prayer for the dead, “Eternal rest grant unto them, O Lord”.",
+   "source": "4 Esdras 2:34–35",
+   "link": "/latin/requiem-aeternam"
+  },
+  {
+   "id": "latin-kyrie-greek",
+   "category": "latin",
+   "level": 2,
+   "question": "In which language is “Kyrie eleison”, sung at Mass, written?",
+   "options": [
+    "Aramaic",
+    "Hebrew",
+    "Greek",
+    "Latin"
+   ],
+   "answer": 2,
+   "explanation": "It means “Lord, have mercy” and was kept in Greek when the Roman liturgy moved to Latin.",
+   "source": "Roman Missal",
+   "link": "/latin/kyrie"
+  },
+  {
+   "id": "latin-ite-missa",
+   "category": "latin",
+   "level": 2,
+   "question": "When is “Ite, missa est” said?",
+   "options": [
+    "At the end of Mass",
+    "At Communion",
+    "Before the Gospel",
+    "At the beginning of Mass"
+   ],
+   "answer": 0,
+   "explanation": "It is the dismissal: “Go, it is the sending forth”. The word “Mass” (missa) comes from it.",
+   "source": "CCC 1332",
+   "link": "/latin/ite-missa-est"
+  },
+  {
+   "id": "latin-salve-regina",
+   "category": "latin",
+   "level": 2,
+   "question": "What do the opening words “Salve Regina” mean?",
+   "options": [
+    "Holy Mother",
+    "Hail, Queen",
+    "Queen of Heaven",
+    "Save us, O Queen"
+   ],
+   "answer": 1,
+   "explanation": "Salve is a greeting (“hail”, literally “be well”); the prayer is known in English as “Hail, Holy Queen”.",
+   "source": "Traditional antiphon",
+   "link": "/latin/salve-regina"
+  },
+  {
+   "id": "latin-credo",
+   "category": "latin",
+   "level": 2,
+   "question": "What does “Credo”, the first word of the Creed, mean?",
+   "options": [
+    "I hope",
+    "I believe",
+    "I pray",
+    "I confess"
+   ],
+   "answer": 1,
+   "explanation": "The Creed takes its English name from this word.",
+   "source": "CCC 185–187",
+   "link": "/latin/credo"
+  },
+  {
+   "id": "latin-mea-culpa",
+   "category": "latin",
+   "level": 2,
+   "question": "What does “mea culpa” in the Confiteor mean?",
+   "options": [
+    "My prayer",
+    "My cup",
+    "My soul",
+    "Through my fault"
+   ],
+   "answer": 3,
+   "explanation": "It is said three times, striking the breast: “mea culpa, mea culpa, mea maxima culpa”.",
+   "source": "Roman Missal",
+   "link": "/latin/confiteor"
+  },
+  {
+   "id": "latin-regina-caeli",
+   "category": "latin",
+   "level": 2,
+   "question": "What does “Regina caeli” mean?",
+   "options": [
+    "Queen of Peace",
+    "Queen of the Rosary",
+    "Queen of Angels",
+    "Queen of Heaven"
+   ],
+   "answer": 3,
+   "explanation": "It begins the Easter antiphon: “Queen of Heaven, rejoice, alleluia.”",
+   "source": "Traditional antiphon",
+   "link": "/latin/regina-caeli"
+  },
+  {
+   "id": "latin-corpus-christi",
+   "category": "latin",
+   "level": 2,
+   "question": "What does “Corpus Christi” mean?",
+   "options": [
+    "Cross of Christ",
+    "Heart of Christ",
+    "Body of Christ",
+    "Blood of Christ"
+   ],
+   "answer": 2,
+   "explanation": "It names the solemnity of the Most Holy Body and Blood of Christ.",
+   "source": "General Roman Calendar"
+  },
+  {
+   "id": "latin-sursum-corda",
+   "category": "latin",
+   "level": 2,
+   "question": "In the dialogue before the Preface, what does “Sursum corda” mean?",
+   "options": [
+    "Peace be with you",
+    "Let us pray",
+    "Lift up your hearts",
+    "Lift up your eyes"
+   ],
+   "answer": 2,
+   "explanation": "The people answer “Habemus ad Dominum”, “We have them lifted up unto the Lord”.",
+   "source": "Roman Missal",
+   "link": "/latin/dominus-vobiscum"
+  },
+  {
+   "id": "latin-lux-perpetua",
+   "category": "latin",
+   "level": 3,
+   "question": "What does “et lux perpetua luceat eis” mean?",
+   "options": [
+    "And may they rest in peace",
+    "And let perpetual light shine upon them",
+    "And grant them eternal life",
+    "And may the angels lead them"
+   ],
+   "answer": 1,
+   "explanation": "It is the second half of the prayer for the dead, after “Requiem aeternam dona eis, Domine”.",
+   "source": "Traditional prayer",
+   "link": "/latin/requiem-aeternam"
+  },
+  {
+   "id": "latin-oremus",
+   "category": "latin",
+   "level": 3,
+   "question": "What does “Oremus” mean?",
+   "options": [
+    "We adore",
+    "Let us go",
+    "We praise",
+    "Let us pray"
+   ],
+   "answer": 3,
+   "explanation": "The priest says it to invite everyone to pray before the collect.",
+   "source": "Roman Missal",
+   "link": "/latin/dominus-vobiscum"
+  },
+  {
+   "id": "latin-tantum-ergo-when",
+   "category": "latin",
+   "level": 3,
+   "question": "When is the Tantum ergo traditionally sung?",
+   "options": [
+    "At weddings",
+    "At funerals",
+    "At Benediction of the Blessed Sacrament",
+    "At the Easter Vigil"
+   ],
+   "answer": 2,
+   "explanation": "It is the last two verses of St Thomas Aquinas’s Pange lingua.",
+   "source": "Traditional practice",
+   "link": "/latin/tantum-ergo"
+  },
+  {
+   "id": "latin-dona-pacem",
+   "category": "latin",
+   "level": 3,
+   "question": "What does “dona nobis pacem” mean?",
+   "options": [
+    "Have mercy on us",
+    "Grant us peace",
+    "Hear our prayer",
+    "Give us bread"
+   ],
+   "answer": 1,
+   "explanation": "It ends the Agnus Dei; the first two petitions end “miserere nobis”, “have mercy on us”.",
+   "source": "Roman Missal",
+   "link": "/latin/agnus-dei"
+  },
+  {
+   "id": "latin-ecce-agnus",
+   "category": "latin",
+   "level": 3,
+   "question": "What does “Ecce Agnus Dei” mean?",
+   "options": [
+    "Behold the Lamb of God",
+    "Follow the Lamb of God",
+    "Hail, Lamb of God",
+    "Praise the Lamb of God"
+   ],
+   "answer": 0,
+   "explanation": "Ecce means “behold”; the priest shows the Host before Communion with John the Baptist’s words.",
+   "source": "John 1:29",
+   "link": "/latin/ecce-agnus-dei"
+  },
+  {
+   "id": "latin-non-sum-dignus",
+   "category": "latin",
+   "level": 3,
+   "question": "What does “Domine, non sum dignus” mean?",
+   "options": [
+    "Lord, I am not worthy",
+    "Lord, I believe",
+    "Lord, hear my prayer",
+    "Lord, have mercy"
+   ],
+   "answer": 0,
+   "explanation": "The words are the centurion’s, said before Communion.",
+   "source": "Matthew 8:8",
+   "link": "/bible/matthew/8"
+  },
+  {
+   "id": "latin-te-deum-laudamus",
+   "category": "latin",
+   "level": 3,
+   "question": "What does “Te Deum laudamus” mean?",
+   "options": [
+    "We thank thee, O God",
+    "We praise thee, O God",
+    "We bless thee, O God",
+    "We adore thee, O God"
+   ],
+   "answer": 1,
+   "explanation": "Laudamus is “we praise”, from laus, “praise”.",
+   "source": "Traditional hymn",
+   "link": "/latin/te-deum"
+  },
+  {
+   "id": "latin-benedicamus",
+   "category": "latin",
+   "level": 3,
+   "question": "What does “Benedicamus Domino” mean?",
+   "options": [
+    "Let us bless the Lord",
+    "We thank the Lord",
+    "Blessed be the Lord",
+    "Bless us, O Lord"
+   ],
+   "answer": 0,
+   "explanation": "It is an ancient dismissal, answered by “Deo gratias”, and ends many hours of the Divine Office.",
+   "source": "Traditional dismissal"
+  },
+  {
+   "id": "latin-exsultet",
+   "category": "latin",
+   "level": 4,
+   "question": "What is the Latin name of the Easter Proclamation sung at the Easter Vigil?",
+   "options": [
+    "Victimae paschali",
+    "Exsultet",
+    "Te Deum",
+    "Vexilla Regis"
+   ],
+   "answer": 1,
+   "explanation": "It begins “Exsultet iam angelica turba caelorum”: “Now let the angelic host of heaven rejoice”.",
+   "source": "Roman Missal, Easter Vigil"
+  },
+  {
+   "id": "latin-victimae",
+   "category": "latin",
+   "level": 4,
+   "question": "Which Latin sequence is sung on Easter Sunday?",
+   "options": [
+    "Victimae paschali laudes",
+    "Lauda Sion",
+    "Veni Sancte Spiritus",
+    "Dies irae"
+   ],
+   "answer": 0,
+   "explanation": "It is one of only four sequences kept in the reformed Missal (Veni Sancte Spiritus is the Pentecost sequence).",
+   "source": "Roman Missal, Easter Sunday",
+   "link": "/latin/victimae-paschali-laudes"
+  },
+  {
+   "id": "latin-veni-sancte",
+   "category": "latin",
+   "level": 4,
+   "question": "Which sequence is sung on Pentecost Sunday?",
+   "options": [
+    "Stabat Mater",
+    "Veni Sancte Spiritus",
+    "Lauda Sion",
+    "Victimae paschali laudes"
+   ],
+   "answer": 1,
+   "explanation": "It is called the “Golden Sequence”.",
+   "source": "Roman Missal, Pentecost",
+   "link": "/latin/veni-sancte-spiritus"
+  },
+  {
+   "id": "latin-stabat-mater",
+   "category": "latin",
+   "level": 4,
+   "question": "What do the opening words “Stabat Mater dolorosa” mean?",
+   "options": [
+    "The Mother wept in sorrow",
+    "Mary stood by the tomb",
+    "Mother of sorrows, pray for us",
+    "The sorrowful Mother stood"
+   ],
+   "answer": 3,
+   "explanation": "Stabat is “she was standing”: at the Cross.",
+   "source": "John 19:25",
+   "link": "/latin/stabat-mater"
+  },
+  {
+   "id": "latin-rorate",
+   "category": "latin",
+   "level": 4,
+   "question": "In which season is “Rorate caeli desuper” (“Drop down dew, ye heavens”) sung?",
+   "options": [
+    "Lent",
+    "Easter",
+    "Christmas",
+    "Advent"
+   ],
+   "answer": 3,
+   "explanation": "Its words come from Isaiah’s longing for the Saviour.",
+   "source": "Isaiah 45:8",
+   "link": "/latin/rorate-caeli"
+  },
+  {
+   "id": "latin-parce-domine",
+   "category": "latin",
+   "level": 4,
+   "question": "In which season is “Parce, Domine” (“Spare, O Lord, spare thy people”) sung?",
+   "options": [
+    "Easter",
+    "Advent",
+    "Lent",
+    "Christmas"
+   ],
+   "answer": 2,
+   "explanation": "Its refrain comes from the prophet Joel’s call to repentance.",
+   "source": "Joel 2:17",
+   "link": "/latin/parce-domine"
+  },
+  {
+   "id": "latin-ubi-caritas",
+   "category": "latin",
+   "level": 4,
+   "question": "What does “Ubi caritas et amor, Deus ibi est” mean?",
+   "options": [
+    "God is love and charity",
+    "Love one another as God loves",
+    "Charity is the greatest gift",
+    "Where charity and love are, God is there"
+   ],
+   "answer": 3,
+   "explanation": "It is sung on Holy Thursday, traditionally at the washing of feet.",
+   "source": "1 John 4:16",
+   "link": "/latin/ubi-caritas"
+  },
+  {
+   "id": "latin-introibo",
+   "category": "latin",
+   "level": 4,
+   "question": "What does “Introibo ad altare Dei” mean?",
+   "options": [
+    "I will build an altar to God",
+    "I will go up to the house of God",
+    "I will praise the altar of God",
+    "I will go in to the altar of God"
+   ],
+   "answer": 3,
+   "explanation": "These words of Psalm 42 (Douay) began the prayers at the foot of the altar in the old Mass.",
+   "source": "Psalm 43:4 (Douay: 42:4)",
+   "link": "/bible/psalms/42"
+  },
+  {
+   "id": "latin-paraclitus",
+   "category": "latin",
+   "level": 5,
+   "question": "In the Veni Creator Spiritus, the Spirit is called “Paraclitus”. What does Paraclete mean?",
+   "options": [
+    "Giver of life",
+    "Advocate or Comforter",
+    "Breath",
+    "Creator"
+   ],
+   "answer": 1,
+   "explanation": "It comes from the Greek parakletos, “one called to one’s side”.",
+   "source": "John 14:16",
+   "link": "/latin/veni-creator-spiritus"
+  },
+  {
+   "id": "latin-dies-irae",
+   "category": "latin",
+   "level": 5,
+   "question": "What is the “Dies irae”?",
+   "options": [
+    "A sequence on the Last Judgment, long sung at Requiem Masses",
+    "The Easter sequence",
+    "A Christmas hymn",
+    "A Marian antiphon"
+   ],
+   "answer": 0,
+   "explanation": "“Day of wrath” was in the funeral Mass until 1970; it is now a hymn for the last weeks of the year.",
+   "source": "Liturgy of the Hours, 34th week"
+  },
+  {
+   "id": "latin-qui-tollis",
+   "category": "latin",
+   "level": 5,
+   "question": "In the Gloria, what does “Qui tollis peccata mundi” mean?",
+   "options": [
+    "Who died for the sins of the world",
+    "Who takest away the sins of the world",
+    "Who conquered the sin of the world",
+    "Who forgives the sins of his people"
+   ],
+   "answer": 1,
+   "explanation": "Tollis is from tollere, “to lift up, to take away”.",
+   "source": "John 1:29",
+   "link": "/latin/gloria"
+  },
+  {
+   "id": "latin-incarnatus-bow",
+   "category": "latin",
+   "level": 5,
+   "question": "What do the people traditionally do at “Et incarnatus est” in the Creed?",
+   "options": [
+    "Strike the breast",
+    "Stand with arms raised",
+    "Bow (genuflect on Christmas and the Annunciation)",
+    "Make the sign of the cross"
+   ],
+   "answer": 2,
+   "explanation": "The bow honours the Incarnation, “And was incarnate by the Holy Ghost of the Virgin Mary”.",
+   "source": "General Instruction of the Roman Missal 137",
+   "link": "/latin/credo"
+  },
+  {
+   "id": "latin-lauda-sion",
+   "category": "latin",
+   "level": 5,
+   "question": "Which feast’s sequence begins “Lauda Sion Salvatorem”?",
+   "options": [
+    "Easter",
+    "Our Lady of Sorrows",
+    "Pentecost",
+    "Corpus Christi"
+   ],
+   "answer": 3,
+   "explanation": "St Thomas Aquinas wrote it for the Office and Mass of Corpus Christi.",
+   "source": "Roman Missal, Corpus Christi"
+  },
+  {
+   "id": "latin-vexilla-regis",
+   "category": "latin",
+   "level": 5,
+   "question": "What does “Vexilla Regis prodeunt” mean?",
+   "options": [
+    "The King’s cross is raised",
+    "The standards of Rome fall",
+    "The banners of the King go forth",
+    "The King comes in glory"
+   ],
+   "answer": 2,
+   "explanation": "Venantius Fortunatus wrote it in 569 for a relic of the True Cross; it is sung in Holy Week.",
+   "source": "Venantius Fortunatus, 569"
+  },
+  {
+   "id": "latin-cernui",
+   "category": "latin",
+   "level": 5,
+   "question": "In the Tantum ergo, “veneremur cernui”: what does “cernui” mean?",
+   "options": [
+    "Bowing low",
+    "Joyfully",
+    "Together",
+    "In silence"
+   ],
+   "answer": 0,
+   "explanation": "The line means “let us venerate, bowing low”.",
+   "source": "Pange lingua, verse 5",
+   "link": "/latin/tantum-ergo"
+  },
+  {
+   "id": "latin-asperges",
+   "category": "latin",
+   "level": 5,
+   "question": "When is the “Asperges me” sung?",
+   "options": [
+    "At funerals",
+    "At Benediction",
+    "At the sprinkling of holy water before Sunday Mass",
+    "At Communion"
+   ],
+   "answer": 2,
+   "explanation": "It takes its words from Psalm 50 (Douay): “Thou shalt sprinkle me with hyssop”. In Eastertide the “Vidi aquam” is sung instead.",
+   "source": "Psalm 51:9 (Douay: 50:9)",
+   "link": "/latin/asperges-me"
+  },
+  {
+   "id": "teaching-seven-sacraments",
+   "category": "teaching",
+   "level": 1,
+   "question": "How many sacraments are there?",
+   "options": [
+    "Ten",
+    "Three",
+    "Five",
+    "Seven"
+   ],
+   "answer": 3,
+   "explanation": "Baptism, Confirmation, the Eucharist, Penance, Anointing of the Sick, Holy Orders and Matrimony.",
+   "source": "CCC 1113"
+  },
+  {
+   "id": "teaching-baptism-first",
+   "category": "teaching",
+   "level": 1,
+   "question": "Which sacrament is the first, the door to the others?",
+   "options": [
+    "Confirmation",
+    "Baptism",
+    "Matrimony",
+    "The Eucharist"
+   ],
+   "answer": 1,
+   "explanation": "Baptism frees from sin, makes us children of God and members of the Church.",
+   "source": "CCC 1213"
+  },
+  {
+   "id": "teaching-trinity-persons",
+   "category": "teaching",
+   "level": 1,
+   "question": "How many Persons are there in the one God?",
+   "options": [
+    "One",
+    "Four",
+    "Three",
+    "Two"
+   ],
+   "answer": 2,
+   "explanation": "One God in three Persons: Father, Son and Holy Spirit. This is the central mystery of the faith.",
+   "source": "CCC 234, 253"
+  },
+  {
+   "id": "teaching-advent-season",
+   "category": "teaching",
+   "level": 1,
+   "question": "Which season prepares for Christmas?",
+   "options": [
+    "Eastertide",
+    "Ordinary Time",
+    "Advent",
+    "Lent"
+   ],
+   "answer": 2,
+   "explanation": "Advent’s four weeks prepare for Christ’s coming at Christmas and at the end of time.",
+   "source": "CCC 524"
+  },
+  {
+   "id": "teaching-ten-commandments",
+   "category": "teaching",
+   "level": 1,
+   "question": "How many Commandments did God give to Moses on Sinai?",
+   "options": [
+    "Five",
+    "Twelve",
+    "Seven",
+    "Ten"
+   ],
+   "answer": 3,
+   "explanation": "They were written on two tablets of stone; Jesus summed them up in love of God and of neighbour.",
+   "source": "Exodus 20; CCC 2056",
+   "link": "/bible/exodus/20"
+  },
+  {
+   "id": "teaching-sunday-mass",
+   "category": "teaching",
+   "level": 1,
+   "question": "On which day are Catholics bound to attend Mass each week?",
+   "options": [
+    "Sunday",
+    "Wednesday",
+    "Friday",
+    "Saturday"
+   ],
+   "answer": 0,
+   "explanation": "Sunday is the day of the Resurrection; a Mass on Saturday evening also fulfils the obligation.",
+   "source": "CCC 2180; Canon 1248"
+  },
+  {
+   "id": "teaching-lent-forty",
+   "category": "teaching",
+   "level": 1,
+   "question": "Which season of forty days prepares for Easter?",
+   "options": [
+    "Lent",
+    "Ordinary Time",
+    "Pentecost",
+    "Advent"
+   ],
+   "answer": 0,
+   "explanation": "Lent recalls Jesus’ forty days in the desert and is a time of prayer, fasting and almsgiving.",
+   "source": "CCC 540"
+  },
+  {
+   "id": "teaching-communion-body",
+   "category": "teaching",
+   "level": 1,
+   "question": "What do Catholics receive in Holy Communion?",
+   "options": [
+    "A sign of friendship only",
+    "A symbol of Christ only",
+    "The Body and Blood of Christ",
+    "Blessed bread"
+   ],
+   "answer": 2,
+   "explanation": "Christ is truly, really and substantially present, body and blood, soul and divinity.",
+   "source": "CCC 1374"
+  },
+  {
+   "id": "teaching-theological-virtues",
+   "category": "teaching",
+   "level": 2,
+   "question": "Which are the three theological virtues?",
+   "options": [
+    "Prudence, justice and fortitude",
+    "Faith, hope and charity",
+    "Love, joy and peace",
+    "Wisdom, understanding and counsel"
+   ],
+   "answer": 1,
+   "explanation": "They are called theological because they come from God and lead us to him.",
+   "source": "1 Corinthians 13:13; CCC 1813",
+   "link": "/bible/1-corinthians/13"
+  },
+  {
+   "id": "teaching-violet-lent",
+   "category": "teaching",
+   "level": 2,
+   "question": "Which liturgical colour is worn in Advent and Lent?",
+   "options": [
+    "Red",
+    "Green",
+    "White",
+    "Violet"
+   ],
+   "answer": 3,
+   "explanation": "Violet is the colour of preparation and penance; rose may be worn on Gaudete and Laetare Sundays.",
+   "source": "General Instruction of the Roman Missal 346"
+  },
+  {
+   "id": "teaching-ash-wednesday",
+   "category": "teaching",
+   "level": 2,
+   "question": "What does the Church ask of Catholics aged 18 to 59 on Ash Wednesday?",
+   "options": [
+    "Nothing beyond Mass",
+    "To fast and to abstain from meat",
+    "Only to abstain from meat",
+    "Only to fast"
+   ],
+   "answer": 1,
+   "explanation": "Fasting binds from 18 to 59; abstinence from meat binds from age 14. Good Friday is the same.",
+   "source": "Canons 1251–1252",
+   "link": "/calendar"
+  },
+  {
+   "id": "teaching-holy-orders",
+   "category": "teaching",
+   "level": 2,
+   "question": "Through which sacrament does a man become a deacon, priest or bishop?",
+   "options": [
+    "Matrimony",
+    "Holy Orders",
+    "Confirmation",
+    "Anointing of the Sick"
+   ],
+   "answer": 1,
+   "explanation": "Holy Orders has three degrees: bishop, priest and deacon.",
+   "source": "CCC 1536"
+  },
+  {
+   "id": "teaching-four-marks",
+   "category": "teaching",
+   "level": 2,
+   "question": "What are the four marks of the Church, named in the Creed?",
+   "options": [
+    "One, holy, catholic and apostolic",
+    "Faithful, holy, ancient and universal",
+    "Holy, eternal, catholic and visible",
+    "One, true, Roman and apostolic"
+   ],
+   "answer": 0,
+   "explanation": "The Nicene Creed confesses “one, holy, catholic and apostolic Church”.",
+   "source": "CCC 811",
+   "link": "/latin/credo"
+  },
+  {
+   "id": "teaching-character-once",
+   "category": "teaching",
+   "level": 2,
+   "question": "Which three sacraments can be received only once, because they mark the soul for ever?",
+   "options": [
+    "Baptism, Confirmation and Holy Orders",
+    "Confirmation, Penance and Holy Orders",
+    "Baptism, the Eucharist and Matrimony",
+    "Baptism, Penance and Anointing"
+   ],
+   "answer": 0,
+   "explanation": "These three confer an indelible “character”.",
+   "source": "CCC 1121"
+  },
+  {
+   "id": "teaching-immaculate-conception",
+   "category": "teaching",
+   "level": 2,
+   "question": "What does the Immaculate Conception refer to?",
+   "options": [
+    "The angel’s announcement to Mary",
+    "Mary taken into heaven",
+    "Jesus conceived without a human father",
+    "Mary conceived without original sin"
+   ],
+   "answer": 3,
+   "explanation": "It is often confused with the Virgin Birth. It concerns Mary’s own conception, in her mother’s womb.",
+   "source": "CCC 490–492"
+  },
+  {
+   "id": "teaching-catholic-universal",
+   "category": "teaching",
+   "level": 2,
+   "question": "What does the word “catholic” mean?",
+   "options": [
+    "Ancient",
+    "Universal",
+    "Holy",
+    "Roman"
+   ],
+   "answer": 1,
+   "explanation": "The Church is catholic because Christ is present in her and she is sent to the whole human race.",
+   "source": "CCC 830–831"
+  },
+  {
+   "id": "teaching-cardinal-virtues",
+   "category": "teaching",
+   "level": 3,
+   "question": "Which are the four cardinal virtues?",
+   "options": [
+    "Prudence, justice, fortitude and temperance",
+    "Wisdom, courage, piety and patience",
+    "Faith, hope, charity and justice",
+    "Humility, obedience, poverty and chastity"
+   ],
+   "answer": 0,
+   "explanation": "“Cardinal” comes from cardo, “hinge”: the other moral virtues turn on them.",
+   "source": "Wisdom 8:7; CCC 1805",
+   "link": "/bible/wisdom/8"
+  },
+  {
+   "id": "teaching-corporal-works",
+   "category": "teaching",
+   "level": 3,
+   "question": "How many corporal works of mercy are there?",
+   "options": [
+    "Twelve",
+    "Ten",
+    "Seven",
+    "Five"
+   ],
+   "answer": 2,
+   "explanation": "Feed the hungry, give drink to the thirsty, clothe the naked, shelter the homeless, visit the sick, visit the imprisoned and bury the dead. There are seven spiritual works too.",
+   "source": "Matthew 25:31–46; CCC 2447",
+   "link": "/bible/matthew/25"
+  },
+  {
+   "id": "teaching-transubstantiation",
+   "category": "teaching",
+   "level": 3,
+   "question": "What is the change of the bread and wine into Christ’s Body and Blood called?",
+   "options": [
+    "Incarnation",
+    "Consubstantiation",
+    "Transfiguration",
+    "Transubstantiation"
+   ],
+   "answer": 3,
+   "explanation": "The whole substance of the bread and wine becomes Christ’s Body and Blood; only the appearances remain.",
+   "source": "Council of Trent, Session 13; CCC 1376"
+  },
+  {
+   "id": "teaching-initiation",
+   "category": "teaching",
+   "level": 3,
+   "question": "Which are the three sacraments of Christian initiation?",
+   "options": [
+    "Penance, the Eucharist and Anointing",
+    "Baptism, Penance and the Eucharist",
+    "Baptism, Confirmation and Matrimony",
+    "Baptism, Confirmation and the Eucharist"
+   ],
+   "answer": 3,
+   "explanation": "Together they lay the foundations of the Christian life.",
+   "source": "CCC 1212"
+  },
+  {
+   "id": "teaching-annual-confession",
+   "category": "teaching",
+   "level": 3,
+   "question": "How often, at least, must Catholics confess their serious sins?",
+   "options": [
+    "Once a month",
+    "Once in a lifetime",
+    "Once a year",
+    "Every Easter and Christmas"
+   ],
+   "answer": 2,
+   "explanation": "This precept of the Church sets the minimum; frequent confession is encouraged.",
+   "source": "Canon 989; CCC 2042",
+   "link": "/confession"
+  },
+  {
+   "id": "teaching-last-things",
+   "category": "teaching",
+   "level": 3,
+   "question": "What are the “Four Last Things”?",
+   "options": [
+    "Death, purgatory, heaven and hell",
+    "Death, judgment, heaven and hell",
+    "Faith, hope, charity and grace",
+    "Birth, life, death and resurrection"
+   ],
+   "answer": 1,
+   "explanation": "Christian tradition has long meditated on these four, the “last things”.",
+   "source": "CCC 1020–1060"
+  },
+  {
+   "id": "teaching-magisterium",
+   "category": "teaching",
+   "level": 3,
+   "question": "What is the Magisterium?",
+   "options": [
+    "The teaching office of the pope and the bishops in communion with him",
+    "The Church’s code of laws",
+    "The Vatican’s library",
+    "The college of cardinals"
+   ],
+   "answer": 0,
+   "explanation": "It serves the Word of God, teaching only what has been handed on.",
+   "source": "CCC 85–86"
+  },
+  {
+   "id": "teaching-purgatory",
+   "category": "teaching",
+   "level": 3,
+   "question": "What is purgatory, as the Church teaches it?",
+   "options": [
+    "Where the Old Testament just awaited Christ",
+    "A final purification for those who die in God’s friendship",
+    "A place for unbaptised infants",
+    "A second chance for those who rejected God"
+   ],
+   "answer": 1,
+   "explanation": "All in purgatory are assured of heaven; the Church prays for them. Limbo is a theological hypothesis, not doctrine.",
+   "source": "CCC 1030–1032"
+  },
+  {
+   "id": "teaching-revelation-handed",
+   "category": "teaching",
+   "level": 4,
+   "question": "Through what, the Church teaches, is divine revelation handed on?",
+   "options": [
+    "Tradition alone",
+    "Private revelations",
+    "Scripture alone",
+    "Sacred Scripture and Sacred Tradition"
+   ],
+   "answer": 3,
+   "explanation": "Scripture and Tradition flow from the same source; the Magisterium interprets them.",
+   "source": "Dei Verbum 9–10; CCC 80–82"
+  },
+  {
+   "id": "teaching-mortal-sin",
+   "category": "teaching",
+   "level": 4,
+   "question": "What three conditions make a sin mortal?",
+   "options": [
+    "Grave matter, full knowledge and deliberate consent",
+    "Grave matter, a witness and repetition",
+    "Grave matter, public scandal and consent",
+    "Full knowledge, intent to harm and lack of sorrow"
+   ],
+   "answer": 0,
+   "explanation": "All three must be present together.",
+   "source": "CCC 1857–1859"
+  },
+  {
+   "id": "teaching-seal-confession",
+   "category": "teaching",
+   "level": 4,
+   "question": "What is the “seal of confession”?",
+   "options": [
+    "The priest’s ring",
+    "The priest may never reveal what is confessed",
+    "The penitent’s promise to amend",
+    "The blessing at the end of confession"
+   ],
+   "answer": 1,
+   "explanation": "The seal admits no exception; a priest who breaks it directly is excommunicated.",
+   "source": "Canons 983, 1386; CCC 1467",
+   "link": "/confession"
+  },
+  {
+   "id": "teaching-indulgence",
+   "category": "teaching",
+   "level": 4,
+   "question": "What is an indulgence?",
+   "options": [
+    "A remission of the temporal punishment due to sins already forgiven",
+    "A payment for a Mass",
+    "Permission to commit a sin",
+    "Forgiveness of mortal sin without confession"
+   ],
+   "answer": 0,
+   "explanation": "Indulgences draw on the merits of Christ and the saints; they never forgive the guilt of sin.",
+   "source": "CCC 1471"
+  },
+  {
+   "id": "teaching-sacrosanctum",
+   "category": "teaching",
+   "level": 4,
+   "question": "Which Vatican II document is the Constitution on the Sacred Liturgy?",
+   "options": [
+    "Lumen Gentium",
+    "Dei Verbum",
+    "Sacrosanctum Concilium",
+    "Gaudium et Spes"
+   ],
+   "answer": 2,
+   "explanation": "Issued in 1963, it called for the “full, conscious and active participation” of the faithful.",
+   "source": "Sacrosanctum Concilium 14"
+  },
+  {
+   "id": "teaching-seven-gifts",
+   "category": "teaching",
+   "level": 4,
+   "question": "How many gifts of the Holy Spirit are there?",
+   "options": [
+    "Nine",
+    "Seven",
+    "Twelve",
+    "Three"
+   ],
+   "answer": 1,
+   "explanation": "Wisdom, understanding, counsel, fortitude, knowledge, piety and fear of the Lord.",
+   "source": "Isaiah 11:2–3; CCC 1831",
+   "link": "/bible/isaiah/11"
+  },
+  {
+   "id": "teaching-twelve-fruits",
+   "category": "teaching",
+   "level": 4,
+   "question": "How many fruits of the Holy Spirit does the Church’s tradition list?",
+   "options": [
+    "Nine",
+    "Seven",
+    "Ten",
+    "Twelve"
+   ],
+   "answer": 3,
+   "explanation": "The tradition follows the Vulgate of Galatians 5:22–23, which names twelve; the Greek names nine.",
+   "source": "CCC 1832",
+   "link": "/bible/galatians/5"
+  },
+  {
+   "id": "teaching-lumen-gentium",
+   "category": "teaching",
+   "level": 4,
+   "question": "Which Vatican II document is the Dogmatic Constitution on the Church?",
+   "options": [
+    "Dei Verbum",
+    "Gaudium et Spes",
+    "Sacrosanctum Concilium",
+    "Lumen Gentium"
+   ],
+   "answer": 3,
+   "explanation": "Its title, “Light of the nations”, refers to Christ.",
+   "source": "Lumen Gentium, 1964"
+  },
+  {
+   "id": "teaching-hypostatic-union",
+   "category": "teaching",
+   "level": 5,
+   "question": "What is the union of Christ’s divine and human natures in one Person called?",
+   "options": [
+    "Transubstantiation",
+    "The hypostatic union",
+    "Kenosis",
+    "Perichoresis"
+   ],
+   "answer": 1,
+   "explanation": "Christ is one Person, the Son of God, truly God and truly man.",
+   "source": "Council of Chalcedon; CCC 468–470"
+  },
+  {
+   "id": "teaching-filioque",
+   "category": "teaching",
+   "level": 5,
+   "question": "What is the word in the Latin Creed saying the Holy Spirit proceeds from the Father “and the Son”?",
+   "options": [
+    "Filioque",
+    "Homoousios",
+    "Kenosis",
+    "Theotokos"
+   ],
+   "answer": 0,
+   "explanation": "Its addition to the Creed in the West has long been a point of dispute with the Orthodox.",
+   "source": "CCC 246–248",
+   "link": "/latin/credo"
+  },
+  {
+   "id": "teaching-ex-opere-operato",
+   "category": "teaching",
+   "level": 5,
+   "question": "What does it mean that sacraments work “ex opere operato”?",
+   "options": [
+    "They act only at a Sunday Mass",
+    "They act only if the recipient feels moved",
+    "They act by the rite itself, not by the minister’s holiness",
+    "They act only through a holy minister"
+   ],
+   "answer": 2,
+   "explanation": "Christ acts in the sacraments; their fruit in the recipient still depends on his dispositions.",
+   "source": "CCC 1128"
+  },
+  {
+   "id": "teaching-lex-orandi",
+   "category": "teaching",
+   "level": 5,
+   "question": "What does “lex orandi, lex credendi” mean?",
+   "options": [
+    "The Church’s law governs prayer",
+    "Prayer without belief is empty",
+    "The law of prayer is the law of belief",
+    "Pray as you believe, believe as you pray"
+   ],
+   "answer": 2,
+   "explanation": "The Church’s liturgy expresses her faith: she believes as she prays.",
+   "source": "CCC 1124"
+  },
+  {
+   "id": "teaching-sensus-fidei",
+   "category": "teaching",
+   "level": 5,
+   "question": "What is the “sensus fidei”?",
+   "options": [
+    "The supernatural sense of faith of the whole People of God",
+    "A papal declaration",
+    "A vote of the bishops",
+    "A private feeling of certainty"
+   ],
+   "answer": 0,
+   "explanation": "The whole body of the faithful, anointed by the Spirit, cannot err in belief when it agrees in faith and morals.",
+   "source": "Lumen Gentium 12; CCC 92"
+  },
+  {
+   "id": "teaching-dei-verbum",
+   "category": "teaching",
+   "level": 5,
+   "question": "Which Vatican II document is the Dogmatic Constitution on Divine Revelation?",
+   "options": [
+    "Lumen Gentium",
+    "Dignitatis Humanae",
+    "Sacrosanctum Concilium",
+    "Dei Verbum"
+   ],
+   "answer": 3,
+   "explanation": "Promulgated in 1965, it treats Scripture, Tradition and the Magisterium.",
+   "source": "Dei Verbum, 1965"
+  },
+  {
+   "id": "teaching-double-effect",
+   "category": "teaching",
+   "level": 5,
+   "question": "What does the principle of double effect allow?",
+   "options": [
+    "Doing evil so that good may come of it",
+    "Any act with good intentions",
+    "A good act with a foreseen bad side effect, if the bad effect is not intended and there is proportionate reason",
+    "Two sins cancelling each other out"
+   ],
+   "answer": 2,
+   "explanation": "St Thomas used it for self-defence. A good end never justifies an evil means.",
+   "source": "CCC 2263; CCC 1756"
+  },
+  {
+   "id": "teaching-concupiscence",
+   "category": "teaching",
+   "level": 5,
+   "question": "What is concupiscence?",
+   "options": [
+    "A grave sin of pride",
+    "A sin committed in thought only",
+    "The inclination to sin that remains after Baptism",
+    "Sin against the Holy Spirit"
+   ],
+   "answer": 2,
+   "explanation": "Baptism takes away original sin, but this inclination remains for us to struggle against with grace. It is not itself a sin.",
+   "source": "CCC 1264, 1426"
+  }
+ ]
+}
