@@ -1,14 +1,17 @@
 import data from '@/data/plans.json'
 import { addDays, dayNumber } from './date'
+import { easterSunday } from './easter'
 import { firstSundayOfAdvent } from './seasons'
 
-// Units 104–105: seasonal plans (/plans). A plan is a list of days in data/plans.json, each
-// with a passage, a prayer id and a line of our own, laid on the calendar of a given year.
-// Everything is offline; a visitor's ticks are kept in their browser only (PlanProgress).
+// Units 104–105: seasonal plans (/plans), Advent and Lent. A plan is a list of days in
+// data/plans.json, each with a passage, a prayer id and a line of our own, laid on the
+// calendar of a given year. Everything is offline; a visitor's ticks are kept in their
+// browser only (PlanChecklist).
 
-export type PlanEntry = { read: string; prayer: string; line: string }
+/** `more`: an extra link of ours for the day, such as /confession. */
+export type PlanEntry = { read: string; prayer: string; line: string; more?: { href: string; label: string } }
 export type Plan = { id: PlanId; title: string; season: string; summary: string; days: PlanEntry[] }
-export type PlanId = 'advent'
+export type PlanId = 'advent' | 'lent'
 export type PlanDay = { day: number; date: Date; entry: PlanEntry }
 
 const PLANS = data.plans as Record<PlanId, Omit<Plan, 'id'>>
@@ -22,6 +25,11 @@ export function planById(id: string): Plan | null {
 /** The days of the plan in `year`, in order, with their dates. */
 export function planDays(id: PlanId, year: number): PlanDay[] {
   const { days } = PLANS[id]
+  if (id === 'lent') {
+    // Ash Wednesday (Easter − 46) to Holy Saturday: 46 days, one entry each.
+    const start = addDays(easterSunday(year), -46)
+    return days.map((entry, i) => ({ day: i + 1, date: addDays(start, i), entry }))
+  }
   // Advent runs from its first Sunday to Christmas Eve: 22 to 28 days. The last 8 entries
   // always fall on December 17–24 (the O Antiphons); a shorter Advent skips entries before them.
   const start = firstSundayOfAdvent(year)

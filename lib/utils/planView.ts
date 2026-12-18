@@ -22,6 +22,7 @@ export function checklistDay({ day, date, entry }: PlanDay, note?: string): Chec
     prayer: prayer && { title: prayer.title, text: prayer.text },
     line: entry.line,
     quiz: book ? { href: `/learn?book=${book.slug}`, label: `A quiz on ${book.name}` } : { href: '/quiz', label: 'Today’s quiz' },
+    ...(entry.more ? { more: entry.more } : {}),
     ...(note ? { note } : {}),
   }
 }
