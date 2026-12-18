@@ -210,7 +210,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 67 — Zephaniah (Sophonias).** (S) `/bible/zephaniah`
 - [x] **Unit 68 — Haggai (Aggeus).** (S) `/bible/haggai`
 - [x] **Unit 69 — Zechariah (Zacharias).** (S) `/bible/zechariah`
-- [ ] **Unit 70 — Malachi (Malachias).** (S) `/bible/malachi`
+- [x] **Unit 70 — Malachi (Malachias).** (S) `/bible/malachi`
 - [ ] **Unit 71 — 1 Maccabees (1 Machabees).** (S) `/bible/1-maccabees`
 - [ ] **Unit 72 — 2 Maccabees (2 Machabees).** (S) `/bible/2-maccabees`
 - [ ] **Unit 73 — Matthew.** (S) `/bible/matthew`
