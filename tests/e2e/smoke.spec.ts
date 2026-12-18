@@ -243,7 +243,7 @@ test('the Latin page finds a hymn and shows it beside the English, which can be 
   await page.goto('/')
   await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Latin' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Learn Latin' })).toBeVisible()
-  await page.getByLabel('Search prayers and hymns').fill('puer')
+  await page.getByLabel('Search prayers and hymns').fill('assumpsit')
   await expect(page.getByText(/^1 match$/)).toBeVisible()
   await page.getByRole('link', { name: 'Puer natus in Bethlehem' }).click()
   await expect(page).toHaveURL(/\/latin\/puer-natus-in-bethlehem$/)
