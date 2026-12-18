@@ -20,7 +20,8 @@ export default async function WidgetsPage() {
   const date = todayInZone()
   const { bundle } = await getTodayBundle(date)
   const { liturgical, readings, saint: saints, rosary, history } = bundle
-  const saint = saints[0]
+  // On a weekday the first entry is the day itself; show a saint Vatican News names instead.
+  const saint = saints.find(s => s.kind !== 'day') ?? saints[0]
   const gospel = gospelRef(readings)
   const event = history[0]
 

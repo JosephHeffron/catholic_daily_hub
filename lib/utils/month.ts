@@ -68,3 +68,8 @@ export function monthCalendar(year: number, month: number): MonthDay[] {
   }
   return days
 }
+
+/** A day is listed when something is on it: any celebration above a plain weekday, a holy day, a fast or the start of a season. */
+export function isMarked(day: MonthDay): boolean {
+  return day.liturgical.rank !== 'feria' || Boolean(day.holyDay || day.fasting || day.seasonStart)
+}

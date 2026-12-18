@@ -51,3 +51,33 @@ export const DIFFICULTY_LEVELS: Record<Difficulty, number[]> = {
   mixed: [1, 2, 3, 4, 5],
 }
 
+
+/** Learn's quiz lengths. */
+export const LEARN_LENGTHS = [5, 10, 15, 20] as const
+export type LearnLength = (typeof LEARN_LENGTHS)[number]
+
+export const DIFFICULTY_LABELS: Record<Difficulty, string> = {
+  easy: 'Easy',
+  medium: 'Medium',
+  hard: 'Hard',
+  mixed: 'Mixed',
+}
+
+/** Learn's choices (validated again on the server by lib/quiz/learn.ts). */
+export type LearnSettings = { categories: CategoryId[]; length: LearnLength; difficulty: Difficulty }
+
+export const DEFAULT_SETTINGS: LearnSettings = { categories: [...CATEGORY_IDS], length: 10, difficulty: 'mixed' }
+
+/** Stored settings, or the defaults if they are missing or malformed. */
+export function parseSettings(raw: unknown): LearnSettings {
+  if (!raw || typeof raw !== 'object') return DEFAULT_SETTINGS
+  const s = raw as Record<string, unknown>
+  const categories = Array.isArray(s.categories)
+    ? CATEGORY_IDS.filter(id => (s.categories as unknown[]).includes(id))
+    : []
+  const length = (LEARN_LENGTHS as readonly unknown[]).includes(s.length) ? (s.length as LearnLength) : DEFAULT_SETTINGS.length
+  const difficulty = (DIFFICULTIES as readonly unknown[]).includes(s.difficulty)
+    ? (s.difficulty as Difficulty)
+    : DEFAULT_SETTINGS.difficulty
+  return { categories: categories.length ? categories : DEFAULT_SETTINGS.categories, length, difficulty }
+}

@@ -34,7 +34,7 @@ Copy .env.example to .env.local and set values for your environment:
 - SOURCE_HOURS_BASE_URL=https://universalis.com
 - SITE_URL=            # absolute links in metadata, sitemap and RSS (default https://catholicdailyhub.vercel.app)
 - SENTRY_DSN=          # optional; when set, server errors are reported to Sentry (no visitor data)
-- ANTHROPIC_API_KEY=   # optional; /parishes reads Mass times with Claude (without it: pattern matching, less accurate)
+- ANTHROPIC_API_KEY=   # optional; /parishes reads Mass times, and the readings card writes its blurbs, with Claude (without it: pattern matching for times, Challoner’s chapter summaries for blurbs)
 
 ## Deploy to Vercel
 

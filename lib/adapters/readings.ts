@@ -3,7 +3,8 @@ import { toISODate } from '@/lib/utils/date'
 import { fetchWithTimeout } from '@/lib/utils/http'
 import { liturgicalSeasonForDate } from '@/lib/utils/seasons'
 import { isChallengePage, parseReadingsPage, usccbReadingsUrl, type ParsedReadings } from '@/lib/utils/usccb'
-import type { MassReadings } from '@/lib/types'
+import type { MassReadings, ReadingRef } from '@/lib/types'
+import { blurbFor } from '@/lib/readings/blurb'
 import { features } from '@/lib/config/features'
 import { sources } from '@/lib/config/sources'
 import reflections from '@/data/reflections.json'
@@ -58,6 +59,23 @@ async function fetchReadings(url: string): Promise<ParsedReadings | null> {
   return null
 }
 
+const BLURBED = new Set<ReadingRef['kind']>(['first', 'second', 'reading', 'psalm'])
+
+/** Adds our blurbs to the readings and the psalm (not the alleluia or the Gospel). Never throws. */
+export async function withBlurbs(refs: ReadingRef[]): Promise<ReadingRef[]> {
+  return Promise.all(
+    refs.map(async r => {
+      if (r.alternative || !BLURBED.has(r.kind)) return r
+      try {
+        const blurb = await blurbFor(r.ref)
+        return blurb ? { ...r, blurb } : r
+      } catch {
+        return r
+      }
+    }),
+  )
+}
+
 export async function getByDate(date: Date): Promise<MassReadings> {
   const key = `readings:${toISODate(date)}`
   const cached = await cacheGet<MassReadings>(key)
@@ -103,6 +121,8 @@ export async function getByDate(date: Date): Promise<MassReadings> {
       }
     }
   }
+
+  if (data.refs.length > 0) data = { ...data, refs: await withBlurbs(data.refs) }
 
   await cacheSet(key, data, ttl)
   return data

@@ -12,9 +12,16 @@ export default function AboutPage() {
       <h2>Sources & Licensing</h2>
       <ul>
         <li>Liturgical calendar: compatible public feeds or computed fallback.</li>
-        <li>Mass Readings: references and link to approved source; reflection is original.</li>
+        <li>
+          Mass Readings: references and link to approved source; reflection is original. The short introduction under each
+          reading and psalm is our own summary of the public-domain Douay–Rheims text, or Bishop Challoner’s chapter summary.
+        </li>
+        <li>Saints: on days with no saint in the US calendar, the names Vatican News lists for the date, linked to its page.</li>
         <li>Liturgy of the Hours: summaries when allowed, otherwise deep links.</li>
       </ul>
+      <p>
+        You can <a href="/install">add Catholic Daily Hub to your home screen</a> on iPhone, iPad and Android.
+      </p>
       <p>We welcome feedback and suggestions to improve this work.</p>
     </div>
   )

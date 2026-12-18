@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
 import { SerwistProvider } from '@serwist/turbopack/react'
 import { EB_Garamond } from 'next/font/google'
+import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
 import { liturgicalDayOffline } from '@/lib/utils/liturgicalDay'
 import { todayInZone } from '@/lib/utils/date'
@@ -65,7 +66,16 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             </header>
             <main id="main">{children}</main>
             <footer className="mt-16 text-sm text-muted">
-              <p>&copy; {new Date().getFullYear()} {SITE_NAME}</p>
+              <p>
+                &copy; {new Date().getFullYear()} {SITE_NAME} ·{' '}
+                <Link href="/install" className="underline underline-offset-4 hover:no-underline">
+                  Add to your home screen
+                </Link>{' '}
+                ·{' '}
+                <Link href="/about" className="underline underline-offset-4 hover:no-underline">
+                  About
+                </Link>
+              </p>
             </footer>
           </div>
         </SerwistProvider>
