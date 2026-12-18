@@ -5,6 +5,8 @@ import { dayNumber, toISODate } from '@/lib/utils/date'
 import { parseProgress, progressKey, toggleDay } from '@/lib/utils/planProgress'
 import { PLAN_IDS, planById, planDayFor, planDays, planYearFor } from '@/lib/utils/plans'
 import { prayerById } from '@/lib/utils/prayers'
+import { fastingFor } from '@/lib/utils/fasting'
+import { existsSync } from 'node:fs'
 
 describe('the plan data', () => {
   for (const id of PLAN_IDS) {
@@ -19,6 +21,15 @@ describe('the plan data', () => {
         expect(day.line).not.toMatch(/and with your spirit|consubstantial|through my most grievous fault/i)
       }
       expect(new Set(plan.days.map(d => d.read)).size).toBe(plan.days.length)
+    })
+    it(`${id}: every extra link is one of our pages`, () => {
+      for (const day of plan.days) {
+        if (!day.more) continue
+        const route = day.more.href === '/confession' ? 'app/confession/page.tsx' : day.more.href.startsWith('/rosary/') ? 'app/rosary/[set]/page.tsx' : null
+        expect(route, day.more.href).not.toBeNull()
+        expect(existsSync(route!)).toBe(true)
+        expect(['/confession', '/rosary/joyful', '/rosary/sorrowful', '/rosary/glorious', '/rosary/luminous']).toContain(day.more.href)
+      }
     })
   }
 
@@ -91,5 +102,51 @@ describe('plan progress', () => {
   it('ticks and unticks a day', () => {
     expect(toggleDay([1, 4], 2)).toEqual([1, 2, 4])
     expect(toggleDay([1, 2, 4], 2)).toEqual([1, 4])
+  })
+})
+
+describe('planDays (Lent)', () => {
+  it('runs 46 days from Ash Wednesday to Holy Saturday', () => {
+    const cases: Record<number, [string, string]> = { 2026: ['2026-02-18', '2026-04-04'], 2027: ['2027-02-10', '2027-03-27'], 2028: ['2028-03-01', '2028-04-15'] }
+    for (const [year, [first, last]] of Object.entries(cases)) {
+      const days = planDays('lent', Number(year))
+      expect(days).toHaveLength(46)
+      expect(toISODate(days[0].date)).toBe(first)
+      expect(toISODate(days.at(-1)!.date)).toBe(last)
+    }
+  })
+
+  it('puts the Sundays, Fridays and Holy Week where the lines say', () => {
+    for (let year = 2026; year <= 2040; year++) {
+      const days = planDays('lent', year)
+      expect(days[0].entry.line).toMatch(/^Ash Wednesday/)
+      expect(days[39].entry.line).toMatch(/^Palm Sunday/)
+      expect(days[39].date.getDay()).toBe(0)
+      expect(days[43].entry.line).toMatch(/^Holy Thursday/)
+      expect(days[44].entry.line).toMatch(/^Good Friday/)
+      for (const [i, n] of ['First', 'Second', 'Third', 'Fourth', 'Fifth'].entries()) {
+        expect(days[4 + 7 * i].entry.line).toMatch(new RegExp(`^${n} Sunday of Lent`))
+        expect(days[4 + 7 * i].date.getDay()).toBe(0)
+      }
+      // Every Friday is a day at the foot of the Cross.
+      for (const d of days.filter(d => d.date.getDay() === 5)) expect(d.entry.prayer).toBe('we-adore-thee')
+    }
+  })
+
+  it('falls on the US days of fasting and abstinence', () => {
+    const days = planDays('lent', 2027)
+    const fasts = days.filter(d => fastingFor(d.date)?.fast).map(d => d.day)
+    expect(fasts).toEqual([1, 45])
+    expect(days.filter(d => fastingFor(d.date)).length).toBeGreaterThanOrEqual(7)
+  })
+
+  it('is found by planDayFor, and next year’s shows after Holy Saturday', () => {
+    const p = planDayFor(new Date(2027, 1, 10))!
+    expect(p.plan.id).toBe('lent')
+    expect(p.day.day).toBe(1)
+    expect(p.total).toBe(46)
+    expect(planDayFor(new Date(2027, 2, 28))).toBeNull()
+    expect(planYearFor('lent', new Date(2027, 2, 27))).toBe(2027)
+    expect(planYearFor('lent', new Date(2027, 2, 28))).toBe(2028)
   })
 })

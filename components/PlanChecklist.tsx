@@ -12,6 +12,8 @@ export type ChecklistDay = {
   prayer: { title: string; text: string } | null
   line: string
   quiz: { href: string; label: string }
+  /** One of our pages for the day, e.g. /confession. */
+  more?: { href: string; label: string }
   /** Marks for the day, e.g. a fast. */
   note?: string
 }
@@ -99,6 +101,14 @@ export default function PlanChecklist({ id, year, days, today }: { id: string; y
                       </summary>
                       <p className="prayer mt-1 whitespace-pre-line">{d.prayer.text}</p>
                     </details>
+                  </li>
+                )}
+                {d.more && (
+                  <li>
+                    <span className="font-medium">Also: </span>
+                    <Link className="text-link underline hover:no-underline" href={d.more.href}>
+                      {d.more.label}
+                    </Link>
                   </li>
                 )}
                 <li>

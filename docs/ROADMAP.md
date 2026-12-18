@@ -257,7 +257,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
   - `/sunday/[yyyy]/[mm]/[dd]` (`/sunday` goes to the coming Sunday): the readings' links and blurbs, our reflection, a question for adults, a question for children and a family activity of our own by season, and the Gospel book's quiz.
 - [x] **Unit 104 — Seasonal plans and the Advent plan.** (M)
   - `/plans` and `/plans/[id]`: each day of the season has a prayer, a Bible chapter, a line of our own and a quiz link. A day is ticked off in `localStorage`, and Today links to the day during the season.
-- [ ] **Unit 105 — The Lent plan.** (S) Ash Wednesday to Holy Saturday, with the fasting days marked.
+- [x] **Unit 105 — The Lent plan.** (S) Ash Wednesday to Holy Saturday, with the fasting days marked.
 
 ## Not planned yet
 

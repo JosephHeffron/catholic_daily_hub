@@ -12,7 +12,7 @@ export const HIDEABLE_CARDS = [
   { id: 'news', label: 'Latest Catholic News' },
   { id: 'angelus', label: 'The Angelus' },
   { id: 'reminders', label: 'Reminders' },
-  { id: 'plan', label: 'Seasonal plan (Advent)' },
+  { id: 'plan', label: 'Seasonal plan (Advent, Lent)' },
   { id: 'hours', label: 'Liturgy of the Hours' },
   { id: 'history', label: 'On This Day in Church History' },
   { id: 'quote', label: 'Quote of the Day' },

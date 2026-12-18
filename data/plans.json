@@ -1,39 +1,440 @@
 {
-  "_note": "Seasonal plans (/plans), written for Catholic Daily Hub. Each day: a passage to read in our Douay–Rheims Bible (a citation in modern names, linked with bibleHref; give a chapter only where the Douay numbers verses differently), a prayer by its id in data/prayers.json, and one line of our own. Never paste Scripture text, the Lectionary or any copyrighted text here. Advent has 28 entries: the last 8 are always December 17–24 (the O Antiphons), and a shorter Advent leaves out entries from the middle.",
+  "_note": "Seasonal plans (/plans), written for Catholic Daily Hub. Each day: a passage to read in our Douay–Rheims Bible (a citation in modern names, linked with bibleHref; give a chapter only where the Douay numbers verses differently), a prayer by its id in data/prayers.json, and one line of our own. Never paste Scripture text, the Lectionary or any copyrighted text here. Lent has 46 entries, one per day from Ash Wednesday to Holy Saturday; `more` adds a link to one of our pages (/confession, /rosary/...). Advent has 28 entries: the last 8 are always December 17–24 (the O Antiphons), and a shorter Advent leaves out entries from the middle.",
   "plans": {
     "advent": {
       "title": "Advent: walking to Christmas",
       "season": "Advent",
       "summary": "A short passage, a prayer and a thought each day, from the first Sunday of Advent to Christmas Eve: the prophets' promises first, then the Gospels of the coming of Christ.",
       "days": [
-        { "read": "Isaiah 2", "prayer": "st-andrew-christmas-novena", "line": "Advent begins with a vision of peace: the nations coming to the mountain of the Lord. Ask for the grace to walk toward him this season." },
-        { "read": "Isaiah 7", "prayer": "alma-redemptoris-mater", "line": "God offers a sign even to a king who will not ask for one: a virgin's child, Emmanuel. Where are you slow to ask God for help?" },
-        { "read": "Isaiah 9", "prayer": "act-of-hope", "line": "A people in darkness see a great light. Name one dark place in your life and invite the light of Christ into it." },
-        { "read": "Isaiah 11", "prayer": "come-holy-spirit", "line": "From the stump of Jesse a shoot will grow, and the Spirit of the Lord will rest on him. Pray for one of the gifts of the Spirit today." },
-        { "read": "Isaiah 35", "prayer": "memorare", "line": "The desert blooms and the lame leap. God's coming makes all things new. What would you like him to make new in you?" },
-        { "read": "Isaiah 40", "prayer": "st-andrew-christmas-novena", "line": "Be comforted, my people; prepare the way of the Lord. Make one small path straight today: a call, an apology, a kindness." },
-        { "read": "Isaiah 52", "prayer": "act-of-faith", "line": "How beautiful are the feet of those who bring good news. Who brought the faith to you? Thank God for them by name." },
-        { "read": "Isaiah 60", "prayer": "alma-redemptoris-mater", "line": "Arise, be enlightened, for your light is come. Advent is a season of rising: from sleep, from sin, from discouragement." },
-        { "read": "Isaiah 61", "prayer": "come-holy-spirit", "line": "The Spirit sends the Anointed One to the poor, the broken-hearted and the captive. Jesus read these words of himself. Where is he sending you?" },
-        { "read": "Genesis 3", "prayer": "act-of-contrition", "line": "The first promise of a Saviour comes straight after the first sin. God's plan to rescue us is as old as our need for it." },
-        { "read": "Genesis 12", "prayer": "act-of-faith", "line": "Abraham leaves everything at God's word, and in him all nations will be blessed. What is God asking you to leave behind?" },
-        { "read": "Genesis 22", "prayer": "act-of-love", "line": "God will provide. Abraham's beloved son is spared; God will not spare his own Son, for love of us." },
-        { "read": "2 Samuel 7", "prayer": "st-andrew-christmas-novena", "line": "David wants to build God a house; God promises to build David a house and a kingdom without end. God is always more generous than we are." },
-        { "read": "Micah 5", "prayer": "memorare", "line": "Little Bethlehem, least among the clans, will give Israel its ruler. God chooses small places and small people. Do not despise your littleness." },
-        { "read": "Jeremiah 23", "prayer": "act-of-hope", "line": "God promises a righteous Branch from David, a shepherd who will gather the scattered flock. Pray for someone who has wandered from the Church." },
-        { "read": "Jeremiah 31", "prayer": "act-of-love", "line": "A new covenant, written on the heart. Ask God to write his law not on paper but in you." },
-        { "read": "Baruch 5", "prayer": "alma-redemptoris-mater", "line": "Put off the garment of mourning and put on the beauty of glory. Joy is coming; let yourself be glad." },
-        { "read": "Zephaniah 3", "prayer": "act-of-hope", "line": "The Lord your God is in your midst, and he will rejoice over you. Imagine God rejoicing over you, because he does." },
-        { "read": "Malachi 3", "prayer": "act-of-contrition", "line": "A messenger will prepare the way, and the Lord will come to his temple like a refiner's fire. Consider going to Confession before Christmas." },
-        { "read": "Matthew 3", "prayer": "come-holy-spirit", "line": "John the Baptist cries out in the desert: do penance, for the kingdom of heaven is at hand. Advent's great preacher points away from himself to Christ." },
-        { "read": "Matthew 1:1-17", "prayer": "st-andrew-christmas-novena", "line": "December 17: O Sapientia, O Wisdom. The great O Antiphons begin. Christ's family tree is full of saints and sinners alike: he came into a real family, and into ours." },
-        { "read": "Matthew 1:18-25", "prayer": "memorare", "line": "December 18: O Adonai, O Lord of Israel. Joseph obeys without a word recorded. Ask St Joseph to help you trust God's plan when it surprises you." },
-        { "read": "Luke 1:5-25", "prayer": "act-of-faith", "line": "December 19: O Radix Jesse, O Root of Jesse. Zachary doubts and falls silent. Make some silence today, and let God speak." },
-        { "read": "Luke 1:26-38", "prayer": "alma-redemptoris-mater", "line": "December 20: O Clavis David, O Key of David. Mary says yes, and the door between heaven and earth opens. Pray the Angelus today, slowly." },
-        { "read": "Luke 1:39-45", "prayer": "act-of-love", "line": "December 21: O Oriens, O Dayspring. Mary hurries to serve Elizabeth, carrying Christ with her. Bring Christ to someone today by serving them." },
-        { "read": "Luke 1:46-56", "prayer": "act-of-hope", "line": "December 22: O Rex Gentium, O King of the nations. Mary's song praises God who lifts up the lowly. Make your own list of what God has done for you." },
-        { "read": "Luke 1:57-66", "prayer": "st-andrew-christmas-novena", "line": "December 23: O Emmanuel, God with us. John is born and Zachary's tongue is loosed in praise. Tomorrow is Christmas Eve: what is still undone in your heart?" },
-        { "read": "Luke 1:67-79", "prayer": "morning-offering", "line": "December 24: the dawn from on high is about to break upon us. Tonight the waiting ends. Go to Mass, and welcome him." }
+        {
+          "read": "Isaiah 2",
+          "prayer": "st-andrew-christmas-novena",
+          "line": "Advent begins with a vision of peace: the nations coming to the mountain of the Lord. Ask for the grace to walk toward him this season."
+        },
+        {
+          "read": "Isaiah 7",
+          "prayer": "alma-redemptoris-mater",
+          "line": "God offers a sign even to a king who will not ask for one: a virgin's child, Emmanuel. Where are you slow to ask God for help?"
+        },
+        {
+          "read": "Isaiah 9",
+          "prayer": "act-of-hope",
+          "line": "A people in darkness see a great light. Name one dark place in your life and invite the light of Christ into it."
+        },
+        {
+          "read": "Isaiah 11",
+          "prayer": "come-holy-spirit",
+          "line": "From the stump of Jesse a shoot will grow, and the Spirit of the Lord will rest on him. Pray for one of the gifts of the Spirit today."
+        },
+        {
+          "read": "Isaiah 35",
+          "prayer": "memorare",
+          "line": "The desert blooms and the lame leap. God's coming makes all things new. What would you like him to make new in you?"
+        },
+        {
+          "read": "Isaiah 40",
+          "prayer": "st-andrew-christmas-novena",
+          "line": "Be comforted, my people; prepare the way of the Lord. Make one small path straight today: a call, an apology, a kindness."
+        },
+        {
+          "read": "Isaiah 52",
+          "prayer": "act-of-faith",
+          "line": "How beautiful are the feet of those who bring good news. Who brought the faith to you? Thank God for them by name."
+        },
+        {
+          "read": "Isaiah 60",
+          "prayer": "alma-redemptoris-mater",
+          "line": "Arise, be enlightened, for your light is come. Advent is a season of rising: from sleep, from sin, from discouragement."
+        },
+        {
+          "read": "Isaiah 61",
+          "prayer": "come-holy-spirit",
+          "line": "The Spirit sends the Anointed One to the poor, the broken-hearted and the captive. Jesus read these words of himself. Where is he sending you?"
+        },
+        {
+          "read": "Genesis 3",
+          "prayer": "act-of-contrition",
+          "line": "The first promise of a Saviour comes straight after the first sin. God's plan to rescue us is as old as our need for it."
+        },
+        {
+          "read": "Genesis 12",
+          "prayer": "act-of-faith",
+          "line": "Abraham leaves everything at God's word, and in him all nations will be blessed. What is God asking you to leave behind?"
+        },
+        {
+          "read": "Genesis 22",
+          "prayer": "act-of-love",
+          "line": "God will provide. Abraham's beloved son is spared; God will not spare his own Son, for love of us."
+        },
+        {
+          "read": "2 Samuel 7",
+          "prayer": "st-andrew-christmas-novena",
+          "line": "David wants to build God a house; God promises to build David a house and a kingdom without end. God is always more generous than we are."
+        },
+        {
+          "read": "Micah 5",
+          "prayer": "memorare",
+          "line": "Little Bethlehem, least among the clans, will give Israel its ruler. God chooses small places and small people. Do not despise your littleness."
+        },
+        {
+          "read": "Jeremiah 23",
+          "prayer": "act-of-hope",
+          "line": "God promises a righteous Branch from David, a shepherd who will gather the scattered flock. Pray for someone who has wandered from the Church."
+        },
+        {
+          "read": "Jeremiah 31",
+          "prayer": "act-of-love",
+          "line": "A new covenant, written on the heart. Ask God to write his law not on paper but in you."
+        },
+        {
+          "read": "Baruch 5",
+          "prayer": "alma-redemptoris-mater",
+          "line": "Put off the garment of mourning and put on the beauty of glory. Joy is coming; let yourself be glad."
+        },
+        {
+          "read": "Zephaniah 3",
+          "prayer": "act-of-hope",
+          "line": "The Lord your God is in your midst, and he will rejoice over you. Imagine God rejoicing over you, because he does."
+        },
+        {
+          "read": "Malachi 3",
+          "prayer": "act-of-contrition",
+          "line": "A messenger will prepare the way, and the Lord will come to his temple like a refiner's fire. Consider going to Confession before Christmas."
+        },
+        {
+          "read": "Matthew 3",
+          "prayer": "come-holy-spirit",
+          "line": "John the Baptist cries out in the desert: do penance, for the kingdom of heaven is at hand. Advent's great preacher points away from himself to Christ."
+        },
+        {
+          "read": "Matthew 1:1-17",
+          "prayer": "st-andrew-christmas-novena",
+          "line": "December 17: O Sapientia, O Wisdom. The great O Antiphons begin. Christ's family tree is full of saints and sinners alike: he came into a real family, and into ours."
+        },
+        {
+          "read": "Matthew 1:18-25",
+          "prayer": "memorare",
+          "line": "December 18: O Adonai, O Lord of Israel. Joseph obeys without a word recorded. Ask St Joseph to help you trust God's plan when it surprises you."
+        },
+        {
+          "read": "Luke 1:5-25",
+          "prayer": "act-of-faith",
+          "line": "December 19: O Radix Jesse, O Root of Jesse. Zachary doubts and falls silent. Make some silence today, and let God speak."
+        },
+        {
+          "read": "Luke 1:26-38",
+          "prayer": "alma-redemptoris-mater",
+          "line": "December 20: O Clavis David, O Key of David. Mary says yes, and the door between heaven and earth opens. Pray the Angelus today, slowly."
+        },
+        {
+          "read": "Luke 1:39-45",
+          "prayer": "act-of-love",
+          "line": "December 21: O Oriens, O Dayspring. Mary hurries to serve Elizabeth, carrying Christ with her. Bring Christ to someone today by serving them."
+        },
+        {
+          "read": "Luke 1:46-56",
+          "prayer": "act-of-hope",
+          "line": "December 22: O Rex Gentium, O King of the nations. Mary's song praises God who lifts up the lowly. Make your own list of what God has done for you."
+        },
+        {
+          "read": "Luke 1:57-66",
+          "prayer": "st-andrew-christmas-novena",
+          "line": "December 23: O Emmanuel, God with us. John is born and Zachary's tongue is loosed in praise. Tomorrow is Christmas Eve: what is still undone in your heart?"
+        },
+        {
+          "read": "Luke 1:67-79",
+          "prayer": "morning-offering",
+          "line": "December 24: the dawn from on high is about to break upon us. Tonight the waiting ends. Go to Mass, and welcome him."
+        }
+      ]
+    },
+    "lent": {
+      "title": "Lent: forty days with Christ",
+      "season": "Lent",
+      "summary": "From Ash Wednesday to Holy Saturday: a passage, a prayer and a thought for each day, with the days of fasting and abstinence marked, Fridays at the foot of the Cross, and Holy Week day by day.",
+      "days": [
+        {
+          "read": "Joel 2",
+          "prayer": "act-of-contrition",
+          "line": "Ash Wednesday. Return to the Lord with your whole heart, the prophet says: rend your hearts, not your garments. Choose your Lenten prayer, fast and almsgiving today."
+        },
+        {
+          "read": "Deuteronomy 30",
+          "prayer": "act-of-hope",
+          "line": "Life and death are set before us, and God begs us to choose life. Lent is forty days of choosing life, one small choice at a time."
+        },
+        {
+          "read": "Isaiah 58",
+          "prayer": "we-adore-thee",
+          "line": "The fast God wants is to loose the bonds of the oppressed and share bread with the hungry. Let your hunger today remind you of someone who is hungry every day.",
+          "more": {
+            "href": "/rosary/sorrowful",
+            "label": "Pray the Sorrowful Mysteries"
+          }
+        },
+        {
+          "read": "Matthew 6:1-18",
+          "prayer": "act-of-faith",
+          "line": "Alms, prayer and fasting, done in secret where only the Father sees. Do one good thing today that nobody will ever know about."
+        },
+        {
+          "read": "Matthew 4:1-11",
+          "prayer": "st-michael",
+          "line": "First Sunday of Lent. Jesus is tempted in the desert and answers each time with the word of God. Which temptation do you most need his strength against?"
+        },
+        {
+          "read": "Genesis 3",
+          "prayer": "act-of-contrition",
+          "line": "The first sin begins with doubting God's goodness. Where are you tempted to think God is holding something good back from you?"
+        },
+        {
+          "read": "Jonah 3",
+          "prayer": "act-of-hope",
+          "line": "Nineveh repents at one short sermon, and God relents. No one is too far gone for God's mercy, not even you."
+        },
+        {
+          "read": "Psalm 51",
+          "prayer": "anima-christi",
+          "line": "The great psalm of repentance, prayed by David after his sin (Psalm 50 in the Douay). Pray it slowly, as your own."
+        },
+        {
+          "read": "Matthew 7:7-12",
+          "prayer": "memorare",
+          "line": "Ask, seek, knock: the Father gives good things to those who ask him. What will you ask him for this Lent?"
+        },
+        {
+          "read": "Ezekiel 18",
+          "prayer": "we-adore-thee",
+          "line": "God takes no pleasure in the death of the wicked, but wants them to turn and live. Turn from one sin today, and live.",
+          "more": {
+            "href": "/rosary/sorrowful",
+            "label": "Pray the Sorrowful Mysteries"
+          }
+        },
+        {
+          "read": "Matthew 5:43-48",
+          "prayer": "act-of-love",
+          "line": "Love your enemies and pray for those who persecute you. Name one person who is hard to love, and pray for them by name."
+        },
+        {
+          "read": "Matthew 17:1-9",
+          "prayer": "morning-offering",
+          "line": "Second Sunday of Lent. On the mountain the disciples see Christ's glory before they see his Cross. Let the hope of Easter carry you through the hard days."
+        },
+        {
+          "read": "Genesis 22",
+          "prayer": "act-of-faith",
+          "line": "Abraham climbs the mountain with his only son and the wood for the sacrifice. The Fathers saw in Isaac a figure of Christ carrying his Cross."
+        },
+        {
+          "read": "Isaiah 1",
+          "prayer": "act-of-contrition",
+          "line": "Though your sins be as scarlet, they shall be made white as snow. There is no sin God cannot wash away in Confession.",
+          "more": {
+            "href": "/confession",
+            "label": "Prepare for Confession"
+          }
+        },
+        {
+          "read": "Matthew 20:17-28",
+          "prayer": "act-of-love",
+          "line": "James and John ask for the best seats; Jesus offers them his cup. Whoever wants to be great must serve. Serve someone quietly today."
+        },
+        {
+          "read": "Jeremiah 17",
+          "prayer": "act-of-hope",
+          "line": "Blessed is the one who trusts in the Lord: like a tree by the water, green even in drought. Where do you put your trust when things are dry?"
+        },
+        {
+          "read": "Genesis 37",
+          "prayer": "we-adore-thee",
+          "line": "Joseph is sold by his own brothers for pieces of silver. Christ too was betrayed for silver by a friend. Pray for anyone you have betrayed, or who has betrayed you.",
+          "more": {
+            "href": "/rosary/sorrowful",
+            "label": "Pray the Sorrowful Mysteries"
+          }
+        },
+        {
+          "read": "Luke 15:11-32",
+          "prayer": "act-of-contrition",
+          "line": "The father runs to meet his son while he is still far off. God is running to meet you too. Is there anything keeping you from going home to him?",
+          "more": {
+            "href": "/confession",
+            "label": "Prepare for Confession"
+          }
+        },
+        {
+          "read": "John 4:5-42",
+          "prayer": "come-holy-spirit",
+          "line": "Third Sunday of Lent. Jesus asks a Samaritan woman for a drink and offers her living water. Bring him your thirst today."
+        },
+        {
+          "read": "2 Kings 5",
+          "prayer": "act-of-faith",
+          "line": "Naaman is healed only when he humbles himself and washes in the Jordan. What small, humble step is God asking of you?"
+        },
+        {
+          "read": "Matthew 18:21-35",
+          "prayer": "act-of-love",
+          "line": "Forgive not seven times but seventy times seven. Who do you need to forgive again?"
+        },
+        {
+          "read": "Exodus 20",
+          "prayer": "act-of-contrition",
+          "line": "The Ten Commandments: not a cage but the shape of a free life. Read them slowly as an examination of conscience.",
+          "more": {
+            "href": "/confession",
+            "label": "Prepare for Confession"
+          }
+        },
+        {
+          "read": "Luke 11:14-28",
+          "prayer": "st-michael",
+          "line": "Every kingdom divided against itself falls. Whoever is not with Christ is against him. Is any part of your heart still divided?"
+        },
+        {
+          "read": "Hosea 14",
+          "prayer": "we-adore-thee",
+          "line": "Return, O Israel, to the Lord your God, and he will heal your faithlessness and love you freely. Let yourself be loved back.",
+          "more": {
+            "href": "/rosary/sorrowful",
+            "label": "Pray the Sorrowful Mysteries"
+          }
+        },
+        {
+          "read": "Luke 18:9-14",
+          "prayer": "act-of-contrition",
+          "line": "The Pharisee thanks God he is not like other men; the publican only begs for mercy, and goes home justified. Pray the publican's prayer today."
+        },
+        {
+          "read": "John 9",
+          "prayer": "act-of-faith",
+          "line": "Fourth Sunday of Lent, Laetare: rejoice, Easter is near. A man born blind receives his sight. Ask Christ to show you what you have not been able to see."
+        },
+        {
+          "read": "Isaiah 65",
+          "prayer": "act-of-hope",
+          "line": "God promises new heavens and a new earth, where weeping will be heard no more. Lent is a road, and it ends in joy."
+        },
+        {
+          "read": "John 5:1-16",
+          "prayer": "anima-christi",
+          "line": "A man has lain by the pool for thirty-eight years; Jesus asks if he wants to be healed. Do you really want to change? Tell him honestly."
+        },
+        {
+          "read": "Isaiah 49",
+          "prayer": "memorare",
+          "line": "Can a mother forget her infant? Even if she should, God will never forget you. You are carved on the palms of his hands."
+        },
+        {
+          "read": "Exodus 32",
+          "prayer": "act-of-contrition",
+          "line": "The people make a golden calf while Moses is on the mountain, and Moses pleads for them. What golden calves do we make today? Pray for those who have turned away."
+        },
+        {
+          "read": "Wisdom 2",
+          "prayer": "we-adore-thee",
+          "line": "The wicked plot against the just man because his life rebukes theirs. Here the Church has long seen the Passion of Christ foretold.",
+          "more": {
+            "href": "/rosary/sorrowful",
+            "label": "Pray the Sorrowful Mysteries"
+          }
+        },
+        {
+          "read": "John 7:40-53",
+          "prayer": "act-of-faith",
+          "line": "The crowd is divided about Jesus, and Nicodemus quietly speaks up for him. Speak up for Christ, kindly, when it costs you something."
+        },
+        {
+          "read": "John 11:1-45",
+          "prayer": "act-of-hope",
+          "line": "Fifth Sunday of Lent. Jesus weeps at the tomb of his friend, then calls Lazarus out. What in you needs to hear him call it out of the tomb?"
+        },
+        {
+          "read": "Daniel 13",
+          "prayer": "st-michael",
+          "line": "Susanna would rather die than sin, and God rescues her through young Daniel (this chapter is in the Douay, not in every Bible). Ask for courage to do right when no one is watching."
+        },
+        {
+          "read": "Numbers 21",
+          "prayer": "we-adore-thee",
+          "line": "Moses lifts up a bronze serpent, and all who look on it live. So the Son of Man will be lifted up. Spend a few minutes before a crucifix today."
+        },
+        {
+          "read": "Daniel 3",
+          "prayer": "act-of-faith",
+          "line": "Three young men refuse to worship the golden statue, and a fourth walks with them in the furnace. God is with you in your trials, too."
+        },
+        {
+          "read": "John 8:51-59",
+          "prayer": "act-of-love",
+          "line": "Before Abraham was made, I am. Jesus claims the name of God, and the crowd takes up stones. Adore him today as your Lord and your God."
+        },
+        {
+          "read": "Jeremiah 20",
+          "prayer": "we-adore-thee",
+          "line": "Jeremiah, mocked and denounced, still cannot stop speaking God's word: it burns in his bones. Pray for Christians who suffer for their faith.",
+          "more": {
+            "href": "/rosary/sorrowful",
+            "label": "Pray the Sorrowful Mysteries"
+          }
+        },
+        {
+          "read": "Ezekiel 37",
+          "prayer": "come-holy-spirit",
+          "line": "God promises to gather his scattered people and make them one, with one shepherd. Holy Week begins tomorrow: make room for it.",
+          "more": {
+            "href": "/confession",
+            "label": "Prepare for Confession"
+          }
+        },
+        {
+          "read": "Matthew 21:1-11",
+          "prayer": "act-of-love",
+          "line": "Palm Sunday. Jesus rides into Jerusalem on a donkey, and the crowd cries Hosanna. Keep your palm somewhere you will see it all week."
+        },
+        {
+          "read": "John 12:1-11",
+          "prayer": "anima-christi",
+          "line": "Mary of Bethany pours costly ointment on the feet of Jesus. What costly gift of love can you give him this Holy Week?"
+        },
+        {
+          "read": "John 13:21-38",
+          "prayer": "act-of-contrition",
+          "line": "Jesus foretells that one will betray him and another deny him. Both were his friends. Pray for the grace of faithfulness.",
+          "more": {
+            "href": "/confession",
+            "label": "Prepare for Confession"
+          }
+        },
+        {
+          "read": "Matthew 26:14-25",
+          "prayer": "we-adore-thee",
+          "line": "Spy Wednesday: Judas agrees to hand Jesus over for thirty pieces of silver. Is there anything you would trade Christ for?",
+          "more": {
+            "href": "/rosary/sorrowful",
+            "label": "Pray the Sorrowful Mysteries"
+          }
+        },
+        {
+          "read": "John 13:1-15",
+          "prayer": "christus-factus-est",
+          "line": "Holy Thursday. Jesus washes his disciples' feet and gives us the Eucharist. Go to the Mass of the Lord's Supper tonight if you can."
+        },
+        {
+          "read": "John 19",
+          "prayer": "we-adore-thee",
+          "line": "Good Friday. Christ dies on the Cross for love of you. Keep silence as much as you can today, and venerate the Cross at the afternoon liturgy.",
+          "more": {
+            "href": "/rosary/sorrowful",
+            "label": "Pray the Sorrowful Mysteries"
+          }
+        },
+        {
+          "read": "Matthew 27:57-66",
+          "prayer": "salve-regina",
+          "line": "Holy Saturday. The Lord lies in the tomb and the Church waits in silence with Mary. Tonight the Easter Vigil breaks the silence: Christ is risen."
+        }
       ]
     }
   }

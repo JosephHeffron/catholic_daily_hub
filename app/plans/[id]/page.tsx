@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import PlanChecklist from '@/components/PlanChecklist'
 import { dayNumber, todayInZone } from '@/lib/utils/date'
+import { fastingFor } from '@/lib/utils/fasting'
 import { checklistDay } from '@/lib/utils/planView'
 import { PLAN_IDS, planById, planDays, planYearFor } from '@/lib/utils/plans'
 
@@ -14,6 +15,12 @@ function load(id: string) {
 }
 
 export const revalidate = 900
+
+/** The day's fast or abstinence, as a line on the plan (US rules, lib/utils/fasting.ts). */
+function fastNote(date: Date): string | undefined {
+  const f = fastingFor(date)
+  return f ? `${f.label} today. ${f.note}` : undefined
+}
 export const dynamicParams = false
 
 export function generateStaticParams(): PlanParams[] {
@@ -53,7 +60,7 @@ export default async function PlanPage({ params }: { params: Promise<PlanParams>
           <p className="mt-2 text-sm text-soft">It begins on day 1 below. Come back then, or read ahead.</p>
         )}
       </div>
-      <PlanChecklist id={plan.id} year={year} today={today} days={days.map(d => checklistDay(d))} />
+      <PlanChecklist id={plan.id} year={year} today={today} days={days.map(d => checklistDay(d, fastNote(d.date)))} />
     </section>
   )
 }

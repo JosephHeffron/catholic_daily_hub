@@ -20,3 +20,11 @@ test('an Advent day page links to the plan', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Advent, day 20 of 26' })).toBeVisible()
   await expect(page.getByRole('link', { name: 'Open the day-by-day plan' })).toHaveAttribute('href', '/plans/advent#day-20')
 })
+
+test('the Lent plan marks the fast days and links to Confession', async ({ page }) => {
+  await page.goto('/plans/lent')
+  await expect(page.getByRole('heading', { name: 'Lent: forty days with Christ' })).toBeVisible()
+  await expect(page.locator('#day-1')).toContainText('Fast and abstinence today')
+  await expect(page.locator('#day-3')).toContainText('Abstinence today')
+  await expect(page.locator('#day-14').getByRole('link', { name: 'Prepare for Confession' })).toHaveAttribute('href', '/confession')
+})
