@@ -12,6 +12,7 @@ import { quizBooks } from '@/lib/quiz/bank'
 import { addDays, parseCalendarDate } from '@/lib/utils/date'
 import { gospelQuestionFor } from '@/lib/utils/gospel'
 import { MAX_YEAR, MIN_YEAR, type MonthDay } from '@/lib/utils/month'
+import { sundayPath } from '@/lib/utils/sundayPrep'
 import { usccbReadingsUrl } from '@/lib/utils/usccb'
 
 // Unit 102: a printable bulletin insert for a Sunday. Citations and links only (never the
@@ -55,7 +56,7 @@ export default async function BulletinSundayPage({ params }: { params: Promise<B
   const book = gospel ? bibleHref(gospel.ref)?.book : undefined
   const bookQuiz = book ? quizBooks().find(b => b.slug === book.slug) : undefined
   const base = siteUrl().replace(/\/+$/, '')
-  const dayUrl = `${base}/calendar/${sunday.date.replaceAll('-', '/')}`
+  const dayUrl = `${base}${sundayPath(sunday.date)}`
   const qr = await qrSvg(dayUrl)
   const usccb = usccbReadingsUrl(sources.readingsBase, date)
 
@@ -146,13 +147,19 @@ export default async function BulletinSundayPage({ params }: { params: Promise<B
         <footer className="mt-5 flex items-center gap-4 border-t border-line pt-4">
           <div role="img" aria-label={`QR code for ${dayUrl}`} className="h-24 w-24 shrink-0 bg-white [&>svg]:h-full [&>svg]:w-full" dangerouslySetInnerHTML={{ __html: qr }} />
           <div className="text-sm">
-            <p className="font-medium">Pray, learn and live the day</p>
-            <p>
-              Today&rsquo;s readings, saints, the rosary, the Bible and a daily quiz
+            <p className="font-medium">Get ready for Sunday as a family</p>
+            <p>The readings, questions for adults and children, and something to do together in the week.</p>
+            <p className="mt-1">
+              Every day: the readings, saints, the rosary, the Bible and a daily quiz
               {bookQuiz ? `, and a quiz on ${bookQuiz.name}, this Sunday’s Gospel` : ''}.
             </p>
             <p className="mt-1">
               Scan the code, or visit <span className="font-medium">{base.replace(/^https?:\/\//, '')}</span>. Free, with no ads or tracking.
+            </p>
+            <p className="mt-1 print:hidden">
+              <Link className="text-link underline hover:no-underline" href={sundayPath(sunday.date)}>
+                Sunday prep for families
+              </Link>
             </p>
             {bookQuiz && (
               <p className="mt-1 print:hidden">

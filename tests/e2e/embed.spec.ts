@@ -40,3 +40,12 @@ test('the bulletin insert redirects to a Sunday and prints without the site’s 
   await expect(page.getByRole('button', { name: 'Print this insert' })).toBeHidden()
   await expect(page.getByRole('heading', { name: '4th Sunday of Advent' })).toBeVisible()
 })
+
+test('Sunday prep redirects to the Sunday and has something for children', async ({ page }) => {
+  await page.goto('/sunday/2026/12/19')
+  await expect(page).toHaveURL(/\/sunday\/2026\/12\/20$/)
+  await expect(page.getByRole('heading', { name: '4th Sunday of Advent' })).toBeVisible()
+  await expect(page.getByText('For younger children')).toBeVisible()
+  await expect(page.getByRole('heading', { name: '4. This week, together' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'bulletin insert for this Sunday' })).toHaveAttribute('href', '/bulletin/2026/12/20')
+})

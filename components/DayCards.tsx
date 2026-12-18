@@ -1,4 +1,5 @@
 import AngelusCountdown from '@/components/AngelusCountdown'
+import BibleLink from '@/components/BibleLink'
 import CustomiseCard from '@/components/CustomiseCard'
 import MyParishCard from '@/components/MyParishCard'
 import RemindersCard from '@/components/RemindersCard'
@@ -6,11 +7,11 @@ import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
 import Image from 'next/image'
 import Link from 'next/link'
 import { artForDate } from '@/lib/utils/art'
-import { bibleHref } from '@/lib/bible/cite'
-import { siteTimeZone } from '@/lib/utils/date'
+import { addDays, siteTimeZone, toISODate } from '@/lib/utils/date'
 import { fastingFor } from '@/lib/utils/fasting'
 import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
 import { monthPath } from '@/lib/utils/month'
+import { sundayPath } from '@/lib/utils/sundayPrep'
 import { angelusPrayer } from '@/lib/utils/prayers'
 import { historyLabel, monthDay } from '@/lib/utils/history'
 import { sources } from '@/lib/config/sources'
@@ -135,6 +136,14 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
           </p>
         )}
         <a className="mt-2 inline-block text-link hover:underline text-sm" href={readings.link} target="_blank" rel="noreferrer">Read the readings at USCCB</a>
+        {(date.getDay() === 6 || date.getDay() === 0) && (
+          <p className="mt-2 text-sm">
+            <Link className="text-link underline hover:no-underline" href={sundayPath(toISODate(addDays(date, date.getDay() === 6 ? 1 : 0)))}>
+              Get ready for Sunday as a family
+            </Link>
+            <span className="text-soft">: the readings, questions for adults and children, and something to do together.</span>
+          </p>
+        )}
 
         <h3 id="pray-gospel" className="mt-4 border-t border-line pt-3 text-lg font-semibold">Pray with {isToday ? 'today’s' : 'the'} Gospel</h3>
         <ol className="mt-2 space-y-2 text-sm" aria-labelledby="pray-gospel">
@@ -357,20 +366,5 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
 
       <CustomiseCard cards={isToday ? ALL_CARDS : DAY_CARDS} />
     </div>
-  )
-}
-
-/** A link to the cited chapter in our Douay–Rheims Bible, when the citation can be read. */
-function BibleLink({ citation }: { citation: string }) {
-  const link = bibleHref(citation)
-  if (!link) return null
-  const where = `${link.book.name} ${link.chapter}`
-  return (
-    <>
-      {' · '}
-      <Link className="whitespace-nowrap text-link underline hover:no-underline" href={link.href} aria-label={`Read ${citation} in the Douay–Rheims Bible (${where})`}>
-        Douay–Rheims
-      </Link>
-    </>
   )
 }

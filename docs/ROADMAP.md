@@ -253,7 +253,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 102 — Bulletin insert.** (M)
   - `/bulletin/[yyyy]/[mm]/[dd]` (`/bulletin` goes to the coming Sunday) is a printable page: the Sunday's celebration, the readings' citations, the week's feasts, fasting and holy days, our Gospel question, the Gospel book's quiz, and a QR code to the site.
   - Free to reproduce in a parish bulletin.
-- [ ] **Unit 103 — Sunday prep for families.** (M)
+- [x] **Unit 103 — Sunday prep for families.** (M)
   - `/sunday/[yyyy]/[mm]/[dd]` (`/sunday` goes to the coming Sunday): the readings' links and blurbs, our reflection, a question for adults, a question for children and a family activity of our own by season, and the Gospel book's quiz.
 - [ ] **Unit 104 — Seasonal plans and the Advent plan.** (M)
   - `/plans` and `/plans/[id]`: each day of the season has a prayer, a Bible chapter, a line of our own and a quiz link. A day is ticked off in `localStorage`, and Today links to the day during the season.
