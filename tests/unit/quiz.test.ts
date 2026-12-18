@@ -37,7 +37,7 @@ describe('question bank', () => {
   })
 
   // Phase 6: the books whose unit (20 or more questions of their own) has been done.
-  const BOOK_QUIZZES_DONE: string[] = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'zephaniah', 'haggai', 'zechariah', 'malachi', '1-maccabees', '2-maccabees', 'matthew', 'mark', 'luke', 'john']
+  const BOOK_QUIZZES_DONE: string[] = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'zephaniah', 'haggai', 'zechariah', 'malachi', '1-maccabees', '2-maccabees', 'matthew', 'mark', 'luke', 'john', 'acts', 'romans', '1-corinthians', '2-corinthians']
   it.each(BOOK_QUIZZES_DONE)('has a full quiz on %s', slug => {
     expect(quizBooks().some(b => b.slug === slug)).toBe(true)
     for (let level = 1; level <= 5; level++) {
@@ -127,9 +127,13 @@ describe('dailyQuiz', () => {
     expect(dailyQuiz(parseYMD(2026, 12, 19)).ids).not.toEqual(a.ids)
   })
 
-  it('works every day for two years, never repeating a question within 128 days', () => {
+  it('asks every question in one full cycle, never repeating one within 128 days', () => {
+    // A cell is visited every 8 days, so the cycle is 8 × the largest cell (at least two years);
+    // the Bible cells outgrow two years as Phase 6 adds books.
+    const largest = Math.max(...CATEGORY_IDS.flatMap(c => [1, 2, 3, 4, 5].map(l => cellOrder(c, l).length)))
+    const days = Math.max(730, CATEGORY_IDS.length * largest)
     const lastSeen = new Map<string, number>()
-    for (let i = 0; i < 730; i++) {
+    for (let i = 0; i < days; i++) {
       const { ids } = dailyQuiz(addDays(start, i))
       const qs = ids.map(id => questionById(id)!)
       expect(qs.map(q => q.level)).toEqual([1, 2, 3, 4, 5])
@@ -140,7 +144,7 @@ describe('dailyQuiz', () => {
         lastSeen.set(id, i)
       }
     }
-    // Over two years every question is asked.
+    // Over the cycle every question is asked.
     expect(lastSeen.size).toBe(QUESTIONS.length)
   })
 
