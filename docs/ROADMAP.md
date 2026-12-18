@@ -238,7 +238,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 95 — 1 John.** (S) `/bible/1-john`
 - [x] **Unit 96 — 2 John.** (S) `/bible/2-john`
 - [x] **Unit 97 — 3 John.** (S) `/bible/3-john`
-- [ ] **Unit 98 — Jude.** (S) `/bible/jude`
+- [x] **Unit 98 — Jude.** (S) `/bible/jude`
 - [ ] **Unit 99 — Revelation (Apocalypse).** (S) `/bible/revelation`
 
 ## Not planned yet
