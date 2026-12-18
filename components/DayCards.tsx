@@ -6,6 +6,7 @@ import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
 import Image from 'next/image'
 import Link from 'next/link'
 import { artForDate } from '@/lib/utils/art'
+import { bibleHref } from '@/lib/bible/cite'
 import { siteTimeZone } from '@/lib/utils/date'
 import { fastingFor } from '@/lib/utils/fasting'
 import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
@@ -107,6 +108,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
               <li key={i} className={`text-sm${r.alternative ? ' pl-4 text-soft' : ''}`}>
                 {r.alternative ? <span className="italic">or </span> : <span className="font-medium">{r.label}: </span>}
                 {r.ref}
+                <BibleLink citation={r.ref} />
               </li>
             ))}
           </ul>
@@ -347,5 +349,20 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
 
       <CustomiseCard cards={isToday ? ALL_CARDS : DAY_CARDS} />
     </div>
+  )
+}
+
+/** A link to the cited chapter in our Douay–Rheims Bible, when the citation can be read. */
+function BibleLink({ citation }: { citation: string }) {
+  const link = bibleHref(citation)
+  if (!link) return null
+  const where = `${link.book.name} ${link.chapter}`
+  return (
+    <>
+      {' · '}
+      <Link className="whitespace-nowrap text-link underline hover:no-underline" href={link.href} aria-label={`Read ${citation} in the Douay–Rheims Bible (${where})`}>
+        Douay–Rheims
+      </Link>
+    </>
   )
 }

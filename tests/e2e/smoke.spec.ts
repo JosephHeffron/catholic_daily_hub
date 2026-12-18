@@ -261,3 +261,34 @@ test('the Latin page finds a hymn and shows it beside the English, which can be 
   await page.getByRole('button', { name: 'Show all English' }).click()
   await expect(page.getByText('With an exultant heart,').first()).toBeVisible()
 })
+
+test('the Bible lists the books and reads a chapter, with previous and next, and remembers it', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Bible' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'The Bible' })).toBeVisible()
+  await expect(page.getByText(/^Continue reading/)).toHaveCount(0)
+  await page.getByRole('link', { name: /^Lamentations/ }).click()
+  await expect(page).toHaveURL(/\/bible\/lamentations$/)
+  await page.getByRole('link', { name: 'Lamentations 5', exact: true }).click()
+  await expect(page).toHaveURL(/\/bible\/lamentations\/5$/)
+  await expect(page.getByRole('heading', { level: 1, name: 'Lamentations 5' })).toBeVisible()
+  await expect(page.getByText('Remember, O Lord, what is come upon us: consider and behold our reproach.')).toBeVisible()
+
+  await page.getByRole('link', { name: 'Next: Baruch 1' }).click()
+  await expect(page).toHaveURL(/\/bible\/baruch\/1$/)
+  await page.getByRole('link', { name: 'Previous: Lamentations 5' }).click()
+  await expect(page).toHaveURL(/\/bible\/lamentations\/5$/)
+
+  await page.getByRole('link', { name: 'All books' }).click()
+  await page.getByRole('link', { name: 'Continue reading Lamentations 5' }).click()
+  await expect(page).toHaveURL(/\/bible\/lamentations\/5$/)
+})
+
+test('the readings card links each citation to the Douay–Rheims Bible', async ({ page }) => {
+  // Palm Sunday 2027: Psalm 22 is Psalm 21 in the Douay–Rheims.
+  await page.goto('/calendar/2027/03/21')
+  const card = page.locator('section[aria-labelledby="readings"]')
+  await expect(card.getByRole('link', { name: /^Read Isaiah 50:4-7 in the Douay–Rheims Bible/ })).toHaveAttribute('href', '/bible/isaiah/50#v4')
+  const psalm = card.getByRole('link', { name: /^Read Psalm 22:8-9.* in the Douay–Rheims Bible \(Psalms 21\)$/ })
+  await expect(psalm).toHaveAttribute('href', '/bible/psalms/21')
+})

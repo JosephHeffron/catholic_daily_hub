@@ -3,6 +3,7 @@ import Link from 'next/link'
 const LINKS = [
   { href: '/', label: 'Today' },
   { href: '/calendar', label: 'Calendar' },
+  { href: '/bible', label: 'Bible' },
   { href: '/rosary', label: 'Rosary' },
   { href: '/latin', label: 'Latin' },
   { href: '/parishes', label: 'Find a Parish' },
