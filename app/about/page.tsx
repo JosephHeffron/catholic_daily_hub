@@ -1,3 +1,4 @@
+import Link from 'next/link'
 export const metadata = { title: 'About — Catholic Daily Hub' }
 
 export default function AboutPage() {
@@ -25,7 +26,7 @@ export default function AboutPage() {
       <h2>For parishes</h2>
       <p>
         Parishes can <a href="/embed">put today’s celebration, saint, Gospel and quiz on their own website</a>, free and
-        with nothing collected about their visitors.
+        with nothing collected about their visitors, and print <Link href="/bulletin">a bulletin insert for each Sunday</Link>.
       </p>
       <p>We welcome feedback and suggestions to improve this work.</p>
     </div>

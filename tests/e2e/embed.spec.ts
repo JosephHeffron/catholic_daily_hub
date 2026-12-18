@@ -28,3 +28,15 @@ test('the embed page builds a snippet and previews it', async ({ page }) => {
   const frame = page.frameLocator('iframe[title="Preview of the parish embed"]')
   await expect(frame.getByRole('link', { name: 'Take today’s quiz' })).toBeVisible()
 })
+
+test('the bulletin insert redirects to a Sunday and prints without the site’s nav', async ({ page }) => {
+  await page.goto('/bulletin/2026/12/18')
+  await expect(page).toHaveURL(/\/bulletin\/2026\/12\/20$/)
+  await expect(page.getByRole('heading', { name: '4th Sunday of Advent' })).toBeVisible()
+  await expect(page.getByText(/Holy day of obligation/)).toBeVisible()
+  await expect(page.getByRole('img', { name: /QR code/ })).toBeVisible()
+  await page.emulateMedia({ media: 'print' })
+  await expect(page.getByRole('navigation').first()).toBeHidden()
+  await expect(page.getByRole('button', { name: 'Print this insert' })).toBeHidden()
+  await expect(page.getByRole('heading', { name: '4th Sunday of Advent' })).toBeVisible()
+})
