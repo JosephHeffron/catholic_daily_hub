@@ -19883,6 +19883,326 @@
    "explanation": "“Who gave himself for us, that he might redeem us from all iniquity, and purify for himself a people acceptable, pursuing good works.”",
    "source": "Titus 2:14",
    "link": "/bible/titus/2"
+  },
+  {
+   "id": "bible-philemon-to-philemon",
+   "category": "bible",
+   "level": 1,
+   "question": "To whom is Paul’s shortest letter written, “our beloved and fellow labourer”?",
+   "options": [
+    "Philemon",
+    "Timothy",
+    "Titus",
+    "Theophilus"
+   ],
+   "answer": 0,
+   "explanation": "“… to Philemon, our beloved and fellow labourer.” At 25 verses, it is the shortest of Paul’s letters.",
+   "source": "Philemon 1:1",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-paul-prisoner",
+   "category": "bible",
+   "level": 1,
+   "question": "How does Paul describe himself in the first words of the letter to Philemon?",
+   "options": [
+    "An apostle of the Gentiles",
+    "A servant of the Church at Rome",
+    "A tentmaker of Tarsus",
+    "A prisoner of Christ Jesus"
+   ],
+   "answer": 3,
+   "explanation": "“Paul, a prisoner of Christ Jesus.” He writes from his chains.",
+   "source": "Philemon 1:1",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-my-son",
+   "category": "bible",
+   "level": 1,
+   "question": "What does Paul call Onesimus in his letter to Philemon?",
+   "options": [
+    "“My servant, who ran from me”",
+    "“A stranger from Colossae”",
+    "“My son, whom I have begotten in my chains”",
+    "“My brother in the flesh”"
+   ],
+   "answer": 2,
+   "explanation": "“I beseech thee for my son, Onesimus, whom I have begotten in my chains”: Paul had brought him to the faith in prison.",
+   "source": "Philemon 1:10",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-receive-as-myself",
+   "category": "bible",
+   "level": 1,
+   "question": "How does Paul ask Philemon to receive Onesimus, if he counts Paul a partner?",
+   "options": [
+    "As a hired servant",
+    "As Paul himself",
+    "As a guest for three days",
+    "As a prisoner"
+   ],
+   "answer": 1,
+   "explanation": "“If, therefore, thou count me a partner, receive him as myself.”",
+   "source": "Philemon 1:17",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-with-timothy",
+   "category": "bible",
+   "level": 2,
+   "question": "Who is named with Paul at the start of the letter to Philemon?",
+   "options": [
+    "Silas",
+    "Timothy, our brother",
+    "Barnabas",
+    "Luke"
+   ],
+   "answer": 1,
+   "explanation": "“Paul, a prisoner of Christ Jesus, and Timothy, our brother: to Philemon.”",
+   "source": "Philemon 1:1",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-church-in-house",
+   "category": "bible",
+   "level": 2,
+   "question": "Besides Philemon, Appia and Archippus, whom does Paul greet?",
+   "options": [
+    "The church which is in Philemon’s house",
+    "The elders of Ephesus",
+    "The saints of Caesar’s household",
+    "The church at Laodicea"
+   ],
+   "answer": 0,
+   "explanation": "“And to the church which is in thy house.” Christians met in homes.",
+   "source": "Philemon 1:2",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-unprofitable",
+   "category": "bible",
+   "level": 2,
+   "question": "How does Paul describe the change in Onesimus?",
+   "options": [
+    "Once a thief, now a deacon",
+    "Once a pagan, now a priest",
+    "Once free, now a slave",
+    "Once unprofitable, now profitable to both of them"
+   ],
+   "answer": 3,
+   "explanation": "“Who heretofore was unprofitable to thee, but now is profitable both to me and thee”: a play on his name, which in Greek means “useful”.",
+   "source": "Philemon 1:11",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-put-to-my-account",
+   "category": "bible",
+   "level": 2,
+   "question": "If Onesimus has wronged Philemon or owes him anything, what does Paul say?",
+   "options": [
+    "Forgive it for the Lord’s sake",
+    "Take it from his wages",
+    "Put that to my account",
+    "Ask the church to pay it"
+   ],
+   "answer": 2,
+   "explanation": "“If he hath wronged thee in any thing, or is in thy debt: put that to my account.”",
+   "source": "Philemon 1:18",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-appia",
+   "category": "bible",
+   "level": 3,
+   "question": "Whom does Paul greet as “our dearest sister” in the letter to Philemon?",
+   "options": [
+    "Phoebe",
+    "Lydia",
+    "Appia",
+    "Chloe"
+   ],
+   "answer": 2,
+   "explanation": "“And to Appia, our dearest sister, and to Archippus, our fellow-soldier.”",
+   "source": "Philemon 1:2",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-archippus-soldier",
+   "category": "bible",
+   "level": 3,
+   "question": "What does Paul call Archippus in the letter to Philemon?",
+   "options": [
+    "Our fellow-prisoner",
+    "Our fellow-soldier",
+    "The beloved physician",
+    "My son"
+   ],
+   "answer": 1,
+   "explanation": "“To Archippus, our fellow-soldier, and to the church which is in thy house.”",
+   "source": "Philemon 1:2",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-paul-old-man",
+   "category": "bible",
+   "level": 3,
+   "question": "Beseeching “for charity sake” rather than commanding, how does Paul describe himself?",
+   "options": [
+    "An old man, and now also a prisoner",
+    "The least of the apostles",
+    "A young man in Christ",
+    "A Roman citizen"
+   ],
+   "answer": 0,
+   "explanation": "“For charity sake I rather beseech, thou being such a one, as Paul an old man, and now also a prisoner also of Jesus Christ.”",
+   "source": "Philemon 1:9",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-prepare-lodging",
+   "category": "bible",
+   "level": 3,
+   "question": "What does Paul ask Philemon to prepare for him?",
+   "options": [
+    "A ship to Spain",
+    "A feast for the brethren",
+    "A letter for the church",
+    "A lodging"
+   ],
+   "answer": 3,
+   "explanation": "“Prepare me also a lodging: for I hope that through your prayers I shall be given unto you.”",
+   "source": "Philemon 1:22",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-for-ever",
+   "category": "bible",
+   "level": 4,
+   "question": "Why, Paul suggests, did Onesimus perhaps depart “for a season”?",
+   "options": [
+    "That he might learn a trade",
+    "That he might meet the apostles",
+    "That he might be punished",
+    "That Philemon might receive him for ever"
+   ],
+   "answer": 3,
+   "explanation": "“Perhaps he, therefore, departed for a season from thee, that thou mightest receive him for ever.”",
+   "source": "Philemon 1:15",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-own-hand-repay",
+   "category": "bible",
+   "level": 4,
+   "question": "What does Paul write with his own hand in the letter to Philemon?",
+   "options": [
+    "“Grace be with you”",
+    "“Come before winter”",
+    "“I will repay it”",
+    "“Remember my chains”"
+   ],
+   "answer": 2,
+   "explanation": "“I, Paul, have written it with my own hand: I will repay it: not to say to thee, that thou owest me thy own self also.”",
+   "source": "Philemon 1:19",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-not-command",
+   "category": "bible",
+   "level": 4,
+   "question": "Paul says he could command Philemon. Why does he beseech him instead?",
+   "options": [
+    "Because he had no authority",
+    "For charity sake",
+    "Because Philemon was older",
+    "Because the law forbade it"
+   ],
+   "answer": 1,
+   "explanation": "“Having much confidence in Christ Jesus to command thee … for charity sake I rather beseech.”",
+   "source": "Philemon 1:8–9",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-epaphras-prisoner",
+   "category": "bible",
+   "level": 4,
+   "question": "Who sends greetings to Philemon as Paul’s “fellow-prisoner in Christ Jesus”?",
+   "options": [
+    "Epaphras",
+    "Aristarchus",
+    "Mark",
+    "Luke"
+   ],
+   "answer": 0,
+   "explanation": "“Epaphras, my fellow-prisoner in Christ Jesus, salutes thee.” (In Colossians it is Aristarchus whom Paul calls his fellow-prisoner.)",
+   "source": "Philemon 1:23",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-fellow-labourers",
+   "category": "bible",
+   "level": 5,
+   "question": "Which four does Paul name as his fellow-labourers at the end of Philemon?",
+   "options": [
+    "Timothy, Titus, Silas and Apollo",
+    "Peter, James, John and Andrew",
+    "Mark, Aristarchus, Demas and Luke",
+    "Tychicus, Trophimus, Erastus and Linus"
+   ],
+   "answer": 2,
+   "explanation": "“Mark, Aristarchus, Demas, and Luke, my fellow-labourers.”",
+   "source": "Philemon 1:24",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-owest-thy-self",
+   "category": "bible",
+   "level": 5,
+   "question": "What does Paul gently remind Philemon that he owes him?",
+   "options": [
+    "His own self",
+    "A sum of money",
+    "A letter",
+    "A visit"
+   ],
+   "answer": 0,
+   "explanation": "“Not to say to thee, that thou owest me thy own self also”: Philemon, it seems, came to the faith through Paul.",
+   "source": "Philemon 1:19",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-voluntary",
+   "category": "bible",
+   "level": 5,
+   "question": "Why would Paul do nothing about keeping Onesimus without Philemon’s counsel?",
+   "options": [
+    "Because Onesimus wished to go home",
+    "Because the law of Rome required it",
+    "Because Philemon had paid for him",
+    "That Philemon’s good deed might be voluntary, not of necessity"
+   ],
+   "answer": 3,
+   "explanation": "“Without thy counsel I would do nothing, that thy good deed might not be as it were of necessity, but voluntary.”",
+   "source": "Philemon 1:13–14",
+   "link": "/bible/philemon/1"
+  },
+  {
+   "id": "bible-philemon-bowels-refreshed",
+   "category": "bible",
+   "level": 5,
+   "question": "What does Paul say has been “refreshed” by Philemon?",
+   "options": [
+    "The vineyards of Colossae",
+    "The bowels of the saints",
+    "The poor of Jerusalem",
+    "The prisoners of Rome"
+   ],
+   "answer": 1,
+   "explanation": "“I have had great joy and consolation in thy charity: because the bowels of the saints have been refreshed by thee, brother”: their hearts.",
+   "source": "Philemon 1:7",
+   "link": "/bible/philemon/1"
   }
  ]
 }

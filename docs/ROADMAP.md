@@ -230,7 +230,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 87 — 1 Timothy.** (S) `/bible/1-timothy`
 - [x] **Unit 88 — 2 Timothy.** (S) `/bible/2-timothy`
 - [x] **Unit 89 — Titus.** (S) `/bible/titus`
-- [ ] **Unit 90 — Philemon.** (S) `/bible/philemon`
+- [x] **Unit 90 — Philemon.** (S) `/bible/philemon`
 - [ ] **Unit 91 — Hebrews.** (S) `/bible/hebrews`
 - [ ] **Unit 92 — James.** (S) `/bible/james`
 - [ ] **Unit 93 — 1 Peter.** (S) `/bible/1-peter`
