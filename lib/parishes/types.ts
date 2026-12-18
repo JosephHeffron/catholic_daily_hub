@@ -5,6 +5,8 @@ import type { ParishSchedule } from './schema'
 export type Parish = {
   id: string
   name: string
+  /** Set for a cathedral or basilica (from OSM's building tag or the name), shown as a badge. */
+  title?: 'Cathedral' | 'Basilica' | 'Cathedral Basilica'
   lat: number
   lon: number
   address?: string

@@ -5,6 +5,7 @@ import { useId, useState, useSyncExternalStore, type FormEvent } from 'react'
 import { STATUS_TEXT, formatDate, formatTime } from '@/components/parishText'
 import { parseStored, readStored, setStored, subscribe, useDetails } from '@/lib/parishes/client'
 import type { Parish, ParishSearchResult } from '@/lib/parishes/types'
+import ChurchTitle from './ChurchTitle'
 
 // The site's home page: its search link format could not be checked, so we don't build one.
 const MASS_TIMES_DIRECTORY = 'https://masstimes.org/'
@@ -186,7 +187,10 @@ function ParishCard({
   return (
     <article className="card p-4">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <Heading className="font-semibold">{parish.name}</Heading>
+        <Heading className="font-semibold">
+          {parish.name}
+          <ChurchTitle title={parish.title} />
+        </Heading>
         {typeof parish.distanceMiles === 'number' && (
           <span className="text-sm text-muted">{parish.distanceMiles} mi</span>
         )}
