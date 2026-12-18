@@ -26,12 +26,51 @@ const SEARCH_TTL = 24 * 3600
 const PARTIAL_TTL = 3600
 const PARISH_TTL = 7 * 24 * 3600
 
-const CATHOLIC =
-  '["amenity"="place_of_worship"]["religion"="christian"]["denomination"~"^(catholic|roman_catholic)$"]'
+const DENOMINATION = '["denomination"~"^(catholic|roman_catholic)$"]'
+/**
+ * The three ways a Catholic church is mapped, matching `isCatholicPlace`. Cathedrals and
+ * basilicas are often mapped without `religion=christian`, as a `building=cathedral` with no
+ * `amenity`, or (basilicas) with no denomination at all.
+ */
+const CATHOLIC_FILTERS = [
+  `["amenity"="place_of_worship"]${DENOMINATION}`,
+  `["building"~"^(cathedral|basilica)$"]${DENOMINATION}`,
+  '["amenity"="place_of_worship"][!"denomination"]["name"~"basilica",i]',
+]
 
 export function radiusQuery(lat: number, lon: number, radiusMiles: number): string {
   const meters = Math.round(radiusMiles * MILES_TO_METERS)
-  return `[out:json][timeout:20];nwr${CATHOLIC}(around:${meters},${lat},${lon});out center tags;`
+  const around = `(around:${meters},${lat},${lon})`
+  return `[out:json][timeout:20];(${CATHOLIC_FILTERS.map(f => `nwr${f}${around};`).join('')});out center tags;`
+}
+
+const CATHOLIC_DENOMINATION = /^(catholic|roman_catholic)$/
+const CATHEDRAL_RE = /\bcathedral\b/i
+const BASILICA_RE = /\bbasilica\b/i
+
+/**
+ * A Catholic church, however it is mapped: a place of worship or a cathedral/basilica
+ * building tagged Catholic, or a place of worship with no denomination whose name says
+ * Basilica (the title is given by the Pope). An untagged "Cathedral" is not enough: it may be
+ * Episcopal or Orthodox.
+ */
+export function isCatholicPlace(tags: Record<string, string>): boolean {
+  const worship = tags.amenity === 'place_of_worship'
+  if (CATHOLIC_DENOMINATION.test(tags.denomination ?? '')) {
+    return worship || /^(cathedral|basilica)$/.test(tags.building ?? '')
+  }
+  return worship && !tags.denomination && BASILICA_RE.test(tags.name ?? '')
+}
+
+/** "Cathedral", "Basilica" or "Cathedral Basilica", from the building tag or the name. */
+export function churchTitle(tags: Record<string, string>): Parish['title'] {
+  const name = tags.name ?? ''
+  const cathedral = tags.building === 'cathedral' || CATHEDRAL_RE.test(name)
+  const basilica = tags.building === 'basilica' || BASILICA_RE.test(name)
+  if (cathedral && basilica) return 'Cathedral Basilica'
+  if (cathedral) return 'Cathedral'
+  if (basilica) return 'Basilica'
+  return undefined
 }
 
 const ID_RE = /^(node|way|relation)-(\d{1,15})$/
@@ -86,9 +125,11 @@ export function toParish(el: OsmElement): Parish | null {
   const lon = el.lon ?? el.center?.lon
   const name = tags.name?.trim()
   if (!name || typeof lat !== 'number' || typeof lon !== 'number') return null
+  const title = churchTitle(tags)
   return {
     id: `${el.type}-${el.id}`,
     name,
+    ...(title ? { title } : {}),
     lat,
     lon,
     address: address(tags),
@@ -191,9 +232,6 @@ export function fromNominatim(hit: NominatimHit): OsmElement | null {
   return { type: hit.osm_type, id: hit.osm_id, lat, lon, tags }
 }
 
-const isCatholic = (tags: Record<string, string>) =>
-  tags.amenity === 'place_of_worship' && /^(catholic|roman_catholic)$/.test(tags.denomination ?? '')
-
 /** The backup search: Nominatim's best 40 "catholic church" matches in the area. */
 async function nominatimSearch(center: { lat: number; lon: number }, radiusMiles: number): Promise<Parish[]> {
   const dLat = radiusMiles / 69
@@ -213,7 +251,8 @@ async function nominatimSearch(center: { lat: number; lon: number }, radiusMiles
     .filter((el): el is OsmElement => {
       if (!el?.tags) return false
       // Keep tagged Catholic churches, and untagged ones that call themselves Catholic.
-      return el.tags.denomination ? isCatholic(el.tags) : el.tags.amenity === 'place_of_worship' && /catholic/i.test(el.tags.name ?? '')
+      if (isCatholicPlace(el.tags)) return true
+      return !el.tags.denomination && el.tags.amenity === 'place_of_worship' && /catholic/i.test(el.tags.name ?? '')
     })
   return parseOverpass({ elements }, center).filter(p => (p.distanceMiles ?? 0) <= radiusMiles)
 }
@@ -266,7 +305,7 @@ export async function getParish(id: string): Promise<Parish | null> {
   const cached = await cacheGet<Parish | { none: true }>(key)
   if (cached) return 'none' in cached ? null : cached
   const el = await lookupElement(id)
-  const parish = el?.tags && isCatholic(el.tags) ? toParish(el) : null
+  const parish = el?.tags && isCatholicPlace(el.tags) ? toParish(el) : null
   await cacheSet(key, parish ?? { none: true }, parish ? PARISH_TTL : 24 * 3600)
   return parish
 }

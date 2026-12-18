@@ -6,11 +6,13 @@ import path from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { getParishDetails, readParishSite } from '@/lib/parishes/details'
 import {
+  churchTitle,
   findParishes,
   fromNominatim,
   getParish,
   OVERPASS_ENDPOINTS,
   idQuery,
+  isCatholicPlace,
   isParishId,
   normalizeWebsite,
   parseOverpass,
@@ -133,11 +135,39 @@ describe('parish directory (OpenStreetMap)', () => {
     const q = radiusQuery(40.75, -73.99, 5)
     expect(q).toContain('around:8047,40.75,-73.99')
     expect(q).toMatch(/out center tags;$/) // no count cap: it would cut before sorting by distance
-    expect(q).toContain('"denomination"~"^(catholic|roman_catholic)$"')
+    expect(q).toContain('nwr["amenity"="place_of_worship"]["denomination"~"^(catholic|roman_catholic)$"](around:8047,40.75,-73.99);')
+    expect(q).toContain('nwr["building"~"^(cathedral|basilica)$"]["denomination"~"^(catholic|roman_catholic)$"](around:')
+    expect(q).toContain('nwr["amenity"="place_of_worship"][!"denomination"]["name"~"basilica",i](around:')
+    expect(q).not.toContain('religion') // cathedrals are often mapped without religion=christian
     expect(idQuery('way-202')).toBe('[out:json][timeout:10];way(202);out center tags;')
     expect(idQuery('node-1;out')).toBeNull()
     expect(isParishId('relation-5')).toBe(true)
     expect(isParishId('../etc')).toBe(false)
+  })
+
+  it('accepts cathedrals and basilicas however they are mapped', () => {
+    const w = { amenity: 'place_of_worship' }
+    expect(isCatholicPlace({ ...w, religion: 'christian', denomination: 'roman_catholic' })).toBe(true)
+    expect(isCatholicPlace({ ...w, denomination: 'catholic' })).toBe(true) // no religion tag
+    expect(isCatholicPlace({ building: 'cathedral', denomination: 'roman_catholic', name: 'St. X' })).toBe(true)
+    expect(isCatholicPlace({ ...w, name: 'Basilica of the Sacred Heart' })).toBe(true)
+    expect(isCatholicPlace({ ...w, name: 'Christ Church Cathedral' })).toBe(false) // may be Episcopal
+    expect(isCatholicPlace({ ...w, denomination: 'old_catholic', name: 'St. Basilica' })).toBe(false)
+    expect(isCatholicPlace({ ...w, denomination: 'anglican', name: 'Basilica' })).toBe(false)
+    expect(isCatholicPlace({ building: 'church', denomination: 'roman_catholic' })).toBe(false)
+  })
+
+  it('titles cathedrals and basilicas', () => {
+    expect(churchTitle({ building: 'cathedral', name: 'St. Monica' })).toBe('Cathedral')
+    expect(churchTitle({ name: 'Cathedral of St. Paul' })).toBe('Cathedral')
+    expect(churchTitle({ name: 'Basilica of St. Mary' })).toBe('Basilica')
+    expect(churchTitle({ name: 'Cathedral Basilica of St. Peter in Chains' })).toBe('Cathedral Basilica')
+    expect(churchTitle({ name: 'St. Basil Church' })).toBeUndefined()
+    const p = parseOverpass(
+      { elements: [{ type: 'way', id: 7, center: { lat: 39.1, lon: -84.5 }, tags: { amenity: 'place_of_worship', denomination: 'roman_catholic', name: 'Cathedral Basilica of St. Peter in Chains' } }] },
+      { lat: 39.1, lon: -84.5 },
+    )
+    expect(p[0].title).toBe('Cathedral Basilica')
   })
 
   it('normalizes website tags to http(s) URLs only', () => {

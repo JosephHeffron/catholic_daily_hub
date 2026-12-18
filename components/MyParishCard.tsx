@@ -7,6 +7,7 @@ import { parseStored, readStored, subscribe, useDetails } from '@/lib/parishes/c
 import { nextConfession, nextHolyDay, nextMass } from '@/lib/parishes/next'
 import type { Parish } from '@/lib/parishes/types'
 import { toISODate } from '@/lib/utils/date'
+import ChurchTitle from './ChurchTitle'
 
 const SHORT_DATE = (iso: string) => {
   const [y, m, d] = iso.split('-').map(Number)
@@ -66,7 +67,12 @@ function ParishSummary({ parish }: { parish: Parish }) {
     </p>
   )
 
-  const name = <p className="mt-1 font-medium">{parish.name}</p>
+  const name = (
+    <p className="mt-1 font-medium">
+      {parish.name}
+      <ChurchTitle title={parish.title} />
+    </p>
+  )
 
   if (!data || !now) {
     return (
