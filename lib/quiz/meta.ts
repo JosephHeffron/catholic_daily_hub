@@ -63,8 +63,14 @@ export const DIFFICULTY_LABELS: Record<Difficulty, string> = {
   mixed: 'Mixed',
 }
 
-/** Learn's choices (validated again on the server by lib/quiz/learn.ts). */
-export type LearnSettings = { categories: CategoryId[]; length: LearnLength; difficulty: Difficulty }
+/** A book of the Bible with enough questions for a quiz of its own (Phase 6). */
+export type QuizBook = { slug: string; name: string; drName?: string; count: number }
+
+/** Learn's choices (validated again on the server by lib/quiz/learn.ts). With `book`, the
+ *  quiz is on that book of the Bible alone and the categories are ignored. */
+export type LearnSettings = { categories: CategoryId[]; length: LearnLength; difficulty: Difficulty; book?: string }
+
+const BOOK_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 
 export const DEFAULT_SETTINGS: LearnSettings = { categories: [...CATEGORY_IDS], length: 10, difficulty: 'mixed' }
 
@@ -79,5 +85,6 @@ export function parseSettings(raw: unknown): LearnSettings {
   const difficulty = (DIFFICULTIES as readonly unknown[]).includes(s.difficulty)
     ? (s.difficulty as Difficulty)
     : DEFAULT_SETTINGS.difficulty
-  return { categories: categories.length ? categories : DEFAULT_SETTINGS.categories, length, difficulty }
+  const book = typeof s.book === 'string' && BOOK_SLUG.test(s.book) ? s.book : undefined
+  return { categories: categories.length ? categories : DEFAULT_SETTINGS.categories, length, difficulty, ...(book ? { book } : {}) }
 }

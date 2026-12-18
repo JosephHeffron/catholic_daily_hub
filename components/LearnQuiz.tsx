@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { useSearchParams } from 'next/navigation'
 import QuizQuestion, { checkAnswer } from '@/components/QuizQuestion'
 import QuizRecap from '@/components/QuizRecap'
 import type { Answered } from '@/lib/quiz/attempt'
@@ -16,6 +17,7 @@ import {
   type LearnLength,
   type LearnSettings,
   type PublicQuestion,
+  type QuizBook,
   DEFAULT_SETTINGS,
   parseSettings,
 } from '@/lib/quiz/meta'
@@ -55,13 +57,22 @@ async function fetchQuestions(settings: LearnSettings): Promise<PublicQuestion[]
   return questions
 }
 
+/** "Genesis", or "Sirach (Ecclesiasticus)" where the Douay name differs. */
+function bookLabel(b: QuizBook): string {
+  return b.drName ? `${b.name} (${b.drName})` : b.name
+}
+
+
 /**
  * Unit 25: random quizzes from the Daily Quiz's bank, as many as you like. The settings are
  * remembered in localStorage; a quiz in progress is not.
+ * Phase 6: or a quiz on one book of the Bible (`books` are those with enough questions).
  */
-export default function LearnQuiz() {
+export default function LearnQuiz({ books }: { books: QuizBook[] }) {
   const hydrated = useHydrated()
   const settings = settingsStore.useValue()
+  // /learn?book=genesis (the "Quiz on this book" link) preselects that book.
+  const urlBook = useSearchParams().get('book') ?? undefined
   const [phase, setPhase] = useState<Phase>({ kind: 'setup' })
 
   if (!hydrated) return <div className="card min-h-[28rem] p-4 md:p-6" aria-busy="true" />
@@ -77,7 +88,7 @@ export default function LearnQuiz() {
     }
   }
 
-  if (phase.kind === 'setup') return <SetupForm initial={settings} onStart={start} />
+  if (phase.kind === 'setup') return <SetupForm initial={settings} urlBook={urlBook} books={books} onStart={start} />
 
   if (phase.kind === 'loading') {
     return (
@@ -110,6 +121,7 @@ export default function LearnQuiz() {
       <LearnSummary
         answers={answers}
         settings={settings}
+        books={books}
         onAgain={() => start(settings)}
         onChange={() => setPhase({ kind: 'setup' })}
       />
@@ -130,8 +142,8 @@ export default function LearnQuiz() {
     <div className="card space-y-4 p-4 md:p-6">
       {questions.length < settings.length ? (
         <p className="rounded-xl border border-line bg-inset p-3 text-sm">
-          Only {questions.length} questions match your choices, so this quiz is shorter. Add categories or choose Mixed
-          for more.
+          Only {questions.length} questions match your choices, so this quiz is shorter.{' '}
+          {settings.book ? 'Choose Mixed for more.' : 'Add categories or choose Mixed for more.'}
         </p>
       ) : null}
       <QuizQuestion
@@ -149,11 +161,26 @@ export default function LearnQuiz() {
   )
 }
 
-function SetupForm({ initial, onStart }: { initial: LearnSettings; onStart: (s: LearnSettings) => void }) {
+function SetupForm({
+  initial,
+  urlBook,
+  books,
+  onStart,
+}: {
+  initial: LearnSettings
+  urlBook?: string
+  books: QuizBook[]
+  onStart: (s: LearnSettings) => void
+}) {
   const [categories, setCategories] = useState<CategoryId[]>(initial.categories)
   const [length, setLength] = useState<LearnLength>(initial.length)
   const [difficulty, setDifficulty] = useState<Difficulty>(initial.difficulty)
-  const none = categories.length === 0
+  const [book, setBook] = useState<string | undefined>(() => {
+    if (books.some(b => b.slug === urlBook)) return urlBook
+    return books.some(b => b.slug === initial.book) ? initial.book : undefined
+  })
+  const [byBook, setByBook] = useState(book !== undefined)
+  const none = byBook ? book === undefined : categories.length === 0
 
   function toggle(id: CategoryId) {
     setCategories(list => (list.includes(id) ? list.filter(c => c !== id) : CATEGORY_IDS.filter(c => c === id || list.includes(c))))
@@ -167,10 +194,55 @@ function SetupForm({ initial, onStart }: { initial: LearnSettings; onStart: (s: 
       className="card space-y-6 p-4 md:p-6"
       onSubmit={e => {
         e.preventDefault()
-        if (!none) onStart({ categories, length, difficulty })
+        if (!none) onStart({ categories, length, difficulty, ...(byBook && book ? { book } : {}) })
       }}
     >
-      <fieldset>
+      {books.length > 0 ? (
+        <fieldset>
+          <legend className="text-lg font-semibold">Questions from</legend>
+          <div className="mt-3 grid gap-2 sm:grid-cols-2">
+            <label className={choice}>
+              <input type="radio" name="scope" className="h-5 w-5" checked={!byBook} onChange={() => setByBook(false)} />
+              Categories
+            </label>
+            <label className={choice}>
+              <input
+                type="radio"
+                name="scope"
+                className="h-5 w-5"
+                checked={byBook}
+                onChange={() => {
+                  setByBook(true)
+                  setBook(b => b ?? books[0].slug)
+                }}
+              />
+              One book of the Bible
+            </label>
+          </div>
+          {byBook ? (
+            <div className="mt-3">
+              <label htmlFor="learn-book" className="block font-medium">
+                Book
+              </label>
+              <select
+                id="learn-book"
+                value={book ?? ''}
+                onChange={e => setBook(e.target.value)}
+                className="mt-1 w-full rounded-xl border-2 border-line bg-surface px-4 py-3 text-fg"
+              >
+                {books.map(b => (
+                  <option key={b.slug} value={b.slug}>
+                    {bookLabel(b)} · {b.count} questions
+                  </option>
+                ))}
+              </select>
+              <p className="mt-1 text-sm text-soft">More books are added as their questions are written.</p>
+            </div>
+          ) : null}
+        </fieldset>
+      ) : null}
+
+      <fieldset hidden={byBook}>
         <legend className="text-lg font-semibold">Categories</legend>
         <div className="mt-2 flex gap-2">
           <button type="button" className={small} onClick={() => setCategories([...CATEGORY_IDS])}>
@@ -220,7 +292,7 @@ function SetupForm({ initial, onStart }: { initial: LearnSettings; onStart: (s: 
       <div className="flex flex-wrap items-center justify-end gap-3">
         {none ? (
           <p id="learn-hint" className="text-sm text-soft">
-            Choose at least one category.
+            {byBook ? 'Choose a book.' : 'Choose at least one category.'}
           </p>
         ) : null}
         <button
@@ -239,11 +311,13 @@ function SetupForm({ initial, onStart }: { initial: LearnSettings; onStart: (s: 
 function LearnSummary({
   answers,
   settings,
+  books,
   onAgain,
   onChange,
 }: {
   answers: Answered[]
   settings: LearnSettings
+  books: QuizBook[]
   onAgain: () => void
   onChange: () => void
 }) {
@@ -251,8 +325,12 @@ function LearnSummary({
   useEffect(() => headingRef.current?.focus(), [])
   const total = answers.length
   const got = answers.filter(a => a.correct).length
-  const chosen =
-    settings.categories.length === CATEGORY_IDS.length ? 'All categories' : settings.categories.map(categoryLabel).join(', ')
+  const book = settings.book ? books.find(b => b.slug === settings.book) : undefined
+  const chosen = book
+    ? bookLabel(book)
+    : settings.categories.length === CATEGORY_IDS.length
+      ? 'All categories'
+      : settings.categories.map(categoryLabel).join(', ')
 
   return (
     <div className="quiz-fade space-y-4">

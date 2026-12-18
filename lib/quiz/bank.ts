@@ -1,6 +1,7 @@
 import { z } from 'zod'
 import data from '@/data/quiz.json'
-import { CATEGORY_IDS, DIFFICULTY_LEVELS, type CategoryId, type Difficulty, type Marked, type PublicQuestion } from '@/lib/quiz/meta'
+import { BOOKS, bookBySlug } from '@/lib/bible/books'
+import { CATEGORY_IDS, DIFFICULTY_LEVELS, type CategoryId, type Difficulty, type Marked, type PublicQuestion, type QuizBook } from '@/lib/quiz/meta'
 
 // Units 24–25: the one question bank shared by the Daily Quiz (/quiz) and Learn (/learn).
 // Questions live in data/quiz.json; adding one there needs no code change.
@@ -46,4 +47,48 @@ export function mark(q: Question, choice: number): Marked {
 export function byFilter(categories: readonly CategoryId[], difficulty: Difficulty): Question[] {
   const levels = DIFFICULTY_LEVELS[difficulty]
   return QUESTIONS.filter(q => categories.includes(q.category) && levels.includes(q.level))
+}
+
+// Phase 6: quizzes on one book of the Bible. A question belongs to the book its `link`
+// points into (/bible/<slug>/<chapter>), whatever its category, so the JSON needs no new field.
+
+/** A book is offered on its own once it has this many questions. */
+export const BOOK_QUIZ_MIN = 20
+
+const BOOK_LINK = /^\/bible\/([a-z0-9-]+)\/\d+$/
+
+/** The slug of the book the question is about, or null. */
+export function bookOf(q: Question): string | null {
+  const slug = BOOK_LINK.exec(q.link ?? '')?.[1]
+  return slug && bookBySlug(slug) ? slug : null
+}
+
+/** The book's questions at the difficulty's levels. */
+export function byBook(slug: string, difficulty: Difficulty): Question[] {
+  const levels = DIFFICULTY_LEVELS[difficulty]
+  return QUESTIONS.filter(q => bookOf(q) === slug && levels.includes(q.level))
+}
+
+/** The books with enough questions for a quiz of their own, in Bible order. */
+let quizBookList: QuizBook[] | null = null
+export function quizBooks(): QuizBook[] {
+  return (quizBookList ??= countBooks())
+}
+
+function countBooks(): QuizBook[] {
+  const counts = new Map<string, number>()
+  for (const q of QUESTIONS) {
+    const slug = bookOf(q)
+    if (slug) counts.set(slug, (counts.get(slug) ?? 0) + 1)
+  }
+  return BOOKS.filter(b => (counts.get(b.slug) ?? 0) >= BOOK_QUIZ_MIN).map(b => ({
+    slug: b.slug,
+    name: b.name,
+    ...(b.drName ? { drName: b.drName } : {}),
+    count: counts.get(b.slug) ?? 0,
+  }))
+}
+
+export function isQuizBook(slug: string): boolean {
+  return quizBooks().some(b => b.slug === slug)
 }

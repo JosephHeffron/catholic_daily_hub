@@ -68,3 +68,23 @@ test('Learn says when fewer questions match than asked for', async ({ page }) =>
   await expect(page.getByText('Question 1 of 16')).toBeVisible()
   await expect(page.getByText(/Only 16 questions match/)).toBeVisible()
 })
+
+test('Learn: a quiz on one book of the Bible, from the book’s page', async ({ page }) => {
+  await page.goto('/bible/genesis')
+  await page.getByRole('link', { name: /Quiz on this book/ }).click()
+  await expect(page).toHaveURL(/\/learn\?book=genesis$/)
+  await expect(page.getByLabel('One book of the Bible')).toBeChecked()
+  await expect(page.getByLabel('Book', { exact: true })).toHaveValue('genesis')
+  await expect(page.getByRole('group', { name: 'Categories' })).toBeHidden()
+  expect(await axe(page)).toEqual([])
+  await page.getByLabel('5', { exact: true }).check()
+  await page.getByLabel(/^Mixed/).check()
+  await page.getByRole('button', { name: 'Start quiz' }).click()
+  await answerAll(page, 5)
+  await expect(page.getByText(/^Genesis · Mixed$/)).toBeVisible()
+
+  // Back to the categories: the book is forgotten.
+  await page.getByRole('button', { name: 'Change settings' }).click()
+  await page.getByLabel('Categories', { exact: true }).check()
+  await expect(page.getByRole('group', { name: 'Categories' })).toBeVisible()
+})

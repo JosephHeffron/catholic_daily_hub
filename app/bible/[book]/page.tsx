@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { BOOKS, bookBySlug, bookTitle, chapterPath } from '@/lib/bible/books'
+import { quizBooks } from '@/lib/quiz/bank'
 
 type Params = { book: string }
 
@@ -23,6 +24,7 @@ export default async function BookPage({ params }: { params: Promise<Params> }) 
   const book = bookBySlug((await params).book)
   if (!book) notFound()
   const chapters = Array.from({ length: book.chapters }, (_, i) => i + 1)
+  const quiz = quizBooks().find(b => b.slug === book.slug)
   return (
     <div className="space-y-4">
       <p className="text-sm">
@@ -33,6 +35,16 @@ export default async function BookPage({ params }: { params: Promise<Params> }) 
         {book.drName && <p className="mt-1 text-lg text-soft">{book.drName} in the Douay–Rheims</p>}
         <p className="mt-1 text-sm text-muted">{book.group}{` · ${book.chapters} ${book.chapters === 1 ? 'chapter' : 'chapters'}`}</p>
       </div>
+      {quiz ? (
+        <p>
+          <Link
+            href={`/learn?book=${book.slug}`}
+            className="inline-block rounded-xl border-2 border-line px-4 py-2 font-semibold hover:bg-inset"
+          >
+            Quiz on this book <span className="font-normal text-soft">· {quiz.count} questions</span>
+          </Link>
+        </p>
+      ) : null}
       <nav aria-label={`Chapters of ${book.name}`} className="rounded-lg border border-line bg-surface p-4">
         <ul className="grid grid-cols-5 gap-2 sm:grid-cols-8 md:grid-cols-10">
           {chapters.map(n => (
