@@ -12,8 +12,8 @@ import { ROSARY_SETS } from '@/lib/utils/rosary'
 import { searchKey } from '@/lib/utils/searchKey'
 
 describe('question bank', () => {
-  it('has at least 300 valid questions with unique ids', () => {
-    expect(QUESTIONS.length).toBeGreaterThanOrEqual(300)
+  it('has at least 600 valid questions with unique ids', () => {
+    expect(QUESTIONS.length).toBeGreaterThanOrEqual(600)
     for (const q of QUESTIONS) expect(() => QuestionSchema.parse(q), q.id).not.toThrow()
     expect(new Set(QUESTIONS.map(q => q.id)).size).toBe(QUESTIONS.length)
     for (const q of QUESTIONS) expect(q.id.startsWith(`${q.category}-`), q.id).toBe(true)
@@ -32,7 +32,20 @@ describe('question bank', () => {
   it('fills every category at every level, enough for the daily rotation', () => {
     expect(CATEGORIES.map(c => c.id)).toEqual([...CATEGORY_IDS])
     for (const c of CATEGORY_IDS) {
-      for (let level = 1; level <= 5; level++) expect(cellOrder(c, level).length, `${c} ${level}`).toBeGreaterThanOrEqual(4)
+      for (let level = 1; level <= 5; level++) expect(cellOrder(c, level).length, `${c} ${level}`).toBeGreaterThanOrEqual(16)
+    }
+  })
+
+  it('asks about both Testaments at every Bible level', () => {
+    for (let level = 1; level <= 5; level++) {
+      const count = { old: 0, new: 0 }
+      for (const q of QUESTIONS.filter(x => x.category === 'bible' && x.level === level)) {
+        const slug = /^\/bible\/([a-z0-9-]+)\//.exec(q.link ?? '')?.[1]
+        const book = slug ? bookBySlug(slug) : undefined
+        if (book) count[book.testament]++
+      }
+      expect(count.old, `level ${level}`).toBeGreaterThanOrEqual(3)
+      expect(count.new, `level ${level}`).toBeGreaterThanOrEqual(3)
     }
   })
 
@@ -84,7 +97,7 @@ describe('question bank', () => {
 
   it('filters by category and difficulty', () => {
     const easySaints = byFilter(['saints'], 'easy')
-    expect(easySaints.length).toBe(16)
+    expect(easySaints.length).toBe(32)
     expect(easySaints.every(q => q.category === 'saints' && q.level <= 2)).toBe(true)
     expect(byFilter(['latin', 'bible'], 'hard').every(q => q.level >= 4)).toBe(true)
     expect(byFilter([...CATEGORY_IDS], 'mixed')).toHaveLength(QUESTIONS.length)
@@ -104,7 +117,7 @@ describe('dailyQuiz', () => {
     expect(dailyQuiz(parseYMD(2026, 12, 19)).ids).not.toEqual(a.ids)
   })
 
-  it('works every day for two years, never repeating a question within 64 days', () => {
+  it('works every day for two years, never repeating a question within 128 days', () => {
     const lastSeen = new Map<string, number>()
     for (let i = 0; i < 730; i++) {
       const { ids } = dailyQuiz(addDays(start, i))
@@ -113,7 +126,7 @@ describe('dailyQuiz', () => {
       expect(new Set(qs.map(q => q.category)).size).toBe(5)
       for (const id of ids) {
         const prev = lastSeen.get(id)
-        if (prev !== undefined) expect(i - prev, id).toBeGreaterThanOrEqual(64)
+        if (prev !== undefined) expect(i - prev, id).toBeGreaterThanOrEqual(128)
         lastSeen.set(id, i)
       }
     }

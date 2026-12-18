@@ -65,6 +65,6 @@ test('Learn says when fewer questions match than asked for', async ({ page }) =>
   await page.getByLabel('20', { exact: true }).check()
   await page.getByLabel(/^Medium/).check()
   await page.getByRole('button', { name: 'Start quiz' }).click()
-  await expect(page.getByText('Question 1 of 8')).toBeVisible()
-  await expect(page.getByText(/Only 8 questions match/)).toBeVisible()
+  await expect(page.getByText('Question 1 of 16')).toBeVisible()
+  await expect(page.getByText(/Only 16 questions match/)).toBeVisible()
 })
