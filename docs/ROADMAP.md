@@ -221,12 +221,12 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 78 — Romans.** (S) `/bible/romans`
 - [x] **Unit 79 — 1 Corinthians.** (S) `/bible/1-corinthians`
 - [x] **Unit 80 — 2 Corinthians.** (S) `/bible/2-corinthians`
-- [ ] **Unit 81 — Galatians.** (S) `/bible/galatians`
-- [ ] **Unit 82 — Ephesians.** (S) `/bible/ephesians`
-- [ ] **Unit 83 — Philippians.** (S) `/bible/philippians`
-- [ ] **Unit 84 — Colossians.** (S) `/bible/colossians`
-- [ ] **Unit 85 — 1 Thessalonians.** (S) `/bible/1-thessalonians`
-- [ ] **Unit 86 — 2 Thessalonians.** (S) `/bible/2-thessalonians`
+- [x] **Unit 81 — Galatians.** (S) `/bible/galatians`
+- [x] **Unit 82 — Ephesians.** (S) `/bible/ephesians`
+- [x] **Unit 83 — Philippians.** (S) `/bible/philippians`
+- [x] **Unit 84 — Colossians.** (S) `/bible/colossians`
+- [x] **Unit 85 — 1 Thessalonians.** (S) `/bible/1-thessalonians`
+- [x] **Unit 86 — 2 Thessalonians.** (S) `/bible/2-thessalonians`
 - [ ] **Unit 87 — 1 Timothy.** (S) `/bible/1-timothy`
 - [ ] **Unit 88 — 2 Timothy.** (S) `/bible/2-timothy`
 - [ ] **Unit 89 — Titus.** (S) `/bible/titus`
