@@ -292,3 +292,57 @@ test('the readings card links each citation to the Douay–Rheims Bible', async 
   const psalm = card.getByRole('link', { name: /^Read Psalm 22:8-9.* in the Douay–Rheims Bible \(Psalms 21\)$/ })
   await expect(psalm).toHaveAttribute('href', '/bible/psalms/21')
 })
+
+test('the daily quiz asks five questions, explains each, keeps the result and shares it', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.addInitScript(() => {
+    const w = window as unknown as { shared: ShareData[] }
+    w.shared = []
+    Object.defineProperty(navigator, 'share', { value: async (data: ShareData) => void w.shared.push(data), configurable: true })
+  })
+  await page.goto('/')
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Quiz' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Daily Quiz' })).toBeVisible()
+  await expect(page.getByText('Easy', { exact: false }).first()).toBeVisible()
+
+  // An answered question stays answered after a reload: the quiz resumes at the next one.
+  await page.locator('.card ul button').first().click()
+  await expect(page.getByText(/^(Correct!|Not quite\.)/)).toBeVisible()
+  await page.reload()
+  await expect(page.getByText('Question 2 of 5')).toBeVisible()
+  for (let i = 2; i <= 5; i++) {
+    await expect(page.getByText(`Question ${i} of 5`)).toBeVisible()
+    await page.locator('.card ul button').first().click()
+    await expect(page.getByText(/^Source: /)).toBeVisible()
+    await page.getByRole('button', { name: i < 5 ? 'Next question' : 'See my score' }).click()
+  }
+
+  const score = page.getByText(/^[0-5]\/5$/)
+  await expect(score).toBeVisible()
+  const got = (await score.textContent())!
+  await expect(page.getByRole('region', { name: 'Your score' })).toContainText('Catholic Daily Hub')
+  await expect(page.getByRole('heading', { name: 'Your answers' })).toBeVisible()
+
+  await page.getByRole('button', { name: 'Copy results' }).click()
+  await expect(page.getByText('Copied! Paste it into a message.')).toBeVisible()
+  const copied = await page.evaluate(() => navigator.clipboard.readText())
+  expect(copied).toMatch(new RegExp(`^I scored ${got} \\(\\d+%\\) on the Catholic Daily Hub Quiz for \\w+day, \\w+ \\d+, \\d{4}!`))
+  expect(copied).toMatch(/\nTake the daily Catholic quiz:\nhttps?:\/\/[^\s]+\/quiz$/)
+
+  await page.getByRole('button', { name: 'Share my score' }).click()
+  const shared = await page.evaluate(() => (window as unknown as { shared: ShareData[] }).shared)
+  expect(shared).toHaveLength(1)
+  expect(shared[0].text).toContain(`I scored ${got}`)
+  expect(shared[0].url).toMatch(/\/quiz$/)
+
+  // One try a day: coming back shows the same result, not the questions.
+  await page.reload()
+  await expect(page.getByText(got, { exact: true })).toBeVisible()
+  await expect(page.getByText(/^Question \d of 5$/)).toHaveCount(0)
+})
+
+test('the daily quiz never sends answers to the browser before they are checked', async ({ request }) => {
+  const html = await (await request.get('/quiz')).text()
+  expect(html).not.toMatch(/"(explanation|answer)"\s*:/)
+  expect(html).not.toContain('Source:')
+})

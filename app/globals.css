@@ -17,6 +17,22 @@
   @apply bg-surface rounded-2xl border border-line shadow-sm;
 }
 
+/* Quiz questions fade in, unless the visitor prefers less motion. */
+.quiz-fade {
+  animation: quiz-fade 200ms ease-out;
+}
+@keyframes quiz-fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .quiz-fade {
+    animation: none;
+  }
+}
+
 /* Prayer texts, the rosary and quotes: the serif, with room to breathe. */
 .prayer {
   @apply font-serif text-[1.05rem] leading-relaxed;

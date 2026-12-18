@@ -1,0 +1,208 @@
+import { describe, expect, it } from 'vitest'
+import { POST as check } from '@/app/api/quiz/check/route'
+import { bookBySlug } from '@/lib/bible/books'
+import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Answered } from '@/lib/quiz/attempt'
+import { QUESTIONS, QuestionSchema, byFilter, mark, publicQuestion, questionById } from '@/lib/quiz/bank'
+import { cellOrder, dailyCategory, dailyQuiz } from '@/lib/quiz/daily'
+import { CATEGORIES, CATEGORY_IDS } from '@/lib/quiz/meta'
+import { longDate, percent, performance, shareMessage, shareText } from '@/lib/quiz/share'
+import { addDays, parseYMD } from '@/lib/utils/date'
+import { latinBySlug } from '@/lib/utils/latin'
+import { ROSARY_SETS } from '@/lib/utils/rosary'
+import { searchKey } from '@/lib/utils/searchKey'
+
+describe('question bank', () => {
+  it('has at least 300 valid questions with unique ids', () => {
+    expect(QUESTIONS.length).toBeGreaterThanOrEqual(300)
+    for (const q of QUESTIONS) expect(() => QuestionSchema.parse(q), q.id).not.toThrow()
+    expect(new Set(QUESTIONS.map(q => q.id)).size).toBe(QUESTIONS.length)
+    for (const q of QUESTIONS) expect(q.id.startsWith(`${q.category}-`), q.id).toBe(true)
+  })
+
+  it('has four different options per question and no repeated question', () => {
+    const seen = new Set<string>()
+    for (const q of QUESTIONS) {
+      expect(new Set(q.options.map(searchKey)).size, q.id).toBe(4)
+      const key = searchKey(q.question).replace(/[^a-z0-9]/g, '')
+      expect(seen.has(key), q.id).toBe(false)
+      seen.add(key)
+    }
+  })
+
+  it('fills every category at every level, enough for the daily rotation', () => {
+    expect(CATEGORIES.map(c => c.id)).toEqual([...CATEGORY_IDS])
+    for (const c of CATEGORY_IDS) {
+      for (let level = 1; level <= 5; level++) expect(cellOrder(c, level).length, `${c} ${level}`).toBeGreaterThanOrEqual(4)
+    }
+  })
+
+  it('spreads the correct answer across the four positions', () => {
+    for (let pos = 0; pos < 4; pos++) {
+      const share = QUESTIONS.filter(q => q.answer === pos).length / QUESTIONS.length
+      expect(share).toBeGreaterThan(0.15)
+      expect(share).toBeLessThan(0.35)
+    }
+  })
+
+  it('links only to pages that exist', () => {
+    const fixed = new Set(['/bible', '/confession', '/rosary', '/saints', '/calendar', '/latin'])
+    for (const q of QUESTIONS) {
+      if (!q.link) continue
+      const bible = /^\/bible\/([a-z0-9-]+)\/(\d+)$/.exec(q.link)
+      const latin = /^\/latin\/([a-z0-9-]+)$/.exec(q.link)
+      const rosary = /^\/rosary\/([a-z]+)$/.exec(q.link)
+      if (bible) {
+        const book = bookBySlug(bible[1])
+        expect(book, q.id).toBeTruthy()
+        expect(Number(bible[2]), q.id).toBeLessThanOrEqual(book!.chapters)
+      } else if (latin) expect(latinBySlug(latin[1]), q.id).toBeTruthy()
+      else if (rosary) expect(ROSARY_SETS.map(s => s.toLowerCase()), q.id).toContain(rosary[1])
+      else expect(fixed.has(q.link), `${q.id}: ${q.link}`).toBe(true)
+    }
+  })
+
+  it('never uses the modern copyrighted (ICEL) English', () => {
+    const all = JSON.stringify(QUESTIONS)
+    for (const phrase of ['And with your spirit', 'you take away the sins of the world', 'consubstantial with the Father', 'We lift them up to the Lord', 'that you should enter under my roof', 'Go forth, the Mass is ended']) {
+      expect(all).not.toContain(phrase)
+    }
+  })
+
+  it('keeps answers out of the public question', () => {
+    const q = QUESTIONS[0]
+    const pub = publicQuestion(q)
+    expect(Object.keys(pub).sort()).toEqual(['category', 'id', 'level', 'options', 'question'])
+    expect(JSON.stringify(pub)).not.toContain(q.explanation)
+  })
+
+  it('marks a choice', () => {
+    const q = questionById('bible-noah-ark')!
+    expect(mark(q, q.answer)).toMatchObject({ correct: true, answer: q.answer, source: 'Genesis 6–8', link: '/bible/genesis/6' })
+    expect(mark(q, (q.answer + 1) % 4).correct).toBe(false)
+    expect(questionById('nope')).toBeNull()
+  })
+
+  it('filters by category and difficulty', () => {
+    const easySaints = byFilter(['saints'], 'easy')
+    expect(easySaints.length).toBe(16)
+    expect(easySaints.every(q => q.category === 'saints' && q.level <= 2)).toBe(true)
+    expect(byFilter(['latin', 'bible'], 'hard').every(q => q.level >= 4)).toBe(true)
+    expect(byFilter([...CATEGORY_IDS], 'mixed')).toHaveLength(QUESTIONS.length)
+  })
+})
+
+describe('dailyQuiz', () => {
+  const start = parseYMD(2027, 1, 1)
+
+  it('is the same for the same date, and five levels from five categories', () => {
+    const a = dailyQuiz(parseYMD(2026, 12, 18))
+    expect(a).toEqual(dailyQuiz(parseYMD(2026, 12, 18)))
+    expect(a.date).toBe('2026-12-18')
+    const qs = a.ids.map(id => questionById(id)!)
+    expect(qs.map(q => q.level)).toEqual([1, 2, 3, 4, 5])
+    expect(new Set(qs.map(q => q.category)).size).toBe(5)
+    expect(dailyQuiz(parseYMD(2026, 12, 19)).ids).not.toEqual(a.ids)
+  })
+
+  it('works every day for two years, never repeating a question within 64 days', () => {
+    const lastSeen = new Map<string, number>()
+    for (let i = 0; i < 730; i++) {
+      const { ids } = dailyQuiz(addDays(start, i))
+      const qs = ids.map(id => questionById(id)!)
+      expect(qs.map(q => q.level)).toEqual([1, 2, 3, 4, 5])
+      expect(new Set(qs.map(q => q.category)).size).toBe(5)
+      for (const id of ids) {
+        const prev = lastSeen.get(id)
+        if (prev !== undefined) expect(i - prev, id).toBeGreaterThanOrEqual(64)
+        lastSeen.set(id, i)
+      }
+    }
+    // Over two years every question is asked.
+    expect(lastSeen.size).toBe(QUESTIONS.length)
+  })
+
+  it('rotates the categories so each is asked about as often', () => {
+    const counts = new Map<string, number>()
+    for (let k = 0; k < 80; k++) for (let l = 1; l <= 5; l++) counts.set(dailyCategory(k, l), (counts.get(dailyCategory(k, l)) ?? 0) + 1)
+    expect([...counts.values()]).toEqual(Array(8).fill(50))
+  })
+})
+
+describe('sharing', () => {
+  it('formats the date, percentage and performance line', () => {
+    expect(longDate('2026-12-18')).toBe('Friday, December 18, 2026')
+    expect(percent(4, 5)).toBe(80)
+    expect(percent(0, 0)).toBe(0)
+    expect(performance(5)).toMatch(/^Perfect/)
+    expect(performance(0)).toMatch(/beginner/)
+    expect(new Set([0, 1, 2, 3, 4, 5].map(n => performance(n))).size).toBe(6)
+    expect(performance(20, 20)).toBe(performance(5))
+  })
+
+  it('writes the message with the real score, date and link', () => {
+    expect(shareText(4, 5, '2026-12-18')).toBe(
+      'I scored 4/5 (80%) on the Catholic Daily Hub Quiz for Friday, December 18, 2026!\n\nThink you can beat my score?\n\nTake the daily Catholic quiz:',
+    )
+    expect(shareMessage(4, 5, '2026-12-18', 'https://catholicdailyhub.vercel.app/quiz')).toMatch(
+      /Take the daily Catholic quiz:\nhttps:\/\/catholicdailyhub\.vercel\.app\/quiz$/,
+    )
+  })
+})
+
+describe('the stored attempt', () => {
+  const ids = ['a-1', 'a-2', 'a-3', 'a-4', 'a-5']
+  const ans = (id: string, choice: number, answer: number): Answered => ({
+    id,
+    choice,
+    answer,
+    correct: choice === answer,
+    question: 'Q?',
+    options: ['w', 'x', 'y', 'z'],
+    explanation: 'Because.',
+    source: 'CCC 1',
+  })
+
+  it('is read back only when well formed', () => {
+    expect(ATTEMPT_KEY).toBe('dailyQuiz')
+    const good = { date: '2026-12-18', ids, answers: [ans('a-1', 0, 0), ans('a-2', 1, 2)] }
+    expect(parseAttempt(good)).toEqual(good)
+    expect(parseAttempt(null)).toBeNull()
+    expect(parseAttempt({ ...good, date: 'today' })).toBeNull()
+    expect(parseAttempt({ ...good, answers: [ans('a-2', 0, 0)] })).toBeNull()
+    // A tampered "correct" flag is recomputed from the choice and the answer.
+    expect(parseAttempt({ ...good, answers: [{ ...ans('a-1', 1, 0), correct: true }] })!.answers[0].correct).toBe(false)
+    expect(score(good.answers)).toBe(1)
+  })
+
+  it('belongs to today only, and keeps a finished result if the quiz changed', () => {
+    const half = { date: '2026-12-18', ids, answers: [ans('a-1', 0, 0)] }
+    expect(attemptFor(half, '2026-12-18', ids)).toBe(half)
+    expect(attemptFor(half, '2026-12-19', ids)).toBeNull()
+    expect(attemptFor(half, '2026-12-18', ['b-1', ...ids.slice(1)])).toBeNull()
+    const done = { ...half, answers: ids.map(id => ans(id, 0, 0)) }
+    expect(attemptFor(done, '2026-12-18', ['b-1', ...ids.slice(1)])).toBe(done)
+  })
+})
+
+describe('POST /api/quiz/check', () => {
+  const post = (body: unknown) =>
+    check(new Request('http://localhost/api/quiz/check', { method: 'POST', body: JSON.stringify(body), headers: { 'content-type': 'application/json' } }))
+
+  it('marks right and wrong answers', async () => {
+    const q = questionById('teaching-seven-sacraments')!
+    const right = await post({ id: q.id, choice: q.answer })
+    expect(right.status).toBe(200)
+    expect(right.headers.get('cache-control')).toBe('no-store')
+    expect(await right.json()).toMatchObject({ correct: true, answer: q.answer, explanation: q.explanation })
+    const wrong = await (await post({ id: q.id, choice: (q.answer + 2) % 4 })).json()
+    expect(wrong.correct).toBe(false)
+  })
+
+  it('rejects bad input', async () => {
+    expect((await post({ id: 'nope', choice: 1 })).status).toBe(404)
+    expect((await post({ id: 'bible-noah-ark', choice: 4 })).status).toBe(400)
+    expect((await post({ choice: 1 })).status).toBe(400)
+    const notJson = await check(new Request('http://localhost/api/quiz/check', { method: 'POST', body: 'x' }))
+    expect(notJson.status).toBe(400)
+  })
+})

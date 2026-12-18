@@ -27,6 +27,7 @@ export async function GET(req: Request) {
   }
 
   revalidatePath('/')
+  revalidatePath('/quiz')
 
   return NextResponse.json({ ok: results.every(r => r.ok), today: toISODate(start), results })
 }
