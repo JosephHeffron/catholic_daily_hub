@@ -27,6 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/terms`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.2 },
     { url: `${base}/parishes`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/widgets`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.5 },
+    { url: `${base}/confession`, changeFrequency: 'yearly', priority: 0.5 },
+    { url: `${base}/saints`, changeFrequency: 'monthly', priority: 0.5 },
     ...ROSARY_SETS.map(set => ({ url: `${base}/rosary/${set.toLowerCase()}`, changeFrequency: 'yearly' as const, priority: 0.5 })),
     ...monthUrls(base),
   ]

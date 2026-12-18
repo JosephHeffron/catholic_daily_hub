@@ -51,7 +51,8 @@ export default async function MonthPage({ params }: { params: Promise<MonthParam
         </nav>
       </div>
       <p className="mt-1 text-sm text-soft">
-        {seasons.length > 1 ? 'Seasons' : 'Season'}: {seasons.join(', ')}. US calendar. Choose a day for its readings, saints and prayers.
+        {seasons.length > 1 ? 'Seasons' : 'Season'}: {seasons.join(', ')}. US calendar. Choose a day for its readings, saints and prayers, or{' '}
+        <Link className="text-link underline hover:no-underline" href="/saints">search the saints and feasts of the year</Link>.
       </p>
 
       <div className="mt-4 hidden md:grid grid-cols-7 gap-2 text-center text-xs font-medium text-muted" aria-hidden="true">

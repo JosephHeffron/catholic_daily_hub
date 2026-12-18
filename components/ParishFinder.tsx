@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { useId, useState, useSyncExternalStore, type FormEvent } from 'react'
 import { STATUS_TEXT, formatDate, formatTime } from '@/components/parishText'
 import { parseStored, readStored, setStored, subscribe, useDetails } from '@/lib/parishes/client'
@@ -307,6 +308,11 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
               ])}
               note={s.confessionNote}
             />
+          )}
+          {(s.confessions.length > 0 || s.confessionNote) && (
+            <p>
+              <Link href="/confession" className="text-link underline-offset-4 hover:underline">How to go to Confession</Link>
+            </p>
           )}
           {s.adoration && (
             <p>

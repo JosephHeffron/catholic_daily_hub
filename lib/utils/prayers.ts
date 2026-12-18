@@ -31,3 +31,9 @@ export function prayerForDate(date: Date, season: string): Prayer {
 export function angelusPrayer(season: string): Prayer {
   return season === 'Easter' ? data.reginaCaeli : data.angelus
 }
+
+/** A daily prayer by its id (e.g. "act-of-contrition"), or null. */
+export function prayerById(id: string): Prayer | null {
+  const p = daily.find(e => e.id === id)
+  return p ? strip(p) : null
+}

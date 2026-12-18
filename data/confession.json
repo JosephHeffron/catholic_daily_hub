@@ -1,0 +1,158 @@
+{
+  "_note": "Unit 20. Our own text, except the Ten Commandments in the wording of the Baltimore Catechism (1885, public domain), the traditional penitent's greeting, and Psalm 136:1. The priest's words of absolution (ICEL) are described, never quoted. The Act of Contrition comes from data/prayers.json.",
+  "intro": "Confession, the Sacrament of Penance and Reconciliation, is where Christ forgives the sins we bring to him through the ministry of a priest. It is never too late to come back, and nothing you say can be repeated by the priest to anyone. Take a few quiet minutes first to look back over your life with the questions below. They are only a help: you need not answer every one, and you need not be afraid.",
+  "commandments": [
+    {
+      "number": 1,
+      "text": "I am the Lord thy God; thou shalt not have strange gods before me.",
+      "questions": [
+        "Have I given God time in prayer, or have I let days go by without turning to him?",
+        "Have I put money, success, comfort or another person in the place that belongs to God?",
+        "Have I doubted or denied the faith on purpose, or put myself in the way of losing it?",
+        "Have I dabbled in fortune-telling, horoscopes, spells or anything that seeks power apart from God?",
+        "Have I received Holy Communion knowing I was in a state of serious sin?"
+      ]
+    },
+    {
+      "number": 2,
+      "text": "Thou shalt not take the name of the Lord thy God in vain.",
+      "questions": [
+        "Have I used the name of God, of Jesus, of Mary or of the saints carelessly or in anger?",
+        "Have I cursed others or wished them harm?",
+        "Have I made a promise to God, or sworn an oath, and not kept it?",
+        "Have I mocked holy things, or people for their faith?"
+      ]
+    },
+    {
+      "number": 3,
+      "text": "Remember thou keep holy the Sabbath day.",
+      "questions": [
+        "Have I missed Mass on a Sunday or a holy day of obligation through my own fault?",
+        "Have I come late or left early without a good reason, or been there in body only?",
+        "Have I made Sunday a day like any other, with needless work or shopping, and no rest for myself or others?"
+      ]
+    },
+    {
+      "number": 4,
+      "text": "Honour thy father and thy mother.",
+      "questions": [
+        "Have I been disrespectful, ungrateful or unkind to my parents, or neglected them in old age or illness?",
+        "As a parent, have I neglected my children's needs, their faith, or time with them?",
+        "Have I been patient and faithful to my husband or wife, and to the rest of my family?",
+        "Have I respected those with rightful authority over me, at work, in school and in public life?"
+      ]
+    },
+    {
+      "number": 5,
+      "text": "Thou shalt not kill.",
+      "questions": [
+        "Have I hurt anyone, in body or in words, or held on to anger, hatred or a wish for revenge?",
+        "Have I refused to forgive?",
+        "Have I taken part in, encouraged or paid for an abortion, or helped someone end their life?",
+        "Have I harmed my own health by drunkenness, drugs, recklessness or neglect?",
+        "Have I led someone else into sin by my example or my encouragement?"
+      ]
+    },
+    {
+      "number": 6,
+      "text": "Thou shalt not commit adultery.",
+      "questions": [
+        "Have I been unfaithful to my husband or wife, in deed or in my heart?",
+        "Have I used another person, or myself, for sexual pleasure outside of marriage?",
+        "Have I looked at pornography or other impure material?",
+        "Have I treated others, in my words or my looks, as objects rather than as persons?"
+      ]
+    },
+    {
+      "number": 7,
+      "text": "Thou shalt not steal.",
+      "questions": [
+        "Have I taken, kept or damaged what belongs to someone else, and have I made it right?",
+        "Have I cheated an employer, a customer, my taxes or anyone else?",
+        "Have I been honest and diligent in my work?",
+        "Have I been generous to the poor and to the Church, according to my means?",
+        "Have I wasted money or gambled away what my family needs?"
+      ]
+    },
+    {
+      "number": 8,
+      "text": "Thou shalt not bear false witness against thy neighbour.",
+      "questions": [
+        "Have I lied, or deceived someone by what I left out?",
+        "Have I gossiped, or made known someone's faults without need?",
+        "Have I said false things that harmed someone's good name, and have I tried to repair it?",
+        "Have I betrayed a confidence?"
+      ]
+    },
+    {
+      "number": 9,
+      "text": "Thou shalt not covet thy neighbour's wife.",
+      "questions": [
+        "Have I deliberately dwelt on impure thoughts or desires?",
+        "Have I let my eyes or my imagination wander where they should not, instead of turning them away?",
+        "Have I wished to take someone else's husband or wife?"
+      ]
+    },
+    {
+      "number": 10,
+      "text": "Thou shalt not covet thy neighbour's goods.",
+      "questions": [
+        "Have I been envious of what others have, or glad when they lost it?",
+        "Have I let the wish for more things make me ungrateful, greedy or unhappy?",
+        "Have I trusted in possessions more than in God?"
+      ]
+    }
+  ],
+  "precepts": {
+    "title": "The precepts of the Church",
+    "questions": [
+      "Have I gone to Mass on Sundays and holy days of obligation, and rested from needless work?",
+      "Have I confessed my sins at least once a year?",
+      "Have I received Holy Communion at least once in the Easter season?",
+      "Have I kept the days of fasting and abstinence?",
+      "Have I helped to provide for the needs of the Church?"
+    ]
+  },
+  "steps": [
+    {
+      "title": "Prepare",
+      "text": "Ask the Holy Spirit to help you see your sins honestly, and look over the examination of conscience. Be sorry for your sins, and resolve to avoid them. It may help to note down what you want to say."
+    },
+    {
+      "title": "Begin",
+      "text": "You may kneel behind the screen or sit face to face with the priest, whichever you prefer. When the priest welcomes you, make the Sign of the Cross with him.",
+      "say": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    },
+    {
+      "title": "Say how long it has been",
+      "text": "Begin with the traditional words, and tell him roughly when you last went to confession. If it is your first time in a long while, or you are unsure what to do, just say so: the priest will gladly help you.",
+      "say": "Bless me, Father, for I have sinned. It has been … since my last confession."
+    },
+    {
+      "title": "Confess your sins",
+      "text": "Tell the priest your sins simply and honestly. Name every serious (mortal) sin you remember, with roughly how often, and any lesser sins you wish to. There is no need for long stories. When you have finished, you can say: “For these and all my sins, I am sorry.”"
+    },
+    {
+      "title": "Listen to the priest",
+      "text": "The priest may offer a few words of advice or encouragement, and will give you a penance: usually a prayer to say or a good deed to do. If you don't understand it, or can't do it, ask him."
+    },
+    {
+      "title": "Pray an Act of Contrition",
+      "text": "The priest will ask you to tell God you are sorry. Use the prayer below, or your own words.",
+      "prayer": "act-of-contrition"
+    },
+    {
+      "title": "Receive absolution",
+      "text": "The priest extends his hand over you and, speaking in the name of Christ and the Church, absolves you of your sins in the name of the Father, and of the Son, and of the Holy Spirit. Make the Sign of the Cross and answer “Amen.”"
+    },
+    {
+      "title": "Give thanks",
+      "text": "The priest may dismiss you with words of praise from Psalm 136, and you answer. Or he may simply tell you to go in peace.",
+      "say": "Give thanks to the Lord, for he is good. — His mercy endures for ever."
+    },
+    {
+      "title": "Do your penance",
+      "text": "Do the penance the priest gave you as soon as you can, and thank God for his mercy. Your sins are forgiven."
+    }
+  ]
+}
