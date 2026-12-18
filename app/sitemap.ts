@@ -4,6 +4,7 @@ import { todayInZone } from '@/lib/utils/date'
 import { monthPath, shiftMonth } from '@/lib/utils/month'
 import { ROSARY_SETS } from '@/lib/utils/rosary'
 import { LATIN_TEXTS } from '@/lib/utils/latin'
+import { BOOKS } from '@/lib/bible/books'
 
 // Rebuilt daily so the window of months moves.
 export const revalidate = 86400
@@ -32,6 +33,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/saints`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${base}/latin`, changeFrequency: 'monthly', priority: 0.5 },
     ...LATIN_TEXTS.map(t => ({ url: `${base}/latin/${t.slug}`, changeFrequency: 'yearly' as const, priority: 0.4 })),
+    { url: `${base}/bible`, changeFrequency: 'yearly', priority: 0.6 },
+    ...BOOKS.flatMap(b => [
+      { url: `${base}/bible/${b.slug}`, changeFrequency: 'yearly' as const, priority: 0.4 },
+      ...Array.from({ length: b.chapters }, (_, i) => ({ url: `${base}/bible/${b.slug}/${i + 1}`, changeFrequency: 'yearly' as const, priority: 0.3 })),
+    ]),
     ...ROSARY_SETS.map(set => ({ url: `${base}/rosary/${set.toLowerCase()}`, changeFrequency: 'yearly' as const, priority: 0.5 })),
     ...monthUrls(base),
   ]

@@ -145,6 +145,10 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 22 — More Latin prayers and songs.** (M)
   - 37 more texts, 63 in all: Eucharistic and seasonal hymns (Adoro te, Stabat Mater, Victimae paschali, Te Deum…), Christmas carols in their own group (Gaudete, In dulci jubilo…), more everyday prayers (Memorare, St Michael, the Divine Praises, the Magnificat…), and more of the Mass and chant (Asperges, the Mass dialogues, In paradisum…).
   - Same rules as Unit 21; the ICEL guard test covers the new Mass parts.
+- [x] **Unit 23 — The Bible.** (L)
+  - `/bible`: all 73 books of the Douay–Rheims (Challoner, public domain), then each book's chapters, then a chapter reader with previous/next across books.
+  - Static pages from `data/bible/`, built once by `scripts/build-bible.mjs`. No copyrighted translation.
+  - The readings card links each citation to its chapter (Psalms in the Douay numbering). "Continue reading" is kept in `localStorage` only.
 
 ## Not planned yet
 
