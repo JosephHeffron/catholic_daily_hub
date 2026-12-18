@@ -238,3 +238,26 @@ test('the confession guide opens each commandment and walks through the rite', a
   await expect(page.getByText('O my God, I am heartily sorry', { exact: false })).toBeVisible()
   await expect(page.getByText('Bless me, Father, for I have sinned.', { exact: false })).toBeVisible()
 })
+
+test('the Latin page finds a hymn and shows it beside the English, which can be hidden', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Latin' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Learn Latin' })).toBeVisible()
+  await page.getByLabel('Search prayers and hymns').fill('puer')
+  await expect(page.getByText(/^1 match$/)).toBeVisible()
+  await page.getByRole('link', { name: 'Puer natus in Bethlehem' }).click()
+  await expect(page).toHaveURL(/\/latin\/puer-natus-in-bethlehem$/)
+
+  const latin = page.getByText('Unde gaudet Jerusalem. Alleluia.')
+  const english = page.getByText('Exult for joy, Jerusalem! Alleluia, Alleluia').first()
+  await expect(latin.first()).toBeVisible()
+  await expect(english).toBeVisible()
+
+  await page.getByRole('button', { name: 'Hide English' }).click()
+  await expect(page.getByText('Exult for joy, Jerusalem!')).toHaveCount(0)
+  await expect(latin.first()).toBeVisible()
+  await page.getByRole('button', { name: 'Show English of verse 1', exact: true }).click()
+  await expect(english).toBeVisible()
+  await page.getByRole('button', { name: 'Show all English' }).click()
+  await expect(page.getByText('With an exultant heart,').first()).toBeVisible()
+})

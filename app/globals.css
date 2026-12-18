@@ -22,6 +22,11 @@
   @apply font-serif text-[1.05rem] leading-relaxed;
 }
 
+/* EB Garamond's Latin locale forms draw u as V ("Pver natvs"); Church Latin uses u. */
+:lang(la) {
+  font-feature-settings: 'locl' 0;
+}
+
 .skeleton {
   @apply animate-pulse bg-inset rounded;
 }

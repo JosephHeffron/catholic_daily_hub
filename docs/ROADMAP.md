@@ -134,6 +134,15 @@ new cards checked against real data on the Vercel preview. Also:
   - `/confession`: our own examination of conscience (by the Ten Commandments) and a step-by-step guide to the rite, linked from parish confession times.
   - `/saints`: a searchable index of the year's saints and feasts from romcal, each linking to its date page (Wikipedia summary and Vatican News link as today).
 
+## Phase 5 — Learning
+
+Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The Phase 4 rules still apply.
+
+- [x] **Unit 21 — Learn Latin.** (M)
+  - `/latin`: Catholic prayers, Mass parts, Marian antiphons and hymns in Latin with the English beside each verse, searchable, linked from the main menu.
+  - Each text has its own static page, with a switch to hide the English and reveal it verse by verse. Nothing is stored.
+  - The Latin is public domain; the English is a traditional public-domain translation or our own literal one, never ICEL. *Puer natus in Bethlehem* uses the English the owner supplied.
+
 ## Not planned yet
 
 - **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation, so it needs an architecture decision first.
