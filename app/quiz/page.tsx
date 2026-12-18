@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import DailyQuiz from '@/components/DailyQuiz'
 import { publicQuestion, questionById, type Question } from '@/lib/quiz/bank'
 import { dailyQuiz } from '@/lib/quiz/daily'
@@ -37,7 +38,11 @@ export default async function QuizPage() {
         <h1 className="text-3xl md:text-4xl font-semibold">Daily Quiz</h1>
         <p className="mt-1 text-sm text-soft">
           {longDate(date)} · Five questions, from easy to very hard. One try a day; the quiz changes at midnight
-          Eastern time.
+          Eastern time. Want more?{' '}
+          <Link href="/learn" className="text-link underline hover:no-underline">
+            Practise in Learn
+          </Link>
+          .
         </p>
       </div>
       <DailyQuiz date={date} questions={questions.map(publicQuestion)} shareUrl={`${siteUrl()}/quiz`} />

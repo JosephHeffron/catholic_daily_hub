@@ -154,7 +154,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
   - A shared bank of 320 questions of our own (`data/quiz.json`): eight categories × five levels, each with an explanation and a source (Scripture in the Douay–Rheims, the Catechism by paragraph number, councils, documents). Only Church-approved miracles, and tradition is marked as tradition.
   - `/quiz`: the same five questions for everyone each day (midnight Eastern), easy to very difficult, from five different categories, with no repeat for at least 64 days. Answers are checked on the server.
   - One attempt a day, kept in `localStorage`. The result card can be shared with the native share sheet (iMessage on iPhone) or copied.
-- [ ] **Unit 25 — Learn.** (M)
+- [x] **Unit 25 — Learn.** (M)
   - `/learn`: choose categories, length (5–20) and difficulty (Easy, Medium, Hard or Mixed). Random questions from the same bank, explanations after each, a summary, and "try again".
 
 ## Not planned yet
