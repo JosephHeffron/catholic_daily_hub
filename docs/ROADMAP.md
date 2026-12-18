@@ -227,11 +227,11 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 84 — Colossians.** (S) `/bible/colossians`
 - [x] **Unit 85 — 1 Thessalonians.** (S) `/bible/1-thessalonians`
 - [x] **Unit 86 — 2 Thessalonians.** (S) `/bible/2-thessalonians`
-- [ ] **Unit 87 — 1 Timothy.** (S) `/bible/1-timothy`
-- [ ] **Unit 88 — 2 Timothy.** (S) `/bible/2-timothy`
-- [ ] **Unit 89 — Titus.** (S) `/bible/titus`
-- [ ] **Unit 90 — Philemon.** (S) `/bible/philemon`
-- [ ] **Unit 91 — Hebrews.** (S) `/bible/hebrews`
+- [x] **Unit 87 — 1 Timothy.** (S) `/bible/1-timothy`
+- [x] **Unit 88 — 2 Timothy.** (S) `/bible/2-timothy`
+- [x] **Unit 89 — Titus.** (S) `/bible/titus`
+- [x] **Unit 90 — Philemon.** (S) `/bible/philemon`
+- [x] **Unit 91 — Hebrews.** (S) `/bible/hebrews`
 - [ ] **Unit 92 — James.** (S) `/bible/james`
 - [ ] **Unit 93 — 1 Peter.** (S) `/bible/1-peter`
 - [ ] **Unit 94 — 2 Peter.** (S) `/bible/2-peter`
