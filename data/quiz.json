@@ -22763,6 +22763,326 @@
    "explanation": "“Raging waves of the sea, foaming out their own confusion, wandering stars: to whom the storm of darkness is reserved for ever.”",
    "source": "Jude 1:13",
    "link": "/bible/jude/1"
+  },
+  {
+   "id": "bible-revelation-alpha-omega",
+   "category": "bible",
+   "level": 1,
+   "question": "“I am ___ and Omega, the beginning and the end.” Which Greek letter?",
+   "options": [
+    "Alpha",
+    "Beta",
+    "Iota",
+    "Tau"
+   ],
+   "answer": 0,
+   "explanation": "“I am Alpha and Omega, the beginning and the end, saith the Lord God.” They are the first and last letters of the Greek alphabet.",
+   "source": "Revelation (Apocalypse) 1:8",
+   "link": "/bible/revelation/1"
+  },
+  {
+   "id": "bible-revelation-number-of-beast",
+   "category": "bible",
+   "level": 1,
+   "question": "What is the number of the beast in Revelation?",
+   "options": [
+    "Seven hundred seventy-seven",
+    "Four hundred forty-four",
+    "Three hundred eighteen",
+    "Six hundred sixty-six"
+   ],
+   "answer": 3,
+   "explanation": "“Let him reckon the number of the beast. For it is the number of a man: and his number is six hundred sixty-six.”",
+   "source": "Revelation (Apocalypse) 13:18",
+   "link": "/bible/revelation/13"
+  },
+  {
+   "id": "bible-revelation-at-the-door",
+   "category": "bible",
+   "level": 1,
+   "question": "“Behold, I stand at the door, and ___.” Which word?",
+   "options": [
+    "wait",
+    "call",
+    "knock",
+    "watch"
+   ],
+   "answer": 2,
+   "explanation": "“Behold, I stand at the door, and knock: if any man shall hear my voice, and open to me the gate, I will come in to him, and will sup with him.”",
+   "source": "Revelation (Apocalypse) 3:20",
+   "link": "/bible/revelation/3"
+  },
+  {
+   "id": "bible-revelation-come-lord-jesus",
+   "category": "bible",
+   "level": 1,
+   "question": "With which prayer does the Apocalypse close, before its final blessing?",
+   "options": [
+    "“Glory be to the Father”",
+    "“Amen. Come, Lord Jesus.”",
+    "“Lord, have mercy”",
+    "“Hosanna in the highest”"
+   ],
+   "answer": 1,
+   "explanation": "“Surely, I come quickly: Amen. Come, Lord Jesus.” Only the blessing follows.",
+   "source": "Revelation (Apocalypse) 22:20",
+   "link": "/bible/revelation/22"
+  },
+  {
+   "id": "bible-revelation-lords-day",
+   "category": "bible",
+   "level": 2,
+   "question": "On which day was John “in the spirit” when he heard a voice like a trumpet?",
+   "options": [
+    "The sabbath",
+    "The Lord’s day",
+    "The day of Pentecost",
+    "The Passover"
+   ],
+   "answer": 1,
+   "explanation": "“I was in the spirit on the Lord’s day, and heard behind me a great voice, as of a trumpet.” The Lord’s day is Sunday.",
+   "source": "Revelation (Apocalypse) 1:10",
+   "link": "/bible/revelation/1"
+  },
+  {
+   "id": "bible-revelation-twelve-stars",
+   "category": "bible",
+   "level": 2,
+   "question": "What is on the head of the woman clothed with the sun?",
+   "options": [
+    "A crown of twelve stars",
+    "A crown of seven stars",
+    "A wreath of lilies",
+    "A veil of light"
+   ],
+   "answer": 0,
+   "explanation": "“A woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars.” The Church sees in her the Virgin Mary, and also the Church.",
+   "source": "Revelation (Apocalypse) 12:1",
+   "link": "/bible/revelation/12"
+  },
+  {
+   "id": "bible-revelation-ephesus-first",
+   "category": "bible",
+   "level": 2,
+   "question": "Which is the first of the seven churches of Asia named in Revelation?",
+   "options": [
+    "Smyrna",
+    "Sardis",
+    "Philadelphia",
+    "Ephesus"
+   ],
+   "answer": 3,
+   "explanation": "“Send to the seven churches which are in Asia, to Ephesus, and to Smyrna, and to Pergamus, and to Thyatira, and to Sardis, and to Philadelphia, and to Laodicia.”",
+   "source": "Revelation (Apocalypse) 1:11",
+   "link": "/bible/revelation/1"
+  },
+  {
+   "id": "bible-revelation-lion-of-juda",
+   "category": "bible",
+   "level": 2,
+   "question": "Who, says one of the ancients, has conquered to open the book and loose its seven seals?",
+   "options": [
+    "Michael the archangel",
+    "The eagle flying through heaven",
+    "The lion of the tribe of Juda, the root of David",
+    "The first of the four animals"
+   ],
+   "answer": 2,
+   "explanation": "“Weep not: behold the lion of the tribe of Juda, the root of David, hath conquered to open the book.” John then sees a Lamb standing as it were slain.",
+   "source": "Revelation (Apocalypse) 5:5",
+   "link": "/bible/revelation/5"
+  },
+  {
+   "id": "bible-revelation-twenty-four-ancients",
+   "category": "bible",
+   "level": 3,
+   "question": "How many ancients sat round the throne, clothed in white with golden crowns?",
+   "options": [
+    "Twelve",
+    "Seventy",
+    "Twenty-four",
+    "Seven"
+   ],
+   "answer": 2,
+   "explanation": "“Upon the seats, four and twenty ancients sitting, clothed in white garments, and golden crowns on their heads.”",
+   "source": "Revelation (Apocalypse) 4:4",
+   "link": "/bible/revelation/4"
+  },
+  {
+   "id": "bible-revelation-pale-horse",
+   "category": "bible",
+   "level": 3,
+   "question": "What was the name of the rider of the pale horse?",
+   "options": [
+    "War",
+    "Death",
+    "Famine",
+    "Pestilence"
+   ],
+   "answer": 1,
+   "explanation": "“And behold a pale horse, and he that sat upon him, his name was death, and hell followed after him.”",
+   "source": "Revelation (Apocalypse) 6:8",
+   "link": "/bible/revelation/6"
+  },
+  {
+   "id": "bible-revelation-sealed",
+   "category": "bible",
+   "level": 3,
+   "question": "How many were sealed of all the tribes of the children of Israel?",
+   "options": [
+    "An hundred forty-four thousand",
+    "Twelve thousand",
+    "Seventy times seven",
+    "Ten thousand times ten thousand"
+   ],
+   "answer": 0,
+   "explanation": "“An hundred forty-four thousand sealed, of all the tribes of the children of Israel”: twelve thousand of each tribe. Then John sees a multitude no man could number.",
+   "source": "Revelation (Apocalypse) 7:4",
+   "link": "/bible/revelation/7"
+  },
+  {
+   "id": "bible-revelation-seventh-seal",
+   "category": "bible",
+   "level": 3,
+   "question": "What followed the opening of the seventh seal?",
+   "options": [
+    "A great earthquake",
+    "The sun became black",
+    "Seven thunders spoke",
+    "Silence in heaven, as it were for half an hour"
+   ],
+   "answer": 3,
+   "explanation": "“When he had opened the seventh seal, there was silence in heaven, as it were for half an hour.” The earthquake and the darkened sun came with the sixth.",
+   "source": "Revelation (Apocalypse) 8:1",
+   "link": "/bible/revelation/8"
+  },
+  {
+   "id": "bible-revelation-first-charity",
+   "category": "bible",
+   "level": 4,
+   "question": "What does the Lord hold against the church of Ephesus?",
+   "options": [
+    "It tolerates the woman Jezabel",
+    "It has the name of being alive, but is dead",
+    "It holds the doctrine of Balaam",
+    "It has left its first charity"
+   ],
+   "answer": 3,
+   "explanation": "“But I have against thee, that thou hast left thy first charity.” The other faults belong to Thyatira, Sardis and Pergamus.",
+   "source": "Revelation (Apocalypse) 2:4",
+   "link": "/bible/revelation/2"
+  },
+  {
+   "id": "bible-revelation-hidden-manna",
+   "category": "bible",
+   "level": 4,
+   "question": "What is promised “to him that overcometh” in the letter to Pergamus?",
+   "options": [
+    "A crown of twelve stars",
+    "Power over ten cities",
+    "The hidden manna, and a white stone with a new name",
+    "A seat among the ancients"
+   ],
+   "answer": 2,
+   "explanation": "“To him that overcometh, I will give the hidden manna, and will give him a white stone; and in the stone a new name written.”",
+   "source": "Revelation (Apocalypse) 2:17",
+   "link": "/bible/revelation/2"
+  },
+  {
+   "id": "bible-revelation-fourth-animal",
+   "category": "bible",
+   "level": 4,
+   "question": "What was the fourth of the four animals round the throne like?",
+   "options": [
+    "A lion",
+    "An eagle",
+    "A calf",
+    "A man"
+   ],
+   "answer": 1,
+   "explanation": "“The first animal was like a lion, and the second … like a calf, and the third … as of a man: and the fourth animal was like an eagle.” By tradition they stand for the four Evangelists, the eagle for John.",
+   "source": "Revelation (Apocalypse) 4:7",
+   "link": "/bible/revelation/4"
+  },
+  {
+   "id": "bible-revelation-little-book",
+   "category": "bible",
+   "level": 4,
+   "question": "How did the little book that John ate taste in his mouth?",
+   "options": [
+    "Sweet as honey",
+    "Bitter as gall",
+    "Like wormwood",
+    "Like ashes"
+   ],
+   "answer": 0,
+   "explanation": "“It was in my mouth sweet as honey: and when I had devoured it, my belly was bitter.”",
+   "source": "Revelation (Apocalypse) 10:9–10",
+   "link": "/bible/revelation/10"
+  },
+  {
+   "id": "bible-revelation-armagedon",
+   "category": "bible",
+   "level": 5,
+   "question": "What is the place called in Hebrew where the kings of the earth are gathered for battle?",
+   "options": [
+    "Gabbatha",
+    "Golgotha",
+    "Armagedon",
+    "Haceldama"
+   ],
+   "answer": 2,
+   "explanation": "“And he shall gather them together into a place, which is called in Hebrew Armagedon.”",
+   "source": "Revelation (Apocalypse) 16:16",
+   "link": "/bible/revelation/16"
+  },
+  {
+   "id": "bible-revelation-ark-in-heaven",
+   "category": "bible",
+   "level": 5,
+   "question": "What was seen in God’s temple in heaven when it was opened, just before the woman clothed with the sun appears?",
+   "options": [
+    "The ark of his testament",
+    "The brazen serpent",
+    "The table of proposition",
+    "The altar of holocausts"
+   ],
+   "answer": 0,
+   "explanation": "“The temple of God was opened in heaven: and the ark of his testament was seen in his temple.” Many Fathers saw in the ark a figure of Mary, the woman of the next verse.",
+   "source": "Revelation (Apocalypse) 11:19",
+   "link": "/bible/revelation/11"
+  },
+  {
+   "id": "bible-revelation-twelve-pearls",
+   "category": "bible",
+   "level": 5,
+   "question": "Of what were the twelve gates of the new Jerusalem made?",
+   "options": [
+    "Jasper",
+    "Gold",
+    "Sapphire",
+    "Each of one pearl"
+   ],
+   "answer": 3,
+   "explanation": "“And the twelve gates are twelve pearls, one to each … and the street of the city was pure gold, as it were transparent glass.”",
+   "source": "Revelation (Apocalypse) 21:21",
+   "link": "/bible/revelation/21"
+  },
+  {
+   "id": "bible-revelation-king-of-kings",
+   "category": "bible",
+   "level": 5,
+   "question": "What is written on the garment and on the thigh of the rider on the white horse?",
+   "options": [
+    "Holy to the Lord",
+    "King of kings, and Lord of lords",
+    "The Lion of Juda",
+    "Emmanuel"
+   ],
+   "answer": 1,
+   "explanation": "“And he hath on his garment and on his thigh written: King of kings, and Lord of lords.”",
+   "source": "Revelation (Apocalypse) 19:16",
+   "link": "/bible/revelation/19"
   }
  ]
 }
