@@ -328,13 +328,15 @@ test('the daily quiz asks five questions, explains each, keeps the result and sh
   await page.getByRole('button', { name: 'Copy results' }).click()
   await expect(page.getByText('Copied! Paste it into a message.')).toBeVisible()
   const copied = await page.evaluate(() => navigator.clipboard.readText())
-  expect(copied).toMatch(new RegExp(`^I scored ${got} \\(\\d+%\\) on the Catholic Daily Hub Quiz for \\w+day, \\w+ \\d+, \\d{4}!`))
-  expect(copied).toMatch(/\nTake the daily Catholic quiz:\nhttps?:\/\/[^\s]+\/quiz$/)
+  // Only the score, one ✅/❌ per answer and the link.
+  expect(copied).toMatch(new RegExp(`^${got}\\n[✅❌]{5}\\nhttps?://[^\\s]+/quiz$`, 'u'))
+  expect(copied).not.toContain('%')
 
   await page.getByRole('button', { name: 'Share my score' }).click()
   const shared = await page.evaluate(() => (window as unknown as { shared: ShareData[] }).shared)
   expect(shared).toHaveLength(1)
-  expect(shared[0].text).toContain(`I scored ${got}`)
+  expect(shared[0].text).toMatch(new RegExp(`^${got}\\n[✅❌]{5}$`, 'u'))
+  expect(shared[0].title).toBeUndefined()
   expect(shared[0].url).toMatch(/\/quiz$/)
 
   // One try a day: coming back shows the same result, not the questions.
