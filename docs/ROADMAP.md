@@ -241,6 +241,24 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 98 — Jude.** (S) `/bible/jude`
 - [x] **Unit 99 — Revelation (Apocalypse).** (S) `/bible/revelation`
 
+## Phase 7 — Parishes and families
+
+Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The Phase 4 rules still apply: offline first, personal data only in `localStorage`, WCAG AA contrast (axe on every new page). No copyrighted text: the readings are citations and links only.
+
+- [x] **Unit 100 — The Phase 7 roadmap.** (S) This section and the owner's request.
+- [ ] **Unit 101 — Parish embed.** (M)
+  - `/embed/today` is a small page with no nav or app JS: today's celebration, the saint, the Gospel citation (linked to USCCB), our Gospel question and a link to the daily quiz. `?tiles=` picks the parts and `?theme=` the scheme.
+  - Only `/embed/*` may be framed (`frame-ancestors *`); every other page keeps `'none'` and `X-Frame-Options: DENY`.
+  - `/embed` shows parish staff a preview and the `<iframe>` snippet to copy. The About page and the footer link to it.
+- [ ] **Unit 102 — Bulletin insert.** (M)
+  - `/bulletin/[yyyy]/[mm]/[dd]` (`/bulletin` goes to the coming Sunday) is a printable page: the Sunday's celebration, the readings' citations, the week's feasts, fasting and holy days, our Gospel question, the Gospel book's quiz, and a QR code to the site.
+  - Free to reproduce in a parish bulletin.
+- [ ] **Unit 103 — Sunday prep for families.** (M)
+  - `/sunday/[yyyy]/[mm]/[dd]` (`/sunday` goes to the coming Sunday): the readings' links and blurbs, our reflection, a question for adults, a question for children and a family activity of our own by season, and the Gospel book's quiz.
+- [ ] **Unit 104 — Seasonal plans and the Advent plan.** (M)
+  - `/plans` and `/plans/[id]`: each day of the season has a prayer, a Bible chapter, a line of our own and a quiz link. A day is ticked off in `localStorage`, and Today links to the day during the season.
+- [ ] **Unit 105 — The Lent plan.** (S) Ash Wednesday to Holy Saturday, with the fasting days marked.
+
 ## Not planned yet
 
 - **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation, so it needs an architecture decision first.
