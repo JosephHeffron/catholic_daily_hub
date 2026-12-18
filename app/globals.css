@@ -46,3 +46,24 @@
 .skeleton {
   @apply animate-pulse bg-inset rounded;
 }
+
+/* Printing (the bulletin insert): black on white, whatever the screen's scheme, with no
+   shadows; the site's header, nav and footer are hidden with print:hidden. */
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+  body {
+    background: #fff !important;
+  }
+  .bulletin,
+  .bulletin * {
+    color: #000 !important;
+    border-color: #000 !important;
+    box-shadow: none !important;
+  }
+  .bulletin {
+    background: #fff !important;
+    break-inside: avoid;
+  }
+}

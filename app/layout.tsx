@@ -57,15 +57,15 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-inset px-3 py-2 rounded">
             Skip to content
           </a>
-          <div className="h-2 bg-lit" aria-hidden="true" />
+          <div className="h-2 bg-lit print:hidden" aria-hidden="true" />
           <div className="mx-auto max-w-7xl px-4 py-6">
-            <header className="mb-6">
+            <header className="mb-6 print:hidden">
               <h1 className="text-3xl md:text-4xl font-semibold">{SITE_NAME}</h1>
               <p className="text-sm text-muted">Pray, learn, and live the liturgical day.</p>
               <SiteNav />
             </header>
             <main id="main">{children}</main>
-            <footer className="mt-16 text-sm text-muted">
+            <footer className="mt-16 text-sm text-muted print:hidden">
               <p>
                 &copy; {new Date().getFullYear()} {SITE_NAME} ·{' '}
                 <Link href="/install" className="underline underline-offset-4 hover:no-underline">

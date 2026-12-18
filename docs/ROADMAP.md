@@ -250,7 +250,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
   - `/embed/today` is a small page with no nav or app JS: today's celebration, the saint, the Gospel citation (linked to USCCB), our Gospel question and a link to the daily quiz. `?tiles=` picks the parts and `?theme=` the scheme.
   - Only `/embed/*` may be framed (`frame-ancestors *`); every other page keeps `'none'` and `X-Frame-Options: DENY`.
   - `/embed` shows parish staff a preview and the `<iframe>` snippet to copy. The About page and the footer link to it.
-- [ ] **Unit 102 — Bulletin insert.** (M)
+- [x] **Unit 102 — Bulletin insert.** (M)
   - `/bulletin/[yyyy]/[mm]/[dd]` (`/bulletin` goes to the coming Sunday) is a printable page: the Sunday's celebration, the readings' citations, the week's feasts, fasting and holy days, our Gospel question, the Gospel book's quiz, and a QR code to the site.
   - Free to reproduce in a parish bulletin.
 - [ ] **Unit 103 — Sunday prep for families.** (M)

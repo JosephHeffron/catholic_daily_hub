@@ -24,6 +24,14 @@ export default function EmbedPage() {
         </p>
       </div>
       <EmbedBuilder base={base} />
+      <div className="card p-4">
+        <h3 className="font-semibold">For your bulletin</h3>
+        <p className="mt-1 text-sm text-soft">
+          A{' '}
+          <Link href="/bulletin" className="text-link underline underline-offset-4 hover:no-underline">printable insert for next Sunday</Link>: the
+          readings&rsquo; citations, the week&rsquo;s feasts and fasts, a question on the Gospel and a QR code to the site. Free to reproduce.
+        </p>
+      </div>
     </section>
   )
 }
