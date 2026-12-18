@@ -220,7 +220,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 77 — Acts.** (S) `/bible/acts`
 - [x] **Unit 78 — Romans.** (S) `/bible/romans`
 - [x] **Unit 79 — 1 Corinthians.** (S) `/bible/1-corinthians`
-- [ ] **Unit 80 — 2 Corinthians.** (S) `/bible/2-corinthians`
+- [x] **Unit 80 — 2 Corinthians.** (S) `/bible/2-corinthians`
 - [ ] **Unit 81 — Galatians.** (S) `/bible/galatians`
 - [ ] **Unit 82 — Ephesians.** (S) `/bible/ephesians`
 - [ ] **Unit 83 — Philippians.** (S) `/bible/philippians`
