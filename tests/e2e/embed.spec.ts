@@ -1,0 +1,30 @@
+import { test, expect } from '@playwright/test'
+
+test('the parish embed may be framed; the rest of the site may not', async ({ request }) => {
+  const embed = await request.get('/embed/today?tiles=day,quiz')
+  expect(embed.ok()).toBeTruthy()
+  expect(embed.headers()['content-security-policy']).toContain('frame-ancestors *')
+  expect(embed.headers()['x-frame-options']).toBeUndefined()
+  const html = await embed.text()
+  expect(html).toContain('Take today’s quiz')
+  expect(html).not.toContain('<script')
+
+  for (const path of ['/', '/embed']) {
+    const res = await request.get(path)
+    expect(res.headers()['content-security-policy']).toContain("frame-ancestors 'none'")
+    expect(res.headers()['x-frame-options']).toBe('DENY')
+  }
+})
+
+test('the embed page builds a snippet and previews it', async ({ page }) => {
+  await page.goto('/embed')
+  await expect(page.getByRole('heading', { name: /For parishes/ })).toBeVisible()
+  // Retried, since a click before hydration changes nothing.
+  await expect(async () => {
+    const saint = page.getByLabel('Saint of the day')
+    if (await saint.isChecked()) await saint.click()
+    await expect(page.getByLabel('Code for your website')).toHaveValue(/\/embed\/today\?tiles=day%2Cgospel%2Cquestion%2Cquiz/, { timeout: 1000 })
+  }).toPass()
+  const frame = page.frameLocator('iframe[title="Preview of the parish embed"]')
+  await expect(frame.getByRole('link', { name: 'Take today’s quiz' })).toBeVisible()
+})

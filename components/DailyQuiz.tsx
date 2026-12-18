@@ -9,6 +9,7 @@ import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Attempt } from '@/li
 import type { PublicQuestion } from '@/lib/quiz/meta'
 import { longDate, percent, performance, shareMessage, shareText } from '@/lib/quiz/share'
 import { createStoredValue } from '@/lib/storedValue'
+import { copyText } from '@/lib/clipboard'
 
 const attemptStore = createStoredValue<Attempt | null>(ATTEMPT_KEY, null, {
   parse: raw => parseAttempt(JSON.parse(raw)),
@@ -117,29 +118,6 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
 
 const useCanShare = () =>
   useSyncExternalStore(noop, () => typeof navigator !== 'undefined' && typeof navigator.share === 'function', () => false)
-
-/** Copies text, with the old execCommand way for browsers without the Clipboard API. */
-async function copyText(text: string): Promise<boolean> {
-  try {
-    await navigator.clipboard.writeText(text)
-    return true
-  } catch {
-    try {
-      const area = document.createElement('textarea')
-      area.value = text
-      area.setAttribute('readonly', '')
-      area.style.position = 'fixed'
-      area.style.opacity = '0'
-      document.body.appendChild(area)
-      area.select()
-      const ok = document.execCommand('copy')
-      area.remove()
-      return ok
-    } catch {
-      return false
-    }
-  }
-}
 
 function ShareButtons({ answers, url }: { answers: Attempt['answers']; url: string }) {
   const canShare = useCanShare()

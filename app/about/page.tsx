@@ -22,6 +22,11 @@ export default function AboutPage() {
       <p>
         You can <a href="/install">add Catholic Daily Hub to your home screen</a> on iPhone, iPad and Android.
       </p>
+      <h2>For parishes</h2>
+      <p>
+        Parishes can <a href="/embed">put today’s celebration, saint, Gospel and quiz on their own website</a>, free and
+        with nothing collected about their visitors.
+      </p>
       <p>We welcome feedback and suggestions to improve this work.</p>
     </div>
   )
