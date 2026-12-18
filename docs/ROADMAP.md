@@ -161,7 +161,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 
 Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The Phase 4 and 5 rules still apply.
 
-- [ ] **Unit 26 — A quiz on one book.** (M)
+- [x] **Unit 26 — A quiz on one book.** (M)
   - A question belongs to the book its `link` points into (`/bible/<book>/<chapter>`), whatever its category. A book gets a quiz of its own once it has 20 questions (`quizBooks`, `BOOK_QUIZ_MIN`).
   - Learn: choose "One book of the Bible" instead of categories; `/learn?book=<slug>` preselects it. Each ready book's page links to its quiz.
 
