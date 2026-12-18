@@ -215,7 +215,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 72 — 2 Maccabees (2 Machabees).** (S) `/bible/2-maccabees`
 - [x] **Unit 73 — Matthew.** (S) `/bible/matthew`
 - [x] **Unit 74 — Mark.** (S) `/bible/mark`
-- [ ] **Unit 75 — Luke.** (S) `/bible/luke`
+- [x] **Unit 75 — Luke.** (S) `/bible/luke`
 - [ ] **Unit 76 — John.** (S) `/bible/john`
 - [ ] **Unit 77 — Acts.** (S) `/bible/acts`
 - [ ] **Unit 78 — Romans.** (S) `/bible/romans`
