@@ -1,0 +1,348 @@
+{
+  "_note": "Unit 19. Hand-chosen public-domain paintings from Wikimedia Commons. Feasts are keyed by romcal key, seasons by liturgicalSeasonForDate. src is a Wikimedia thumbnail loaded by the visitor's browser; width/height are its pixel size. Alt text is our own.",
+  "feasts": {
+    "christmas": {
+      "title": "Adoration of the Shepherds",
+      "artist": "Gerard van Honthorst",
+      "year": "1622",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_%281622%29.jpg/960px-Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_%281622%29.jpg",
+      "width": 960,
+      "height": 789,
+      "page": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_(1622).jpg",
+      "alt": "The shepherds kneel around the newborn Christ, whose light shines on their faces in the dark stable."
+    },
+    "maryMotherOfGod": {
+      "title": "The Virgin in Prayer",
+      "artist": "Sassoferrato",
+      "year": "1640–1650",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Sassoferrato_-_Jungfrun_i_b%C3%B6n.jpg/960px-Sassoferrato_-_Jungfrun_i_b%C3%B6n.jpg",
+      "width": 960,
+      "height": 1207,
+      "page": "https://commons.wikimedia.org/wiki/File:Sassoferrato_-_Jungfrun_i_b%C3%B6n.jpg",
+      "alt": "The Virgin Mary in a blue mantle and white veil, eyes lowered and hands joined in prayer."
+    },
+    "epiphany": {
+      "title": "Adoration of the Magi",
+      "artist": "Gentile da Fabriano",
+      "year": "1423",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg/960px-Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg",
+      "width": 960,
+      "height": 1050,
+      "page": "https://commons.wikimedia.org/wiki/File:Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg",
+      "alt": "The three kings, with a long train of horses and attendants, kneel before the Virgin and Child in a gilded altarpiece."
+    },
+    "baptismOfTheLord": {
+      "title": "The Baptism of Christ",
+      "artist": "Piero della Francesca",
+      "year": "1450s",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Piero%2C_battesimo_di_cristo_04.jpg/960px-Piero%2C_battesimo_di_cristo_04.jpg",
+      "width": 960,
+      "height": 1402,
+      "page": "https://commons.wikimedia.org/wiki/File:Piero,_battesimo_di_cristo_04.jpg",
+      "alt": "John pours water on the head of Christ, standing in the river Jordan, as the dove of the Holy Spirit hovers above."
+    },
+    "presentationOfTheLord": {
+      "title": "The Presentation at the Temple",
+      "artist": "Giotto",
+      "year": "c. 1305",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Giotto_-_Scrovegni_-_-19-_-_Presentation_at_the_Temple.jpg",
+      "width": 960,
+      "height": 976,
+      "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-19-_-_Presentation_at_the_Temple.jpg",
+      "alt": "Mary hands the Child Jesus to Simeon in the Temple while Anna the prophetess and Joseph look on."
+    },
+    "ashWednesday": {
+      "title": "Christ in the Wilderness",
+      "artist": "Ivan Kramskoi",
+      "year": "1872",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Kramskoi_Christ_dans_le_d%C3%A9sert.jpg/960px-Kramskoi_Christ_dans_le_d%C3%A9sert.jpg",
+      "width": 960,
+      "height": 847,
+      "page": "https://commons.wikimedia.org/wiki/File:Kramskoi_Christ_dans_le_d%C3%A9sert.jpg",
+      "alt": "Christ sits alone on a rock in a bare stony desert at dawn, hands clasped, deep in thought."
+    },
+    "josephHusbandOfMary": {
+      "title": "Saint Joseph and the Christ Child",
+      "artist": "Guido Reni",
+      "year": "c. 1640",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Guido_Reni_-_Saint_Joseph_and_the_Christ_Child_-_Google_Art_Project.jpg/960px-Guido_Reni_-_Saint_Joseph_and_the_Christ_Child_-_Google_Art_Project.jpg",
+      "width": 960,
+      "height": 1156,
+      "page": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_Saint_Joseph_and_the_Christ_Child_-_Google_Art_Project.jpg",
+      "alt": "The aged Saint Joseph tenderly holds the infant Jesus in his arms."
+    },
+    "annunciation": {
+      "title": "The Annunciation",
+      "artist": "Fra Angelico",
+      "year": "1430–1432",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/La_Anunciaci%C3%B3n%2C_by_Fra_Angelico%2C_from_Prado_in_Google_Earth_-_main_panel.jpg/960px-La_Anunciaci%C3%B3n%2C_by_Fra_Angelico%2C_from_Prado_in_Google_Earth_-_main_panel.jpg",
+      "width": 960,
+      "height": 764,
+      "page": "https://commons.wikimedia.org/wiki/File:La_Anunciaci%C3%B3n,_by_Fra_Angelico,_from_Prado_in_Google_Earth_-_main_panel.jpg",
+      "alt": "The angel Gabriel bows before the Virgin Mary in a loggia; Adam and Eve leave the garden on the left."
+    },
+    "palmSunday": {
+      "title": "Entry into Jerusalem",
+      "artist": "Giotto",
+      "year": "c. 1305",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Giotto_-_Scrovegni_-_-26-_-_Entry_into_Jerusalem.jpg",
+      "width": 960,
+      "height": 702,
+      "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-26-_-_Entry_into_Jerusalem.jpg",
+      "alt": "Christ rides a donkey towards the gate of Jerusalem as people spread their cloaks on the road before him."
+    },
+    "holyThursday": {
+      "title": "The Last Supper",
+      "artist": "Leonardo da Vinci",
+      "year": "1495–1498",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg/960px-Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg",
+      "width": 960,
+      "height": 522,
+      "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg",
+      "alt": "Christ sits at the centre of a long table with the twelve apostles, who react in groups of three to his words."
+    },
+    "goodFriday": {
+      "title": "Christ Crucified",
+      "artist": "Diego Velázquez",
+      "year": "c. 1632",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cristo_crucificado.jpg/960px-Cristo_crucificado.jpg",
+      "width": 960,
+      "height": 1432,
+      "page": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+      "alt": "Christ hangs on the cross against a dark background, his head bowed."
+    },
+    "easter": {
+      "title": "The Resurrection",
+      "artist": "Piero della Francesca",
+      "year": "1463–1465",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Piero_della_Francesca_-_Resurrection_-_WGA17609.jpg/960px-Piero_della_Francesca_-_Resurrection_-_WGA17609.jpg",
+      "width": 960,
+      "height": 1019,
+      "page": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Resurrection_-_WGA17609.jpg",
+      "alt": "The risen Christ steps from the tomb holding a banner, while the soldiers below sleep."
+    },
+    "ascension": {
+      "title": "The Ascension",
+      "artist": "Giotto",
+      "year": "c. 1305",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Giotto_-_Scrovegni_-_-38-_-_Ascension.jpg",
+      "width": 960,
+      "height": 911,
+      "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-38-_-_Ascension.jpg",
+      "alt": "Christ rises into heaven among angels while Mary and the apostles kneel and gaze upward."
+    },
+    "pentecostSunday": {
+      "title": "Pentecost",
+      "artist": "El Greco",
+      "year": "c. 1600",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Pentecost%C3%A9s_%28El_Greco%2C_c._1600%29_Prado.jpg/960px-Pentecost%C3%A9s_%28El_Greco%2C_c._1600%29_Prado.jpg",
+      "width": 960,
+      "height": 2085,
+      "page": "https://commons.wikimedia.org/wiki/File:Pentecost%C3%A9s_(El_Greco,_c._1600)_Prado.jpg",
+      "alt": "Tongues of fire rest on the Virgin Mary and the apostles as the dove of the Holy Spirit descends above them."
+    },
+    "trinitySunday": {
+      "title": "The Holy Trinity",
+      "artist": "Andrei Rublev",
+      "year": "1425–1427",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg/960px-Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg",
+      "width": 960,
+      "height": 1188,
+      "page": "https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg",
+      "alt": "Three angels sit around a table with a chalice, an icon of the Holy Trinity."
+    },
+    "corpusChristi": {
+      "title": "The Disputation of the Holy Sacrament",
+      "artist": "Raphael",
+      "year": "1509–1510",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Raphael1a.jpg/960px-Raphael1a.jpg",
+      "width": 960,
+      "height": 720,
+      "page": "https://commons.wikimedia.org/wiki/File:Raphael1a.jpg",
+      "alt": "The Eucharist in a monstrance stands on an altar, with saints and theologians below and the Trinity and the saints of heaven above."
+    },
+    "sacredHeartOfJesus": {
+      "title": "The Sacred Heart of Jesus",
+      "artist": "Pompeo Batoni",
+      "year": "1767",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Batoni_sacred_heart.jpg",
+      "width": 960,
+      "height": 1443,
+      "page": "https://commons.wikimedia.org/wiki/File:Batoni_sacred_heart.jpg",
+      "alt": "Christ holds out his heart, crowned with flame and encircled by thorns."
+    },
+    "peterAndPaulApostles": {
+      "title": "Saints Peter and Paul",
+      "artist": "El Greco",
+      "year": "1587–1592",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/El_Greco_-_%D0%90%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D1%8B_%D0%9F%D0%B5%D1%82%D1%80_%D0%B8_%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB_-_Google_Art_Project.jpg/960px-El_Greco_-_%D0%90%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D1%8B_%D0%9F%D0%B5%D1%82%D1%80_%D0%B8_%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB_-_Google_Art_Project.jpg",
+      "width": 960,
+      "height": 1124,
+      "page": "https://commons.wikimedia.org/wiki/File:El_Greco_-_%D0%90%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D1%8B_%D0%9F%D0%B5%D1%82%D1%80_%D0%B8_%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB_-_Google_Art_Project.jpg",
+      "alt": "Saint Peter holding a key, in yellow, stands beside Saint Paul, in red, with his hand on an open book."
+    },
+    "transfiguration": {
+      "title": "The Transfiguration",
+      "artist": "Raphael",
+      "year": "1516–1520",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Transfiguration_Raphael.jpg/960px-Transfiguration_Raphael.jpg",
+      "width": 960,
+      "height": 1447,
+      "page": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+      "alt": "Christ rises in light between Moses and Elijah above the three apostles, while below the other disciples meet a possessed boy."
+    },
+    "assumption": {
+      "title": "The Assumption of the Virgin",
+      "artist": "Titian",
+      "year": "1516–1518",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Tizian_041.jpg/960px-Tizian_041.jpg",
+      "width": 960,
+      "height": 1766,
+      "page": "https://commons.wikimedia.org/wiki/File:Tizian_041.jpg",
+      "alt": "The Virgin Mary, in red and blue, is carried up to heaven on a cloud of angels as the apostles reach up from below."
+    },
+    "allSaints": {
+      "title": "The Forerunners of Christ with Saints and Martyrs",
+      "artist": "Fra Angelico",
+      "year": "c. 1423–1424",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Schottm%C3%BCller_-_Angelico_-_Pala_di_Fiesole_predella_-_NG.jpg/960px-Schottm%C3%BCller_-_Angelico_-_Pala_di_Fiesole_predella_-_NG.jpg",
+      "width": 960,
+      "height": 473,
+      "page": "https://commons.wikimedia.org/wiki/File:Schottm%C3%BCller_-_Angelico_-_Pala_di_Fiesole_predella_-_NG.jpg",
+      "alt": "Rows of saints, prophets and martyrs on a gold ground, gathered around the risen Christ."
+    },
+    "christTheKing": {
+      "title": "Christ Pantocrator",
+      "artist": "Unknown iconographer, St Catherine’s Monastery, Sinai",
+      "year": "6th century",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Christ_Icon_Sinai_6th_century.jpg",
+      "width": 960,
+      "height": 1831,
+      "page": "https://commons.wikimedia.org/wiki/File:Christ_Icon_Sinai_6th_century.jpg",
+      "alt": "Christ holds a jewelled book of the Gospels and raises his right hand in blessing."
+    },
+    "immaculateConception": {
+      "title": "The Immaculate Conception of El Escorial",
+      "artist": "Bartolomé Esteban Murillo",
+      "year": "1660–1665",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bartolom%C3%A9_Esteban_Perez_Murillo_-_Immaculate_Conception_-_WGA16380.jpg",
+      "width": 960,
+      "height": 1422,
+      "page": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Perez_Murillo_-_Immaculate_Conception_-_WGA16380.jpg",
+      "alt": "The young Virgin Mary stands on a crescent moon among clouds and small angels, hands crossed on her breast."
+    },
+    "ourLadyOfGuadalupe": {
+      "title": "Our Lady of Guadalupe",
+      "artist": "The image on the tilma of Saint Juan Diego",
+      "year": "1531",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Virgen_de_Guadalupe_1531.jpg",
+      "width": 960,
+      "height": 1580,
+      "page": "https://commons.wikimedia.org/wiki/File:Virgen_de_Guadalupe_1531.jpg",
+      "alt": "The Virgin, hands joined, in a star-covered mantle, surrounded by rays of light and standing on a crescent moon held by an angel."
+    },
+    "holyFamily": {
+      "title": "The Holy Family with a Bird",
+      "artist": "Bartolomé Esteban Murillo",
+      "year": "c. 1650",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bartolom%C3%A9_Esteban_Perez_Murillo_-_The_Holy_Family_with_a_Bird_-_WGA16356.jpg/960px-Bartolom%C3%A9_Esteban_Perez_Murillo_-_The_Holy_Family_with_a_Bird_-_WGA16356.jpg",
+      "width": 960,
+      "height": 705,
+      "page": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Perez_Murillo_-_The_Holy_Family_with_a_Bird_-_WGA16356.jpg",
+      "alt": "Joseph holds the Child Jesus, who shows a small bird to a little dog, while Mary looks up from her spinning."
+    }
+  },
+  "seasons": {
+    "Advent": {
+      "title": "The Sermon of Saint John the Baptist",
+      "artist": "Pieter Bruegel the Elder",
+      "year": "1566",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg/960px-Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
+      "width": 960,
+      "height": 571,
+      "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
+      "alt": "A great crowd gathers at the edge of a forest to hear John the Baptist preach."
+    },
+    "Christmas": {
+      "title": "The Nativity",
+      "artist": "Giotto",
+      "year": "c. 1305",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Giotto_-_Scrovegni_-_-17-_-_Nativity%2C_Birth_of_Jesus.jpg",
+      "width": 960,
+      "height": 970,
+      "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-17-_-_Nativity,_Birth_of_Jesus.jpg",
+      "alt": "Mary lays the newborn Jesus in the manger under a rocky shelter, with angels above and shepherds and their sheep nearby."
+    },
+    "Lent": {
+      "title": "The Return of the Prodigal Son",
+      "artist": "Rembrandt",
+      "year": "c. 1668",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/960px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+      "width": 960,
+      "height": 1253,
+      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+      "alt": "The father embraces his ragged son, who kneels before him, while the elder brother watches."
+    },
+    "Triduum": {
+      "title": "The Lamentation",
+      "artist": "Giotto",
+      "year": "c. 1305",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29_adj.jpg/960px-Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29_adj.jpg",
+      "width": 960,
+      "height": 888,
+      "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg",
+      "alt": "Mary holds the body of her dead Son while the disciples mourn around him and angels weep in the sky."
+    },
+    "Easter": {
+      "title": "Noli me tangere",
+      "artist": "Fra Angelico",
+      "year": "1440–1442",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Noli_me_tangere%2C_fresco_by_Fra_Angelico.jpg",
+      "width": 960,
+      "height": 1271,
+      "page": "https://commons.wikimedia.org/wiki/File:Noli_me_tangere,_fresco_by_Fra_Angelico.jpg",
+      "alt": "The risen Christ, holding a hoe, meets Mary Magdalene in a garden of flowers outside the empty tomb."
+    },
+    "Ordinary Time": {
+      "title": "Christ in the Storm on the Sea of Galilee",
+      "artist": "Rembrandt",
+      "year": "1633",
+      "licence": "Public domain",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg/960px-Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+      "width": 960,
+      "height": 1193,
+      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+      "alt": "The disciples struggle with the sail and the rudder as a great wave lifts their boat; Christ is woken at the stern."
+    }
+  }
+}

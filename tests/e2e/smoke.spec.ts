@@ -187,3 +187,25 @@ test('cards can be hidden, stay hidden after a reload without flashing, and the 
   await expect(page.getByRole('button', { name: 'Reset layout' })).toBeDisabled()
   expect(await page.evaluate(() => localStorage.getItem('hiddenCards'))).toBeNull()
 })
+
+test('the sacred art card shows the feast’s painting with its credit', async ({ page }) => {
+  // Serve a tiny image in place of Wikimedia's, so the test doesn't depend on it.
+  const pixel = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg==', 'base64')
+  const requested: string[] = []
+  await page.route('https://upload.wikimedia.org/**', route => {
+    requested.push(route.request().url())
+    return route.fulfill({ status: 200, contentType: 'image/png', body: pixel })
+  })
+  await page.goto('/calendar/2026/12/25')
+  const card = page.locator('[data-card="art"]')
+  await expect(card.getByRole('heading', { level: 2, name: 'Sacred Art' })).toBeVisible()
+  const img = card.getByRole('img', { name: /shepherds kneel around the newborn Christ/ })
+  await img.scrollIntoViewIfNeeded()
+  await expect(img).toBeVisible()
+  await expect(card).toContainText('Adoration of the Shepherds')
+  await expect(card).toContainText('Gerard van Honthorst, 1622')
+  await expect(card.getByRole('link', { name: 'Wikimedia Commons' })).toHaveAttribute('href', /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/)
+  // Loaded straight from Wikimedia, not through the image optimiser.
+  await expect.poll(() => requested.length).toBeGreaterThan(0)
+  expect(await img.getAttribute('src')).toMatch(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//)
+})

@@ -20,10 +20,12 @@ form-action 'self';
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  // The app renders no remote images yet. Add exact hosts here when one is needed;
-  // a wildcard lets anyone use the image optimizer as an open proxy.
+  // Exact hosts only: a wildcard lets anyone use the image optimizer as an open proxy.
+  // Sacred art (lib/utils/art.ts) comes from Wikimedia Commons. It is rendered unoptimized,
+  // so the visitor's browser loads Wikimedia's own thumbnail; this keeps the optimizer
+  // limited to that host if it is ever used.
   images: {
-    remotePatterns: [],
+    remotePatterns: [{ protocol: 'https', hostname: 'upload.wikimedia.org', pathname: '/wikipedia/commons/**' }],
   },
   async headers() {
     return [

@@ -8,6 +8,7 @@ export const HIDDEN_KEY = 'hiddenCards'
 
 export const HIDEABLE_CARDS = [
   { id: 'my-parish', label: 'My Parish' },
+  { id: 'art', label: 'Sacred Art' },
   { id: 'news', label: 'Latest Catholic News' },
   { id: 'angelus', label: 'The Angelus' },
   { id: 'reminders', label: 'Reminders' },
