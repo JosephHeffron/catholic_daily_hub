@@ -37,7 +37,7 @@ describe('question bank', () => {
   })
 
   // Phase 6: the books whose unit (20 or more questions of their own) has been done.
-  const BOOK_QUIZZES_DONE: string[] = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'zephaniah', 'haggai', 'zechariah', 'malachi', '1-maccabees', '2-maccabees', 'matthew', 'mark', 'luke', 'john', 'acts', 'romans', '1-corinthians', '2-corinthians', 'galatians', 'ephesians', 'philippians', 'colossians', '1-thessalonians', '2-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'hebrews', 'james', '1-peter', '2-peter', '1-john', '2-john', '3-john', 'jude', 'revelation']
+  const BOOK_QUIZZES_DONE: string[] = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'zephaniah', 'haggai', 'zechariah', 'malachi', '1-maccabees', '2-maccabees', 'matthew', 'mark', 'luke', 'john', 'acts', 'romans', '1-corinthians', '2-corinthians', 'galatians', 'ephesians', 'philippians', 'colossians', '1-thessalonians', '2-thessalonians', '1-timothy', '2-timothy', 'titus', 'philemon', 'hebrews', 'james', '1-peter', '2-peter', '1-john', '2-john', '3-john', 'jude', 'revelation', 'ruth', '1-samuel', '2-samuel', '1-kings', '2-kings', '1-chronicles', '2-chronicles', 'ezra', 'nehemiah', 'tobit', 'judith', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'song-of-songs', 'wisdom', 'sirach', 'isaiah', 'jeremiah', 'lamentations', 'baruch', 'ezekiel', 'daniel', 'hosea', 'joel', 'amos', 'obadiah', 'jonah', 'micah', 'nahum', 'habakkuk']
   it.each(BOOK_QUIZZES_DONE)('has a full quiz on %s', slug => {
     expect(quizBooks().some(b => b.slug === slug)).toBe(true)
     for (let level = 1; level <= 5; level++) {

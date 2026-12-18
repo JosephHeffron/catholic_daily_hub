@@ -174,39 +174,39 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 31 — Deuteronomy.** (S) `/bible/deuteronomy`
 - [x] **Unit 32 — Joshua (Josue).** (S) `/bible/joshua`
 - [x] **Unit 33 — Judges.** (S) `/bible/judges`
-- [ ] **Unit 34 — Ruth.** (S) `/bible/ruth`
-- [ ] **Unit 35 — 1 Samuel (1 Kings).** (S) `/bible/1-samuel`
-- [ ] **Unit 36 — 2 Samuel (2 Kings).** (S) `/bible/2-samuel`
-- [ ] **Unit 37 — 1 Kings (3 Kings).** (S) `/bible/1-kings`
-- [ ] **Unit 38 — 2 Kings (4 Kings).** (S) `/bible/2-kings`
-- [ ] **Unit 39 — 1 Chronicles (1 Paralipomenon).** (S) `/bible/1-chronicles`
-- [ ] **Unit 40 — 2 Chronicles (2 Paralipomenon).** (S) `/bible/2-chronicles`
-- [ ] **Unit 41 — Ezra (1 Esdras).** (S) `/bible/ezra`
-- [ ] **Unit 42 — Nehemiah (2 Esdras).** (S) `/bible/nehemiah`
-- [ ] **Unit 43 — Tobit (Tobias).** (S) `/bible/tobit`
-- [ ] **Unit 44 — Judith.** (S) `/bible/judith`
-- [ ] **Unit 45 — Esther.** (S) `/bible/esther`
-- [ ] **Unit 46 — Job.** (S) `/bible/job`
-- [ ] **Unit 47 — Psalms.** (S) `/bible/psalms`
-- [ ] **Unit 48 — Proverbs.** (S) `/bible/proverbs`
-- [ ] **Unit 49 — Ecclesiastes.** (S) `/bible/ecclesiastes`
-- [ ] **Unit 50 — Song of Songs (Canticle of Canticles).** (S) `/bible/song-of-songs`
-- [ ] **Unit 51 — Wisdom.** (S) `/bible/wisdom`
-- [ ] **Unit 52 — Sirach (Ecclesiasticus).** (S) `/bible/sirach`
-- [ ] **Unit 53 — Isaiah (Isaias).** (S) `/bible/isaiah`
-- [ ] **Unit 54 — Jeremiah (Jeremias).** (S) `/bible/jeremiah`
-- [ ] **Unit 55 — Lamentations.** (S) `/bible/lamentations`
-- [ ] **Unit 56 — Baruch.** (S) `/bible/baruch`
-- [ ] **Unit 57 — Ezekiel (Ezechiel).** (S) `/bible/ezekiel`
-- [ ] **Unit 58 — Daniel.** (S) `/bible/daniel`
-- [ ] **Unit 59 — Hosea (Osee).** (S) `/bible/hosea`
-- [ ] **Unit 60 — Joel.** (S) `/bible/joel`
-- [ ] **Unit 61 — Amos.** (S) `/bible/amos`
-- [ ] **Unit 62 — Obadiah (Abdias).** (S) `/bible/obadiah`
-- [ ] **Unit 63 — Jonah (Jonas).** (S) `/bible/jonah`
-- [ ] **Unit 64 — Micah (Micheas).** (S) `/bible/micah`
-- [ ] **Unit 65 — Nahum.** (S) `/bible/nahum`
-- [ ] **Unit 66 — Habakkuk (Habacuc).** (S) `/bible/habakkuk`
+- [x] **Unit 34 — Ruth.** (S) `/bible/ruth`
+- [x] **Unit 35 — 1 Samuel (1 Kings).** (S) `/bible/1-samuel`
+- [x] **Unit 36 — 2 Samuel (2 Kings).** (S) `/bible/2-samuel`
+- [x] **Unit 37 — 1 Kings (3 Kings).** (S) `/bible/1-kings`
+- [x] **Unit 38 — 2 Kings (4 Kings).** (S) `/bible/2-kings`
+- [x] **Unit 39 — 1 Chronicles (1 Paralipomenon).** (S) `/bible/1-chronicles`
+- [x] **Unit 40 — 2 Chronicles (2 Paralipomenon).** (S) `/bible/2-chronicles`
+- [x] **Unit 41 — Ezra (1 Esdras).** (S) `/bible/ezra`
+- [x] **Unit 42 — Nehemiah (2 Esdras).** (S) `/bible/nehemiah`
+- [x] **Unit 43 — Tobit (Tobias).** (S) `/bible/tobit`
+- [x] **Unit 44 — Judith.** (S) `/bible/judith`
+- [x] **Unit 45 — Esther.** (S) `/bible/esther`
+- [x] **Unit 46 — Job.** (S) `/bible/job`
+- [x] **Unit 47 — Psalms.** (S) `/bible/psalms`
+- [x] **Unit 48 — Proverbs.** (S) `/bible/proverbs`
+- [x] **Unit 49 — Ecclesiastes.** (S) `/bible/ecclesiastes`
+- [x] **Unit 50 — Song of Songs (Canticle of Canticles).** (S) `/bible/song-of-songs`
+- [x] **Unit 51 — Wisdom.** (S) `/bible/wisdom`
+- [x] **Unit 52 — Sirach (Ecclesiasticus).** (S) `/bible/sirach`
+- [x] **Unit 53 — Isaiah (Isaias).** (S) `/bible/isaiah`
+- [x] **Unit 54 — Jeremiah (Jeremias).** (S) `/bible/jeremiah`
+- [x] **Unit 55 — Lamentations.** (S) `/bible/lamentations`
+- [x] **Unit 56 — Baruch.** (S) `/bible/baruch`
+- [x] **Unit 57 — Ezekiel (Ezechiel).** (S) `/bible/ezekiel`
+- [x] **Unit 58 — Daniel.** (S) `/bible/daniel`
+- [x] **Unit 59 — Hosea (Osee).** (S) `/bible/hosea`
+- [x] **Unit 60 — Joel.** (S) `/bible/joel`
+- [x] **Unit 61 — Amos.** (S) `/bible/amos`
+- [x] **Unit 62 — Obadiah (Abdias).** (S) `/bible/obadiah`
+- [x] **Unit 63 — Jonah (Jonas).** (S) `/bible/jonah`
+- [x] **Unit 64 — Micah (Micheas).** (S) `/bible/micah`
+- [x] **Unit 65 — Nahum.** (S) `/bible/nahum`
+- [x] **Unit 66 — Habakkuk (Habacuc).** (S) `/bible/habakkuk`
 - [x] **Unit 67 — Zephaniah (Sophonias).** (S) `/bible/zephaniah`
 - [x] **Unit 68 — Haggai (Aggeus).** (S) `/bible/haggai`
 - [x] **Unit 69 — Zechariah (Zacharias).** (S) `/bible/zechariah`
