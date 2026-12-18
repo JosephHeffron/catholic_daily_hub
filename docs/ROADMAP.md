@@ -169,7 +169,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 
 - [x] **Unit 27 — Genesis.** (S) `/bible/genesis`
 - [x] **Unit 28 — Exodus.** (S) `/bible/exodus`
-- [ ] **Unit 29 — Leviticus.** (S) `/bible/leviticus`
+- [x] **Unit 29 — Leviticus.** (S) `/bible/leviticus`
 - [ ] **Unit 30 — Numbers.** (S) `/bible/numbers`
 - [ ] **Unit 31 — Deuteronomy.** (S) `/bible/deuteronomy`
 - [ ] **Unit 32 — Joshua (Josue).** (S) `/bible/joshua`
