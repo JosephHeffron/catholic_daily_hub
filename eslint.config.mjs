@@ -12,7 +12,7 @@ const config = [
     },
   },
   {
-    ignores: ['scripts/phase6/**', '.next/**', 'node_modules/**', 'tests/e2e/results/**', 'playwright-report/**', 'next-env.d.ts'],
+    ignores: ['.next/**', 'node_modules/**', 'tests/e2e/results/**', 'playwright-report/**', 'next-env.d.ts'],
   },
 ]
 
