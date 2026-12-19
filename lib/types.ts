@@ -23,10 +23,11 @@ export type ReadingRef = {
 }
 
 /**
+ * ours: our own summary of the passage, from data/readingBlurbs.json.
  * ai: our own summary, written by Claude from the public-domain Douay–Rheims text.
  * challoner: Bishop Challoner's one-line summary of the chapter (public domain).
  */
-export type ReadingBlurb = { text: string; source: 'ai' | 'challoner' }
+export type ReadingBlurb = { text: string; source: 'ours' | 'ai' | 'challoner' }
 
 export type MassReadings = {
   date: string
