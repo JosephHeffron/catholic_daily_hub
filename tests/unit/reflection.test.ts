@@ -12,7 +12,7 @@ const norm = (s: string) => s.toLowerCase().replace(/[^a-z ]+/g, ' ').split(/\s+
 
 describe('our Gospel reflections (data/gospelReflections.json)', () => {
   it('each reflects on a passage in our Bible, in 25–70 words', () => {
-    expect(entries.length).toBeGreaterThanOrEqual(66)
+    expect(entries.length).toBeGreaterThanOrEqual(339)
     for (const [citation, text] of entries) {
       expect(passageText(citation), citation).not.toBeNull()
       const words = text.split(/\s+/).length
@@ -34,12 +34,10 @@ describe('our Gospel reflections (data/gospelReflections.json)', () => {
     expect(copied).toEqual([])
   })
 
-  it('cover the Gospel of every Sunday and solemnity in the saved table', () => {
+  it('cover the Gospel of every day in the saved table', () => {
     const missing: string[] = []
     for (const [date, entry] of Object.entries(saved as Record<string, { title?: string; refs: { kind: string; ref: string }[] }>)) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue
-      const sunday = new Date(`${date}T12:00:00Z`).getUTCDay() === 0
-      if (!sunday && !/Solemnity|Nativity|Christmas/.test(entry.title ?? '')) continue
       const gospel = gospelRef(entry as never)
       if (gospel && !gospelReflectionFor(gospel.ref)) missing.push(`${date} ${gospel.ref}`)
     }
