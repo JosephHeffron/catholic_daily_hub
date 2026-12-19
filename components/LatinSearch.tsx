@@ -44,7 +44,7 @@ export default function LatinSearch({ groups, items }: { groups: { kind: string;
               <ul className="mt-2 divide-y divide-line">
                 {list.map(i => (
                   <li key={i.slug} className="py-2">
-                    <Link href={`/latin/${i.slug}`} className="font-serif text-lg text-link underline-offset-4 hover:underline" lang="la">{i.title}</Link>
+                    <Link href={`/latin/${i.slug}`} className="font-serif text-lg text-link underline decoration-1 underline-offset-4 hover:decoration-2" lang="la">{i.title}</Link>
                     <span className="block text-sm text-soft">
                       {i.english}
                       {i.season && <span className="text-muted"> · {i.season}</span>}

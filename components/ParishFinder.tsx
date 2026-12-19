@@ -477,7 +477,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
           )}
           {(s.confessions.length > 0 || s.confessionNote) && (
             <p>
-              <Link href="/confession" className="text-link underline-offset-4 hover:underline">How to go to Confession</Link>
+              <Link href="/confession" className="text-link underline decoration-1 underline-offset-4 hover:decoration-2">How to go to Confession</Link>
             </p>
           )}
           {s.adoration && (

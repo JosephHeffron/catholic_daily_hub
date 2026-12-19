@@ -29,7 +29,7 @@ export default function PlansPage() {
           return (
             <li key={id} className="card p-5 sm:p-6">
               <h3 className="font-serif text-xl font-semibold">
-                <Link className="text-link underline-offset-4 hover:underline" href={`/plans/${id}`}>
+                <Link className="text-link underline decoration-1 underline-offset-4 hover:decoration-2" href={`/plans/${id}`}>
                   {plan.title}
                 </Link>
               </h3>

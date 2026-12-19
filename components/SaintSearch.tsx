@@ -63,7 +63,7 @@ export default function SaintSearch({ entries }: { entries: SaintIndexEntry[] })
                 <li key={`${e.date}-${e.name}`} className="flex gap-3 py-1.5">
                   <span className="w-8 shrink-0 text-right tabular-nums text-muted">{Number(e.date.slice(8))}</span>
                   <span>
-                    <Link href={e.href} className="text-link underline-offset-4 hover:underline">{e.name}</Link>
+                    <Link href={e.href} className="text-link underline decoration-1 underline-offset-4 hover:decoration-2">{e.name}</Link>
                     <span className="ml-2 text-xs text-muted">{RANK_LABEL[e.rank] ?? e.rank}</span>
                   </span>
                 </li>
