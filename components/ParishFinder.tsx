@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useId, useState, useSyncExternalStore, type FormEvent } from 'react'
 import { STATUS_TEXT, formatDate, formatMiles, formatTime } from '@/components/parishText'
 import { parseStored, readStored, setStored, subscribe, useDetails } from '@/lib/parishes/client'
+import { viewParishes, type ParishSort } from '@/lib/parishes/listView'
 import { PAGE_SIZE, pageCount, readSearchStream } from '@/lib/parishes/searchStream'
 import type { Parish, ParishSearchResult } from '@/lib/parishes/types'
 import ChurchTitle from './ChurchTitle'
@@ -23,6 +24,8 @@ export default function ParishFinder() {
   const [status, setStatus] = useState('')
   const [busy, setBusy] = useState(false)
   const [page, setPage] = useState(0)
+  const [nameFilter, setNameFilter] = useState('')
+  const [sort, setSort] = useState<ParishSort>('distance')
 
   function finalStatus(json: ParishSearchResult): string {
     const count = json.parishes.length
@@ -36,6 +39,7 @@ export default function ParishFinder() {
     setBusy(true)
     setResult(null)
     setPage(0)
+    setNameFilter('')
     setStatus(`Searching ${label}…`)
     try {
       const res = await fetch('/api/parishes/search', {
@@ -185,8 +189,18 @@ export default function ParishFinder() {
 
       {result && result.parishes.length > 0 && (
         <Results
-          parishes={result.parishes}
-          page={Math.min(page, pageCount(result.parishes.length) - 1)}
+          all={result.parishes}
+          nameFilter={nameFilter}
+          onNameFilter={v => {
+            setNameFilter(v)
+            setPage(0)
+          }}
+          sort={sort}
+          onSort={v => {
+            setSort(v)
+            setPage(0)
+          }}
+          page={page}
           loading={busy}
           onPage={setPage}
           myParishId={myParish?.id}
@@ -196,20 +210,32 @@ export default function ParishFinder() {
   )
 }
 
-/** One page of results, nearest first, with Previous / Next under it. */
+/** A name filter and sort, then one page of results with Previous / Next under it. */
 function Results({
-  parishes,
-  page,
+  all,
+  nameFilter,
+  onNameFilter,
+  sort,
+  onSort,
+  page: requestedPage,
   loading,
   onPage,
   myParishId,
 }: {
-  parishes: Parish[]
+  all: Parish[]
+  nameFilter: string
+  onNameFilter: (value: string) => void
+  sort: ParishSort
+  onSort: (value: ParishSort) => void
   page: number
   loading: boolean
   onPage: (page: number) => void
   myParishId?: string
 }) {
+  const ids = useId()
+  const parishes = viewParishes(all, nameFilter, sort)
+  const filtered = parishes.length !== all.length
+  const page = Math.max(0, Math.min(requestedPage, pageCount(parishes.length) - 1))
   const first = page * PAGE_SIZE
   const shown = parishes.slice(first, first + PAGE_SIZE)
   const hasNext = parishes.length > first + PAGE_SIZE
@@ -224,6 +250,41 @@ function Results({
       <h3 id="results-heading" className="sr-only">
         Search results
       </h3>
+      <div className="flex flex-wrap items-end gap-3">
+        <div className="flex flex-col">
+          <label htmlFor={`${ids}-name`} className="text-sm text-soft">
+            Filter by name
+          </label>
+          <input
+            id={`${ids}-name`}
+            type="search"
+            placeholder="e.g. St. Monica"
+            value={nameFilter}
+            onChange={e => onNameFilter(e.target.value)}
+            maxLength={100}
+            className="mt-1 w-56 rounded-lg border border-line bg-page px-3 py-2"
+          />
+        </div>
+        <div className="flex flex-col">
+          <label htmlFor={`${ids}-sort`} className="text-sm text-soft">
+            Sort by
+          </label>
+          <select
+            id={`${ids}-sort`}
+            value={sort}
+            onChange={e => onSort(e.target.value as ParishSort)}
+            className="mt-1 rounded-lg border border-line bg-page px-3 py-2"
+          >
+            <option value="distance">Distance (nearest first)</option>
+            <option value="name">Name (A–Z)</option>
+          </select>
+        </div>
+      </div>
+      {parishes.length === 0 && (
+        <p className="text-sm text-soft">
+          No church {loading ? 'found so far ' : ''}has “{nameFilter.trim()}” in its name.
+        </p>
+      )}
       <ul className="space-y-3">
         {shown.map(p => (
           <li key={p.id}>
@@ -233,8 +294,13 @@ function Results({
       </ul>
       <nav aria-label="Result pages" className="flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-soft">
-          Showing {first + 1}–{first + shown.length} of {parishes.length}
-          {loading ? ' so far' : ''}
+          {parishes.length > 0 && (
+            <>
+              Showing {first + 1}–{first + shown.length} of {parishes.length}
+              {filtered ? ` matching (${all.length} in all)` : ''}
+              {loading ? ' so far' : ''}
+            </>
+          )}
         </p>
         {(page > 0 || hasNext || waitingForNext) && (
           <div className="flex gap-2">

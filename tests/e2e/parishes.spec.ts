@@ -125,6 +125,29 @@ test('shows results in pages of 20', async ({ page }) => {
   await expect(results.getByRole('heading', { name: 'Church number 1', exact: true })).toBeVisible()
 })
 
+test('filters the results by name and sorts them', async ({ page }) => {
+  const names = ['St. Monica', 'Holy Name', 'Saint Peter in Chains', 'Sts. Peter and Paul']
+  const churches = names.map((name, i) => ({ ...parish, id: `node-${i + 1}`, name, aka: undefined, distanceMiles: i + 1 }))
+  await page.route('**/api/parishes/search', route =>
+    route.fulfill({ contentType: 'application/x-ndjson', body: ndjson(25, churches, churches) }),
+  )
+  await page.goto('/parishes')
+  await page.getByLabel('ZIP code or city').fill('10001')
+  await page.getByRole('button', { name: 'Search', exact: true }).click()
+  const results = page.getByRole('region', { name: 'Search results' })
+  await expect(results.getByRole('article')).toHaveCount(4)
+  await results.getByLabel('Filter by name').fill('st peter')
+  await expect(results.getByRole('heading', { level: 4 })).toHaveText(['Saint Peter in Chains', 'Sts. Peter and Paul'])
+  await expect(results.getByText('Showing 1–2 of 2 matching (4 in all)')).toBeVisible()
+  await results.getByLabel('Filter by name').fill('')
+  await results.getByLabel('Sort by').selectOption('name')
+  await expect(results.getByRole('heading', { level: 4 })).toHaveText(['Holy Name', 'St. Monica', 'Saint Peter in Chains', 'Sts. Peter and Paul'])
+  await results.getByLabel('Filter by name').fill('cross')
+  await expect(results.getByText('No church has “cross” in its name.')).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()
+  expect(violations.map(v => `${v.id}: ${v.help}`)).toEqual([])
+})
+
 test('marks times found by pattern matching and links to a Mass-times directory', async ({ page }) => {
   await mockApis(page)
   await page.route('**/api/parishes/way-202', route =>
