@@ -8,6 +8,7 @@ test.use({ serviceWorkers: 'block' })
 const parish = {
   id: 'way-202',
   name: 'St. Example Church',
+  aka: ['Old St. Example'],
   lat: 40.75,
   lon: -73.99,
   address: '1 Main Street, Springfield, NY 10001',
@@ -60,6 +61,7 @@ test('search by ZIP, read the times and save a parish', async ({ page }) => {
   await expect(page.getByRole('status').filter({ hasText: '1 church within 25 miles of Springfield, NY' })).toBeVisible()
 
   const card = page.getByRole('article').filter({ hasText: 'St. Example Church' })
+  await expect(card.getByText('Also known as Old St. Example')).toBeVisible()
   await card.getByRole('button', { name: 'Mass & confession times' }).click()
   await expect(card.getByText('Saturday (vigil)')).toBeVisible()
   await expect(card.getByText('5:00 PM', { exact: true })).toBeVisible()

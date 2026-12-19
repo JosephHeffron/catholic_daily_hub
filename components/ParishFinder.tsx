@@ -195,6 +195,7 @@ function ParishCard({
           <span className="text-sm text-muted">{parish.distanceMiles} mi</span>
         )}
       </div>
+      {parish.aka?.length ? <p className="text-sm text-muted">Also known as {parish.aka.join(', ')}</p> : null}
       {parish.address && <p className="text-sm text-soft">{parish.address}</p>}
       <p className="text-sm">
         {parish.website && (
