@@ -6,8 +6,9 @@ let redis: Redis | null | undefined
 
 async function ensureRedis() {
   if (redis !== undefined) return
-  const url = process.env.UPSTASH_REDIS_REST_URL
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN
+  // Vercel's Upstash integration names them KV_REST_API_*; Upstash's own docs, UPSTASH_REDIS_REST_*.
+  const url = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL
+  const token = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN
   if (!url || !token) {
     redis = null
     return

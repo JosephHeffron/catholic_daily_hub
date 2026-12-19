@@ -39,13 +39,23 @@ const details = {
   holyDays: [{ date: '2026-12-25', name: 'The Nativity of the Lord (Christmas)', obligation: true }],
 }
 
+const center = { lat: 40.75, lon: -73.99, label: 'Springfield, NY' }
+
+/** The search route's stream: what was found so far, then the final list. */
+function ndjson(radiusMiles: number, parishes: unknown[], partialFirst = parishes.slice(0, 1)) {
+  return [
+    { type: 'progress', center, radiusMiles, parishes: partialFirst },
+    { type: 'done', center, radiusMiles, parishes },
+  ]
+    .map(e => JSON.stringify(e))
+    .join('\n')
+}
+
 async function mockApis(page: Page) {
   await page.route('**/api/parishes/search', async route => {
     const body = route.request().postDataJSON() as { q?: string; radius: number }
     if (body.q === 'nowhere') return route.fulfill({ status: 404, json: { error: 'We couldn\'t find "nowhere".' } })
-    await route.fulfill({
-      json: { center: { lat: 40.75, lon: -73.99, label: 'Springfield, NY' }, radiusMiles: body.radius, parishes: [parish] },
-    })
+    await route.fulfill({ contentType: 'application/x-ndjson', body: ndjson(body.radius, [parish]) })
   })
   await page.route('**/api/parishes/way-202', route => route.fulfill({ json: details }))
 }
@@ -81,6 +91,36 @@ test('search by ZIP, read the times and save a parish', async ({ page }) => {
   await expect(mine.getByText('Saturday (vigil)')).toBeVisible()
   await mine.getByRole('button', { name: /My parish \(remove\)/ }).click()
   await expect(page.getByRole('region', { name: 'My parish' })).toHaveCount(0)
+})
+
+test('shows results in pages of 20', async ({ page }) => {
+  const many = Array.from({ length: 25 }, (_, i) => ({
+    ...parish,
+    id: `node-${i + 1}`,
+    name: `Church number ${i + 1}`,
+    aka: undefined,
+    distanceMiles: i + 1,
+  }))
+  await page.route('**/api/parishes/search', route =>
+    route.fulfill({ contentType: 'application/x-ndjson', body: ndjson(25, many, many.slice(0, 12)) }),
+  )
+  await page.goto('/parishes')
+  await page.getByLabel('ZIP code or city').fill('10001')
+  await page.getByRole('button', { name: 'Search', exact: true }).click()
+  await expect(page.getByRole('status').filter({ hasText: '25 churches within 25 miles' })).toBeVisible()
+  const results = page.getByRole('region', { name: 'Search results' })
+  await expect(results.getByRole('article')).toHaveCount(20)
+  await expect(results.getByText('Showing 1–20 of 25')).toBeVisible()
+  const pages = page.getByRole('navigation', { name: 'Result pages' })
+  await expect(pages.getByRole('button', { name: 'Previous' })).toBeDisabled()
+  await pages.getByRole('button', { name: 'Next 5' }).click()
+  await expect(results.getByRole('article')).toHaveCount(5)
+  await expect(results.getByText('Showing 21–25 of 25')).toBeVisible()
+  await expect(results.getByRole('heading', { name: 'Church number 21' })).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()
+  expect(violations.map(v => `${v.id}: ${v.help}`)).toEqual([])
+  await pages.getByRole('button', { name: 'Previous' }).click()
+  await expect(results.getByRole('heading', { name: 'Church number 1', exact: true })).toBeVisible()
 })
 
 test('marks times found by pattern matching and links to a Mass-times directory', async ({ page }) => {

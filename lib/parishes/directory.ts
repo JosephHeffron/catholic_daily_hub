@@ -1,7 +1,7 @@
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { applyConfirmed, CONFIRMED_IDS, confirmedNear, confirmedParish } from './confirmed'
 import { fetchWithTimeout } from '@/lib/utils/http'
-import { MILES_TO_METERS, haversineMiles, roundCoord } from './distance'
+import { MILES_TO_METERS, RADIUS_OPTIONS, haversineMiles, roundCoord } from './distance'
 import { nominatim } from './nominatim'
 import type { Parish } from './types'
 
@@ -228,45 +228,82 @@ export function mergeDuplicates(parishes: Parish[]): Parish[] {
   return kept
 }
 
-/** Runs a query on the first Overpass endpoint that gives a real JSON answer. */
+/** Start the next Overpass server when the one before hasn't answered in this long. */
+export const OVERPASS_STAGGER_MS = 2000
+
+/**
+ * Runs a query on Overpass and returns the first real JSON answer. Servers are started one at
+ * a time: the next when the one before fails, or hasn't answered within `OVERPASS_STAGGER_MS`,
+ * so a slow server doesn't hold up the others; once one answers, the rest are aborted. A server
+ * that fails is marked down for `OVERPASS_DOWN_TTL` and skipped.
+ */
 export async function overpass(query: string, budgetMs = OVERPASS_BUDGET_MS): Promise<{ elements: OsmElement[] }> {
   const deadline = Date.now() + budgetMs
   const errors: string[] = []
+  const live: string[] = []
   for (const endpoint of OVERPASS_ENDPOINTS) {
-    const left = deadline - Date.now()
-    if (left < 1000) break
     const host = new URL(endpoint).hostname
-    const downKey = `overpass:down:${host}`
-    if (await cacheGet<boolean>(downKey)) {
-      errors.push(`${host} skipped (failed recently)`)
-      continue
-    }
-    const failed = async (why: string) => {
-      errors.push(`${host} ${why}`)
-      await cacheSet(downKey, true, OVERPASS_DOWN_TTL)
-    }
-    try {
-      const res = await fetchWithTimeout(endpoint, {
-        form: { data: query },
-        timeoutMs: Math.min(left, 15_000),
-        accept: 'application/json',
-      })
-      if (!res.ok) {
-        await failed(String(res.status))
-        continue
-      }
-      const json = (await res.json()) as { elements?: OsmElement[] }
-      if (!Array.isArray(json?.elements)) {
-        await failed('no elements')
-        continue
-      }
-      return json as { elements: OsmElement[] }
-    } catch (err) {
-      // Includes Overpass's "200 + HTML error page", which fails to parse as JSON.
-      await failed(err instanceof Error ? err.name : 'error')
-    }
+    if (await cacheGet<boolean>(`overpass:down:${host}`)) errors.push(`${host} skipped (failed recently)`)
+    else live.push(endpoint)
   }
-  throw new Error(`overpass unavailable (${errors.join('; ') || 'no time left'})`)
+  const unavailable = () => new Error(`overpass unavailable (${errors.join('; ') || 'no time left'})`)
+  if (!live.length) throw unavailable()
+
+  const winner = new AbortController()
+  return new Promise((resolve, reject) => {
+    let next = 0
+    let running = 0
+    let settled = false
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const finish = (fn: () => void) => {
+      if (settled) return
+      settled = true
+      clearTimeout(timer)
+      fn()
+    }
+    const startNext = () => {
+      clearTimeout(timer)
+      if (settled) return
+      if (next >= live.length || deadline - Date.now() < 1000) {
+        if (running === 0) finish(() => reject(unavailable()))
+        return
+      }
+      const endpoint = live[next++]
+      running++
+      timer = setTimeout(startNext, OVERPASS_STAGGER_MS)
+      void ask(endpoint).finally(() => {
+        running--
+        if (!settled) startNext()
+      })
+    }
+    const ask = async (endpoint: string) => {
+      const host = new URL(endpoint).hostname
+      const failed = async (why: string) => {
+        if (winner.signal.aborted) return // stopped because another server answered
+        errors.push(`${host} ${why}`)
+        await cacheSet(`overpass:down:${host}`, true, OVERPASS_DOWN_TTL)
+      }
+      try {
+        const res = await fetchWithTimeout(endpoint, {
+          form: { data: query },
+          timeoutMs: Math.max(deadline - Date.now(), 1000),
+          accept: 'application/json',
+          signal: winner.signal,
+        })
+        if (!res.ok) return await failed(String(res.status))
+        const json = (await res.json()) as { elements?: OsmElement[] }
+        if (!Array.isArray(json?.elements)) return await failed('no elements')
+        finish(() => {
+          winner.abort()
+          resolve(json as { elements: OsmElement[] })
+        })
+      } catch (err) {
+        // Includes Overpass's "200 + HTML error page", which fails to parse as JSON.
+        await failed(err instanceof Error ? err.name : 'error')
+      }
+    }
+    startNext()
+  })
 }
 
 type NominatimHit = {
@@ -339,10 +376,18 @@ function keepBackupHit(el: OsmElement | null): el is OsmElement {
  * then a full search again on each quarter), spaced by `nominatim()`, until `budgetMs` is
  * spent. The first search always runs. Throws only when every search failed.
  */
+export type BackupOptions = {
+  /** Called after each search with the churches found so far, nearest first. */
+  onProgress?: (parishes: Parish[]) => void
+  /** Checked before each search: true stops the backup (e.g. Overpass has answered). */
+  shouldStop?: () => boolean
+}
+
 export async function nominatimSearch(
   center: { lat: number; lon: number },
   radiusMiles: number,
   budgetMs = BACKUP_BUDGET_MS,
+  { onProgress, shouldStop }: BackupOptions = {},
 ): Promise<Parish[]> {
   const deadline = Date.now() + budgetMs
   const dLat = radiusMiles / 69
@@ -352,7 +397,16 @@ export async function nominatimSearch(
   const elements = new Map<string, OsmElement>()
   let answered = 0
   let lastError: unknown
+  const listSoFar = () => {
+    const found = parseOverpass({ elements: [...elements.values()] }, center, Infinity).filter(
+      p => (p.distanceMiles ?? 0) <= radiusMiles,
+    )
+    // Listed churches that the searches can't find by name.
+    const extra = confirmedNear(center, radiusMiles).filter(c => !found.some(p => p.id === c.id))
+    return [...found, ...extra].sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0)).slice(0, MAX_RESULTS)
+  }
   for (let i = 0; i < queue.length; i++) {
+    if (shouldStop?.()) return listSoFar()
     if (i > 0 && Date.now() >= deadline) break
     const { q, box, tile } = queue[i]
     try {
@@ -371,18 +425,14 @@ export async function nominatimSearch(
         if (keepBackupHit(el)) elements.set(`${el.type}-${el.id}`, el)
       }
       if (tile && hits.length >= NOMINATIM_LIMIT) queue.push(...quarters(box).map(b => ({ q, box: b, tile: false })))
+      if (onProgress && !shouldStop?.()) onProgress(listSoFar())
     } catch (err) {
       lastError = err
       console.warn(`[parishes] backup search "${q}" failed: ${err instanceof Error ? err.message : String(err)}`)
     }
   }
   if (!answered) throw lastError instanceof Error ? lastError : new Error('nominatim: no answer')
-  const found = parseOverpass({ elements: [...elements.values()] }, center, Infinity).filter(
-    p => (p.distanceMiles ?? 0) <= radiusMiles,
-  )
-  // Listed churches that the searches can't find by name.
-  const extra = confirmedNear(center, radiusMiles).filter(c => !found.some(p => p.id === c.id))
-  return [...found, ...extra].sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0)).slice(0, MAX_RESULTS)
+  return listSoFar()
 }
 
 export type DirectoryResult = {
@@ -391,18 +441,71 @@ export type DirectoryResult = {
   partial?: boolean
 }
 
-/** Catholic churches within `radiusMiles`. Throws only when every source is unreachable. */
-export async function findParishes(lat: number, lon: number, radiusMiles: number): Promise<DirectoryResult> {
+/** If Overpass hasn't answered in this long, the backup starts alongside it. */
+export const HEDGE_MS = 2500
+
+const searchKey = (center: { lat: number; lon: number }, radiusMiles: number) =>
+  `parishes:${center.lat}:${center.lon}:${radiusMiles}`
+
+/**
+ * A cached search of the same place at a wider radius, cut to this one. Only when that list is
+ * complete for this radius: it wasn't cut at `MAX_RESULTS`, or its farthest church lies beyond.
+ */
+async function fromWiderSearch(center: { lat: number; lon: number }, radiusMiles: number): Promise<DirectoryResult | null> {
+  for (const wider of RADIUS_OPTIONS) {
+    if (wider <= radiusMiles) continue
+    const cached = await cacheGet<DirectoryResult>(searchKey(center, wider))
+    if (!cached) continue
+    const farthest = cached.parishes.at(-1)?.distanceMiles ?? 0
+    if (cached.parishes.length < MAX_RESULTS || farthest > radiusMiles) {
+      return { ...cached, parishes: cached.parishes.filter(p => (p.distanceMiles ?? 0) <= radiusMiles) }
+    }
+  }
+  return null
+}
+
+/**
+ * Catholic churches within `radiusMiles`. Throws only when every source is unreachable.
+ *
+ * Overpass gives the full list. If it hasn't answered within `HEDGE_MS`, the Nominatim backup
+ * starts alongside it, reporting what it finds through `onProgress`, so the visitor sees
+ * churches while Overpass is slow or down. If Overpass then answers, the backup stops and
+ * Overpass's list is returned.
+ */
+export async function findParishes(
+  lat: number,
+  lon: number,
+  radiusMiles: number,
+  onProgress?: (parishes: Parish[]) => void,
+): Promise<DirectoryResult> {
   const center = { lat: roundCoord(lat), lon: roundCoord(lon) }
-  const key = `parishes:${center.lat}:${center.lon}:${radiusMiles}`
-  const cached = await cacheGet<DirectoryResult>(key)
+  const key = searchKey(center, radiusMiles)
+  const cached = (await cacheGet<DirectoryResult>(key)) ?? (await fromWiderSearch(center, radiusMiles))
   if (cached) return cached
+
+  let overpassDone = false
+  let backup: Promise<Parish[]> | null = null
+  const startBackup = () => {
+    backup ??= nominatimSearch(center, radiusMiles, BACKUP_BUDGET_MS, {
+      onProgress: list => {
+        if (!overpassDone) onProgress?.(list)
+      },
+      shouldStop: () => overpassDone,
+    })
+    return backup
+  }
+  const hedge = setTimeout(() => void startBackup().catch(() => {}), HEDGE_MS)
+
   let result: DirectoryResult
   try {
-    result = { parishes: parseOverpass(await overpass(radiusQuery(center.lat, center.lon, radiusMiles)), center) }
+    const json = await overpass(radiusQuery(center.lat, center.lon, radiusMiles))
+    overpassDone = true
+    result = { parishes: parseOverpass(json, center) }
   } catch (err) {
     console.warn(`[parishes] ${err instanceof Error ? err.message : String(err)}; using the Nominatim backup`)
-    result = { parishes: await nominatimSearch(center, radiusMiles), partial: true }
+    result = { parishes: await startBackup(), partial: true }
+  } finally {
+    clearTimeout(hedge)
   }
   // A backup answer is kept only briefly, so the full directory is tried again soon.
   await cacheSet(key, result, result.partial ? PARTIAL_TTL : SEARCH_TTL)

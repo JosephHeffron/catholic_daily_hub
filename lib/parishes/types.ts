@@ -29,6 +29,15 @@ export type ParishSearchResult = {
   message?: string
 }
 
+/**
+ * One line of the search route's NDJSON stream: churches found so far (while the backup search
+ * runs), then the final result, or an error if no source answered.
+ */
+export type ParishSearchEvent =
+  | ({ type: 'progress' } & ParishSearchResult)
+  | ({ type: 'done' } & ParishSearchResult)
+  | { type: 'error'; message: string }
+
 export type ParishStatus =
   /** Times were read from the website. */
   | 'ok'
