@@ -20,14 +20,22 @@ const config: Config = {
         fg: v('fg'),
         soft: v('soft'),
         muted: v('muted'),
-        link: v('lit-text'),
-        lit: { DEFAULT: v('lit-band'), ink: v('lit-ink') },
+        // Links and buttons use the burgundy accent; the liturgical colour is `lit`.
+        link: v('accent'),
+        accent: { DEFAULT: v('accent'), ink: v('on-accent') },
+        gold: v('gold'),
+        night: { DEFAULT: v('night'), fg: v('night-fg'), soft: v('night-soft'), gold: v('night-gold') },
+        lit: { DEFAULT: v('lit-band'), ink: v('lit-ink'), text: v('lit-text') },
       },
       fontFamily: {
         serif: ['var(--font-serif)', 'Georgia', 'Cambria', '"Times New Roman"', 'serif'],
+        sans: ['var(--font-sans)', 'ui-sans-serif', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
       },
       borderRadius: {
         '2xl': '1rem'
+      },
+      maxWidth: {
+        prose: '68ch'
       }
     }
   },

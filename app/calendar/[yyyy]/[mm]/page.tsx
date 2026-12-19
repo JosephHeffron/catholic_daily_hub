@@ -38,7 +38,7 @@ export default async function MonthPage({ params }: { params: Promise<MonthParam
   return (
     <div>
       <div className="flex flex-wrap items-baseline justify-between gap-3">
-        <h1 className="text-3xl md:text-4xl font-semibold">{monthName(year, month)}</h1>
+        <h1 className="page-title">{monthName(year, month)}</h1>
         <nav aria-label="Months" className="flex gap-4 text-sm">
           {prev && <Link className="text-link underline-offset-4 hover:underline" href={monthPath(prev.year, prev.month)}>← {monthName(prev.year, prev.month)}</Link>}
           {next && <Link className="text-link underline-offset-4 hover:underline" href={monthPath(next.year, next.month)}>{monthName(next.year, next.month)} →</Link>}

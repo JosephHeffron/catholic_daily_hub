@@ -1,32 +1,77 @@
 import type { LiturgicalDay } from './types'
 
-// The site's colours, light and dark, as CSS variables. Tailwind names them (page, surface,
-// fg, muted, link, lit …, see tailwind.config.ts), and themeCss() writes the variables.
+// The site's colours, light and dark, as CSS variables: ivory and parchment, charcoal text,
+// a burgundy accent and antique gold, with dark editorial sections. Tailwind names them (page,
+// surface, fg, muted, accent, night, lit …, see tailwind.config.ts), and themeCss() writes the variables.
 // tests/unit/theme.test.ts checks every text/background pair against WCAG AA (4.5:1).
 
 export type Scheme = 'light' | 'dark'
 export type LitColor = LiturgicalDay['color']
 
 type Neutrals = {
-  /** Page background. */
+  /** Page background (ivory). */
   page: string
   /** Card background. */
   surface: string
-  /** Inset areas inside a card (chips, inputs, notices). */
+  /** Inset areas inside a card (parchment: chips, inputs, notices). */
   inset: string
   /** Borders and dividers (not text, so no contrast rule). */
   line: string
-  /** Body text. */
+  /** Body text (charcoal). */
   fg: string
   /** Secondary text. */
   soft: string
-  /** Captions, dates, hints. */
+  /** Captions, dates, hints (warm gray, darkened where needed for AA). */
   muted: string
+  /** The brand accent (burgundy): links, buttons, the active page. Text-safe on every background. */
+  accent: string
+  /** Text on an `accent` background. */
+  onAccent: string
+  /** Antique gold, for rules and ornaments only: never body text on the light backgrounds. */
+  gold: string
+  /** Dark editorial sections (the hero, the quiz band, the footer), the same in both schemes. */
+  night: string
+  /** Text on `night`. */
+  nightFg: string
+  /** Secondary text on `night`. */
+  nightSoft: string
+  /** Gold text on `night` (eyebrows, accents). */
+  nightGold: string
 }
 
 export const NEUTRALS: Record<Scheme, Neutrals> = {
-  light: { page: '#f7f5f0', surface: '#ffffff', inset: '#f1ede4', line: '#ddd6c8', fg: '#1c1917', soft: '#3f3a35', muted: '#5f5850' },
-  dark: { page: '#0c0a09', surface: '#1a1715', inset: '#26221f', line: '#3a3430', fg: '#f5f3ef', soft: '#dcd6cd', muted: '#aaa298' },
+  light: {
+    page: '#f8f6f0',
+    surface: '#fffdf9',
+    inset: '#efeae0',
+    line: '#e5e0d7',
+    fg: '#222222',
+    soft: '#45413c',
+    muted: '#66625c',
+    accent: '#702c3b',
+    onAccent: '#ffffff',
+    gold: '#b49a62',
+    night: '#191e27',
+    nightFg: '#f5f1e8',
+    nightSoft: '#cbc5ba',
+    nightGold: '#cdb47c',
+  },
+  dark: {
+    page: '#111419',
+    surface: '#191e27',
+    inset: '#232934',
+    line: '#323a48',
+    fg: '#f3efe6',
+    soft: '#d7d1c5',
+    muted: '#aaa499',
+    accent: '#e6a9b6',
+    onAccent: '#191e27',
+    gold: '#c8ae74',
+    night: '#0b0e13',
+    nightFg: '#f5f1e8',
+    nightSoft: '#cbc5ba',
+    nightGold: '#cdb47c',
+  },
 }
 
 type Lit = {
@@ -75,9 +120,12 @@ export function contrast(a: string, b: string): number {
   return (hi + 0.05) / (lo + 0.05)
 }
 
+/** `nightFg` → `--night-fg`. */
+const cssName = (k: string) => k.replace(/[A-Z]/g, c => `-${c.toLowerCase()}`)
+
 const vars = (n: Neutrals) =>
   Object.entries(n)
-    .map(([k, v]) => `--${k}:${v};`)
+    .map(([k, v]) => `--${cssName(k)}:${v};`)
     .join('')
 
 const litVars = (l: Lit) => `--lit-band:${l.band};--lit-ink:${l.ink};--lit-text:${l.text};`

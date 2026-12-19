@@ -16,7 +16,7 @@ export default function BiblePage() {
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">The Bible</h1>
+        <h1 className="page-title">The Bible</h1>
         <p className="mt-1 max-w-prose text-sm text-soft">
           All 73 books of the Catholic Bible in the Douay–Rheims translation (Challoner revision), which is in the public domain.
           Where its name for a book differs from today’s, it is shown beside it.

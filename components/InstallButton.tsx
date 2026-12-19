@@ -52,7 +52,7 @@ export default function InstallButton() {
         setPrompt(null)
         if (outcome === 'accepted') setDone(true)
       }}
-      className="rounded-xl bg-lit px-5 py-3 font-semibold text-lit-ink hover:opacity-90"
+      className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90"
     >
       Install the app
     </button>

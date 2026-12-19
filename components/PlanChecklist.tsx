@@ -36,7 +36,7 @@ export default function PlanChecklist({ id, year, days, today }: { id: string; y
 
   return (
     <div className="space-y-4">
-      <div className="card p-4">
+      <div className="card p-5 sm:p-6">
         <p className="text-sm font-medium" id="plan-progress-label">
           {done.length} of {days.length} days done
         </p>
@@ -69,7 +69,7 @@ export default function PlanChecklist({ id, year, days, today }: { id: string; y
           return (
             <li key={d.day} id={`day-${d.day}`} className={`card scroll-mt-4 p-4${d.day === today ? ' ring-2 ring-lit' : ''}`}>
               <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 className="text-lg font-semibold">
+                <h3 className="font-serif text-lg font-semibold">
                   Day {d.day} <span className="text-sm font-normal text-soft">· {d.dateLabel}</span>
                   {d.day === today && <span className="ml-2 rounded-full bg-lit px-2 py-0.5 font-sans text-xs font-medium text-lit-ink">Today</span>}
                 </h3>

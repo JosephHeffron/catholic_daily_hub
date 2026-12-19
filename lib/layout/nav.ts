@@ -1,0 +1,80 @@
+// The site's main navigation (components/SiteNav.tsx) and footer links. Pure, so it can be
+// unit-tested. Every href is an existing route; nothing here is a placeholder.
+
+export type NavLink = { href: string; label: string; description?: string }
+export type NavGroup = { label: string; items: NavLink[] }
+export type NavEntry = NavLink | NavGroup
+
+export const NAV: NavEntry[] = [
+  { href: '/', label: 'Today' },
+  { href: '/bible', label: 'Bible' },
+  {
+    label: 'Prayer',
+    items: [
+      { href: '/rosary', label: 'The Rosary', description: 'Today’s mysteries, bead by bead' },
+      { href: '/confession', label: 'Confession', description: 'Examination of conscience and the rite' },
+      { href: '/plans', label: 'Advent & Lent plans', description: 'A passage and a prayer each day' },
+      { href: '/sunday', label: 'Sunday with the family', description: 'Prepare for Mass together' },
+    ],
+  },
+  {
+    label: 'Learn',
+    items: [
+      { href: '/learn', label: 'Learn by topic', description: 'Choose a subject and a difficulty' },
+      { href: '/latin', label: 'Latin', description: 'Prayers, hymns and the Mass' },
+    ],
+  },
+  { href: '/quiz', label: 'Quizzes' },
+  { href: '/calendar', label: 'Calendar' },
+  { href: '/saints', label: 'Saints' },
+  { href: '/parishes', label: 'Find a Parish' },
+]
+
+/** The footer's columns. */
+export const FOOTER: NavGroup[] = [
+  {
+    label: 'Pray',
+    items: [
+      { href: '/', label: 'Today' },
+      { href: '/rosary', label: 'The Rosary' },
+      { href: '/confession', label: 'Confession' },
+      { href: '/plans', label: 'Advent & Lent plans' },
+      { href: '/sunday', label: 'Sunday with the family' },
+    ],
+  },
+  {
+    label: 'Learn',
+    items: [
+      { href: '/bible', label: 'The Bible' },
+      { href: '/quiz', label: 'Daily Quiz' },
+      { href: '/learn', label: 'Learn by topic' },
+      { href: '/latin', label: 'Latin' },
+      { href: '/saints', label: 'Saints and feasts' },
+      { href: '/calendar', label: 'Calendar' },
+    ],
+  },
+  {
+    label: 'Tools',
+    items: [
+      { href: '/parishes', label: 'Find a Parish' },
+      { href: '/widgets', label: 'Widgets' },
+      { href: '/install', label: 'Add to your home screen' },
+      { href: '/embed', label: 'For parishes' },
+      { href: '/bulletin', label: 'Bulletin insert' },
+    ],
+  },
+  {
+    label: 'About',
+    items: [
+      { href: '/about', label: 'About' },
+      { href: '/privacy', label: 'Privacy' },
+      { href: '/terms', label: 'Terms' },
+    ],
+  },
+]
+
+/** Whether `href` is the page at `pathname` or one of its sub-pages ("/" only matches itself). */
+export function isActive(pathname: string, href: string): boolean {
+  if (href === '/') return pathname === '/'
+  return pathname === href || pathname.startsWith(`${href}/`)
+}

@@ -20,7 +20,7 @@ export default function InstallPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">Add to your home screen</h1>
+        <h1 className="page-title">Add to your home screen</h1>
         <p className="mt-1 text-soft">
           Catholic Daily Hub can sit on your home screen like an app: one tap opens today’s readings, saint and prayers,
           full screen, without the browser’s address bar. There is nothing to download from an app store, and no account.
@@ -31,8 +31,8 @@ export default function InstallPage() {
         <InstallButton />
       </div>
 
-      <section className="card p-4 md:p-6" aria-labelledby="ios">
-        <h2 id="ios" className="text-xl font-semibold">iPhone and iPad</h2>
+      <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="ios">
+        <h2 id="ios" className="text-2xl font-semibold">iPhone and iPad</h2>
         <Steps
           items={[
             <>Open this site in <strong>Safari</strong>.</>,
@@ -53,8 +53,8 @@ export default function InstallPage() {
         </p>
       </section>
 
-      <section className="card p-4 md:p-6" aria-labelledby="android">
-        <h2 id="android" className="text-xl font-semibold">Android</h2>
+      <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="android">
+        <h2 id="android" className="text-2xl font-semibold">Android</h2>
         <Steps
           items={[
             <>Open this site in <strong>Chrome</strong>.</>,
@@ -72,8 +72,8 @@ export default function InstallPage() {
         </p>
       </section>
 
-      <section className="card p-4 md:p-6" aria-labelledby="offline">
-        <h2 id="offline" className="text-xl font-semibold">Good to know</h2>
+      <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="offline">
+        <h2 id="offline" className="text-2xl font-semibold">Good to know</h2>
         <ul className="mt-3 list-disc space-y-2 pl-6">
           <li>Pages you have opened stay available without a connection; new days need the internet.</li>
           <li>Your saved settings (your parish, quiz results, Learn choices) stay on your device.</li>

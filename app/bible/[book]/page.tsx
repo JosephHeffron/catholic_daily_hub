@@ -31,7 +31,7 @@ export default async function BookPage({ params }: { params: Promise<Params> }) 
         <Link href="/bible" className="text-link underline-offset-4 hover:underline">← All books</Link>
       </p>
       <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">{book.name}</h1>
+        <h1 className="page-title">{book.name}</h1>
         {book.drName && <p className="mt-1 text-lg text-soft">{book.drName} in the Douay–Rheims</p>}
         <p className="mt-1 text-sm text-muted">{book.group}{` · ${book.chapters} ${book.chapters === 1 ? 'chapter' : 'chapters'}`}</p>
       </div>

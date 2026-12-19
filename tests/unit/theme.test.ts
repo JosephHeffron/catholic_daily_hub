@@ -22,6 +22,19 @@ describe('theme colours (WCAG AA)', () => {
       }
     })
 
+    it(`${scheme}: the accent as text, and text on the accent`, () => {
+      for (const [bg, hex] of Object.entries(backgrounds)) {
+        expect(contrast(n.accent, hex), `accent on ${bg}`).toBeGreaterThanOrEqual(AA)
+      }
+      expect(contrast(n.onAccent, n.accent), 'onAccent on accent').toBeGreaterThanOrEqual(AA)
+    })
+
+    it(`${scheme}: text on the dark sections`, () => {
+      for (const text of ['nightFg', 'nightSoft', 'nightGold'] as const) {
+        expect(contrast(n[text], n.night), `${text} on night`).toBeGreaterThanOrEqual(AA)
+      }
+    })
+
     for (const [color, lit] of Object.entries(LITURGICAL[scheme])) {
       it(`${scheme} ${color}: text on the band, and the colour as link text`, () => {
         expect(contrast(lit.ink, lit.band), 'ink on band').toBeGreaterThanOrEqual(AA)
@@ -34,9 +47,10 @@ describe('theme colours (WCAG AA)', () => {
 
   it('writes variables for both schemes and every liturgical colour', () => {
     const css = themeCss()
-    expect(css).toMatch(/^:root\{--page:#f7f5f0;/)
-    expect(css).toContain('@media (prefers-color-scheme: dark){:root{--page:#0c0a09;')
+    expect(css).toMatch(/^:root\{--page:#f8f6f0;/)
+    expect(css).toContain('@media (prefers-color-scheme: dark){:root{--page:#111419;')
     for (const color of Object.keys(LITURGICAL.light)) expect(css.match(new RegExp(`\\[data-lit="${color}"\\]`, 'g'))).toHaveLength(2)
+    expect(css).toContain('--night-fg:#f5f1e8;')
     expect(css).not.toMatch(/[<>]/) // safe to inline in a <style> tag
   })
 })

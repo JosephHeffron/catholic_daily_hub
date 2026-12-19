@@ -51,7 +51,7 @@ export default function DailyQuiz({ date, questions, shareUrl }: { date: string;
   }
 
   return (
-    <div className="card p-4 md:p-6">
+    <div className="card p-5 sm:p-6 md:p-6">
       <QuizQuestion
         key={q.id}
         question={q}
@@ -76,7 +76,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
   return (
     <div className="quiz-fade space-y-4">
       <section className="card overflow-hidden text-center" aria-labelledby="quiz-result">
-        <div className="bg-lit px-4 py-3 text-lit-ink">
+        <div className="bg-accent px-4 py-3 text-accent-ink">
           <p className="flex items-center justify-center gap-2 font-serif text-lg font-semibold">
             <Image src="/icons/icon.svg" alt="" width={28} height={28} unoptimized className="rounded-md" />
             Catholic Daily Hub
@@ -99,7 +99,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
         </div>
       </section>
 
-      <section className="card p-4 md:p-6" aria-labelledby="quiz-recap">
+      <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="quiz-recap">
         <h2 id="quiz-recap" className="text-lg font-semibold">
           Your answers
         </h2>
@@ -150,14 +150,14 @@ function ShareButtons({ answers, url }: { answers: Attempt['answers']; url: stri
     <div className="pt-3">
       <div className="flex flex-wrap justify-center gap-3">
         {canShare ? (
-          <button type="button" onClick={share} className={`${button} bg-lit text-lit-ink hover:opacity-90`}>
+          <button type="button" onClick={share} className={`${button} bg-accent text-accent-ink hover:opacity-90`}>
             Share my score
           </button>
         ) : null}
         <button
           type="button"
           onClick={copy}
-          className={`${button} ${canShare ? 'border-2 border-line hover:bg-inset' : 'bg-lit text-lit-ink hover:opacity-90'}`}
+          className={`${button} ${canShare ? 'border-2 border-line hover:bg-inset' : 'bg-accent text-accent-ink hover:opacity-90'}`}
         >
           Copy results
         </button>

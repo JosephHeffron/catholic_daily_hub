@@ -35,7 +35,7 @@ export default async function QuizPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">Daily Quiz</h1>
+        <h1 className="page-title">Daily Quiz</h1>
         <p className="mt-1 text-sm text-soft">
           {longDate(date)} · Five questions, from easy to very hard. One try a day; the quiz changes at midnight
           Eastern time. Want more?{' '}

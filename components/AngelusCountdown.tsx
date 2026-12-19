@@ -60,8 +60,8 @@ export default function AngelusCountdown({ prayer }: Props) {
   const next = now ? nextAngelus(now) : null
 
   return (
-    <section className="card p-4" aria-labelledby="angelus">
-      <h2 id="angelus" className="text-xl font-semibold">{prayer.title}</h2>
+    <section className="card p-5 sm:p-6" aria-labelledby="angelus">
+      <h2 id="angelus" className="text-2xl font-semibold">{prayer.title}</h2>
       <p className="mt-2 text-sm text-soft" aria-live="polite">
         {next ? (
           <>Next at <span className="font-medium">{next.label}</span> — in {formatWait(next.msUntil)}</>

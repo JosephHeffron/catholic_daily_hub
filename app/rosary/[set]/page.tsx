@@ -27,7 +27,7 @@ export default async function RosarySetPage({ params }: { params: Promise<Params
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">Pray the Rosary: the {set} Mysteries</h1>
+        <h1 className="page-title">Pray the Rosary: the {set} Mysteries</h1>
         <p className="mt-1 text-sm text-soft">
           One step at a time. Count each Hail Mary on the beads with a tap, a click, or Space or Enter on the counter.
         </p>

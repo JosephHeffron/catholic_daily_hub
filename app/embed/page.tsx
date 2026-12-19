@@ -12,7 +12,7 @@ export default function EmbedPage() {
   return (
     <section className="space-y-6">
       <div className="space-y-2">
-        <h2 className="text-2xl font-semibold">For parishes: put today on your website</h2>
+        <h1 className="page-title">For parishes: put today on your website</h1>
         <p className="text-soft">
           Show your parishioners the day’s celebration, saint, Gospel and a question to ponder, with a link to our daily
           quiz. It updates itself every day. It is free, with no ads, no sign-up and nothing collected about your visitors.
@@ -24,7 +24,7 @@ export default function EmbedPage() {
         </p>
       </div>
       <EmbedBuilder base={base} />
-      <div className="card p-4">
+      <div className="card p-5 sm:p-6">
         <h3 className="font-semibold">For your bulletin</h3>
         <p className="mt-1 text-sm text-soft">
           A{' '}

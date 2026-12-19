@@ -4,7 +4,7 @@ export const metadata = { title: 'About — Catholic Daily Hub' }
 export default function AboutPage() {
   return (
     <div className="prose prose-invert max-w-none">
-      <h1>About</h1>
+      <h1 className="page-title">About</h1>
       <p>
         Catholic Daily Hub aggregates daily Catholic content with a focus on reverence, accessibility, and
         licensing compliance. When source content is restricted, we provide references and our own original

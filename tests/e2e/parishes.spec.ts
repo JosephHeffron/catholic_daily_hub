@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test'
+import { openMainNav } from './nav'
 import AxeBuilder from '@axe-core/playwright'
 
 // The parish APIs are mocked: CI must not depend on OpenStreetMap, parish sites or the Claude API.
@@ -176,7 +177,7 @@ test('shows a message for a place that cannot be found', async ({ page }) => {
 
 test('the main navigation links to the parish finder', async ({ page }) => {
   await page.goto('/')
-  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Find a Parish' }).click()
+  await (await openMainNav(page)).getByRole('link', { name: 'Find a Parish' }).click()
   await expect(page).toHaveURL(/\/parishes$/)
 })
 

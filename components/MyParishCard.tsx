@@ -24,8 +24,8 @@ export default function MyParishCard() {
   const parish = parseStored(stored)
 
   return (
-    <section className="card p-4" aria-labelledby="my-parish-card">
-      <h2 id="my-parish-card" className="text-xl font-semibold">My Parish</h2>
+    <section className="card p-5 sm:p-6" aria-labelledby="my-parish-card">
+      <h2 id="my-parish-card" className="text-2xl font-semibold">My Parish</h2>
       {parish ? (
         <ParishSummary parish={parish} />
       ) : (

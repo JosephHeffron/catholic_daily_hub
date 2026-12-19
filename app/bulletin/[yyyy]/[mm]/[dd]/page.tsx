@@ -63,7 +63,7 @@ export default async function BulletinSundayPage({ params }: { params: Promise<B
   return (
     <div>
       <div className="print:hidden">
-        <h2 className="text-2xl md:text-3xl font-semibold">Bulletin insert</h2>
+        <h1 className="page-title">Bulletin insert</h1>
         <p className="mt-1 max-w-2xl text-sm text-soft">
           A half page for your parish bulletin, free to copy and reproduce. Print it, or save it as a PDF from the print dialog. It has the
           readings&rsquo; citations (never their text), the week&rsquo;s feasts and fasts, a question on the Gospel and a QR code to the
@@ -83,7 +83,7 @@ export default async function BulletinSundayPage({ params }: { params: Promise<B
       <article className="bulletin card mt-6 max-w-2xl p-6" data-lit={day.color} aria-labelledby="bulletin-title">
         <header className="border-b border-line pb-3">
           <p className="text-sm text-soft">{LONG_DATE.format(utc(sunday.date))}</p>
-          <h3 id="bulletin-title" className="text-2xl font-semibold">
+          <h3 id="bulletin-title" className="font-serif text-2xl font-semibold">
             {celebration(sunday)}
           </h3>
           <p className="text-sm text-soft">

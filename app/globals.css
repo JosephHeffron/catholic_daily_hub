@@ -8,13 +8,91 @@
 }
 
 @layer base {
-  h1, h2, h3 {
-    @apply font-serif;
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply font-sans text-[15px] leading-relaxed;
+  }
+  /* Cormorant is a display face, too thin below about 18px: large headings use it, small
+     ones (h3 at text size, h4) use Inter. */
+  h1, h2 {
+    @apply font-serif font-semibold tracking-[-0.01em];
+  }
+  h3 {
+    @apply font-semibold;
+  }
+  /* One visible focus ring everywhere, in the accent, for keyboard users. */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  ::selection {
+    background: var(--inset);
+    color: var(--fg);
   }
 }
 
+@layer components {
+/* A card: a quiet panel on the ivory page, with a hairline border and no heavy shadow. */
 .card {
-  @apply bg-surface rounded-2xl border border-line shadow-sm;
+  @apply bg-surface rounded-xl border border-line;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.03);
+}
+
+/* Small capitals above a heading ("Today", "Explore"). */
+.eyebrow {
+  @apply text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-muted;
+}
+
+/* A page's own title, and the line under it. */
+.page-title {
+  @apply font-serif text-4xl font-semibold leading-[1.05] text-balance sm:text-5xl;
+}
+/* The line straight after a page title gets room to breathe, whatever its own classes. */
+.page-title + p {
+  margin-top: 0.75rem;
+}
+.page-lede {
+  @apply mt-3 max-w-prose text-base text-soft sm:text-lg;
+}
+
+/* A section's heading on a page: large serif with a short gold rule above it. */
+.section-title {
+  @apply font-serif text-3xl md:text-4xl font-semibold leading-tight;
+}
+.rule-gold {
+  @apply block h-px w-12 bg-gold;
+}
+
+/* Buttons and button-like links. */
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors duration-150;
+}
+.btn-primary {
+  @apply btn bg-accent text-accent-ink hover:opacity-90;
+}
+.btn-ghost {
+  @apply btn border border-line bg-surface text-fg hover:bg-inset;
+}
+/* A link with an arrow, for "read more" and the like. */
+.more {
+  @apply inline-flex items-center gap-1 text-sm font-semibold text-link underline-offset-4 hover:underline;
+}
+}
+
+/* Calm motion: nothing moves for visitors who prefer less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* Quiz questions fade in, unless the visitor prefers less motion. */
@@ -35,10 +113,10 @@
 
 /* Prayer texts, the rosary and quotes: the serif, with room to breathe. */
 .prayer {
-  @apply font-serif text-[1.05rem] leading-relaxed;
+  @apply font-serif text-[1.2rem] font-medium leading-relaxed;
 }
 
-/* EB Garamond's Latin locale forms draw u as V ("Pver natvs"); Church Latin uses u. */
+/* Garamond-style fonts' Latin locale forms can draw u as V ("Pver natvs"); Church Latin uses u. */
 :lang(la) {
   font-feature-settings: 'locl' 0;
 }

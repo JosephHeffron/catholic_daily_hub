@@ -16,7 +16,7 @@ export default function LatinSearch({ groups, items }: { groups: { kind: string;
 
   return (
     <div className="space-y-4">
-      <div className="card p-4">
+      <div className="card p-5 sm:p-6">
         <label htmlFor={id} className="font-medium">Search prayers and hymns</label>
         <input
           id={id}
@@ -33,14 +33,14 @@ export default function LatinSearch({ groups, items }: { groups: { kind: string;
       </div>
 
       {shown.length === 0 ? (
-        <p className="card p-4 text-soft">Nothing matches “{query.trim()}”. Try a word in Latin or English.</p>
+        <p className="card p-5 sm:p-6 text-soft">Nothing matches “{query.trim()}”. Try a word in Latin or English.</p>
       ) : (
         groups.map(g => {
           const list = shown.filter(i => i.kind === g.kind)
           if (list.length === 0) return null
           return (
-            <section key={g.kind} className="card p-4" aria-labelledby={`${id}-${g.kind}`}>
-              <h2 id={`${id}-${g.kind}`} className="text-xl font-semibold">{g.heading}</h2>
+            <section key={g.kind} className="card p-5 sm:p-6" aria-labelledby={`${id}-${g.kind}`}>
+              <h2 id={`${id}-${g.kind}`} className="text-2xl font-semibold">{g.heading}</h2>
               <ul className="mt-2 divide-y divide-line">
                 {list.map(i => (
                   <li key={i.slug} className="py-2">

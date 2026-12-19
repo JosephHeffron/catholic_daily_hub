@@ -54,9 +54,9 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
         <div className="h-2 bg-lit" aria-hidden="true" />
         <div className="p-5 md:p-7">
           <p className="text-sm text-muted">Sunday prep for families · {when(date)}</p>
-          <h2 id="sunday-title" className="mt-1 text-3xl md:text-4xl font-semibold leading-tight text-balance">
+          <h1 id="sunday-title" className="mt-1 page-title">
             {title}
-          </h2>
+          </h1>
           <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-soft">
             <span className="rounded-full bg-lit px-3 py-1 font-medium text-lit-ink">{COLOR_LABEL[liturgical.color]}</span>
             <span>{RANK_LABEL[liturgical.rank]}</span>
@@ -77,7 +77,7 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
       </section>
 
       <section className="card p-5" aria-labelledby="sunday-readings">
-        <h3 id="sunday-readings" className="text-xl font-semibold">
+        <h3 id="sunday-readings" className="font-serif text-xl font-semibold">
           1. Read together
         </h3>
         {readings.refs.length > 0 ? (
@@ -111,14 +111,14 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
       </section>
 
       <section className="card p-5" aria-labelledby="sunday-reflect">
-        <h3 id="sunday-reflect" className="text-xl font-semibold">
+        <h3 id="sunday-reflect" className="font-serif text-xl font-semibold">
           2. Reflect
         </h3>
         <p className="mt-2 text-soft">{readings.reflection}</p>
       </section>
 
       <section className="card p-5" aria-labelledby="sunday-talk">
-        <h3 id="sunday-talk" className="text-xl font-semibold">
+        <h3 id="sunday-talk" className="font-serif text-xl font-semibold">
           3. Talk about it
         </h3>
         <dl className="mt-2 space-y-3">
@@ -134,7 +134,7 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
       </section>
 
       <section className="card p-5" aria-labelledby="sunday-do">
-        <h3 id="sunday-do" className="text-xl font-semibold">
+        <h3 id="sunday-do" className="font-serif text-xl font-semibold">
           4. This week, together
         </h3>
         <p className="mt-2">{familyActivityFor(date, liturgical.season)}</p>
@@ -144,7 +144,7 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
       </section>
 
       <section className="card p-5" aria-labelledby="sunday-more">
-        <h3 id="sunday-more" className="text-xl font-semibold">
+        <h3 id="sunday-more" className="font-serif text-xl font-semibold">
           Keep going
         </h3>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">

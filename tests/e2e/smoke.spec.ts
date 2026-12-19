@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test'
+import { openMainNav, wideNav } from './nav'
 
 const calendarPath = '/calendar/2025/10/20'
 
@@ -67,9 +68,10 @@ test('the hero card names the day and takes its liturgical colour', async ({ pag
   await expect(hero.getByText('Sunday, December 13, 2026')).toBeVisible()
   await expect(hero.getByText('Rose', { exact: true })).toBeVisible()
   await expect(page.locator('[data-lit="rose"]').first()).toBeVisible()
-  // Readings come straight after the hero.
-  const headings = await page.locator('main h2').allTextContents()
-  expect(headings.slice(0, 3)).toEqual(['3rd Sunday of Advent', 'Mass Readings', 'Saint / Feast of the Day'])
+  // The day is the page's title, and the readings come straight after it.
+  await expect(page.getByRole('heading', { level: 1, name: '3rd Sunday of Advent' })).toBeVisible()
+  const headings = await page.locator('main h2:not(.sr-only)').allTextContents()
+  expect(headings.slice(0, 3)).toEqual(['The Word, the saints and prayer', 'Mass Readings', 'Saint / Feast of the Day'])
 })
 
 test('month view marks Lent, fasting and holy days, and links to each day', async ({ page }) => {
@@ -243,8 +245,16 @@ test('the confession guide opens each commandment and walks through the rite', a
 
 test('the Latin page finds a hymn and shows it beside the English, which can be hidden', async ({ page }) => {
   await page.goto('/')
-  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Latin' }).click()
+  // Latin is in the Learn menu (on phones, in the Menu); it opens on click and marks the page you are on.
+  const nav = await openMainNav(page, 'Learn')
+  await nav.getByRole('link', { name: /^Latin/ }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Learn Latin' })).toBeVisible()
+  if (wideNav(page)) {
+    await expect(nav.getByRole('button', { name: 'Learn' })).toHaveAttribute('aria-expanded', 'false')
+    await expect(nav.getByRole('button', { name: 'Learn' })).toHaveAttribute('aria-current', 'page')
+  } else {
+    await expect(nav.getByRole('button', { name: 'Menu' })).toHaveAttribute('aria-expanded', 'false')
+  }
   await page.getByLabel('Search prayers and hymns').fill('assumpsit')
   await expect(page.getByText(/^1 match$/)).toBeVisible()
   await page.getByRole('link', { name: 'Puer natus in Bethlehem' }).click()
@@ -266,7 +276,7 @@ test('the Latin page finds a hymn and shows it beside the English, which can be 
 
 test('the Bible lists the books and reads a chapter, with previous and next, and remembers it', async ({ page }) => {
   await page.goto('/')
-  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Bible' }).click()
+  await (await openMainNav(page)).getByRole('link', { name: 'Bible' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'The Bible' })).toBeVisible()
   await expect(page.getByText(/^Continue reading/)).toHaveCount(0)
   await page.getByRole('link', { name: /^Lamentations/ }).click()
@@ -303,7 +313,7 @@ test('the daily quiz asks five questions, explains each, keeps the result and sh
     Object.defineProperty(navigator, 'share', { value: async (data: ShareData) => void w.shared.push(data), configurable: true })
   })
   await page.goto('/')
-  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Quiz' }).click()
+  await (await openMainNav(page)).getByRole('link', { name: 'Quizzes' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Daily Quiz' })).toBeVisible()
   await expect(page.getByText('Easy', { exact: false }).first()).toBeVisible()
 

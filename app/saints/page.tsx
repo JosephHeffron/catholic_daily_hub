@@ -15,7 +15,7 @@ export default function SaintsPage() {
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">Saints and feasts of {year}</h1>
+        <h1 className="page-title">Saints and feasts of {year}</h1>
         <p className="mt-1 text-sm text-soft">
           The solemnities, feasts and memorials of the General Roman Calendar for the United States. Each links to its
           day, with a short life of the saint and the readings. Optional memorials that fall on a Sunday, a solemnity or

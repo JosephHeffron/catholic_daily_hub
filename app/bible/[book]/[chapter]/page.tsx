@@ -61,7 +61,7 @@ export default async function ChapterPage({ params }: { params: Promise<Params> 
       </div>
       <BibleProgress book={book.slug} chapter={n} />
       <article className="mt-4" aria-labelledby="chapter-title">
-        <h1 id="chapter-title" className="text-3xl font-semibold">
+        <h1 id="chapter-title" className="page-title">
           {book.name} {n}
           {book.drName && <span className="ml-2 align-middle text-base font-normal text-muted">({book.drName} {n})</span>}
         </h1>

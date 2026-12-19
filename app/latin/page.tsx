@@ -11,7 +11,7 @@ export default function LatinPage() {
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">Learn Latin</h1>
+        <h1 className="page-title">Learn Latin</h1>
         <p className="mt-1 max-w-prose text-sm text-soft">
           The Church’s prayers and hymns in Latin, with the English beside each verse. Open one to read along, then hide the
           English to test yourself.

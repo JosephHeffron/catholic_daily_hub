@@ -36,7 +36,7 @@ export default function SaintSearch({ entries }: { entries: SaintIndexEntry[] })
 
   return (
     <div className="space-y-4">
-      <div className="card p-4">
+      <div className="card p-5 sm:p-6">
         <label htmlFor={id} className="font-medium">Search saints and feasts</label>
         <input
           id={id}
@@ -53,11 +53,11 @@ export default function SaintSearch({ entries }: { entries: SaintIndexEntry[] })
       </div>
 
       {shown.length === 0 ? (
-        <p className="card p-4 text-soft">No saint or feast matches “{query.trim()}”. Try part of the name.</p>
+        <p className="card p-5 sm:p-6 text-soft">No saint or feast matches “{query.trim()}”. Try part of the name.</p>
       ) : (
         months.map(([m, list]) => (
-          <section key={m} className="card p-4" aria-labelledby={`${id}-m${m}`}>
-            <h2 id={`${id}-m${m}`} className="text-xl font-semibold">{MONTHS[m]}</h2>
+          <section key={m} className="card p-5 sm:p-6" aria-labelledby={`${id}-m${m}`}>
+            <h2 id={`${id}-m${m}`} className="text-2xl font-semibold">{MONTHS[m]}</h2>
             <ul className="mt-2 divide-y divide-line">
               {list.map(e => (
                 <li key={`${e.date}-${e.name}`} className="flex gap-3 py-1.5">

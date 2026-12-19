@@ -86,7 +86,7 @@ export default function QuizQuestion({
         </div>
         <div className="mt-2 flex gap-1" aria-hidden="true">
           {Array.from({ length: total }, (_, i) => (
-            <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= index ? 'bg-lit' : 'bg-inset'}`} />
+            <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= index ? 'bg-accent' : 'bg-inset'}`} />
           ))}
         </div>
       </div>
@@ -100,7 +100,7 @@ export default function QuizQuestion({
           const isAnswer = answered && result.answer === i
           const isWrongChoice = answered && result.choice === i && !result.correct
           const state = isAnswer
-            ? 'border-lit bg-lit text-lit-ink'
+            ? 'border-accent bg-accent text-accent-ink'
             : isWrongChoice
               ? 'border-fg border-dashed'
               : answered
@@ -166,7 +166,7 @@ export default function QuizQuestion({
           <button
             type="button"
             onClick={onNext}
-            className="rounded-xl bg-lit px-5 py-3 font-semibold text-lit-ink hover:opacity-90"
+            className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90"
           >
             {nextLabel}
           </button>

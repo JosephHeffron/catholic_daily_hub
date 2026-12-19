@@ -9,7 +9,7 @@ export default function ParishesPage() {
   return (
     <section className="space-y-6">
       <div>
-        <h2 className="text-2xl font-semibold">Find a Parish</h2>
+        <h1 className="page-title">Find a Parish</h1>
         <p className="text-sm text-muted">
           Search near you or by ZIP code, then open a parish to see its Mass, confession and holy-day times. Save
           one as your parish and it stays at the top of this page, in this browser only.

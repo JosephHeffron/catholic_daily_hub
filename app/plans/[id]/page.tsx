@@ -48,7 +48,7 @@ export default async function PlanPage({ params }: { params: Promise<PlanParams>
           </Link>{' '}
           · {year}
         </p>
-        <h2 className="text-2xl md:text-3xl font-semibold">{plan.title}</h2>
+        <h1 className="page-title">{plan.title}</h1>
         <p className="mt-1 text-soft">{plan.summary}</p>
         {today ? (
           <p className="mt-2">

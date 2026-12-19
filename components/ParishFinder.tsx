@@ -115,15 +115,15 @@ export default function ParishFinder() {
     <div className="space-y-6">
       {myParish && (
         <section aria-labelledby="my-parish-heading" className="space-y-2">
-          <h3 id="my-parish-heading" className="text-lg font-semibold">
+          <h3 id="my-parish-heading" className="font-serif text-lg font-semibold">
             My parish
           </h3>
           <ParishCard parish={myParish} isMine headingLevel={4} initiallyOpen />
         </section>
       )}
 
-      <section aria-labelledby="search-heading" className="card p-4 space-y-3">
-        <h3 id="search-heading" className="text-lg font-semibold">
+      <section aria-labelledby="search-heading" className="card p-5 sm:p-6 space-y-3">
+        <h3 id="search-heading" className="font-serif text-lg font-semibold">
           {myParish ? 'Find another parish' : 'Find your parish'}
         </h3>
         <form onSubmit={onSubmit} className="flex flex-wrap items-end gap-3">
@@ -164,7 +164,7 @@ export default function ParishFinder() {
           <button
             type="submit"
             disabled={busy}
-            className="rounded-lg bg-lit px-4 py-2 font-medium text-lit-ink hover:opacity-90 disabled:opacity-60"
+            className="rounded-full bg-accent px-5 py-2 font-medium text-accent-ink hover:opacity-90 disabled:opacity-60"
           >
             Search
           </button>
@@ -346,7 +346,7 @@ function ParishCard({
   const [open, setOpen] = useState(initiallyOpen)
   const Heading = headingLevel === 3 ? 'h3' : 'h4'
   return (
-    <article className="card p-4">
+    <article className="card p-5 sm:p-6">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <Heading className="font-semibold">
           {parish.name}

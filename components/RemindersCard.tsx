@@ -57,8 +57,8 @@ export default function RemindersCard() {
   const nextHoly = now ? holyDayReminder(now) : null
 
   return (
-    <section className="card p-4" aria-labelledby="reminders">
-      <h2 id="reminders" className="text-xl font-semibold">Reminders</h2>
+    <section className="card p-5 sm:p-6" aria-labelledby="reminders">
+      <h2 id="reminders" className="text-2xl font-semibold">Reminders</h2>
       {permission === 'unsupported' ? (
         <p className="mt-2 text-sm text-soft">This browser can’t show notifications.</p>
       ) : (

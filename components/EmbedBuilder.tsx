@@ -38,7 +38,7 @@ export default function EmbedBuilder({ base }: { base: string }) {
   return (
     <div className="grid gap-6 md:grid-cols-2">
       <div className="space-y-4">
-        <fieldset className="card p-4">
+        <fieldset className="card p-5 sm:p-6">
           <legend className="font-medium px-1">What to show</legend>
           <ul className="mt-2 space-y-1">
             {EMBED_TILES.map(t => (
@@ -51,7 +51,7 @@ export default function EmbedBuilder({ base }: { base: string }) {
             ))}
           </ul>
         </fieldset>
-        <fieldset className="card p-4">
+        <fieldset className="card p-5 sm:p-6">
           <legend className="font-medium px-1">Colours</legend>
           <ul className="mt-2 space-y-1">
             {(Object.keys(THEME_LABEL) as EmbedTheme[]).map(t => (
@@ -64,10 +64,10 @@ export default function EmbedBuilder({ base }: { base: string }) {
             ))}
           </ul>
         </fieldset>
-        <div className="card p-4">
+        <div className="card p-5 sm:p-6">
           <label htmlFor="snippet" className="font-medium">Code for your website</label>
           <textarea id="snippet" readOnly value={snippet} rows={5} className="mt-2 w-full rounded border border-line bg-inset p-2 font-mono text-xs text-fg" onFocus={e => e.currentTarget.select()} />
-          <button type="button" onClick={copy} className="mt-2 rounded-full bg-lit px-4 py-1.5 text-sm font-medium text-lit-ink">
+          <button type="button" onClick={copy} className="mt-2 rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-accent-ink">
             Copy the code
           </button>
           <p className="mt-2 text-sm text-soft" role="status">{status}</p>

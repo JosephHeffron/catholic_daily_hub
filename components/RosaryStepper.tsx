@@ -77,7 +77,7 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
           <div className="mt-2 flex flex-wrap gap-2">
             <button
               type="button"
-              className="min-h-12 rounded-lg bg-lit px-5 py-3 font-medium text-lit-ink disabled:opacity-60"
+              className="min-h-12 rounded-lg bg-accent px-5 py-3 font-medium text-accent-ink disabled:opacity-60"
               disabled={count === step.beads}
               onClick={() => setCount(count + 1)}
             >
@@ -109,7 +109,7 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
             Start again
           </button>
         ) : (
-          <button ref={next} type="button" className="rounded-lg bg-lit px-4 py-2 font-medium text-lit-ink" onClick={() => go(index + 1)}>
+          <button ref={next} type="button" className="rounded-full bg-accent px-5 py-2 font-medium text-accent-ink" onClick={() => go(index + 1)}>
             Next: {steps[index + 1].mystery ? steps[index + 1].mystery!.title : steps[index + 1].title} →
           </button>
         )}

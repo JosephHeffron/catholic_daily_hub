@@ -6,7 +6,7 @@ export const metadata = { title: 'Offline — Catholic Daily Hub' }
 export default function OfflinePage() {
   return (
     <section className="card p-6 space-y-3 max-w-xl">
-      <h2 className="text-2xl font-semibold">You’re offline</h2>
+      <h1 className="page-title">You’re offline</h1>
       <p className="text-soft">
         This page hasn’t been saved on this device yet. Pages you’ve opened before are still available, and today’s
         content will load again as soon as you’re back online.

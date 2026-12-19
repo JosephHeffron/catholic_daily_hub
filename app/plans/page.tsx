@@ -15,7 +15,7 @@ export default function PlansPage() {
   return (
     <section className="max-w-3xl space-y-4">
       <div>
-        <h2 className="text-2xl md:text-3xl font-semibold">Seasonal plans</h2>
+        <h1 className="page-title">Seasonal plans</h1>
         <p className="mt-1 text-soft">
           A few minutes a day through the seasons of the Church: a passage of the Douay–Rheims Bible, a prayer and a thought of our
           own, with a quiz to go further. Tick each day off as you go; your progress stays in this browser.
@@ -27,8 +27,8 @@ export default function PlansPage() {
           const year = planYearFor(id, today)
           const days = planDays(id, year)
           return (
-            <li key={id} className="card p-4">
-              <h3 className="text-xl font-semibold">
+            <li key={id} className="card p-5 sm:p-6">
+              <h3 className="font-serif text-xl font-semibold">
                 <Link className="text-link underline-offset-4 hover:underline" href={`/plans/${id}`}>
                   {plan.title}
                 </Link>
