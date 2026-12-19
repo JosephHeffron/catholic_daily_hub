@@ -19,7 +19,7 @@ export const OVERPASS_ENDPOINTS = [
   'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
 ]
 /** Overall time for one Overpass query across all endpoints (the route allows 30 s). */
-export const OVERPASS_BUDGET_MS = 22_000
+export const OVERPASS_BUDGET_MS = 14_000
 /** After a server fails, skip it for this long, so searches don't keep waiting on a server that is down. */
 export const OVERPASS_DOWN_TTL = 600
 export const MAX_RESULTS = 50
@@ -239,30 +239,85 @@ export function fromNominatim(hit: NominatimHit): OsmElement | null {
   return { type: hit.osm_type, id: hit.osm_id, lat, lon, tags }
 }
 
-/** The backup search: Nominatim's best 40 "catholic church" matches in the area. */
-async function nominatimSearch(center: { lat: number; lon: number }, radiusMiles: number): Promise<Parish[]> {
+/**
+ * The backup searches, in order. Nominatim matches names, so one search for "catholic church"
+ * misses a "Cathedral Basilica of Saint Peter in Chains" or a "Saint Boniface Church": the
+ * broader ones find places of every kind, and only those tagged Catholic are kept.
+ */
+export const BACKUP_QUERIES = ['catholic church', 'cathedral', 'basilica', 'church', 'catholic'] as const
+/** Searches that may hit the 40-result cap in a city, and so are run again on each quarter of the area. */
+const TILED_QUERIES = new Set<string>(['catholic church', 'church'])
+/** Time for the backup searches; with the Overpass budget and geocoding, within the route's 30 s. */
+export const BACKUP_BUDGET_MS = 8_000
+const NOMINATIM_LIMIT = 40
+
+type Box = { west: number; north: number; east: number; south: number }
+
+function quarters(b: Box): Box[] {
+  const midLon = (b.west + b.east) / 2
+  const midLat = (b.north + b.south) / 2
+  return [
+    { west: b.west, north: b.north, east: midLon, south: midLat },
+    { west: midLon, north: b.north, east: b.east, south: midLat },
+    { west: b.west, north: midLat, east: midLon, south: b.south },
+    { west: midLon, north: midLat, east: b.east, south: b.south },
+  ]
+}
+
+/** A tagged Catholic church, or an untagged place of worship that calls itself Catholic. */
+function keepBackupHit(el: OsmElement | null): el is OsmElement {
+  if (!el?.tags) return false
+  if (isCatholicPlace(el.tags, `${el.type}-${el.id}`)) return true
+  return !el.tags.denomination && el.tags.amenity === 'place_of_worship' && /catholic/i.test(el.tags.name ?? '')
+}
+
+/**
+ * The backup when Overpass is down: several Nominatim searches in the area (`BACKUP_QUERIES`,
+ * then a full search again on each quarter), spaced by `nominatim()`, until `budgetMs` is
+ * spent. The first search always runs. Throws only when every search failed.
+ */
+export async function nominatimSearch(
+  center: { lat: number; lon: number },
+  radiusMiles: number,
+  budgetMs = BACKUP_BUDGET_MS,
+): Promise<Parish[]> {
+  const deadline = Date.now() + budgetMs
   const dLat = radiusMiles / 69
   const dLon = radiusMiles / (69 * Math.cos((center.lat * Math.PI) / 180))
-  const hits = await nominatim('search', {
-    q: 'catholic church',
-    viewbox: [center.lon - dLon, center.lat + dLat, center.lon + dLon, center.lat - dLat].map(n => n.toFixed(4)).join(','),
-    bounded: '1',
-    limit: '40',
-    countrycodes: 'us',
-    extratags: '1',
-    addressdetails: '1',
-  })
-  if (!Array.isArray(hits)) throw new Error('nominatim: unexpected response')
-  const elements = (hits as NominatimHit[])
-    .map(fromNominatim)
-    .filter((el): el is OsmElement => {
-      if (!el?.tags) return false
-      // Keep tagged Catholic churches, and untagged ones that call themselves Catholic.
-      if (isCatholicPlace(el.tags, `${el.type}-${el.id}`)) return true
-      return !el.tags.denomination && el.tags.amenity === 'place_of_worship' && /catholic/i.test(el.tags.name ?? '')
-    })
-  const found = parseOverpass({ elements }, center).filter(p => (p.distanceMiles ?? 0) <= radiusMiles)
-  // Listed churches that the "catholic church" search can't find by name.
+  const area: Box = { west: center.lon - dLon, north: center.lat + dLat, east: center.lon + dLon, south: center.lat - dLat }
+  const queue: { q: string; box: Box; tile: boolean }[] = BACKUP_QUERIES.map(q => ({ q, box: area, tile: TILED_QUERIES.has(q) }))
+  const elements = new Map<string, OsmElement>()
+  let answered = 0
+  let lastError: unknown
+  for (let i = 0; i < queue.length; i++) {
+    if (i > 0 && Date.now() >= deadline) break
+    const { q, box, tile } = queue[i]
+    try {
+      const hits = await nominatim('search', {
+        q,
+        viewbox: [box.west, box.north, box.east, box.south].map(n => n.toFixed(4)).join(','),
+        bounded: '1',
+        limit: String(NOMINATIM_LIMIT),
+        countrycodes: 'us',
+        extratags: '1',
+        addressdetails: '1',
+      })
+      if (!Array.isArray(hits)) throw new Error('nominatim: unexpected response')
+      answered++
+      for (const el of (hits as NominatimHit[]).map(fromNominatim)) {
+        if (keepBackupHit(el)) elements.set(`${el.type}-${el.id}`, el)
+      }
+      if (tile && hits.length >= NOMINATIM_LIMIT) queue.push(...quarters(box).map(b => ({ q, box: b, tile: false })))
+    } catch (err) {
+      lastError = err
+      console.warn(`[parishes] backup search "${q}" failed: ${err instanceof Error ? err.message : String(err)}`)
+    }
+  }
+  if (!answered) throw lastError instanceof Error ? lastError : new Error('nominatim: no answer')
+  const found = parseOverpass({ elements: [...elements.values()] }, center, Infinity).filter(
+    p => (p.distanceMiles ?? 0) <= radiusMiles,
+  )
+  // Listed churches that the searches can't find by name.
   const extra = confirmedNear(center, radiusMiles).filter(c => !found.some(p => p.id === c.id))
   return [...found, ...extra].sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0)).slice(0, MAX_RESULTS)
 }
