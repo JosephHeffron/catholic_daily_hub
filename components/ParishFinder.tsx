@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useId, useState, useSyncExternalStore, type FormEvent } from 'react'
-import { STATUS_TEXT, formatDate, formatTime } from '@/components/parishText'
+import { STATUS_TEXT, formatDate, formatMiles, formatTime } from '@/components/parishText'
 import { parseStored, readStored, setStored, subscribe, useDetails } from '@/lib/parishes/client'
 import { PAGE_SIZE, pageCount, readSearchStream } from '@/lib/parishes/searchStream'
 import type { Parish, ParishSearchResult } from '@/lib/parishes/types'
@@ -287,7 +287,7 @@ function ParishCard({
           <ChurchTitle title={parish.title} />
         </Heading>
         {typeof parish.distanceMiles === 'number' && (
-          <span className="text-sm text-muted">{parish.distanceMiles} mi</span>
+          <span className="text-sm text-muted">{formatMiles(parish.distanceMiles)}</span>
         )}
       </div>
       {parish.aka?.length ? <p className="text-sm text-muted">Also known as {parish.aka.join(', ')}</p> : null}

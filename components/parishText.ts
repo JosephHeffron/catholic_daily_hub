@@ -8,6 +8,11 @@ export function formatTime(t: string): string {
   return `${hour}:${String(m).padStart(2, '0')} ${suffix}`
 }
 
+/** Distance with one decimal place every time: 2 → "2.0 mi", 1.94 → "1.9 mi". */
+export function formatMiles(miles: number): string {
+  return `${miles.toFixed(1)} mi`
+}
+
 export function formatDate(iso: string): string {
   const [y, m, d] = iso.split('-').map(Number)
   return new Date(y, m - 1, d).toLocaleDateString('en-US', {

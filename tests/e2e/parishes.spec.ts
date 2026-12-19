@@ -111,6 +111,8 @@ test('shows results in pages of 20', async ({ page }) => {
   const results = page.getByRole('region', { name: 'Search results' })
   await expect(results.getByRole('article')).toHaveCount(20)
   await expect(results.getByText('Showing 1–20 of 25')).toBeVisible()
+  // Whole-mile distances keep the decimal, like the rest.
+  await expect(results.getByText('2.0 mi', { exact: true })).toBeVisible()
   const pages = page.getByRole('navigation', { name: 'Result pages' })
   await expect(pages.getByRole('button', { name: 'Previous' })).toBeDisabled()
   await pages.getByRole('button', { name: 'Next 5' }).click()
