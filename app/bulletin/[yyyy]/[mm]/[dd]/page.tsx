@@ -128,7 +128,7 @@ export default async function BulletinSundayPage({ params }: { params: Promise<B
           <h4 id="bulletin-ponder" className="font-semibold">
             To ponder this week
           </h4>
-          <p className="prayer mt-1">{gospelQuestionFor(date, day.season)}</p>
+          <p className="prayer mt-1">{gospelQuestionFor(date, day.season, gospel?.ref)}</p>
           {gospel && <p className="text-sm text-soft">On the Gospel, {gospel.ref}.</p>}
         </section>
 
