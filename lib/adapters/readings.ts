@@ -5,6 +5,8 @@ import { liturgicalSeasonForDate } from '@/lib/utils/seasons'
 import { isChallengePage, parseReadingsPage, usccbReadingsUrl, type ParsedReadings } from '@/lib/utils/usccb'
 import type { MassReadings, ReadingRef } from '@/lib/types'
 import { blurbFor } from '@/lib/readings/blurb'
+import { gospelReflectionFor } from '@/lib/readings/reflection'
+import { gospelRef } from '@/lib/utils/gospel'
 import { features } from '@/lib/config/features'
 import { sources } from '@/lib/config/sources'
 import reflections from '@/data/reflections.json'
@@ -77,8 +79,8 @@ export async function withBlurbs(refs: ReadingRef[]): Promise<ReadingRef[]> {
 }
 
 export async function getByDate(date: Date): Promise<MassReadings> {
-  // v2: days cached before the Gospel had a blurb are read again.
-  const key = `readings:v2:${toISODate(date)}`
+  // v3: days cached before the Gospel had our reflection are read again.
+  const key = `readings:v3:${toISODate(date)}`
   const cached = await cacheGet<MassReadings>(key)
   if (cached) return cached
 
@@ -124,6 +126,9 @@ export async function getByDate(date: Date): Promise<MassReadings> {
   }
 
   if (data.refs.length > 0) data = { ...data, refs: await withBlurbs(data.refs) }
+  const gospel = gospelRef(data)
+  const ours = gospel ? gospelReflectionFor(gospel.ref) : null
+  if (ours) data = { ...data, reflection: ours }
 
   await cacheSet(key, data, ttl)
   return data
