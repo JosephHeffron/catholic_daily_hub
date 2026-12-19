@@ -334,18 +334,27 @@ describe('parish directory (OpenStreetMap)', () => {
     warn.mockRestore()
   })
 
-  it('searches each quarter of the area again when a search hits the 40-result cap', async () => {
+  it('searches each quarter, then each quarter of a quarter, while "catholic church" hits the 40-result cap', async () => {
     const full = Array.from({ length: 40 }, (_, i) => nominatimHit({ osm_id: 1000 + i, lat: '48.001', lon: '-81.001' }))
     const calls = routeFetch({ 'nominatim.openstreetmap.org': nominatimByQuery({ 'catholic church': full }) })
     await nominatimSearch({ lat: 48, lon: -81 }, 5)
     const searches = calls.map(c => new URL(c.url).searchParams)
     const tiles = searches.slice(BACKUP_QUERIES.length)
-    expect(tiles.map(q => q.get('q'))).toEqual(Array(4).fill('catholic church'))
+    expect(tiles.map(q => q.get('q'))).toEqual(Array(4 + 16).fill('catholic church'))
     const width = (q: URLSearchParams) => {
       const [w, , e] = q.get('viewbox')!.split(',').map(Number)
       return e - w
     }
     expect(width(tiles[0])).toBeCloseTo(width(searches[0]) / 2, 3)
+    expect(width(tiles[4])).toBeCloseTo(width(searches[0]) / 4, 3)
+  })
+
+  it('lists every church it finds, with no cap at 50', async () => {
+    const many = Array.from({ length: 70 }, (_, i) =>
+      nominatimHit({ osm_id: 2000 + i, name: `Church ${i}`, lat: String(47 + i / 10000), lon: '-80' }),
+    )
+    routeFetch({ 'nominatim.openstreetmap.org': nominatimByQuery({ cathedral: many }) })
+    expect(await nominatimSearch({ lat: 47, lon: -80 }, 5)).toHaveLength(70)
   })
 
   it('stops starting backup searches when its time is spent, but always makes the first', async () => {
@@ -481,7 +490,7 @@ describe('parish directory (OpenStreetMap)', () => {
       expect(searches[0].at).toBeGreaterThanOrEqual(HEDGE_MS - 50)
     })
 
-    it('reports progress after each backup search when Overpass is known to be down', async () => {
+    it('reports progress after each backup search that finds more, when Overpass is known to be down', async () => {
       for (const e of OVERPASS_ENDPOINTS) await cacheSet(`overpass:down:${new URL(e).hostname}`, true, 600)
       const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
       routeFetch({
@@ -494,20 +503,21 @@ describe('parish directory (OpenStreetMap)', () => {
       await findParishes(41.55, -81.55, 5, ps => progress.push(ps.map(p => p.name)))
       expect(progress[0]).toEqual(['St. Example'])
       expect(progress[1]).toEqual(['Cathedral Basilica of St. Peter', 'St. Example'])
-      expect(progress).toHaveLength(BACKUP_QUERIES.length)
+      // The other searches found nothing new, so the list isn't sent again.
+      expect(progress).toHaveLength(2)
       warn.mockRestore()
     })
 
     const at = (miles: number, i: number) => ({ id: `node-${i}`, name: `Church ${i}`, lat: 0, lon: 0, distanceMiles: miles })
 
     it('answers from a cached search of the same place at a wider radius', async () => {
-      await cacheSet('parishes:51.1:-90.1:25', { parishes: [at(1, 1), at(3, 2), at(8, 3), at(12, 4)] }, 60)
+      await cacheSet('parishes:v2:51.1:-90.1:25', { parishes: [at(1, 1), at(3, 2), at(8, 3), at(12, 4)] }, 60)
       routeFetch({})
       const r = await findParishes(51.1, -90.1, 10)
       expect(r.parishes.map(p => p.distanceMiles)).toEqual([1, 3, 8])
     })
 
-    it('does not use a wider search that was cut at 50 churches before reaching this radius', async () => {
+    it('does not use a list cached before the 50-church limit was dropped', async () => {
       const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
       await cacheSet('parishes:52.2:-91.2:25', { parishes: Array.from({ length: 50 }, (_, i) => at(9, i)) }, 60)
       routeFetch({})

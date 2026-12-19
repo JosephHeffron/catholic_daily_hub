@@ -22,7 +22,6 @@ export const OVERPASS_ENDPOINTS = [
 export const OVERPASS_BUDGET_MS = 14_000
 /** After a server fails, skip it for this long, so searches don't keep waiting on a server that is down. */
 export const OVERPASS_DOWN_TTL = 600
-export const MAX_RESULTS = 50
 const SEARCH_TTL = 24 * 3600
 const PARTIAL_TTL = 3600
 const PARISH_TTL = 7 * 24 * 3600
@@ -150,7 +149,7 @@ export function toParish(el: OsmElement): Parish | null {
 export function parseOverpass(
   json: unknown,
   center: { lat: number; lon: number },
-  limit = MAX_RESULTS,
+  limit = Infinity,
 ): Parish[] {
   const elements = (json as { elements?: OsmElement[] })?.elements
   if (!Array.isArray(elements)) throw new Error('overpass: unexpected response')
@@ -345,10 +344,16 @@ export function fromNominatim(hit: NominatimHit): OsmElement | null {
  * broader ones find places of every kind, and only those tagged Catholic are kept.
  */
 export const BACKUP_QUERIES = ['catholic church', 'cathedral', 'basilica', 'church', 'catholic'] as const
-/** Searches that may hit the 40-result cap in a city, and so are run again on each quarter of the area. */
-const TILED_QUERIES = new Set<string>(['catholic church', 'church'])
-/** Time for the backup searches; with the Overpass budget and geocoding, within the route's 30 s. */
-export const BACKUP_BUDGET_MS = 8_000
+/**
+ * Searches that may hit the 40-result cap in a city, and so are run again on each quarter of
+ * the area (and "catholic church" on each quarter of a quarter), so the list isn't cut short.
+ */
+const TILE_DEPTH: Record<string, number> = { 'catholic church': 2, church: 1 }
+/**
+ * Only a safety stop, so the route ends within its 60 s: every search normally runs. The
+ * visitor sees the churches as they arrive, so a long search no longer keeps them waiting.
+ */
+export const BACKUP_BUDGET_MS = 45_000
 const NOMINATIM_LIMIT = 40
 
 type Box = { west: number; north: number; east: number; south: number }
@@ -393,7 +398,7 @@ export async function nominatimSearch(
   const dLat = radiusMiles / 69
   const dLon = radiusMiles / (69 * Math.cos((center.lat * Math.PI) / 180))
   const area: Box = { west: center.lon - dLon, north: center.lat + dLat, east: center.lon + dLon, south: center.lat - dLat }
-  const queue: { q: string; box: Box; tile: boolean }[] = BACKUP_QUERIES.map(q => ({ q, box: area, tile: TILED_QUERIES.has(q) }))
+  const queue: { q: string; box: Box; depth: number }[] = BACKUP_QUERIES.map(q => ({ q, box: area, depth: TILE_DEPTH[q] ?? 0 }))
   const elements = new Map<string, OsmElement>()
   let answered = 0
   let lastError: unknown
@@ -403,12 +408,13 @@ export async function nominatimSearch(
     )
     // Listed churches that the searches can't find by name.
     const extra = confirmedNear(center, radiusMiles).filter(c => !found.some(p => p.id === c.id))
-    return [...found, ...extra].sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0)).slice(0, MAX_RESULTS)
+    return [...found, ...extra].sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0))
   }
+  let reported = -1
   for (let i = 0; i < queue.length; i++) {
     if (shouldStop?.()) return listSoFar()
     if (i > 0 && Date.now() >= deadline) break
-    const { q, box, tile } = queue[i]
+    const { q, box, depth } = queue[i]
     try {
       const hits = await nominatim('search', {
         q,
@@ -424,8 +430,13 @@ export async function nominatimSearch(
       for (const el of (hits as NominatimHit[]).map(fromNominatim)) {
         if (keepBackupHit(el)) elements.set(`${el.type}-${el.id}`, el)
       }
-      if (tile && hits.length >= NOMINATIM_LIMIT) queue.push(...quarters(box).map(b => ({ q, box: b, tile: false })))
-      if (onProgress && !shouldStop?.()) onProgress(listSoFar())
+      if (depth > 0 && hits.length >= NOMINATIM_LIMIT) queue.push(...quarters(box).map(b => ({ q, box: b, depth: depth - 1 })))
+      if (onProgress && !shouldStop?.()) {
+        // Only when the list grew: a big city's list is long, and resending it unchanged is waste.
+        const list = listSoFar()
+        if (list.length !== reported) onProgress(list)
+        reported = list.length
+      }
     } catch (err) {
       lastError = err
       console.warn(`[parishes] backup search "${q}" failed: ${err instanceof Error ? err.message : String(err)}`)
@@ -444,22 +455,16 @@ export type DirectoryResult = {
 /** If Overpass hasn't answered in this long, the backup starts alongside it. */
 export const HEDGE_MS = 2500
 
+// "v2": lists cached before the 50-church limit was dropped are not reused.
 const searchKey = (center: { lat: number; lon: number }, radiusMiles: number) =>
-  `parishes:${center.lat}:${center.lon}:${radiusMiles}`
+  `parishes:v2:${center.lat}:${center.lon}:${radiusMiles}`
 
-/**
- * A cached search of the same place at a wider radius, cut to this one. Only when that list is
- * complete for this radius: it wasn't cut at `MAX_RESULTS`, or its farthest church lies beyond.
- */
+/** A cached search of the same place at a wider radius, cut to this one (lists are never cut short). */
 async function fromWiderSearch(center: { lat: number; lon: number }, radiusMiles: number): Promise<DirectoryResult | null> {
   for (const wider of RADIUS_OPTIONS) {
     if (wider <= radiusMiles) continue
     const cached = await cacheGet<DirectoryResult>(searchKey(center, wider))
-    if (!cached) continue
-    const farthest = cached.parishes.at(-1)?.distanceMiles ?? 0
-    if (cached.parishes.length < MAX_RESULTS || farthest > radiusMiles) {
-      return { ...cached, parishes: cached.parishes.filter(p => (p.distanceMiles ?? 0) <= radiusMiles) }
-    }
+    if (cached) return { ...cached, parishes: cached.parishes.filter(p => (p.distanceMiles ?? 0) <= radiusMiles) }
   }
   return null
 }

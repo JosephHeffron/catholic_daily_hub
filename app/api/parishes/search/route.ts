@@ -6,11 +6,11 @@ import { geocode } from '@/lib/parishes/geocode'
 import type { ParishSearchEvent, ParishSearchResult } from '@/lib/parishes/types'
 
 export const dynamic = 'force-dynamic'
-export const maxDuration = 30
+export const maxDuration = 60
 
 const UNAVAILABLE_MESSAGE = 'The parish directory is unavailable right now. Please try again shortly.'
 const PARTIAL_MESSAGE =
-  "OpenStreetMap's full parish directory is busy, so this is a shorter list from a backup search; some parishes may be missing."
+  "OpenStreetMap's full parish directory is busy, so this list comes from a backup search; some parishes may be missing."
 
 // POST, not GET, so a visitor's location never sits in a URL (and so in request logs).
 const Radius = z.number().refine(r => (RADIUS_OPTIONS as readonly number[]).includes(r))
