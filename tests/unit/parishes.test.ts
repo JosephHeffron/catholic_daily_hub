@@ -14,6 +14,8 @@ import {
   idQuery,
   isCatholicPlace,
   isParishId,
+  BACKUP_QUERIES,
+  nominatimSearch,
   normalizeWebsite,
   parseOverpass,
   radiusQuery,
@@ -42,7 +44,7 @@ import { setNominatimSpacing } from '@/lib/parishes/nominatim'
 import { findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from '@/lib/parishes/html'
 import { robotsAllows } from '@/lib/parishes/robots'
 import { cleanSchedule, normalizeTime, type ModelSchedule } from '@/lib/parishes/schema'
-import { cacheDelete } from '@/lib/utils/cache'
+import { cacheDelete, cacheSet } from '@/lib/utils/cache'
 import type { Parish } from '@/lib/parishes/types'
 
 const fixture = (name: string) => readFileSync(path.join(__dirname, '../fixtures/parishes', name), 'utf8')
@@ -196,14 +198,14 @@ describe('parish directory (OpenStreetMap)', () => {
   })
 
   /** fetch stub that answers by host; records each request's URL and body. */
-  function routeFetch(byHost: Record<string, () => Response | Promise<Response>>) {
+  function routeFetch(byHost: Record<string, (url: URL) => Response | Promise<Response>>) {
     const calls: { url: string; body?: string; method?: string }[] = []
     const mock = vi.fn(async (input: unknown, init?: RequestInit) => {
       const url = String(input)
       calls.push({ url, body: init?.body ? String(init.body) : undefined, method: init?.method })
       const handler = byHost[new URL(url).hostname]
       if (!handler) throw new TypeError(`no route for ${url}`)
-      return handler()
+      return handler(new URL(url))
     })
     vi.stubGlobal('fetch', mock)
     return calls
@@ -256,28 +258,101 @@ describe('parish directory (OpenStreetMap)', () => {
     warn.mockRestore()
   })
 
-  it('falls back to a shorter Nominatim search when every Overpass server fails', async () => {
+  /** Nominatim answers by search term: `byQuery[q]`, or no hits. */
+  const nominatimByQuery = (byQuery: Record<string, unknown[] | (() => Response)>) => (url: URL) => {
+    const answer = byQuery[url.searchParams.get('q') ?? '']
+    if (typeof answer === 'function') return answer()
+    return Response.json(answer ?? [])
+  }
+
+  it('falls back to broader Nominatim searches when every Overpass server fails', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
     const calls = routeFetch({
       'overpass-api.de': reset,
       'overpass.private.coffee': htmlError,
       'maps.mail.ru': () => new Response('Gateway Time-out', { status: 504 }),
-      'nominatim.openstreetmap.org': () =>
-        Response.json([
+      'nominatim.openstreetmap.org': nominatimByQuery({
+        'catholic church': [
           nominatimHit({ lat: '42.221', lon: '-75.221' }),
           nominatimHit({ osm_id: 2, name: 'First Baptist', extratags: { denomination: 'baptist' } }),
           nominatimHit({ osm_id: 3, name: "St. Mary's Catholic Church", lat: '42.25', lon: '-75.25', extratags: {} }),
           nominatimHit({ osm_id: 4, name: 'Far Catholic Church', lat: '43.5', extratags: {} }),
-        ]),
+        ],
+        cathedral: [
+          nominatimHit({ osm_id: 5, name: 'Cathedral Basilica of St. Peter', lat: '42.23', lon: '-75.23', extratags: { denomination: 'roman_catholic', building: 'cathedral' } }),
+          nominatimHit({ osm_id: 6, name: 'Christ Church Cathedral', lat: '42.23', extratags: { denomination: 'episcopal' } }),
+          nominatimHit({ osm_id: 7, name: 'St. Luke Cathedral', lat: '42.23', extratags: {} }),
+        ],
+        church: [
+          // Found again by a broader search: listed once.
+          nominatimHit({ lat: '42.221', lon: '-75.221' }),
+          nominatimHit({ osm_id: 8, name: 'Saint Boniface', lat: '42.24', lon: '-75.24', extratags: { denomination: 'roman_catholic' } }),
+        ],
+        catholic: [
+          nominatimHit({ osm_id: 9, name: 'Central Catholic High School', category: 'amenity', type: 'school', extratags: { denomination: 'roman_catholic' } }),
+        ],
+      }),
     })
     const r = await findParishes(42.22, -75.22, 10)
     expect(r.partial).toBe(true)
-    expect(r.parishes.map(p => p.name)).toEqual(['St. Example', "St. Mary's Catholic Church"])
+    expect(r.parishes.map(p => p.name)).toEqual([
+      'St. Example',
+      'Cathedral Basilica of St. Peter',
+      'Saint Boniface',
+      "St. Mary's Catholic Church",
+    ])
     expect(r.parishes[0]).toMatchObject({ address: '1 Main Street, Springfield, NY 10001', website: 'https://stexample.test/' })
-    const search = new URL(calls.at(-1)!.url)
-    expect(search.searchParams.get('q')).toBe('catholic church')
-    expect(search.searchParams.get('bounded')).toBe('1')
+    expect(r.parishes[1].title).toBe('Cathedral Basilica')
+    const searches = calls.filter(c => c.url.includes('nominatim')).map(c => new URL(c.url).searchParams)
+    expect(searches.map(q => q.get('q'))).toEqual([...BACKUP_QUERIES])
+    expect(searches.every(q => q.get('bounded') === '1' && q.get('limit') === '40')).toBe(true)
     expect(warn.mock.calls[0][0]).toMatch(/overpass unavailable \(overpass-api.de TypeError; overpass.private.coffee SyntaxError; maps.mail.ru 504\)/)
+    warn.mockRestore()
+  })
+
+  const downEverywhere = async () => {
+    for (const e of OVERPASS_ENDPOINTS) await cacheSet(`overpass:down:${new URL(e).hostname}`, true, 600)
+  }
+
+  it('skips a backup search that fails and keeps the others', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    await downEverywhere()
+    routeFetch({
+      'nominatim.openstreetmap.org': nominatimByQuery({
+        'catholic church': [nominatimHit({ lat: '47.001', lon: '-80.001' })],
+        church: () => new Response('<html>Too many requests</html>', { status: 429 }),
+      }),
+    })
+    const r = await findParishes(47.0, -80.0, 5)
+    expect(r.parishes.map(p => p.name)).toEqual(['St. Example'])
+    expect(warn.mock.calls.some(c => /backup search "church" failed: nominatim 429/.test(c[0]))).toBe(true)
+    warn.mockRestore()
+  })
+
+  it('searches each quarter of the area again when a search hits the 40-result cap', async () => {
+    const full = Array.from({ length: 40 }, (_, i) => nominatimHit({ osm_id: 1000 + i, lat: '48.001', lon: '-81.001' }))
+    const calls = routeFetch({ 'nominatim.openstreetmap.org': nominatimByQuery({ 'catholic church': full }) })
+    await nominatimSearch({ lat: 48, lon: -81 }, 5)
+    const searches = calls.map(c => new URL(c.url).searchParams)
+    const tiles = searches.slice(BACKUP_QUERIES.length)
+    expect(tiles.map(q => q.get('q'))).toEqual(Array(4).fill('catholic church'))
+    const width = (q: URLSearchParams) => {
+      const [w, , e] = q.get('viewbox')!.split(',').map(Number)
+      return e - w
+    }
+    expect(width(tiles[0])).toBeCloseTo(width(searches[0]) / 2, 3)
+  })
+
+  it('stops starting backup searches when its time is spent, but always makes the first', async () => {
+    const calls = routeFetch({ 'nominatim.openstreetmap.org': nominatimByQuery({}) })
+    expect(await nominatimSearch({ lat: 49, lon: -82 }, 5, 0)).toEqual([])
+    expect(calls).toHaveLength(1)
+  })
+
+  it('throws when every backup search fails', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    routeFetch({ 'nominatim.openstreetmap.org': () => new Response('busy', { status: 503 }) })
+    await expect(nominatimSearch({ lat: 50, lon: -83 }, 5)).rejects.toThrow('nominatim 503')
     warn.mockRestore()
   })
 
@@ -294,7 +369,7 @@ describe('parish directory (OpenStreetMap)', () => {
     const calls = routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ lat: '45.551', lon: '-78.551' })]) })
     const r = await findParishes(45.55, -78.55, 5)
     expect(r.partial).toBe(true)
-    expect(calls.map(c => new URL(c.url).hostname)).toEqual(['nominatim.openstreetmap.org'])
+    expect(new Set(calls.map(c => new URL(c.url).hostname))).toEqual(new Set(['nominatim.openstreetmap.org']))
     expect(warn.mock.calls.at(-1)![0]).toMatch(/overpass-api.de skipped \(failed recently\)/)
     // A server that recovered is tried again once its mark expires.
     await cacheDelete('overpass:down:overpass-api.de')
