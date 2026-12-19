@@ -1,4 +1,5 @@
 import questions from '@/data/gospelQuestions.json'
+import byGospel from '@/data/gospelDayQuestions.json'
 import { pickForDate } from './daily'
 import type { MassReadings, ReadingRef } from '../types'
 
@@ -6,9 +7,14 @@ import type { MassReadings, ReadingRef } from '../types'
 // USCCB (never the text itself), our reflection, and one question of our own to ponder.
 
 const BY_SEASON = questions as unknown as Record<string, string[]>
+const BY_GOSPEL = byGospel as Record<string, string>
 
-/** Our question for the day, chosen by season and rotated daily. */
-export function gospelQuestionFor(date: Date, season: string): string {
+/**
+ * Our question for the day: the one written for its Mass Gospel (`citation`, as USCCB writes
+ * it) when there is one, else one for the season, rotated daily.
+ */
+export function gospelQuestionFor(date: Date, season: string, citation?: string): string {
+  if (citation && citation !== '_note' && Object.hasOwn(BY_GOSPEL, citation)) return BY_GOSPEL[citation]
   return pickForDate(BY_SEASON[season] ?? BY_SEASON['Ordinary Time'], date)
 }
 

@@ -124,7 +124,7 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
         <dl className="mt-2 space-y-3">
           <div>
             <dt className="text-sm font-medium">For adults and older children</dt>
-            <dd className="prayer italic">{gospelQuestionFor(date, liturgical.season)}</dd>
+            <dd className="prayer italic">{gospelQuestionFor(date, liturgical.season, gospel?.ref)}</dd>
           </div>
           <div>
             <dt className="text-sm font-medium">For younger children</dt>

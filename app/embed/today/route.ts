@@ -22,7 +22,7 @@ export async function GET(request: Request) {
       saint: saint?.name,
       gospel: gospelRef(readings)?.ref,
       readingsLink: readings.link,
-      question: gospelQuestionFor(date, liturgical.season),
+      question: gospelQuestionFor(date, liturgical.season, gospelRef(readings)?.ref),
       base: siteUrl().replace(/\/$/, ''),
     },
     parseEmbedOptions(new URL(request.url).searchParams),
