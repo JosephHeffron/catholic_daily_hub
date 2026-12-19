@@ -5,12 +5,14 @@ import type { ParishSchedule } from './schema'
 export type Parish = {
   id: string
   name: string
+  /** Other names the parish goes by, from our hand-checked list (`confirmed.ts`). */
+  aka?: string[]
   /** Set for a cathedral or basilica (from OSM's building tag or the name), shown as a badge. */
   title?: 'Cathedral' | 'Basilica' | 'Cathedral Basilica'
   lat: number
   lon: number
   address?: string
-  /** The parish website as listed in OpenStreetMap: the only site the server ever reads for it. */
+  /** The parish website as listed in OpenStreetMap, or else on our hand-checked list: the only site the server ever reads for it. */
   website?: string
   phone?: string
   /** OSM `service_times` tag, when a mapper filled it in. */

@@ -338,6 +338,63 @@ describe('parish directory (OpenStreetMap)', () => {
     })
     expect(fromNominatim({ osm_type: 'node' })).toBeNull()
   })
+
+  describe('hand-checked churches OSM does not tag as Catholic', () => {
+    // St. Monica–St. George, Cincinnati, as OSM maps it now: no denomination, no website.
+    const stMonica = {
+      type: 'way',
+      id: 66985209,
+      center: { lat: 39.1284379, lon: -84.5244129 },
+      tags: { amenity: 'place_of_worship', building: 'yes', religion: 'christian', name: 'Saint Monicas Cathedral' },
+    }
+
+    it('accepts a listed church however it is tagged, and still refuses other untagged cathedrals', () => {
+      expect(isCatholicPlace(stMonica.tags, 'way-66985209')).toBe(true)
+      expect(isCatholicPlace(stMonica.tags)).toBe(false)
+      expect(isCatholicPlace(stMonica.tags, 'way-1')).toBe(false)
+    })
+
+    it('asks Overpass for listed churches by id within the radius', () => {
+      expect(radiusQuery(39.13, -84.52, 5)).toContain('way(id:66985209)(around:8047,39.13,-84.52);')
+    })
+
+    it('shows the parish name, its other names and its website, without a Cathedral badge', () => {
+      const [p] = parseOverpass({ elements: [stMonica] }, { lat: 39.13, lon: -84.52 })
+      expect(p).toMatchObject({
+        id: 'way-66985209',
+        name: 'St. Monica–St. George',
+        aka: ['St. Monica Cathedral', 'Uptown Catholic', 'Catholic Bearcat'],
+        website: 'https://uptowncatholic.org/',
+      })
+      expect(p.title).toBeUndefined()
+      // A website OSM lists wins over ours.
+      const tagged = { ...stMonica, tags: { ...stMonica.tags, website: 'https://example.org/' } }
+      expect(parseOverpass({ elements: [tagged] }, { lat: 39.13, lon: -84.52 })[0].website).toBe('https://example.org/')
+    })
+
+    it('reads a listed church by id', async () => {
+      routeFetch({
+        'nominatim.openstreetmap.org': () =>
+          Response.json([nominatimHit({ osm_id: 66985209, name: 'Saint Monicas Cathedral', lat: '39.128', lon: '-84.524', extratags: { religion: 'christian' } })]),
+      })
+      expect(await getParish('way-66985209')).toMatchObject({ name: 'St. Monica–St. George', website: 'https://uptowncatholic.org/' })
+    })
+
+    it('adds listed churches to the backup search when they are within the radius', async () => {
+      const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+      routeFetch({
+        'overpass-api.de': reset,
+        'overpass.private.coffee': reset,
+        'maps.mail.ru': reset,
+        'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ lat: '39.14', lon: '-84.51' })]),
+      })
+      const near = await findParishes(39.13, -84.52, 5)
+      expect(near.parishes.map(p => p.name)).toEqual(['St. Monica–St. George', 'St. Example'])
+      routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([]) })
+      expect((await findParishes(40.0, -84.52, 5)).parishes).toEqual([])
+      warn.mockRestore()
+    })
+  })
 })
 
 describe('safe fetching of parish websites', () => {

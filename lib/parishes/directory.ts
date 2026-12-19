@@ -1,4 +1,5 @@
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
+import { applyConfirmed, CONFIRMED_IDS, confirmedNear, confirmedParish } from './confirmed'
 import { fetchWithTimeout } from '@/lib/utils/http'
 import { MILES_TO_METERS, haversineMiles, roundCoord } from './distance'
 import { nominatim } from './nominatim'
@@ -41,7 +42,11 @@ const CATHOLIC_FILTERS = [
 export function radiusQuery(lat: number, lon: number, radiusMiles: number): string {
   const meters = Math.round(radiusMiles * MILES_TO_METERS)
   const around = `(around:${meters},${lat},${lon})`
-  return `[out:json][timeout:20];(${CATHOLIC_FILTERS.map(f => `nwr${f}${around};`).join('')});out center tags;`
+  const confirmed = CONFIRMED_IDS.map(id => {
+    const [type, n] = id.split('-')
+    return `${type}(id:${n})${around};`
+  }).join('')
+  return `[out:json][timeout:20];(${CATHOLIC_FILTERS.map(f => `nwr${f}${around};`).join('')}${confirmed});out center tags;`
 }
 
 const CATHOLIC_DENOMINATION = /^(catholic|roman_catholic)$/
@@ -52,9 +57,11 @@ const BASILICA_RE = /\bbasilica\b/i
  * A Catholic church, however it is mapped: a place of worship or a cathedral/basilica
  * building tagged Catholic, or a place of worship with no denomination whose name says
  * Basilica (the title is given by the Pope). An untagged "Cathedral" is not enough: it may be
- * Episcopal or Orthodox.
+ * Episcopal or Orthodox. A church on our hand-checked list (`confirmed.ts`) counts however OSM
+ * tags it.
  */
-export function isCatholicPlace(tags: Record<string, string>): boolean {
+export function isCatholicPlace(tags: Record<string, string>, id?: string): boolean {
+  if (id && confirmedParish(id)) return true
   const worship = tags.amenity === 'place_of_worship'
   if (CATHOLIC_DENOMINATION.test(tags.denomination ?? '')) {
     return worship || /^(cathedral|basilica)$/.test(tags.building ?? '')
@@ -126,7 +133,7 @@ export function toParish(el: OsmElement): Parish | null {
   const name = tags.name?.trim()
   if (!name || typeof lat !== 'number' || typeof lon !== 'number') return null
   const title = churchTitle(tags)
-  return {
+  return applyConfirmed({
     id: `${el.type}-${el.id}`,
     name,
     ...(title ? { title } : {}),
@@ -136,7 +143,7 @@ export function toParish(el: OsmElement): Parish | null {
     website: normalizeWebsite(tags.website ?? tags['contact:website'] ?? tags.url),
     phone: tags.phone ?? tags['contact:phone'],
     serviceTimes: tags.service_times,
-  }
+  })
 }
 
 /** Overpass JSON → parishes sorted by distance from `center`, nearest first. */
@@ -251,10 +258,13 @@ async function nominatimSearch(center: { lat: number; lon: number }, radiusMiles
     .filter((el): el is OsmElement => {
       if (!el?.tags) return false
       // Keep tagged Catholic churches, and untagged ones that call themselves Catholic.
-      if (isCatholicPlace(el.tags)) return true
+      if (isCatholicPlace(el.tags, `${el.type}-${el.id}`)) return true
       return !el.tags.denomination && el.tags.amenity === 'place_of_worship' && /catholic/i.test(el.tags.name ?? '')
     })
-  return parseOverpass({ elements }, center).filter(p => (p.distanceMiles ?? 0) <= radiusMiles)
+  const found = parseOverpass({ elements }, center).filter(p => (p.distanceMiles ?? 0) <= radiusMiles)
+  // Listed churches that the "catholic church" search can't find by name.
+  const extra = confirmedNear(center, radiusMiles).filter(c => !found.some(p => p.id === c.id))
+  return [...found, ...extra].sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0)).slice(0, MAX_RESULTS)
 }
 
 export type DirectoryResult = {
@@ -305,7 +315,7 @@ export async function getParish(id: string): Promise<Parish | null> {
   const cached = await cacheGet<Parish | { none: true }>(key)
   if (cached) return 'none' in cached ? null : cached
   const el = await lookupElement(id)
-  const parish = el?.tags && isCatholicPlace(el.tags) ? toParish(el) : null
+  const parish = el?.tags && isCatholicPlace(el.tags, id) ? toParish(el) : null
   await cacheSet(key, parish ?? { none: true }, parish ? PARISH_TTL : 24 * 3600)
   return parish
 }

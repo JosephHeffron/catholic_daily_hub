@@ -68,10 +68,13 @@ function ParishSummary({ parish }: { parish: Parish }) {
   )
 
   const name = (
-    <p className="mt-1 font-medium">
-      {parish.name}
-      <ChurchTitle title={parish.title} />
-    </p>
+    <>
+      <p className="mt-1 font-medium">
+        {parish.name}
+        <ChurchTitle title={parish.title} />
+      </p>
+      {parish.aka?.length ? <p className="text-sm text-muted">Also known as {parish.aka.join(', ')}</p> : null}
+    </>
   )
 
   if (!data || !now) {
