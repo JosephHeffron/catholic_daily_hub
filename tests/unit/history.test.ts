@@ -13,6 +13,9 @@ import type { HistoryEvent } from '@/lib/types'
 
 const d = (y: number, m: number, day: number) => new Date(y, m - 1, day)
 
+/** Months whose every day has an entry of its own (Feb 29 may borrow from a nearby date). */
+const HISTORY_COVERED_MONTHS = [1, 2, 3]
+
 const sample: HistoryEvent[] = [
   { date: '12-08', year: 1965, text: 'Council closes.' },
   { date: '12-08', year: 1854, text: 'Dogma defined.' },
@@ -78,6 +81,20 @@ describe('data/history.json', () => {
   it('has no duplicate entries', () => {
     const keys = history.map(e => `${e.date}|${e.year}|${e.text}`)
     expect(new Set(keys).size).toBe(keys.length)
+  })
+
+  it('has an entry of its own on every day of the covered months, each one short, with any link to Wikipedia', () => {
+    const missing: string[] = []
+    for (let i = 0; i < 365; i++) {
+      const day = addDays(d(2027, 1, 1), i)
+      if (!HISTORY_COVERED_MONTHS.includes(day.getMonth() + 1)) continue
+      if (!history.some(e => e.date === monthDay(day))) missing.push(monthDay(day))
+    }
+    expect(missing).toEqual([])
+    for (const e of history) {
+      expect(e.text.split(/\s+/).length, e.text).toBeLessThanOrEqual(30)
+      if (e.link) expect(e.link, e.text).toMatch(/^https:\/\/en\.wikipedia\.org\/wiki\//)
+    }
   })
 
   it('has something to show on most days of the year', () => {
