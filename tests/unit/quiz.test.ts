@@ -5,7 +5,7 @@ import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Answered } from '@/l
 import { QUESTIONS, QuestionSchema, byBook, byFilter, mark, publicQuestion, questionById, quizBooks } from '@/lib/quiz/bank'
 import { cellOrder, dailyCategory, dailyQuiz } from '@/lib/quiz/daily'
 import { CATEGORIES, CATEGORY_IDS } from '@/lib/quiz/meta'
-import { longDate, percent, performance, shareMessage, shareText } from '@/lib/quiz/share'
+import { longDate, parseScore, percent, performance, scorePath, shareMessage, shareText } from '@/lib/quiz/share'
 import { addDays, parseYMD } from '@/lib/utils/date'
 import { latinBySlug } from '@/lib/utils/latin'
 import { ROSARY_SETS } from '@/lib/utils/rosary'
@@ -171,6 +171,24 @@ describe('sharing', () => {
     expect(shareText(answers)).toBe('4/5\n✅✅❌✅✅')
     expect(shareMessage(answers, 'https://catholicdailyhub.vercel.app/quiz')).toBe('4/5\n✅✅❌✅✅\nhttps://catholicdailyhub.vercel.app/quiz')
     expect(shareMessage(answers, 'https://x')).not.toMatch(/%/)
+  })
+
+  it('links a shared result to its score page, which reads it back', () => {
+    const answers = [true, true, false, true, true].map(correct => ({ correct }))
+    expect(scorePath('2026-12-19', answers)).toBe('/quiz/score/2026-12-19/11011')
+    expect(parseScore('2026-12-19', '11011')).toEqual({ date: '2026-12-19', marks: [true, true, false, true, true] })
+    expect(parseScore('2028-02-29', '00000')?.marks).toEqual([false, false, false, false, false])
+    for (const [date, marks] of [
+      ['2026-02-30', '11111'],
+      ['2027-02-29', '11111'],
+      ['2026-1-19', '11111'],
+      ['2026-12-19', '1111'],
+      ['2026-12-19', '111111'],
+      ['2026-12-19', '11a11'],
+      ['2026-12-19', 'abc'],
+    ]) {
+      expect(parseScore(date, marks), `${date}/${marks}`).toBeNull()
+    }
   })
 })
 

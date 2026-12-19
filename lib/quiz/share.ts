@@ -43,3 +43,24 @@ export function shareText(answers: readonly { correct: boolean }[]): string {
 export function shareMessage(answers: readonly { correct: boolean }[], url: string): string {
   return `${shareText(answers)}\n${url}`
 }
+
+/** The Daily Quiz always asks five questions, so a shared result has five marks. */
+export const SCORE_MARKS = 5
+
+/**
+ * The path a shared result links to: `/quiz/score/<date>/<marks>`, one `1` (right) or `0`
+ * (wrong) per answer, so the link preview can show the score. Only the date and the marks.
+ */
+export function scorePath(date: string, answers: readonly { correct: boolean }[]): string {
+  return `/quiz/score/${date}/${answers.map(a => (a.correct ? '1' : '0')).join('')}`
+}
+
+/** Reads a shared result's route params; null unless the date is a real day and there are five marks. */
+export function parseScore(date: string, marks: string): { date: string; marks: boolean[] } | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date)
+  if (!m || !new RegExp(`^[01]{${SCORE_MARKS}}$`).test(marks)) return null
+  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])]
+  const day = new Date(Date.UTC(y, mo - 1, d))
+  if (day.getUTCFullYear() !== y || day.getUTCMonth() !== mo - 1 || day.getUTCDate() !== d) return null
+  return { date, marks: [...marks].map(c => c === '1') }
+}

@@ -7,7 +7,7 @@ import QuizQuestion, { checkAnswer } from '@/components/QuizQuestion'
 import QuizRecap from '@/components/QuizRecap'
 import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Attempt } from '@/lib/quiz/attempt'
 import type { PublicQuestion } from '@/lib/quiz/meta'
-import { longDate, percent, performance, shareMessage, shareText } from '@/lib/quiz/share'
+import { longDate, percent, performance, scorePath, shareMessage, shareText } from '@/lib/quiz/share'
 import { createStoredValue } from '@/lib/storedValue'
 import { copyText } from '@/lib/clipboard'
 
@@ -23,6 +23,7 @@ const useHydrated = () => useSyncExternalStore(noop, () => true, () => false)
  * Today's five questions (Unit 24). The attempt is saved after every answer, so a refresh
  * resumes it, an answered question stays answered, and the finished result stays for the day.
  */
+/** `shareUrl` is the site's origin; the shared link is its score page (`scorePath`). */
 export default function DailyQuiz({ date, questions, shareUrl }: { date: string; questions: PublicQuestion[]; shareUrl: string }) {
   const hydrated = useHydrated()
   const stored = attemptStore.useValue()
@@ -95,7 +96,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
           </p>
           <p className="text-xl text-soft">{percent(got, total)}%</p>
           <p className="mx-auto max-w-prose text-lg">{performance(got, total)}</p>
-          <ShareButtons answers={attempt.answers} url={shareUrl} />
+          <ShareButtons answers={attempt.answers} url={`${shareUrl}${scorePath(attempt.date, attempt.answers)}`} />
         </div>
       </section>
 
