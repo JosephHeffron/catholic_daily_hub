@@ -1,4 +1,5 @@
 import SaintSearch from '@/components/SaintSearch'
+import PageHeader from '@/components/PageHeader'
 import { todayInZone } from '@/lib/utils/date'
 import { saintIndex } from '@/lib/utils/saintIndex'
 
@@ -13,15 +14,14 @@ export const metadata = {
 export default function SaintsPage() {
   const year = todayInZone().getFullYear()
   return (
-    <div className="space-y-4">
-      <div>
-        <h1 className="page-title">Saints and feasts of {year}</h1>
-        <p className="mt-1 text-sm text-soft">
+    <div className="space-y-6">
+      <PageHeader eyebrow="The saints" title={`Saints and feasts of ${year}`}>
+        <p>
           The solemnities, feasts and memorials of the General Roman Calendar for the United States. Each links to its
           day, with a short life of the saint and the readings. Optional memorials that fall on a Sunday, a solemnity or
           in Lent are not celebrated that year, so they are not listed.
         </p>
-      </div>
+      </PageHeader>
       <SaintSearch entries={saintIndex(year)} />
     </div>
   )

@@ -109,7 +109,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
               priority={isToday}
               // Wikimedia serves the thumbnail itself; see next.config.mjs and lib/utils/art.ts.
               unoptimized
-              className="h-auto max-h-[28rem] w-full object-contain lg:max-h-none lg:h-full lg:object-cover"
+              className="h-auto max-h-[20rem] w-full object-contain sm:max-h-[28rem] lg:h-full lg:max-h-none lg:object-cover"
             />
             <figcaption className="px-6 py-4 text-sm lg:absolute lg:inset-x-0 lg:bottom-0 lg:bg-gradient-to-t lg:from-black/85 lg:to-black/0 lg:pt-16">
               <span className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-night-gold">Sacred Art</span>

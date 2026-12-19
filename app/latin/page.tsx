@@ -1,4 +1,5 @@
 import LatinSearch from '@/components/LatinSearch'
+import PageHeader from '@/components/PageHeader'
 import { LATIN_KINDS, LATIN_TEXTS, latinSearchText } from '@/lib/utils/latin'
 
 export const metadata = {
@@ -9,14 +10,13 @@ export const metadata = {
 export default function LatinPage() {
   const items = LATIN_TEXTS.map(t => ({ slug: t.slug, title: t.title, english: t.english, season: t.season, kind: t.kind, search: latinSearchText(t) }))
   return (
-    <div className="space-y-4">
-      <div>
-        <h1 className="page-title">Learn Latin</h1>
-        <p className="mt-1 max-w-prose text-sm text-soft">
+    <div className="space-y-6">
+      <PageHeader eyebrow="Learn" title="Learn Latin">
+        <p>
           The Church’s prayers and hymns in Latin, with the English beside each verse. Open one to read along, then hide the
           English to test yourself.
         </p>
-      </div>
+      </PageHeader>
       <LatinSearch groups={LATIN_KINDS} items={items} />
     </div>
   )

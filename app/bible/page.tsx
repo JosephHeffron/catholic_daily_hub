@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import BibleContinue from '@/components/BibleContinue'
+import PageHeader from '@/components/PageHeader'
 import { booksByGroup, type Testament } from '@/lib/bible/books'
 
 export const metadata = {
@@ -14,35 +15,41 @@ const TESTAMENTS: { id: Testament; title: string }[] = [
 
 export default function BiblePage() {
   return (
-    <div className="space-y-4">
-      <div>
-        <h1 className="page-title">The Bible</h1>
-        <p className="mt-1 max-w-prose text-sm text-soft">
+    <div>
+      <PageHeader eyebrow="Scripture" title="The Bible">
+        <p>
           All 73 books of the Catholic Bible in the Douay–Rheims translation (Challoner revision), which is in the public domain.
           Where its name for a book differs from today’s, it is shown beside it.
         </p>
-      </div>
+      </PageHeader>
       <BibleContinue />
-      {TESTAMENTS.map(t => (
-        <section key={t.id} aria-labelledby={`t-${t.id}`} className="rounded-lg border border-line bg-surface">
-          <h2 id={`t-${t.id}`} className="px-4 pt-4 text-2xl font-semibold">{t.title}</h2>
-          {booksByGroup(t.id).map(g => (
-            <div key={g.group}>
-              <h3 className="px-4 pt-4 pb-1 text-xs font-semibold uppercase tracking-wide text-muted">{g.group}</h3>
-              <ul>
-                {g.books.map(b => (
-                  <li key={b.slug} className="border-t border-line first:border-t-0">
-                    <Link href={`/bible/${b.slug}`} className="flex items-baseline justify-between gap-3 px-4 py-3 text-lg hover:bg-inset focus-visible:bg-inset">
-                      <span className="text-fg">{b.name}</span>
-                      {b.drName && <span className="text-sm text-muted">{b.drName}</span>}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+      <div className="mt-8 space-y-14">
+        {TESTAMENTS.map(t => (
+          <section key={t.id} aria-labelledby={`t-${t.id}`}>
+            <h2 id={`t-${t.id}`} className="section-title">{t.title}</h2>
+            <div className="mt-6 space-y-8">
+              {booksByGroup(t.id).map(g => (
+                <div key={g.group}>
+                  <h3 className="eyebrow border-b border-line pb-2">{g.group}</h3>
+                  <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                    {g.books.map(b => (
+                      <li key={b.slug}>
+                        <Link
+                          href={`/bible/${b.slug}`}
+                          className="flex min-h-12 items-baseline justify-between gap-3 rounded-lg border border-line bg-surface px-4 py-3 transition-colors hover:border-gold hover:bg-inset"
+                        >
+                          <span className="font-serif text-xl font-semibold text-fg">{b.name}</span>
+                          {b.drName && <span className="text-sm text-muted">{b.drName}</span>}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
-          ))}
-        </section>
-      ))}
+          </section>
+        ))}
+      </div>
     </div>
   )
 }

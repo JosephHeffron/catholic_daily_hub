@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PageHeader from '@/components/PageHeader'
 import { todayInZone } from '@/lib/utils/date'
 import { dateLabel } from '@/lib/utils/planView'
 import { PLAN_IDS, planById, planDays, planYearFor } from '@/lib/utils/plans'
@@ -14,13 +15,12 @@ export default function PlansPage() {
   const today = todayInZone()
   return (
     <section className="max-w-3xl space-y-4">
-      <div>
-        <h1 className="page-title">Seasonal plans</h1>
-        <p className="mt-1 text-soft">
+      <PageHeader eyebrow="Seasons" title="Seasonal plans">
+        <p>
           A few minutes a day through the seasons of the Church: a passage of the Douay–Rheims Bible, a prayer and a thought of our
           own, with a quiz to go further. Tick each day off as you go; your progress stays in this browser.
         </p>
-      </div>
+      </PageHeader>
       <ul className="space-y-3">
         {PLAN_IDS.map(id => {
           const plan = planById(id)!

@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PageHeader from '@/components/PageHeader'
 import DailyQuiz from '@/components/DailyQuiz'
 import { publicQuestion, questionById, type Question } from '@/lib/quiz/bank'
 import { dailyQuiz } from '@/lib/quiz/daily'
@@ -33,10 +34,9 @@ async function todaysQuestions(): Promise<{ date: string; questions: Question[] 
 export default async function QuizPage() {
   const { date, questions } = await todaysQuestions()
   return (
-    <div className="mx-auto max-w-2xl space-y-4">
-      <div>
-        <h1 className="page-title">Daily Quiz</h1>
-        <p className="mt-1 text-sm text-soft">
+    <div className="mx-auto max-w-2xl space-y-6">
+      <PageHeader eyebrow="Quizzes" title="Daily Quiz">
+        <p>
           {longDate(date)} · Five questions, from easy to very hard. One try a day; the quiz changes at midnight
           Eastern time. Want more?{' '}
           <Link href="/learn" className="text-link underline hover:no-underline">
@@ -44,7 +44,7 @@ export default async function QuizPage() {
           </Link>
           .
         </p>
-      </div>
+      </PageHeader>
       <DailyQuiz date={date} questions={questions.map(publicQuestion)} shareUrl={`${siteUrl()}/quiz`} />
     </div>
   )

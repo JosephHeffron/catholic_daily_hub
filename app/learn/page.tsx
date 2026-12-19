@@ -1,4 +1,5 @@
 import { Suspense } from 'react'
+import PageHeader from '@/components/PageHeader'
 import LearnQuiz from '@/components/LearnQuiz'
 import { quizBooks } from '@/lib/quiz/bank'
 
@@ -10,14 +11,13 @@ export const metadata = {
 
 export default function LearnPage() {
   return (
-    <div className="mx-auto max-w-2xl space-y-4">
-      <div>
-        <h1 className="page-title">Learn</h1>
-        <p className="mt-1 text-sm text-soft">
+    <div className="mx-auto max-w-2xl space-y-6">
+      <PageHeader eyebrow="Quizzes" title="Learn">
+        <p>
           Choose the categories or one book of the Bible, the number of questions and the difficulty. Each answer comes with an explanation, and you
           can take as many quizzes as you like.
         </p>
-      </div>
+      </PageHeader>
       <Suspense fallback={<div className="card min-h-[28rem] p-4 md:p-6" aria-busy="true" />}>
         <LearnQuiz books={quizBooks()} />
       </Suspense>

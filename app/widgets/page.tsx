@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PageHeader from '@/components/PageHeader'
 import AngelusCountdown from '@/components/AngelusCountdown'
 import { COLOR_LABEL } from '@/components/liturgicalColors'
 import { getTodayBundle } from '@/lib/today'
@@ -27,8 +28,9 @@ export default async function WidgetsPage() {
 
   return (
     <section className="space-y-6" data-lit={liturgical.color}>
-      <h1 className="page-title">Mobile Widgets</h1>
-      <p className="text-sm text-muted">Today at a glance, in compact tiles. The full cards are on the home page.</p>
+      <PageHeader eyebrow="Tools" title="Mobile Widgets">
+        <p>Today at a glance, in compact tiles. The full cards are on the home page.</p>
+      </PageHeader>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <section className={tile} aria-labelledby="w-saint">
           <h3 id="w-saint" className="eyebrow mb-2">Saint of the Day</h3>

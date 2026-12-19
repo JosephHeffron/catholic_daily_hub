@@ -82,29 +82,27 @@ Screenshots were taken of the live site on desktop (1366 px) and mobile (390 px)
 
 ## 5. Status
 
-Done so far (on `claude/festive-davinci-5a7nrl`, not yet in a PR):
+Done:
 - Tokens and tests, fonts, shared classes.
 - Header, nav and footer.
 - The `DayCards` redesign.
-- `<h1>` on every page, consistent titles, cards and buttons.
-- A nav unit test (every link is a real page; active rule).
-- e2e updates: the mobile Menu, the Learn dropdown, the new heading order.
-- Axe passes on all 34 audited pages in both schemes.
+- One `<h1>` per page.
+- `PageHeader` on Bible, the Bible books, Calendar (month links beside the title), Rosary (set chips), Latin, Saints, Quiz, Learn, Parishes, Confession, Plans and Widgets.
+- A Bible index of book tiles by section; a centred chapter reading column (its sticky toolbar now sits under the header).
+- Month-calendar cards with a large date.
+- Buttons and quiz controls in the accent.
+- Responsive pass:
+  - no horizontal scrolling on any page at 360, 768 or 1024 px;
+  - the standalone "more" links are at least 32 px tall;
+  - the other small targets are links inside text lists or checkboxes with a clickable label (the WCAG 2.2 spacing and inline exceptions);
+  - the hero painting is capped at 20rem on phones.
+- Dark-scheme screenshots checked.
+- CLAUDE.md updated.
+- Tests: the nav unit test, e2e updates, and axe in both schemes.
 
-Still to do:
-1. **Per-page polish:**
-   - an intro band for Bible, Calendar, Rosary, Latin, Saints, Quiz, Learn and Parishes;
-   - a book grid on the Bible index;
-   - a chapter reading width;
-   - month-calendar cards;
-   - parish result cards;
-   - a quiz results band.
-2. **Responsive pass at 360/390/768/1024/1440:**
-   - hero art height on phones;
-   - tap targets of 44 px or more;
-   - no horizontal scroll.
-3. **Dark scheme screenshots** of every page.
-4. **Docs and wrap-up:**
-   - update CLAUDE.md ("Look and theme", nav, fonts);
-   - the OG image and `/embed/today` already read the tokens, but need checking with the new palette;
-   - a PR, opened only on the owner's go-ahead.
+Left as they are (they take the new tokens and shared classes, but have no new layout):
+- the parish result cards and details;
+- the quiz recap;
+- the bulletin, embed builder, Sunday prep, plan checklist, install, about, privacy and terms pages.
+
+These could get a page-by-page pass later.

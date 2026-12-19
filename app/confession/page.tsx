@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PageHeader from '@/components/PageHeader'
 import { COMMANDMENTS, CONFESSION_INTRO, CONFESSION_STEPS, PRECEPTS } from '@/lib/utils/confession'
 
 export const metadata = {
@@ -10,13 +11,12 @@ export const metadata = {
 export default function ConfessionPage() {
   return (
     <div className="space-y-4">
-      <div>
-        <h1 className="page-title">How to go to Confession</h1>
-        <p className="mt-2 max-w-prose text-soft">{CONFESSION_INTRO}</p>
-        <p className="mt-2 text-sm">
-          <Link href="/parishes" className="text-link underline-offset-4 hover:underline">Find confession times at a parish near you</Link>
+      <PageHeader eyebrow="Sacraments" title="How to go to Confession">
+        <p>{CONFESSION_INTRO}</p>
+        <p className="text-sm">
+          <Link href="/parishes" className="more">Find confession times at a parish near you</Link>
         </p>
-      </div>
+      </PageHeader>
 
       <section className="card p-5 sm:p-6" aria-labelledby="examination">
         <h2 id="examination" className="text-2xl font-semibold">Examination of conscience</h2>

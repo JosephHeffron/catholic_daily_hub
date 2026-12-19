@@ -79,7 +79,7 @@
 }
 /* A link with an arrow, for "read more" and the like. */
 .more {
-  @apply inline-flex items-center gap-1 text-sm font-semibold text-link underline-offset-4 hover:underline;
+  @apply inline-flex min-h-8 items-center gap-1 text-sm font-semibold text-link underline-offset-4 hover:underline;
 }
 }
 
