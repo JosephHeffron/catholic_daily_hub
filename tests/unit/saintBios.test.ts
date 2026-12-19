@@ -17,7 +17,7 @@ for (const year of [2026, 2027, 2028]) {
 }
 
 // The months whose celebrations have all been written up (one batch per quarter).
-const COVERED_MONTHS = new Set([1, 2, 3])
+const COVERED_MONTHS = new Set([1, 2, 3, 4, 5, 6])
 
 describe('our saint write-ups (data/saintBios.json)', () => {
   it('are keyed by names romcal gives in 2026–2028', () => {
