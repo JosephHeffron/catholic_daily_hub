@@ -92,7 +92,7 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
 
   if (phase.kind === 'loading') {
     return (
-      <div className="card p-4 md:p-6" aria-busy="true">
+      <div className="card p-5 sm:p-6 md:p-6" aria-busy="true">
         <p role="status">Choosing your questions…</p>
       </div>
     )
@@ -103,10 +103,10 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
       <div className="card space-y-3 p-4 md:p-6">
         <p role="alert">Couldn’t load the questions. Check your connection and try again.</p>
         <div className="flex flex-wrap gap-3">
-          <button type="button" onClick={() => start(settings)} className="rounded-xl bg-lit px-5 py-3 font-semibold text-lit-ink hover:opacity-90">
+          <button type="button" onClick={() => start(settings)} className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90">
             Try again
           </button>
-          <button type="button" onClick={() => setPhase({ kind: 'setup' })} className="rounded-xl border-2 border-line px-5 py-3 font-semibold hover:bg-inset">
+          <button type="button" onClick={() => setPhase({ kind: 'setup' })} className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-inset">
             Change settings
           </button>
         </div>
@@ -186,7 +186,7 @@ function SetupForm({
     setCategories(list => (list.includes(id) ? list.filter(c => c !== id) : CATEGORY_IDS.filter(c => c === id || list.includes(c))))
   }
 
-  const choice = 'flex cursor-pointer items-center gap-3 rounded-xl border-2 border-line px-4 py-3 hover:bg-inset has-[:checked]:border-lit'
+  const choice = 'flex cursor-pointer items-center gap-3 rounded-xl border-2 border-line px-4 py-3 hover:bg-inset has-[:checked]:border-accent'
   const small = 'rounded-lg border border-line px-3 py-1 text-sm hover:bg-inset'
 
   return (
@@ -299,7 +299,7 @@ function SetupForm({
           type="submit"
           disabled={none}
           aria-describedby={none ? 'learn-hint' : undefined}
-          className="rounded-xl bg-lit px-5 py-3 font-semibold text-lit-ink hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
+          className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
         >
           Start quiz
         </button>
@@ -335,10 +335,10 @@ function LearnSummary({
   return (
     <div className="quiz-fade space-y-4">
       <section className="card space-y-2 px-4 py-6 text-center" aria-labelledby="learn-result">
-        <h2 id="learn-result" ref={headingRef} tabIndex={-1} className="text-lg font-semibold outline-none">
+        <h2 id="learn-result" ref={headingRef} tabIndex={-1} className="eyebrow outline-none">
           Your score
         </h2>
-        <p className="font-serif text-6xl font-semibold">
+        <p className="font-serif text-7xl font-semibold">
           {got}/{total}
         </p>
         <p className="text-2xl tracking-widest" aria-hidden="true">
@@ -350,18 +350,18 @@ function LearnSummary({
           {chosen} · {DIFFICULTY_LABELS[settings.difficulty]}
         </p>
         <div className="flex flex-wrap justify-center gap-3 pt-3">
-          <button type="button" onClick={onAgain} className="rounded-xl bg-lit px-5 py-3 font-semibold text-lit-ink hover:opacity-90">
+          <button type="button" onClick={onAgain} className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90">
             Try again
           </button>
-          <button type="button" onClick={onChange} className="rounded-xl border-2 border-line px-5 py-3 font-semibold hover:bg-inset">
+          <button type="button" onClick={onChange} className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-inset">
             Change settings
           </button>
         </div>
         <p className="text-sm text-soft">Try again asks new random questions with the same settings.</p>
       </section>
 
-      <section className="card p-4 md:p-6" aria-labelledby="learn-recap">
-        <h2 id="learn-recap" className="text-lg font-semibold">
+      <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="learn-recap">
+        <h2 id="learn-recap" className="text-2xl font-semibold">
           Your answers
         </h2>
         <QuizRecap answers={answers} />

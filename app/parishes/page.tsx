@@ -1,4 +1,5 @@
 import ParishFinder from '@/components/ParishFinder'
+import PageHeader from '@/components/PageHeader'
 
 export const metadata = {
   title: 'Find a Parish — Catholic Daily Hub',
@@ -8,13 +9,12 @@ export const metadata = {
 export default function ParishesPage() {
   return (
     <section className="space-y-6">
-      <div>
-        <h2 className="text-2xl font-semibold">Find a Parish</h2>
-        <p className="text-sm text-muted">
+      <PageHeader eyebrow="Near you" title="Find a Parish">
+        <p>
           Search near you or by ZIP code, then open a parish to see its Mass, confession and holy-day times. Save
           one as your parish and it stays at the top of this page, in this browser only.
         </p>
-      </div>
+      </PageHeader>
       <ParishFinder />
       <p className="text-xs text-muted">
         Parish directory ©{' '}

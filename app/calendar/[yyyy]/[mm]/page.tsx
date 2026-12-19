@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PageHeader from '@/components/PageHeader'
 import { notFound } from 'next/navigation'
 import { COLOR_LABEL } from '@/components/liturgicalColors'
 import { todayInZone, toISODate } from '@/lib/utils/date'
@@ -37,22 +38,26 @@ export default async function MonthPage({ params }: { params: Promise<MonthParam
 
   return (
     <div>
-      <div className="flex flex-wrap items-baseline justify-between gap-3">
-        <h1 className="text-3xl md:text-4xl font-semibold">{monthName(year, month)}</h1>
-        <nav aria-label="Months" className="flex gap-4 text-sm">
-          {prev && <Link className="text-link underline-offset-4 hover:underline" href={monthPath(prev.year, prev.month)}>← {monthName(prev.year, prev.month)}</Link>}
-          {next && <Link className="text-link underline-offset-4 hover:underline" href={monthPath(next.year, next.month)}>{monthName(next.year, next.month)} →</Link>}
-        </nav>
-      </div>
-      <p className="mt-1 text-sm text-soft">
-        {seasons.length > 1 ? 'Seasons' : 'Season'}: {seasons.join(', ')}. US calendar. Listed are the days with a celebration, fast or holy day; plain weekdays are left out, and every day still has{' '}
-        <Link className="text-link underline hover:no-underline" href={`/calendar/${year}/${String(month).padStart(2, '0')}/01`}>its own page</Link>{' '}
-        with readings, saints and prayers. You can also{' '}
-        <Link className="text-link underline hover:no-underline" href="/saints">search the saints and feasts of the year</Link>.
-      </p>
+      <PageHeader
+        eyebrow="The liturgical year"
+        title={monthName(year, month)}
+        aside={
+          <nav aria-label="Months" className="flex flex-wrap gap-2">
+            {prev && <Link className="btn-ghost" href={monthPath(prev.year, prev.month)}>← {monthName(prev.year, prev.month)}</Link>}
+            {next && <Link className="btn-ghost" href={monthPath(next.year, next.month)}>{monthName(next.year, next.month)} →</Link>}
+          </nav>
+        }
+      >
+        <p>
+          {seasons.length > 1 ? 'Seasons' : 'Season'}: {seasons.join(', ')}. US calendar. Listed are the days with a celebration, fast or holy day; plain weekdays are left out, and every day still has{' '}
+          <Link className="text-link underline hover:no-underline" href={`/calendar/${year}/${String(month).padStart(2, '0')}/01`}>its own page</Link>{' '}
+          with readings, saints and prayers. You can also{' '}
+          <Link className="text-link underline hover:no-underline" href="/saints">search the saints and feasts of the year</Link>.
+        </p>
+      </PageHeader>
 
       {shown.length > 0 ? (
-        <ol className="mt-4 grid grid-cols-1 gap-2 md:grid-cols-2">
+        <ol className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
           {shown.map(d => (
             <DayCell key={d.date} day={d} isToday={d.date === today} />
           ))}
@@ -76,20 +81,24 @@ function DayCell({ day, isToday }: { day: MonthDay; isToday: boolean }) {
       <Link
         href={`/calendar/${y}/${m}/${dd}`}
         aria-current={isToday ? 'date' : undefined}
-        className={`card flex h-full overflow-hidden hover:border-fg focus-visible:border-fg ${isToday ? 'ring-2 ring-fg' : ''}`}
+        className={`card flex h-full overflow-hidden transition-colors hover:border-gold hover:bg-inset ${isToday ? 'ring-2 ring-accent' : ''}`}
       >
-        <span className="w-2 shrink-0 bg-lit" aria-hidden="true" />
+        <span className="w-1.5 shrink-0 bg-lit" aria-hidden="true" />
+        <span aria-hidden="true" className="flex w-16 shrink-0 flex-col items-center justify-center border-r border-line py-3">
+          <span className="font-serif text-3xl font-semibold leading-none">{Number(dd)}</span>
+          <span className="mt-1 text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-muted">{when.slice(0, 3)}</span>
+        </span>
         <span className="flex flex-col gap-1 p-3 text-sm">
           <span className="flex items-baseline gap-2">
-            <span className="font-medium">{when}</span>
+            <span className="text-xs text-muted">{when}</span>
             {isToday && <span className="text-xs font-medium text-link">Today</span>}
           </span>
           <span className="sr-only">{COLOR_LABEL[liturgical.color]}.</span>
-          {titles && <span className={major ? 'font-semibold' : 'text-soft'}>{titles}</span>}
+          {titles && <span className={major ? 'font-serif text-lg font-semibold leading-snug' : 'text-soft'}>{titles}</span>}
           {liturgical.rank !== 'feria' && liturgical.rank !== 'sunday' && <span className="text-xs capitalize text-muted">{liturgical.rank}</span>}
           {seasonStart && <span className="text-xs text-soft">{seasonStart} begins</span>}
-          {holyDay && <span className="w-fit rounded border border-line px-1 text-xs">Holy day of obligation</span>}
-          {fasting && <span className="w-fit rounded border border-line px-1 text-xs">{fasting.label}</span>}
+          {holyDay && <span className="w-fit rounded-full bg-accent px-2 py-0.5 text-xs font-semibold text-accent-ink">Holy day of obligation</span>}
+          {fasting && <span className="w-fit rounded-full border border-line bg-inset px-2 py-0.5 text-xs">{fasting.label}</span>}
         </span>
       </Link>
     </li>

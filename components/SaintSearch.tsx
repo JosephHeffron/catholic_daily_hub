@@ -36,7 +36,7 @@ export default function SaintSearch({ entries }: { entries: SaintIndexEntry[] })
 
   return (
     <div className="space-y-4">
-      <div className="card p-4">
+      <div className="card p-5 sm:p-6">
         <label htmlFor={id} className="font-medium">Search saints and feasts</label>
         <input
           id={id}
@@ -53,17 +53,17 @@ export default function SaintSearch({ entries }: { entries: SaintIndexEntry[] })
       </div>
 
       {shown.length === 0 ? (
-        <p className="card p-4 text-soft">No saint or feast matches “{query.trim()}”. Try part of the name.</p>
+        <p className="card p-5 sm:p-6 text-soft">No saint or feast matches “{query.trim()}”. Try part of the name.</p>
       ) : (
         months.map(([m, list]) => (
-          <section key={m} className="card p-4" aria-labelledby={`${id}-m${m}`}>
-            <h2 id={`${id}-m${m}`} className="text-xl font-semibold">{MONTHS[m]}</h2>
+          <section key={m} className="card p-5 sm:p-6" aria-labelledby={`${id}-m${m}`}>
+            <h2 id={`${id}-m${m}`} className="text-2xl font-semibold">{MONTHS[m]}</h2>
             <ul className="mt-2 divide-y divide-line">
               {list.map(e => (
                 <li key={`${e.date}-${e.name}`} className="flex gap-3 py-1.5">
                   <span className="w-8 shrink-0 text-right tabular-nums text-muted">{Number(e.date.slice(8))}</span>
                   <span>
-                    <Link href={e.href} className="text-link underline-offset-4 hover:underline">{e.name}</Link>
+                    <Link href={e.href} className="text-link underline decoration-1 underline-offset-4 hover:decoration-2">{e.name}</Link>
                     <span className="ml-2 text-xs text-muted">{RANK_LABEL[e.rank] ?? e.rank}</span>
                   </span>
                 </li>

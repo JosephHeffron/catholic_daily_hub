@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PageHeader from '@/components/PageHeader'
 import { COMMANDMENTS, CONFESSION_INTRO, CONFESSION_STEPS, PRECEPTS } from '@/lib/utils/confession'
 
 export const metadata = {
@@ -10,15 +11,14 @@ export const metadata = {
 export default function ConfessionPage() {
   return (
     <div className="space-y-4">
-      <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">How to go to Confession</h1>
-        <p className="mt-2 max-w-prose text-soft">{CONFESSION_INTRO}</p>
-        <p className="mt-2 text-sm">
-          <Link href="/parishes" className="text-link underline-offset-4 hover:underline">Find confession times at a parish near you</Link>
+      <PageHeader eyebrow="Sacraments" title="How to go to Confession">
+        <p>{CONFESSION_INTRO}</p>
+        <p className="text-sm">
+          <Link href="/parishes" className="more">Find confession times at a parish near you</Link>
         </p>
-      </div>
+      </PageHeader>
 
-      <section className="card p-4" aria-labelledby="examination">
+      <section className="card p-5 sm:p-6" aria-labelledby="examination">
         <h2 id="examination" className="text-2xl font-semibold">Examination of conscience</h2>
         <p className="mt-1 text-sm text-soft">Open each commandment to read its questions. Nothing you open here is saved.</p>
         <div className="mt-3 divide-y divide-line">
@@ -41,7 +41,7 @@ export default function ConfessionPage() {
         </div>
       </section>
 
-      <section className="card p-4" aria-labelledby="rite">
+      <section className="card p-5 sm:p-6" aria-labelledby="rite">
         <h2 id="rite" className="text-2xl font-semibold">The confession, step by step</h2>
         <ol className="mt-3 space-y-4">
           {CONFESSION_STEPS.map((s, i) => (

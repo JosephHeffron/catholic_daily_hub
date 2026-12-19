@@ -29,7 +29,7 @@ export default async function LatinTextPage({ params }: { params: Promise<Params
         <Link href="/latin" className="text-link underline-offset-4 hover:underline">← All Latin prayers and hymns</Link>
       </p>
       <div>
-        <h1 className="text-3xl md:text-4xl font-semibold" lang="la">{text.title}</h1>
+        <h1 className="page-title" lang="la">{text.title}</h1>
         <p className="mt-1 text-lg text-soft">
           {text.english}
           {text.season && <span className="text-muted"> · {text.season}</span>}

@@ -1,3 +1,4 @@
+import PageHeader from '@/components/PageHeader'
 import Link from 'next/link'
 import EmbedBuilder from '@/components/EmbedBuilder'
 import { siteUrl } from '@/lib/config/site'
@@ -11,9 +12,8 @@ export default function EmbedPage() {
   const base = siteUrl().replace(/\/$/, '')
   return (
     <section className="space-y-6">
-      <div className="space-y-2">
-        <h2 className="text-2xl font-semibold">For parishes: put today on your website</h2>
-        <p className="text-soft">
+      <PageHeader eyebrow="For parishes" title="Put today on your website">
+        <p>
           Show your parishioners the day’s celebration, saint, Gospel and a question to ponder, with a link to our daily
           quiz. It updates itself every day. It is free, with no ads, no sign-up and nothing collected about your visitors.
         </p>
@@ -22,10 +22,10 @@ export default function EmbedPage() {
           Squarespace, Wix, eCatholic and most others have one). The readings are linked at the USCCB, never copied. See{' '}
           <Link href="/about" className="text-link underline underline-offset-4 hover:no-underline">About</Link> for our sources.
         </p>
-      </div>
+      </PageHeader>
       <EmbedBuilder base={base} />
-      <div className="card p-4">
-        <h3 className="font-semibold">For your bulletin</h3>
+      <div className="card p-5 sm:p-6">
+        <h2 className="text-2xl font-semibold">For your bulletin</h2>
         <p className="mt-1 text-sm text-soft">
           A{' '}
           <Link href="/bulletin" className="text-link underline underline-offset-4 hover:no-underline">printable insert for next Sunday</Link>: the

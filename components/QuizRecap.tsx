@@ -4,10 +4,10 @@ import type { Answered } from '@/lib/quiz/attempt'
 /** The answered questions, with ✅/❌, the answer and the explanation (Daily Quiz and Learn). */
 export default function QuizRecap({ answers }: { answers: readonly Answered[] }) {
   return (
-    <ol className="mt-3 space-y-4">
+    <ol className="mt-4 space-y-3">
       {answers.map((a, i) => (
-        <li key={a.id} className="border-t border-line pt-3 first:border-t-0 first:pt-0">
-          <p className="font-medium">
+        <li key={a.id} className={`rounded-lg border border-line border-l-4 bg-page p-4 ${a.correct ? 'border-l-gold' : 'border-l-accent'}`}>
+          <p className="font-semibold">
             <span aria-hidden="true">{a.correct ? '✅' : '❌'} </span>
             <span className="sr-only">{a.correct ? 'Correct: ' : 'Not correct: '}</span>
             {i + 1}. {a.question}

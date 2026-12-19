@@ -52,7 +52,7 @@ export default async function ChapterPage({ params }: { params: Promise<Params> 
   const next = adjacentChapter(book.slug, n, 1)
   return (
     <div className="pb-24">
-      <div className="sticky top-0 z-10 -mx-4 flex flex-wrap items-center gap-2 border-b border-line bg-page px-4 py-3">
+      <div className="sticky top-16 z-30 -mx-4 flex flex-wrap items-center gap-2 border-b border-line bg-page px-4 py-3 sm:-mx-6 sm:px-6">
         <Link href={`/bible/${book.slug}`} className="rounded-full bg-inset px-3 py-1.5 text-sm font-semibold text-fg hover:underline sm:px-4 sm:py-2 sm:text-base" aria-label={`${book.name} ${n}: all chapters of ${book.name}`}>
           {book.name} {n}
         </Link>
@@ -60,17 +60,17 @@ export default async function ChapterPage({ params }: { params: Promise<Params> 
         <Link href="/bible" className="ml-auto text-sm text-link underline-offset-4 hover:underline">All books</Link>
       </div>
       <BibleProgress book={book.slug} chapter={n} />
-      <article className="mt-4" aria-labelledby="chapter-title">
-        <h1 id="chapter-title" className="text-3xl font-semibold">
+      <article className="mx-auto mt-8 max-w-prose" aria-labelledby="chapter-title">
+        <h1 id="chapter-title" className="page-title">
           {book.name} {n}
           {book.drName && <span className="ml-2 align-middle text-base font-normal text-muted">({book.drName} {n})</span>}
         </h1>
-        {text.summary && <p className="mt-2 max-w-prose italic text-soft">{text.summary}</p>}
-        <div className="prayer mt-4 max-w-prose space-y-2 text-xl leading-relaxed">
+        {text.summary && <p className="mt-4 border-l-2 border-gold pl-4 italic text-soft">{text.summary}</p>}
+        <div className="prayer mt-8 space-y-3 text-[1.3rem] leading-[1.7]">
           {text.verses.map((v, i) => (
             <div key={i}>
-              {text.headings?.[i + 1] && <h2 className="mt-4 text-base font-semibold tracking-wide text-soft">{text.headings[i + 1]}</h2>}
-              <p id={`v${i + 1}`} className="scroll-mt-20">
+              {text.headings?.[i + 1] && <h2 className="mt-8 font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted">{text.headings[i + 1]}</h2>}
+              <p id={`v${i + 1}`} className="scroll-mt-36">
                 <sup className="mr-1 text-xs text-muted">{i + 1}</sup>
                 {v}
               </p>
@@ -78,7 +78,7 @@ export default async function ChapterPage({ params }: { params: Promise<Params> 
           ))}
         </div>
       </article>
-      <p className="mt-8 text-xs text-muted">
+      <p className="mx-auto mt-10 max-w-prose border-t border-line pt-4 text-xs text-muted">
         Douay–Rheims Bible, Challoner revision (public domain). Cross-references and notes are not included.
       </p>
       <Arrow to={prev} dir="prev" />

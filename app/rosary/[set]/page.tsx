@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PageHeader from '@/components/PageHeader'
 import { notFound } from 'next/navigation'
 import RosaryStepper from '@/components/RosaryStepper'
 import { ROSARY_SETS, rosarySetFromSlug, rosarySteps } from '@/lib/utils/rosary'
@@ -26,21 +27,20 @@ export default async function RosarySetPage({ params }: { params: Promise<Params
 
   return (
     <div className="space-y-4">
-      <div>
-        <h1 className="text-3xl md:text-4xl font-semibold">Pray the Rosary: the {set} Mysteries</h1>
-        <p className="mt-1 text-sm text-soft">
+      <PageHeader eyebrow="Prayer" title={`Pray the Rosary: the ${set} Mysteries`}>
+        <p>
           One step at a time. Count each Hail Mary on the beads with a tap, a click, or Space or Enter on the counter.
         </p>
-        <nav aria-label="Mysteries" className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+        <nav aria-label="Mysteries" className="flex flex-wrap gap-2 pt-2 text-sm">
           {ROSARY_SETS.map(s =>
             s === set ? (
-              <span key={s} aria-current="page" className="font-semibold">{s}</span>
+              <span key={s} aria-current="page" className="rounded-full bg-accent px-4 py-1.5 font-semibold text-accent-ink">{s}</span>
             ) : (
-              <Link key={s} className="text-link underline-offset-4 hover:underline" href={`/rosary/${s.toLowerCase()}`}>{s}</Link>
+              <Link key={s} className="rounded-full border border-line bg-surface px-4 py-1.5 font-medium text-fg hover:bg-inset" href={`/rosary/${s.toLowerCase()}`}>{s}</Link>
             ),
           )}
         </nav>
-      </div>
+      </PageHeader>
       {/* key: a new set starts again at the first step */}
       <RosaryStepper key={set} steps={rosarySteps(set)} />
     </div>

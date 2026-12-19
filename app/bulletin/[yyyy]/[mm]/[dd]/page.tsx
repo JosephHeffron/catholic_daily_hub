@@ -1,3 +1,4 @@
+import PageHeader from '@/components/PageHeader'
 import Link from 'next/link'
 import { notFound, redirect } from 'next/navigation'
 import PrintButton from '@/components/PrintButton'
@@ -63,27 +64,35 @@ export default async function BulletinSundayPage({ params }: { params: Promise<B
   return (
     <div>
       <div className="print:hidden">
-        <h2 className="text-2xl md:text-3xl font-semibold">Bulletin insert</h2>
-        <p className="mt-1 max-w-2xl text-sm text-soft">
+        <PageHeader
+          eyebrow="For parishes"
+          title="Bulletin insert"
+          aside={
+            <>
+              <Link className="btn-ghost" href={bulletinPath(addDays(date, -7))}>
+                ← Previous Sunday
+              </Link>
+              <Link className="btn-ghost" href={bulletinPath(addDays(date, 7))}>
+                Next Sunday →
+              </Link>
+            </>
+          }
+        >
+          <p>
           A half page for your parish bulletin, free to copy and reproduce. Print it, or save it as a PDF from the print dialog. It has the
           readings&rsquo; citations (never their text), the week&rsquo;s feasts and fasts, a question on the Gospel and a QR code to the
           Sunday&rsquo;s page.
-        </p>
-        <div className="mt-3 flex flex-wrap items-center gap-4 text-sm">
-          <PrintButton label="Print this insert" />
-          <Link className="text-link underline-offset-4 hover:underline" href={bulletinPath(addDays(date, -7))}>
-            ← Previous Sunday
-          </Link>
-          <Link className="text-link underline-offset-4 hover:underline" href={bulletinPath(addDays(date, 7))}>
-            Next Sunday →
-          </Link>
-        </div>
+          </p>
+          <p>
+            <PrintButton label="Print this insert" />
+          </p>
+        </PageHeader>
       </div>
 
-      <article className="bulletin card mt-6 max-w-2xl p-6" data-lit={day.color} aria-labelledby="bulletin-title">
+      <article className="bulletin card mx-auto max-w-2xl p-6 shadow-lg sm:p-10" data-lit={day.color} aria-labelledby="bulletin-title">
         <header className="border-b border-line pb-3">
           <p className="text-sm text-soft">{LONG_DATE.format(utc(sunday.date))}</p>
-          <h3 id="bulletin-title" className="text-2xl font-semibold">
+          <h3 id="bulletin-title" className="font-serif text-2xl font-semibold">
             {celebration(sunday)}
           </h3>
           <p className="text-sm text-soft">

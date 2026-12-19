@@ -17,7 +17,7 @@ export default function LatinText({ stanzas }: { stanzas: LatinStanza[] }) {
   }
 
   return (
-    <div className="card p-4">
+    <div className="card p-5 sm:p-6">
       <div className="flex justify-end">
         <button
           type="button"

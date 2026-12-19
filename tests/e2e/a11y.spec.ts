@@ -3,10 +3,11 @@ import AxeBuilder from '@axe-core/playwright'
 
 const pages = ['/', '/parishes', '/widgets', '/calendar/2026/12/25', '/calendar/2026/12/13', '/calendar/2026/07/14', '/calendar/2027/03/26', '/calendar/2027/02', '/calendar/2027/02/10', '/rosary/joyful', '/saints', '/confession', '/latin', '/latin/puer-natus-in-bethlehem', '/bible', '/bible/genesis', '/bible/lamentations', '/bible/lamentations/5', '/bible/psalms/118', '/quiz', '/learn', '/install', '/embed', '/embed/today', '/bulletin/2026/12/20', '/bulletin/2027/03/21', '/sunday/2026/12/20', '/plans', '/plans/advent', '/plans/lent', '/about', '/privacy', '/terms', '/offline']
 
-// Both colour schemes: the theme (lib/theme.ts) follows prefers-color-scheme.
+// Both colour schemes: the theme (lib/theme.ts) follows prefers-color-scheme. Reduced motion
+// stops every fade and transition (app/globals.css), so axe never measures a colour mid-way.
 for (const colorScheme of ['light', 'dark'] as const) {
   test.describe(`${colorScheme} mode`, () => {
-    test.use({ colorScheme })
+    test.use({ colorScheme, reducedMotion: 'reduce' })
     for (const path of pages) {
       test(`no WCAG 2.1 A/AA violations on ${path}`, async ({ page }) => {
         await page.goto(path)
