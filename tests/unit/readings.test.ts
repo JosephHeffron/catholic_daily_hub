@@ -6,6 +6,7 @@ import { isChallengePage, parseReadingsPage, usccbReadingsUrl } from '@/lib/util
 import reflections from '@/data/reflections.json'
 import gospelQuestions from '@/data/gospelQuestions.json'
 import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
+import { gospelReflectionFor } from '@/lib/readings/reflection'
 import type { MassReadings } from '@/lib/types'
 
 // Real USCCB pages with the reading texts removed (tests/fixtures/usccb).
@@ -104,7 +105,10 @@ describe('readings adapter', () => {
       restricted: true,
     })
     expect(r.refs).toHaveLength(3)
-    expect(reflections.Advent).toContain(r.reflection)
+    // Our reflection on the day's Gospel, or the season's when we have not written one.
+    const ours = gospelReflectionFor(gospelRef(r)!.ref)
+    if (ours) expect(r.reflection).toBe(ours)
+    else expect(reflections.Advent).toContain(r.reflection)
   })
 
   it('takes Christmas citations from the Mass during the Day', async () => {
@@ -118,7 +122,7 @@ describe('readings adapter', () => {
     expect(r.title).toBe('The Nativity of the Lord (Christmas)')
     expect(r.refs.find(x => x.kind === 'gospel')?.ref).toMatch(/^John 1:1/)
     expect(r.alternatives).toHaveLength(4)
-    expect(reflections.Christmas).toContain(r.reflection)
+    expect(r.reflection).toBe(gospelReflectionFor(gospelRef(r)!.ref))
   })
 
   it('retries when USCCB serves its bot check', async () => {
