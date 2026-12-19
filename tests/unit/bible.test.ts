@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { BOOKS, adjacentChapter, bookBySlug, bookTitle, booksByGroup } from '@/lib/bible/books'
-import { bibleHref, vulgatePsalm } from '@/lib/bible/cite'
+import { bibleHref, normalizeCitation, vulgatePsalm } from '@/lib/bible/cite'
 import { parseLastRead } from '@/lib/bible/progress'
 import { chapterText } from '@/lib/bible/text'
 
@@ -67,6 +67,20 @@ describe('bibleHref', () => {
     expect(bibleHref('Mark 14:1-15:47')?.href).toBe('/bible/mark/14')
   })
 
+  it('reads the forms USCCB writes irregularly', () => {
+    expect(normalizeCitation('137:1-2, 3, 4-5, 6')).toBe('Psalm 137:1-2, 3, 4-5, 6')
+    expect(bibleHref('137:1-2, 3, 4-5, 6')?.href).toBe('/bible/psalms/136')
+    expect(normalizeCitation('Psalm103:1-2, 11-12, 19-20')).toBe('Psalm 103:1-2, 11-12, 19-20')
+    expect(bibleHref('Psalm103:1-2, 11-12, 19-20')?.href).toBe('/bible/psalms/102')
+    expect(bibleHref('Sirarch 5:1-8')?.href).toBe('/bible/sirach/5')
+    // Esther's Greek additions: NABRE C:12-30 is Douay 14:1-19, C:1-11 is Douay 13:8-18.
+    expect(normalizeCitation('Esther C:12, 14-16, 23-25')).toBe('Esther 14:1, 3-5, 12-14')
+    expect(bibleHref('Esther C:12, 14-16, 23-25')?.href).toBe('/bible/esther/14')
+    expect(bibleHref('Esther C:8-10')?.href).toBe('/bible/esther/13#v15')
+    expect(normalizeCitation('Isaiah 7:10-14')).toBe('Isaiah 7:10-14')
+    expect(normalizeCitation('1 John 4:7-10')).toBe('1 John 4:7-10')
+  })
+
   it('maps the Psalms to the Douay–Rheims numbering, chapter only', () => {
     expect(bibleHref('Psalm 23:1-3a, 3b-4')?.href).toBe('/bible/psalms/22')
     expect(bibleHref('Psalm 1:1-2')?.href).toBe('/bible/psalms/1')
@@ -87,7 +101,7 @@ describe('bibleHref', () => {
   })
 
   it('gives null for what it cannot read', () => {
-    expect(bibleHref('Esther C:12, 14-16, 23-25')).toBeNull()
+    expect(bibleHref('Esther D:1')).toBeNull()
     expect(bibleHref('Hezekiah 1:1')).toBeNull()
     expect(bibleHref('Genesis 51:1')).toBeNull()
   })

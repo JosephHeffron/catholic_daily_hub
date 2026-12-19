@@ -30,8 +30,32 @@ export function vulgatePsalm(psalm: number, verse = 1): number {
 
 export type BibleLink = { href: string; book: BibleBook; chapter: number }
 
-export function bibleHref(citation: string): BibleLink | null {
+/** Esther's Greek additions as the NABRE letters them (C:1-30), in the Douay's chapters 13–14. */
+function estherAddition(nums: string): string | null {
+  const first = Number(/\d+/.exec(nums)?.[0])
+  if (!first) return null
+  // C:1-11 is Douay 13:8-18; C:12-30 is Douay 14:1-19.
+  const [chapter, shift] = first <= 11 ? [13, 7] : [14, -11]
+  return `Esther ${chapter}:${nums.replace(/\d+/g, n => String(Number(n) + shift))}`
+}
+
+/**
+ * Puts the few forms USCCB writes irregularly into the usual "Book chapter:verses" form:
+ * a Psalm with no book name ("137:1-2, 3") or no space ("Psalm103:1-2"), the misspelt
+ * "Sirarch", and Esther's Greek additions ("Esther C:12, 14-16").
+ */
+export function normalizeCitation(citation: string): string {
   const ref = citation.trim()
+  if (/^\d+:\d/.test(ref)) return `Psalm ${ref}`
+  if (/^Psalm\d/.test(ref)) return `Psalm ${ref.slice(5)}`
+  if (ref.startsWith('Sirarch ')) return `Sirach ${ref.slice(8)}`
+  const esther = /^Esther C:(.+)$/.exec(ref)
+  if (esther) return estherAddition(esther[1]) ?? ref
+  return ref
+}
+
+export function bibleHref(citation: string): BibleLink | null {
+  const ref = normalizeCitation(citation)
   const hit = NAMES.find(([name]) => ref.startsWith(`${name} `))
   if (!hit) return null
   const [name, target] = hit

@@ -1,7 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod'
 import { z } from 'zod'
-import { bibleHref } from '@/lib/bible/cite'
+import { bibleHref, normalizeCitation } from '@/lib/bible/cite'
 import { chapterText } from '@/lib/bible/text'
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import written from '@/data/readingBlurbs.json'
@@ -48,7 +48,8 @@ export type Passage = { slug: string; chapter: number; summary?: string; verses:
  * The Douay–Rheims verses a citation covers in its first chapter, e.g. "2 Samuel 7:1-5, 8b-12, 16"
  * gives verses 1–16 of chapter 7. A Psalm gives the whole psalm (its verse numbers differ).
  */
-export function passageText(citation: string): Passage | null {
+export function passageText(cited: string): Passage | null {
+  const citation = normalizeCitation(cited)
   const link = bibleHref(citation)
   if (!link) return null
   const ch = chapterText(link.book.slug, link.chapter)
