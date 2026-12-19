@@ -15,6 +15,9 @@ import {
   isCatholicPlace,
   isParishId,
   BACKUP_QUERIES,
+  HEDGE_MS,
+  OVERPASS_STAGGER_MS,
+  overpass,
   duplicateKey,
   mergeDuplicates,
   nominatimSearch,
@@ -46,7 +49,7 @@ import { setNominatimSpacing } from '@/lib/parishes/nominatim'
 import { findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from '@/lib/parishes/html'
 import { robotsAllows } from '@/lib/parishes/robots'
 import { cleanSchedule, normalizeTime, type ModelSchedule } from '@/lib/parishes/schema'
-import { cacheDelete, cacheSet } from '@/lib/utils/cache'
+import { cacheDelete, cacheGet, cacheSet } from '@/lib/utils/cache'
 import type { Parish } from '@/lib/parishes/types'
 
 const fixture = (name: string) => readFileSync(path.join(__dirname, '../fixtures/parishes', name), 'utf8')
@@ -414,6 +417,103 @@ describe('parish directory (OpenStreetMap)', () => {
       tags: { name: 'St. Example', amenity: 'place_of_worship', 'addr:state': 'NY', 'addr:city': 'Springfield' },
     })
     expect(fromNominatim({ osm_type: 'node' })).toBeNull()
+  })
+
+  describe('faster searches', () => {
+    /** A fetch stub whose answers can be delayed, and that honours aborts. */
+    function slowFetch(byHost: Record<string, { after: number; answer: () => Response | Promise<Response> }>) {
+      const calls: { host: string; at: number; aborted?: boolean }[] = []
+      const t0 = Date.now()
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: unknown, init?: RequestInit) => {
+          const url = new URL(String(input))
+          const call = { host: url.hostname, at: Date.now() - t0 } as { host: string; at: number; aborted?: boolean }
+          calls.push(call)
+          const route = byHost[url.hostname]
+          if (!route) return Promise.reject(new TypeError(`no route for ${url}`))
+          return new Promise<Response>((resolve, reject) => {
+            const timer = setTimeout(() => void Promise.resolve(route.answer()).then(resolve, reject), route.after)
+            init?.signal?.addEventListener('abort', () => {
+              clearTimeout(timer)
+              call.aborted = true
+              reject(new DOMException('aborted', 'AbortError'))
+            })
+          })
+        }),
+      )
+      return calls
+    }
+
+    it('starts the next Overpass server when one is slow, and takes the first answer', async () => {
+      const calls = slowFetch({
+        'overpass-api.de': { after: 4000, answer: () => Response.json({ elements: [] }) },
+        'overpass.private.coffee': { after: 10, answer: () => Response.json(OVERPASS) },
+      })
+      const json = await overpass('[out:json];')
+      expect(json.elements).toHaveLength(OVERPASS.elements.length)
+      expect(calls.map(c => c.host)).toEqual(['overpass-api.de', 'overpass.private.coffee'])
+      expect(calls[1].at).toBeGreaterThanOrEqual(OVERPASS_STAGGER_MS - 50)
+      expect(calls[0].aborted).toBe(true)
+      // Aborted because the other answered: not marked down.
+      expect(await cacheGet('overpass:down:overpass-api.de')).toBeNull()
+    })
+
+    it('starts the backup when Overpass is slow, shows what it finds, and stops it when Overpass answers', async () => {
+      setNominatimSpacing(400)
+      const calls = slowFetch({
+        'overpass-api.de': { after: HEDGE_MS + 1000, answer: () => Response.json(OVERPASS) },
+        'overpass.private.coffee': { after: 0, answer: () => Promise.reject(new TypeError('fetch failed')) },
+        'maps.mail.ru': { after: 0, answer: () => Promise.reject(new TypeError('fetch failed')) },
+        'nominatim.openstreetmap.org': { after: 0, answer: () => Response.json([nominatimHit({ lat: '40.332', lon: '-73.332' })]) },
+      })
+      const progress: string[][] = []
+      // A place no other test has searched, so nothing is cached.
+      const r = await findParishes(40.33, -73.33, 10, ps => progress.push(ps.map(p => p.name)))
+      expect(r.partial).toBeUndefined()
+      // Overpass's list (it has a church the backup never saw), not the backup's.
+      expect(r.parishes.map(p => p.id)).toContain('node-101')
+      expect(progress.length).toBeGreaterThan(0)
+      expect(progress[0]).toEqual(['St. Example'])
+      const searches = calls.filter(c => c.host === 'nominatim.openstreetmap.org')
+      expect(searches.length).toBeGreaterThan(0)
+      expect(searches.length).toBeLessThan(BACKUP_QUERIES.length)
+      expect(searches[0].at).toBeGreaterThanOrEqual(HEDGE_MS - 50)
+    })
+
+    it('reports progress after each backup search when Overpass is known to be down', async () => {
+      for (const e of OVERPASS_ENDPOINTS) await cacheSet(`overpass:down:${new URL(e).hostname}`, true, 600)
+      const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+      routeFetch({
+        'nominatim.openstreetmap.org': nominatimByQuery({
+          'catholic church': [nominatimHit({ lat: '41.552', lon: '-81.552' })],
+          cathedral: [nominatimHit({ osm_id: 5, name: 'Cathedral Basilica of St. Peter', lat: '41.551', lon: '-81.551', extratags: { denomination: 'roman_catholic' } })],
+        }),
+      })
+      const progress: string[][] = []
+      await findParishes(41.55, -81.55, 5, ps => progress.push(ps.map(p => p.name)))
+      expect(progress[0]).toEqual(['St. Example'])
+      expect(progress[1]).toEqual(['Cathedral Basilica of St. Peter', 'St. Example'])
+      expect(progress).toHaveLength(BACKUP_QUERIES.length)
+      warn.mockRestore()
+    })
+
+    const at = (miles: number, i: number) => ({ id: `node-${i}`, name: `Church ${i}`, lat: 0, lon: 0, distanceMiles: miles })
+
+    it('answers from a cached search of the same place at a wider radius', async () => {
+      await cacheSet('parishes:51.1:-90.1:25', { parishes: [at(1, 1), at(3, 2), at(8, 3), at(12, 4)] }, 60)
+      routeFetch({})
+      const r = await findParishes(51.1, -90.1, 10)
+      expect(r.parishes.map(p => p.distanceMiles)).toEqual([1, 3, 8])
+    })
+
+    it('does not use a wider search that was cut at 50 churches before reaching this radius', async () => {
+      const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+      await cacheSet('parishes:52.2:-91.2:25', { parishes: Array.from({ length: 50 }, (_, i) => at(9, i)) }, 60)
+      routeFetch({})
+      await expect(findParishes(52.2, -91.2, 10)).rejects.toThrow()
+      warn.mockRestore()
+    })
   })
 
   describe('churches OSM maps twice', () => {

@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useId, useState, useSyncExternalStore, type FormEvent } from 'react'
 import { STATUS_TEXT, formatDate, formatTime } from '@/components/parishText'
 import { parseStored, readStored, setStored, subscribe, useDetails } from '@/lib/parishes/client'
+import { PAGE_SIZE, pageCount, readSearchStream } from '@/lib/parishes/searchStream'
 import type { Parish, ParishSearchResult } from '@/lib/parishes/types'
 import ChurchTitle from './ChurchTitle'
 
@@ -21,9 +22,20 @@ export default function ParishFinder() {
   const [result, setResult] = useState<ParishSearchResult | null>(null)
   const [status, setStatus] = useState('')
   const [busy, setBusy] = useState(false)
+  const [page, setPage] = useState(0)
+
+  function finalStatus(json: ParishSearchResult): string {
+    const count = json.parishes.length
+      ? `${json.parishes.length} ${json.parishes.length === 1 ? 'church' : 'churches'} within ${json.radiusMiles} miles${json.center.label ? ` of ${json.center.label}` : ''}.`
+      : `No Catholic churches found within ${json.radiusMiles} miles. Try a larger radius.`
+    // A message with results is a caveat (backup search); without results it is the error.
+    return json.message ? (json.parishes.length ? `${count} ${json.message}` : json.message) : count
+  }
 
   async function search(body: Record<string, unknown>, label: string) {
     setBusy(true)
+    setResult(null)
+    setPage(0)
     setStatus(`Searching ${label}…`)
     try {
       const res = await fetch('/api/parishes/search', {
@@ -31,18 +43,37 @@ export default function ParishFinder() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...body, radius }),
       })
-      const json = (await res.json()) as ParishSearchResult & { error?: string }
-      if (json.error) {
-        setResult(null)
-        setStatus(json.error)
+      // Errors (a bad request, a place not found) come as plain JSON; results as a stream.
+      if (!res.body || !(res.headers.get('content-type') ?? '').includes('ndjson')) {
+        const json = (await res.json()) as ParishSearchResult & { error?: string }
+        if (json.error) {
+          setStatus(json.error)
+          return
+        }
+        setResult(json)
+        setStatus(finalStatus(json))
         return
       }
-      setResult(json)
-      const count = json.parishes.length
-        ? `${json.parishes.length} ${json.parishes.length === 1 ? 'church' : 'churches'} within ${json.radiusMiles} miles${json.center.label ? ` of ${json.center.label}` : ''}.`
-        : `No Catholic churches found within ${json.radiusMiles} miles. Try a larger radius.`
-      // A message with results is a caveat (backup search); without results it is the error.
-      setStatus(json.message ? (json.parishes.length ? `${count} ${json.message}` : json.message) : count)
+      let announced = false
+      let finished = false
+      await readSearchStream(res.body, event => {
+        if (event.type === 'error') {
+          finished = true
+          setResult(null)
+          setStatus(event.message)
+          return
+        }
+        setResult(event)
+        if (event.type === 'done') {
+          finished = true
+          setStatus(finalStatus(event))
+        } else if (!announced && event.parishes.length) {
+          // Announced once, not on every update.
+          announced = true
+          setStatus('Showing the nearest churches found so far; still searching…')
+        }
+      })
+      if (!finished) setStatus('The search stopped early. Please try again.')
     } catch {
       setStatus('Search failed. Check your connection and try again.')
     } finally {
@@ -153,20 +184,84 @@ export default function ParishFinder() {
       </p>
 
       {result && result.parishes.length > 0 && (
-        <section aria-labelledby="results-heading">
-          <h3 id="results-heading" className="sr-only">
-            Search results
-          </h3>
-          <ul className="space-y-3">
-            {result.parishes.map(p => (
-              <li key={p.id}>
-                <ParishCard parish={p} isMine={myParish?.id === p.id} headingLevel={4} />
-              </li>
-            ))}
-          </ul>
-        </section>
+        <Results
+          parishes={result.parishes}
+          page={Math.min(page, pageCount(result.parishes.length) - 1)}
+          loading={busy}
+          onPage={setPage}
+          myParishId={myParish?.id}
+        />
       )}
     </div>
+  )
+}
+
+/** One page of results, nearest first, with Previous / Next under it. */
+function Results({
+  parishes,
+  page,
+  loading,
+  onPage,
+  myParishId,
+}: {
+  parishes: Parish[]
+  page: number
+  loading: boolean
+  onPage: (page: number) => void
+  myParishId?: string
+}) {
+  const first = page * PAGE_SIZE
+  const shown = parishes.slice(first, first + PAGE_SIZE)
+  const hasNext = parishes.length > first + PAGE_SIZE
+  // While the search runs, a full page means more may come.
+  const waitingForNext = !hasNext && loading && shown.length === PAGE_SIZE
+  const go = (to: number) => {
+    onPage(to)
+    document.getElementById('results-heading')?.scrollIntoView({ block: 'start' })
+  }
+  return (
+    <section aria-labelledby="results-heading" className="space-y-3">
+      <h3 id="results-heading" className="sr-only">
+        Search results
+      </h3>
+      <ul className="space-y-3">
+        {shown.map(p => (
+          <li key={p.id}>
+            <ParishCard parish={p} isMine={myParishId === p.id} headingLevel={4} />
+          </li>
+        ))}
+      </ul>
+      <nav aria-label="Result pages" className="flex flex-wrap items-center justify-between gap-3">
+        <p className="text-sm text-soft">
+          Showing {first + 1}–{first + shown.length} of {parishes.length}
+          {loading ? ' so far' : ''}
+        </p>
+        {(page > 0 || hasNext || waitingForNext) && (
+          <div className="flex gap-2">
+            <button
+              type="button"
+              onClick={() => go(page - 1)}
+              disabled={page === 0}
+              className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset disabled:opacity-60"
+            >
+              Previous
+            </button>
+            <button
+              type="button"
+              onClick={() => go(page + 1)}
+              disabled={!hasNext}
+              className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset disabled:opacity-60"
+            >
+              {waitingForNext
+                ? 'Loading more…'
+                : hasNext
+                  ? `Next ${Math.min(PAGE_SIZE, parishes.length - first - PAGE_SIZE)}`
+                  : 'Next'}
+            </button>
+          </div>
+        )}
+      </nav>
+    </section>
   )
 }
 

@@ -3,11 +3,12 @@ import { z } from 'zod'
 import { findParishes } from '@/lib/parishes/directory'
 import { RADIUS_OPTIONS, roundCoord } from '@/lib/parishes/distance'
 import { geocode } from '@/lib/parishes/geocode'
-import type { ParishSearchResult } from '@/lib/parishes/types'
+import type { ParishSearchEvent, ParishSearchResult } from '@/lib/parishes/types'
 
 export const dynamic = 'force-dynamic'
 export const maxDuration = 30
 
+const UNAVAILABLE_MESSAGE = 'The parish directory is unavailable right now. Please try again shortly.'
 const PARTIAL_MESSAGE =
   "OpenStreetMap's full parish directory is busy, so this is a shorter list from a backup search; some parishes may be missing."
 
@@ -57,26 +58,28 @@ export async function POST(req: Request) {
     center = { lat: roundCoord(body.lat), lon: roundCoord(body.lon) }
   }
 
-  try {
-    const { parishes, partial } = await findParishes(center.lat, center.lon, body.radius)
-    return NextResponse.json({
-      center,
-      radiusMiles: body.radius,
-      parishes,
-      ...(partial ? { message: PARTIAL_MESSAGE } : {}),
-    } satisfies ParishSearchResult)
-  } catch (err) {
-    console.warn(
-      `[parishes] directory search failed: ${err instanceof Error ? err.message : String(err)}`,
-    )
-    return NextResponse.json(
-      {
-        center,
-        radiusMiles: body.radius,
-        parishes: [],
-        message: 'The parish directory is unavailable right now. Please try again shortly.',
-      } satisfies ParishSearchResult,
-      { status: 503 },
-    )
-  }
+  // From here the answer is a stream of NDJSON events, so the page can show the first
+  // churches while the rest are still being looked up.
+  const radiusMiles = body.radius
+  const encoder = new TextEncoder()
+  const stream = new ReadableStream<Uint8Array>({
+    async start(controller) {
+      const send = (event: ParishSearchEvent) => controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`))
+      try {
+        const { parishes, partial } = await findParishes(center.lat, center.lon, radiusMiles, found =>
+          send({ type: 'progress', center, radiusMiles, parishes: found }),
+        )
+        send({ type: 'done', center, radiusMiles, parishes, ...(partial ? { message: PARTIAL_MESSAGE } : {}) })
+      } catch (err) {
+        console.warn(
+          `[parishes] directory search failed: ${err instanceof Error ? err.message : String(err)}`,
+        )
+        send({ type: 'error', message: UNAVAILABLE_MESSAGE })
+      }
+      controller.close()
+    },
+  })
+  return new Response(stream, {
+    headers: { 'Content-Type': 'application/x-ndjson; charset=utf-8', 'Cache-Control': 'no-store' },
+  })
 }

@@ -7,6 +7,8 @@ type FetchOptions = {
   revalidate?: number
   /** A form body makes this a POST (application/x-www-form-urlencoded). */
   form?: Record<string, string>
+  /** Aborts the request early (e.g. once another server has answered). */
+  signal?: AbortSignal
 }
 
 /**
@@ -15,10 +17,12 @@ type FetchOptions = {
  */
 export async function fetchWithTimeout(
   url: string,
-  { timeoutMs = 4000, accept = '*/*', revalidate, form }: FetchOptions = {},
+  { timeoutMs = 4000, accept = '*/*', revalidate, form, signal }: FetchOptions = {},
 ): Promise<Response> {
   const controller = new AbortController()
   const timeout = setTimeout(() => controller.abort(), timeoutMs)
+  if (signal?.aborted) controller.abort()
+  signal?.addEventListener('abort', () => controller.abort(), { once: true })
   try {
     return await fetch(url, {
       headers: {
