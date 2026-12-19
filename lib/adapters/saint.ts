@@ -5,6 +5,7 @@ import { excerpt, isSaintCelebration, parseVaticanSaints, shortCelebrationName, 
 import type { SaintDay } from '@/lib/types'
 import { features } from '@/lib/config/features'
 import { fetchWithTimeout } from '@/lib/utils/http'
+import { saintBioFor } from '@/lib/saints/bios'
 
 const TTL = 86400 // the calendar can't change during the day
 const TTL_PARTIAL = 3600 // retry sooner when a summary could not be fetched
@@ -60,12 +61,15 @@ function ownLine(name: string, kind: 'saint' | 'feast', rank: string): string {
 
 async function celebrationEntry(name: string, date: Date, rank: string, color: SaintDay['color']): Promise<{ day: SaintDay; complete: boolean }> {
   const kind = isSaintCelebration(name) ? 'saint' : 'feast'
-  const summary = features.sources.saints ? await wikipediaSummary(name) : null
+  // Our own write-up first; it needs no credit, so Wikipedia is not asked.
+  const ours = saintBioFor(name)
+  const summary = !ours && features.sources.saints ? await wikipediaSummary(name) : null
   const day: SaintDay = {
     date: toISODate(date),
     name,
     kind,
-    bio: summary?.text ?? ownLine(name, kind, rank),
+    bio: ours?.bio ?? summary?.text ?? ownLine(name, kind, rank),
+    ...(ours?.patronage?.length ? { patronage: ours.patronage } : {}),
     prayer: kind === 'saint' ? `${shortCelebrationName(name)}, pray for us.` : undefined,
     link: vaticanNewsSaintsUrl(date),
     color,
@@ -80,7 +84,7 @@ async function celebrationEntry(name: string, date: Date, rank: string, color: S
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
     }
   }
-  return { day, complete: !features.sources.saints || summary !== null }
+  return { day, complete: ours !== null || !features.sources.saints || summary !== null }
 }
 
 function dayEntry(date: Date): SaintDay {
@@ -151,7 +155,8 @@ function vaticanEntries(date: Date, names: string[], color: SaintDay['color']): 
 }
 
 export async function getByDate(date: Date): Promise<SaintDay[]> {
-  const key = `saint:${toISODate(date)}`
+  // v2: days cached before our own write-ups are read again.
+  const key = `saint:v2:${toISODate(date)}`
   const cached = await cacheGet<SaintDay[]>(key)
   if (cached) return cached
 

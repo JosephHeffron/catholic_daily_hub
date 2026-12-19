@@ -238,6 +238,9 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
                     <li key={i} className="border-t border-line pt-4 first:border-t-0 first:pt-0">
                       <p className={`font-serif font-semibold ${s === firstSaint ? 'text-2xl' : 'text-xl'}`}>{s.name}</p>
                       <p className="mt-1 text-sm text-soft">{s.bio}</p>
+                      {s.patronage?.length ? (
+                        <p className="mt-1 text-xs text-muted">Patron of {new Intl.ListFormat('en', { type: 'conjunction' }).format(s.patronage)}</p>
+                      ) : null}
                       {s.attribution && (
                         <p className="mt-1 text-xs text-muted">
                           From{' '}
