@@ -335,17 +335,17 @@ test('the daily quiz asks five questions, explains each, keeps the result and sh
   await expect(page.getByRole('region', { name: 'Your score' })).toContainText('Catholic Daily Hub')
   await expect(page.getByRole('heading', { name: 'Your answers' })).toBeVisible()
 
-  await page.getByRole('button', { name: 'Copy results' }).click()
-  await expect(page.getByText('Copied! Paste it into a message.')).toBeVisible()
+  await page.getByRole('button', { name: 'Copy link' }).click()
+  await expect(page.getByText('Link copied! Paste it into a message.')).toBeVisible()
   const copied = await page.evaluate(() => navigator.clipboard.readText())
-  // Only the score, one ✅/❌ per answer and the link.
-  expect(copied).toMatch(new RegExp(`^${got}\\n[✅❌]{5}\\nhttps?://[^\\s]+/quiz/score/\\d{4}-\\d{2}-\\d{2}/[01]{5}$`, 'u'))
-  expect(copied).not.toContain('%')
+  // Only the link: its preview card shows the score, so no text goes with it.
+  expect(copied).toMatch(/^https?:\/\/\S+\/quiz\/score\/\d{4}-\d{2}-\d{2}\/[01]{5}$/)
+  expect(`${copied.slice(-5).replace(/0/g, '').length}/5`).toBe(got)
 
   await page.getByRole('button', { name: 'Share my score' }).click()
   const shared = await page.evaluate(() => (window as unknown as { shared: ShareData[] }).shared)
   expect(shared).toHaveLength(1)
-  expect(shared[0].text).toMatch(new RegExp(`^${got}\\n[✅❌]{5}$`, 'u'))
+  expect(shared[0].text).toBeUndefined()
   expect(shared[0].title).toBeUndefined()
   expect(shared[0].url).toMatch(/\/quiz\/score\/\d{4}-\d{2}-\d{2}\/[01]{5}$/)
 
