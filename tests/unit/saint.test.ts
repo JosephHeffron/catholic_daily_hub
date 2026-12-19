@@ -57,9 +57,13 @@ describe('saint adapter', () => {
   })
   afterEach(() => {
     vi.restoreAllMocks()
+    vi.doUnmock('@/lib/saints/bios')
   })
+  // These tests are about the Wikipedia path, used for celebrations we have not written up.
+  const withoutOurBios = () => vi.doMock('@/lib/saints/bios', () => ({ saintBioFor: () => null }))
 
   it('names the saint of the day with an attributed Wikipedia summary and a Catholic source link', async () => {
+    withoutOurBios()
     const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue(summaryResponse(johnOfTheCross))
     const { getByDate } = await import('@/lib/adapters/saint')
     const [s] = await getByDate(parseYMD(2026, 12, 14))
@@ -76,6 +80,7 @@ describe('saint adapter', () => {
   })
 
   it('keeps the saint, without a summary, when Wikipedia is down', async () => {
+    withoutOurBios()
     vi.spyOn(globalThis, 'fetch').mockRejectedValue(new Error('network down'))
     const { getByDate } = await import('@/lib/adapters/saint')
     const [s] = await getByDate(parseYMD(2027, 1, 28)) // Saint Thomas Aquinas
@@ -86,6 +91,7 @@ describe('saint adapter', () => {
   })
 
   it('rejects disambiguation pages and unrelated namesakes', async () => {
+    withoutOurBios()
     vi.spyOn(globalThis, 'fetch')
       .mockResolvedValueOnce(summaryResponse({ type: 'disambiguation', title: 'Saint Agnes', extract: 'Saint Agnes may refer to:', content_urls: { desktop: { page: 'x' } } }))
       .mockResolvedValueOnce(summaryResponse({ type: 'standard', title: 'Agnes', extract: 'Agnes is a feminine given name.', content_urls: { desktop: { page: 'y' } } }))
@@ -96,6 +102,7 @@ describe('saint adapter', () => {
   })
 
   it('stops after a rate limit instead of trying more titles', async () => {
+    withoutOurBios()
     const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue(new Response('too many requests', { status: 429 }))
     const { getByDate } = await import('@/lib/adapters/saint')
     const [s] = await getByDate(parseYMD(2026, 12, 14))
