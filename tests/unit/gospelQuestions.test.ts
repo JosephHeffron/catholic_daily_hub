@@ -4,18 +4,14 @@ import questions from '@/data/gospelQuestions.json'
 import saved from '@/data/readings.json'
 import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
 import { passageText } from '@/lib/readings/blurb'
-import { liturgicalSeasonForDate } from '@/lib/utils/seasons'
-import { parseISODate, parseYMD } from '@/lib/utils/date'
+import { parseYMD } from '@/lib/utils/date'
 
 const entries = Object.entries(written as Record<string, string>).filter(([k]) => k !== '_note')
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z ]+/g, ' ').split(/\s+/).filter(Boolean)
 
-/** Seasons whose every day already has a question of its own; Ordinary Time has them on Sundays and solemnities so far. */
-const COVERED_SEASONS = ['Advent', 'Christmas', 'Lent', 'Triduum', 'Easter']
-
 describe('our question for each Gospel (data/gospelDayQuestions.json)', () => {
   it('each is a question on a passage in our Bible, in 6–30 words', () => {
-    expect(entries.length).toBeGreaterThanOrEqual(178)
+    expect(entries.length).toBeGreaterThanOrEqual(339)
     for (const [citation, q] of entries) {
       expect(passageText(citation), citation).not.toBeNull()
       const words = q.split(/\s+/).length
@@ -38,12 +34,10 @@ describe('our question for each Gospel (data/gospelDayQuestions.json)', () => {
     expect(copied).toEqual([])
   })
 
-  it('cover the Gospel of every day in the saved table outside Ordinary Time', () => {
+  it('cover the Gospel of every day in the saved table', () => {
     const missing: string[] = []
     for (const [date, entry] of Object.entries(saved as Record<string, { refs: { kind: string; ref: string }[] }>)) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue
-      const d = parseISODate(date)!
-      if (!COVERED_SEASONS.includes(liturgicalSeasonForDate(d).season)) continue
       const gospel = gospelRef(entry as never)
       if (gospel && !Object.hasOwn(written, gospel.ref)) missing.push(`${date} ${gospel.ref}`)
     }
