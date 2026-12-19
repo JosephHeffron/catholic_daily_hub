@@ -59,9 +59,9 @@ async function fetchReadings(url: string): Promise<ParsedReadings | null> {
   return null
 }
 
-const BLURBED = new Set<ReadingRef['kind']>(['first', 'second', 'reading', 'psalm'])
+const BLURBED = new Set<ReadingRef['kind']>(['first', 'second', 'reading', 'psalm', 'gospel'])
 
-/** Adds our blurbs to the readings and the psalm (not the alleluia or the Gospel). Never throws. */
+/** Adds our blurbs to the readings, the psalm and the Gospel (not the alleluia). Never throws. */
 export async function withBlurbs(refs: ReadingRef[]): Promise<ReadingRef[]> {
   return Promise.all(
     refs.map(async r => {
@@ -77,7 +77,8 @@ export async function withBlurbs(refs: ReadingRef[]): Promise<ReadingRef[]> {
 }
 
 export async function getByDate(date: Date): Promise<MassReadings> {
-  const key = `readings:${toISODate(date)}`
+  // v2: days cached before the Gospel had a blurb are read again.
+  const key = `readings:v2:${toISODate(date)}`
   const cached = await cacheGet<MassReadings>(key)
   if (cached) return cached
 

@@ -68,7 +68,7 @@ describe('blurbFor', () => {
 })
 
 describe('withBlurbs', () => {
-  it('adds blurbs to the readings and the psalm, never the alleluia or the Gospel', async () => {
+  it('adds blurbs to the readings, the psalm and the Gospel, never the alleluia', async () => {
     setBlurbClient(null)
     const refs: ReadingRef[] = [
       { kind: 'first', label: 'Reading 1', ref: 'Jeremiah 23:5-8' },
@@ -78,6 +78,6 @@ describe('withBlurbs', () => {
       { kind: 'gospel', label: 'Gospel', ref: 'Matthew 1:18-25' },
     ]
     const out = await withBlurbs(refs)
-    expect(out.map(r => Boolean(r.blurb))).toEqual([true, true, true, false, false])
+    expect(out.map(r => Boolean(r.blurb))).toEqual([true, true, true, false, true])
   })
 })

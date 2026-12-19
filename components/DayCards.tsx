@@ -160,6 +160,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
             <a className="text-link underline hover:no-underline" href={readings.link} target="_blank" rel="noreferrer">
               {gospel ? `${gospel.ref} at USCCB` : 'The Gospel at USCCB'}
             </a>
+            {gospel && <BibleLink citation={gospel.ref} />}
             <span className="text-soft">, slowly, perhaps twice.</span>
           </li>
           <li>
