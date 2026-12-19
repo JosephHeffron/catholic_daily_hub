@@ -2,6 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 import { blurbFor, passageText, setBlurbClient, type ParseClient } from '@/lib/readings/blurb'
 import { withBlurbs } from '@/lib/adapters/readings'
 import type { ReadingRef } from '@/lib/types'
+import written from '@/data/readingBlurbs.json'
 
 function fakeClient(response: Partial<{ stop_reason: string; parsed_output: unknown }> | Error) {
   const parse = vi.fn(async () => {
@@ -79,5 +80,40 @@ describe('withBlurbs', () => {
     ]
     const out = await withBlurbs(refs)
     expect(out.map(r => Boolean(r.blurb))).toEqual([true, true, true, false, true])
+  })
+})
+
+describe('our written summaries (data/readingBlurbs.json)', () => {
+  const entries = Object.entries(written as Record<string, string>)
+
+  it('are used first, before Claude or Challoner', async () => {
+    const { client, parse } = fakeClient({ parsed_output: { blurb: 'Not this one.' } })
+    setBlurbClient(client)
+    expect(await blurbFor('Luke 1:5-25')).toEqual({ text: written['Luke 1:5-25' as keyof typeof written], source: 'ours' })
+    expect(parse).not.toHaveBeenCalled()
+  })
+
+  it('each names a passage in our Bible and is a short summary', () => {
+    expect(entries.length).toBeGreaterThan(90)
+    for (const [citation, text] of entries) {
+      expect(passageText(citation), citation).not.toBeNull()
+      const words = text.split(/\s+/).length
+      expect(words, citation).toBeGreaterThanOrEqual(15)
+      expect(words, citation).toBeLessThanOrEqual(60)
+    }
+  })
+
+  it('are in our own words: no run of 8 words copied from the Douay–Rheims passage', () => {
+    const norm = (s: string) => s.toLowerCase().replace(/[^a-z ]+/g, ' ').split(/\s+/).filter(Boolean)
+    const copied: string[] = []
+    for (const [citation, text] of entries) {
+      const source = ` ${norm(passageText(citation)!.verses.join(' ')).join(' ')} `
+      const w = norm(text)
+      for (let i = 0; i + 8 <= w.length; i++) {
+        const run = w.slice(i, i + 8).join(' ')
+        if (source.includes(` ${run} `)) copied.push(`${citation}: "${run}"`)
+      }
+    }
+    expect(copied).toEqual([])
   })
 })

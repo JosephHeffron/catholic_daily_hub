@@ -4,11 +4,13 @@ import { z } from 'zod'
 import { bibleHref } from '@/lib/bible/cite'
 import { chapterText } from '@/lib/bible/text'
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
+import written from '@/data/readingBlurbs.json'
 import type { ReadingBlurb } from '@/lib/types'
 
 // A short blurb under each Mass reading and the psalm. The USCCB's text is copyrighted and
-// never read: the blurb is written by Claude from the public-domain Douay–Rheims text we ship
-// (data/bible), or, without Claude, is Challoner's one-line summary of the chapter.
+// never read. In order: our own summary written into data/readingBlurbs.json (keyed by the exact
+// citation), one written by Claude from the public-domain Douay–Rheims text we ship (data/bible)
+// when an API key is set, or Challoner's one-line summary of the chapter.
 // SERVER ONLY.
 
 export const BLURB_MODEL = 'claude-haiku-5-5'
@@ -103,6 +105,8 @@ async function askClaude(citation: string, passage: Passage): Promise<string | n
 
 /** A blurb for a reading's citation, or null when the citation can't be found in our Bible. */
 export async function blurbFor(citation: string): Promise<ReadingBlurb | null> {
+  const ours = (written as Record<string, string>)[citation]
+  if (ours) return { text: ours, source: 'ours' }
   const key = `blurb:${citation}`
   const cached = await cacheGet<ReadingBlurb>(key).catch(() => null)
   if (cached) return cached
