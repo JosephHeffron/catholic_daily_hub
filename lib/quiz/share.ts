@@ -1,4 +1,4 @@
-// Unit 24: the Daily Quiz result's words, and the message people share. Pure, so it is
+// Unit 24: the Daily Quiz result's words, and the link people share. Pure, so it is
 // unit-tested and works the same on the server and in the browser.
 
 /** "Friday, December 18, 2026" for "2026-12-18" (a calendar day, so read in UTC). */
@@ -31,17 +31,6 @@ const PERFORMANCE = [
 export function performance(score: number, total = 5): string {
   const band = total === 5 ? score : Math.round((score / Math.max(total, 1)) * 5)
   return PERFORMANCE[Math.min(Math.max(band, 0), 5)]
-}
-
-/** The shared text: the score and one ✅ or ❌ per answer, in order (no percent, no date). */
-export function shareText(answers: readonly { correct: boolean }[]): string {
-  const score = answers.filter(a => a.correct).length
-  return `${score}/${answers.length}\n${answers.map(a => (a.correct ? '✅' : '❌')).join('')}`
-}
-
-/** The copied message: the shared text and the link. navigator.share gets the URL separately. */
-export function shareMessage(answers: readonly { correct: boolean }[], url: string): string {
-  return `${shareText(answers)}\n${url}`
 }
 
 /** The Daily Quiz always asks five questions, so a shared result has five marks. */

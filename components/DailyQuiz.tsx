@@ -7,7 +7,7 @@ import QuizQuestion, { checkAnswer } from '@/components/QuizQuestion'
 import QuizRecap from '@/components/QuizRecap'
 import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Attempt } from '@/lib/quiz/attempt'
 import type { PublicQuestion } from '@/lib/quiz/meta'
-import { longDate, percent, performance, scorePath, shareMessage, shareText } from '@/lib/quiz/share'
+import { longDate, percent, performance, scorePath } from '@/lib/quiz/share'
 import { createStoredValue } from '@/lib/storedValue'
 import { copyText } from '@/lib/clipboard'
 
@@ -96,7 +96,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
           </p>
           <p className="text-xl text-soft">{percent(got, total)}%</p>
           <p className="mx-auto max-w-prose text-lg">{performance(got, total)}</p>
-          <ShareButtons answers={attempt.answers} url={`${shareUrl}${scorePath(attempt.date, attempt.answers)}`} />
+          <ShareButtons url={`${shareUrl}${scorePath(attempt.date, attempt.answers)}`} />
         </div>
       </section>
 
@@ -120,25 +120,25 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
 const useCanShare = () =>
   useSyncExternalStore(noop, () => typeof navigator !== 'undefined' && typeof navigator.share === 'function', () => false)
 
-function ShareButtons({ answers, url }: { answers: Attempt['answers']; url: string }) {
+/** Shares only the link: the score page's preview card shows the score, so no text goes with it. */
+function ShareButtons({ url }: { url: string }) {
   const canShare = useCanShare()
   const [status, setStatus] = useState('')
   const [manual, setManual] = useState(false)
-  const message = shareMessage(answers, url)
 
   async function copy() {
-    if (await copyText(message)) {
-      setStatus('Copied! Paste it into a message.')
+    if (await copyText(url)) {
+      setStatus('Link copied! Paste it into a message.')
       setManual(false)
     } else {
-      setStatus('Your browser blocked copying. Select the text below and copy it.')
+      setStatus('Your browser blocked copying. Select the link below and copy it.')
       setManual(true)
     }
   }
 
   async function share() {
     try {
-      await navigator.share({ text: shareText(answers), url })
+      await navigator.share({ url })
       setStatus('')
     } catch (e) {
       if (e instanceof DOMException && e.name === 'AbortError') return
@@ -160,7 +160,7 @@ function ShareButtons({ answers, url }: { answers: Attempt['answers']; url: stri
           onClick={copy}
           className={`${button} ${canShare ? 'border-2 border-line hover:bg-inset' : 'bg-accent text-accent-ink hover:opacity-90'}`}
         >
-          Copy results
+          Copy link
         </button>
       </div>
       <p aria-live="polite" className="mt-2 min-h-5 text-sm text-soft">
@@ -169,9 +169,9 @@ function ShareButtons({ answers, url }: { answers: Attempt['answers']; url: stri
       {manual ? (
         <textarea
           readOnly
-          value={message}
-          aria-label="Your result, to copy"
-          rows={3}
+          value={url}
+          aria-label="Your result’s link, to copy"
+          rows={2}
           className="mt-2 w-full rounded-xl border border-line bg-inset p-3 text-left text-sm"
           onFocus={e => e.currentTarget.select()}
         />

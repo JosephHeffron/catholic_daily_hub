@@ -5,7 +5,7 @@ import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Answered } from '@/l
 import { QUESTIONS, QuestionSchema, byBook, byFilter, mark, publicQuestion, questionById, quizBooks } from '@/lib/quiz/bank'
 import { cellOrder, dailyCategory, dailyQuiz } from '@/lib/quiz/daily'
 import { CATEGORIES, CATEGORY_IDS } from '@/lib/quiz/meta'
-import { longDate, parseScore, percent, performance, scorePath, shareMessage, shareText } from '@/lib/quiz/share'
+import { longDate, parseScore, percent, performance, scorePath } from '@/lib/quiz/share'
 import { addDays, parseYMD } from '@/lib/utils/date'
 import { latinBySlug } from '@/lib/utils/latin'
 import { ROSARY_SETS } from '@/lib/utils/rosary'
@@ -164,13 +164,6 @@ describe('sharing', () => {
     expect(performance(0)).toMatch(/beginner/)
     expect(new Set([0, 1, 2, 3, 4, 5].map(n => performance(n))).size).toBe(6)
     expect(performance(20, 20)).toBe(performance(5))
-  })
-
-  it('shares only the score, the ✅/❌ row and the link', () => {
-    const answers = [true, true, false, true, true].map(correct => ({ correct }))
-    expect(shareText(answers)).toBe('4/5\n✅✅❌✅✅')
-    expect(shareMessage(answers, 'https://catholicdailyhub.vercel.app/quiz')).toBe('4/5\n✅✅❌✅✅\nhttps://catholicdailyhub.vercel.app/quiz')
-    expect(shareMessage(answers, 'https://x')).not.toMatch(/%/)
   })
 
   it('links a shared result to its score page, which reads it back', () => {
