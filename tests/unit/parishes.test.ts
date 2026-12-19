@@ -15,6 +15,8 @@ import {
   isCatholicPlace,
   isParishId,
   BACKUP_QUERIES,
+  duplicateKey,
+  mergeDuplicates,
   nominatimSearch,
   normalizeWebsite,
   parseOverpass,
@@ -412,6 +414,45 @@ describe('parish directory (OpenStreetMap)', () => {
       tags: { name: 'St. Example', amenity: 'place_of_worship', 'addr:state': 'NY', 'addr:city': 'Springfield' },
     })
     expect(fromNominatim({ osm_type: 'node' })).toBeNull()
+  })
+
+  describe('churches OSM maps twice', () => {
+    const at = { lat: 39.11, lon: -84.5 }
+    // As OSM has them: St. Stephen's building and its grounds; St. Teresa's building and a point beside it.
+    const elements = [
+      { type: 'way', id: 305720771, center: { lat: 39.1116814, lon: -84.4354403 }, tags: { amenity: 'place_of_worship', religion: 'christian', denomination: 'catholic', name: 'Saint Stephens Roman Catholic Church' } },
+      { type: 'way', id: 122101700, center: { lat: 39.1118058, lon: -84.4352436 }, tags: { amenity: 'place_of_worship', building: 'yes', denomination: 'catholic', name: 'Saint Stephens Roman Catholic Church', 'addr:street': 'Eastern Avenue' } },
+      { type: 'node', id: 11392261776, lat: 39.117237, lon: -84.5988186, tags: { amenity: 'place_of_worship', religion: 'christian', name: 'St Teresa of Avila Catholic Church' } },
+      { type: 'way', id: 81058345, center: { lat: 39.1172151, lon: -84.5988923 }, tags: { amenity: 'place_of_worship', building: 'church', denomination: 'catholic', name: 'Saint Teresa of Avila Catholic Church', website: 'https://stteresa.test/' } },
+      // Same name, a mile and more away: a different church.
+      { type: 'way', id: 1, center: { lat: 39.13, lon: -84.52 }, tags: { amenity: 'place_of_worship', denomination: 'catholic', name: 'Sacred Heart Church' } },
+      { type: 'way', id: 2, center: { lat: 39.1, lon: -84.55 }, tags: { amenity: 'place_of_worship', denomination: 'catholic', name: 'Sacred Heart Church' } },
+    ]
+
+    it('matches names whatever the spelling of Saint and the words around it', () => {
+      expect(duplicateKey('St Teresa of Avila Catholic Church')).toBe(duplicateKey('Saint Teresa of Ávila Church'))
+      expect(duplicateKey('St. Stephen Roman Catholic Church')).toBe('stephen')
+      expect(duplicateKey('St. Mary')).not.toBe(duplicateKey('St. Martin'))
+    })
+
+    it('lists each such church once, keeping the listing with more detail', () => {
+      const ps = parseOverpass({ elements }, at)
+      expect(ps.map(p => p.id).sort()).toEqual(['way-1', 'way-122101700', 'way-2', 'way-81058345'])
+      expect(ps.find(p => p.id === 'way-81058345')).toMatchObject({ name: 'Saint Teresa of Avila Catholic Church', website: 'https://stteresa.test/' })
+    })
+
+    it('fills in what the kept listing lacks, but never its website', () => {
+      const [p] = mergeDuplicates([
+        { id: 'node-1', name: 'St. Rose', lat: 39, lon: -84, website: 'https://strose.test/' },
+        { id: 'way-2', name: 'Saint Rose Church', lat: 39.0001, lon: -84, address: '1 Main St', phone: '555', title: 'Basilica' },
+      ])
+      expect(p).toMatchObject({ id: 'node-1', website: 'https://strose.test/', address: '1 Main St', phone: '555', title: 'Basilica' })
+      const [q] = mergeDuplicates([
+        { id: 'node-1', name: 'St. Rose', lat: 39, lon: -84 },
+        { id: 'way-2', name: 'Saint Rose Church', lat: 39.0001, lon: -84, website: 'https://other.test/' },
+      ])
+      expect(q).toMatchObject({ id: 'way-2', website: 'https://other.test/' })
+    })
   })
 
   describe('hand-checked churches OSM does not tag as Catholic', () => {

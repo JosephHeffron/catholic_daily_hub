@@ -162,7 +162,70 @@ export function parseOverpass(
     seen.add(p.id)
     out.push({ ...p, distanceMiles: Math.round(haversineMiles(center, p) * 10) / 10 })
   }
-  return out.sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0)).slice(0, limit)
+  return mergeDuplicates(out)
+    .sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0))
+    .slice(0, limit)
+}
+
+/** Two OSM elements this close with the same name are one church mapped twice. */
+export const DUPLICATE_MILES = 0.1
+
+const NAME_FILLER = new Set(['saint', 'roman', 'catholic', 'church', 'parish', 'the', 'of'])
+
+/**
+ * A church's name for spotting duplicates: no accents, case or punctuation, "St"/"St." as
+ * "Saint", and without words such as "Roman Catholic Church", so "St Teresa of Avila Catholic
+ * Church" and "Saint Teresa of Avila Catholic Church" match.
+ */
+export function duplicateKey(name: string): string {
+  return name
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .split(' ')
+    .filter(w => w && w !== 'st' && w !== 'sts' && !NAME_FILLER.has(w))
+    .join(' ')
+}
+
+/** How much a listing tells the visitor: the one with more is kept. */
+function detail(p: Parish): number {
+  return (p.website ? 4 : 0) + (p.address ? 2 : 0) + (p.phone ? 1 : 0) + (p.serviceTimes ? 1 : 0) + (p.aka ? 8 : 0)
+}
+
+/**
+ * OSM often maps one church twice: the building and its grounds, or the building and a point
+ * beside it. Keeps one of each such pair (the one with more detail, then the nearer), filling
+ * in its address, phone, times and badge from the other.
+ */
+export function mergeDuplicates(parishes: Parish[]): Parish[] {
+  const kept: Parish[] = []
+  for (const p of parishes) {
+    const key = duplicateKey(p.name)
+    const i = kept.findIndex(
+      k => key !== '' && duplicateKey(k.name) === key && haversineMiles(k, p) <= DUPLICATE_MILES,
+    )
+    if (i < 0) {
+      kept.push(p)
+      continue
+    }
+    const other = kept[i]
+    const better =
+      detail(p) > detail(other) ||
+      (detail(p) === detail(other) && (p.distanceMiles ?? 0) < (other.distanceMiles ?? 0))
+    const [main, spare] = better ? [p, other] : [other, p]
+    // Not the website: the details route reads only the site listed for the kept id, which is
+    // why a listing with a website always wins.
+    kept[i] = {
+      ...main,
+      address: main.address ?? spare.address,
+      phone: main.phone ?? spare.phone,
+      serviceTimes: main.serviceTimes ?? spare.serviceTimes,
+    }
+    const title = main.title ?? (main.aka ? undefined : spare.title)
+    if (title) kept[i].title = title
+  }
+  return kept
 }
 
 /** Runs a query on the first Overpass endpoint that gives a real JSON answer. */
