@@ -339,7 +339,7 @@ test('the daily quiz asks five questions, explains each, keeps the result and sh
   await expect(page.getByText('Copied! Paste it into a message.')).toBeVisible()
   const copied = await page.evaluate(() => navigator.clipboard.readText())
   // Only the score, one ✅/❌ per answer and the link.
-  expect(copied).toMatch(new RegExp(`^${got}\\n[✅❌]{5}\\nhttps?://[^\\s]+/quiz$`, 'u'))
+  expect(copied).toMatch(new RegExp(`^${got}\\n[✅❌]{5}\\nhttps?://[^\\s]+/quiz/score/\\d{4}-\\d{2}-\\d{2}/[01]{5}$`, 'u'))
   expect(copied).not.toContain('%')
 
   await page.getByRole('button', { name: 'Share my score' }).click()
@@ -347,12 +347,29 @@ test('the daily quiz asks five questions, explains each, keeps the result and sh
   expect(shared).toHaveLength(1)
   expect(shared[0].text).toMatch(new RegExp(`^${got}\\n[✅❌]{5}$`, 'u'))
   expect(shared[0].title).toBeUndefined()
-  expect(shared[0].url).toMatch(/\/quiz$/)
+  expect(shared[0].url).toMatch(/\/quiz\/score\/\d{4}-\d{2}-\d{2}\/[01]{5}$/)
 
   // One try a day: coming back shows the same result, not the questions.
   await page.reload()
   await expect(page.getByText(got, { exact: true })).toBeVisible()
   await expect(page.getByText(/^Question \d of 5$/)).toHaveCount(0)
+})
+
+test('a shared quiz result has its own page and preview, kept out of search', async ({ page, request }) => {
+  await page.goto('/quiz/score/2026-12-19/11011')
+  await expect(page.getByRole('heading', { level: 1, name: '4/5' })).toBeVisible()
+  await expect(page.getByText('Saturday, December 19, 2026')).toBeVisible()
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/)
+  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', '4/5 on the Daily Catholic Quiz')
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /\/quiz\/score\/2026-12-19\/11011\/opengraph-image/)
+  await page.getByRole('link', { name: 'Take today’s quiz' }).click()
+  await expect(page).toHaveURL(/\/quiz$/)
+
+  const image = await request.get('/quiz/score/2026-12-19/11011/opengraph-image')
+  expect(image.status()).toBe(200)
+  expect(image.headers()['content-type']).toContain('image/png')
+  expect((await request.get('/quiz/score/2026-12-19/abc')).status()).toBe(404)
+  expect((await request.get('/quiz/score/2026-02-30/11111')).status()).toBe(404)
 })
 
 test('the daily quiz never sends answers to the browser before they are checked', async ({ request }) => {

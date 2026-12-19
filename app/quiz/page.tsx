@@ -45,7 +45,7 @@ export default async function QuizPage() {
           .
         </p>
       </PageHeader>
-      <DailyQuiz date={date} questions={questions.map(publicQuestion)} shareUrl={`${siteUrl()}/quiz`} />
+      <DailyQuiz date={date} questions={questions.map(publicQuestion)} shareUrl={siteUrl()} />
     </div>
   )
 }
