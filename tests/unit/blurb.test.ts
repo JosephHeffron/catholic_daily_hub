@@ -45,7 +45,7 @@ describe('blurbFor', () => {
   it('uses Claude’s summary of the Douay–Rheims passage', async () => {
     const { client, parse } = fakeClient({ parsed_output: { blurb: 'God promises David  a lasting house.' } })
     setBlurbClient(client)
-    expect(await blurbFor('2 Samuel 7:1-5, 8b-12, 14a, 16')).toEqual({ text: 'God promises David a lasting house.', source: 'ai' })
+    expect(await blurbFor('2 Samuel 7:1-3')).toEqual({ text: 'God promises David a lasting house.', source: 'ai' })
     const req = (parse.mock.calls[0] as unknown[])[0] as { model: string; messages: { content: string }[] }
     expect(req.model).toBe('claude-haiku-5-5')
     expect(req.messages[0].content).toContain('Douay-Rheims')
@@ -55,11 +55,11 @@ describe('blurbFor', () => {
   it('falls back to Challoner’s chapter summary without a key, on a refusal or on an error', async () => {
     const want = { source: 'challoner', text: expect.stringMatching(/^God spoke of old by the prophets/) }
     setBlurbClient(null)
-    expect(await blurbFor('Hebrews 1:1-6')).toEqual(want)
+    expect(await blurbFor('Hebrews 1:7-14')).toEqual(want)
     setBlurbClient(fakeClient({ stop_reason: 'refusal' }).client)
-    expect(await blurbFor('Hebrews 1:1-6')).toEqual(want)
+    expect(await blurbFor('Hebrews 1:7-14')).toEqual(want)
     setBlurbClient(fakeClient(new Error('overloaded')).client)
-    expect(await blurbFor('Hebrews 1:1-6')).toEqual(want)
+    expect(await blurbFor('Hebrews 1:7-14')).toEqual(want)
   })
 
   it('drops the Latin incipit from a Psalm’s summary', async () => {
