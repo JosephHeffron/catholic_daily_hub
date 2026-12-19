@@ -18,7 +18,7 @@ test('the parish embed may be framed; the rest of the site may not', async ({ re
 
 test('the embed page builds a snippet and previews it', async ({ page }) => {
   await page.goto('/embed')
-  await expect(page.getByRole('heading', { name: /For parishes/ })).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: 'Put today on your website' })).toBeVisible()
   // Retried, since a click before hydration changes nothing.
   await expect(async () => {
     const saint = page.getByLabel('Saint of the day')

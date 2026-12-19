@@ -106,7 +106,7 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
           <button type="button" onClick={() => start(settings)} className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90">
             Try again
           </button>
-          <button type="button" onClick={() => setPhase({ kind: 'setup' })} className="rounded-xl border-2 border-line px-5 py-3 font-semibold hover:bg-inset">
+          <button type="button" onClick={() => setPhase({ kind: 'setup' })} className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-inset">
             Change settings
           </button>
         </div>
@@ -335,10 +335,10 @@ function LearnSummary({
   return (
     <div className="quiz-fade space-y-4">
       <section className="card space-y-2 px-4 py-6 text-center" aria-labelledby="learn-result">
-        <h2 id="learn-result" ref={headingRef} tabIndex={-1} className="text-lg font-semibold outline-none">
+        <h2 id="learn-result" ref={headingRef} tabIndex={-1} className="eyebrow outline-none">
           Your score
         </h2>
-        <p className="font-serif text-6xl font-semibold">
+        <p className="font-serif text-7xl font-semibold">
           {got}/{total}
         </p>
         <p className="text-2xl tracking-widest" aria-hidden="true">
@@ -353,7 +353,7 @@ function LearnSummary({
           <button type="button" onClick={onAgain} className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90">
             Try again
           </button>
-          <button type="button" onClick={onChange} className="rounded-xl border-2 border-line px-5 py-3 font-semibold hover:bg-inset">
+          <button type="button" onClick={onChange} className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-inset">
             Change settings
           </button>
         </div>
@@ -361,7 +361,7 @@ function LearnSummary({
       </section>
 
       <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="learn-recap">
-        <h2 id="learn-recap" className="text-lg font-semibold">
+        <h2 id="learn-recap" className="text-2xl font-semibold">
           Your answers
         </h2>
         <QuizRecap answers={answers} />

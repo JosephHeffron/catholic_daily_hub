@@ -115,7 +115,7 @@ function ParishSummary({ parish }: { parish: Parish }) {
     <>
       {name}
       {(data.method === 'rules' || s?.confidence === 'low') && (
-        <p className="mt-2 rounded-lg border border-amber-600 bg-amber-50 p-2 text-sm text-amber-900 dark:border-amber-700 dark:bg-amber-950/40 dark:text-amber-200">
+        <p className="mt-2 rounded-lg border border-gold bg-inset p-3 text-sm text-fg">
           {data.method === 'rules'
             ? 'These times were picked out of the website by simple pattern matching, so they may be incomplete or wrong.'
             : 'The website was unclear about its schedule, so these times may be incomplete.'}

@@ -100,9 +100,15 @@ Done:
 - CLAUDE.md updated.
 - Tests: the nav unit test, e2e updates, and axe in both schemes.
 
-Left as they are (they take the new tokens and shared classes, but have no new layout):
-- the parish result cards and details;
-- the quiz recap;
-- the bulletin, embed builder, Sunday prep, plan checklist, install, about, privacy and terms pages.
-
-These could get a page-by-page pass later.
+Second pass (the remaining pages):
+- About, Privacy and Terms use `.longform`. Their `prose` classes did nothing, since the typography plugin isn't installed, so their lists and subheadings had no styling.
+- Install has a header and numbered steps.
+- Embed builder: header, panels and a framed preview.
+- Bulletin: header with the week links; the insert is framed like paper on screen and prints as before.
+- Sunday prep: the dark hero like the day pages; its sections are now `h2` (they jumped from `h1` to `h3`).
+- Plan pages: header with a "Go to today" button; larger day cards with a 44 px "Done" control.
+- Parish results: two columns on wide screens; serif names, a distance chip, round buttons, and the times in a panel.
+- Quiz and Learn results: a dark score header, and answers in panels edged in gold (correct) or burgundy.
+- Two notices used raw amber classes; they now use tokens.
+- A global `scroll-margin-top`, so anchors such as `#day-21` and `#readings` stop below the sticky header.
+- Checkboxes and radios take the accent.

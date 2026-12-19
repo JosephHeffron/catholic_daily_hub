@@ -39,11 +39,11 @@ export default function EmbedBuilder({ base }: { base: string }) {
     <div className="grid gap-6 md:grid-cols-2">
       <div className="space-y-4">
         <fieldset className="card p-5 sm:p-6">
-          <legend className="font-medium px-1">What to show</legend>
-          <ul className="mt-2 space-y-1">
+          <legend className="float-left mb-2 w-full font-serif text-2xl font-semibold">What to show</legend>
+          <ul className="clear-both space-y-1">
             {EMBED_TILES.map(t => (
               <li key={t}>
-                <label className="flex items-center gap-2">
+                <label className="flex min-h-10 cursor-pointer items-center gap-3 rounded-lg px-2 hover:bg-inset">
                   <input type="checkbox" checked={tiles.includes(t)} onChange={() => toggle(t)} />
                   {TILE_LABEL[t]}
                 </label>
@@ -52,11 +52,11 @@ export default function EmbedBuilder({ base }: { base: string }) {
           </ul>
         </fieldset>
         <fieldset className="card p-5 sm:p-6">
-          <legend className="font-medium px-1">Colours</legend>
-          <ul className="mt-2 space-y-1">
+          <legend className="float-left mb-2 w-full font-serif text-2xl font-semibold">Colours</legend>
+          <ul className="clear-both space-y-1">
             {(Object.keys(THEME_LABEL) as EmbedTheme[]).map(t => (
               <li key={t}>
-                <label className="flex items-center gap-2">
+                <label className="flex min-h-10 cursor-pointer items-center gap-3 rounded-lg px-2 hover:bg-inset">
                   <input type="radio" name="theme" checked={theme === t} onChange={() => { setTheme(t); setStatus('') }} />
                   {THEME_LABEL[t]}
                 </label>
@@ -65,17 +65,17 @@ export default function EmbedBuilder({ base }: { base: string }) {
           </ul>
         </fieldset>
         <div className="card p-5 sm:p-6">
-          <label htmlFor="snippet" className="font-medium">Code for your website</label>
-          <textarea id="snippet" readOnly value={snippet} rows={5} className="mt-2 w-full rounded border border-line bg-inset p-2 font-mono text-xs text-fg" onFocus={e => e.currentTarget.select()} />
-          <button type="button" onClick={copy} className="mt-2 rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-accent-ink">
+          <label htmlFor="snippet" className="block font-serif text-2xl font-semibold">Code for your website</label>
+          <textarea id="snippet" readOnly value={snippet} rows={5} className="mt-3 w-full rounded-lg border border-line bg-inset p-3 font-mono text-xs text-fg" onFocus={e => e.currentTarget.select()} />
+          <button type="button" onClick={copy} className="btn-primary mt-3">
             Copy the code
           </button>
           <p className="mt-2 text-sm text-soft" role="status">{status}</p>
         </div>
       </div>
       <div>
-        <h3 className="font-medium mb-2">Preview</h3>
-        <iframe src={preview} title="Preview of the parish embed" width="100%" height={height} className="rounded border border-line" style={{ maxWidth: 420 }} />
+        <h2 className="mb-3 font-serif text-2xl font-semibold">Preview</h2>
+        <iframe src={preview} title="Preview of the parish embed" width="100%" height={height} className="rounded-xl border border-line bg-surface shadow-sm" style={{ maxWidth: 420 }} />
       </div>
     </div>
   )

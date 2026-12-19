@@ -285,7 +285,7 @@ function Results({
           No church {loading ? 'found so far ' : ''}has “{nameFilter.trim()}” in its name.
         </p>
       )}
-      <ul className="space-y-3">
+      <ul className="grid items-start gap-4 lg:grid-cols-2">
         {shown.map(p => (
           <li key={p.id}>
             <ParishCard parish={p} isMine={myParishId === p.id} headingLevel={4} />
@@ -308,7 +308,7 @@ function Results({
               type="button"
               onClick={() => go(page - 1)}
               disabled={page === 0}
-              className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset disabled:opacity-60"
+              className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium hover:bg-inset disabled:opacity-60"
             >
               Previous
             </button>
@@ -316,7 +316,7 @@ function Results({
               type="button"
               onClick={() => go(page + 1)}
               disabled={!hasNext}
-              className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset disabled:opacity-60"
+              className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium hover:bg-inset disabled:opacity-60"
             >
               {waitingForNext
                 ? 'Loading more…'
@@ -348,12 +348,12 @@ function ParishCard({
   return (
     <article className="card p-5 sm:p-6">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <Heading className="font-semibold">
+        <Heading className="font-serif text-2xl font-semibold leading-snug">
           {parish.name}
           <ChurchTitle title={parish.title} />
         </Heading>
         {typeof parish.distanceMiles === 'number' && (
-          <span className="text-sm text-muted">{formatMiles(parish.distanceMiles)}</span>
+          <span className="rounded-full bg-inset px-3 py-1 text-xs font-semibold text-soft">{formatMiles(parish.distanceMiles)}</span>
         )}
       </div>
       {parish.aka?.length ? <p className="text-sm text-muted">Also known as {parish.aka.join(', ')}</p> : null}
@@ -389,13 +389,13 @@ function ParishCard({
           Search MassTimes.org
         </a>
       </p>
-      <div className="mt-3 flex flex-wrap gap-2">
+      <div className="mt-4 flex flex-wrap gap-2">
         <button
           type="button"
           aria-expanded={open}
           aria-controls={panelId}
           onClick={() => setOpen(o => !o)}
-          className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset"
+          className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium hover:bg-inset"
         >
           {open ? 'Hide times' : 'Mass & confession times'}
         </button>
@@ -403,12 +403,12 @@ function ParishCard({
           type="button"
           onClick={() => setStored(isMine ? null : parish)}
           aria-pressed={isMine}
-          className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset"
+          className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium hover:bg-inset"
         >
           {isMine ? '★ My parish (remove)' : 'Set as my parish'}
         </button>
       </div>
-      <div id={panelId} hidden={!open} className="mt-4">
+      <div id={panelId} hidden={!open} className="mt-5 rounded-lg border border-line bg-page p-4 sm:p-5">
         {open && <ParishDetailsPanel parish={parish} />}
       </div>
     </article>
@@ -453,7 +453,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
       {s && (
         <>
           {(byRules || s.confidence === 'low') && (
-            <p className="rounded-lg border border-amber-600 bg-amber-50 p-2 text-amber-900 dark:border-amber-700 dark:bg-amber-950/40 dark:text-amber-200">
+            <p className="rounded-lg border border-gold bg-inset p-3 text-fg">
               {byRules
                 ? 'These times were picked out of the website by simple pattern matching, so they may be incomplete or wrong.'
                 : 'The website was unclear about its schedule, so these times may be incomplete.'}
@@ -494,7 +494,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
       )}
 
       <div>
-        <h5 className="font-medium">Holy days of obligation</h5>
+        <h5 className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Holy days of obligation</h5>
         {s && (s.holyDayMasses.length > 0 || s.holyDayNote) && (
           <p className="text-soft">
             This parish:{' '}
@@ -520,7 +520,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
 
       {data.news.length > 0 && (
         <div>
-          <h5 className="font-medium">Parish news</h5>
+          <h5 className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Parish news</h5>
           <ul className="mt-1 list-disc space-y-1 pl-5">
             {data.news.map(n => (
               <li key={n.link}>
@@ -592,7 +592,7 @@ function TimeList({
   }
   return (
     <div>
-      <h5 className="font-medium">{title}</h5>
+      <h5 className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{title}</h5>
       {rows.length > 0 && (
         <dl className="mt-1 grid grid-cols-[auto_1fr] gap-x-4 gap-y-0.5">
           {days.map(([day, texts]) => (

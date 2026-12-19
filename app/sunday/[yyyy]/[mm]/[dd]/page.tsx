@@ -49,16 +49,16 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
   const title = liturgical.celebrations.map(c => c.title).join('; ') || liturgical.season
 
   return (
-    <div data-lit={liturgical.color} className="mx-auto max-w-3xl space-y-4">
-      <section className="card overflow-hidden" aria-labelledby="sunday-title">
-        <div className="h-2 bg-lit" aria-hidden="true" />
-        <div className="p-5 md:p-7">
-          <p className="text-sm text-muted">Sunday prep for families · {when(date)}</p>
-          <h1 id="sunday-title" className="mt-1 page-title">
+    <div data-lit={liturgical.color} className="mx-auto max-w-3xl space-y-6">
+      <section className="overflow-hidden rounded-2xl bg-night text-night-fg" aria-labelledby="sunday-title">
+        <div className="h-1 bg-lit" aria-hidden="true" />
+        <div className="p-7 sm:p-10">
+          <p className="text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-night-gold">Sunday prep for families · {when(date)}</p>
+          <h1 id="sunday-title" className="mt-3 page-title">
             {title}
           </h1>
-          <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-soft">
-            <span className="rounded-full bg-lit px-3 py-1 font-medium text-lit-ink">{COLOR_LABEL[liturgical.color]}</span>
+          <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-night-soft">
+            <span className="rounded-full bg-lit px-3 py-1 font-semibold text-lit-ink ring-1 ring-white/20">{COLOR_LABEL[liturgical.color]}</span>
             <span>{RANK_LABEL[liturgical.rank]}</span>
             <span aria-hidden="true">·</span>
             <span>{liturgical.season}</span>
@@ -69,17 +69,17 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
               </>
             )}
           </p>
-          <p className="mt-3 text-soft">
+          <p className="mt-5 max-w-prose text-night-soft">
             Read the readings together before Mass, talk about the Gospel, and choose something to do as a family in the week. Ten
             quiet minutes on Saturday evening is enough.
           </p>
         </div>
       </section>
 
-      <section className="card p-5" aria-labelledby="sunday-readings">
-        <h3 id="sunday-readings" className="font-serif text-xl font-semibold">
+      <section className="card p-6 sm:p-7" aria-labelledby="sunday-readings">
+        <h2 id="sunday-readings" className="text-2xl font-semibold">
           1. Read together
-        </h3>
+        </h2>
         {readings.refs.length > 0 ? (
           <ul className="mt-2 space-y-2">
             {readings.refs.map((r, i) => (
@@ -110,17 +110,17 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
         </p>
       </section>
 
-      <section className="card p-5" aria-labelledby="sunday-reflect">
-        <h3 id="sunday-reflect" className="font-serif text-xl font-semibold">
+      <section className="card p-6 sm:p-7" aria-labelledby="sunday-reflect">
+        <h2 id="sunday-reflect" className="text-2xl font-semibold">
           2. Reflect
-        </h3>
+        </h2>
         <p className="mt-2 text-soft">{readings.reflection}</p>
       </section>
 
-      <section className="card p-5" aria-labelledby="sunday-talk">
-        <h3 id="sunday-talk" className="font-serif text-xl font-semibold">
+      <section className="card p-6 sm:p-7" aria-labelledby="sunday-talk">
+        <h2 id="sunday-talk" className="text-2xl font-semibold">
           3. Talk about it
-        </h3>
+        </h2>
         <dl className="mt-2 space-y-3">
           <div>
             <dt className="text-sm font-medium">For adults and older children</dt>
@@ -133,20 +133,20 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
         </dl>
       </section>
 
-      <section className="card p-5" aria-labelledby="sunday-do">
-        <h3 id="sunday-do" className="font-serif text-xl font-semibold">
+      <section className="card p-6 sm:p-7" aria-labelledby="sunday-do">
+        <h2 id="sunday-do" className="text-2xl font-semibold">
           4. This week, together
-        </h3>
+        </h2>
         <p className="mt-2">{familyActivityFor(date, liturgical.season)}</p>
         <p className="mt-3 text-sm text-soft">
           Then end with an Our Father, each person adding one thing to pray for.
         </p>
       </section>
 
-      <section className="card p-5" aria-labelledby="sunday-more">
-        <h3 id="sunday-more" className="font-serif text-xl font-semibold">
+      <section className="card p-6 sm:p-7" aria-labelledby="sunday-more">
+        <h2 id="sunday-more" className="text-2xl font-semibold">
           Keep going
-        </h3>
+        </h2>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
           {bookQuiz && (
             <li>

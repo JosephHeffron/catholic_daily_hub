@@ -1,3 +1,4 @@
+import PageHeader from '@/components/PageHeader'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import PlanChecklist from '@/components/PlanChecklist'
@@ -41,25 +42,23 @@ export default async function PlanPage({ params }: { params: Promise<PlanParams>
 
   return (
     <section className="max-w-3xl space-y-4" data-lit="violet">
-      <div>
-        <p className="text-sm text-muted">
-          <Link className="text-link underline-offset-4 hover:underline" href="/plans">
-            Seasonal plans
-          </Link>{' '}
-          · {year}
-        </p>
-        <h1 className="page-title">{plan.title}</h1>
-        <p className="mt-1 text-soft">{plan.summary}</p>
+      <p className="text-sm">
+        <Link className="text-link underline-offset-4 hover:underline" href="/plans">
+          ← Seasonal plans
+        </Link>
+      </p>
+      <PageHeader eyebrow={`Seasonal plan · ${year}`} title={plan.title}>
+        <p>{plan.summary}</p>
         {today ? (
-          <p className="mt-2">
-            <a className="text-link underline hover:no-underline" href={`#day-${today}`}>
+          <p>
+            <a className="btn-primary" href={`#day-${today}`}>
               Go to today, day {today}
             </a>
           </p>
         ) : (
-          <p className="mt-2 text-sm text-soft">It begins on day 1 below. Come back then, or read ahead.</p>
+          <p className="text-sm">It begins on day 1 below. Come back then, or read ahead.</p>
         )}
-      </div>
+      </PageHeader>
       <PlanChecklist id={plan.id} year={year} today={today} days={days.map(d => checklistDay(d, fastNote(d.date)))} />
     </section>
   )

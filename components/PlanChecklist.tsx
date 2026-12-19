@@ -67,20 +67,20 @@ export default function PlanChecklist({ id, year, days, today }: { id: string; y
         {days.map(d => {
           const isDone = done.includes(d.day)
           return (
-            <li key={d.day} id={`day-${d.day}`} className={`card scroll-mt-4 p-4${d.day === today ? ' ring-2 ring-lit' : ''}`}>
+            <li key={d.day} id={`day-${d.day}`} className={`card p-5 sm:p-6${d.day === today ? ' ring-2 ring-accent' : ''}${isDone ? ' bg-inset' : ''}`}>
               <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 className="font-serif text-lg font-semibold">
+                <h3 className="font-serif text-2xl font-semibold">
                   Day {d.day} <span className="text-sm font-normal text-soft">· {d.dateLabel}</span>
-                  {d.day === today && <span className="ml-2 rounded-full bg-lit px-2 py-0.5 font-sans text-xs font-medium text-lit-ink">Today</span>}
+                  {d.day === today && <span className="ml-2 rounded-full bg-accent px-2.5 py-0.5 align-middle font-sans text-xs font-semibold text-accent-ink">Today</span>}
                 </h3>
-                <label className="flex items-center gap-2 text-sm">
-                  <input type="checkbox" className="h-4 w-4" checked={isDone} onChange={() => store.write(toggleDay(done, d.day))} />
+                <label className="flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-line bg-surface px-4 text-sm font-medium">
+                  <input type="checkbox" className="h-5 w-5" checked={isDone} onChange={() => store.write(toggleDay(done, d.day))} />
                   Done
                 </label>
               </div>
               {d.note && <p className="mt-1 text-sm font-medium">{d.note}</p>}
-              <p className="mt-2">{d.line}</p>
-              <ul className="mt-2 space-y-1 text-sm">
+              <p className="mt-3 text-[1.05rem]">{d.line}</p>
+              <ul className="mt-3 space-y-1.5 border-t border-line pt-3 text-sm">
                 <li>
                   <span className="font-medium">Read: </span>
                   {d.readHref ? (

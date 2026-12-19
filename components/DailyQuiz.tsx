@@ -76,18 +76,18 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
   return (
     <div className="quiz-fade space-y-4">
       <section className="card overflow-hidden text-center" aria-labelledby="quiz-result">
-        <div className="bg-accent px-4 py-3 text-accent-ink">
+        <div className="bg-night px-4 py-4 text-night-fg">
           <p className="flex items-center justify-center gap-2 font-serif text-lg font-semibold">
             <Image src="/icons/icon.svg" alt="" width={28} height={28} unoptimized className="rounded-md" />
             Catholic Daily Hub
           </p>
-          <p className="text-sm">Daily Quiz · {longDate(attempt.date)}</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-night-gold">Daily Quiz · {longDate(attempt.date)}</p>
         </div>
         <div className="space-y-2 px-4 py-6">
           <h2 id="quiz-result" className="sr-only">
             Your score
           </h2>
-          <p className="font-serif text-6xl font-semibold">
+          <p className="font-serif text-7xl font-semibold">
             {got}/{total}
           </p>
           <p className="text-2xl tracking-widest" aria-hidden="true">
@@ -100,7 +100,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
       </section>
 
       <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="quiz-recap">
-        <h2 id="quiz-recap" className="text-lg font-semibold">
+        <h2 id="quiz-recap" className="text-2xl font-semibold">
           Your answers
         </h2>
         <QuizRecap answers={attempt.answers} />

@@ -1,10 +1,12 @@
+import PageHeader from '@/components/PageHeader'
 import Link from 'next/link'
 export const metadata = { title: 'About — Catholic Daily Hub' }
 
 export default function AboutPage() {
   return (
-    <div className="prose prose-invert max-w-none">
-      <h1 className="page-title">About</h1>
+    <div>
+      <PageHeader eyebrow="About" title="About" />
+      <div className="longform">
       <p>
         Catholic Daily Hub aggregates daily Catholic content with a focus on reverence, accessibility, and
         licensing compliance. When source content is restricted, we provide references and our own original
@@ -29,6 +31,7 @@ export default function AboutPage() {
         with nothing collected about their visitors, and print <Link href="/bulletin">a bulletin insert for each Sunday</Link>.
       </p>
       <p>We welcome feedback and suggestions to improve this work.</p>
+      </div>
     </div>
   )
 }

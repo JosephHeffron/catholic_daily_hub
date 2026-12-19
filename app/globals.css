@@ -29,6 +29,15 @@
     outline-offset: 2px;
     border-radius: 2px;
   }
+  /* Anchored targets (#readings, #day-3, #v12) stop below the sticky header. */
+  [id] {
+    scroll-margin-top: 5.5rem;
+  }
+  /* Native checkboxes and radios in the accent. */
+  input[type='checkbox'],
+  input[type='radio'] {
+    accent-color: var(--accent);
+  }
   ::selection {
     background: var(--inset);
     color: var(--fg);
@@ -65,6 +74,23 @@
 }
 .rule-gold {
   @apply block h-px w-12 bg-gold;
+}
+
+/* Long text pages (About, Privacy, Terms): a readable column with spaced headings and lists. */
+.longform {
+  @apply max-w-prose text-base leading-relaxed text-soft sm:text-[1.05rem];
+}
+.longform > * + * {
+  @apply mt-4;
+}
+.longform h2 {
+  @apply mt-10 font-serif text-3xl text-fg;
+}
+.longform ul {
+  @apply list-disc space-y-2 pl-6 marker:text-gold;
+}
+.longform a {
+  @apply text-link underline underline-offset-4 hover:no-underline;
 }
 
 /* Buttons and button-like links. */
