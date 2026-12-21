@@ -1,6 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod'
-import { cacheGet, cacheSet } from '@/lib/utils/cache'
+import { cacheIncr } from '@/lib/utils/cache'
 import { ModelScheduleSchema, cleanSchedule, hasTimes, type ParishSchedule } from './schema'
 
 // Reads Mass, confession and holy-day times out of a parish's web pages with Claude.
@@ -45,11 +45,7 @@ export function extractionAvailable(): boolean {
 
 /** Counts this hour's extractions in the cache; false once the hourly budget is spent. */
 export async function takeBudget(now = new Date()): Promise<boolean> {
-  const key = `parish:budget:${now.toISOString().slice(0, 13)}`
-  const used = (await cacheGet<number>(key)) ?? 0
-  if (used >= EXTRACTIONS_PER_HOUR) return false
-  await cacheSet(key, used + 1, 3600)
-  return true
+  return (await cacheIncr(`parish:budget:${now.toISOString().slice(0, 13)}`, 3600)) <= EXTRACTIONS_PER_HOUR
 }
 
 export type Page = { url: string; text: string }

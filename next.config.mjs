@@ -3,6 +3,7 @@ import { withSerwist } from '@serwist/turbopack'
 const isDev = process.env.NODE_ENV !== 'production'
 
 // 'unsafe-eval' is only needed by the dev server (React Refresh), never in production.
+// 'unsafe-inline' stays in script-src on purpose: a per-request nonce would make every static page dynamic.
 const csp = `
 default-src 'self';
 script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''};

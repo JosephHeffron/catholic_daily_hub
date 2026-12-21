@@ -3,7 +3,7 @@ import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod'
 import { z } from 'zod'
 import { bibleHref, normalizeCitation } from '@/lib/bible/cite'
 import { chapterText } from '@/lib/bible/text'
-import { cacheGet, cacheSet } from '@/lib/utils/cache'
+import { cacheGet, cacheIncr, cacheSet } from '@/lib/utils/cache'
 import written from '@/data/readingBlurbs.json'
 import type { ReadingBlurb } from '@/lib/types'
 
@@ -71,12 +71,9 @@ export function passageText(cited: string): Passage | null {
   return verses.length ? { ...base, verses } : { ...base, verses: ch.verses.slice(0, MAX_VERSES) }
 }
 
-async function takeBudget(now = new Date()): Promise<boolean> {
-  const key = `blurb:budget:${now.toISOString().slice(0, 13)}`
-  const used = (await cacheGet<number>(key)) ?? 0
-  if (used >= BLURBS_PER_HOUR) return false
-  await cacheSet(key, used + 1, 3600)
-  return true
+/** Counts this hour's AI blurbs; false once the hourly budget is spent. */
+export async function takeBudget(now = new Date()): Promise<boolean> {
+  return (await cacheIncr(`blurb:budget:${now.toISOString().slice(0, 13)}`, 3600)) <= BLURBS_PER_HOUR
 }
 
 async function askClaude(citation: string, passage: Passage): Promise<string | null> {

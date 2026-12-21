@@ -6,7 +6,31 @@ import { NextResponse, NextRequest } from 'next/server'
 
 const rate = process.env.RATE_LIMIT || ''
 
-const memory = new Map<string, { count: number; reset: number }>()
+export type RateRecord = { count: number; reset: number }
+
+const memory = new Map<string, RateRecord>()
+
+/** Past this many keys, a new key first sweeps out every expired entry. */
+export const MAX_KEYS = 10_000
+
+/** Deletes every entry whose window has ended. */
+export function pruneExpired(store: Map<string, RateRecord>, now: number) {
+  for (const [key, rec] of store) if (rec.reset < now) store.delete(key)
+}
+
+/** Counts one request for `key`; false once the window's limit is reached. */
+export function hit(store: Map<string, RateRecord>, key: string, now: number, cfg: { limit: number; windowMs: number }): boolean {
+  const rec = store.get(key)
+  if (!rec || rec.reset < now) {
+    if (rec) store.delete(key)
+    if (store.size >= MAX_KEYS) pruneExpired(store, now)
+    store.set(key, { count: 1, reset: now + cfg.windowMs })
+    return true
+  }
+  if (rec.count >= cfg.limit) return false
+  rec.count += 1
+  return true
+}
 
 function parseRate(input: string): { limit: number; windowMs: number } | null {
   if (!input) return null
@@ -49,21 +73,12 @@ export async function proxy(req: NextRequest) {
   const ip =
     req.headers.get('x-real-ip') || req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown'
   const key = `rl:${ip}`
-  const now = Date.now()
-
-  const rec = memory.get(key)
-  if (!rec || rec.reset < now) {
-    memory.set(key, { count: 1, reset: now + cfg.windowMs })
-    return NextResponse.next()
-  }
-  if (rec.count >= cfg.limit) {
+  if (!hit(memory, key, Date.now(), cfg)) {
     return new NextResponse(JSON.stringify({ error: 'Too Many Requests' }), {
       status: 429,
       headers: { 'content-type': 'application/json' },
     })
   }
-  rec.count += 1
-  memory.set(key, rec)
   return NextResponse.next()
 }
 
