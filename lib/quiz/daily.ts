@@ -31,7 +31,8 @@ for (const q of QUESTIONS) {
   cell.push(q)
   CELLS.set(key, cell)
 }
-for (const cell of CELLS.values()) cell.sort((a, b) => hash(a.id) - hash(b.id) || a.id.localeCompare(b.id))
+for (const cell of CELLS.values())
+  cell.sort((a, b) => hash(a.id) - hash(b.id) || a.id.localeCompare(b.id))
 
 export function cellOrder(category: CategoryId, level: number): Question[] {
   return CELLS.get(`${category}:${level}`) ?? []
@@ -52,7 +53,8 @@ export function dailyQuiz(date: Date): DailyQuiz {
   const ids: string[] = []
   for (let level = 1; level <= 5; level++) {
     const cell = cellOrder(dailyCategory(k, level), level)
-    if (cell.length === 0) throw new Error(`dailyQuiz: no level ${level} questions in ${dailyCategory(k, level)}`)
+    if (cell.length === 0)
+      throw new Error(`dailyQuiz: no level ${level} questions in ${dailyCategory(k, level)}`)
     ids.push(cell[mod(visit, cell.length)].id)
   }
   return { date: toISODate(date), ids }

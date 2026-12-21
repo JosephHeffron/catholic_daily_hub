@@ -8,11 +8,21 @@ const config = [
     rules: {
       '@next/next/no-img-element': 'off',
       'no-unused-vars': 'off',
-      '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
+      '@typescript-eslint/no-unused-vars': [
+        'error',
+        { argsIgnorePattern: '^_', varsIgnorePattern: '^_' },
+      ],
     },
   },
   {
-    ignores: ['.next/**', 'node_modules/**', 'coverage/**', 'tests/e2e/results/**', 'playwright-report/**', 'next-env.d.ts'],
+    ignores: [
+      '.next/**',
+      'node_modules/**',
+      'coverage/**',
+      'tests/e2e/results/**',
+      'playwright-report/**',
+      'next-env.d.ts',
+    ],
   },
 ]
 

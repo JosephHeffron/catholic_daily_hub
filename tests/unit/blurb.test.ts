@@ -1,5 +1,12 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { BLURBS_PER_HOUR, blurbFor, passageText, setBlurbClient, takeBudget, type ParseClient } from '@/lib/readings/blurb'
+import {
+  BLURBS_PER_HOUR,
+  blurbFor,
+  passageText,
+  setBlurbClient,
+  takeBudget,
+  type ParseClient,
+} from '@/lib/readings/blurb'
 import { withBlurbs } from '@/lib/adapters/readings'
 import type { ReadingRef } from '@/lib/types'
 import written from '@/data/readingBlurbs.json'
@@ -43,17 +50,28 @@ describe('passageText', () => {
 
 describe('blurbFor', () => {
   it('uses Claude’s summary of the Douay–Rheims passage', async () => {
-    const { client, parse } = fakeClient({ parsed_output: { blurb: 'God promises David  a lasting house.' } })
+    const { client, parse } = fakeClient({
+      parsed_output: { blurb: 'God promises David  a lasting house.' },
+    })
     setBlurbClient(client)
-    expect(await blurbFor('2 Samuel 7:1-3')).toEqual({ text: 'God promises David a lasting house.', source: 'ai' })
-    const req = (parse.mock.calls[0] as unknown[])[0] as { model: string; messages: { content: string }[] }
+    expect(await blurbFor('2 Samuel 7:1-3')).toEqual({
+      text: 'God promises David a lasting house.',
+      source: 'ai',
+    })
+    const req = (parse.mock.calls[0] as unknown[])[0] as {
+      model: string
+      messages: { content: string }[]
+    }
     expect(req.model).toBe('claude-haiku-5-5')
     expect(req.messages[0].content).toContain('Douay-Rheims')
     expect(req.messages[0].content).toContain('And it came to pass when the king sat in his house')
   })
 
   it('falls back to Challoner’s chapter summary without a key, on a refusal or on an error', async () => {
-    const want = { source: 'challoner', text: expect.stringMatching(/^God spoke of old by the prophets/) }
+    const want = {
+      source: 'challoner',
+      text: expect.stringMatching(/^God spoke of old by the prophets/),
+    }
     setBlurbClient(null)
     expect(await blurbFor('Hebrews 1:7-14')).toEqual(want)
     setBlurbClient(fakeClient({ stop_reason: 'refusal' }).client)
@@ -64,7 +82,9 @@ describe('blurbFor', () => {
 
   it('drops the Latin incipit from a Psalm’s summary', async () => {
     setBlurbClient(null)
-    expect((await blurbFor('Psalm 72:1-2, 12-13'))?.text).toMatch(/^A prophecy of the coming of Christ/)
+    expect((await blurbFor('Psalm 72:1-2, 12-13'))?.text).toMatch(
+      /^A prophecy of the coming of Christ/,
+    )
   })
 })
 
@@ -79,7 +99,7 @@ describe('withBlurbs', () => {
       { kind: 'gospel', label: 'Gospel', ref: 'Matthew 1:18-25' },
     ]
     const out = await withBlurbs(refs)
-    expect(out.map(r => Boolean(r.blurb))).toEqual([true, true, true, false, true])
+    expect(out.map((r) => Boolean(r.blurb))).toEqual([true, true, true, false, true])
   })
 })
 
@@ -89,7 +109,10 @@ describe('our written summaries (data/readingBlurbs.json)', () => {
   it('are used first, before Claude or Challoner', async () => {
     const { client, parse } = fakeClient({ parsed_output: { blurb: 'Not this one.' } })
     setBlurbClient(client)
-    expect(await blurbFor('Luke 1:5-25')).toEqual({ text: written['Luke 1:5-25' as keyof typeof written], source: 'ours' })
+    expect(await blurbFor('Luke 1:5-25')).toEqual({
+      text: written['Luke 1:5-25' as keyof typeof written],
+      source: 'ours',
+    })
     expect(parse).not.toHaveBeenCalled()
   })
 
@@ -104,7 +127,12 @@ describe('our written summaries (data/readingBlurbs.json)', () => {
   })
 
   it('are in our own words: no run of 8 words copied from the Douay–Rheims passage', () => {
-    const norm = (s: string) => s.toLowerCase().replace(/[^a-z ]+/g, ' ').split(/\s+/).filter(Boolean)
+    const norm = (s: string) =>
+      s
+        .toLowerCase()
+        .replace(/[^a-z ]+/g, ' ')
+        .split(/\s+/)
+        .filter(Boolean)
     const copied: string[] = []
     for (const [citation, text] of entries) {
       const source = ` ${norm(passageText(citation)!.verses.join(' ')).join(' ')} `
@@ -121,7 +149,9 @@ describe('our written summaries (data/readingBlurbs.json)', () => {
 describe('the hourly blurb budget', () => {
   it('lets exactly the hourly cap through when calls arrive together', async () => {
     const hour = new Date('2032-03-03T11:10:00Z')
-    const results = await Promise.all(Array.from({ length: BLURBS_PER_HOUR + 20 }, () => takeBudget(hour)))
+    const results = await Promise.all(
+      Array.from({ length: BLURBS_PER_HOUR + 20 }, () => takeBudget(hour)),
+    )
     expect(results.filter(Boolean)).toHaveLength(BLURBS_PER_HOUR)
   })
 })

@@ -12,7 +12,8 @@ export const revalidate = 900
 
 export const metadata = {
   title: 'Daily Catholic Quiz — Catholic Daily Hub',
-  description: 'Five questions a day on the Bible, the saints, prayers, Church history and more, from easy to very hard.',
+  description:
+    'Five questions a day on the Bible, the saints, prayers, Church history and more, from easy to very hard.',
 }
 
 /**
@@ -24,11 +25,11 @@ async function todaysQuestions(): Promise<{ date: string; questions: Question[] 
   const key = `quiz:daily:${quiz.date}`
   const cached = await cacheGet<string[]>(key).catch(() => null)
   const fromCache = cached?.map(questionById)
-  if (fromCache && fromCache.length === 5 && fromCache.every(q => q !== null)) {
+  if (fromCache && fromCache.length === 5 && fromCache.every((q) => q !== null)) {
     return { date: quiz.date, questions: fromCache as Question[] }
   }
   await cacheSet(key, quiz.ids, 2 * 24 * 3600).catch(() => {})
-  return { date: quiz.date, questions: quiz.ids.map(id => questionById(id) as Question) }
+  return { date: quiz.date, questions: quiz.ids.map((id) => questionById(id) as Question) }
 }
 
 export default async function QuizPage() {
@@ -37,8 +38,8 @@ export default async function QuizPage() {
     <div className="mx-auto max-w-2xl space-y-6">
       <PageHeader eyebrow="Quizzes" title="Daily Quiz">
         <p>
-          {longDate(date)} · Five questions, from easy to very hard. One try a day; the quiz changes at midnight
-          Eastern time. Want more?{' '}
+          {longDate(date)} · Five questions, from easy to very hard. One try a day; the quiz changes
+          at midnight Eastern time. Want more?{' '}
           <Link href="/learn" className="text-link underline hover:no-underline">
             Practice in Learn
           </Link>

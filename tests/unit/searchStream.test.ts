@@ -13,10 +13,15 @@ const streamOf = (...chunks: string[]) =>
 describe('reading the search stream', () => {
   it('emits each line, even when a line is split across chunks or has no final newline', async () => {
     const events: ParishSearchEvent[] = []
-    await readSearchStream(streamOf('{"type":"prog', 'ress","parishes":[]}\nnot json\n', '{"type":"done","parishes":[]}'), e =>
-      events.push(e),
+    await readSearchStream(
+      streamOf(
+        '{"type":"prog',
+        'ress","parishes":[]}\nnot json\n',
+        '{"type":"done","parishes":[]}',
+      ),
+      (e) => events.push(e),
     )
-    expect(events.map(e => e.type)).toEqual(['progress', 'done'])
+    expect(events.map((e) => e.type)).toEqual(['progress', 'done'])
   })
 
   it('counts pages of 20', () => {

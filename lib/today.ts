@@ -15,7 +15,16 @@ import { sources } from '@/lib/config/sources'
 import { toISODate } from '@/lib/utils/date'
 import type { TodayBundle } from '@/lib/types'
 
-export type BundleSection = 'liturgical' | 'readings' | 'saint' | 'hours' | 'history' | 'quote' | 'catechism' | 'novenas' | 'news'
+export type BundleSection =
+  | 'liturgical'
+  | 'readings'
+  | 'saint'
+  | 'hours'
+  | 'history'
+  | 'quote'
+  | 'catechism'
+  | 'novenas'
+  | 'news'
 
 export type BundleResult = {
   bundle: TodayBundle
@@ -33,7 +42,11 @@ export async function getTodayBundle(date: Date): Promise<BundleResult> {
   const iso = toISODate(date)
   const failed: BundleSection[] = []
 
-  async function section<T>(name: BundleSection, load: () => Promise<T>, fallback: () => T): Promise<T> {
+  async function section<T>(
+    name: BundleSection,
+    load: () => Promise<T>,
+    fallback: () => T,
+  ): Promise<T> {
     try {
       return await load()
     } catch {
@@ -42,24 +55,61 @@ export async function getTodayBundle(date: Date): Promise<BundleResult> {
     }
   }
 
-  const [liturgical, readings, saint, hours, history, quote, catechism, novenas, news] = await Promise.all([
-    section('liturgical', () => getLiturgical(date), () => ({ ...simpleLiturgicalDay(date), restricted: true })),
-    section('readings', () => getReadings(date), () => ({
-      date: iso,
-      refs: [],
-      reflection: 'The readings could not be loaded right now. Please try again later.',
-      link: usccbReadingsUrl(sources.readingsBase, date),
-      canDisplayFullText: false,
-      restricted: true,
-    })),
-    section('saint', () => getSaint(date), () => []),
-    section('hours', () => getHours(date), () => ({ date: iso, hours: [], restricted: true })),
-    section('history', () => getHistory(date), () => []),
-    section('quote', () => getQuote(date), () => ({ text: 'Pray, hope, and don’t worry.', author: 'St. Padre Pio' })),
-    section('catechism', () => getCatechism(date), () => ({ paragraph: '', restricted: true })),
-    section('novenas', () => getNovenas(date), () => []),
-    section('news', () => getNews(), () => []),
-  ])
+  const [liturgical, readings, saint, hours, history, quote, catechism, novenas, news] =
+    await Promise.all([
+      section(
+        'liturgical',
+        () => getLiturgical(date),
+        () => ({ ...simpleLiturgicalDay(date), restricted: true }),
+      ),
+      section(
+        'readings',
+        () => getReadings(date),
+        () => ({
+          date: iso,
+          refs: [],
+          reflection: 'The readings could not be loaded right now. Please try again later.',
+          link: usccbReadingsUrl(sources.readingsBase, date),
+          canDisplayFullText: false,
+          restricted: true,
+        }),
+      ),
+      section(
+        'saint',
+        () => getSaint(date),
+        () => [],
+      ),
+      section(
+        'hours',
+        () => getHours(date),
+        () => ({ date: iso, hours: [], restricted: true }),
+      ),
+      section(
+        'history',
+        () => getHistory(date),
+        () => [],
+      ),
+      section(
+        'quote',
+        () => getQuote(date),
+        () => ({ text: 'Pray, hope, and don’t worry.', author: 'St. Padre Pio' }),
+      ),
+      section(
+        'catechism',
+        () => getCatechism(date),
+        () => ({ paragraph: '', restricted: true }),
+      ),
+      section(
+        'novenas',
+        () => getNovenas(date),
+        () => [],
+      ),
+      section(
+        'news',
+        () => getNews(),
+        () => [],
+      ),
+    ])
 
   return {
     bundle: {

@@ -16,9 +16,13 @@ export async function POST(req: Request) {
   try {
     body = Body.parse(await req.json())
   } catch {
-    return NextResponse.json({ error: 'Send a question id and a choice from 0 to 3.' }, { status: 400, headers: NO_STORE })
+    return NextResponse.json(
+      { error: 'Send a question id and a choice from 0 to 3.' },
+      { status: 400, headers: NO_STORE },
+    )
   }
   const q = questionById(body.id)
-  if (!q) return NextResponse.json({ error: 'No such question.' }, { status: 404, headers: NO_STORE })
+  if (!q)
+    return NextResponse.json({ error: 'No such question.' }, { status: 404, headers: NO_STORE })
   return NextResponse.json(mark(q, body.choice), { headers: NO_STORE })
 }

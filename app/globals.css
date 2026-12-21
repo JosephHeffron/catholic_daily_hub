@@ -17,7 +17,8 @@
   }
   /* Cormorant is a display face, too thin below about 18px: large headings use it, small
      ones (h3 at text size, h4) use Inter. */
-  h1, h2 {
+  h1,
+  h2 {
     @apply font-serif font-semibold tracking-[-0.01em];
   }
   h3 {
@@ -45,68 +46,68 @@
 }
 
 @layer components {
-/* A card: a quiet panel on the ivory page, with a hairline border and no heavy shadow. */
-.card {
-  @apply bg-surface rounded-xl border border-line;
-  box-shadow: 0 1px 2px rgb(0 0 0 / 0.03);
-}
+  /* A card: a quiet panel on the ivory page, with a hairline border and no heavy shadow. */
+  .card {
+    @apply bg-surface rounded-xl border border-line;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.03);
+  }
 
-/* Small capitals above a heading ("Today", "Explore"). */
-.eyebrow {
-  @apply text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-muted;
-}
+  /* Small capitals above a heading ("Today", "Explore"). */
+  .eyebrow {
+    @apply text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-muted;
+  }
 
-/* A page's own title, and the line under it. */
-.page-title {
-  @apply font-serif text-4xl font-semibold leading-[1.05] text-balance sm:text-5xl;
-}
-/* The line straight after a page title gets room to breathe, whatever its own classes. */
-.page-title + p {
-  margin-top: 0.75rem;
-}
-.page-lede {
-  @apply mt-3 max-w-prose text-base text-soft sm:text-lg;
-}
+  /* A page's own title, and the line under it. */
+  .page-title {
+    @apply font-serif text-4xl font-semibold leading-[1.05] text-balance sm:text-5xl;
+  }
+  /* The line straight after a page title gets room to breathe, whatever its own classes. */
+  .page-title + p {
+    margin-top: 0.75rem;
+  }
+  .page-lede {
+    @apply mt-3 max-w-prose text-base text-soft sm:text-lg;
+  }
 
-/* A section's heading on a page: large serif with a short gold rule above it. */
-.section-title {
-  @apply font-serif text-3xl md:text-4xl font-semibold leading-tight;
-}
-.rule-gold {
-  @apply block h-px w-12 bg-gold;
-}
+  /* A section's heading on a page: large serif with a short gold rule above it. */
+  .section-title {
+    @apply font-serif text-3xl md:text-4xl font-semibold leading-tight;
+  }
+  .rule-gold {
+    @apply block h-px w-12 bg-gold;
+  }
 
-/* Long text pages (About, Privacy, Terms): a readable column with spaced headings and lists. */
-.longform {
-  @apply max-w-prose text-base leading-relaxed text-soft sm:text-[1.05rem];
-}
-.longform > * + * {
-  @apply mt-4;
-}
-.longform h2 {
-  @apply mt-10 font-serif text-3xl text-fg;
-}
-.longform ul {
-  @apply list-disc space-y-2 pl-6 marker:text-gold;
-}
-.longform a {
-  @apply text-link underline underline-offset-4 hover:no-underline;
-}
+  /* Long text pages (About, Privacy, Terms): a readable column with spaced headings and lists. */
+  .longform {
+    @apply max-w-prose text-base leading-relaxed text-soft sm:text-[1.05rem];
+  }
+  .longform > * + * {
+    @apply mt-4;
+  }
+  .longform h2 {
+    @apply mt-10 font-serif text-3xl text-fg;
+  }
+  .longform ul {
+    @apply list-disc space-y-2 pl-6 marker:text-gold;
+  }
+  .longform a {
+    @apply text-link underline underline-offset-4 hover:no-underline;
+  }
 
-/* Buttons and button-like links. */
-.btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors duration-150;
-}
-.btn-primary {
-  @apply btn bg-accent text-accent-ink hover:opacity-90;
-}
-.btn-ghost {
-  @apply btn border border-line bg-surface text-fg hover:bg-inset;
-}
-/* A link with an arrow, for "read more" and the like. */
-.more {
-  @apply inline-flex min-h-8 items-center gap-1 text-sm font-semibold text-link underline-offset-4 hover:underline;
-}
+  /* Buttons and button-like links. */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors duration-150;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-accent-ink hover:opacity-90;
+  }
+  .btn-ghost {
+    @apply btn border border-line bg-surface text-fg hover:bg-inset;
+  }
+  /* A link with an arrow, for "read more" and the like. */
+  .more {
+    @apply inline-flex min-h-8 items-center gap-1 text-sm font-semibold text-link underline-offset-4 hover:underline;
+  }
 }
 
 /* Calm motion: nothing moves for visitors who prefer less motion. */

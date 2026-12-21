@@ -5,8 +5,10 @@ import { createSerwistRoute } from '@serwist/turbopack'
 const revision = process.env.VERCEL_GIT_COMMIT_SHA ?? randomUUID()
 
 // Builds sw/sw.ts with esbuild and serves it (and its source map) under /serwist/.
-export const { dynamic, dynamicParams, revalidate, generateStaticParams, GET } = createSerwistRoute({
-  swSrc: 'sw/sw.ts',
-  additionalPrecacheEntries: [{ url: '/offline', revision }],
-  useNativeEsbuild: true,
-})
+export const { dynamic, dynamicParams, revalidate, generateStaticParams, GET } = createSerwistRoute(
+  {
+    swSrc: 'sw/sw.ts',
+    additionalPrecacheEntries: [{ url: '/offline', revision }],
+    useNativeEsbuild: true,
+  },
+)

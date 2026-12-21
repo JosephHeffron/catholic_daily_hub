@@ -41,7 +41,13 @@ describe('the shared cache', () => {
   })
 
   it('counts in memory without Redis', async () => {
-    for (const name of ['UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN', 'KV_REST_API_URL', 'KV_REST_API_TOKEN']) vi.stubEnv(name, '')
+    for (const name of [
+      'UPSTASH_REDIS_REST_URL',
+      'UPSTASH_REDIS_REST_TOKEN',
+      'KV_REST_API_URL',
+      'KV_REST_API_TOKEN',
+    ])
+      vi.stubEnv(name, '')
     const { cacheIncr } = await import('@/lib/utils/cache')
     const got = await Promise.all([1, 2, 3].map(() => cacheIncr('m', 60)))
     expect(got.sort()).toEqual([1, 2, 3])
@@ -60,7 +66,13 @@ describe('the shared cache', () => {
   })
 
   it('stays in memory without either pair', async () => {
-    for (const name of ['UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN', 'KV_REST_API_URL', 'KV_REST_API_TOKEN']) vi.stubEnv(name, '')
+    for (const name of [
+      'UPSTASH_REDIS_REST_URL',
+      'UPSTASH_REDIS_REST_TOKEN',
+      'KV_REST_API_URL',
+      'KV_REST_API_TOKEN',
+    ])
+      vi.stubEnv(name, '')
     const { cacheGet, cacheSet } = await import('@/lib/utils/cache')
     await cacheSet('k', 2, 60)
     expect(await cacheGet('k')).toBe(2)

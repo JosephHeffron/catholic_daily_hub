@@ -15,7 +15,9 @@ describe('US days of fasting and abstinence', () => {
   })
 
   it('the Fridays of Lent are days of abstinence', () => {
-    const fridays = [12, 19, 26].map(d => label(2027, 2, d)).concat([5, 12].map(d => label(2027, 3, d)))
+    const fridays = [12, 19, 26]
+      .map((d) => label(2027, 2, d))
+      .concat([5, 12].map((d) => label(2027, 3, d)))
     expect(fridays).toEqual(Array(5).fill('Abstinence'))
     expect(fastingFor(new Date(2027, 1, 12))).toMatchObject({ fast: false, abstinence: true })
   })
@@ -37,27 +39,31 @@ describe('month calendar', () => {
     const feb = monthCalendar(2027, 2)
     expect(feb).toHaveLength(28)
     expect(feb[0]).toMatchObject({ date: '2027-02-01', day: 1, weekday: 1 })
-    const ash = feb.find(d => d.date === '2027-02-10')!
+    const ash = feb.find((d) => d.date === '2027-02-10')!
     expect(ash).toMatchObject({ seasonStart: 'Lent', fasting: { label: 'Fast and abstinence' } })
     expect(ash.liturgical.color).toBe('violet')
-    expect(feb.filter(d => d.seasonStart)).toHaveLength(1)
-    expect(feb.filter(d => d.fasting).map(d => d.day)).toEqual([10, 12, 19, 26])
+    expect(feb.filter((d) => d.seasonStart)).toHaveLength(1)
+    expect(feb.filter((d) => d.fasting).map((d) => d.day)).toEqual([10, 12, 19, 26])
 
     const dec = monthCalendar(2026, 12)
-    expect(dec.filter(d => d.holyDay).map(d => d.date)).toEqual(['2026-12-08', '2026-12-25'])
-    expect(dec.filter(d => d.seasonStart).map(d => `${d.day} ${d.seasonStart}`)).toEqual(['25 Christmas'])
+    expect(dec.filter((d) => d.holyDay).map((d) => d.date)).toEqual(['2026-12-08', '2026-12-25'])
+    expect(dec.filter((d) => d.seasonStart).map((d) => `${d.day} ${d.seasonStart}`)).toEqual([
+      '25 Christmas',
+    ])
     expect(dec[24].liturgical.season).toBe('Christmas')
   })
 
   it('marks a season that begins on the first of the month', () => {
     // Advent 2026 begins on Sunday, November 29; Christmas on December 25.
     const nov = monthCalendar(2026, 11)
-    expect(nov.filter(d => d.seasonStart).map(d => `${d.day} ${d.seasonStart}`)).toEqual(['29 Advent'])
+    expect(nov.filter((d) => d.seasonStart).map((d) => `${d.day} ${d.seasonStart}`)).toEqual([
+      '29 Advent',
+    ])
   })
 
   it('leaves out holy days without the obligation', () => {
     // All Saints 2027 is a Monday, so not of obligation.
-    expect(monthCalendar(2027, 11).filter(d => d.holyDay)).toEqual([])
+    expect(monthCalendar(2027, 11).filter((d) => d.holyDay)).toEqual([])
   })
 })
 
@@ -65,7 +71,14 @@ describe('month paths', () => {
   it('parses strictly and within the supported years', () => {
     expect(parseMonth('2026', '12')).toEqual({ year: 2026, month: 12 })
     expect(parseMonth('2026', '1')).toEqual({ year: 2026, month: 1 })
-    for (const [y, m] of [['2026', '13'], ['2026', '0'], ['26', '1'], ['2026', 'ab'], ['1899', '12'], ['2200', '1']]) {
+    for (const [y, m] of [
+      ['2026', '13'],
+      ['2026', '0'],
+      ['26', '1'],
+      ['2026', 'ab'],
+      ['1899', '12'],
+      ['2200', '1'],
+    ]) {
       expect(parseMonth(y, m)).toBeNull()
     }
   })
@@ -80,20 +93,20 @@ describe('month paths', () => {
   })
 
   it('the sitemap lists 25 months around today', () => {
-    const months = sitemap().filter(e => /\/calendar\/\d{4}\/\d{2}$/.test(e.url))
+    const months = sitemap().filter((e) => /\/calendar\/\d{4}\/\d{2}$/.test(e.url))
     expect(months).toHaveLength(25)
-    expect(sitemap().filter(e => e.url.includes('/rosary/'))).toHaveLength(4)
+    expect(sitemap().filter((e) => e.url.includes('/rosary/'))).toHaveLength(4)
   })
 })
 
 describe('isMarked', () => {
   it('leaves out plain weekdays and keeps celebrations, fasts and season starts', () => {
     const days = monthCalendar(2027, 2)
-    const marked = days.filter(isMarked).map(d => d.day)
+    const marked = days.filter(isMarked).map((d) => d.day)
     expect(marked).toContain(10) // Ash Wednesday
     expect(marked).toContain(12) // a Friday of Lent (abstinence)
     expect(marked).toContain(7) // a Sunday
     expect(marked).not.toContain(1) // Monday of the 5th week in Ordinary Time
-    for (const d of days.filter(d => !isMarked(d))) expect(d.liturgical.rank).toBe('feria')
+    for (const d of days.filter((d) => !isMarked(d))) expect(d.liturgical.rank).toBe('feria')
   })
 })

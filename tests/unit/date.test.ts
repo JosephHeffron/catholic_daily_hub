@@ -1,5 +1,15 @@
 import { describe, it, expect } from 'vitest'
-import { MAX_YEAR, MIN_YEAR, inSiteRange, parseCalendarDate, parseISODate, parseSiteDate, todayInZone, toISODate, isValidTimeZone } from '@/lib/utils/date'
+import {
+  MAX_YEAR,
+  MIN_YEAR,
+  inSiteRange,
+  parseCalendarDate,
+  parseISODate,
+  parseSiteDate,
+  todayInZone,
+  toISODate,
+  isValidTimeZone,
+} from '@/lib/utils/date'
 
 describe('todayInZone', () => {
   it('11 pm in New York is still the same New York day (UTC is already tomorrow)', () => {
@@ -9,12 +19,18 @@ describe('todayInZone', () => {
   })
 
   it('rolls over at local midnight, including during daylight saving time', () => {
-    expect(toISODate(todayInZone('America/New_York', new Date('2026-07-04T03:59:00Z')))).toBe('2026-07-03')
-    expect(toISODate(todayInZone('America/New_York', new Date('2026-07-04T04:00:00Z')))).toBe('2026-07-04')
+    expect(toISODate(todayInZone('America/New_York', new Date('2026-07-04T03:59:00Z')))).toBe(
+      '2026-07-03',
+    )
+    expect(toISODate(todayInZone('America/New_York', new Date('2026-07-04T04:00:00Z')))).toBe(
+      '2026-07-04',
+    )
   })
 
   it('works for zones ahead of UTC', () => {
-    expect(toISODate(todayInZone('Asia/Manila', new Date('2026-12-17T20:00:00Z')))).toBe('2026-12-18')
+    expect(toISODate(todayInZone('Asia/Manila', new Date('2026-12-17T20:00:00Z')))).toBe(
+      '2026-12-18',
+    )
   })
 })
 

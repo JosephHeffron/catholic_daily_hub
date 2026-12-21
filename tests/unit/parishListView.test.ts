@@ -40,8 +40,10 @@ describe('matchesName', () => {
 
 describe('viewParishes', () => {
   it('sorts nearest first by default, and A–Z by name on request', () => {
-    expect(viewParishes(list, '', 'distance').map(x => x.distanceMiles)).toEqual([0.8, 1.9, 2.4, 3.1, 5])
-    expect(viewParishes(list, '', 'name').map(x => x.name)).toEqual([
+    expect(viewParishes(list, '', 'distance').map((x) => x.distanceMiles)).toEqual([
+      0.8, 1.9, 2.4, 3.1, 5,
+    ])
+    expect(viewParishes(list, '', 'name').map((x) => x.name)).toEqual([
       'Holy Name Church',
       // St. and Saint sort together.
       'St. Monica–St. George',
@@ -53,7 +55,7 @@ describe('viewParishes', () => {
 
   it('filters, then sorts, without changing the list it was given', () => {
     const copy = [...list]
-    expect(viewParishes(list, 'peter', 'distance').map(x => x.distanceMiles)).toEqual([1.9, 5])
+    expect(viewParishes(list, 'peter', 'distance').map((x) => x.distanceMiles)).toEqual([1.9, 5])
     expect(list).toEqual(copy)
   })
 })

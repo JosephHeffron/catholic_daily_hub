@@ -25,7 +25,16 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     // A score someone shared, not a page to find in search.
     robots: { index: false, follow: true },
     // A page's openGraph replaces the layout's, so the site name and type are given again.
-    openGraph: { type: 'website', siteName: SITE_NAME, title, description, url: scorePath(date, marks.map(correct => ({ correct }))) },
+    openGraph: {
+      type: 'website',
+      siteName: SITE_NAME,
+      title,
+      description,
+      url: scorePath(
+        date,
+        marks.map((correct) => ({ correct })),
+      ),
+    },
     twitter: { title, description },
   }
 }

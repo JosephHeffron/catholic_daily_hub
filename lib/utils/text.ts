@@ -1,5 +1,23 @@
 /** Words that end in a full stop without ending the sentence ("St. Lucy", "Mt 5:3"). */
-const ABBREVIATIONS = new Set(['St', 'Sts', 'Bl', 'Fr', 'Mt', 'Mk', 'Lk', 'Jn', 'Dr', 'Mr', 'Mrs', 'c', 'ca', 'cf', 'vs', 'no', 'Ven'])
+const ABBREVIATIONS = new Set([
+  'St',
+  'Sts',
+  'Bl',
+  'Fr',
+  'Mt',
+  'Mk',
+  'Lk',
+  'Jn',
+  'Dr',
+  'Mr',
+  'Mrs',
+  'c',
+  'ca',
+  'cf',
+  'vs',
+  'no',
+  'Ven',
+])
 
 /**
  * The first sentence of `text`, cut at a word and ended with "…" if it is longer

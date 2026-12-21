@@ -2,7 +2,15 @@ export type LiturgicalDay = {
   date: string
   season: string
   week?: number
-  rank: 'feria' | 'commemoration' | 'optional memorial' | 'memorial' | 'feast' | 'sunday' | 'solemnity' | 'triduum'
+  rank:
+    | 'feria'
+    | 'commemoration'
+    | 'optional memorial'
+    | 'memorial'
+    | 'feast'
+    | 'sunday'
+    | 'solemnity'
+    | 'triduum'
   color: 'green' | 'white' | 'red' | 'violet' | 'rose' | 'black'
   celebrations: { title: string; type?: string }[]
   /** Sunday lectionary cycle, e.g. "Year B". */

@@ -22,7 +22,7 @@ export const HIDEABLE_CARDS = [
 
 export type CardId = (typeof HIDEABLE_CARDS)[number]['id']
 
-const IDS = new Set<string>(HIDEABLE_CARDS.map(c => c.id))
+const IDS = new Set<string>(HIDEABLE_CARDS.map((c) => c.id))
 
 /** The stored list, keeping only known card ids (in the order above, without repeats). */
 export function parseHidden(raw: string | null): CardId[] {
@@ -31,7 +31,7 @@ export function parseHidden(raw: string | null): CardId[] {
     const list: unknown = JSON.parse(raw)
     if (!Array.isArray(list)) return []
     const wanted = new Set(list.filter((id): id is string => typeof id === 'string' && IDS.has(id)))
-    return HIDEABLE_CARDS.map(c => c.id).filter(id => wanted.has(id))
+    return HIDEABLE_CARDS.map((c) => c.id).filter((id) => wanted.has(id))
   } catch {
     return []
   }
@@ -39,11 +39,13 @@ export function parseHidden(raw: string | null): CardId[] {
 
 /** One rule per card: `html[data-hide~="news"] [data-card="news"]{display:none}`. */
 export function hideCss(): string {
-  return HIDEABLE_CARDS.map(c => `html[data-hide~="${c.id}"] [data-card="${c.id}"]{display:none}`).join('')
+  return HIDEABLE_CARDS.map(
+    (c) => `html[data-hide~="${c.id}"] [data-card="${c.id}"]{display:none}`,
+  ).join('')
 }
 
 /**
  * Runs in <head> before the body paints. It sets only data-hide on <html>, from known ids,
  * and does nothing if storage is unavailable.
  */
-export const HIDE_SCRIPT = `try{var k=${JSON.stringify(HIDEABLE_CARDS.map(c => c.id))},h=JSON.parse(localStorage.getItem(${JSON.stringify(HIDDEN_KEY)})||"[]");if(Array.isArray(h)){h=h.filter(function(i){return k.indexOf(i)>=0});if(h.length)document.documentElement.setAttribute("data-hide",h.join(" "))}}catch(e){}`
+export const HIDE_SCRIPT = `try{var k=${JSON.stringify(HIDEABLE_CARDS.map((c) => c.id))},h=JSON.parse(localStorage.getItem(${JSON.stringify(HIDDEN_KEY)})||"[]");if(Array.isArray(h)){h=h.filter(function(i){return k.indexOf(i)>=0});if(h.length)document.documentElement.setAttribute("data-hide",h.join(" "))}}catch(e){}`

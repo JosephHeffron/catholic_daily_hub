@@ -1,10 +1,21 @@
 import { describe, expect, it, vi, afterEach } from 'vitest'
-import { EMBED_TILES, embedHtml, embedSnippet, escapeHtml, parseEmbedOptions, type EmbedData } from '@/lib/embed/today'
+import {
+  EMBED_TILES,
+  embedHtml,
+  embedSnippet,
+  escapeHtml,
+  parseEmbedOptions,
+  type EmbedData,
+} from '@/lib/embed/today'
 import { copyText } from '@/lib/clipboard'
 
 const data: EmbedData = {
   dateLabel: 'Friday, December 18, 2026',
-  liturgical: { season: 'Advent', color: 'violet', celebrations: [{ title: 'Friday of the Third Week of Advent' }] },
+  liturgical: {
+    season: 'Advent',
+    color: 'violet',
+    celebrations: [{ title: 'Friday of the Third Week of Advent' }],
+  },
   saint: 'Saint <Flannán>',
   gospel: 'Matthew 1:18-25',
   readingsLink: 'https://bible.usccb.org/bible/readings/121826.cfm',
@@ -14,14 +25,20 @@ const data: EmbedData = {
 
 describe('parseEmbedOptions', () => {
   it('defaults to every tile and the visitor’s scheme', () => {
-    expect(parseEmbedOptions(new URLSearchParams(''))).toEqual({ tiles: [...EMBED_TILES], theme: 'auto' })
+    expect(parseEmbedOptions(new URLSearchParams(''))).toEqual({
+      tiles: [...EMBED_TILES],
+      theme: 'auto',
+    })
   })
   it('keeps only known tiles, in our order, once each', () => {
     const o = parseEmbedOptions(new URLSearchParams('tiles=quiz, SAINT,bogus,quiz&theme=dark'))
     expect(o).toEqual({ tiles: ['saint', 'quiz'], theme: 'dark' })
   })
   it('ignores an unknown theme and an empty tile list', () => {
-    expect(parseEmbedOptions(new URLSearchParams('tiles=,,x&theme=purple'))).toEqual({ tiles: [...EMBED_TILES], theme: 'auto' })
+    expect(parseEmbedOptions(new URLSearchParams('tiles=,,x&theme=purple'))).toEqual({
+      tiles: [...EMBED_TILES],
+      theme: 'auto',
+    })
   })
 })
 
@@ -29,7 +46,9 @@ describe('embedHtml', () => {
   const all = embedHtml(data, { tiles: [...EMBED_TILES], theme: 'auto' })
 
   it('escapes every value', () => {
-    expect(escapeHtml(`<a href="x">'&'</a>`)).toBe('&lt;a href=&quot;x&quot;&gt;&#39;&amp;&#39;&lt;/a&gt;')
+    expect(escapeHtml(`<a href="x">'&'</a>`)).toBe(
+      '&lt;a href=&quot;x&quot;&gt;&#39;&amp;&#39;&lt;/a&gt;',
+    )
     expect(all).toContain('Saint &lt;Flannán&gt;')
     expect(all).toContain('&amp; for what?')
     expect(all).not.toContain('<Flannán>')
@@ -58,15 +77,24 @@ describe('embedHtml', () => {
   })
 
   it('leaves out the saint when there is none, or it is the day itself', () => {
-    expect(embedHtml({ ...data, saint: undefined }, { tiles: ['saint'], theme: 'auto' })).not.toContain('Saint of the day')
-    expect(embedHtml({ ...data, saint: 'Friday of the Third Week of Advent' }, { tiles: ['saint'], theme: 'auto' })).not.toContain('Saint of the day')
+    expect(
+      embedHtml({ ...data, saint: undefined }, { tiles: ['saint'], theme: 'auto' }),
+    ).not.toContain('Saint of the day')
+    expect(
+      embedHtml(
+        { ...data, saint: 'Friday of the Third Week of Advent' },
+        { tiles: ['saint'], theme: 'auto' },
+      ),
+    ).not.toContain('Saint of the day')
   })
 })
 
 describe('embedSnippet', () => {
   it('is a plain iframe to /embed/today, with options only when they differ', () => {
     const s = embedSnippet(data.base, { tiles: [...EMBED_TILES], theme: 'auto' })
-    expect(s).toMatch(/^<iframe src="https:\/\/catholicdailyhub\.vercel\.app\/embed\/today" title="[^"]+"/)
+    expect(s).toMatch(
+      /^<iframe src="https:\/\/catholicdailyhub\.vercel\.app\/embed\/today" title="[^"]+"/,
+    )
     const t = embedSnippet(data.base, { tiles: ['saint', 'quiz'], theme: 'dark' })
     expect(t).toContain('/embed/today?tiles=saint%2Cquiz&theme=dark')
   })

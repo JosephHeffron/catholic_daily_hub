@@ -14,10 +14,21 @@ import type { HistoryEvent, TodayBundle } from '@/lib/types'
 /** How many days the feed lists, ending today. */
 export const FEED_DAYS = 7
 
-const TITLE_DATE = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
+const TITLE_DATE = new Intl.DateTimeFormat('en-US', {
+  weekday: 'long',
+  month: 'long',
+  day: 'numeric',
+  year: 'numeric',
+  timeZone: 'UTC',
+})
 
 export function escapeXml(s: string): string {
-  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;')
+  return s
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;')
 }
 
 const pad = (n: number) => String(n).padStart(2, '0')
@@ -44,12 +55,12 @@ export function feedItem(date: Date, base: string): FeedItem {
   const e = escapeXml
 
   const parts = [
-    `<p>${day.celebrations.map(c => e(c.title) + (c.type ? ` <em>(${e(c.type)})</em>` : '')).join('<br/>')}</p>`,
+    `<p>${day.celebrations.map((c) => e(c.title) + (c.type ? ` <em>(${e(c.type)})</em>` : '')).join('<br/>')}</p>`,
     `<p>${e(day.season)}, liturgical colour ${e(day.color)}${day.cycle ? `; Sunday readings ${e(day.cycle)}` : ''}. Rosary: the ${e(rosarySetForDate(date, day.season))} Mysteries.</p>`,
     `<p><a href="${e(usccbReadingsUrl(sources.readingsBase, date))}">The day’s Mass readings at USCCB</a></p>`,
     `<p>“${e(quote.text)}” — ${e(quote.author)}${quote.source ? `, ${e(quote.source)}` : ''}</p>`,
     ccc.paragraph ? `<p>${e(ccc.paragraph)} (our summary of CCC ${e(ccc.number ?? '')})</p>` : '',
-    ...events.map(h => `<p>${e(historyLabel(h, date))}: ${e(h.text)}</p>`),
+    ...events.map((h) => `<p>${e(historyLabel(h, date))}: ${e(h.text)}</p>`),
   ]
 
   return {
@@ -76,7 +87,7 @@ export function buildFeed(today: Date, base: string): string {
 <lastBuildDate>${items[0].pubDate}</lastBuildDate>
 ${items
   .map(
-    i => `<item>
+    (i) => `<item>
 <title>${e(i.title)}</title>
 <link>${e(i.link)}</link>
 <guid isPermaLink="true">${e(i.link)}</guid>

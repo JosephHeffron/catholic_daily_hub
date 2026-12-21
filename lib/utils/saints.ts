@@ -1,10 +1,13 @@
 // Helpers for turning calendar celebration names into saint names and source links.
 
 const ROLE =
-  "(?:Popes?|Priests?|Bishops?|Martyrs?|Virgins?|Doctors?(?: of the Church)?|Abbots?|Abbess|Religious|Deacons?|Apostles?|Evangelists?|Hermits?|Monks?|Nuns?|Founders?|Missionar(?:y|ies)|Archangels|Widow|Married Couple|Lay(?:man|woman|people)?|The First Martyr|Patron(?:ess)? of \\w+)"
+  '(?:Popes?|Priests?|Bishops?|Martyrs?|Virgins?|Doctors?(?: of the Church)?|Abbots?|Abbess|Religious|Deacons?|Apostles?|Evangelists?|Hermits?|Monks?|Nuns?|Founders?|Missionar(?:y|ies)|Archangels|Widow|Married Couple|Lay(?:man|woman|people)?|The First Martyr|Patron(?:ess)? of \\w+)'
 
 // ", Bishop and Doctor", ", Pope, and" (when another name follows), ", Patron of Europe" …
-const ROLE_SUFFIX = new RegExp(`,\\s*(?:and\\s+)?${ROLE}(?:,?\\s+(?:and\\s+)?${ROLE})*(?=,|$|\\s+and\\s)`, 'i')
+const ROLE_SUFFIX = new RegExp(
+  `,\\s*(?:and\\s+)?${ROLE}(?:,?\\s+(?:and\\s+)?${ROLE})*(?=,|$|\\s+and\\s)`,
+  'i',
+)
 
 /**
  * The short name of a celebration, without the roles the calendar appends:
@@ -13,11 +16,14 @@ const ROLE_SUFFIX = new RegExp(`,\\s*(?:and\\s+)?${ROLE}(?:,?\\s+(?:and\\s+)?${R
  */
 export function shortCelebrationName(name: string): string {
   let s = name.replace(/^The\s+/i, '').trim()
-  for (let prev = ''; prev !== s; ) {
+  for (let prev = ''; prev !== s;) {
     prev = s
     s = s.replace(ROLE_SUFFIX, '')
   }
-  return s.replace(/,\s+and\s+/g, ' and ').replace(/\s{2,}/g, ' ').trim()
+  return s
+    .replace(/,\s+and\s+/g, ' and ')
+    .replace(/\s{2,}/g, ' ')
+    .trim()
 }
 
 /** Saints, the blessed, and titles of Our Lady. */
@@ -79,7 +85,10 @@ export function wikipediaCandidates(name: string): string[] {
 
 /** First sentences of an excerpt, cut at a sentence end, at most `max` characters. */
 export function excerpt(text: string, max = 400): string {
-  const sentences = text.replace(/\s+/g, ' ').trim().split(/(?<=[.!?])\s+(?=[A-Z])/)
+  const sentences = text
+    .replace(/\s+/g, ' ')
+    .trim()
+    .split(/(?<=[.!?])\s+(?=[A-Z])/)
   let out = ''
   for (const s of sentences) {
     if (out && out.length + 1 + s.length > max) break
@@ -89,7 +98,16 @@ export function excerpt(text: string, max = 400): string {
   return out.length > max ? `${out.slice(0, max - 1).trimEnd()}…` : out
 }
 
-const HTML_ENTITIES: Record<string, string> = { amp: '&', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', ndash: '–', mdash: '—' }
+const HTML_ENTITIES: Record<string, string> = {
+  amp: '&',
+  quot: '"',
+  apos: "'",
+  nbsp: ' ',
+  rsquo: '’',
+  lsquo: '‘',
+  ndash: '–',
+  mdash: '—',
+}
 
 /**
  * The saints Vatican News names for a date: the headings of its saints page
@@ -100,7 +118,11 @@ export function parseVaticanSaints(html: string, max = 4): string[] {
   for (const m of html.matchAll(/<div class="section__head">\s*<h2[^>]*>([\s\S]*?)<\/h2>/g)) {
     const name = m[1]
       .replace(/<[^>]*>/g, ' ')
-      .replace(/&(#\d+|[a-z]+);/gi, (e, n: string) => (n[0] === '#' ? String.fromCodePoint(Number(n.slice(1))) : (HTML_ENTITIES[n.toLowerCase()] ?? e)))
+      .replace(/&(#\d+|[a-z]+);/gi, (e, n: string) =>
+        n[0] === '#'
+          ? String.fromCodePoint(Number(n.slice(1)))
+          : (HTML_ENTITIES[n.toLowerCase()] ?? e),
+      )
       .replace(/\s+/g, ' ')
       .trim()
     if (name && name.length <= 120 && !names.includes(name)) names.push(name)

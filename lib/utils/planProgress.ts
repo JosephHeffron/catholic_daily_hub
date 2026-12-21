@@ -12,7 +12,9 @@ export function parseProgress(raw: string | null, total: number): number[] {
   try {
     const list: unknown = JSON.parse(raw)
     if (!Array.isArray(list)) return []
-    return [...new Set(list.filter((n): n is number => Number.isInteger(n) && n >= 1 && n <= total))].sort((a, b) => a - b)
+    return [
+      ...new Set(list.filter((n): n is number => Number.isInteger(n) && n >= 1 && n <= total)),
+    ].sort((a, b) => a - b)
   } catch {
     return []
   }
@@ -20,5 +22,5 @@ export function parseProgress(raw: string | null, total: number): number[] {
 
 /** The ticks with `day` added or removed. */
 export function toggleDay(done: number[], day: number): number[] {
-  return done.includes(day) ? done.filter(d => d !== day) : [...done, day].sort((a, b) => a - b)
+  return done.includes(day) ? done.filter((d) => d !== day) : [...done, day].sort((a, b) => a - b)
 }

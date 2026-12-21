@@ -17,14 +17,26 @@ export function isChallengePage(html: string): boolean {
   return /<title>\s*Checking connection\s*<\/title>/i.test(html)
 }
 
-const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘' }
+const ENTITIES: Record<string, string> = {
+  amp: '&',
+  lt: '<',
+  gt: '>',
+  quot: '"',
+  apos: "'",
+  nbsp: ' ',
+  ndash: '–',
+  mdash: '—',
+  rsquo: '’',
+  lsquo: '‘',
+}
 
 function text(html: string): string {
   return html
     .replace(/<[^>]*>/g, ' ')
     .replace(/&(#x?[0-9a-f]+|[a-z]+);/gi, (m, e: string) => {
       if (e[0] === '#') {
-        const code = e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10)
+        const code =
+          e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10)
         return Number.isFinite(code) ? String.fromCodePoint(code) : m
       }
       return ENTITIES[e.toLowerCase()] ?? m
@@ -35,7 +47,10 @@ function text(html: string): string {
 
 function kindOf(label: string): ReadingRef['kind'] | null {
   // "At the Mass - Reading I", "At the Procession with Palms - Gospel"
-  const l = label.replace(/^.*\s[-–—]\s/, '').trim().toLowerCase()
+  const l = label
+    .replace(/^.*\s[-–—]\s/, '')
+    .trim()
+    .toLowerCase()
   if (/^reading (1|i)$/.test(l)) return 'first'
   if (/^reading (2|ii)$/.test(l)) return 'second'
   if (/^(reading\b|epistle)/.test(l)) return 'reading'
@@ -51,14 +66,20 @@ export type ParsedReadings = Pick<MassReadings, 'title' | 'lectionary' | 'refs' 
  * Parse a readings page. Returns null when the page is not a readings page at all
  * (a bot check, an error page, a redesign), so the caller can fall back to the link.
  */
-export function parseReadingsPage(html: string, base = 'https://bible.usccb.org'): ParsedReadings | null {
+export function parseReadingsPage(
+  html: string,
+  base = 'https://bible.usccb.org',
+): ParsedReadings | null {
   if (isChallengePage(html)) return null
-  const head = /<h1 class="title-page">[\s\S]*?<h2>([\s\S]*?)<\/h2>(?:\s*<p>\s*Lectionary:\s*([^<]*)<\/p>)?/.exec(html)
+  const head =
+    /<h1 class="title-page">[\s\S]*?<h2>([\s\S]*?)<\/h2>(?:\s*<p>\s*Lectionary:\s*([^<]*)<\/p>)?/.exec(
+      html,
+    )
   if (!head) return null
 
   const refs: ReadingRef[] = []
   const section = /<h3 class="name">([\s\S]*?)<\/h3>\s*<p class="address">([\s\S]*?)<\/p>/g
-  for (let m; (m = section.exec(html)); ) {
+  for (let m; (m = section.exec(html));) {
     const label = text(m[1])
     const ref = text(m[2])
     // A citation always has a chapter number; the Alleluia's empty link leaves only markup debris.
@@ -75,9 +96,9 @@ export function parseReadingsPage(html: string, base = 'https://bible.usccb.org'
   // Other readings for the day (the Masses of Christmas, a memorial's proper readings).
   const alternatives: { title: string; link: string }[] = []
   const item = /<a href="([^"]*\/bible\/readings\/[^"]+\.cfm)" class="item"[^>]*>([\s\S]*?)<\/a>/g
-  for (let m; (m = item.exec(html)); ) {
+  for (let m; (m = item.exec(html));) {
     const link = new URL(m[1], base).toString()
-    if (!alternatives.some(a => a.link === link)) alternatives.push({ title: text(m[2]), link })
+    if (!alternatives.some((a) => a.link === link)) alternatives.push({ title: text(m[2]), link })
   }
 
   return {

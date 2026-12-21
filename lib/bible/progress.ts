@@ -12,7 +12,9 @@ export function parseLastRead(raw: string | null): LastRead | null {
   try {
     const v = JSON.parse(raw) as LastRead
     const book = typeof v?.book === 'string' ? bookBySlug(v.book) : null
-    return book && Number.isInteger(v.chapter) && v.chapter >= 1 && v.chapter <= book.chapters ? { book: book.slug, chapter: v.chapter } : null
+    return book && Number.isInteger(v.chapter) && v.chapter >= 1 && v.chapter <= book.chapters
+      ? { book: book.slug, chapter: v.chapter }
+      : null
   } catch {
     return null
   }

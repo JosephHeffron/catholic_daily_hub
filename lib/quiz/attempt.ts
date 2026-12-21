@@ -10,7 +10,8 @@ export type Answered = Marked & { id: string; choice: number; question: string; 
 export type Attempt = { date: string; ids: string[]; answers: Answered[] }
 
 const isStr = (v: unknown): v is string => typeof v === 'string'
-const isIndex = (v: unknown): v is number => Number.isInteger(v) && (v as number) >= 0 && (v as number) <= 3
+const isIndex = (v: unknown): v is number =>
+  Number.isInteger(v) && (v as number) >= 0 && (v as number) <= 3
 
 function parseAnswer(v: unknown): Answered | null {
   if (!v || typeof v !== 'object') return null
@@ -49,11 +50,15 @@ export function parseAttempt(raw: unknown): Attempt | null {
 }
 
 export function score(answers: readonly Answered[]): number {
-  return answers.filter(a => a.correct).length
+  return answers.filter((a) => a.correct).length
 }
 
 /** Today's attempt from storage, if it belongs to this date and quiz (or is already finished). */
-export function attemptFor(stored: Attempt | null, date: string, ids: readonly string[]): Attempt | null {
+export function attemptFor(
+  stored: Attempt | null,
+  date: string,
+  ids: readonly string[],
+): Attempt | null {
   if (!stored || stored.date !== date) return null
   const same = stored.ids.length === ids.length && stored.ids.every((id, i) => id === ids[i])
   // A deploy that changed today's questions keeps a finished result, and restarts an unfinished one.

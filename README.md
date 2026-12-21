@@ -26,15 +26,15 @@ Prereqs: Node 22.x, npm (pnpm optional)
 
 Copy .env.example to .env.local and set values for your environment:
 
-- SITE_TIMEZONE=       # IANA zone that decides what "today" is (default America/New_York)
-- CRON_SECRET=         # required in production for the daily refresh (see below)
-- RATE_LIMIT=          # e.g., "100/m" to enable per-IP rate limiting on /api/* (optional)
-- UPSTASH_REDIS_REST_URL= / UPSTASH_REDIS_REST_TOKEN=  # optional; shared cache across instances
+- SITE_TIMEZONE= # IANA zone that decides what "today" is (default America/New_York)
+- CRON_SECRET= # required in production for the daily refresh (see below)
+- RATE_LIMIT= # e.g., "100/m" to enable per-IP rate limiting on /api/* (optional)
+- UPSTASH_REDIS_REST_URL= / UPSTASH_REDIS_REST_TOKEN= # optional; shared cache across instances
 - SOURCE_READINGS_BASE_URL=https://bible.usccb.org
 - SOURCE_HOURS_BASE_URL=https://universalis.com
-- SITE_URL=            # absolute links in metadata, sitemap and RSS (default https://catholicdailyhub.vercel.app)
-- SENTRY_DSN=          # optional; when set, server errors are reported to Sentry (no visitor data)
-- ANTHROPIC_API_KEY=   # optional; /parishes reads Mass times, and the readings card writes its blurbs, with Claude (without it: pattern matching for times, Challoner’s chapter summaries for blurbs)
+- SITE_URL= # absolute links in metadata, sitemap and RSS (default https://catholicdailyhub.vercel.app)
+- SENTRY_DSN= # optional; when set, server errors are reported to Sentry (no visitor data)
+- ANTHROPIC_API_KEY= # optional; /parishes reads Mass times, and the readings card writes its blurbs, with Claude (without it: pattern matching for times, Challoner’s chapter summaries for blurbs)
 
 ## Deploy to Vercel
 
@@ -52,6 +52,7 @@ The parish directory comes from OpenStreetMap and needs no setup. To show Mass a
 `vercel.json` schedules `GET /api/cron/prewarm` at `10 5 * * *` (05:10 UTC, just after midnight in New York; 01:10 during daylight saving time). It warms the caches for the next 7 days and regenerates the home page, so the site shows the new day without a redeploy. Pages also revalidate every 15 minutes as a fallback.
 
 One-time setup:
+
 1. Generate a secret: `openssl rand -hex 32`
 2. In Vercel → Project Settings → Environment Variables, add `CRON_SECRET` (Production) with that value.
 3. Redeploy. Vercel Cron sends it as `Authorization: Bearer <CRON_SECRET>`; requests without it get 401.
@@ -84,7 +85,6 @@ If you change `SITE_TIMEZONE`, change the cron hour in `vercel.json` to match (c
 - Location features display external finder links only unless an API is integrated.
 - Notifications for Angelus are local client reminders only when supported by the browser/PWA.
 
-
 ## CI & Tooling Notes
 
 - shadcn-ui init is a local-only step and is not run automatically in CI. To scaffold components locally, run:
@@ -93,7 +93,6 @@ If you change `SITE_TIMEZONE`, change the cron hour in `vercel.json` to match (c
 
 - Husky is skipped in CI via a guard in the prepare script. Locally, hooks work as usual. To hard-skip Husky in CI environments (e.g., Vercel), set `HUSKY=0` in the project Environment Variables.
 - Vercel build troubleshooting: if you encounter install/build failures, Clear Build Cache and Redeploy from the Vercel UI.
-
 
 ## Contributing: Line Endings & Husky
 

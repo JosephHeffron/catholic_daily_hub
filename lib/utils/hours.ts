@@ -28,7 +28,7 @@ export function inUniversalisWindow(date: Date, today: Date): boolean {
 
 export function universalisHourLinks(base: string, date: Date): HourLink[] {
   const root = base.replace(/\/+$/, '')
-  return HOURS.map(h => ({ name: h.name, link: `${root}/usa/${compact(date)}/${h.page}.htm` }))
+  return HOURS.map((h) => ({ name: h.name, link: `${root}/usa/${compact(date)}/${h.page}.htm` }))
 }
 
 /** The Universalis page for whatever day it is now (US calendar). */

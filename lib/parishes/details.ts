@@ -75,13 +75,13 @@ export async function readParishSite(parish: Parish, get?: Getter): Promise<Pari
   pages.push({ url: home.url, text: htmlToText(home.html) })
   let budget = MAX_TEXT
   const trimmed = pages
-    .map(p => {
+    .map((p) => {
       const text = p.text.slice(0, Math.max(0, budget))
       budget -= text.length
       return { ...p, text }
     })
-    .filter(p => p.text.length > 0)
-  const sources = trimmed.map(p => p.url)
+    .filter((p) => p.text.length > 0)
+  const sources = trimmed.map((p) => p.url)
 
   // Without Claude (no key, switched off, hourly cap reached, or it couldn't read the
   // pages) fall back to plain pattern matching before giving up.

@@ -43,7 +43,7 @@ export function applyConfirmed(parish: Parish): Parish {
 
 /** Listed parishes within `radiusMiles` of `center`, from the list's own coordinates. */
 export function confirmedNear(center: { lat: number; lon: number }, radiusMiles: number): Parish[] {
-  return CONFIRMED_IDS.flatMap(id => {
+  return CONFIRMED_IDS.flatMap((id) => {
     const c = CONFIRMED_PARISHES[id]
     const distance = haversineMiles(center, c)
     if (distance > radiusMiles) return []

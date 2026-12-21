@@ -49,7 +49,8 @@ describe('theme colours (WCAG AA)', () => {
     const css = themeCss()
     expect(css).toMatch(/^:root\{--page:#f8f6f0;/)
     expect(css).toContain('@media (prefers-color-scheme: dark){:root{--page:#111419;')
-    for (const color of Object.keys(LITURGICAL.light)) expect(css.match(new RegExp(`\\[data-lit="${color}"\\]`, 'g'))).toHaveLength(2)
+    for (const color of Object.keys(LITURGICAL.light))
+      expect(css.match(new RegExp(`\\[data-lit="${color}"\\]`, 'g'))).toHaveLength(2)
     expect(css).toContain('--night-fg:#f5f1e8;')
     expect(css).not.toMatch(/[<>]/) // safe to inline in a <style> tag
   })

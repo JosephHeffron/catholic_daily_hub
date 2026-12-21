@@ -32,7 +32,8 @@ export function liturgicalSeasonForDate(date: Date) {
   const y = d.getFullYear()
   const easter = easterSunday(y)
 
-  if (d >= new Date(y, 11, 25) || d <= baptismOfTheLord(y)) return { season: 'Christmas', color: 'white' as const }
+  if (d >= new Date(y, 11, 25) || d <= baptismOfTheLord(y))
+    return { season: 'Christmas', color: 'white' as const }
   if (d >= firstSundayOfAdvent(y)) return { season: 'Advent', color: 'violet' as const }
   // Lent runs from Ash Wednesday (46 days before Easter) to the Triduum.
   const ashWednesday = addDays(easter, -46)

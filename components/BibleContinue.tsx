@@ -24,7 +24,10 @@ export default function BibleContinue() {
   if (!last || !book) return null
   return (
     <p className="rounded-lg border border-line bg-surface p-4">
-      <Link href={chapterPath(book.slug, last.chapter)} className="text-link underline hover:no-underline">
+      <Link
+        href={chapterPath(book.slug, last.chapter)}
+        className="text-link underline hover:no-underline"
+      >
         Continue reading {book.name} {last.chapter}
       </Link>
     </p>

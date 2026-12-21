@@ -38,7 +38,11 @@ type DayGroup = { start: number; end: number; days: Day[] }
 
 /** Groups of days on a line, with their positions: "Mon–Fri", "Saturday & Sunday", "Weekdays". */
 export function findDayGroups(line: string): DayGroup[] {
-  const tokens = [...line.matchAll(DAY_TOKEN)].map(m => ({ start: m.index!, end: m.index! + m[0].length, day: dayOf(m[1]) }))
+  const tokens = [...line.matchAll(DAY_TOKEN)].map((m) => ({
+    start: m.index!,
+    end: m.index! + m[0].length,
+    day: dayOf(m[1]),
+  }))
   const groups: DayGroup[] = []
   for (let k = 0; k < tokens.length; k++) {
     const tok = tokens[k]
@@ -48,7 +52,11 @@ export function findDayGroups(line: string): DayGroup[] {
     while (k + 1 < tokens.length) {
       const next = tokens[k + 1]
       const between = line.slice(end, next.start)
-      if (/^\s*(-|–|—|to|thru|through)\s*$/i.test(between) && tok.day !== 'weekdays' && next.day !== 'weekdays') {
+      if (
+        /^\s*(-|–|—|to|thru|through)\s*$/i.test(between) &&
+        tok.day !== 'weekdays' &&
+        next.day !== 'weekdays'
+      ) {
         days.push(...spread(days[days.length - 1], next.day))
       } else if (/^\s*(,|&|and|\/|\+)?\s*$/i.test(between)) {
         days.push(...(next.day === 'weekdays' ? WEEKDAYS : [next.day]))
@@ -65,8 +73,14 @@ type TimeToken = { start: number; end: number; time: string; endTime?: string }
 
 const MERIDIEM = String.raw`(a\.?\s?m\.?|p\.?\s?m\.?)`
 const CLOCK = String.raw`(\d{1,2})(?::(\d{2}))?`
-const RANGE = new RegExp(String.raw`\b${CLOCK}\s*${MERIDIEM}?\s*(?:-|–|—|to|until)\s*${CLOCK}\s*${MERIDIEM}(?![a-z])`, 'gi')
-const SINGLE = new RegExp(String.raw`\b(?:(\d{1,2}):(\d{2})\s*${MERIDIEM}?|(\d{1,2})\s*${MERIDIEM})(?![a-z])|\b(noon|midnight)\b`, 'gi')
+const RANGE = new RegExp(
+  String.raw`\b${CLOCK}\s*${MERIDIEM}?\s*(?:-|–|—|to|until)\s*${CLOCK}\s*${MERIDIEM}(?![a-z])`,
+  'gi',
+)
+const SINGLE = new RegExp(
+  String.raw`\b(?:(\d{1,2}):(\d{2})\s*${MERIDIEM}?|(\d{1,2})\s*${MERIDIEM})(?![a-z])|\b(noon|midnight)\b`,
+  'gi',
+)
 
 /** 12-hour clock to "HH:MM"; null when out of range. */
 export function to24(hour: number, minute: number, meridiem: string): string | null {
@@ -120,10 +134,13 @@ export function findTimes(line: string): TimeToken[] {
   return out.sort((a, b) => a.start - b.start)
 }
 
-const MONTH_DATE = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+\d{1,2}(st|nd|rd|th)?\b/i
+const MONTH_DATE =
+  /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+\d{1,2}(st|nd|rd|th)?\b/i
 const NUMERIC_DATE = /\b\d{1,2}\/\d{1,2}(\/\d{2,4})?\b/
-const ONE_OFF = /\b(christmas|easter|ash wednesday|holy (thursday|saturday)|good friday|new year|thanksgiving|palm sunday|triduum|memorial day|labor day|funeral|wedding)\b/i
-const SKIP = /\b(office|rosary|novena|stations|bingo|meeting|class(es)?|choir|rehearsal|practice|youth|school|religious education|ccd|bulletin|deadline|livestream|live stream|food pantry|thrift)\b/i
+const ONE_OFF =
+  /\b(christmas|easter|ash wednesday|holy (thursday|saturday)|good friday|new year|thanksgiving|palm sunday|triduum|memorial day|labor day|funeral|wedding)\b/i
+const SKIP =
+  /\b(office|rosary|novena|stations|bingo|meeting|class(es)?|choir|rehearsal|practice|youth|school|religious education|ccd|bulletin|deadline|livestream|live stream|food pantry|thrift)\b/i
 
 /** What a line is about, from its own words; null when it doesn't say. */
 function sectionOf(line: string): Section | null {
@@ -191,7 +208,8 @@ export function ruleExtract(pages: Page[]): ParishSchedule | null {
           section = null
           carry = []
         }
-        if (section === 'confession' && /appointment/i.test(line)) raw.confessionNote = 'Also by appointment'
+        if (section === 'confession' && /appointment/i.test(line))
+          raw.confessionNote = 'Also by appointment'
         continue
       }
 
@@ -210,19 +228,23 @@ export function ruleExtract(pages: Page[]): ParishSchedule | null {
 
       const dayGroups = groups.length ? groups : carry
       if (!dayGroups.length) continue
-      if (kind === 'confession' && /appointment/i.test(line)) raw.confessionNote = 'Also by appointment'
+      if (kind === 'confession' && /appointment/i.test(line))
+        raw.confessionNote = 'Also by appointment'
 
       times.forEach((t, i) => {
         // The day group just before the time, or the line's first group when the days come after.
-        const group = [...dayGroups].reverse().find(g => g.end <= t.start && groups.length) ?? dayGroups[0]
+        const group =
+          [...dayGroups].reverse().find((g) => g.end <= t.start && groups.length) ?? dayGroups[0]
         if (kind === 'confession') {
-          for (const day of group.days) raw.confessions.push({ day, start: t.time, end: t.endTime ?? null, note: null })
+          for (const day of group.days)
+            raw.confessions.push({ day, start: t.time, end: t.endTime ?? null, note: null })
           return
         }
         const next = times[i + 1]?.start ?? line.length
         const after = line.slice(t.end, next)
         const groupText = line.slice(group.start, t.start)
-        const vigilWords = /vigil|anticipat/i.test(`${groupText} ${sectionText}`) || /vigil|anticipat/i.test(line)
+        const vigilWords =
+          /vigil|anticipat/i.test(`${groupText} ${sectionText}`) || /vigil|anticipat/i.test(line)
         const weekendContext = /weekend|sunday/i.test(`${sectionText} ${line}`)
         for (const day of group.days) {
           const vigil = day === 'Saturday' && t.time >= '14:00' && (vigilWords || weekendContext)
@@ -234,6 +256,6 @@ export function ruleExtract(pages: Page[]): ParishSchedule | null {
 
   const schedule = cleanSchedule(raw)
   if (!hasTimes(schedule)) return null
-  const weekend = schedule.masses.filter(m => m.day === 'Sunday' || m.vigil).length
+  const weekend = schedule.masses.filter((m) => m.day === 'Sunday' || m.vigil).length
   return { ...schedule, confidence: weekend >= 2 ? 'medium' : 'low' }
 }

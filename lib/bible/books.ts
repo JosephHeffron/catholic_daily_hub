@@ -15,11 +15,24 @@ export type BibleBook = {
   chapters: number
 }
 
-const b = (slug: string, name: string, chapters: number, group: string, testament: Testament, drName?: string): BibleBook =>
-  ({ slug, name, chapters, group, testament, ...(drName ? { drName } : {}) })
+const b = (
+  slug: string,
+  name: string,
+  chapters: number,
+  group: string,
+  testament: Testament,
+  drName?: string,
+): BibleBook => ({ slug, name, chapters, group, testament, ...(drName ? { drName } : {}) })
 
-const P = 'The Pentateuch', H = 'The historical books', W = 'The wisdom books', R = 'The prophets', M = 'The Maccabees'
-const G = 'The Gospels', A = 'The Acts of the Apostles', L = 'The letters', V = 'Revelation'
+const P = 'The Pentateuch',
+  H = 'The historical books',
+  W = 'The wisdom books',
+  R = 'The prophets',
+  M = 'The Maccabees'
+const G = 'The Gospels',
+  A = 'The Acts of the Apostles',
+  L = 'The letters',
+  V = 'Revelation'
 
 export const BOOKS: BibleBook[] = [
   b('genesis', 'Genesis', 50, P, 'old'),
@@ -98,7 +111,7 @@ export const BOOKS: BibleBook[] = [
 ]
 
 export function bookBySlug(slug: string): BibleBook | null {
-  return BOOKS.find(x => x.slug === slug) ?? null
+  return BOOKS.find((x) => x.slug === slug) ?? null
 }
 
 /** The book's title for display: "Sirach (Ecclesiasticus)". */
@@ -110,7 +123,7 @@ export type ChapterRef = { book: BibleBook; chapter: number }
 
 /** The chapter before or after, across books; null at Genesis 1 and Revelation 22. */
 export function adjacentChapter(slug: string, chapter: number, step: 1 | -1): ChapterRef | null {
-  const i = BOOKS.findIndex(x => x.slug === slug)
+  const i = BOOKS.findIndex((x) => x.slug === slug)
   if (i < 0) return null
   const next = chapter + step
   if (next >= 1 && next <= BOOKS[i].chapters) return { book: BOOKS[i], chapter: next }
@@ -126,7 +139,7 @@ export function chapterPath(slug: string, chapter: number): string {
 /** Old and New Testament, each split into its groups, in order. */
 export function booksByGroup(testament: Testament): { group: string; books: BibleBook[] }[] {
   const out: { group: string; books: BibleBook[] }[] = []
-  for (const book of BOOKS.filter(x => x.testament === testament)) {
+  for (const book of BOOKS.filter((x) => x.testament === testament)) {
     const last = out.at(-1)
     if (last?.group === book.group) last.books.push(book)
     else out.push({ group: book.group, books: [book] })

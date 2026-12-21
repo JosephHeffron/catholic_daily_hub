@@ -8,7 +8,10 @@ describe('hidden cards', () => {
   })
 
   it('keeps only known cards, in page order, without repeats', () => {
-    expect(parseHidden(JSON.stringify(['quote', 'news', 'quote', 'readings', 7]))).toEqual(['news', 'quote'])
+    expect(parseHidden(JSON.stringify(['quote', 'news', 'quote', 'readings', 7]))).toEqual([
+      'news',
+      'quote',
+    ])
     expect(parseHidden(null)).toEqual([])
     expect(parseHidden('not json')).toEqual([])
     expect(parseHidden('{"news":true}')).toEqual([])

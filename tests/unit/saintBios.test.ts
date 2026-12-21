@@ -21,7 +21,7 @@ const COVERED_MONTHS = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
 
 describe('our saint write-ups (data/saintBios.json)', () => {
   it('are keyed by names romcal gives in 2026–2028', () => {
-    expect(entries.map(([name]) => name).filter(name => !months.has(name))).toEqual([])
+    expect(entries.map(([name]) => name).filter((name) => !months.has(name))).toEqual([])
   })
 
   it('are 40–90 words, with any patronage as a list of names', () => {
@@ -38,7 +38,9 @@ describe('our saint write-ups (data/saintBios.json)', () => {
   })
 
   it('cover every celebration of the months written so far', () => {
-    const missing = [...months].filter(([name, m]) => [...m].every(n => COVERED_MONTHS.has(n)) && !saintBioFor(name)).map(([name]) => name)
+    const missing = [...months]
+      .filter(([name, m]) => [...m].every((n) => COVERED_MONTHS.has(n)) && !saintBioFor(name))
+      .map(([name]) => name)
     expect(missing).toEqual([])
   })
 
@@ -59,7 +61,12 @@ describe('the saint adapter', () => {
     const { getByDate } = await import('@/lib/adapters/saint')
     const [s] = await getByDate(parseYMD(2027, 1, 28)) // Saint Thomas Aquinas
     const ours = saintBioFor('Saint Thomas Aquinas, Priest and Doctor')!
-    expect(s).toMatchObject({ name: 'Saint Thomas Aquinas, Priest and Doctor', kind: 'saint', bio: ours.bio, patronage: ours.patronage })
+    expect(s).toMatchObject({
+      name: 'Saint Thomas Aquinas, Priest and Doctor',
+      kind: 'saint',
+      bio: ours.bio,
+      patronage: ours.patronage,
+    })
     expect(s.attribution).toBeUndefined()
     expect(fetchSpy).not.toHaveBeenCalled()
   })

@@ -23,11 +23,15 @@ export async function GET(req: Request) {
   for (let i = 0; i < DAYS_AHEAD; i++) {
     const d = addDays(start, i)
     const { failed } = await getTodayBundle(d)
-    results.push(failed.length ? { date: toISODate(d), ok: false, degraded: failed } : { date: toISODate(d), ok: true })
+    results.push(
+      failed.length
+        ? { date: toISODate(d), ok: false, degraded: failed }
+        : { date: toISODate(d), ok: true },
+    )
   }
 
   revalidatePath('/')
   revalidatePath('/quiz')
 
-  return NextResponse.json({ ok: results.every(r => r.ok), today: toISODate(start), results })
+  return NextResponse.json({ ok: results.every((r) => r.ok), today: toISODate(start), results })
 }

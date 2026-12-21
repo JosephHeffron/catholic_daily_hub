@@ -3,7 +3,7 @@ import { COMMANDMENTS, CONFESSION_INTRO, CONFESSION_STEPS, PRECEPTS } from '@/li
 
 describe('confession guide', () => {
   it('examines conscience by all ten commandments, in order', () => {
-    expect(COMMANDMENTS.map(c => c.number)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+    expect(COMMANDMENTS.map((c) => c.number)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
     for (const c of COMMANDMENTS) {
       expect(c.text.length).toBeGreaterThan(10)
       expect(c.questions.length).toBeGreaterThanOrEqual(3)
@@ -16,7 +16,7 @@ describe('confession guide', () => {
   it('walks through the rite and takes the Act of Contrition from the prayers', () => {
     expect(CONFESSION_STEPS.length).toBeGreaterThanOrEqual(6)
     expect(CONFESSION_STEPS[0].title).toBe('Prepare')
-    const contrition = CONFESSION_STEPS.find(s => s.prayer)
+    const contrition = CONFESSION_STEPS.find((s) => s.prayer)
     expect(contrition?.prayer?.title).toBe('Act of Contrition')
     expect(contrition?.prayer?.text).toMatch(/^O my God, I am heartily sorry/)
   })

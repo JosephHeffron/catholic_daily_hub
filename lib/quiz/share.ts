@@ -41,7 +41,7 @@ export const SCORE_MARKS = 5
  * (wrong) per answer, so the link preview can show the score. Only the date and the marks.
  */
 export function scorePath(date: string, answers: readonly { correct: boolean }[]): string {
-  return `/quiz/score/${date}/${answers.map(a => (a.correct ? '1' : '0')).join('')}`
+  return `/quiz/score/${date}/${answers.map((a) => (a.correct ? '1' : '0')).join('')}`
 }
 
 /** Reads a shared result's route params; null unless the date is a real day and there are five marks. */
@@ -50,6 +50,7 @@ export function parseScore(date: string, marks: string): { date: string; marks: 
   if (!m || !new RegExp(`^[01]{${SCORE_MARKS}}$`).test(marks)) return null
   const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])]
   const day = new Date(Date.UTC(y, mo - 1, d))
-  if (day.getUTCFullYear() !== y || day.getUTCMonth() !== mo - 1 || day.getUTCDate() !== d) return null
-  return { date, marks: [...marks].map(c => c === '1') }
+  if (day.getUTCFullYear() !== y || day.getUTCMonth() !== mo - 1 || day.getUTCDate() !== d)
+    return null
+  return { date, marks: [...marks].map((c) => c === '1') }
 }

@@ -29,10 +29,12 @@ export const LATIN_KINDS: { kind: LatinKind; heading: string }[] = [
 ]
 
 export function latinBySlug(slug: string): LatinText | null {
-  return LATIN_TEXTS.find(t => t.slug === slug) ?? null
+  return LATIN_TEXTS.find((t) => t.slug === slug) ?? null
 }
 
 /** Everything the search box matches: both titles, the season and every line. */
 export function latinSearchText(t: LatinText): string {
-  return [t.title, t.english, t.season ?? '', ...t.stanzas.flatMap(s => [...s.la, ...s.en])].join(' ')
+  return [t.title, t.english, t.season ?? '', ...t.stanzas.flatMap((s) => [...s.la, ...s.en])].join(
+    ' ',
+  )
 }

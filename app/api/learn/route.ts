@@ -19,7 +19,10 @@ export async function POST(req: Request) {
   const parsed = LearnSettingsSchema.safeParse(raw)
   if (!parsed.success) {
     return NextResponse.json(
-      { error: 'Choose at least one category or a book of the Bible, a length of 5, 10, 15 or 20, and a difficulty.' },
+      {
+        error:
+          'Choose at least one category or a book of the Bible, a length of 5, 10, 15 or 20, and a difficulty.',
+      },
       { status: 400, headers: NO_STORE },
     )
   }

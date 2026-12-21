@@ -1,7 +1,14 @@
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { toISODate } from '@/lib/utils/date'
 import { calendarEntry, liturgicalDayFromCalendar, splitCelebrations } from '@/lib/utils/calendar'
-import { excerpt, isSaintCelebration, parseVaticanSaints, shortCelebrationName, vaticanNewsSaintsUrl, wikipediaCandidates } from '@/lib/utils/saints'
+import {
+  excerpt,
+  isSaintCelebration,
+  parseVaticanSaints,
+  shortCelebrationName,
+  vaticanNewsSaintsUrl,
+  wikipediaCandidates,
+} from '@/lib/utils/saints'
 import type { SaintDay } from '@/lib/types'
 import { features } from '@/lib/config/features'
 import { fetchWithTimeout } from '@/lib/utils/http'
@@ -13,7 +20,8 @@ const TTL_PARTIAL = 3600 // retry sooner when a summary could not be fetched
 const WIKIPEDIA_SUMMARY = 'https://en.wikipedia.org/api/rest_v1/page/summary/'
 
 // A summary must read like it is about a saint or a feast, not a namesake.
-const RELEVANT = /\b(saints?|church|catholic|christian|christianity|martyr(?:ed)?|bishop|priest|pope|nun|monk|friar|virgin|apostles?|religious|feast|jesus|christ|mary|canoni[sz]ed|beatified|liturg\w*|god)\b/i
+const RELEVANT =
+  /\b(saints?|church|catholic|christian|christianity|martyr(?:ed)?|bishop|priest|pope|nun|monk|friar|virgin|apostles?|religious|feast|jesus|christ|mary|canoni[sz]ed|beatified|liturg\w*|god)\b/i
 
 type Summary = { text: string; title: string; url: string }
 
@@ -23,10 +31,13 @@ const NO_SAINT_TYPES = new Set(['FERIA', 'SUNDAY', 'HOLY_WEEK', 'TRIDUUM'])
 /** 'unavailable': Wikipedia did not answer (rate limit, error, timeout), so trying another title is pointless. */
 async function fetchSummary(title: string): Promise<Summary | null | 'unavailable'> {
   try {
-    const res = await fetchWithTimeout(WIKIPEDIA_SUMMARY + encodeURIComponent(title.replace(/ /g, '_')), {
-      accept: 'application/json',
-      revalidate: TTL,
-    })
+    const res = await fetchWithTimeout(
+      WIKIPEDIA_SUMMARY + encodeURIComponent(title.replace(/ /g, '_')),
+      {
+        accept: 'application/json',
+        revalidate: TTL,
+      },
+    )
     if (res.status === 404) return null
     if (!res.ok) return 'unavailable'
     const json = (await res.json()) as {
@@ -36,7 +47,8 @@ async function fetchSummary(title: string): Promise<Summary | null | 'unavailabl
       content_urls?: { desktop?: { page?: string } }
     }
     const url = json.content_urls?.desktop?.page
-    if (json.type !== 'standard' || !json.extract || !url || !RELEVANT.test(json.extract)) return null
+    if (json.type !== 'standard' || !json.extract || !url || !RELEVANT.test(json.extract))
+      return null
     return { text: excerpt(json.extract), title: json.title || title, url }
   } catch {
     return 'unavailable'
@@ -59,7 +71,12 @@ function ownLine(name: string, kind: 'saint' | 'feast', rank: string): string {
     : `The Church celebrates ${shortCelebrationName(name)} today (${rank}).`
 }
 
-async function celebrationEntry(name: string, date: Date, rank: string, color: SaintDay['color']): Promise<{ day: SaintDay; complete: boolean }> {
+async function celebrationEntry(
+  name: string,
+  date: Date,
+  rank: string,
+  color: SaintDay['color'],
+): Promise<{ day: SaintDay; complete: boolean }> {
   const kind = isSaintCelebration(name) ? 'saint' : 'feast'
   // Our own write-up first; it needs no credit, so Wikipedia is not asked.
   const ours = saintBioFor(name)
@@ -119,14 +136,19 @@ export async function vaticanSaints(date: Date): Promise<string[] | null> {
   const cached = await cacheGet<string[]>(key)
   if (cached) return cached
   try {
-    const res = await fetchWithTimeout(vaticanNewsSaintsUrl(date), { accept: 'text/html', revalidate: TTL })
+    const res = await fetchWithTimeout(vaticanNewsSaintsUrl(date), {
+      accept: 'text/html',
+      revalidate: TTL,
+    })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const names = parseVaticanSaints(await res.text())
     if (names.length === 0) throw new Error('no names on the page')
     await cacheSet(key, names, VATICAN_TTL)
     return names
   } catch (err) {
-    console.warn(`[saint] Vatican News saints for ${toISODate(date)}: ${err instanceof Error ? err.message : String(err)}`)
+    console.warn(
+      `[saint] Vatican News saints for ${toISODate(date)}: ${err instanceof Error ? err.message : String(err)}`,
+    )
     return null
   }
 }
@@ -135,14 +157,14 @@ export async function vaticanSaints(date: Date): Promise<string[] | null> {
 function invocationName(name: string): string {
   return name
     .split(',')[0]
-    .replace(/^Sts?\.?\s+/, m => (/^Sts/.test(m) ? 'Saints ' : 'Saint '))
+    .replace(/^Sts?\.?\s+/, (m) => (/^Sts/.test(m) ? 'Saints ' : 'Saint '))
     .replace(/^(?:Bd|Bl)\.?\s+/, 'Blessed ')
     .trim()
 }
 
 /** Entries for the saints Vatican News names; we link to its page and copy only the names. */
 function vaticanEntries(date: Date, names: string[], color: SaintDay['color']): SaintDay[] {
-  return names.map(name => ({
+  return names.map((name) => ({
     date: toISODate(date),
     name,
     kind: 'saint' as const,
@@ -171,22 +193,26 @@ export async function getByDate(date: Date): Promise<SaintDay[]> {
       saints = [day, ...vaticanEntries(date, names ?? [], day.color)]
     } else {
       const { rank, color } = liturgicalDayFromCalendar(date)
-      const results = await Promise.all(splitCelebrations(entry.name).map(name => celebrationEntry(name, date, rank, color)))
-      saints = results.map(r => r.day)
-      if (results.some(r => !r.complete)) ttl = TTL_PARTIAL
+      const results = await Promise.all(
+        splitCelebrations(entry.name).map((name) => celebrationEntry(name, date, rank, color)),
+      )
+      saints = results.map((r) => r.day)
+      if (results.some((r) => !r.complete)) ttl = TTL_PARTIAL
     }
   } catch {
     ttl = TTL_PARTIAL
     const names = features.sources.saints ? await vaticanSaints(date) : null
-    saints = names?.length ? vaticanEntries(date, names, undefined) : [
-      {
-        date: toISODate(date),
-        name: 'Saint information unavailable',
-        bio: 'We could not load today’s calendar. The link below lists the saints of the day.',
-        link: vaticanNewsSaintsUrl(date),
-        restricted: true,
-      },
-    ]
+    saints = names?.length
+      ? vaticanEntries(date, names, undefined)
+      : [
+          {
+            date: toISODate(date),
+            name: 'Saint information unavailable',
+            bio: 'We could not load today’s calendar. The link below lists the saints of the day.',
+            link: vaticanNewsSaintsUrl(date),
+            restricted: true,
+          },
+        ]
   }
 
   await cacheSet(key, saints, ttl)

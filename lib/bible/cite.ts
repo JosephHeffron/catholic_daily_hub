@@ -8,14 +8,16 @@ import { BOOKS, chapterPath, type BibleBook } from './books'
 // its chapter only. Malachi 3:19–24 and Joel 3–4 are mapped too; elsewhere the first verse is
 // linked as cited, which may be off by a verse or two in a few places.
 
-const book = (slug: string) => BOOKS.find(b => b.slug === slug)!
+const book = (slug: string) => BOOKS.find((b) => b.slug === slug)!
 const ALIASES: [string, BibleBook][] = [
   ['Psalm', book('psalms')],
   ['Song of Solomon', book('song-of-songs')],
 ]
 /** Every name a citation may start with, longest first ("1 John" before "John"). */
-const NAMES: [string, BibleBook][] = [...BOOKS.map((b): [string, BibleBook] => [b.name, b]), ...ALIASES]
-  .sort((a, b) => b[0].length - a[0].length)
+const NAMES: [string, BibleBook][] = [
+  ...BOOKS.map((b): [string, BibleBook] => [b.name, b]),
+  ...ALIASES,
+].sort((a, b) => b[0].length - a[0].length)
 
 /** A Psalm's chapter in the Douay–Rheims, from its number in the NABRE (Hebrew numbering). */
 export function vulgatePsalm(psalm: number, verse = 1): number {
@@ -36,7 +38,7 @@ function estherAddition(nums: string): string | null {
   if (!first) return null
   // C:1-11 is Douay 13:8-18; C:12-30 is Douay 14:1-19.
   const [chapter, shift] = first <= 11 ? [13, 7] : [14, -11]
-  return `Esther ${chapter}:${nums.replace(/\d+/g, n => String(Number(n) + shift))}`
+  return `Esther ${chapter}:${nums.replace(/\d+/g, (n) => String(Number(n) + shift))}`
 }
 
 /**
@@ -76,5 +78,9 @@ export function bibleHref(citation: string): BibleLink | null {
     chapter = 3
   }
   if (chapter < 1 || chapter > target.chapters) return null
-  return { href: chapterPath(target.slug, chapter) + (verse && verse > 1 ? `#v${verse}` : ''), book: target, chapter }
+  return {
+    href: chapterPath(target.slug, chapter) + (verse && verse > 1 ? `#v${verse}` : ''),
+    book: target,
+    chapter,
+  }
 }

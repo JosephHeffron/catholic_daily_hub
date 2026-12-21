@@ -8,12 +8,13 @@ import type { ParishSearchEvent, ParishSearchResult } from '@/lib/parishes/types
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
 
-const UNAVAILABLE_MESSAGE = 'The parish directory is unavailable right now. Please try again shortly.'
+const UNAVAILABLE_MESSAGE =
+  'The parish directory is unavailable right now. Please try again shortly.'
 const PARTIAL_MESSAGE =
   "OpenStreetMap's full parish directory is busy, so this list comes from a backup search; some parishes may be missing."
 
 // POST, not GET, so a visitor's location never sits in a URL (and so in request logs).
-const Radius = z.number().refine(r => (RADIUS_OPTIONS as readonly number[]).includes(r))
+const Radius = z.number().refine((r) => (RADIUS_OPTIONS as readonly number[]).includes(r))
 const Body = z.union([
   z.object({
     lat: z.number().min(-90).max(90),
@@ -64,12 +65,22 @@ export async function POST(req: Request) {
   const encoder = new TextEncoder()
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
-      const send = (event: ParishSearchEvent) => controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`))
+      const send = (event: ParishSearchEvent) =>
+        controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`))
       try {
-        const { parishes, partial } = await findParishes(center.lat, center.lon, radiusMiles, found =>
-          send({ type: 'progress', center, radiusMiles, parishes: found }),
+        const { parishes, partial } = await findParishes(
+          center.lat,
+          center.lon,
+          radiusMiles,
+          (found) => send({ type: 'progress', center, radiusMiles, parishes: found }),
         )
-        send({ type: 'done', center, radiusMiles, parishes, ...(partial ? { message: PARTIAL_MESSAGE } : {}) })
+        send({
+          type: 'done',
+          center,
+          radiusMiles,
+          parishes,
+          ...(partial ? { message: PARTIAL_MESSAGE } : {}),
+        })
       } catch (err) {
         console.warn(
           `[parishes] directory search failed: ${err instanceof Error ? err.message : String(err)}`,

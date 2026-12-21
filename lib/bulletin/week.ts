@@ -34,5 +34,5 @@ export function bulletinWeek(sunday: Date): BulletinWeek {
 
 /** The Mass Gospel: the last one listed (Palm Sunday lists the procession first), skipping an "or". */
 export function massGospel(refs: ReadingRef[]): ReadingRef | undefined {
-  return refs.filter(r => r.kind === 'gospel' && !r.alternative).at(-1)
+  return refs.filter((r) => r.kind === 'gospel' && !r.alternative).at(-1)
 }

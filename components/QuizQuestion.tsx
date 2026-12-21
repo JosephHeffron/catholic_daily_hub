@@ -34,7 +34,8 @@ export default function QuizQuestion({
   nextLabel,
   focusOnMount = false,
 }: {
-  question: Pick<PublicQuestion, 'id' | 'question' | 'options'> & Partial<Pick<PublicQuestion, 'category' | 'level'>>
+  question: Pick<PublicQuestion, 'id' | 'question' | 'options'> &
+    Partial<Pick<PublicQuestion, 'category' | 'level'>>
   index: number
   total: number
   result: QuestionResult | null
@@ -86,12 +87,19 @@ export default function QuizQuestion({
         </div>
         <div className="mt-2 flex gap-1" aria-hidden="true">
           {Array.from({ length: total }, (_, i) => (
-            <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= index ? 'bg-accent' : 'bg-inset'}`} />
+            <span
+              key={i}
+              className={`h-1.5 flex-1 rounded-full ${i <= index ? 'bg-accent' : 'bg-inset'}`}
+            />
           ))}
         </div>
       </div>
 
-      <h2 ref={headingRef} tabIndex={-1} className="font-serif text-2xl leading-snug outline-none md:text-3xl">
+      <h2
+        ref={headingRef}
+        tabIndex={-1}
+        className="font-serif text-2xl leading-snug outline-none md:text-3xl"
+      >
         {question.question}
       </h2>
 
@@ -120,7 +128,9 @@ export default function QuizQuestion({
                 <span className="flex-1">
                   {opt}
                   {isAnswer ? <span className="sr-only"> (correct answer)</span> : null}
-                  {isWrongChoice ? <span className="sr-only"> (your answer, not correct)</span> : null}
+                  {isWrongChoice ? (
+                    <span className="sr-only"> (your answer, not correct)</span>
+                  ) : null}
                   {pending === i ? <span className="ml-2 text-sm">Checking…</span> : null}
                 </span>
               </button>
@@ -136,8 +146,16 @@ export default function QuizQuestion({
           </p>
         ) : null}
         {answered ? (
-          <div ref={feedbackRef} tabIndex={-1} className="space-y-2 rounded-xl border border-line bg-inset p-4 outline-none">
-            <p className="font-semibold">{result.correct ? 'Correct!' : `Not quite. The answer is ${question.options[result.answer]}.`}</p>
+          <div
+            ref={feedbackRef}
+            tabIndex={-1}
+            className="space-y-2 rounded-xl border border-line bg-inset p-4 outline-none"
+          >
+            <p className="font-semibold">
+              {result.correct
+                ? 'Correct!'
+                : `Not quite. The answer is ${question.options[result.answer]}.`}
+            </p>
             <p>{result.explanation}</p>
             {result.context ? <p className="text-sm italic text-soft">{result.context}</p> : null}
             <p className="text-sm text-soft">
@@ -150,7 +168,11 @@ export default function QuizQuestion({
                       Learn more
                     </Link>
                   ) : (
-                    <a href={result.link} className="text-link underline hover:no-underline" rel="noopener">
+                    <a
+                      href={result.link}
+                      className="text-link underline hover:no-underline"
+                      rel="noopener"
+                    >
                       Learn more
                     </a>
                   )}

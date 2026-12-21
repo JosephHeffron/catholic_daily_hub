@@ -32,16 +32,18 @@ describe('site URL', () => {
   it('is used by robots and the sitemap, and the manifest has real icons', () => {
     vi.stubEnv('SITE_URL', base)
     expect(robots().sitemap).toBe(`${base}/sitemap.xml`)
-    expect(sitemap().every(e => e.url.startsWith(`${base}/`))).toBe(true)
+    expect(sitemap().every((e) => e.url.startsWith(`${base}/`))).toBe(true)
     const icons = manifest().icons ?? []
-    expect(icons.map(i => i.src)).toContain('/icons/icon-512.png')
-    expect(icons.some(i => i.purpose === 'maskable')).toBe(true)
+    expect(icons.map((i) => i.src)).toContain('/icons/icon-512.png')
+    expect(icons.some((i) => i.purpose === 'maskable')).toBe(true)
   })
 })
 
 describe('RSS feed', () => {
   it('escapes XML', () => {
-    expect(escapeXml(`<a href="x">Tom & Jerry's</a>`)).toBe('&lt;a href=&quot;x&quot;&gt;Tom &amp; Jerry&apos;s&lt;/a&gt;')
+    expect(escapeXml(`<a href="x">Tom & Jerry's</a>`)).toBe(
+      '&lt;a href=&quot;x&quot;&gt;Tom &amp; Jerry&apos;s&lt;/a&gt;',
+    )
   })
 
   it('builds an item from the calendar and our own data, linking to the readings', () => {
@@ -56,9 +58,11 @@ describe('RSS feed', () => {
 
   it('lists the last week, newest first, as well-formed RSS', () => {
     const xml = buildFeed(d(2026, 12, 17), base)
-    const links = [...xml.matchAll(/<link>([^<]+)<\/link>/g)].map(m => m[1])
+    const links = [...xml.matchAll(/<link>([^<]+)<\/link>/g)].map((m) => m[1])
     expect(links[0]).toBe(`${base}/`)
-    expect(links.slice(1)).toEqual(Array.from({ length: FEED_DAYS }, (_, i) => `${base}${calendarPath(d(2026, 12, 17 - i))}`))
+    expect(links.slice(1)).toEqual(
+      Array.from({ length: FEED_DAYS }, (_, i) => `${base}${calendarPath(d(2026, 12, 17 - i))}`),
+    )
     expect(xml).toContain('<atom:link href="https://example.org/feed.xml" rel="self"')
     const doc = new DOMParser().parseFromString(xml, 'application/xml')
     expect(doc.getElementsByTagName('parsererror')).toHaveLength(0)

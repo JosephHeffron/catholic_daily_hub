@@ -2,18 +2,26 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import type { Parish } from '@/lib/parishes/types'
 
 const findParishes = vi.fn()
-vi.mock('@/lib/parishes/directory', () => ({ findParishes: (...a: unknown[]) => findParishes(...a) }))
+vi.mock('@/lib/parishes/directory', () => ({
+  findParishes: (...a: unknown[]) => findParishes(...a),
+}))
 
 const { POST } = await import('@/app/api/parishes/search/route')
 
-const church = (id: string, distanceMiles: number): Parish => ({ id, name: id, lat: 0, lon: 0, distanceMiles })
+const church = (id: string, distanceMiles: number): Parish => ({
+  id,
+  name: id,
+  lat: 0,
+  lon: 0,
+  distanceMiles,
+})
 const post = (body: unknown) =>
   POST(new Request('http://x/api/parishes/search', { method: 'POST', body: JSON.stringify(body) }))
 const lines = async (res: Response) =>
   (await res.text())
     .trim()
     .split('\n')
-    .map(l => JSON.parse(l) as { type: string; parishes?: Parish[]; message?: string })
+    .map((l) => JSON.parse(l) as { type: string; parishes?: Parish[]; message?: string })
 
 describe('POST /api/parishes/search', () => {
   // A block body: a hook that returns a function has it called as its cleanup.
@@ -32,7 +40,7 @@ describe('POST /api/parishes/search', () => {
     expect(res.headers.get('content-type')).toContain('application/x-ndjson')
     expect(res.headers.get('cache-control')).toBe('no-store')
     const events = await lines(res)
-    expect(events.map(e => e.type)).toEqual(['progress', 'progress', 'done'])
+    expect(events.map((e) => e.type)).toEqual(['progress', 'progress', 'done'])
     expect(events[2].parishes).toHaveLength(2)
     expect(events[2].message).toMatch(/some parishes may be missing/)
   })

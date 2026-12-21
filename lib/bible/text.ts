@@ -17,7 +17,11 @@ const cache = new Map<string, BibleChapter[]>()
 export function bookText(slug: string): BibleChapter[] {
   let chapters = cache.get(slug)
   if (!chapters) {
-    chapters = (JSON.parse(readFileSync(join(process.cwd(), 'data', 'bible', `${slug}.json`), 'utf8')) as { chapters: BibleChapter[] }).chapters
+    chapters = (
+      JSON.parse(readFileSync(join(process.cwd(), 'data', 'bible', `${slug}.json`), 'utf8')) as {
+        chapters: BibleChapter[]
+      }
+    ).chapters
     cache.set(slug, chapters)
   }
   return chapters

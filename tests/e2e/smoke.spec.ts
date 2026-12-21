@@ -26,7 +26,13 @@ test('home page shows the devotions cards', async ({ page }) => {
 
 test('widgets page shows compact tiles', async ({ page }) => {
   await page.goto('/widgets')
-  for (const name of ['Saint of the Day', 'Daily Gospel', 'Rosary Today', 'Liturgical Color', 'On This Day']) {
+  for (const name of [
+    'Saint of the Day',
+    'Daily Gospel',
+    'Rosary Today',
+    'Liturgical Color',
+    'On This Day',
+  ]) {
     await expect(page.getByRole('heading', { name, exact: true })).toBeVisible()
   }
   await expect(page.getByRole('heading', { name: /^(The Angelus|Regina Caeli)$/ })).toBeVisible()
@@ -51,7 +57,9 @@ test('health endpoint and cron prewarm respond', async ({ request }) => {
 })
 
 test('cron prewarm rejects a wrong secret', async ({ request }) => {
-  const res = await request.get('/api/cron/prewarm', { headers: { Authorization: 'Bearer not-the-secret' } })
+  const res = await request.get('/api/cron/prewarm', {
+    headers: { Authorization: 'Bearer not-the-secret' },
+  })
   // 401 when a secret is configured or in production; dev without a secret allows any caller.
   expect([200, 401]).toContain(res.status())
 })
@@ -71,13 +79,19 @@ test('the hero card names the day and takes its liturgical colour', async ({ pag
   // The day is the page's title, and the readings come straight after it.
   await expect(page.getByRole('heading', { level: 1, name: '3rd Sunday of Advent' })).toBeVisible()
   const headings = await page.locator('main h2:not(.sr-only)').allTextContents()
-  expect(headings.slice(0, 3)).toEqual(['The Word, the saints and prayer', 'Mass Readings', 'Saint / Feast of the Day'])
+  expect(headings.slice(0, 3)).toEqual([
+    'The Word, the saints and prayer',
+    'Mass Readings',
+    'Saint / Feast of the Day',
+  ])
 })
 
 test('month view marks Lent, fasting and holy days, and links to each day', async ({ page }) => {
   await page.goto('/calendar/2027/02')
   await expect(page.getByRole('heading', { level: 1, name: 'February 2027' })).toBeVisible()
-  const ash = page.getByRole('link', { name: /Wednesday, February 10.*Ash Wednesday.*Lent begins.*Fast and abstinence/ })
+  const ash = page.getByRole('link', {
+    name: /Wednesday, February 10.*Ash Wednesday.*Lent begins.*Fast and abstinence/,
+  })
   await expect(ash).toBeVisible()
   await expect(page.getByRole('link', { name: /Friday, February 12.*Abstinence/ })).toBeVisible()
   // Plain weekdays are left out of the list.
@@ -90,7 +104,9 @@ test('month view marks Lent, fasting and holy days, and links to each day', asyn
   await expect(page).toHaveURL(/\/calendar\/2027\/02$/)
 
   await page.goto('/calendar/2026/12')
-  await expect(page.getByRole('link', { name: /Tuesday, December 8.*Holy day of obligation/ })).toBeVisible()
+  await expect(
+    page.getByRole('link', { name: /Tuesday, December 8.*Holy day of obligation/ }),
+  ).toBeVisible()
   await page.getByRole('link', { name: '← November 2026' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'November 2026' })).toBeVisible()
 })
@@ -103,9 +119,13 @@ test('calendar redirects to this month and rejects bad months', async ({ page, r
   expect((await request.get('/calendar/1899/12')).status()).toBe(404)
 })
 
-test('rosary step-through counts beads with the keyboard and moves through the decades', async ({ page }) => {
+test('rosary step-through counts beads with the keyboard and moves through the decades', async ({
+  page,
+}) => {
   await page.goto('/rosary/joyful')
-  await expect(page.getByRole('heading', { level: 1, name: 'Pray the Rosary: the Joyful Mysteries' })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { level: 1, name: 'Pray the Rosary: the Joyful Mysteries' }),
+  ).toBeVisible()
   await expect(page.getByRole('heading', { level: 2, name: 'Opening prayers' })).toBeVisible()
 
   const counter = page.getByRole('button', { name: /^Hail Mary \d+$/ })
@@ -117,7 +137,10 @@ test('rosary step-through counts beads with the keyboard and moves through the d
   await expect(next).toBeFocused()
 
   await page.keyboard.press('Enter')
-  const heading = page.getByRole('heading', { level: 2, name: 'First Joyful Mystery: The Annunciation' })
+  const heading = page.getByRole('heading', {
+    level: 2,
+    name: 'First Joyful Mystery: The Annunciation',
+  })
   await expect(heading).toBeFocused()
   await expect(page.getByText('Lk 1:26-38 · Fruit: Humility')).toBeVisible()
   await expect(page.getByText('0 of 10 Hail Marys')).toBeVisible()
@@ -147,7 +170,9 @@ test('the rosary card links to today’s mysteries', async ({ page }) => {
   await expect(page).toHaveURL(/\/rosary\/(joyful|sorrowful|glorious|luminous)$/)
 })
 
-test('the readings card guides prayer with the Gospel, linking to it and never quoting it', async ({ page }) => {
+test('the readings card guides prayer with the Gospel, linking to it and never quoting it', async ({
+  page,
+}) => {
   // Palm Sunday 2027: the Mass Gospel, not the procession Gospel (Mark 11:1-10).
   await page.goto('/calendar/2027/03/21')
   const card = page.locator('section[aria-labelledby="readings"]')
@@ -159,10 +184,14 @@ test('the readings card guides prayer with the Gospel, linking to it and never q
   await expect(steps.nth(3)).toContainText(/^Ponder\. .+\?/)
 
   await page.goto('/')
-  await expect(page.getByRole('heading', { level: 3, name: 'Pray with today’s Gospel' })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { level: 3, name: 'Pray with today’s Gospel' }),
+  ).toBeVisible()
 })
 
-test('cards can be hidden, stay hidden after a reload without flashing, and the layout resets', async ({ page }) => {
+test('cards can be hidden, stay hidden after a reload without flashing, and the layout resets', async ({
+  page,
+}) => {
   await page.goto('/')
   const news = page.getByRole('heading', { level: 2, name: 'Latest Catholic News' })
   const quote = page.getByRole('heading', { level: 2, name: 'Quote of the Day' })
@@ -194,9 +223,12 @@ test('cards can be hidden, stay hidden after a reload without flashing, and the 
 
 test('the sacred art card shows the feast’s painting with its credit', async ({ page }) => {
   // Serve a tiny image in place of Wikimedia's, so the test doesn't depend on it.
-  const pixel = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg==', 'base64')
+  const pixel = Buffer.from(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg==',
+    'base64',
+  )
   const requested: string[] = []
-  await page.route('https://upload.wikimedia.org/**', route => {
+  await page.route('https://upload.wikimedia.org/**', (route) => {
     requested.push(route.request().url())
     return route.fulfill({ status: 200, contentType: 'image/png', body: pixel })
   })
@@ -208,15 +240,22 @@ test('the sacred art card shows the feast’s painting with its credit', async (
   await expect(img).toBeVisible()
   await expect(card).toContainText('Adoration of the Shepherds')
   await expect(card).toContainText('Gerard van Honthorst, 1622')
-  await expect(card.getByRole('link', { name: 'Wikimedia Commons' })).toHaveAttribute('href', /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/)
+  await expect(card.getByRole('link', { name: 'Wikimedia Commons' })).toHaveAttribute(
+    'href',
+    /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/,
+  )
   // Loaded straight from Wikimedia, not through the image optimiser.
   await expect.poll(() => requested.length).toBeGreaterThan(0)
-  expect(await img.getAttribute('src')).toMatch(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//)
+  expect(await img.getAttribute('src')).toMatch(
+    /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//,
+  )
 })
 
 test('the saint index filters as you type and links to each day', async ({ page }) => {
   await page.goto('/saints')
-  await expect(page.getByRole('heading', { level: 1, name: /Saints and feasts of \d{4}/ })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { level: 1, name: /Saints and feasts of \d{4}/ }),
+  ).toBeVisible()
   await expect(page.getByRole('heading', { level: 2, name: 'January' })).toBeVisible()
   await page.getByLabel('Search saints and feasts').fill('joseph')
   const joseph = page.getByRole('link', { name: /Joseph, Husband of Mary/ })
@@ -233,27 +272,41 @@ test('the saint index filters as you type and links to each day', async ({ page 
 
 test('the confession guide opens each commandment and walks through the rite', async ({ page }) => {
   await page.goto('/confession')
-  await expect(page.getByRole('heading', { level: 1, name: 'How to go to Confession' })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { level: 1, name: 'How to go to Confession' }),
+  ).toBeVisible()
   const question = page.getByText('Have I missed Mass on a Sunday', { exact: false })
   await expect(question).toBeHidden()
   await page.getByText('3. Remember thou keep holy the Sabbath day.').click()
   await expect(question).toBeVisible()
-  await expect(page.getByRole('heading', { level: 3, name: 'Pray an Act of Contrition' })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { level: 3, name: 'Pray an Act of Contrition' }),
+  ).toBeVisible()
   await expect(page.getByText('O my God, I am heartily sorry', { exact: false })).toBeVisible()
-  await expect(page.getByText('Bless me, Father, for I have sinned.', { exact: false })).toBeVisible()
+  await expect(
+    page.getByText('Bless me, Father, for I have sinned.', { exact: false }),
+  ).toBeVisible()
 })
 
-test('the Latin page finds a hymn and shows it beside the English, which can be hidden', async ({ page }) => {
+test('the Latin page finds a hymn and shows it beside the English, which can be hidden', async ({
+  page,
+}) => {
   await page.goto('/')
   // Latin is in the Learn menu (on phones, in the Menu); it opens on click and marks the page you are on.
   const nav = await openMainNav(page, 'Learn')
   await nav.getByRole('link', { name: /^Latin/ }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Learn Latin' })).toBeVisible()
   if (wideNav(page)) {
-    await expect(nav.getByRole('button', { name: 'Learn' })).toHaveAttribute('aria-expanded', 'false')
+    await expect(nav.getByRole('button', { name: 'Learn' })).toHaveAttribute(
+      'aria-expanded',
+      'false',
+    )
     await expect(nav.getByRole('button', { name: 'Learn' })).toHaveAttribute('aria-current', 'page')
   } else {
-    await expect(nav.getByRole('button', { name: 'Menu' })).toHaveAttribute('aria-expanded', 'false')
+    await expect(nav.getByRole('button', { name: 'Menu' })).toHaveAttribute(
+      'aria-expanded',
+      'false',
+    )
   }
   await page.getByLabel('Search prayers and hymns').fill('assumpsit')
   await expect(page.getByText(/^1 match$/)).toBeVisible()
@@ -274,7 +327,9 @@ test('the Latin page finds a hymn and shows it beside the English, which can be 
   await expect(page.getByText('With an exultant heart,').first()).toBeVisible()
 })
 
-test('the Bible lists the books and reads a chapter, with previous and next, and remembers it', async ({ page }) => {
+test('the Bible lists the books and reads a chapter, with previous and next, and remembers it', async ({
+  page,
+}) => {
   await page.goto('/')
   await (await openMainNav(page)).getByRole('link', { name: 'Bible' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'The Bible' })).toBeVisible()
@@ -284,7 +339,9 @@ test('the Bible lists the books and reads a chapter, with previous and next, and
   await page.getByRole('link', { name: 'Lamentations 5', exact: true }).click()
   await expect(page).toHaveURL(/\/bible\/lamentations\/5$/)
   await expect(page.getByRole('heading', { level: 1, name: 'Lamentations 5' })).toBeVisible()
-  await expect(page.getByText('Remember, O Lord, what is come upon us: consider and behold our reproach.')).toBeVisible()
+  await expect(
+    page.getByText('Remember, O Lord, what is come upon us: consider and behold our reproach.'),
+  ).toBeVisible()
 
   await page.getByRole('link', { name: 'Next: Baruch 1' }).click()
   await expect(page).toHaveURL(/\/bible\/baruch\/1$/)
@@ -300,17 +357,27 @@ test('the readings card links each citation to the Douay–Rheims Bible', async 
   // Palm Sunday 2027: Psalm 22 is Psalm 21 in the Douay–Rheims.
   await page.goto('/calendar/2027/03/21')
   const card = page.locator('section[aria-labelledby="readings"]')
-  await expect(card.getByRole('link', { name: /^Read Isaiah 50:4-7 in the Douay–Rheims Bible/ })).toHaveAttribute('href', '/bible/isaiah/50#v4')
-  const psalm = card.getByRole('link', { name: /^Read Psalm 22:8-9.* in the Douay–Rheims Bible \(Psalms 21\)$/ })
+  await expect(
+    card.getByRole('link', { name: /^Read Isaiah 50:4-7 in the Douay–Rheims Bible/ }),
+  ).toHaveAttribute('href', '/bible/isaiah/50#v4')
+  const psalm = card.getByRole('link', {
+    name: /^Read Psalm 22:8-9.* in the Douay–Rheims Bible \(Psalms 21\)$/,
+  })
   await expect(psalm).toHaveAttribute('href', '/bible/psalms/21')
 })
 
-test('the daily quiz asks five questions, explains each, keeps the result and shares it', async ({ page, context }) => {
+test('the daily quiz asks five questions, explains each, keeps the result and shares it', async ({
+  page,
+  context,
+}) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write'])
   await page.addInitScript(() => {
     const w = window as unknown as { shared: ShareData[] }
     w.shared = []
-    Object.defineProperty(navigator, 'share', { value: async (data: ShareData) => void w.shared.push(data), configurable: true })
+    Object.defineProperty(navigator, 'share', {
+      value: async (data: ShareData) => void w.shared.push(data),
+      configurable: true,
+    })
   })
   await page.goto('/')
   await (await openMainNav(page)).getByRole('link', { name: 'Quizzes' }).click()
@@ -355,13 +422,22 @@ test('the daily quiz asks five questions, explains each, keeps the result and sh
   await expect(page.getByText(/^Question \d of 5$/)).toHaveCount(0)
 })
 
-test('a shared quiz result has its own page and preview, kept out of search', async ({ page, request }) => {
+test('a shared quiz result has its own page and preview, kept out of search', async ({
+  page,
+  request,
+}) => {
   await page.goto('/quiz/score/2026-12-19/11011')
   await expect(page.getByRole('heading', { level: 1, name: '4/5' })).toBeVisible()
   await expect(page.getByText('Saturday, December 19, 2026')).toBeVisible()
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/)
-  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', '4/5 on the Daily Catholic Quiz')
-  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /\/quiz\/score\/2026-12-19\/11011\/opengraph-image/)
+  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute(
+    'content',
+    '4/5 on the Daily Catholic Quiz',
+  )
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+    'content',
+    /\/quiz\/score\/2026-12-19\/11011\/opengraph-image/,
+  )
   await page.getByRole('link', { name: 'Take today’s quiz' }).click()
   await expect(page).toHaveURL(/\/quiz$/)
 
@@ -372,7 +448,9 @@ test('a shared quiz result has its own page and preview, kept out of search', as
   expect((await request.get('/quiz/score/2026-02-30/11111')).status()).toBe(404)
 })
 
-test('the daily quiz never sends answers to the browser before they are checked', async ({ request }) => {
+test('the daily quiz never sends answers to the browser before they are checked', async ({
+  request,
+}) => {
   const html = await (await request.get('/quiz')).text()
   expect(html).not.toMatch(/"(explanation|answer)"\s*:/)
   expect(html).not.toContain('Source:')

@@ -52,19 +52,24 @@ import { cleanSchedule, normalizeTime, type ModelSchedule } from '@/lib/parishes
 import { cacheDelete, cacheGet, cacheSet } from '@/lib/utils/cache'
 import type { Parish } from '@/lib/parishes/types'
 
-const fixture = (name: string) => readFileSync(path.join(__dirname, '../fixtures/parishes', name), 'utf8')
+const fixture = (name: string) =>
+  readFileSync(path.join(__dirname, '../fixtures/parishes', name), 'utf8')
 const HOME = fixture('home.html')
 const SCHEDULE = fixture('schedule.html')
 const FEED = fixture('feed.xml')
 const OVERPASS = JSON.parse(fixture('overpass.json'))
 
-const html = (body: string): RawResponse => ({ status: 200, contentType: 'text/html; charset=utf-8', body })
+const html = (body: string): RawResponse => ({
+  status: 200,
+  contentType: 'text/html; charset=utf-8',
+  body,
+})
 const notFound: RawResponse = { status: 404, contentType: 'text/html', body: '' }
 
 /** A fake site: URL → response; anything else is a 404. Records what was requested. */
 function fakeSite(pages: Record<string, RawResponse>) {
   const requested: string[] = []
-  const get: Getter = async url => {
+  const get: Getter = async (url) => {
     requested.push(url.toString())
     return pages[url.toString()] ?? notFound
   }
@@ -103,7 +108,9 @@ afterEach(() => setExtractionClient(undefined))
 describe('distance', () => {
   it('measures miles between two points', () => {
     // Times Square to the Empire State Building is about 0.8 miles.
-    expect(haversineMiles({ lat: 40.758, lon: -73.9855 }, { lat: 40.7484, lon: -73.9857 })).toBeCloseTo(0.66, 1)
+    expect(
+      haversineMiles({ lat: 40.758, lon: -73.9855 }, { lat: 40.7484, lon: -73.9857 }),
+    ).toBeCloseTo(0.66, 1)
     expect(haversineMiles({ lat: 0, lon: 0 }, { lat: 0, lon: 0 })).toBe(0)
   })
   it('rounds coordinates to two decimals', () => {
@@ -114,7 +121,15 @@ describe('distance', () => {
 
 describe('geocoding', () => {
   it('parses a Nominatim answer and shortens the label', () => {
-    expect(parseNominatim([{ lat: '41.25', lon: '-95.93', display_name: 'Omaha, Douglas County, Nebraska, United States' }])).toEqual({
+    expect(
+      parseNominatim([
+        {
+          lat: '41.25',
+          lon: '-95.93',
+          display_name: 'Omaha, Douglas County, Nebraska, United States',
+        },
+      ]),
+    ).toEqual({
       lat: 41.25,
       lon: -95.93,
       label: 'Omaha, Douglas County, Nebraska',
@@ -125,7 +140,9 @@ describe('geocoding', () => {
   })
 
   it('asks Nominatim once with our User-Agent and caches the answer', async () => {
-    const fetchMock = vi.fn(async () => Response.json([{ lat: '41.25', lon: '-95.93', display_name: 'Omaha' }]))
+    const fetchMock = vi.fn(async () =>
+      Response.json([{ lat: '41.25', lon: '-95.93', display_name: 'Omaha' }]),
+    )
     vi.stubGlobal('fetch', fetchMock)
     expect(await geocode('  Omaha,   NE ')).toMatchObject({ lat: 41.25, lon: -95.93 })
     expect(await geocode('omaha, ne')).toMatchObject({ lat: 41.25 })
@@ -142,9 +159,15 @@ describe('parish directory (OpenStreetMap)', () => {
     const q = radiusQuery(40.75, -73.99, 5)
     expect(q).toContain('around:8047,40.75,-73.99')
     expect(q).toMatch(/out center tags;$/) // no count cap: it would cut before sorting by distance
-    expect(q).toContain('nwr["amenity"="place_of_worship"]["denomination"~"^(catholic|roman_catholic)$"](around:8047,40.75,-73.99);')
-    expect(q).toContain('nwr["building"~"^(cathedral|basilica)$"]["denomination"~"^(catholic|roman_catholic)$"](around:')
-    expect(q).toContain('nwr["amenity"="place_of_worship"][!"denomination"]["name"~"basilica",i](around:')
+    expect(q).toContain(
+      'nwr["amenity"="place_of_worship"]["denomination"~"^(catholic|roman_catholic)$"](around:8047,40.75,-73.99);',
+    )
+    expect(q).toContain(
+      'nwr["building"~"^(cathedral|basilica)$"]["denomination"~"^(catholic|roman_catholic)$"](around:',
+    )
+    expect(q).toContain(
+      'nwr["amenity"="place_of_worship"][!"denomination"]["name"~"basilica",i](around:',
+    )
     expect(q).not.toContain('religion') // cathedrals are often mapped without religion=christian
     expect(idQuery('way-202')).toBe('[out:json][timeout:10];way(202);out center tags;')
     expect(idQuery('node-1;out')).toBeNull()
@@ -154,12 +177,18 @@ describe('parish directory (OpenStreetMap)', () => {
 
   it('accepts cathedrals and basilicas however they are mapped', () => {
     const w = { amenity: 'place_of_worship' }
-    expect(isCatholicPlace({ ...w, religion: 'christian', denomination: 'roman_catholic' })).toBe(true)
+    expect(isCatholicPlace({ ...w, religion: 'christian', denomination: 'roman_catholic' })).toBe(
+      true,
+    )
     expect(isCatholicPlace({ ...w, denomination: 'catholic' })).toBe(true) // no religion tag
-    expect(isCatholicPlace({ building: 'cathedral', denomination: 'roman_catholic', name: 'St. X' })).toBe(true)
+    expect(
+      isCatholicPlace({ building: 'cathedral', denomination: 'roman_catholic', name: 'St. X' }),
+    ).toBe(true)
     expect(isCatholicPlace({ ...w, name: 'Basilica of the Sacred Heart' })).toBe(true)
     expect(isCatholicPlace({ ...w, name: 'Christ Church Cathedral' })).toBe(false) // may be Episcopal
-    expect(isCatholicPlace({ ...w, denomination: 'old_catholic', name: 'St. Basilica' })).toBe(false)
+    expect(isCatholicPlace({ ...w, denomination: 'old_catholic', name: 'St. Basilica' })).toBe(
+      false,
+    )
     expect(isCatholicPlace({ ...w, denomination: 'anglican', name: 'Basilica' })).toBe(false)
     expect(isCatholicPlace({ building: 'church', denomination: 'roman_catholic' })).toBe(false)
   })
@@ -168,10 +197,25 @@ describe('parish directory (OpenStreetMap)', () => {
     expect(churchTitle({ building: 'cathedral', name: 'St. Monica' })).toBe('Cathedral')
     expect(churchTitle({ name: 'Cathedral of St. Paul' })).toBe('Cathedral')
     expect(churchTitle({ name: 'Basilica of St. Mary' })).toBe('Basilica')
-    expect(churchTitle({ name: 'Cathedral Basilica of St. Peter in Chains' })).toBe('Cathedral Basilica')
+    expect(churchTitle({ name: 'Cathedral Basilica of St. Peter in Chains' })).toBe(
+      'Cathedral Basilica',
+    )
     expect(churchTitle({ name: 'St. Basil Church' })).toBeUndefined()
     const p = parseOverpass(
-      { elements: [{ type: 'way', id: 7, center: { lat: 39.1, lon: -84.5 }, tags: { amenity: 'place_of_worship', denomination: 'roman_catholic', name: 'Cathedral Basilica of St. Peter in Chains' } }] },
+      {
+        elements: [
+          {
+            type: 'way',
+            id: 7,
+            center: { lat: 39.1, lon: -84.5 },
+            tags: {
+              amenity: 'place_of_worship',
+              denomination: 'roman_catholic',
+              name: 'Cathedral Basilica of St. Peter in Chains',
+            },
+          },
+        ],
+      },
       { lat: 39.1, lon: -84.5 },
     )
     expect(p[0].title).toBe('Cathedral Basilica')
@@ -188,7 +232,7 @@ describe('parish directory (OpenStreetMap)', () => {
 
   it('maps Overpass elements to parishes, nearest first, skipping unnamed ones', () => {
     const parishes = parseOverpass(OVERPASS, { lat: 40.75, lon: -73.99 })
-    expect(parishes.map(p => p.id)).toEqual(['way-202', 'node-404', 'node-101'])
+    expect(parishes.map((p) => p.id)).toEqual(['way-202', 'node-404', 'node-101'])
     const st = parishes[0]
     expect(st).toMatchObject({
       name: 'St. Example',
@@ -215,7 +259,11 @@ describe('parish directory (OpenStreetMap)', () => {
     vi.stubGlobal('fetch', mock)
     return calls
   }
-  const htmlError = () => new Response('<html>runtime error</html>', { status: 200, headers: { 'Content-Type': 'text/html' } })
+  const htmlError = () =>
+    new Response('<html>runtime error</html>', {
+      status: 200,
+      headers: { 'Content-Type': 'text/html' },
+    })
   const reset = () => Promise.reject(new TypeError('fetch failed'))
 
   const nominatimHit = (over: Record<string, unknown> = {}) => ({
@@ -226,8 +274,19 @@ describe('parish directory (OpenStreetMap)', () => {
     name: 'St. Example',
     category: 'amenity',
     type: 'place_of_worship',
-    address: { house_number: '1', road: 'Main Street', city: 'Springfield', 'ISO3166-2-lvl4': 'US-NY', state: 'New York', postcode: '10001' },
-    extratags: { denomination: 'roman_catholic', website: 'https://stexample.test/', phone: '+1 555 0100' },
+    address: {
+      house_number: '1',
+      road: 'Main Street',
+      city: 'Springfield',
+      'ISO3166-2-lvl4': 'US-NY',
+      state: 'New York',
+      postcode: '10001',
+    },
+    extratags: {
+      denomination: 'roman_catholic',
+      website: 'https://stexample.test/',
+      phone: '+1 555 0100',
+    },
     ...over,
   })
 
@@ -245,7 +304,9 @@ describe('parish directory (OpenStreetMap)', () => {
     expect(a.parishes[0].id).toBe('way-202')
     expect(calls).toHaveLength(1)
     expect(calls[0].method).toBe('POST')
-    expect(decodeURIComponent(calls[0].body!.replace(/\+/g, ' '))).toContain('around:16093,40.75,-73.99')
+    expect(decodeURIComponent(calls[0].body!.replace(/\+/g, ' '))).toContain(
+      'around:16093,40.75,-73.99',
+    )
   })
 
   it('tries the next Overpass server after a refused connection or an HTML error page', async () => {
@@ -256,19 +317,24 @@ describe('parish directory (OpenStreetMap)', () => {
       'maps.mail.ru': () => Response.json(OVERPASS),
     })
     const r = await findParishes(41.11, -74.11, 5)
-    expect(r.parishes.map(p => p.id)).toContain('way-202')
+    expect(r.parishes.map((p) => p.id)).toContain('way-202')
     expect(r.partial).toBeUndefined()
-    expect(calls.map(c => new URL(c.url).hostname)).toEqual(['overpass-api.de', 'overpass.private.coffee', 'maps.mail.ru'])
+    expect(calls.map((c) => new URL(c.url).hostname)).toEqual([
+      'overpass-api.de',
+      'overpass.private.coffee',
+      'maps.mail.ru',
+    ])
     expect(warn).not.toHaveBeenCalled()
     warn.mockRestore()
   })
 
   /** Nominatim answers by search term: `byQuery[q]`, or no hits. */
-  const nominatimByQuery = (byQuery: Record<string, unknown[] | (() => Response)>) => (url: URL) => {
-    const answer = byQuery[url.searchParams.get('q') ?? '']
-    if (typeof answer === 'function') return answer()
-    return Response.json(answer ?? [])
-  }
+  const nominatimByQuery =
+    (byQuery: Record<string, unknown[] | (() => Response)>) => (url: URL) => {
+      const answer = byQuery[url.searchParams.get('q') ?? '']
+      if (typeof answer === 'function') return answer()
+      return Response.json(answer ?? [])
+    }
 
   it('falls back to broader Nominatim searches when every Overpass server fails', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
@@ -279,44 +345,85 @@ describe('parish directory (OpenStreetMap)', () => {
       'nominatim.openstreetmap.org': nominatimByQuery({
         'catholic church': [
           nominatimHit({ lat: '42.221', lon: '-75.221' }),
-          nominatimHit({ osm_id: 2, name: 'First Baptist', extratags: { denomination: 'baptist' } }),
-          nominatimHit({ osm_id: 3, name: "St. Mary's Catholic Church", lat: '42.25', lon: '-75.25', extratags: {} }),
+          nominatimHit({
+            osm_id: 2,
+            name: 'First Baptist',
+            extratags: { denomination: 'baptist' },
+          }),
+          nominatimHit({
+            osm_id: 3,
+            name: "St. Mary's Catholic Church",
+            lat: '42.25',
+            lon: '-75.25',
+            extratags: {},
+          }),
           nominatimHit({ osm_id: 4, name: 'Far Catholic Church', lat: '43.5', extratags: {} }),
         ],
         cathedral: [
-          nominatimHit({ osm_id: 5, name: 'Cathedral Basilica of St. Peter', lat: '42.23', lon: '-75.23', extratags: { denomination: 'roman_catholic', building: 'cathedral' } }),
-          nominatimHit({ osm_id: 6, name: 'Christ Church Cathedral', lat: '42.23', extratags: { denomination: 'episcopal' } }),
+          nominatimHit({
+            osm_id: 5,
+            name: 'Cathedral Basilica of St. Peter',
+            lat: '42.23',
+            lon: '-75.23',
+            extratags: { denomination: 'roman_catholic', building: 'cathedral' },
+          }),
+          nominatimHit({
+            osm_id: 6,
+            name: 'Christ Church Cathedral',
+            lat: '42.23',
+            extratags: { denomination: 'episcopal' },
+          }),
           nominatimHit({ osm_id: 7, name: 'St. Luke Cathedral', lat: '42.23', extratags: {} }),
         ],
         church: [
           // Found again by a broader search: listed once.
           nominatimHit({ lat: '42.221', lon: '-75.221' }),
-          nominatimHit({ osm_id: 8, name: 'Saint Boniface', lat: '42.24', lon: '-75.24', extratags: { denomination: 'roman_catholic' } }),
+          nominatimHit({
+            osm_id: 8,
+            name: 'Saint Boniface',
+            lat: '42.24',
+            lon: '-75.24',
+            extratags: { denomination: 'roman_catholic' },
+          }),
         ],
         catholic: [
-          nominatimHit({ osm_id: 9, name: 'Central Catholic High School', category: 'amenity', type: 'school', extratags: { denomination: 'roman_catholic' } }),
+          nominatimHit({
+            osm_id: 9,
+            name: 'Central Catholic High School',
+            category: 'amenity',
+            type: 'school',
+            extratags: { denomination: 'roman_catholic' },
+          }),
         ],
       }),
     })
     const r = await findParishes(42.22, -75.22, 10)
     expect(r.partial).toBe(true)
-    expect(r.parishes.map(p => p.name)).toEqual([
+    expect(r.parishes.map((p) => p.name)).toEqual([
       'St. Example',
       'Cathedral Basilica of St. Peter',
       'Saint Boniface',
       "St. Mary's Catholic Church",
     ])
-    expect(r.parishes[0]).toMatchObject({ address: '1 Main Street, Springfield, NY 10001', website: 'https://stexample.test/' })
+    expect(r.parishes[0]).toMatchObject({
+      address: '1 Main Street, Springfield, NY 10001',
+      website: 'https://stexample.test/',
+    })
     expect(r.parishes[1].title).toBe('Cathedral Basilica')
-    const searches = calls.filter(c => c.url.includes('nominatim')).map(c => new URL(c.url).searchParams)
-    expect(searches.map(q => q.get('q'))).toEqual([...BACKUP_QUERIES])
-    expect(searches.every(q => q.get('bounded') === '1' && q.get('limit') === '40')).toBe(true)
-    expect(warn.mock.calls[0][0]).toMatch(/overpass unavailable \(overpass-api.de TypeError; overpass.private.coffee SyntaxError; maps.mail.ru 504\)/)
+    const searches = calls
+      .filter((c) => c.url.includes('nominatim'))
+      .map((c) => new URL(c.url).searchParams)
+    expect(searches.map((q) => q.get('q'))).toEqual([...BACKUP_QUERIES])
+    expect(searches.every((q) => q.get('bounded') === '1' && q.get('limit') === '40')).toBe(true)
+    expect(warn.mock.calls[0][0]).toMatch(
+      /overpass unavailable \(overpass-api.de TypeError; overpass.private.coffee SyntaxError; maps.mail.ru 504\)/,
+    )
     warn.mockRestore()
   })
 
   const downEverywhere = async () => {
-    for (const e of OVERPASS_ENDPOINTS) await cacheSet(`overpass:down:${new URL(e).hostname}`, true, 600)
+    for (const e of OVERPASS_ENDPOINTS)
+      await cacheSet(`overpass:down:${new URL(e).hostname}`, true, 600)
   }
 
   it('skips a backup search that fails and keeps the others', async () => {
@@ -329,18 +436,24 @@ describe('parish directory (OpenStreetMap)', () => {
       }),
     })
     const r = await findParishes(47.0, -80.0, 5)
-    expect(r.parishes.map(p => p.name)).toEqual(['St. Example'])
-    expect(warn.mock.calls.some(c => /backup search "church" failed: nominatim 429/.test(c[0]))).toBe(true)
+    expect(r.parishes.map((p) => p.name)).toEqual(['St. Example'])
+    expect(
+      warn.mock.calls.some((c) => /backup search "church" failed: nominatim 429/.test(c[0])),
+    ).toBe(true)
     warn.mockRestore()
   })
 
   it('searches each quarter, then each quarter of a quarter, while "catholic church" hits the 40-result cap', async () => {
-    const full = Array.from({ length: 40 }, (_, i) => nominatimHit({ osm_id: 1000 + i, lat: '48.001', lon: '-81.001' }))
-    const calls = routeFetch({ 'nominatim.openstreetmap.org': nominatimByQuery({ 'catholic church': full }) })
+    const full = Array.from({ length: 40 }, (_, i) =>
+      nominatimHit({ osm_id: 1000 + i, lat: '48.001', lon: '-81.001' }),
+    )
+    const calls = routeFetch({
+      'nominatim.openstreetmap.org': nominatimByQuery({ 'catholic church': full }),
+    })
     await nominatimSearch({ lat: 48, lon: -81 }, 5)
-    const searches = calls.map(c => new URL(c.url).searchParams)
+    const searches = calls.map((c) => new URL(c.url).searchParams)
     const tiles = searches.slice(BACKUP_QUERIES.length)
-    expect(tiles.map(q => q.get('q'))).toEqual(Array(4 + 16).fill('catholic church'))
+    expect(tiles.map((q) => q.get('q'))).toEqual(Array(4 + 16).fill('catholic church'))
     const width = (q: URLSearchParams) => {
       const [w, , e] = q.get('viewbox')!.split(',').map(Number)
       return e - w
@@ -351,7 +464,12 @@ describe('parish directory (OpenStreetMap)', () => {
 
   it('lists every church it finds, with no cap at 50', async () => {
     const many = Array.from({ length: 70 }, (_, i) =>
-      nominatimHit({ osm_id: 2000 + i, name: `Church ${i}`, lat: String(47 + i / 10000), lon: '-80' }),
+      nominatimHit({
+        osm_id: 2000 + i,
+        name: `Church ${i}`,
+        lat: String(47 + i / 10000),
+        lon: '-80',
+      }),
     )
     routeFetch({ 'nominatim.openstreetmap.org': nominatimByQuery({ cathedral: many }) })
     expect(await nominatimSearch({ lat: 47, lon: -80 }, 5)).toHaveLength(70)
@@ -376,20 +494,26 @@ describe('parish directory (OpenStreetMap)', () => {
       'overpass-api.de': reset,
       'overpass.private.coffee': reset,
       'maps.mail.ru': reset,
-      'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ lat: '44.441', lon: '-77.441' })]),
+      'nominatim.openstreetmap.org': () =>
+        Response.json([nominatimHit({ lat: '44.441', lon: '-77.441' })]),
     })
     await findParishes(44.44, -77.44, 5)
     // A different search soon after goes straight to the backup, without waiting on Overpass.
-    const calls = routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ lat: '45.551', lon: '-78.551' })]) })
+    const calls = routeFetch({
+      'nominatim.openstreetmap.org': () =>
+        Response.json([nominatimHit({ lat: '45.551', lon: '-78.551' })]),
+    })
     const r = await findParishes(45.55, -78.55, 5)
     expect(r.partial).toBe(true)
-    expect(new Set(calls.map(c => new URL(c.url).hostname))).toEqual(new Set(['nominatim.openstreetmap.org']))
+    expect(new Set(calls.map((c) => new URL(c.url).hostname))).toEqual(
+      new Set(['nominatim.openstreetmap.org']),
+    )
     expect(warn.mock.calls.at(-1)![0]).toMatch(/overpass-api.de skipped \(failed recently\)/)
     // A server that recovered is tried again once its mark expires.
     await cacheDelete('overpass:down:overpass-api.de')
     const again = routeFetch({ 'overpass-api.de': () => Response.json(OVERPASS) })
     expect((await findParishes(46.66, -79.66, 5)).partial).toBeUndefined()
-    expect(again.map(c => new URL(c.url).hostname)).toEqual(['overpass-api.de'])
+    expect(again.map((c) => new URL(c.url).hostname)).toEqual(['overpass-api.de'])
     warn.mockRestore()
   })
 
@@ -401,10 +525,19 @@ describe('parish directory (OpenStreetMap)', () => {
   })
 
   it('looks up one church by id with Nominatim, refusing anything that is not a Catholic church', async () => {
-    const calls = routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([nominatimHit()]) })
-    expect(await getParish('way-202')).toMatchObject({ id: 'way-202', name: 'St. Example', website: 'https://stexample.test/' })
+    const calls = routeFetch({
+      'nominatim.openstreetmap.org': () => Response.json([nominatimHit()]),
+    })
+    expect(await getParish('way-202')).toMatchObject({
+      id: 'way-202',
+      name: 'St. Example',
+      website: 'https://stexample.test/',
+    })
     expect(new URL(calls[0].url).searchParams.get('osm_ids')).toBe('W202')
-    routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ osm_type: 'node', osm_id: 9, name: 'Cafe', type: 'cafe' })]) })
+    routeFetch({
+      'nominatim.openstreetmap.org': () =>
+        Response.json([nominatimHit({ osm_type: 'node', osm_id: 9, name: 'Cafe', type: 'cafe' })]),
+    })
     expect(await getParish('node-9')).toBeNull()
     expect(await getParish('bogus')).toBeNull()
   })
@@ -423,26 +556,40 @@ describe('parish directory (OpenStreetMap)', () => {
     expect(fromNominatim(nominatimHit())).toMatchObject({
       type: 'way',
       id: 202,
-      tags: { name: 'St. Example', amenity: 'place_of_worship', 'addr:state': 'NY', 'addr:city': 'Springfield' },
+      tags: {
+        name: 'St. Example',
+        amenity: 'place_of_worship',
+        'addr:state': 'NY',
+        'addr:city': 'Springfield',
+      },
     })
     expect(fromNominatim({ osm_type: 'node' })).toBeNull()
   })
 
   describe('faster searches', () => {
     /** A fetch stub whose answers can be delayed, and that honours aborts. */
-    function slowFetch(byHost: Record<string, { after: number; answer: () => Response | Promise<Response> }>) {
+    function slowFetch(
+      byHost: Record<string, { after: number; answer: () => Response | Promise<Response> }>,
+    ) {
       const calls: { host: string; at: number; aborted?: boolean }[] = []
       const t0 = Date.now()
       vi.stubGlobal(
         'fetch',
         vi.fn((input: unknown, init?: RequestInit) => {
           const url = new URL(String(input))
-          const call = { host: url.hostname, at: Date.now() - t0 } as { host: string; at: number; aborted?: boolean }
+          const call = { host: url.hostname, at: Date.now() - t0 } as {
+            host: string
+            at: number
+            aborted?: boolean
+          }
           calls.push(call)
           const route = byHost[url.hostname]
           if (!route) return Promise.reject(new TypeError(`no route for ${url}`))
           return new Promise<Response>((resolve, reject) => {
-            const timer = setTimeout(() => void Promise.resolve(route.answer()).then(resolve, reject), route.after)
+            const timer = setTimeout(
+              () => void Promise.resolve(route.answer()).then(resolve, reject),
+              route.after,
+            )
             init?.signal?.addEventListener('abort', () => {
               clearTimeout(timer)
               call.aborted = true
@@ -461,7 +608,7 @@ describe('parish directory (OpenStreetMap)', () => {
       })
       const json = await overpass('[out:json];')
       expect(json.elements).toHaveLength(OVERPASS.elements.length)
-      expect(calls.map(c => c.host)).toEqual(['overpass-api.de', 'overpass.private.coffee'])
+      expect(calls.map((c) => c.host)).toEqual(['overpass-api.de', 'overpass.private.coffee'])
       expect(calls[1].at).toBeGreaterThanOrEqual(OVERPASS_STAGGER_MS - 50)
       expect(calls[0].aborted).toBe(true)
       // Aborted because the other answered: not marked down.
@@ -472,35 +619,50 @@ describe('parish directory (OpenStreetMap)', () => {
       setNominatimSpacing(400)
       const calls = slowFetch({
         'overpass-api.de': { after: HEDGE_MS + 1000, answer: () => Response.json(OVERPASS) },
-        'overpass.private.coffee': { after: 0, answer: () => Promise.reject(new TypeError('fetch failed')) },
+        'overpass.private.coffee': {
+          after: 0,
+          answer: () => Promise.reject(new TypeError('fetch failed')),
+        },
         'maps.mail.ru': { after: 0, answer: () => Promise.reject(new TypeError('fetch failed')) },
-        'nominatim.openstreetmap.org': { after: 0, answer: () => Response.json([nominatimHit({ lat: '40.332', lon: '-73.332' })]) },
+        'nominatim.openstreetmap.org': {
+          after: 0,
+          answer: () => Response.json([nominatimHit({ lat: '40.332', lon: '-73.332' })]),
+        },
       })
       const progress: string[][] = []
       // A place no other test has searched, so nothing is cached.
-      const r = await findParishes(40.33, -73.33, 10, ps => progress.push(ps.map(p => p.name)))
+      const r = await findParishes(40.33, -73.33, 10, (ps) => progress.push(ps.map((p) => p.name)))
       expect(r.partial).toBeUndefined()
       // Overpass's list (it has a church the backup never saw), not the backup's.
-      expect(r.parishes.map(p => p.id)).toContain('node-101')
+      expect(r.parishes.map((p) => p.id)).toContain('node-101')
       expect(progress.length).toBeGreaterThan(0)
       expect(progress[0]).toEqual(['St. Example'])
-      const searches = calls.filter(c => c.host === 'nominatim.openstreetmap.org')
+      const searches = calls.filter((c) => c.host === 'nominatim.openstreetmap.org')
       expect(searches.length).toBeGreaterThan(0)
       expect(searches.length).toBeLessThan(BACKUP_QUERIES.length)
       expect(searches[0].at).toBeGreaterThanOrEqual(HEDGE_MS - 50)
     })
 
     it('reports progress after each backup search that finds more, when Overpass is known to be down', async () => {
-      for (const e of OVERPASS_ENDPOINTS) await cacheSet(`overpass:down:${new URL(e).hostname}`, true, 600)
+      for (const e of OVERPASS_ENDPOINTS)
+        await cacheSet(`overpass:down:${new URL(e).hostname}`, true, 600)
       const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
       routeFetch({
         'nominatim.openstreetmap.org': nominatimByQuery({
           'catholic church': [nominatimHit({ lat: '41.552', lon: '-81.552' })],
-          cathedral: [nominatimHit({ osm_id: 5, name: 'Cathedral Basilica of St. Peter', lat: '41.551', lon: '-81.551', extratags: { denomination: 'roman_catholic' } })],
+          cathedral: [
+            nominatimHit({
+              osm_id: 5,
+              name: 'Cathedral Basilica of St. Peter',
+              lat: '41.551',
+              lon: '-81.551',
+              extratags: { denomination: 'roman_catholic' },
+            }),
+          ],
         }),
       })
       const progress: string[][] = []
-      await findParishes(41.55, -81.55, 5, ps => progress.push(ps.map(p => p.name)))
+      await findParishes(41.55, -81.55, 5, (ps) => progress.push(ps.map((p) => p.name)))
       expect(progress[0]).toEqual(['St. Example'])
       expect(progress[1]).toEqual(['Cathedral Basilica of St. Peter', 'St. Example'])
       // The other searches found nothing new, so the list isn't sent again.
@@ -508,18 +670,32 @@ describe('parish directory (OpenStreetMap)', () => {
       warn.mockRestore()
     })
 
-    const at = (miles: number, i: number) => ({ id: `node-${i}`, name: `Church ${i}`, lat: 0, lon: 0, distanceMiles: miles })
+    const at = (miles: number, i: number) => ({
+      id: `node-${i}`,
+      name: `Church ${i}`,
+      lat: 0,
+      lon: 0,
+      distanceMiles: miles,
+    })
 
     it('answers from a cached search of the same place at a wider radius', async () => {
-      await cacheSet('parishes:v2:51.1:-90.1:25', { parishes: [at(1, 1), at(3, 2), at(8, 3), at(12, 4)] }, 60)
+      await cacheSet(
+        'parishes:v2:51.1:-90.1:25',
+        { parishes: [at(1, 1), at(3, 2), at(8, 3), at(12, 4)] },
+        60,
+      )
       routeFetch({})
       const r = await findParishes(51.1, -90.1, 10)
-      expect(r.parishes.map(p => p.distanceMiles)).toEqual([1, 3, 8])
+      expect(r.parishes.map((p) => p.distanceMiles)).toEqual([1, 3, 8])
     })
 
     it('does not use a list cached before the 50-church limit was dropped', async () => {
       const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
-      await cacheSet('parishes:52.2:-91.2:25', { parishes: Array.from({ length: 50 }, (_, i) => at(9, i)) }, 60)
+      await cacheSet(
+        'parishes:52.2:-91.2:25',
+        { parishes: Array.from({ length: 50 }, (_, i) => at(9, i)) },
+        60,
+      )
       routeFetch({})
       await expect(findParishes(52.2, -91.2, 10)).rejects.toThrow()
       warn.mockRestore()
@@ -530,36 +706,126 @@ describe('parish directory (OpenStreetMap)', () => {
     const at = { lat: 39.11, lon: -84.5 }
     // As OSM has them: St. Stephen's building and its grounds; St. Teresa's building and a point beside it.
     const elements = [
-      { type: 'way', id: 305720771, center: { lat: 39.1116814, lon: -84.4354403 }, tags: { amenity: 'place_of_worship', religion: 'christian', denomination: 'catholic', name: 'Saint Stephens Roman Catholic Church' } },
-      { type: 'way', id: 122101700, center: { lat: 39.1118058, lon: -84.4352436 }, tags: { amenity: 'place_of_worship', building: 'yes', denomination: 'catholic', name: 'Saint Stephens Roman Catholic Church', 'addr:street': 'Eastern Avenue' } },
-      { type: 'node', id: 11392261776, lat: 39.117237, lon: -84.5988186, tags: { amenity: 'place_of_worship', religion: 'christian', name: 'St Teresa of Avila Catholic Church' } },
-      { type: 'way', id: 81058345, center: { lat: 39.1172151, lon: -84.5988923 }, tags: { amenity: 'place_of_worship', building: 'church', denomination: 'catholic', name: 'Saint Teresa of Avila Catholic Church', website: 'https://stteresa.test/' } },
+      {
+        type: 'way',
+        id: 305720771,
+        center: { lat: 39.1116814, lon: -84.4354403 },
+        tags: {
+          amenity: 'place_of_worship',
+          religion: 'christian',
+          denomination: 'catholic',
+          name: 'Saint Stephens Roman Catholic Church',
+        },
+      },
+      {
+        type: 'way',
+        id: 122101700,
+        center: { lat: 39.1118058, lon: -84.4352436 },
+        tags: {
+          amenity: 'place_of_worship',
+          building: 'yes',
+          denomination: 'catholic',
+          name: 'Saint Stephens Roman Catholic Church',
+          'addr:street': 'Eastern Avenue',
+        },
+      },
+      {
+        type: 'node',
+        id: 11392261776,
+        lat: 39.117237,
+        lon: -84.5988186,
+        tags: {
+          amenity: 'place_of_worship',
+          religion: 'christian',
+          name: 'St Teresa of Avila Catholic Church',
+        },
+      },
+      {
+        type: 'way',
+        id: 81058345,
+        center: { lat: 39.1172151, lon: -84.5988923 },
+        tags: {
+          amenity: 'place_of_worship',
+          building: 'church',
+          denomination: 'catholic',
+          name: 'Saint Teresa of Avila Catholic Church',
+          website: 'https://stteresa.test/',
+        },
+      },
       // Same name, a mile and more away: a different church.
-      { type: 'way', id: 1, center: { lat: 39.13, lon: -84.52 }, tags: { amenity: 'place_of_worship', denomination: 'catholic', name: 'Sacred Heart Church' } },
-      { type: 'way', id: 2, center: { lat: 39.1, lon: -84.55 }, tags: { amenity: 'place_of_worship', denomination: 'catholic', name: 'Sacred Heart Church' } },
+      {
+        type: 'way',
+        id: 1,
+        center: { lat: 39.13, lon: -84.52 },
+        tags: {
+          amenity: 'place_of_worship',
+          denomination: 'catholic',
+          name: 'Sacred Heart Church',
+        },
+      },
+      {
+        type: 'way',
+        id: 2,
+        center: { lat: 39.1, lon: -84.55 },
+        tags: {
+          amenity: 'place_of_worship',
+          denomination: 'catholic',
+          name: 'Sacred Heart Church',
+        },
+      },
     ]
 
     it('matches names whatever the spelling of Saint and the words around it', () => {
-      expect(duplicateKey('St Teresa of Avila Catholic Church')).toBe(duplicateKey('Saint Teresa of Ávila Church'))
+      expect(duplicateKey('St Teresa of Avila Catholic Church')).toBe(
+        duplicateKey('Saint Teresa of Ávila Church'),
+      )
       expect(duplicateKey('St. Stephen Roman Catholic Church')).toBe('stephen')
       expect(duplicateKey('St. Mary')).not.toBe(duplicateKey('St. Martin'))
     })
 
     it('lists each such church once, keeping the listing with more detail', () => {
       const ps = parseOverpass({ elements }, at)
-      expect(ps.map(p => p.id).sort()).toEqual(['way-1', 'way-122101700', 'way-2', 'way-81058345'])
-      expect(ps.find(p => p.id === 'way-81058345')).toMatchObject({ name: 'Saint Teresa of Avila Catholic Church', website: 'https://stteresa.test/' })
+      expect(ps.map((p) => p.id).sort()).toEqual([
+        'way-1',
+        'way-122101700',
+        'way-2',
+        'way-81058345',
+      ])
+      expect(ps.find((p) => p.id === 'way-81058345')).toMatchObject({
+        name: 'Saint Teresa of Avila Catholic Church',
+        website: 'https://stteresa.test/',
+      })
     })
 
     it('fills in what the kept listing lacks, but never its website', () => {
       const [p] = mergeDuplicates([
         { id: 'node-1', name: 'St. Rose', lat: 39, lon: -84, website: 'https://strose.test/' },
-        { id: 'way-2', name: 'Saint Rose Church', lat: 39.0001, lon: -84, address: '1 Main St', phone: '555', title: 'Basilica' },
+        {
+          id: 'way-2',
+          name: 'Saint Rose Church',
+          lat: 39.0001,
+          lon: -84,
+          address: '1 Main St',
+          phone: '555',
+          title: 'Basilica',
+        },
       ])
-      expect(p).toMatchObject({ id: 'node-1', website: 'https://strose.test/', address: '1 Main St', phone: '555', title: 'Basilica' })
+      expect(p).toMatchObject({
+        id: 'node-1',
+        website: 'https://strose.test/',
+        address: '1 Main St',
+        phone: '555',
+        title: 'Basilica',
+      })
       const [q] = mergeDuplicates([
         { id: 'node-1', name: 'St. Rose', lat: 39, lon: -84 },
-        { id: 'way-2', name: 'Saint Rose Church', lat: 39.0001, lon: -84, website: 'https://other.test/' },
+        {
+          id: 'way-2',
+          name: 'Saint Rose Church',
+          lat: 39.0001,
+          lon: -84,
+          website: 'https://other.test/',
+        },
       ])
       expect(q).toMatchObject({ id: 'way-2', website: 'https://other.test/' })
     })
@@ -571,7 +837,12 @@ describe('parish directory (OpenStreetMap)', () => {
       type: 'way',
       id: 66985209,
       center: { lat: 39.1284379, lon: -84.5244129 },
-      tags: { amenity: 'place_of_worship', building: 'yes', religion: 'christian', name: 'Saint Monicas Cathedral' },
+      tags: {
+        amenity: 'place_of_worship',
+        building: 'yes',
+        religion: 'christian',
+        name: 'Saint Monicas Cathedral',
+      },
     }
 
     it('accepts a listed church however it is tagged, and still refuses other untagged cathedrals', () => {
@@ -595,15 +866,28 @@ describe('parish directory (OpenStreetMap)', () => {
       expect(p.title).toBeUndefined()
       // A website OSM lists wins over ours.
       const tagged = { ...stMonica, tags: { ...stMonica.tags, website: 'https://example.org/' } }
-      expect(parseOverpass({ elements: [tagged] }, { lat: 39.13, lon: -84.52 })[0].website).toBe('https://example.org/')
+      expect(parseOverpass({ elements: [tagged] }, { lat: 39.13, lon: -84.52 })[0].website).toBe(
+        'https://example.org/',
+      )
     })
 
     it('reads a listed church by id', async () => {
       routeFetch({
         'nominatim.openstreetmap.org': () =>
-          Response.json([nominatimHit({ osm_id: 66985209, name: 'Saint Monicas Cathedral', lat: '39.128', lon: '-84.524', extratags: { religion: 'christian' } })]),
+          Response.json([
+            nominatimHit({
+              osm_id: 66985209,
+              name: 'Saint Monicas Cathedral',
+              lat: '39.128',
+              lon: '-84.524',
+              extratags: { religion: 'christian' },
+            }),
+          ]),
       })
-      expect(await getParish('way-66985209')).toMatchObject({ name: 'St. Monica–St. George', website: 'https://uptowncatholic.org/' })
+      expect(await getParish('way-66985209')).toMatchObject({
+        name: 'St. Monica–St. George',
+        website: 'https://uptowncatholic.org/',
+      })
     })
 
     it('adds listed churches to the backup search when they are within the radius', async () => {
@@ -612,10 +896,11 @@ describe('parish directory (OpenStreetMap)', () => {
         'overpass-api.de': reset,
         'overpass.private.coffee': reset,
         'maps.mail.ru': reset,
-        'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ lat: '39.14', lon: '-84.51' })]),
+        'nominatim.openstreetmap.org': () =>
+          Response.json([nominatimHit({ lat: '39.14', lon: '-84.51' })]),
       })
       const near = await findParishes(39.13, -84.52, 5)
-      expect(near.parishes.map(p => p.name)).toEqual(['St. Monica–St. George', 'St. Example'])
+      expect(near.parishes.map((p) => p.name)).toEqual(['St. Monica–St. George', 'St. Example'])
       routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([]) })
       expect((await findParishes(40.0, -84.52, 5)).parishes).toEqual([])
       warn.mockRestore()
@@ -625,15 +910,32 @@ describe('parish directory (OpenStreetMap)', () => {
 
 describe('safe fetching of parish websites', () => {
   it('blocks private, loopback, link-local and other non-public addresses', () => {
-    for (const ip of ['127.0.0.1', '10.1.2.3', '172.16.0.1', '192.168.1.1', '169.254.169.254', '100.64.0.1', '0.0.0.0', '::1', 'fe80::1', 'fd00::1', '::ffff:127.0.0.1', '::ffff:7f00:1', 'not-an-ip']) {
+    for (const ip of [
+      '127.0.0.1',
+      '10.1.2.3',
+      '172.16.0.1',
+      '192.168.1.1',
+      '169.254.169.254',
+      '100.64.0.1',
+      '0.0.0.0',
+      '::1',
+      'fe80::1',
+      'fd00::1',
+      '::ffff:127.0.0.1',
+      '::ffff:7f00:1',
+      'not-an-ip',
+    ]) {
       expect(isBlockedAddress(ip), ip).toBe(true)
     }
-    for (const ip of ['93.184.216.34', '8.8.8.8', '2606:4700::1111']) expect(isBlockedAddress(ip), ip).toBe(false)
+    for (const ip of ['93.184.216.34', '8.8.8.8', '2606:4700::1111'])
+      expect(isBlockedAddress(ip), ip).toBe(false)
   })
 
   it('blocks the 6to4 and Teredo ranges, but not ordinary public IPv6', () => {
-    for (const ip of ['2002:c000:0204::1', '2002:7f00:1::1', '2001:0:4136:e378::1', '2001::1']) expect(isBlockedAddress(ip), ip).toBe(true)
-    for (const ip of ['2606:4700::1111', '2001:4860:4860::8888', '2a00:1450:4001::200e']) expect(isBlockedAddress(ip), ip).toBe(false)
+    for (const ip of ['2002:c000:0204::1', '2002:7f00:1::1', '2001:0:4136:e378::1', '2001::1'])
+      expect(isBlockedAddress(ip), ip).toBe(true)
+    for (const ip of ['2606:4700::1111', '2001:4860:4860::8888', '2a00:1450:4001::200e'])
+      expect(isBlockedAddress(ip), ip).toBe(false)
   })
 
   it('accepts only plain http(s) URLs to public hosts', () => {
@@ -657,28 +959,50 @@ describe('safe fetching of parish websites', () => {
 
   it('refuses a hostname that resolves to any internal address', async () => {
     const lookup = (addresses: { address: string; family: number }[]) =>
-      new Promise<{ err: Error | null; result: unknown }>(resolve =>
-        guardedLookup((_h, cb) => cb(null, addresses))('site.test', { all: true }, ((err: Error | null, result: unknown) =>
-          resolve({ err, result })) as never),
+      new Promise<{ err: Error | null; result: unknown }>((resolve) =>
+        guardedLookup((_h, cb) => cb(null, addresses))('site.test', { all: true }, ((
+          err: Error | null,
+          result: unknown,
+        ) => resolve({ err, result })) as never),
       )
     expect((await lookup([{ address: '93.184.216.34', family: 4 }])).err).toBeNull()
-    expect((await lookup([{ address: '93.184.216.34', family: 4 }, { address: '10.0.0.1', family: 4 }])).err?.message).toMatch(/blocked/)
+    expect(
+      (
+        await lookup([
+          { address: '93.184.216.34', family: 4 },
+          { address: '10.0.0.1', family: 4 },
+        ])
+      ).err?.message,
+    ).toMatch(/blocked/)
     expect((await lookup([])).err).not.toBeNull()
   })
 
   it('follows a few redirects, checking each one', async () => {
     const site = fakeSite({
-      'https://a.test/': { status: 301, location: 'https://www.a.test/', contentType: '', body: '' },
+      'https://a.test/': {
+        status: 301,
+        location: 'https://www.a.test/',
+        contentType: '',
+        body: '',
+      },
       'https://www.a.test/': html('<p>hello</p>'),
-      'https://evil.test/': { status: 302, location: 'http://127.0.0.1/admin', contentType: '', body: '' },
+      'https://evil.test/': {
+        status: 302,
+        location: 'http://127.0.0.1/admin',
+        contentType: '',
+        body: '',
+      },
       'https://loop.test/': { status: 302, location: '/', contentType: '', body: '' },
       'https://pdf.test/': { status: 200, contentType: 'application/pdf', body: '%PDF' },
     })
-    expect(await safeFetch('https://a.test/', { get: site.get })).toMatchObject({ url: 'https://www.a.test/', body: '<p>hello</p>' })
+    expect(await safeFetch('https://a.test/', { get: site.get })).toMatchObject({
+      url: 'https://www.a.test/',
+      body: '<p>hello</p>',
+    })
     expect(await safeFetch('https://evil.test/', { get: site.get })).toBeNull()
     expect(site.requested).not.toContain('http://127.0.0.1/admin')
     expect(await safeFetch('https://loop.test/', { get: site.get })).toBeNull()
-    expect(site.requested.filter(u => u === 'https://loop.test/')).toHaveLength(4)
+    expect(site.requested.filter((u) => u === 'https://loop.test/')).toHaveLength(4)
     expect(await safeFetch('https://pdf.test/', { get: site.get })).toBeNull()
     expect(await safeFetch('https://missing.test/', { get: site.get })).toBeNull()
   })
@@ -689,12 +1013,12 @@ describe('the HTTP getter', () => {
   // the other tests swap in a lookup that allows it, to exercise decompression and limits.
   async function withServer(handler: http.RequestListener, run: (base: string) => Promise<void>) {
     const server = http.createServer(handler)
-    await new Promise<void>(r => server.listen(0, '127.0.0.1', r))
+    await new Promise<void>((r) => server.listen(0, '127.0.0.1', r))
     try {
       await run(`http://parish.test:${(server.address() as AddressInfo).port}`)
     } finally {
       server.closeAllConnections()
-      await new Promise(r => server.close(r))
+      await new Promise((r) => server.close(r))
     }
   }
   const loopback = ((_h: string, opts: { all?: boolean }, cb: (...a: unknown[]) => void) =>
@@ -703,9 +1027,11 @@ describe('the HTTP getter', () => {
   it('refuses to connect to a loopback address', async () => {
     await withServer(
       (_req, res) => res.end('secret'),
-      async base => {
+      async (base) => {
         const port = new URL(base).port
-        await expect(nodeGet(new URL(`http://localhost:${port}/`), 'text/html')).rejects.toThrow(/blocked/)
+        await expect(nodeGet(new URL(`http://localhost:${port}/`), 'text/html')).rejects.toThrow(
+          /blocked/,
+        )
       },
     )
   })
@@ -719,13 +1045,22 @@ describe('the HTTP getter', () => {
           res.writeHead(301, { Location: '/new' })
           return res.end()
         }
-        res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Content-Encoding': 'gzip' })
+        res.writeHead(200, {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Content-Encoding': 'gzip',
+        })
         res.end(zlib.gzipSync('<p>Messe à 9h</p>'))
       },
-      async base => {
+      async (base) => {
         const get = createGetter({ lookup: loopback })
-        expect(await get(new URL(`${base}/`), 'text/html')).toMatchObject({ status: 200, body: '<p>Messe à 9h</p>' })
-        expect(await get(new URL(`${base}/old`), 'text/html')).toMatchObject({ status: 301, location: '/new' })
+        expect(await get(new URL(`${base}/`), 'text/html')).toMatchObject({
+          status: 200,
+          body: '<p>Messe à 9h</p>',
+        })
+        expect(await get(new URL(`${base}/old`), 'text/html')).toMatchObject({
+          status: 301,
+          location: '/new',
+        })
         expect(ua).toMatch(/CatholicDailyHub/)
       },
     )
@@ -738,7 +1073,7 @@ describe('the HTTP getter', () => {
         res.writeHead(200, { 'Content-Type': 'text/html' })
         res.end('x'.repeat(MAX_BYTES + 50_000))
       },
-      async base => {
+      async (base) => {
         const get = createGetter({ lookup: loopback, timeoutMs: 300 })
         expect((await get(new URL(`${base}/big`), 'text/html')).body.length).toBe(MAX_BYTES)
         await expect(get(new URL(`${base}/slow`), 'text/html')).rejects.toThrow(/timeout/)
@@ -788,9 +1123,13 @@ describe('reading parish pages', () => {
   })
 
   it('finds the bulletin and the news feed', () => {
-    expect(findBulletinLink(HOME, 'https://stexample.test/')).toBe('https://bulletins.example.org/st-example/2026-12-13.pdf')
+    expect(findBulletinLink(HOME, 'https://stexample.test/')).toBe(
+      'https://bulletins.example.org/st-example/2026-12-13.pdf',
+    )
     expect(findFeedLink(HOME, 'https://stexample.test/')).toBe('https://stexample.test/news/feed/')
-    expect(findFeedLink('<html><link href="/wp-content/x.css"></html>', 'https://wp.test/')).toBe('https://wp.test/feed/')
+    expect(findFeedLink('<html><link href="/wp-content/x.css"></html>', 'https://wp.test/')).toBe(
+      'https://wp.test/feed/',
+    )
     expect(findFeedLink('<html></html>', 'https://plain.test/')).toBeUndefined()
   })
 })
@@ -806,21 +1145,29 @@ describe('schedule cleanup', () => {
 
   it('drops bad times and duplicates and sorts by day and time', () => {
     const s = cleanSchedule(modelOutput)
-    expect(s.masses.map(m => `${m.day} ${m.time}${m.vigil ? ' vigil' : ''}${m.language ? ` ${m.language}` : ''}`)).toEqual([
+    expect(
+      s.masses.map(
+        (m) => `${m.day} ${m.time}${m.vigil ? ' vigil' : ''}${m.language ? ` ${m.language}` : ''}`,
+      ),
+    ).toEqual([
       'Sunday 08:00',
       'Sunday 10:30',
       'Sunday 13:00 Spanish',
       'Monday 07:00',
       'Saturday 17:00 vigil',
     ])
-    expect(s.confessions).toEqual([{ day: 'Saturday', start: '15:30', end: '16:30', note: undefined }])
+    expect(s.confessions).toEqual([
+      { day: 'Saturday', start: '15:30', end: '16:30', note: undefined },
+    ])
     expect(s.confessionNote).toBe('Or by appointment')
   })
 
   it('keeps a vigil flag only on Saturday and trims long notes', () => {
     const s = cleanSchedule({
       ...modelOutput,
-      masses: [{ day: 'Friday', time: '18:00', vigil: true, language: null, note: 'x'.repeat(500) }],
+      masses: [
+        { day: 'Friday', time: '18:00', vigil: true, language: null, note: 'x'.repeat(500) },
+      ],
     })
     expect(s.masses[0].vigil).toBe(false)
     expect(s.masses[0].note!.length).toBeLessThanOrEqual(120)
@@ -838,7 +1185,9 @@ describe('extraction with Claude', () => {
     const params = (parse.mock.calls[0] as unknown[])[0] as Record<string, unknown>
     expect(params.model).toBe('claude-haiku-5-5')
     expect(params.output_config).toMatchObject({ effort: 'low', format: { type: 'json_schema' } })
-    expect((params.messages as { content: string }[])[0].content).toContain('<page url="https://stexample.test/mass-times">')
+    expect((params.messages as { content: string }[])[0].content).toContain(
+      '<page url="https://stexample.test/mass-times">',
+    )
   })
 
   it('treats refusals, truncation, empty answers and API errors as unreadable', async () => {
@@ -846,7 +1195,9 @@ describe('extraction with Claude', () => {
     expect(await extractSchedule('x', pages)).toEqual({ error: 'refusal' })
     setExtractionClient(fakeClient({ stop_reason: 'max_tokens' }).client)
     expect(await extractSchedule('x', pages)).toEqual({ error: 'truncated' })
-    setExtractionClient(fakeClient({ parsed_output: { ...modelOutput, masses: [], confessions: [] } }).client)
+    setExtractionClient(
+      fakeClient({ parsed_output: { ...modelOutput, masses: [], confessions: [] } }).client,
+    )
     expect(await extractSchedule('x', pages)).toEqual({ error: 'empty' })
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
     setExtractionClient(fakeClient(new Error('boom')).client)
@@ -869,17 +1220,29 @@ describe('extraction with Claude', () => {
 
   it('lets exactly the hourly cap through when calls arrive together', async () => {
     const hour = new Date('2032-03-03T10:10:00Z')
-    const results = await Promise.all(Array.from({ length: EXTRACTIONS_PER_HOUR + 50 }, () => takeBudget(hour)))
+    const results = await Promise.all(
+      Array.from({ length: EXTRACTIONS_PER_HOUR + 50 }, () => takeBudget(hour)),
+    )
     expect(results.filter(Boolean)).toHaveLength(EXTRACTIONS_PER_HOUR)
   })
 })
 
 describe('parish details', () => {
-  const parish: Parish = { id: 'way-202', name: 'St. Example', lat: 40.75, lon: -73.99, website: 'https://stexample.test/' }
+  const parish: Parish = {
+    id: 'way-202',
+    name: 'St. Example',
+    lat: 40.75,
+    lon: -73.99,
+    website: 'https://stexample.test/',
+  }
   const sitePages = {
     'https://stexample.test/': html(HOME),
     'https://stexample.test/mass-times': html(SCHEDULE),
-    'https://stexample.test/news/feed/': { status: 200, contentType: 'application/rss+xml', body: FEED },
+    'https://stexample.test/news/feed/': {
+      status: 200,
+      contentType: 'application/rss+xml',
+      body: FEED,
+    },
   }
 
   it('reads the schedule pages, bulletin and news headlines', async () => {
@@ -891,10 +1254,13 @@ describe('parish details', () => {
     expect(d.schedule?.masses.length).toBe(5)
     expect(d.sources).toEqual(['https://stexample.test/mass-times', 'https://stexample.test/'])
     expect(d.bulletinUrl).toBe('https://bulletins.example.org/st-example/2026-12-13.pdf')
-    expect(d.news.map(n => n.title)).toEqual(['Christmas Mass schedule', 'Advent penance service'])
+    expect(d.news.map((n) => n.title)).toEqual([
+      'Christmas Mass schedule',
+      'Advent penance service',
+    ])
     expect(JSON.stringify(d.news)).not.toContain('Full text')
     // Only the parish's own site was fetched (plus its robots.txt): never the bulletin host or other links.
-    expect(site.requested.every(u => u.startsWith('https://stexample.test/'))).toBe(true)
+    expect(site.requested.every((u) => u.startsWith('https://stexample.test/'))).toBe(true)
     expect(site.requested).toContain('https://stexample.test/robots.txt')
     const sent = JSON.stringify((parse.mock.calls[0] as unknown[])[0])
     expect(sent).toContain('Saturday Vigil: 5:00 PM')
@@ -903,7 +1269,11 @@ describe('parish details', () => {
   it('respects robots.txt', async () => {
     setExtractionClient(fakeClient({ parsed_output: modelOutput }).client)
     const site = fakeSite({
-      'https://blocked.test/robots.txt': { status: 200, contentType: 'text/plain', body: 'User-agent: *\nDisallow: /' },
+      'https://blocked.test/robots.txt': {
+        status: 200,
+        contentType: 'text/plain',
+        body: 'User-agent: *\nDisallow: /',
+      },
       'https://blocked.test/': html(HOME),
     })
     const d = await readParishSite({ ...parish, website: 'https://blocked.test/' }, site.get)
@@ -917,7 +1287,11 @@ describe('parish details', () => {
     const d = await readParishSite(parish, site.get)
     expect(d).toMatchObject({ status: 'ok', method: 'rules' })
     expect(d.schedule?.confidence).not.toBe('high')
-    expect(d.schedule?.masses.map(m => `${m.day} ${m.time}${m.vigil ? ' vigil' : ''}${m.language ? ` ${m.language}` : ''}`)).toEqual([
+    expect(
+      d.schedule?.masses.map(
+        (m) => `${m.day} ${m.time}${m.vigil ? ' vigil' : ''}${m.language ? ` ${m.language}` : ''}`,
+      ),
+    ).toEqual([
       'Sunday 08:00',
       'Sunday 10:30',
       'Sunday 13:00 Spanish',
@@ -928,7 +1302,9 @@ describe('parish details', () => {
       'Friday 07:00',
       'Saturday 17:00 vigil',
     ])
-    expect(d.schedule?.confessions).toEqual([{ day: 'Saturday', start: '15:30', end: '16:30', note: undefined }])
+    expect(d.schedule?.confessions).toEqual([
+      { day: 'Saturday', start: '15:30', end: '16:30', note: undefined },
+    ])
     expect(d.bulletinUrl).toBeDefined()
     expect(d.news).toHaveLength(2)
   })
@@ -937,7 +1313,9 @@ describe('parish details', () => {
     setExtractionClient(null)
     const d = await readParishSite(
       { ...parish, website: 'https://nokey.test/' },
-      fakeSite({ 'https://nokey.test/': html('<p>Welcome</p><a href="/bulletin.pdf">Bulletin</a>') }).get,
+      fakeSite({
+        'https://nokey.test/': html('<p>Welcome</p><a href="/bulletin.pdf">Bulletin</a>'),
+      }).get,
     )
     expect(d.status).toBe('disabled')
     expect(d.bulletinUrl).toBe('https://nokey.test/bulletin.pdf')
@@ -954,8 +1332,13 @@ describe('parish details', () => {
 
   it('handles a church without a website, and an extraction that finds nothing', async () => {
     expect((await readParishSite({ ...parish, website: undefined })).status).toBe('no-website')
-    setExtractionClient(fakeClient({ parsed_output: { ...modelOutput, masses: [], confessions: [] } }).client)
-    const d = await readParishSite({ ...parish, website: 'https://empty.test/' }, fakeSite({ 'https://empty.test/': html('<p>Welcome</p>') }).get)
+    setExtractionClient(
+      fakeClient({ parsed_output: { ...modelOutput, masses: [], confessions: [] } }).client,
+    )
+    const d = await readParishSite(
+      { ...parish, website: 'https://empty.test/' },
+      fakeSite({ 'https://empty.test/': html('<p>Welcome</p>') }).get,
+    )
     expect(d.status).toBe('unreadable')
   })
 

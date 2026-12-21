@@ -19,7 +19,12 @@ export function pruneExpired(store: Map<string, RateRecord>, now: number) {
 }
 
 /** Counts one request for `key`; false once the window's limit is reached. */
-export function hit(store: Map<string, RateRecord>, key: string, now: number, cfg: { limit: number; windowMs: number }): boolean {
+export function hit(
+  store: Map<string, RateRecord>,
+  key: string,
+  now: number,
+  cfg: { limit: number; windowMs: number },
+): boolean {
   const rec = store.get(key)
   if (!rec || rec.reset < now) {
     if (rec) store.delete(key)
@@ -71,7 +76,9 @@ export async function proxy(req: NextRequest) {
 
   // NextRequest.ip was removed in Next 15; Vercel sets x-real-ip / x-forwarded-for.
   const ip =
-    req.headers.get('x-real-ip') || req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown'
+    req.headers.get('x-real-ip') ||
+    req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
+    'unknown'
   const key = `rl:${ip}`
   if (!hit(memory, key, Date.now(), cfg)) {
     return new NextResponse(JSON.stringify({ error: 'Too Many Requests' }), {

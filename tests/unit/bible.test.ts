@@ -8,20 +8,28 @@ import { chapterText } from '@/lib/bible/text'
 describe('Bible books', () => {
   it('are the 73 books of the Catholic canon, 46 Old Testament and 27 New', () => {
     expect(BOOKS).toHaveLength(73)
-    expect(BOOKS.filter(b => b.testament === 'old')).toHaveLength(46)
-    const slugs = BOOKS.map(b => b.slug)
+    expect(BOOKS.filter((b) => b.testament === 'old')).toHaveLength(46)
+    const slugs = BOOKS.map((b) => b.slug)
     expect(new Set(slugs).size).toBe(73)
     for (const s of slugs) expect(s).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/)
     expect(bookTitle(bookBySlug('sirach')!)).toBe('Sirach (Ecclesiasticus)')
-    expect(booksByGroup('new').map(g => g.group)).toEqual(['The Gospels', 'The Acts of the Apostles', 'The letters', 'Revelation'])
+    expect(booksByGroup('new').map((g) => g.group)).toEqual([
+      'The Gospels',
+      'The Acts of the Apostles',
+      'The letters',
+      'Revelation',
+    ])
   })
 
   it('have one data file each, with every chapter and no empty verse', () => {
-    const files = readdirSync('data/bible').filter(f => f.endsWith('.json'))
-    expect(files.sort()).toEqual(BOOKS.map(b => `${b.slug}.json`).sort())
+    const files = readdirSync('data/bible').filter((f) => f.endsWith('.json'))
+    expect(files.sort()).toEqual(BOOKS.map((b) => `${b.slug}.json`).sort())
     let verses = 0
     for (const b of BOOKS) {
-      const data = JSON.parse(readFileSync(`data/bible/${b.slug}.json`, 'utf8')) as { slug: string; chapters: { verses: string[] }[] }
+      const data = JSON.parse(readFileSync(`data/bible/${b.slug}.json`, 'utf8')) as {
+        slug: string
+        chapters: { verses: string[] }[]
+      }
       expect(data.slug).toBe(b.slug)
       expect(data.chapters, b.slug).toHaveLength(b.chapters)
       for (const c of data.chapters) {
@@ -37,8 +45,12 @@ describe('Bible books', () => {
   })
 
   it('hold the Douay–Rheims (Challoner) text', () => {
-    expect(chapterText('genesis', 1)?.verses[0]).toBe('In the beginning God created heaven and earth.')
-    expect(chapterText('john', 1)?.verses[0]).toBe('In the beginning was the Word, and the Word was with God, and the Word was God.')
+    expect(chapterText('genesis', 1)?.verses[0]).toBe(
+      'In the beginning God created heaven and earth.',
+    )
+    expect(chapterText('john', 1)?.verses[0]).toBe(
+      'In the beginning was the Word, and the Word was with God, and the Word was God.',
+    )
     expect(chapterText('psalms', 22)?.verses[0]).toMatch(/The Lord ruleth me/)
     expect(chapterText('psalms', 50)?.verses).toHaveLength(21)
     expect(chapterText('matthew', 23)?.verses).toHaveLength(39)
@@ -49,8 +61,14 @@ describe('Bible books', () => {
   })
 
   it('step across books, and stop at the ends', () => {
-    expect(adjacentChapter('lamentations', 5, 1)).toMatchObject({ book: { slug: 'baruch' }, chapter: 1 })
-    expect(adjacentChapter('baruch', 1, -1)).toMatchObject({ book: { slug: 'lamentations' }, chapter: 5 })
+    expect(adjacentChapter('lamentations', 5, 1)).toMatchObject({
+      book: { slug: 'baruch' },
+      chapter: 1,
+    })
+    expect(adjacentChapter('baruch', 1, -1)).toMatchObject({
+      book: { slug: 'lamentations' },
+      chapter: 5,
+    })
     expect(adjacentChapter('genesis', 1, -1)).toBeNull()
     expect(adjacentChapter('revelation', 22, 1)).toBeNull()
   })
@@ -109,7 +127,10 @@ describe('bibleHref', () => {
 
 describe('parseLastRead', () => {
   it('accepts only a real chapter', () => {
-    expect(parseLastRead('{"book":"lamentations","chapter":5}')).toEqual({ book: 'lamentations', chapter: 5 })
+    expect(parseLastRead('{"book":"lamentations","chapter":5}')).toEqual({
+      book: 'lamentations',
+      chapter: 5,
+    })
     expect(parseLastRead('{"book":"lamentations","chapter":6}')).toBeNull()
     expect(parseLastRead('{"book":"nope","chapter":1}')).toBeNull()
     expect(parseLastRead('not json')).toBeNull()

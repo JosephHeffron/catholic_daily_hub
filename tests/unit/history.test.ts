@@ -26,12 +26,12 @@ const sample: HistoryEvent[] = [
 
 describe('historyForDate', () => {
   it('returns every entry on the month and day, oldest first', () => {
-    expect(historyForDate(d(2026, 12, 8), sample).map(e => e.year)).toEqual([1854, 1965])
+    expect(historyForDate(d(2026, 12, 8), sample).map((e) => e.year)).toEqual([1854, 1965])
   })
 
   it('falls back to the nearest date within a week', () => {
-    expect(historyForDate(d(2026, 12, 11), sample).map(e => e.date)).toEqual(['12-13'])
-    expect(historyForDate(d(2026, 12, 9), sample).map(e => e.date)).toEqual(['12-08', '12-08'])
+    expect(historyForDate(d(2026, 12, 11), sample).map((e) => e.date)).toEqual(['12-13'])
+    expect(historyForDate(d(2026, 12, 9), sample).map((e) => e.date)).toEqual(['12-08', '12-08'])
   })
 
   it('prefers the later date on a tie', () => {
@@ -39,12 +39,12 @@ describe('historyForDate', () => {
       { date: '06-01', year: 1, text: 'a' },
       { date: '06-05', year: 2, text: 'b' },
     ]
-    expect(historyForDate(d(2026, 6, 3), tie).map(e => e.date)).toEqual(['06-05'])
+    expect(historyForDate(d(2026, 6, 3), tie).map((e) => e.date)).toEqual(['06-05'])
   })
 
   it('looks across the year end', () => {
-    expect(historyForDate(d(2026, 12, 29), sample).map(e => e.date)).toEqual(['01-01'])
-    expect(historyForDate(d(2027, 1, 3), sample).map(e => e.date)).toEqual(['01-01'])
+    expect(historyForDate(d(2026, 12, 29), sample).map((e) => e.date)).toEqual(['01-01'])
+    expect(historyForDate(d(2027, 1, 3), sample).map((e) => e.date)).toEqual(['01-01'])
   })
 
   it('returns nothing when no entry is within a week', () => {
@@ -53,7 +53,7 @@ describe('historyForDate', () => {
   })
 
   it('matches Feb 29 only in a leap year', () => {
-    expect(historyForDate(d(2028, 2, 29), sample).map(e => e.year)).toEqual([1600])
+    expect(historyForDate(d(2028, 2, 29), sample).map((e) => e.year)).toEqual([1600])
     expect(historyForDate(d(2027, 2, 28), sample)).toEqual([])
   })
 
@@ -79,7 +79,7 @@ describe('data/history.json', () => {
   })
 
   it('has no duplicate entries', () => {
-    const keys = history.map(e => `${e.date}|${e.year}|${e.text}`)
+    const keys = history.map((e) => `${e.date}|${e.year}|${e.text}`)
     expect(new Set(keys).size).toBe(keys.length)
   })
 
@@ -88,7 +88,7 @@ describe('data/history.json', () => {
     for (let i = 0; i < 365; i++) {
       const day = addDays(d(2027, 1, 1), i)
       if (!HISTORY_COVERED_MONTHS.includes(day.getMonth() + 1)) continue
-      if (!history.some(e => e.date === monthDay(day))) missing.push(monthDay(day))
+      if (!history.some((e) => e.date === monthDay(day))) missing.push(monthDay(day))
     }
     expect(missing).toEqual([])
     for (const e of history) {
@@ -99,7 +99,8 @@ describe('data/history.json', () => {
 
   it('has something to show on most days of the year', () => {
     let shown = 0
-    for (let i = 0; i < 365; i++) if (historyForDate(addDays(d(2027, 1, 1), i), history).length > 0) shown++
+    for (let i = 0; i < 365; i++)
+      if (historyForDate(addDays(d(2027, 1, 1), i), history).length > 0) shown++
     expect(shown).toBeGreaterThan(300)
   })
 })
@@ -108,7 +109,9 @@ describe('daily rotation', () => {
   it('cycles through every item before repeating, across a year end', () => {
     const items = ['a', 'b', 'c', 'd', 'e']
     const start = d(2026, 12, 29)
-    const picked = Array.from({ length: items.length }, (_, i) => pickForDate(items, addDays(start, i)))
+    const picked = Array.from({ length: items.length }, (_, i) =>
+      pickForDate(items, addDays(start, i)),
+    )
     expect(new Set(picked).size).toBe(items.length)
     expect(pickForDate(items, addDays(start, items.length))).toBe(picked[0])
   })
@@ -123,8 +126,8 @@ describe('daily rotation', () => {
 describe('history, quote and catechism adapters', () => {
   it('history returns the dated entries for the day', async () => {
     const events = await getHistory(d(2026, 10, 11))
-    expect(events.map(e => e.year)).toEqual([1962, 1992])
-    expect(events.every(e => e.date === '10-11')).toBe(true)
+    expect(events.map((e) => e.year)).toEqual([1962, 1992])
+    expect(events.every((e) => e.date === '10-11')).toBe(true)
   })
 
   it('quote and catechism change from day to day', async () => {
@@ -144,7 +147,7 @@ describe('history, quote and catechism adapters', () => {
       expect(q.author.length).toBeGreaterThan(2)
     }
     expect(catechism.length).toBeGreaterThanOrEqual(30)
-    const numbers = catechism.map(c => Number(c.number))
+    const numbers = catechism.map((c) => Number(c.number))
     expect(new Set(numbers).size).toBe(numbers.length)
     for (const n of numbers) expect(n >= 1 && n <= 2865).toBe(true)
   })

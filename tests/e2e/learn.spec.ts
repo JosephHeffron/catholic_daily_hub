@@ -2,14 +2,25 @@ import { test, expect, type Page } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 
 async function axe(page: Page) {
-  const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()
-  return violations.map(v => `${v.id} (${v.impact}): ${v.help} — ${v.nodes.map(n => n.target.join(' ')).slice(0, 3).join(', ')}`)
+  const { violations } = await new AxeBuilder({ page })
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+    .analyze()
+  return violations.map(
+    (v) =>
+      `${v.id} (${v.impact}): ${v.help} — ${v.nodes
+        .map((n) => n.target.join(' '))
+        .slice(0, 3)
+        .join(', ')}`,
+  )
 }
 
 async function answerAll(page: Page, total: number, check?: () => Promise<void>) {
   for (let i = 1; i <= total; i++) {
     await expect(page.getByText(`Question ${i} of ${total}`)).toBeVisible()
-    await page.locator('.card ul button').nth(i % 4).click()
+    await page
+      .locator('.card ul button')
+      .nth(i % 4)
+      .click()
     await expect(page.getByText(/^(Correct!|Not quite\.)/)).toBeVisible()
     if (i === 1 && check) await check()
     await page.getByRole('button', { name: i < total ? 'Next question' : 'See my score' }).click()

@@ -14,8 +14,9 @@ export default function LearnPage() {
     <div className="mx-auto max-w-2xl space-y-6">
       <PageHeader eyebrow="Quizzes" title="Learn">
         <p>
-          Choose the categories or one book of the Bible, the number of questions and the difficulty. Each answer comes with an explanation, and you
-          can take as many quizzes as you like.
+          Choose the categories or one book of the Bible, the number of questions and the
+          difficulty. Each answer comes with an explanation, and you can take as many quizzes as you
+          like.
         </p>
       </PageHeader>
       <Suspense fallback={<div className="card min-h-[28rem] p-4 md:p-6" aria-busy="true" />}>

@@ -15,12 +15,13 @@ frame-ancestors 'none';
 base-uri 'self';
 form-action 'self';
 `
-  .replace(/\s*\n\s*/g, " ")
+  .replace(/\s*\n\s*/g, ' ')
   .trim()
 
 // The parish embed (/embed/*, lib/embed/today.ts) is the only thing other sites may frame. It
 // is plain HTML with one inline style block: no script, font, image or connection at all.
-const embedCsp = "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors *; base-uri 'none'; form-action 'none'"
+const embedCsp =
+  "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors *; base-uri 'none'; form-action 'none'"
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -30,7 +31,9 @@ const nextConfig = {
   // so the visitor's browser loads Wikimedia's own thumbnail; this keeps the optimizer
   // limited to that host if it is ever used.
   images: {
-    remotePatterns: [{ protocol: 'https', hostname: 'upload.wikimedia.org', pathname: '/wikipedia/commons/**' }],
+    remotePatterns: [
+      { protocol: 'https', hostname: 'upload.wikimedia.org', pathname: '/wikipedia/commons/**' },
+    ],
   },
   async headers() {
     return [

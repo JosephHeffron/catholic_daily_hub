@@ -4,7 +4,10 @@ import { addDays } from '@/lib/utils/date'
 import { childQuestionFor, familyActivityFor, sundayPath } from '@/lib/utils/sundayPrep'
 
 const SEASONS = ['Advent', 'Christmas', 'Lent', 'Easter', 'Ordinary Time']
-const lists = { children: data.children as Record<string, string[]>, activities: data.activities as Record<string, string[]> }
+const lists = {
+  children: data.children as Record<string, string[]>,
+  activities: data.activities as Record<string, string[]>,
+}
 
 describe('the Sunday prep data', () => {
   for (const [name, bySeason] of Object.entries(lists)) {
@@ -20,14 +23,18 @@ describe('the Sunday prep data', () => {
       for (const item of Object.values(bySeason).flat()) {
         expect(item.length).toBeLessThan(220)
         expect(item).not.toMatch(/[“”"]/)
-        expect(item).not.toMatch(/and with your spirit|consubstantial|through my most grievous fault/i)
+        expect(item).not.toMatch(
+          /and with your spirit|consubstantial|through my most grievous fault/i,
+        )
       }
     })
   }
 
   it('steps through every item over consecutive Sundays', () => {
     const first = new Date(2027, 5, 6) // a Sunday in Ordinary Time
-    const seen = new Set(Array.from({ length: 8 }, (_, i) => childQuestionFor(addDays(first, 7 * i), 'Ordinary Time')))
+    const seen = new Set(
+      Array.from({ length: 8 }, (_, i) => childQuestionFor(addDays(first, 7 * i), 'Ordinary Time')),
+    )
     expect(seen.size).toBe(8)
   })
 

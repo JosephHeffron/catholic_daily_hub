@@ -4,7 +4,17 @@ import { siteTimeZone, toISODate, todayInZone } from '@/lib/utils/date'
 
 export const revalidate = 300
 
-const SECTIONS = ['liturgical', 'readings', 'saint', 'hours', 'history', 'quote', 'catechism', 'novenas', 'news'] as const
+const SECTIONS = [
+  'liturgical',
+  'readings',
+  'saint',
+  'hours',
+  'history',
+  'quote',
+  'catechism',
+  'novenas',
+  'news',
+] as const
 
 export async function GET() {
   const date = todayInZone()
@@ -15,7 +25,13 @@ export async function GET() {
 
   const ok = failed.length === 0
   return NextResponse.json(
-    { ok, status, today: toISODate(date), timeZone: siteTimeZone(), time: new Date().toISOString() },
+    {
+      ok,
+      status,
+      today: toISODate(date),
+      timeZone: siteTimeZone(),
+      time: new Date().toISOString(),
+    },
     { status: ok ? 200 : 207 },
   )
 }

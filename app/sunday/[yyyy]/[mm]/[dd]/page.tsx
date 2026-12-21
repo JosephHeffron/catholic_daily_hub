@@ -16,7 +16,13 @@ import { childQuestionFor, familyActivityFor, sundayPath } from '@/lib/utils/sun
 
 type SundayParams = { yyyy: string; mm: string; dd: string }
 
-const LONG_DATE = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
+const LONG_DATE = new Intl.DateTimeFormat('en-US', {
+  weekday: 'long',
+  month: 'long',
+  day: 'numeric',
+  year: 'numeric',
+  timeZone: 'UTC',
+})
 
 function parse(params: SundayParams): Date {
   const d = parseCalendarDate(params.yyyy, params.mm, params.dd)
@@ -24,7 +30,8 @@ function parse(params: SundayParams): Date {
   return d
 }
 
-const when = (d: Date) => LONG_DATE.format(new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())))
+const when = (d: Date) =>
+  LONG_DATE.format(new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())))
 
 export const revalidate = 900
 
@@ -32,7 +39,8 @@ export async function generateMetadata({ params }: { params: Promise<SundayParam
   const date = parse(await params)
   return {
     title: `Sunday prep for families, ${when(date)} — Catholic Daily Hub`,
-    description: 'Get ready for Sunday Mass together: the readings, a reflection, questions for adults and children, and something to do as a family.',
+    description:
+      'Get ready for Sunday Mass together: the readings, a reflection, questions for adults and children, and something to do as a family.',
   }
 }
 
@@ -44,20 +52,27 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
   const { liturgical, readings } = bundle
   const gospel = gospelRef(readings)
   const book = gospel ? bibleHref(gospel.ref)?.book : undefined
-  const bookQuiz = book ? quizBooks().find(b => b.slug === book.slug) : undefined
-  const title = liturgical.celebrations.map(c => c.title).join('; ') || liturgical.season
+  const bookQuiz = book ? quizBooks().find((b) => b.slug === book.slug) : undefined
+  const title = liturgical.celebrations.map((c) => c.title).join('; ') || liturgical.season
 
   return (
     <div data-lit={liturgical.color} className="mx-auto max-w-3xl space-y-6">
-      <section className="overflow-hidden rounded-2xl bg-night text-night-fg" aria-labelledby="sunday-title">
+      <section
+        className="overflow-hidden rounded-2xl bg-night text-night-fg"
+        aria-labelledby="sunday-title"
+      >
         <div className="h-1 bg-lit" aria-hidden="true" />
         <div className="p-7 sm:p-10">
-          <p className="text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-night-gold">Sunday prep for families · {when(date)}</p>
+          <p className="text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-night-gold">
+            Sunday prep for families · {when(date)}
+          </p>
           <h1 id="sunday-title" className="mt-3 page-title">
             {title}
           </h1>
           <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-night-soft">
-            <span className="rounded-full bg-lit px-3 py-1 font-semibold text-lit-ink ring-1 ring-white/20">{COLOR_LABEL[liturgical.color]}</span>
+            <span className="rounded-full bg-lit px-3 py-1 font-semibold text-lit-ink ring-1 ring-white/20">
+              {COLOR_LABEL[liturgical.color]}
+            </span>
             <span>{RANK_LABEL[liturgical.rank]}</span>
             <span aria-hidden="true">·</span>
             <span>{liturgical.season}</span>
@@ -69,8 +84,8 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
             )}
           </p>
           <p className="mt-5 max-w-prose text-night-soft">
-            Read the readings together before Mass, talk about the Gospel, and choose something to do as a family in the week. Ten
-            quiet minutes on Saturday evening is enough.
+            Read the readings together before Mass, talk about the Gospel, and choose something to
+            do as a family in the week. Ten quiet minutes on Saturday evening is enough.
           </p>
         </div>
       </section>
@@ -83,14 +98,20 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
           <ul className="mt-2 space-y-2">
             {readings.refs.map((r, i) => (
               <li key={i} className={`text-sm${r.alternative ? ' pl-4 text-soft' : ''}`}>
-                {r.alternative ? <span className="italic">or </span> : <span className="font-medium">{r.label}: </span>}
+                {r.alternative ? (
+                  <span className="italic">or </span>
+                ) : (
+                  <span className="font-medium">{r.label}: </span>
+                )}
                 {r.ref}
                 <BibleLink citation={r.ref} />
                 {r.blurb && (
                   <p className="mt-0.5 text-soft">
                     {r.blurb.text}
                     <span className="text-xs text-muted">
-                      {r.blurb.source === 'challoner' ? ' (Challoner’s summary of the chapter, Douay–Rheims)' : ' (our summary)'}
+                      {r.blurb.source === 'challoner'
+                        ? ' (Challoner’s summary of the chapter, Douay–Rheims)'
+                        : ' (our summary)'}
                     </span>
                   </p>
                 )}
@@ -98,14 +119,21 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
             ))}
           </ul>
         ) : (
-          <p className="mt-2 text-sm text-muted">The citations could not be loaded; the readings are on the USCCB site.</p>
+          <p className="mt-2 text-sm text-muted">
+            The citations could not be loaded; the readings are on the USCCB site.
+          </p>
         )}
-        <a className="mt-2 inline-block text-sm text-link underline hover:no-underline" href={readings.link} target="_blank" rel="noreferrer">
+        <a
+          className="mt-2 inline-block text-sm text-link underline hover:no-underline"
+          href={readings.link}
+          target="_blank"
+          rel="noreferrer"
+        >
           Read the readings at USCCB
         </a>
         <p className="mt-3 text-sm text-soft">
-          With young children, read just the Gospel{gospel ? ` (${gospel.ref})` : ''}, or tell it in your own words from a
-          children&rsquo;s Bible.
+          With young children, read just the Gospel{gospel ? ` (${gospel.ref})` : ''}, or tell it in
+          your own words from a children&rsquo;s Bible.
         </p>
       </section>
 
@@ -123,7 +151,9 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
         <dl className="mt-2 space-y-3">
           <div>
             <dt className="text-sm font-medium">For adults and older children</dt>
-            <dd className="prayer italic">{gospelQuestionFor(date, liturgical.season, gospel?.ref)}</dd>
+            <dd className="prayer italic">
+              {gospelQuestionFor(date, liturgical.season, gospel?.ref)}
+            </dd>
           </div>
           <div>
             <dt className="text-sm font-medium">For younger children</dt>
@@ -149,7 +179,10 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
           {bookQuiz && (
             <li>
-              <Link className="text-link underline hover:no-underline" href={`/learn?book=${bookQuiz.slug}`}>
+              <Link
+                className="text-link underline hover:no-underline"
+                href={`/learn?book=${bookQuiz.slug}`}
+              >
                 A quiz on {bookQuiz.name}
               </Link>
               , the book of this Sunday&rsquo;s Gospel
@@ -165,7 +198,10 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
             </Link>
           </li>
           <li>
-            <Link className="text-link underline hover:no-underline" href={`/calendar/${toISODate(date).replaceAll('-', '/')}`}>
+            <Link
+              className="text-link underline hover:no-underline"
+              href={`/calendar/${toISODate(date).replaceAll('-', '/')}`}
+            >
               The Sunday&rsquo;s saints, prayers and more
             </Link>
           </li>
@@ -177,10 +213,16 @@ export default async function SundayPrepPage({ params }: { params: Promise<Sunda
           </li>
         </ul>
         <nav aria-label="Sundays" className="mt-4 flex flex-wrap gap-4 text-sm">
-          <Link className="text-link underline-offset-4 hover:underline" href={sundayPath(toISODate(addDays(date, -7)))}>
+          <Link
+            className="text-link underline-offset-4 hover:underline"
+            href={sundayPath(toISODate(addDays(date, -7)))}
+          >
             ← Previous Sunday
           </Link>
-          <Link className="text-link underline-offset-4 hover:underline" href={sundayPath(toISODate(addDays(date, 7)))}>
+          <Link
+            className="text-link underline-offset-4 hover:underline"
+            href={sundayPath(toISODate(addDays(date, 7)))}
+          >
             Next Sunday →
           </Link>
         </nav>

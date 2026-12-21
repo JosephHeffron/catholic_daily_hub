@@ -10,7 +10,11 @@ const TTL_EMPTY = 600 // retry sooner when no feed answered
 const KEY = 'news:latest'
 
 async function readFeed(feed: (typeof newsFeeds)[number]): Promise<NewsItem[]> {
-  const res = await fetchWithTimeout(feed.url, { timeoutMs: 5000, accept: 'application/rss+xml, application/xml, text/xml', revalidate: TTL })
+  const res = await fetchWithTimeout(feed.url, {
+    timeoutMs: 5000,
+    accept: 'application/rss+xml, application/xml, text/xml',
+    revalidate: TTL,
+  })
   if (!res.ok) throw new Error(`${feed.name}: HTTP ${res.status}`)
   return parseFeed(await res.text(), feed.name, feed.url)
 }
