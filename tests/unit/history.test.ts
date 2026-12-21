@@ -14,7 +14,7 @@ import type { HistoryEvent } from '@/lib/types'
 const d = (y: number, m: number, day: number) => new Date(y, m - 1, day)
 
 /** Months whose every day has an entry of its own (Feb 29 may borrow from a nearby date). */
-const HISTORY_COVERED_MONTHS = [1, 2, 3]
+const HISTORY_COVERED_MONTHS = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 
 const sample: HistoryEvent[] = [
   { date: '12-08', year: 1965, text: 'Council closes.' },
