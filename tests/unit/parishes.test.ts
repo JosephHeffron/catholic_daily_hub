@@ -631,6 +631,11 @@ describe('safe fetching of parish websites', () => {
     for (const ip of ['93.184.216.34', '8.8.8.8', '2606:4700::1111']) expect(isBlockedAddress(ip), ip).toBe(false)
   })
 
+  it('blocks the 6to4 and Teredo ranges, but not ordinary public IPv6', () => {
+    for (const ip of ['2002:c000:0204::1', '2002:7f00:1::1', '2001:0:4136:e378::1', '2001::1']) expect(isBlockedAddress(ip), ip).toBe(true)
+    for (const ip of ['2606:4700::1111', '2001:4860:4860::8888', '2a00:1450:4001::200e']) expect(isBlockedAddress(ip), ip).toBe(false)
+  })
+
   it('accepts only plain http(s) URLs to public hosts', () => {
     expect(checkUrl('https://stexample.test/mass')).not.toBeNull()
     expect(checkUrl('http://stexample.test:80/')).not.toBeNull()
@@ -860,6 +865,12 @@ describe('extraction with Claude', () => {
     for (let i = 0; i < EXTRACTIONS_PER_HOUR; i++) expect(await takeBudget(hour)).toBe(true)
     expect(await takeBudget(hour)).toBe(false)
     expect(await takeBudget(new Date('2031-01-01T06:10:00Z'))).toBe(true)
+  })
+
+  it('lets exactly the hourly cap through when calls arrive together', async () => {
+    const hour = new Date('2032-03-03T10:10:00Z')
+    const results = await Promise.all(Array.from({ length: EXTRACTIONS_PER_HOUR + 50 }, () => takeBudget(hour)))
+    expect(results.filter(Boolean)).toHaveLength(EXTRACTIONS_PER_HOUR)
   })
 })
 

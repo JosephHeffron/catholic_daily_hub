@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { blurbFor, passageText, setBlurbClient, type ParseClient } from '@/lib/readings/blurb'
+import { BLURBS_PER_HOUR, blurbFor, passageText, setBlurbClient, takeBudget, type ParseClient } from '@/lib/readings/blurb'
 import { withBlurbs } from '@/lib/adapters/readings'
 import type { ReadingRef } from '@/lib/types'
 import written from '@/data/readingBlurbs.json'
@@ -115,5 +115,13 @@ describe('our written summaries (data/readingBlurbs.json)', () => {
       }
     }
     expect(copied).toEqual([])
+  })
+})
+
+describe('the hourly blurb budget', () => {
+  it('lets exactly the hourly cap through when calls arrive together', async () => {
+    const hour = new Date('2032-03-03T11:10:00Z')
+    const results = await Promise.all(Array.from({ length: BLURBS_PER_HOUR + 20 }, () => takeBudget(hour)))
+    expect(results.filter(Boolean)).toHaveLength(BLURBS_PER_HOUR)
   })
 })

@@ -57,3 +57,25 @@ export async function cacheDelete(key: string) {
     } catch {}
   }
 }
+
+/**
+ * Adds one to a counter and returns the new count; the counter expires `ttlSeconds` after its
+ * first hit. Redis INCR when configured, else an in-memory count read and written in one step,
+ * so calls that arrive together can't all see the same value.
+ */
+export async function cacheIncr(key: string, ttlSeconds: number): Promise<number> {
+  await ensureRedis()
+  if (redis) {
+    try {
+      const n = await redis.incr(key)
+      if (n === 1) await redis.expire(key, ttlSeconds)
+      return n
+    } catch {}
+  }
+  const now = Date.now()
+  const rec = memory.get(key)
+  const live = rec && rec.exp > now && typeof rec.value === 'number'
+  const n = live ? (rec.value as number) + 1 : 1
+  memory.set(key, { value: n, exp: live ? rec.exp : now + ttlSeconds * 1000 })
+  return n
+}
