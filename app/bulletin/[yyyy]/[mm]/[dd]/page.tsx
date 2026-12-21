@@ -10,9 +10,9 @@ import { bulletinPath, bulletinWeek, massGospel } from '@/lib/bulletin/week'
 import { sources } from '@/lib/config/sources'
 import { siteUrl } from '@/lib/config/site'
 import { quizBooks } from '@/lib/quiz/bank'
-import { addDays, parseCalendarDate } from '@/lib/utils/date'
+import { addDays, inSiteRange, parseCalendarDate } from '@/lib/utils/date'
 import { gospelQuestionFor } from '@/lib/utils/gospel'
-import { MAX_YEAR, MIN_YEAR, type MonthDay } from '@/lib/utils/month'
+import type { MonthDay } from '@/lib/utils/month'
 import { sundayPath } from '@/lib/utils/sundayPrep'
 import { usccbReadingsUrl } from '@/lib/utils/usccb'
 
@@ -28,7 +28,7 @@ const utc = (iso: string) => new Date(`${iso}T00:00:00Z`)
 
 function parse(params: BulletinParams): Date {
   const d = parseCalendarDate(params.yyyy, params.mm, params.dd)
-  if (!d || d.getFullYear() < MIN_YEAR || d.getFullYear() > MAX_YEAR) notFound()
+  if (!d || !inSiteRange(d)) notFound()
   return d
 }
 

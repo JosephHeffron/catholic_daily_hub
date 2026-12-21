@@ -27,6 +27,22 @@ export function parseISODate(s: string): Date | null {
   return m ? parseCalendarDate(m[1], m[2], m[3]) : null
 }
 
+/** The years the site serves (romcal and the Easter computation are Gregorian). */
+export const MIN_YEAR = 1900
+export const MAX_YEAR = 2199
+
+/** True when the calendar day's year is within MIN_YEAR..MAX_YEAR. */
+export function inSiteRange(d: Date): boolean {
+  const y = d.getFullYear()
+  return y >= MIN_YEAR && y <= MAX_YEAR
+}
+
+/** `parseISODate`, limited to the years the site serves; null otherwise. */
+export function parseSiteDate(s: string): Date | null {
+  const d = parseISODate(s)
+  return d && inSiteRange(d) ? d : null
+}
+
 export const DEFAULT_TIMEZONE = 'America/New_York'
 
 /** The IANA time zone that decides what "today" is on the site. */

@@ -1,13 +1,13 @@
 import { notFound } from 'next/navigation'
 import DayCards from '@/components/DayCards'
 import { getTodayBundle } from '@/lib/today'
-import { parseCalendarDate, toISODate } from '@/lib/utils/date'
+import { inSiteRange, parseCalendarDate, toISODate } from '@/lib/utils/date'
 
 type CalendarParams = { yyyy: string; mm: string; dd: string }
 
 function parseDate({ yyyy, mm, dd }: CalendarParams): Date {
   const d = parseCalendarDate(yyyy, mm, dd)
-  if (!d) notFound()
+  if (!d || !inSiteRange(d)) notFound()
   return d
 }
 

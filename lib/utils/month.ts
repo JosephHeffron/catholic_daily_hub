@@ -1,4 +1,4 @@
-import { addDays, toISODate } from './date'
+import { MAX_YEAR, MIN_YEAR, addDays, toISODate } from './date'
 import { liturgicalDayFromCalendar } from './calendar'
 import { fastingFor, type Fasting } from './fasting'
 import { holyDaysInYear, type HolyDay } from './holyDays'
@@ -7,9 +7,8 @@ import type { LiturgicalDay } from '../types'
 // The month view (/calendar/[yyyy]/[mm]), computed offline from romcal, the US holy days
 // and the US days of fasting and abstinence.
 
-/** Years the month pages accept. romcal and the Easter computation are Gregorian. */
-export const MIN_YEAR = 1900
-export const MAX_YEAR = 2199
+/** Years the month pages accept (defined in date.ts, shared with the day pages and /api/today). */
+export { MIN_YEAR, MAX_YEAR }
 
 export type MonthDay = {
   /** YYYY-MM-DD */
