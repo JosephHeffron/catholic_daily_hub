@@ -6,9 +6,8 @@ import { bibleHref } from '@/lib/bible/cite'
 import { bulletinPath } from '@/lib/bulletin/week'
 import { quizBooks } from '@/lib/quiz/bank'
 import { getTodayBundle } from '@/lib/today'
-import { addDays, parseCalendarDate, toISODate } from '@/lib/utils/date'
+import { addDays, inSiteRange, parseCalendarDate, toISODate } from '@/lib/utils/date'
 import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
-import { MAX_YEAR, MIN_YEAR } from '@/lib/utils/month'
 import { childQuestionFor, familyActivityFor, sundayPath } from '@/lib/utils/sundayPrep'
 
 // Unit 103: getting ready for Sunday as a family. The readings by citation, with links to
@@ -21,7 +20,7 @@ const LONG_DATE = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'lo
 
 function parse(params: SundayParams): Date {
   const d = parseCalendarDate(params.yyyy, params.mm, params.dd)
-  if (!d || d.getFullYear() < MIN_YEAR || d.getFullYear() > MAX_YEAR) notFound()
+  if (!d || !inSiteRange(d)) notFound()
   return d
 }
 

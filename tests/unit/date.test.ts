@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { parseCalendarDate, parseISODate, todayInZone, toISODate, isValidTimeZone } from '@/lib/utils/date'
+import { MAX_YEAR, MIN_YEAR, inSiteRange, parseCalendarDate, parseISODate, parseSiteDate, todayInZone, toISODate, isValidTimeZone } from '@/lib/utils/date'
 
 describe('todayInZone', () => {
   it('11 pm in New York is still the same New York day (UTC is already tomorrow)', () => {
@@ -39,5 +39,20 @@ describe('isValidTimeZone', () => {
   it('accepts IANA zones and rejects junk', () => {
     expect(isValidTimeZone('America/Chicago')).toBe(true)
     expect(isValidTimeZone('Not/AZone')).toBe(false)
+  })
+})
+
+describe('parseSiteDate / inSiteRange', () => {
+  it('accepts only the years the calendar supports, 1900 to 2199', () => {
+    expect([MIN_YEAR, MAX_YEAR]).toEqual([1900, 2199])
+    for (const ok of ['1900-01-01', '2199-12-31', '2026-12-21']) {
+      expect(toISODate(parseSiteDate(ok)!), ok).toBe(ok)
+      expect(inSiteRange(parseISODate(ok)!), ok).toBe(true)
+    }
+    for (const out of ['1899-12-31', '2200-01-01', '9999-01-01']) {
+      expect(parseSiteDate(out), out).toBeNull()
+      expect(inSiteRange(parseISODate(out)!), out).toBe(false)
+    }
+    expect(parseSiteDate('2026-02-30')).toBeNull()
   })
 })
