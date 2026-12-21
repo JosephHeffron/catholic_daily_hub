@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # The site runs on Node 22 (package.json engines, CI), so its types stay on 22.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     groups:
       # One PR per week for patch/minor bumps; majors stay separate so they can be reviewed.
       minor-and-patch:
