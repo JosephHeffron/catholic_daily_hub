@@ -1,4 +1,4 @@
-import '@testing-library/jest-dom'
+import '@testing-library/jest-dom/vitest'
 import { beforeEach, vi } from 'vitest'
 
 // Unit tests never touch the network: a test that needs a response stubs fetch itself
