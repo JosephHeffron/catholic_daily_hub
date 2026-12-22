@@ -75,10 +75,20 @@ export async function POST(req: Request) {
   const encoder = new TextEncoder()
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
-      const send = (event: ParishSearchEvent) => controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`))
+      // Once the visitor has gone the stream is closed: nothing more to send, and no error.
+      const send = (event: ParishSearchEvent) => {
+        try {
+          controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`))
+        } catch {}
+      }
       try {
-        const { parishes, partial } = await findParishes(center.lat, center.lon, radiusMiles, found =>
-          send({ type: 'progress', center, radiusMiles, parishes: found }),
+        // req.signal aborts when the visitor leaves, so the backup starts no more searches.
+        const { parishes, partial } = await findParishes(
+          center.lat,
+          center.lon,
+          radiusMiles,
+          found => send({ type: 'progress', center, radiusMiles, parishes: found }),
+          req.signal,
         )
         send({ type: 'done', center, radiusMiles, parishes, ...(partial ? { message: parishes.length ? PARTIAL_MESSAGE : BUSY_MESSAGE } : {}) })
       } catch (err) {
@@ -87,7 +97,9 @@ export async function POST(req: Request) {
         )
         send({ type: 'error', message: UNAVAILABLE_MESSAGE })
       }
-      controller.close()
+      try {
+        controller.close()
+      } catch {}
     },
   })
   return new Response(stream, {

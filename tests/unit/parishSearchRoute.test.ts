@@ -60,6 +60,38 @@ describe('POST /api/parishes/search', () => {
     expect(events).toEqual([expect.objectContaining({ type: 'done', parishes: [], message: expect.stringMatching(/try again shortly/) })])
   })
 
+  it('tells the search when the visitor leaves, and stops quietly', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    let resume!: () => void
+    const gate = new Promise<void>(r => (resume = r))
+    let signal: AbortSignal | undefined
+    findParishes.mockImplementation(
+      async (_lat, _lon, _r, onProgress: (p: Parish[]) => void, s: AbortSignal) => {
+        signal = s
+        await gate
+        onProgress([church('node-1', 1)])
+        return { parishes: [church('node-1', 1)] }
+      },
+    )
+    const left = new AbortController()
+    const res = await POST(
+      new Request('http://x/api/parishes/search', {
+        method: 'POST',
+        headers: { 'x-real-ip': '192.0.2.70' },
+        body: JSON.stringify({ lat: 39.13, lon: -84.52, radius: 5 }),
+        signal: left.signal,
+      }),
+    )
+    left.abort()
+    await res.body!.cancel()
+    resume()
+    await new Promise(r => setTimeout(r, 20))
+    expect(signal?.aborted).toBe(true)
+    // Writing to the closed stream is not a failed search.
+    expect(warn).not.toHaveBeenCalled()
+    warn.mockRestore()
+  })
+
   it('answers a bad request with plain JSON', async () => {
     const res = await post({ lat: 39.13, lon: -84.52, radius: 7 })
     expect(res.status).toBe(400)

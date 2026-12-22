@@ -364,6 +364,37 @@ describe('parish directory (OpenStreetMap)', () => {
     expect(calls).toHaveLength(1)
   })
 
+  it('starts no more backup searches once the visitor has gone', async () => {
+    const left = new AbortController()
+    const calls = routeFetch({
+      'nominatim.openstreetmap.org': () => {
+        left.abort()
+        return Response.json([nominatimHit({ lat: '49.501', lon: '-82.501' })])
+      },
+    })
+    const r = await nominatimSearch({ lat: 49.5, lon: -82.5 }, 5, undefined, { signal: left.signal })
+    expect(calls).toHaveLength(1)
+    expect(r.map(p => p.name)).toEqual(['St. Example'])
+  })
+
+  it('passes the visitor leaving on to the backup, and keeps no list cut short by it', async () => {
+    for (const e of OVERPASS_ENDPOINTS) await cacheSet(`overpass:down:${new URL(e).hostname}`, true, 600)
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const left = new AbortController()
+    const calls = routeFetch({
+      'nominatim.openstreetmap.org': () => {
+        left.abort()
+        return Response.json([nominatimHit({ lat: '49.601', lon: '-82.601' })])
+      },
+    })
+    const r = await findParishes(49.6, -82.6, 5, undefined, left.signal)
+    expect(calls).toHaveLength(1)
+    expect(r.partial).toBe(true)
+    expect(await cacheGet('parishes:v2:49.6:-82.6:5')).toBeNull()
+    for (const e of OVERPASS_ENDPOINTS) await cacheDelete(`overpass:down:${new URL(e).hostname}`)
+    warn.mockRestore()
+  })
+
   it('throws when every backup search fails', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
     routeFetch({ 'nominatim.openstreetmap.org': () => new Response('busy', { status: 503 }) })

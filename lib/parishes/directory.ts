@@ -387,13 +387,15 @@ export type BackupOptions = {
   onProgress?: (parishes: Parish[]) => void
   /** Checked before each search: true stops the backup (e.g. Overpass has answered). */
   shouldStop?: () => boolean
+  /** Aborted when the visitor has gone: no further search is started. */
+  signal?: AbortSignal
 }
 
 export async function nominatimSearch(
   center: { lat: number; lon: number },
   radiusMiles: number,
   budgetMs = BACKUP_BUDGET_MS,
-  { onProgress, shouldStop }: BackupOptions = {},
+  { onProgress, shouldStop, signal }: BackupOptions = {},
 ): Promise<Parish[]> {
   const deadline = Date.now() + budgetMs
   const dLat = radiusMiles / 69
@@ -413,7 +415,7 @@ export async function nominatimSearch(
   }
   let reported = -1
   for (let i = 0; i < queue.length; i++) {
-    if (shouldStop?.()) return listSoFar()
+    if (shouldStop?.() || signal?.aborted) return listSoFar()
     if (i > 0 && Date.now() >= deadline) break
     const { q, box, depth } = queue[i]
     try {
@@ -484,6 +486,7 @@ export async function findParishes(
   lon: number,
   radiusMiles: number,
   onProgress?: (parishes: Parish[]) => void,
+  signal?: AbortSignal,
 ): Promise<DirectoryResult> {
   const center = { lat: roundCoord(lat), lon: roundCoord(lon) }
   const key = searchKey(center, radiusMiles)
@@ -504,6 +507,7 @@ export async function findParishes(
           if (!overpassDone) onProgress?.(list)
         },
         shouldStop: () => overpassDone,
+        signal,
       })
     })
     return backup
@@ -521,8 +525,10 @@ export async function findParishes(
   } finally {
     clearTimeout(hedge)
   }
-  // A backup answer is kept only briefly, so the full directory is tried again soon.
-  await cacheSet(key, result, result.partial ? PARTIAL_TTL : SEARCH_TTL)
+  // A backup answer is kept only briefly, so the full directory is tried again soon; one cut
+  // short because the visitor left is not kept at all.
+  if (!(result.partial && signal?.aborted))
+    await cacheSet(key, result, result.partial ? PARTIAL_TTL : SEARCH_TTL)
   return result
 }
 
