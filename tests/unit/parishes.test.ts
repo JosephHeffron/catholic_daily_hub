@@ -46,6 +46,7 @@ import {
 } from '@/lib/parishes/fetchSite'
 import { geocode, parseNominatim } from '@/lib/parishes/geocode'
 import { setNominatimSpacing } from '@/lib/parishes/nominatim'
+import { BACKUPS_PER_HOUR, hourKey } from '@/lib/parishes/limit'
 import { findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from '@/lib/parishes/html'
 import { robotsAllows } from '@/lib/parishes/robots'
 import { cleanSchedule, normalizeTime, type ModelSchedule } from '@/lib/parishes/schema'
@@ -397,6 +398,22 @@ describe('parish directory (OpenStreetMap)', () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
     routeFetch({})
     await expect(findParishes(43.33, -76.33, 5)).rejects.toThrow(/fetch|route/)
+    warn.mockRestore()
+  })
+
+  it("skips the backup once this hour's site-wide backup runs are used up, and says the list may be partial", async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    await cacheSet(`rl:parish:backup:${hourKey()}`, BACKUPS_PER_HOUR, 3600)
+    const calls = routeFetch({
+      'overpass-api.de': reset,
+      'overpass.private.coffee': reset,
+      'maps.mail.ru': reset,
+      'nominatim.openstreetmap.org': () => Response.json([nominatimHit({ lat: '48.881', lon: '-81.881' })]),
+    })
+    const r = await findParishes(48.88, -81.88, 5)
+    expect(r).toEqual({ parishes: [], partial: true })
+    expect(calls.filter(c => new URL(c.url).hostname === 'nominatim.openstreetmap.org')).toEqual([])
+    await cacheDelete(`rl:parish:backup:${hourKey()}`)
     warn.mockRestore()
   })
 

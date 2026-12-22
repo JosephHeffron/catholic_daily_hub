@@ -2,6 +2,7 @@ import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { applyConfirmed, CONFIRMED_IDS, confirmedNear, confirmedParish } from './confirmed'
 import { fetchWithTimeout } from '@/lib/utils/http'
 import { MILES_TO_METERS, RADIUS_OPTIONS, haversineMiles, roundCoord } from './distance'
+import { takeBackup } from './limit'
 import { nominatim } from './nominatim'
 import type { Parish } from './types'
 
@@ -475,7 +476,8 @@ async function fromWiderSearch(center: { lat: number; lon: number }, radiusMiles
  * Overpass gives the full list. If it hasn't answered within `HEDGE_MS`, the Nominatim backup
  * starts alongside it, reporting what it finds through `onProgress`, so the visitor sees
  * churches while Overpass is slow or down. If Overpass then answers, the backup stops and
- * Overpass's list is returned.
+ * Overpass's list is returned. Backup runs are capped site-wide per hour (`takeBackup`); past
+ * the cap, a failed Overpass search gives an empty list marked partial.
  */
 export async function findParishes(
   lat: number,
@@ -491,11 +493,18 @@ export async function findParishes(
   let overpassDone = false
   let backup: Promise<Parish[]> | null = null
   const startBackup = () => {
-    backup ??= nominatimSearch(center, radiusMiles, BACKUP_BUDGET_MS, {
-      onProgress: list => {
-        if (!overpassDone) onProgress?.(list)
-      },
-      shouldStop: () => overpassDone,
+    backup ??= takeBackup().then(allowed => {
+      // Past the site-wide hourly cap the backup doesn't run: Overpass's answer, or nothing.
+      if (!allowed) {
+        console.warn('[parishes] backup skipped: hourly limit reached')
+        return []
+      }
+      return nominatimSearch(center, radiusMiles, BACKUP_BUDGET_MS, {
+        onProgress: list => {
+          if (!overpassDone) onProgress?.(list)
+        },
+        shouldStop: () => overpassDone,
+      })
     })
     return backup
   }

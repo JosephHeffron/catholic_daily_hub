@@ -3,6 +3,7 @@ import { z } from 'zod'
 import { findParishes } from '@/lib/parishes/directory'
 import { RADIUS_OPTIONS, roundCoord } from '@/lib/parishes/distance'
 import { geocode } from '@/lib/parishes/geocode'
+import { allowSearch, clientIp, LIMIT_MESSAGE, RETRY_AFTER_SECONDS } from '@/lib/parishes/limit'
 import type { ParishSearchEvent, ParishSearchResult } from '@/lib/parishes/types'
 
 export const dynamic = 'force-dynamic'
@@ -11,6 +12,8 @@ export const maxDuration = 60
 const UNAVAILABLE_MESSAGE = 'The parish directory is unavailable right now. Please try again shortly.'
 const PARTIAL_MESSAGE =
   "OpenStreetMap's full parish directory is busy, so this list comes from a backup search; some parishes may be missing."
+const BUSY_MESSAGE =
+  "OpenStreetMap's parish directory is busy right now, so no churches could be listed. Please try again shortly."
 
 // POST, not GET, so a visitor's location never sits in a URL (and so in request logs).
 const Radius = z.number().refine(r => (RADIUS_OPTIONS as readonly number[]).includes(r))
@@ -31,6 +34,14 @@ export async function POST(req: Request) {
     return NextResponse.json(
       { error: 'Send a location or a ZIP code/city, and a radius of 5, 10, 25 or 50 miles.' },
       { status: 400 },
+    )
+  }
+
+  // Before any geocoding or directory work: a search can take most of a minute.
+  if (!(await allowSearch(clientIp(req.headers)))) {
+    return NextResponse.json(
+      { error: LIMIT_MESSAGE },
+      { status: 429, headers: { 'Retry-After': String(RETRY_AFTER_SECONDS) } },
     )
   }
 
@@ -69,7 +80,7 @@ export async function POST(req: Request) {
         const { parishes, partial } = await findParishes(center.lat, center.lon, radiusMiles, found =>
           send({ type: 'progress', center, radiusMiles, parishes: found }),
         )
-        send({ type: 'done', center, radiusMiles, parishes, ...(partial ? { message: PARTIAL_MESSAGE } : {}) })
+        send({ type: 'done', center, radiusMiles, parishes, ...(partial ? { message: parishes.length ? PARTIAL_MESSAGE : BUSY_MESSAGE } : {}) })
       } catch (err) {
         console.warn(
           `[parishes] directory search failed: ${err instanceof Error ? err.message : String(err)}`,
