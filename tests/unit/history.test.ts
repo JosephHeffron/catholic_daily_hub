@@ -65,7 +65,7 @@ describe('historyForDate', () => {
 })
 
 describe('data/history.json', () => {
-  it('has well-formed, real dates and https links', () => {
+  it('has well-formed, real dates and Wikipedia links', () => {
     for (const e of history) {
       expect(e.date).toMatch(/^\d{2}-\d{2}$/)
       const [m, day] = e.date.split('-').map(Number)
@@ -74,7 +74,7 @@ describe('data/history.json', () => {
       expect(e.year).toBeGreaterThan(0)
       expect(e.year).toBeLessThanOrEqual(new Date().getFullYear())
       expect(e.text.length).toBeGreaterThan(10)
-      if ('link' in e && e.link) expect(e.link).toMatch(/^https:\/\//)
+      expect(e.link, e.text).toMatch(/^https:\/\/en\.wikipedia\.org\/wiki\//)
     }
   })
 
@@ -83,7 +83,7 @@ describe('data/history.json', () => {
     expect(new Set(keys).size).toBe(keys.length)
   })
 
-  it('has an entry of its own on every day of the covered months, each one short, with any link to Wikipedia', () => {
+  it('has an entry of its own on every day of the covered months, each one short and linked to Wikipedia', () => {
     const missing: string[] = []
     for (let i = 0; i < 365; i++) {
       const day = addDays(d(2027, 1, 1), i)
@@ -93,7 +93,7 @@ describe('data/history.json', () => {
     expect(missing).toEqual([])
     for (const e of history) {
       expect(e.text.split(/\s+/).length, e.text).toBeLessThanOrEqual(30)
-      if (e.link) expect(e.link, e.text).toMatch(/^https:\/\/en\.wikipedia\.org\/wiki\//)
+      expect(e.link, e.text).toMatch(/^https:\/\/en\.wikipedia\.org\/wiki\//)
     }
   })
 
