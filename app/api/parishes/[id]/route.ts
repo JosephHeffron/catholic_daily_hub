@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { getParishDetails } from '@/lib/parishes/details'
 import { isParishId } from '@/lib/parishes/directory'
+import { allowDetails, clientIp, LIMIT_MESSAGE, RETRY_AFTER_SECONDS } from '@/lib/parishes/limit'
 import { todayInZone } from '@/lib/utils/date'
 import { upcomingHolyDays } from '@/lib/utils/holyDays'
 
@@ -8,9 +9,16 @@ export const dynamic = 'force-dynamic'
 // Reading a parish's site and its times can take a while the first time; later visits are cached.
 export const maxDuration = 60
 
-export async function GET(_req: Request, { params }: { params: Promise<{ id: string }> }) {
+export async function GET(req: Request, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
   if (!isParishId(id)) return NextResponse.json({ error: 'Unknown parish id.' }, { status: 400 })
+  // Before reading the church or its website.
+  if (!(await allowDetails(clientIp(req.headers)))) {
+    return NextResponse.json(
+      { error: LIMIT_MESSAGE },
+      { status: 429, headers: { 'Retry-After': String(RETRY_AFTER_SECONDS) } },
+    )
+  }
   try {
     const details = await getParishDetails(id)
     if (!details)

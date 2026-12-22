@@ -1,9 +1,48 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 const set = vi.fn(async () => 'OK')
-let counter = 0
-const incr = vi.fn(async () => ++counter)
-const expire = vi.fn(async () => 1)
+// A key's value and whether it has an expiry, as the fake Redis holds them.
+const store = new Map<string, { value: number; ttl: boolean }>()
+let failExpire = false
+const incr = vi.fn(async (key: string) => {
+  const cur = store.get(key) ?? { value: 0, ttl: false }
+  store.set(key, { ...cur, value: cur.value + 1 })
+  return cur.value + 1
+})
+const expire = vi.fn(async (key: string) => {
+  if (failExpire) throw new Error('expire failed')
+  store.set(key, { ...(store.get(key) ?? { value: 0 }), ttl: true })
+  return 1
+})
+const exec = vi.fn()
+// MULTI/EXEC, all or nothing like Redis: if a queued command fails, none is applied.
+const multi = vi.fn(() => {
+  const ops: [string, unknown[]][] = []
+  const tx = {
+    incr: (...a: unknown[]) => (ops.push(['incr', a]), tx),
+    expire: (...a: unknown[]) => (ops.push(['expire', a]), tx),
+    exec: async () => {
+      exec(ops)
+      if (failExpire && ops.some(([op]) => op === 'expire')) throw new Error('expire failed')
+      const out: number[] = []
+      for (const [op, a] of ops) {
+        const key = a[0] as string
+        const cur = store.get(key) ?? { value: 0, ttl: false }
+        if (op === 'incr') {
+          store.set(key, { ...cur, value: cur.value + 1 })
+          out.push(cur.value + 1)
+        }
+        if (op === 'expire') {
+          const set = a[2] === 'NX' ? !cur.ttl : true
+          store.set(key, { ...cur, ttl: cur.ttl || set })
+          out.push(set ? 1 : 0)
+        }
+      }
+      return out
+    },
+  }
+  return tx
+})
 vi.mock('@upstash/redis', () => ({
   Redis: class {
     constructor(public opts: { url: string; token: string }) {
@@ -14,6 +53,7 @@ vi.mock('@upstash/redis', () => ({
     del = vi.fn(async () => 1)
     incr = incr
     expire = expire
+    multi = multi
   },
 }))
 const made: { url: string; token: string }[] = []
@@ -26,18 +66,40 @@ describe('the shared cache', () => {
     set.mockClear()
     incr.mockClear()
     expire.mockClear()
-    counter = 0
+    multi.mockClear()
+    exec.mockClear()
+    store.clear()
+    failExpire = false
+    vi.restoreAllMocks()
   })
 
-  it('counts with INCR in Redis and sets the expiry on the first hit only', async () => {
+  it('counts in Redis with INCR and EXPIRE NX sent together in one transaction', async () => {
     vi.stubEnv('UPSTASH_REDIS_REST_URL', 'https://r.example.test')
     vi.stubEnv('UPSTASH_REDIS_REST_TOKEN', 'secret')
     const { cacheIncr } = await import('@/lib/utils/cache')
     expect(await cacheIncr('n', 3600)).toBe(1)
     expect(await cacheIncr('n', 3600)).toBe(2)
-    expect(incr).toHaveBeenCalledTimes(2)
-    expect(expire).toHaveBeenCalledTimes(1)
-    expect(expire).toHaveBeenCalledWith('n', 3600)
+    expect(exec).toHaveBeenCalledTimes(2)
+    expect(exec).toHaveBeenLastCalledWith([
+      ['incr', ['n']],
+      ['expire', ['n', 3600, 'NX']],
+    ])
+    // Never as two separate calls, which could leave a counted key with no expiry.
+    expect(incr).not.toHaveBeenCalled()
+    expect(expire).not.toHaveBeenCalled()
+    expect(store.get('n')).toEqual({ value: 2, ttl: true })
+  })
+
+  it('never leaves a Redis key without an expiry, and says so when it falls back to memory', async () => {
+    vi.stubEnv('UPSTASH_REDIS_REST_URL', 'https://r.example.test')
+    vi.stubEnv('UPSTASH_REDIS_REST_TOKEN', 'secret')
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    failExpire = true
+    const { cacheIncr } = await import('@/lib/utils/cache')
+    expect(await cacheIncr('f', 3600)).toBe(1)
+    expect(await cacheIncr('f', 3600)).toBe(2)
+    expect([...store.values()].filter((v) => !v.ttl)).toEqual([])
+    expect(warn).toHaveBeenCalledWith(expect.stringMatching(/^\[cache\]/))
   })
 
   it('counts in memory without Redis', async () => {
@@ -52,6 +114,7 @@ describe('the shared cache', () => {
     const got = await Promise.all([1, 2, 3].map(() => cacheIncr('m', 60)))
     expect(got.sort()).toEqual([1, 2, 3])
     expect(incr).not.toHaveBeenCalled()
+    expect(multi).not.toHaveBeenCalled()
   })
 
   it("uses Redis under the names Vercel's Upstash integration sets", async () => {
