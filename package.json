@@ -22,7 +22,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.22.0",
+    "@anthropic-ai/sdk": "1.23.0",
     "@sentry/nextjs": "11.28.0",
     "@serwist/turbopack": "9.6.0",
     "@upstash/redis": "1.41.1",
