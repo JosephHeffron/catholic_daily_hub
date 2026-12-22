@@ -13,6 +13,10 @@ updates:
       # when Next supports TypeScript 7.
       - dependency-name: 'typescript'
         update-types: ['version-update:semver-major']
+      # Tailwind 4 is a migration (CSS-first config, new PostCSS plugin), not a bump; do it as
+      # its own change and remove this rule then.
+      - dependency-name: 'tailwindcss'
+        update-types: ['version-update:semver-major']
     groups:
       # One PR per week for patch/minor bumps; majors stay separate so they can be reviewed.
       minor-and-patch:
