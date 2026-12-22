@@ -10,8 +10,15 @@ export type Permission = NotificationPermission | 'unsupported'
 const noSubscribe = () => () => {}
 
 /** Notification permission, read after mount so the server and first client render agree. */
-export function useNotificationPermission(): { permission: Permission; request: () => Promise<Permission> } {
-  const supported = useSyncExternalStore(noSubscribe, () => 'Notification' in window, () => false)
+export function useNotificationPermission(): {
+  permission: Permission
+  request: () => Promise<Permission>
+} {
+  const supported = useSyncExternalStore(
+    noSubscribe,
+    () => 'Notification' in window,
+    () => false,
+  )
   const [asked, setAsked] = useState<NotificationPermission | null>(null)
   const permission: Permission = asked ?? (supported ? Notification.permission : 'unsupported')
   async function request(): Promise<Permission> {
@@ -36,7 +43,10 @@ export const RECHECK_MS = 15 * 60_000
  * to the following one. `next` must return a reminder strictly after `now`; keep it stable
  * (useCallback) so the schedule isn't restarted on every render.
  */
-export function useScheduledNotification(enabled: boolean, next: (now: Date) => ScheduledNotification | null) {
+export function useScheduledNotification(
+  enabled: boolean,
+  next: (now: Date) => ScheduledNotification | null,
+) {
   useEffect(() => {
     if (!enabled) return
     let timer: ReturnType<typeof setTimeout> | undefined
@@ -54,7 +64,10 @@ export function useScheduledNotification(enabled: boolean, next: (now: Date) => 
         pending = next(now)
       }
       if (!pending) return
-      timer = setTimeout(wake, Math.min(Math.max(pending.at.getTime() - now.getTime(), 0), RECHECK_MS))
+      timer = setTimeout(
+        wake,
+        Math.min(Math.max(pending.at.getTime() - now.getTime(), 0), RECHECK_MS),
+      )
     }
     wake()
     return () => clearTimeout(timer)

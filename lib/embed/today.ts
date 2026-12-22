@@ -31,17 +31,22 @@ export type EmbedOptions = { tiles: EmbedTile[]; theme: EmbedTheme }
 export function parseEmbedOptions(params: URLSearchParams): EmbedOptions {
   const asked = (params.get('tiles') ?? '')
     .split(',')
-    .map(t => t.trim().toLowerCase())
+    .map((t) => t.trim().toLowerCase())
     .filter((t): t is EmbedTile => (EMBED_TILES as readonly string[]).includes(t))
   // Keep our order, whatever order they were asked in, and drop repeats.
-  const tiles = asked.length ? EMBED_TILES.filter(t => asked.includes(t)) : [...EMBED_TILES]
+  const tiles = asked.length ? EMBED_TILES.filter((t) => asked.includes(t)) : [...EMBED_TILES]
   const t = params.get('theme')
   const theme: EmbedTheme = t === 'light' || t === 'dark' ? t : 'auto'
   return { tiles, theme }
 }
 
 export function escapeHtml(s: string): string {
-  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
+  return s
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
 }
 
 function schemeVars(scheme: Scheme, color: LitColor): string {
@@ -81,17 +86,23 @@ export function embedHtml(data: EmbedData, { tiles, theme }: EmbedOptions): stri
   const show = (t: EmbedTile) => tiles.includes(t)
 
   if (show('saint') && data.saint && data.saint !== celebration) {
-    parts.push(`<section><h2>Saint of the day</h2><p class="name">${escapeHtml(data.saint)}</p></section>`)
+    parts.push(
+      `<section><h2>Saint of the day</h2><p class="name">${escapeHtml(data.saint)}</p></section>`,
+    )
   }
   if (show('gospel')) {
     const cite = data.gospel ? `<p class="name">${escapeHtml(data.gospel)}</p>` : ''
-    parts.push(`<section><h2>Today’s Gospel</h2>${cite}<p>${link(data.readingsLink, 'Read today’s readings at USCCB')}</p></section>`)
+    parts.push(
+      `<section><h2>Today’s Gospel</h2>${cite}<p>${link(data.readingsLink, 'Read today’s readings at USCCB')}</p></section>`,
+    )
   }
   if (show('question')) {
     parts.push(`<section><h2>To ponder</h2><p class="q">${escapeHtml(data.question)}</p></section>`)
   }
   if (show('quiz')) {
-    parts.push(`<section><h2>Daily quiz</h2><p>Five questions on the faith, new every day.</p>${link(`${base}/quiz`, 'Take today’s quiz', 'btn')}</section>`)
+    parts.push(
+      `<section><h2>Daily quiz</h2><p>Five questions on the faith, new every day.</p>${link(`${base}/quiz`, 'Take today’s quiz', 'btn')}</section>`,
+    )
   }
 
   const band = show('day')
@@ -123,6 +134,7 @@ export function embedSnippet(base: string, { tiles, theme }: EmbedOptions): stri
   if (tiles.length !== EMBED_TILES.length) q.set('tiles', tiles.join(','))
   if (theme !== 'auto') q.set('theme', theme)
   const qs = q.toString()
-  const height = 70 + tiles.filter(t => t !== 'day').length * 80 + (tiles.includes('day') ? 60 : 0)
+  const height =
+    70 + tiles.filter((t) => t !== 'day').length * 80 + (tiles.includes('day') ? 60 : 0)
   return `<iframe src="${base}/embed/today${qs ? `?${qs}` : ''}" title="Today from Catholic Daily Hub" width="100%" height="${height}" style="border:0;max-width:420px" loading="lazy"></iframe>`
 }

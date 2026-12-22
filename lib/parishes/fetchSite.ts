@@ -104,13 +104,13 @@ export function guardedLookup(resolve: LookupAll = systemLookup): net.LookupFunc
   ) => {
     resolve(hostname, (err, addresses) => {
       if (err) return callback(err)
-      if (addresses.length === 0 || addresses.some(a => isBlockedAddress(a.address))) {
+      if (addresses.length === 0 || addresses.some((a) => isBlockedAddress(a.address))) {
         return callback(
           Object.assign(new Error(`blocked address for ${hostname}`), { code: 'EBLOCKED' }),
         )
       }
       const wanted = options?.family
-        ? addresses.filter(a => a.family === options.family)
+        ? addresses.filter((a) => a.family === options.family)
         : addresses
       if (wanted.length === 0)
         return callback(
@@ -136,77 +136,85 @@ function decoder(contentType: string): TextDecoder {
 
 /** One GET with deadline, size cap and decompression. `lookup` is the address guard (tests swap it). */
 export const createGetter =
-  ({ lookup = guardedLookup(), timeoutMs = TIMEOUT_MS }: { lookup?: net.LookupFunction; timeoutMs?: number } = {}): Getter =>
+  ({
+    lookup = guardedLookup(),
+    timeoutMs = TIMEOUT_MS,
+  }: { lookup?: net.LookupFunction; timeoutMs?: number } = {}): Getter =>
   (url, accept) =>
-  new Promise((resolve, reject) => {
-    const lib = url.protocol === 'https:' ? https : http
-    const req = lib.request(
-      url,
-      {
-        method: 'GET',
-        lookup,
-        headers: {
-          'User-Agent': USER_AGENT,
-          Accept: accept,
-          'Accept-Encoding': 'gzip, deflate, br',
+    new Promise((resolve, reject) => {
+      const lib = url.protocol === 'https:' ? https : http
+      const req = lib.request(
+        url,
+        {
+          method: 'GET',
+          lookup,
+          headers: {
+            'User-Agent': USER_AGENT,
+            Accept: accept,
+            'Accept-Encoding': 'gzip, deflate, br',
+          },
         },
-      },
-      res => {
-        const status = res.statusCode ?? 0
-        const contentType = String(res.headers['content-type'] ?? '')
-        const location = typeof res.headers.location === 'string' ? res.headers.location : undefined
-        if (status >= 300 && status < 400) {
-          res.resume()
-          return resolve({ status, location, contentType, body: '' })
-        }
-        const enc = String(res.headers['content-encoding'] ?? '').toLowerCase()
-        const stream =
-          enc === 'gzip'
-            ? res.pipe(zlib.createGunzip())
-            : enc === 'deflate'
-              ? res.pipe(zlib.createInflate())
-              : enc === 'br'
-                ? res.pipe(zlib.createBrotliDecompress())
-                : res
-        const chunks: Buffer[] = []
-        let size = 0
-        let done = false
-        const finish = () => {
-          if (done) return
-          done = true
-          clearTimeout(timer)
-          resolve({ status, contentType, body: decoder(contentType).decode(Buffer.concat(chunks)) })
-        }
-        stream.on('data', (chunk: Buffer) => {
-          if (done) return
-          const room = MAX_BYTES - size
-          chunks.push(chunk.length > room ? chunk.subarray(0, room) : chunk)
-          size += chunk.length
-          // Enough to read the page; keep what we have.
-          if (size >= MAX_BYTES) {
-            finish()
-            req.destroy()
+        (res) => {
+          const status = res.statusCode ?? 0
+          const contentType = String(res.headers['content-type'] ?? '')
+          const location =
+            typeof res.headers.location === 'string' ? res.headers.location : undefined
+          if (status >= 300 && status < 400) {
+            res.resume()
+            return resolve({ status, location, contentType, body: '' })
           }
-        })
-        const fail = (err: Error) => {
-          if (done) return
-          done = true
-          clearTimeout(timer)
-          reject(err)
-        }
-        stream.on('end', finish)
-        stream.on('error', fail)
-        // A timeout or reset mid-body errors the response, not the decompressor piped from it.
-        if (stream !== res) res.on('error', fail)
-      },
-    )
-    const timer = setTimeout(() => req.destroy(new Error('timeout')), timeoutMs)
-    req.on('error', err => {
-      clearTimeout(timer)
-      reject(err)
+          const enc = String(res.headers['content-encoding'] ?? '').toLowerCase()
+          const stream =
+            enc === 'gzip'
+              ? res.pipe(zlib.createGunzip())
+              : enc === 'deflate'
+                ? res.pipe(zlib.createInflate())
+                : enc === 'br'
+                  ? res.pipe(zlib.createBrotliDecompress())
+                  : res
+          const chunks: Buffer[] = []
+          let size = 0
+          let done = false
+          const finish = () => {
+            if (done) return
+            done = true
+            clearTimeout(timer)
+            resolve({
+              status,
+              contentType,
+              body: decoder(contentType).decode(Buffer.concat(chunks)),
+            })
+          }
+          stream.on('data', (chunk: Buffer) => {
+            if (done) return
+            const room = MAX_BYTES - size
+            chunks.push(chunk.length > room ? chunk.subarray(0, room) : chunk)
+            size += chunk.length
+            // Enough to read the page; keep what we have.
+            if (size >= MAX_BYTES) {
+              finish()
+              req.destroy()
+            }
+          })
+          const fail = (err: Error) => {
+            if (done) return
+            done = true
+            clearTimeout(timer)
+            reject(err)
+          }
+          stream.on('end', finish)
+          stream.on('error', fail)
+          // A timeout or reset mid-body errors the response, not the decompressor piped from it.
+          if (stream !== res) res.on('error', fail)
+        },
+      )
+      const timer = setTimeout(() => req.destroy(new Error('timeout')), timeoutMs)
+      req.on('error', (err) => {
+        clearTimeout(timer)
+        reject(err)
+      })
+      req.end()
     })
-    req.end()
-  })
 
 /** The production getter: public addresses only. */
 export const nodeGet: Getter = createGetter()

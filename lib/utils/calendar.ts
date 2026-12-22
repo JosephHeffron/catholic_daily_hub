@@ -77,7 +77,11 @@ const WEEK = /\b(\d+)(?:st|nd|rd|th) (?:Sunday|week) of (Advent|Lent|Easter|Ordi
  */
 function weekOf(date: Date, entry: RomcalEntry): number | undefined {
   const season = seasonOf(entry)
-  if (entry.type === 'HOLY_WEEK' || entry.data.season.value === 'Holy Week' || !/^(Advent|Lent|Easter|Ordinary Time)$/.test(season)) {
+  if (
+    entry.type === 'HOLY_WEEK' ||
+    entry.data.season.value === 'Holy Week' ||
+    !/^(Advent|Lent|Easter|Ordinary Time)$/.test(season)
+  ) {
     return undefined
   }
   for (let i = 0; i < 7; i++) {
@@ -94,7 +98,7 @@ function weekOf(date: Date, entry: RomcalEntry): number | undefined {
 export function splitCelebrations(name: string): string[] {
   return name
     .split(/\s*\/\s*|\s+Or\s+|\s+and\s+(?=Saints?\s)/)
-    .map(s => s.trim())
+    .map((s) => s.trim())
     .filter(Boolean)
 }
 
@@ -105,7 +109,7 @@ export function liturgicalDayFromCalendar(date: Date): LiturgicalDay {
   const celebrations =
     entry.type === 'FERIA' || entry.type === 'HOLY_WEEK'
       ? [{ title: entry.name }]
-      : splitCelebrations(entry.name).map(title => ({ title, type: rank }))
+      : splitCelebrations(entry.name).map((title) => ({ title, type: rank }))
 
   return {
     date: toISODate(date),

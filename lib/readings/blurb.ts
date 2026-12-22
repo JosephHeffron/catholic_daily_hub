@@ -33,7 +33,10 @@ export type ParseClient = { messages: { parse: Anthropic['messages']['parse'] } 
 let client: ParseClient | null | undefined
 
 function getClient(): ParseClient | null {
-  if (client === undefined) client = process.env.ANTHROPIC_API_KEY ? new Anthropic({ maxRetries: 1, timeout: 20_000 }) : null
+  if (client === undefined)
+    client = process.env.ANTHROPIC_API_KEY
+      ? new Anthropic({ maxRetries: 1, timeout: 20_000 })
+      : null
   return client
 }
 
@@ -60,7 +63,7 @@ export function passageText(cited: string): Passage | null {
   // The verse numbers in the first chapter cited (stop at a range into the next chapter).
   const rest = citation.slice(citation.search(/\d+:\d/))
   const firstChapter = rest.split(/[-–—]\s*\d+:/)[0].replace(/^\d+:/, '')
-  const nums = [...firstChapter.matchAll(/\d+/g)].map(m => Number(m[0]))
+  const nums = [...firstChapter.matchAll(/\d+/g)].map((m) => Number(m[0]))
   const anchor = /#v(\d+)$/.exec(link.href)
   const shift = nums.length ? (anchor ? Number(anchor[1]) : 1) - nums[0] : 0
   const from = nums.length ? nums[0] + shift : 1
@@ -73,7 +76,9 @@ export function passageText(cited: string): Passage | null {
 
 /** Counts this hour's AI blurbs; false once the hourly budget is spent. */
 export async function takeBudget(now = new Date()): Promise<boolean> {
-  return (await cacheIncr(`blurb:budget:${now.toISOString().slice(0, 13)}`, 3600)) <= BLURBS_PER_HOUR
+  return (
+    (await cacheIncr(`blurb:budget:${now.toISOString().slice(0, 13)}`, 3600)) <= BLURBS_PER_HOUR
+  )
 }
 
 async function askClaude(citation: string, passage: Passage): Promise<string | null> {
@@ -96,7 +101,9 @@ async function askClaude(citation: string, passage: Passage): Promise<string | n
     return res.parsed_output.blurb.replace(/\s+/g, ' ').trim()
   } catch (err) {
     const status = err instanceof Anthropic.APIError ? err.status : undefined
-    console.warn(`[readings] blurb failed${status ? ` (${status})` : ''}: ${err instanceof Error ? err.message : String(err)}`)
+    console.warn(
+      `[readings] blurb failed${status ? ` (${status})` : ''}: ${err instanceof Error ? err.message : String(err)}`,
+    )
     return null
   }
 }

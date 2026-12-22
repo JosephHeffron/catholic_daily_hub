@@ -16,7 +16,7 @@ export const revalidate = 900
 export async function generateMetadata({ params }: { params: Promise<CalendarParams> }) {
   const date = parseDate(await params)
   return {
-    title: `${toISODate(date)}: Saint of the Day, Readings, Rosary — Catholic Daily Hub`
+    title: `${toISODate(date)}: Saint of the Day, Readings, Rosary — Catholic Daily Hub`,
   }
 }
 
@@ -24,7 +24,5 @@ export default async function CalendarDatePage({ params }: { params: Promise<Cal
   const date = parseDate(await params)
   const { bundle } = await getTodayBundle(date)
 
-  return (
-    <DayCards bundle={bundle} date={date} />
-  )
+  return <DayCards bundle={bundle} date={date} />
 }

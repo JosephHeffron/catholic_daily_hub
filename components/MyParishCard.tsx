@@ -11,7 +11,11 @@ import ChurchTitle from './ChurchTitle'
 
 const SHORT_DATE = (iso: string) => {
   const [y, m, d] = iso.split('-').map(Number)
-  return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' })
+  return new Date(y, m - 1, d).toLocaleDateString('en-US', {
+    weekday: 'short',
+    month: 'short',
+    day: 'numeric',
+  })
 }
 
 /**
@@ -25,7 +29,9 @@ export default function MyParishCard() {
 
   return (
     <section className="card p-5 sm:p-6" aria-labelledby="my-parish-card">
-      <h2 id="my-parish-card" className="text-2xl font-semibold">My Parish</h2>
+      <h2 id="my-parish-card" className="text-2xl font-semibold">
+        My Parish
+      </h2>
       {parish ? (
         <ParishSummary parish={parish} />
       ) : (
@@ -55,7 +61,12 @@ function ParishSummary({ parish }: { parish: Parish }) {
     <p className="mt-3 text-sm">
       {parish.website && (
         <>
-          <a className="text-link underline hover:no-underline" href={parish.website} target="_blank" rel="noreferrer">
+          <a
+            className="text-link underline hover:no-underline"
+            href={parish.website}
+            target="_blank"
+            rel="noreferrer"
+          >
             Parish website
           </a>
           <span className="text-muted"> · </span>
@@ -73,7 +84,9 @@ function ParishSummary({ parish }: { parish: Parish }) {
         {parish.name}
         <ChurchTitle title={parish.title} />
       </p>
-      {parish.aka?.length ? <p className="text-sm text-muted">Also known as {parish.aka.join(', ')}</p> : null}
+      {parish.aka?.length ? (
+        <p className="text-sm text-muted">Also known as {parish.aka.join(', ')}</p>
+      ) : null}
     </>
   )
 
@@ -81,17 +94,22 @@ function ParishSummary({ parish }: { parish: Parish }) {
     return (
       <>
         {name}
-        <p role="status" className="mt-2 text-sm text-soft">Looking up this week’s times…</p>
+        <p role="status" className="mt-2 text-sm text-soft">
+          Looking up this week’s times…
+        </p>
         {links}
       </>
     )
   }
-  const problem = 'error' in data ? data.error : data.status === 'ok' ? null : STATUS_TEXT[data.status]
+  const problem =
+    'error' in data ? data.error : data.status === 'ok' ? null : STATUS_TEXT[data.status]
   if (problem || 'error' in data) {
     return (
       <>
         {name}
-        <p role="status" className="mt-2 text-sm text-soft">{problem}</p>
+        <p role="status" className="mt-2 text-sm text-soft">
+          {problem}
+        </p>
         {links}
       </>
     )
@@ -106,7 +124,10 @@ function ParishSummary({ parish }: { parish: Parish }) {
     return parts.length ? ` (${parts.join(', ')})` : ''
   }
   const holyTimes = holy
-    ? [holy.masses.map(h => formatTime(h.time) + (h.note ? ` ${h.note}` : '')).join(', '), holy.parishNote]
+    ? [
+        holy.masses.map((h) => formatTime(h.time) + (h.note ? ` ${h.note}` : '')).join(', '),
+        holy.parishNote,
+      ]
         .filter(Boolean)
         .join('. ')
     : ''
@@ -137,14 +158,21 @@ function ParishSummary({ parish }: { parish: Parish }) {
             <dt className="text-muted">Holy day</dt>
             <dd>
               {holy.name.replace(/^The /, '')}, {SHORT_DATE(holy.date)}
-              <span className="block text-soft">{holyTimes ? `Masses: ${holyTimes}` : 'Check the parish for its times.'}</span>
+              <span className="block text-soft">
+                {holyTimes ? `Masses: ${holyTimes}` : 'Check the parish for its times.'}
+              </span>
             </dd>
           </>
         )}
       </dl>
       {(confession || s?.confessionNote) && (
         <p className="mt-2 text-sm">
-          <Link href="/confession" className="text-link underline decoration-1 underline-offset-4 hover:decoration-2">How to go to Confession</Link>
+          <Link
+            href="/confession"
+            className="text-link underline decoration-1 underline-offset-4 hover:decoration-2"
+          >
+            How to go to Confession
+          </Link>
         </p>
       )}
       {links}

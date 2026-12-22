@@ -8,7 +8,12 @@ import { gospelRef } from '@/lib/utils/gospel'
 import { parseYMD } from '@/lib/utils/date'
 
 const entries = Object.entries(written as Record<string, string>)
-const norm = (s: string) => s.toLowerCase().replace(/[^a-z ]+/g, ' ').split(/\s+/).filter(Boolean)
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z ]+/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean)
 
 describe('our Gospel reflections (data/gospelReflections.json)', () => {
   it('each reflects on a passage in our Bible, in 25–70 words', () => {
@@ -36,7 +41,9 @@ describe('our Gospel reflections (data/gospelReflections.json)', () => {
 
   it('cover the Gospel of every day in the saved table', () => {
     const missing: string[] = []
-    for (const [date, entry] of Object.entries(saved as Record<string, { title?: string; refs: { kind: string; ref: string }[] }>)) {
+    for (const [date, entry] of Object.entries(
+      saved as Record<string, { title?: string; refs: { kind: string; ref: string }[] }>,
+    )) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue
       const gospel = gospelRef(entry as never)
       if (gospel && !gospelReflectionFor(gospel.ref)) missing.push(`${date} ${gospel.ref}`)

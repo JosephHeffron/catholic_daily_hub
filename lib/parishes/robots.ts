@@ -38,7 +38,7 @@ function matches(pattern: string, path: string): boolean {
   const anchored = pattern.endsWith('$')
   const body = (anchored ? pattern.slice(0, -1) : pattern)
     .split('*')
-    .map(s => s.replace(/[.+?^${}()|[\]\\]/g, '\\$&'))
+    .map((s) => s.replace(/[.+?^${}()|[\]\\]/g, '\\$&'))
     .join('.*')
   return new RegExp(`^${body}${anchored ? '$' : ''}`).test(path)
 }
@@ -46,10 +46,10 @@ function matches(pattern: string, path: string): boolean {
 /** Whether robots.txt lets our agent fetch `path` (path + query). */
 export function robotsAllows(txt: string, path: string, agent = ROBOTS_AGENT): boolean {
   const groups = parseGroups(txt)
-  const mine = groups.filter(g => g.agents.some(a => a !== '*' && agent.includes(a)))
-  const chosen = mine.length ? mine : groups.filter(g => g.agents.includes('*'))
+  const mine = groups.filter((g) => g.agents.some((a) => a !== '*' && agent.includes(a)))
+  const chosen = mine.length ? mine : groups.filter((g) => g.agents.includes('*'))
   let best: Rule | null = null
-  for (const rule of chosen.flatMap(g => g.rules)) {
+  for (const rule of chosen.flatMap((g) => g.rules)) {
     if (!matches(rule.pattern, path)) continue
     if (
       !best ||

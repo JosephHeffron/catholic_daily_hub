@@ -24,7 +24,7 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(from ?? '') || !/^\d{4}-\d{2}-\d{2}$/.test(to ??
   process.exit(1)
 }
 
-const sleep = ms => new Promise(r => setTimeout(r, ms))
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const table = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : {}
 
 function save() {
@@ -52,7 +52,11 @@ async function page(url) {
 }
 
 let missing = 0
-for (let d = new Date(`${from}T12:00:00`); d <= new Date(`${to}T12:00:00`); d.setDate(d.getDate() + 1)) {
+for (
+  let d = new Date(`${from}T12:00:00`);
+  d <= new Date(`${to}T12:00:00`);
+  d.setDate(d.getDate() + 1)
+) {
   const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
   if (table[iso]) continue
   await sleep(PACE_MS)
@@ -72,7 +76,8 @@ for (let d = new Date(`${from}T12:00:00`); d <= new Date(`${to}T12:00:00`); d.se
   missing = 0
   // Days with several Masses (Christmas) list them instead of readings: keep the Mass during the Day's.
   if (entry.refs.length === 0 && entry.alternatives?.length) {
-    const main = entry.alternatives.find(a => /during the day/i.test(a.title)) ?? entry.alternatives[0]
+    const main =
+      entry.alternatives.find((a) => /during the day/i.test(a.title)) ?? entry.alternatives[0]
     await sleep(PACE_MS)
     const mass = await page(main.link).catch(() => null)
     if (mass) entry = { ...entry, refs: mass.refs, lectionary: mass.lectionary ?? entry.lectionary }

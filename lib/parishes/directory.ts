@@ -42,11 +42,11 @@ const CATHOLIC_FILTERS = [
 export function radiusQuery(lat: number, lon: number, radiusMiles: number): string {
   const meters = Math.round(radiusMiles * MILES_TO_METERS)
   const around = `(around:${meters},${lat},${lon})`
-  const confirmed = CONFIRMED_IDS.map(id => {
+  const confirmed = CONFIRMED_IDS.map((id) => {
     const [type, n] = id.split('-')
     return `${type}(id:${n})${around};`
   }).join('')
-  return `[out:json][timeout:20];(${CATHOLIC_FILTERS.map(f => `nwr${f}${around};`).join('')}${confirmed});out center tags;`
+  return `[out:json][timeout:20];(${CATHOLIC_FILTERS.map((f) => `nwr${f}${around};`).join('')}${confirmed});out center tags;`
 }
 
 const CATHOLIC_DENOMINATION = /^(catholic|roman_catholic)$/
@@ -184,13 +184,19 @@ export function duplicateKey(name: string): string {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, ' ')
     .split(' ')
-    .filter(w => w && w !== 'st' && w !== 'sts' && !NAME_FILLER.has(w))
+    .filter((w) => w && w !== 'st' && w !== 'sts' && !NAME_FILLER.has(w))
     .join(' ')
 }
 
 /** How much a listing tells the visitor: the one with more is kept. */
 function detail(p: Parish): number {
-  return (p.website ? 4 : 0) + (p.address ? 2 : 0) + (p.phone ? 1 : 0) + (p.serviceTimes ? 1 : 0) + (p.aka ? 8 : 0)
+  return (
+    (p.website ? 4 : 0) +
+    (p.address ? 2 : 0) +
+    (p.phone ? 1 : 0) +
+    (p.serviceTimes ? 1 : 0) +
+    (p.aka ? 8 : 0)
+  )
 }
 
 /**
@@ -203,7 +209,7 @@ export function mergeDuplicates(parishes: Parish[]): Parish[] {
   for (const p of parishes) {
     const key = duplicateKey(p.name)
     const i = kept.findIndex(
-      k => key !== '' && duplicateKey(k.name) === key && haversineMiles(k, p) <= DUPLICATE_MILES,
+      (k) => key !== '' && duplicateKey(k.name) === key && haversineMiles(k, p) <= DUPLICATE_MILES,
     )
     if (i < 0) {
       kept.push(p)
@@ -237,16 +243,21 @@ export const OVERPASS_STAGGER_MS = 2000
  * so a slow server doesn't hold up the others; once one answers, the rest are aborted. A server
  * that fails is marked down for `OVERPASS_DOWN_TTL` and skipped.
  */
-export async function overpass(query: string, budgetMs = OVERPASS_BUDGET_MS): Promise<{ elements: OsmElement[] }> {
+export async function overpass(
+  query: string,
+  budgetMs = OVERPASS_BUDGET_MS,
+): Promise<{ elements: OsmElement[] }> {
   const deadline = Date.now() + budgetMs
   const errors: string[] = []
   const live: string[] = []
   for (const endpoint of OVERPASS_ENDPOINTS) {
     const host = new URL(endpoint).hostname
-    if (await cacheGet<boolean>(`overpass:down:${host}`)) errors.push(`${host} skipped (failed recently)`)
+    if (await cacheGet<boolean>(`overpass:down:${host}`))
+      errors.push(`${host} skipped (failed recently)`)
     else live.push(endpoint)
   }
-  const unavailable = () => new Error(`overpass unavailable (${errors.join('; ') || 'no time left'})`)
+  const unavailable = () =>
+    new Error(`overpass unavailable (${errors.join('; ') || 'no time left'})`)
   if (!live.length) throw unavailable()
 
   const winner = new AbortController()
@@ -344,7 +355,13 @@ export function fromNominatim(hit: NominatimHit): OsmElement | null {
  * misses a "Cathedral Basilica of Saint Peter in Chains" or a "Saint Boniface Church": the
  * broader ones find places of every kind, and only those tagged Catholic are kept.
  */
-export const BACKUP_QUERIES = ['catholic church', 'cathedral', 'basilica', 'church', 'catholic'] as const
+export const BACKUP_QUERIES = [
+  'catholic church',
+  'cathedral',
+  'basilica',
+  'church',
+  'catholic',
+] as const
 /**
  * Searches that may hit the 40-result cap in a city, and so are run again on each quarter of
  * the area (and "catholic church" on each quarter of a quarter), so the list isn't cut short.
@@ -374,7 +391,11 @@ function quarters(b: Box): Box[] {
 function keepBackupHit(el: OsmElement | null): el is OsmElement {
   if (!el?.tags) return false
   if (isCatholicPlace(el.tags, `${el.type}-${el.id}`)) return true
-  return !el.tags.denomination && el.tags.amenity === 'place_of_worship' && /catholic/i.test(el.tags.name ?? '')
+  return (
+    !el.tags.denomination &&
+    el.tags.amenity === 'place_of_worship' &&
+    /catholic/i.test(el.tags.name ?? '')
+  )
 }
 
 /**
@@ -400,17 +421,28 @@ export async function nominatimSearch(
   const deadline = Date.now() + budgetMs
   const dLat = radiusMiles / 69
   const dLon = radiusMiles / (69 * Math.cos((center.lat * Math.PI) / 180))
-  const area: Box = { west: center.lon - dLon, north: center.lat + dLat, east: center.lon + dLon, south: center.lat - dLat }
-  const queue: { q: string; box: Box; depth: number }[] = BACKUP_QUERIES.map(q => ({ q, box: area, depth: TILE_DEPTH[q] ?? 0 }))
+  const area: Box = {
+    west: center.lon - dLon,
+    north: center.lat + dLat,
+    east: center.lon + dLon,
+    south: center.lat - dLat,
+  }
+  const queue: { q: string; box: Box; depth: number }[] = BACKUP_QUERIES.map((q) => ({
+    q,
+    box: area,
+    depth: TILE_DEPTH[q] ?? 0,
+  }))
   const elements = new Map<string, OsmElement>()
   let answered = 0
   let lastError: unknown
   const listSoFar = () => {
     const found = parseOverpass({ elements: [...elements.values()] }, center, Infinity).filter(
-      p => (p.distanceMiles ?? 0) <= radiusMiles,
+      (p) => (p.distanceMiles ?? 0) <= radiusMiles,
     )
     // Listed churches that the searches can't find by name.
-    const extra = confirmedNear(center, radiusMiles).filter(c => !found.some(p => p.id === c.id))
+    const extra = confirmedNear(center, radiusMiles).filter(
+      (c) => !found.some((p) => p.id === c.id),
+    )
     return [...found, ...extra].sort((a, b) => (a.distanceMiles ?? 0) - (b.distanceMiles ?? 0))
   }
   let reported = -1
@@ -421,7 +453,7 @@ export async function nominatimSearch(
     try {
       const hits = await nominatim('search', {
         q,
-        viewbox: [box.west, box.north, box.east, box.south].map(n => n.toFixed(4)).join(','),
+        viewbox: [box.west, box.north, box.east, box.south].map((n) => n.toFixed(4)).join(','),
         bounded: '1',
         limit: String(NOMINATIM_LIMIT),
         countrycodes: 'us',
@@ -433,7 +465,8 @@ export async function nominatimSearch(
       for (const el of (hits as NominatimHit[]).map(fromNominatim)) {
         if (keepBackupHit(el)) elements.set(`${el.type}-${el.id}`, el)
       }
-      if (depth > 0 && hits.length >= NOMINATIM_LIMIT) queue.push(...quarters(box).map(b => ({ q, box: b, depth: depth - 1 })))
+      if (depth > 0 && hits.length >= NOMINATIM_LIMIT)
+        queue.push(...quarters(box).map((b) => ({ q, box: b, depth: depth - 1 })))
       if (onProgress && !shouldStop?.()) {
         // Only when the list grew: a big city's list is long, and resending it unchanged is waste.
         const list = listSoFar()
@@ -442,7 +475,9 @@ export async function nominatimSearch(
       }
     } catch (err) {
       lastError = err
-      console.warn(`[parishes] backup search "${q}" failed: ${err instanceof Error ? err.message : String(err)}`)
+      console.warn(
+        `[parishes] backup search "${q}" failed: ${err instanceof Error ? err.message : String(err)}`,
+      )
     }
   }
   if (!answered) throw lastError instanceof Error ? lastError : new Error('nominatim: no answer')
@@ -463,11 +498,18 @@ const searchKey = (center: { lat: number; lon: number }, radiusMiles: number) =>
   `parishes:v2:${center.lat}:${center.lon}:${radiusMiles}`
 
 /** A cached search of the same place at a wider radius, cut to this one (lists are never cut short). */
-async function fromWiderSearch(center: { lat: number; lon: number }, radiusMiles: number): Promise<DirectoryResult | null> {
+async function fromWiderSearch(
+  center: { lat: number; lon: number },
+  radiusMiles: number,
+): Promise<DirectoryResult | null> {
   for (const wider of RADIUS_OPTIONS) {
     if (wider <= radiusMiles) continue
     const cached = await cacheGet<DirectoryResult>(searchKey(center, wider))
-    if (cached) return { ...cached, parishes: cached.parishes.filter(p => (p.distanceMiles ?? 0) <= radiusMiles) }
+    if (cached)
+      return {
+        ...cached,
+        parishes: cached.parishes.filter((p) => (p.distanceMiles ?? 0) <= radiusMiles),
+      }
   }
   return null
 }
@@ -490,20 +532,21 @@ export async function findParishes(
 ): Promise<DirectoryResult> {
   const center = { lat: roundCoord(lat), lon: roundCoord(lon) }
   const key = searchKey(center, radiusMiles)
-  const cached = (await cacheGet<DirectoryResult>(key)) ?? (await fromWiderSearch(center, radiusMiles))
+  const cached =
+    (await cacheGet<DirectoryResult>(key)) ?? (await fromWiderSearch(center, radiusMiles))
   if (cached) return cached
 
   let overpassDone = false
   let backup: Promise<Parish[]> | null = null
   const startBackup = () => {
-    backup ??= takeBackup().then(allowed => {
+    backup ??= takeBackup().then((allowed) => {
       // Past the site-wide hourly cap the backup doesn't run: Overpass's answer, or nothing.
       if (!allowed) {
         console.warn('[parishes] backup skipped: hourly limit reached')
         return []
       }
       return nominatimSearch(center, radiusMiles, BACKUP_BUDGET_MS, {
-        onProgress: list => {
+        onProgress: (list) => {
           if (!overpassDone) onProgress?.(list)
         },
         shouldStop: () => overpassDone,
@@ -520,7 +563,9 @@ export async function findParishes(
     overpassDone = true
     result = { parishes: parseOverpass(json, center) }
   } catch (err) {
-    console.warn(`[parishes] ${err instanceof Error ? err.message : String(err)}; using the Nominatim backup`)
+    console.warn(
+      `[parishes] ${err instanceof Error ? err.message : String(err)}; using the Nominatim backup`,
+    )
     result = { parishes: await startBackup(), partial: true }
   } finally {
     clearTimeout(hedge)
@@ -544,7 +589,9 @@ async function lookupElement(id: string): Promise<OsmElement | null> {
     })
     if (Array.isArray(hits)) return hits.length ? fromNominatim(hits[0] as NominatimHit) : null
   } catch (err) {
-    console.warn(`[parishes] nominatim lookup failed: ${err instanceof Error ? err.message : String(err)}; trying Overpass`)
+    console.warn(
+      `[parishes] nominatim lookup failed: ${err instanceof Error ? err.message : String(err)}; trying Overpass`,
+    )
   }
   return (await overpass(idQuery(id)!)).elements[0] ?? null
 }

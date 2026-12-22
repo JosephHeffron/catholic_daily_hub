@@ -3,6 +3,7 @@
 PR Title: chore: production hardening, docs, and release gating
 
 #### Summary
+
 - Hardened Next.js config with CSP and common security headers.
 - Added API rate limiting middleware (in-memory with optional Redis) gated by RATE_LIMIT.
 - Introduced Zod-based env validation and documented env vars.
@@ -12,6 +13,7 @@ PR Title: chore: production hardening, docs, and release gating
 - Documentation: START_LOCAL.md, SECURITY.md, updated README.
 
 #### Before / After Checklist
+
 - Build scripts: MISMATCH ➜ NOW aligned (dev, build, start, lint, typecheck, format, test, test:unit, test:e2e, prepare).
 - Security headers: MISSING ➜ NOW enforced globally (CSP, XFO, XCTO, Referrer-Policy, Permissions-Policy).
 - Rate limiting: MISSING ➜ AVAILABLE (opt-in via RATE_LIMIT; Redis-supported).
@@ -25,6 +27,7 @@ PR Title: chore: production hardening, docs, and release gating
 - Docs: BASIC ➜ EXPANDED (env, local start guide, security, release notes).
 
 #### Residual Risks / Follow-ups
+
 - Icons for PWA are referenced but sample PNGs are not included (provide real icons under public/icons/* before launch).
 - A11y automated checks (axe) not wired to CI; manual checks recommended and can be added later.
 - Optional Sentry not wired; DSN flag present in env schema.
@@ -32,6 +35,7 @@ PR Title: chore: production hardening, docs, and release gating
 - Some adapters are placeholders and marked restricted; ensure licensing compliance with real sources.
 
 #### Migration / Ops Notes
+
 - Set RATE_LIMIT in Production to mitigate abusive traffic (e.g., 300/m).
 - Provide REDIS_URL for distributed rate limiting and caching if running on multiple instances.
 - Configure Vercel Cron to call /api/cron/prewarm daily at 00:05 (documented in README).

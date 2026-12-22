@@ -9,7 +9,12 @@ import { firstSundayOfAdvent } from './seasons'
 // browser only (PlanChecklist).
 
 /** `more`: an extra link of ours for the day, such as /confession. */
-export type PlanEntry = { read: string; prayer: string; line: string; more?: { href: string; label: string } }
+export type PlanEntry = {
+  read: string
+  prayer: string
+  line: string
+  more?: { href: string; label: string }
+}
 export type Plan = { id: PlanId; title: string; season: string; summary: string; days: PlanEntry[] }
 export type PlanId = 'advent' | 'lent'
 export type PlanDay = { day: number; date: Date; entry: PlanEntry }
@@ -56,7 +61,7 @@ export function planDayFor(date: Date): ActivePlan | null {
   const n = dayNumber(date)
   for (const id of PLAN_IDS) {
     const days = planDays(id, date.getFullYear())
-    const day = days.find(d => dayNumber(d.date) === n)
+    const day = days.find((d) => dayNumber(d.date) === n)
     if (day) return { plan: planById(id)!, year: date.getFullYear(), day, total: days.length }
   }
   return null

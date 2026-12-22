@@ -7,7 +7,12 @@ import { passageText } from '@/lib/readings/blurb'
 import { parseYMD } from '@/lib/utils/date'
 
 const entries = Object.entries(written as Record<string, string>).filter(([k]) => k !== '_note')
-const norm = (s: string) => s.toLowerCase().replace(/[^a-z ]+/g, ' ').split(/\s+/).filter(Boolean)
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z ]+/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean)
 
 describe('our question for each Gospel (data/gospelDayQuestions.json)', () => {
   it('each is a question on a passage in our Bible, in 6–30 words', () => {
@@ -36,7 +41,9 @@ describe('our question for each Gospel (data/gospelDayQuestions.json)', () => {
 
   it('cover the Gospel of every day in the saved table', () => {
     const missing: string[] = []
-    for (const [date, entry] of Object.entries(saved as Record<string, { refs: { kind: string; ref: string }[] }>)) {
+    for (const [date, entry] of Object.entries(
+      saved as Record<string, { refs: { kind: string; ref: string }[] }>,
+    )) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue
       const gospel = gospelRef(entry as never)
       if (gospel && !Object.hasOwn(written, gospel.ref)) missing.push(`${date} ${gospel.ref}`)
@@ -49,7 +56,9 @@ describe('gospelQuestionFor', () => {
   const easter = parseYMD(2027, 3, 28)
 
   it('uses our question for the day’s Gospel', () => {
-    expect(gospelQuestionFor(easter, 'Easter', 'John 20:1-9')).toBe((written as Record<string, string>)['John 20:1-9'])
+    expect(gospelQuestionFor(easter, 'Easter', 'John 20:1-9')).toBe(
+      (written as Record<string, string>)['John 20:1-9'],
+    )
   })
 
   it('falls back to the season’s questions without a Gospel we have written on', () => {

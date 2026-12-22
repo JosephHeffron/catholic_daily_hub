@@ -7,7 +7,12 @@ const day = (y: number, m: number, d: number) => liturgicalDayFromCalendar(parse
 describe('liturgical day from the calendar (US)', () => {
   it('Christmas is a white solemnity', () => {
     const l = day(2026, 12, 25)
-    expect(l).toMatchObject({ date: '2026-12-25', season: 'Christmas', rank: 'solemnity', color: 'white' })
+    expect(l).toMatchObject({
+      date: '2026-12-25',
+      season: 'Christmas',
+      rank: 'solemnity',
+      color: 'white',
+    })
     expect(l.celebrations[0].title).toBe('Christmas')
     expect(l.week).toBeUndefined()
   })
@@ -65,7 +70,9 @@ describe('liturgical day from the calendar (US)', () => {
       'Saint George, Martyr',
       'Saint Adalbert, Bishop and Martyr',
     ])
-    expect(splitCelebrations('Saint Vincent, Deacon and Martyr Or Saint Marianne Cope, Virgin')).toHaveLength(2)
+    expect(
+      splitCelebrations('Saint Vincent, Deacon and Martyr Or Saint Marianne Cope, Virgin'),
+    ).toHaveLength(2)
     expect(splitCelebrations('Saint Blase, Bishop Martyr and Saint Ansgar, Bishop')).toHaveLength(2)
     expect(splitCelebrations('Saints Peter and Paul, Apostles')).toHaveLength(1)
   })

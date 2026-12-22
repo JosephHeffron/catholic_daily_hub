@@ -3,7 +3,10 @@
 import { useSyncExternalStore } from 'react'
 
 type Codec<T> = { parse: (raw: string) => T; stringify: (value: T) => string }
-const JSON_CODEC = { parse: (raw: string) => JSON.parse(raw), stringify: (v: unknown) => JSON.stringify(v) }
+const JSON_CODEC = {
+  parse: (raw: string) => JSON.parse(raw),
+  stringify: (v: unknown) => JSON.stringify(v),
+}
 
 /**
  * A value in localStorage (JSON unless a codec is given), read as an external store so
@@ -41,7 +44,7 @@ export function createStoredValue<T>(key: string, fallback: T, codec: Codec<T> =
       if (value === null) localStorage.removeItem(key)
       else localStorage.setItem(key, codec.stringify(value))
     } catch {}
-    listeners.forEach(l => l())
+    listeners.forEach((l) => l())
   }
   function useValue(): T {
     return useSyncExternalStore(subscribe, read, () => fallback)

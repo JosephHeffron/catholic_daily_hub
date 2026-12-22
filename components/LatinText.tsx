@@ -12,7 +12,7 @@ export default function LatinText({ stanzas }: { stanzas: LatinStanza[] }) {
   const [shown, setShown] = useState<Set<number>>(new Set())
 
   function toggleHidden() {
-    setHidden(h => !h)
+    setHidden((h) => !h)
     setShown(new Set())
   }
 
@@ -28,7 +28,10 @@ export default function LatinText({ stanzas }: { stanzas: LatinStanza[] }) {
           {hidden ? 'Show all English' : 'Hide English'}
         </button>
       </div>
-      <div className="mt-3 hidden gap-x-6 text-sm font-medium text-muted sm:grid sm:grid-cols-2" aria-hidden="true">
+      <div
+        className="mt-3 hidden gap-x-6 text-sm font-medium text-muted sm:grid sm:grid-cols-2"
+        aria-hidden="true"
+      >
         <span>Latin</span>
         <span>English</span>
       </div>
@@ -38,18 +41,26 @@ export default function LatinText({ stanzas }: { stanzas: LatinStanza[] }) {
           return (
             <li key={i} className="grid gap-x-6 gap-y-1 py-3 sm:grid-cols-2">
               <p lang="la" className={`prayer ${s.refrain ? 'italic' : ''}`}>
-                {s.la.map((line, j) => <span key={j} className="block">{line}</span>)}
+                {s.la.map((line, j) => (
+                  <span key={j} className="block">
+                    {line}
+                  </span>
+                ))}
               </p>
               {open ? (
                 <p className={`pl-4 text-soft sm:pl-0 ${s.refrain ? 'italic' : ''}`}>
-                  {s.en.map((line, j) => <span key={j} className="block">{line}</span>)}
+                  {s.en.map((line, j) => (
+                    <span key={j} className="block">
+                      {line}
+                    </span>
+                  ))}
                 </p>
               ) : (
                 <div className="pl-4 sm:pl-0">
                   <button
                     type="button"
                     aria-label={`Show English of verse ${i + 1}`}
-                    onClick={() => setShown(prev => new Set(prev).add(i))}
+                    onClick={() => setShown((prev) => new Set(prev).add(i))}
                     className="rounded-lg border border-dashed border-line px-3 py-1 text-sm text-link hover:bg-inset"
                   >
                     Show English

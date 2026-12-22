@@ -10,7 +10,7 @@ const parser = new XMLParser({
   htmlEntities: true,
   // Headlines like "1917" must stay strings.
   parseTagValue: false,
-  isArray: name => name === 'item',
+  isArray: (name) => name === 'item',
 })
 
 function str(v: unknown): string {
@@ -20,7 +20,11 @@ function str(v: unknown): string {
   return ''
 }
 
-const clean = (s: string) => s.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
+const clean = (s: string) =>
+  s
+    .replace(/<[^>]*>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
 
 /** Accept only https links on the feed's own site (or its subdomains): no javascript:, no redirectors. */
 function safeLink(raw: string, feedUrl: string): string | null {
@@ -46,7 +50,12 @@ export function parseFeed(xml: string, source: string, feedUrl: string): NewsIte
     const link = safeLink(str(item.link), feedUrl)
     if (!title || !link) continue
     const date = new Date(str(item.pubDate))
-    out.push({ title, link, source, published: Number.isNaN(date.getTime()) ? undefined : date.toISOString() })
+    out.push({
+      title,
+      link,
+      source,
+      published: Number.isNaN(date.getTime()) ? undefined : date.toISOString(),
+    })
   }
   return out
 }

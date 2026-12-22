@@ -3,6 +3,7 @@
 Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons behind each unit, and the owner's request word for word, are in [`docs/owner-requests/2026-12-17.md`](owner-requests/2026-12-17.md).
 
 **Ground rules for every unit**
+
 - **Copyright:** show references, headlines, links and our own writing only. Never republish copyrighted verse text, bios or articles. Open-licence summaries (such as Wikipedia, CC BY-SA) must show attribution and a link.
 - **Fallbacks:** adapters never throw. If a source is down, the card shows a fallback with `restricted: true` and the site still renders.
 - **Checks:** CI (lint, typecheck, test, build) must pass, and new cards are checked against real data on the Vercel preview before merging.
@@ -86,6 +87,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
 
 Ground rules from Phase 1 still apply: no copyrighted text, adapters never throw, CI green,
 new cards checked against real data on the Vercel preview. Also:
+
 - **Offline first:** prefer data we already compute (romcal, holy days, saved parish) over new fetches.
 - **Privacy:** anything personal (saved parish, hidden cards, reminders) stays in the browser (`localStorage`); nothing about visitors is stored on the server.
 - **Accessibility:** every new colour pair passes WCAG AA contrast, and axe stays clean in CI.
@@ -141,7 +143,7 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 - [x] **Unit 21 — Learn Latin.** (M)
   - `/latin`: Catholic prayers, Mass parts, Marian antiphons and hymns in Latin with the English beside each verse, searchable, linked from the main menu.
   - Each text has its own static page, with a switch to hide the English and reveal it verse by verse. Nothing is stored.
-  - The Latin is public domain; the English is a traditional public-domain translation or our own literal one, never ICEL. *Puer natus in Bethlehem* uses the English the owner supplied.
+  - The Latin is public domain; the English is a traditional public-domain translation or our own literal one, never ICEL. _Puer natus in Bethlehem_ uses the English the owner supplied.
 - [x] **Unit 22 — More Latin prayers and songs.** (M)
   - 37 more texts, 63 in all: Eucharistic and seasonal hymns (Adoro te, Stabat Mater, Victimae paschali, Te Deum…), Christmas carols in their own group (Gaudete, In dulci jubilo…), more everyday prayers (Memorare, St Michael, the Divine Praises, the Magnificat…), and more of the Mass and chant (Asperges, the Mass dialogues, In paradisum…).
   - Same rules as Unit 21; the ICEL guard test covers the new Mass parts.

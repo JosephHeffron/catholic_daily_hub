@@ -15,7 +15,12 @@ function monthUrls(base: string): MetadataRoute.Sitemap {
   const out: MetadataRoute.Sitemap = []
   for (let delta = -12; delta <= 12; delta++) {
     const m = shiftMonth(now.getFullYear(), now.getMonth() + 1, delta)
-    if (m) out.push({ url: `${base}${monthPath(m.year, m.month)}`, changeFrequency: 'yearly', priority: delta === 0 ? 0.6 : 0.4 })
+    if (m)
+      out.push({
+        url: `${base}${monthPath(m.year, m.month)}`,
+        changeFrequency: 'yearly',
+        priority: delta === 0 ? 0.6 : 0.4,
+      })
   }
   return out
 }
@@ -27,7 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/about`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.3 },
     { url: `${base}/privacy`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.2 },
     { url: `${base}/terms`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.2 },
-    { url: `${base}/parishes`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
+    {
+      url: `${base}/parishes`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
     { url: `${base}/widgets`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.5 },
     { url: `${base}/confession`, changeFrequency: 'yearly', priority: 0.5 },
     { url: `${base}/saints`, changeFrequency: 'monthly', priority: 0.5 },
@@ -39,13 +49,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/plans/lent`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${base}/learn`, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/latin`, changeFrequency: 'monthly', priority: 0.5 },
-    ...LATIN_TEXTS.map(t => ({ url: `${base}/latin/${t.slug}`, changeFrequency: 'yearly' as const, priority: 0.4 })),
+    ...LATIN_TEXTS.map((t) => ({
+      url: `${base}/latin/${t.slug}`,
+      changeFrequency: 'yearly' as const,
+      priority: 0.4,
+    })),
     { url: `${base}/bible`, changeFrequency: 'yearly', priority: 0.6 },
-    ...BOOKS.flatMap(b => [
+    ...BOOKS.flatMap((b) => [
       { url: `${base}/bible/${b.slug}`, changeFrequency: 'yearly' as const, priority: 0.4 },
-      ...Array.from({ length: b.chapters }, (_, i) => ({ url: `${base}/bible/${b.slug}/${i + 1}`, changeFrequency: 'yearly' as const, priority: 0.3 })),
+      ...Array.from({ length: b.chapters }, (_, i) => ({
+        url: `${base}/bible/${b.slug}/${i + 1}`,
+        changeFrequency: 'yearly' as const,
+        priority: 0.3,
+      })),
     ]),
-    ...ROSARY_SETS.map(set => ({ url: `${base}/rosary/${set.toLowerCase()}`, changeFrequency: 'yearly' as const, priority: 0.5 })),
+    ...ROSARY_SETS.map((set) => ({
+      url: `${base}/rosary/${set.toLowerCase()}`,
+      changeFrequency: 'yearly' as const,
+      priority: 0.5,
+    })),
     ...monthUrls(base),
   ]
 }

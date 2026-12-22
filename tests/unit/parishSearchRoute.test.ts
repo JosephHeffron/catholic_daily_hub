@@ -9,20 +9,28 @@ vi.mock('@/lib/parishes/directory', () => ({
   isParishId: (id: string) => /^(node|way|relation)-\d+$/.test(id),
 }))
 vi.mock('@/lib/parishes/geocode', () => ({ geocode: (...a: unknown[]) => geocode(...a) }))
-vi.mock('@/lib/parishes/details', () => ({ getParishDetails: (...a: unknown[]) => getParishDetails(...a) }))
+vi.mock('@/lib/parishes/details', () => ({
+  getParishDetails: (...a: unknown[]) => getParishDetails(...a),
+}))
 
 const { POST } = await import('@/app/api/parishes/search/route')
 const { GET } = await import('@/app/api/parishes/[id]/route')
 const { DETAILS_PER_HOUR, SEARCHES_PER_HOUR } = await import('@/lib/parishes/limit')
 
-const church = (id: string, distanceMiles: number): Parish => ({ id, name: id, lat: 0, lon: 0, distanceMiles })
+const church = (id: string, distanceMiles: number): Parish => ({
+  id,
+  name: id,
+  lat: 0,
+  lon: 0,
+  distanceMiles,
+})
 const post = (body: unknown) =>
   POST(new Request('http://x/api/parishes/search', { method: 'POST', body: JSON.stringify(body) }))
 const lines = async (res: Response) =>
   (await res.text())
     .trim()
     .split('\n')
-    .map(l => JSON.parse(l) as { type: string; parishes?: Parish[]; message?: string })
+    .map((l) => JSON.parse(l) as { type: string; parishes?: Parish[]; message?: string })
 
 describe('POST /api/parishes/search', () => {
   // A block body: a hook that returns a function has it called as its cleanup.
@@ -42,7 +50,7 @@ describe('POST /api/parishes/search', () => {
     expect(res.headers.get('content-type')).toContain('application/x-ndjson')
     expect(res.headers.get('cache-control')).toBe('no-store')
     const events = await lines(res)
-    expect(events.map(e => e.type)).toEqual(['progress', 'progress', 'done'])
+    expect(events.map((e) => e.type)).toEqual(['progress', 'progress', 'done'])
     expect(events[2].parishes).toHaveLength(2)
     expect(events[2].message).toMatch(/some parishes may be missing/)
   })
@@ -57,13 +65,19 @@ describe('POST /api/parishes/search', () => {
   it('says the directory is busy, not that a backup list follows, when a partial search found nothing', async () => {
     findParishes.mockResolvedValue({ parishes: [], partial: true })
     const events = await lines(await post({ lat: 39.13, lon: -84.52, radius: 5 }))
-    expect(events).toEqual([expect.objectContaining({ type: 'done', parishes: [], message: expect.stringMatching(/try again shortly/) })])
+    expect(events).toEqual([
+      expect.objectContaining({
+        type: 'done',
+        parishes: [],
+        message: expect.stringMatching(/try again shortly/),
+      }),
+    ])
   })
 
   it('tells the search when the visitor leaves, and stops quietly', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
     let resume!: () => void
-    const gate = new Promise<void>(r => (resume = r))
+    const gate = new Promise<void>((r) => (resume = r))
     let signal: AbortSignal | undefined
     findParishes.mockImplementation(
       async (_lat, _lon, _r, onProgress: (p: Parish[]) => void, s: AbortSignal) => {
@@ -85,7 +99,7 @@ describe('POST /api/parishes/search', () => {
     left.abort()
     await res.body!.cancel()
     resume()
-    await new Promise(r => setTimeout(r, 20))
+    await new Promise((r) => setTimeout(r, 20))
     expect(signal?.aborted).toBe(true)
     // Writing to the closed stream is not a failed search.
     expect(warn).not.toHaveBeenCalled()
@@ -125,9 +139,14 @@ describe('GET /api/parishes/[id]', () => {
   it('answers the 61st lookup from one address in an hour with 429, before reading the church', async () => {
     getParishDetails.mockResolvedValue({ status: 'no-website' })
     const get = () =>
-      GET(new Request('http://x/api/parishes/node-1', { headers: { 'x-forwarded-for': '192.0.2.60, 10.0.0.1' } }), {
-        params: Promise.resolve({ id: 'node-1' }),
-      })
+      GET(
+        new Request('http://x/api/parishes/node-1', {
+          headers: { 'x-forwarded-for': '192.0.2.60, 10.0.0.1' },
+        }),
+        {
+          params: Promise.resolve({ id: 'node-1' }),
+        },
+      )
     for (let i = 0; i < DETAILS_PER_HOUR; i++) expect((await get()).status).toBe(200)
     getParishDetails.mockClear()
     const res = await get()

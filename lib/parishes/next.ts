@@ -52,7 +52,8 @@ function upcoming<T extends { day: (typeof DAYS)[number] }>(
       const finish = end?.(e)
       const endsAt = finish ? at(now, offset, finish) : when
       const inProgress = when < now && now < endsAt
-      if (when >= now || inProgress) out.push({ ...e, when, dayLabel: labelFor(offset, when), inProgress })
+      if (when >= now || inProgress)
+        out.push({ ...e, when, dayLabel: labelFor(offset, when), inProgress })
     }
   }
   return out.sort((a, b) => a.when.getTime() - b.when.getTime())
@@ -61,16 +62,26 @@ function upcoming<T extends { day: (typeof DAYS)[number] }>(
 /** The next Mass at or after `now` (a Mass starting this minute still counts). */
 export function nextMass(schedule: ParishSchedule | undefined, now: Date): NextMass | null {
   if (!schedule?.masses.length) return null
-  const first = upcoming(schedule.masses, now, m => m.time)[0]
+  const first = upcoming(schedule.masses, now, (m) => m.time)[0]
   if (!first) return null
   const { inProgress: _inProgress, ...rest } = first
   return rest
 }
 
 /** The next confession time, or the one going on now (`inProgress`). */
-export function nextConfession(schedule: ParishSchedule | undefined, now: Date): NextConfession | null {
+export function nextConfession(
+  schedule: ParishSchedule | undefined,
+  now: Date,
+): NextConfession | null {
   if (!schedule?.confessions.length) return null
-  return upcoming(schedule.confessions, now, c => c.start, c => c.end)[0] ?? null
+  return (
+    upcoming(
+      schedule.confessions,
+      now,
+      (c) => c.start,
+      (c) => c.end,
+    )[0] ?? null
+  )
 }
 
 /** The first holy day of obligation on or after `todayISO`, with the parish's times for it. */
@@ -79,7 +90,7 @@ export function nextHolyDay(
   todayISO: string,
   schedule?: ParishSchedule,
 ): NextHolyDay | null {
-  const h = holyDays.find(d => d.obligation && d.date >= todayISO)
+  const h = holyDays.find((d) => d.obligation && d.date >= todayISO)
   if (!h) return null
   return { ...h, masses: schedule?.holyDayMasses ?? [], parishNote: schedule?.holyDayNote }
 }

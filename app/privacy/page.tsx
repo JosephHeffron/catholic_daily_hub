@@ -6,26 +6,30 @@ export default function PrivacyPage() {
     <div>
       <PageHeader eyebrow="About" title="Privacy Policy" />
       <div className="longform">
-      <p>
-        We do not sell your personal data. Limited analytics (Vercel Analytics) may be used to understand usage patterns
-        in aggregate. Any preferences are stored locally in your browser when possible.
-      </p>
-      <p>
-        If you install the PWA and enable reminders (e.g., Angelus), notifications are scheduled on your device when
-        supported. No personal data is transmitted to third parties for this feature.
-      </p>
-      <h2>Parish finder</h2>
-      <p>
-        If you choose &ldquo;Use my location&rdquo;, your browser asks first. The location is rounded to about a
-        kilometre and sent once to our server to find nearby churches; it is not stored or logged, and it is sent in the
-        request body, not the address. ZIP code and city searches are looked up with OpenStreetMap&apos;s Nominatim
-        service from our server, without your IP address.
-      </p>
-      <p>
-        To show Mass and confession times, our server reads the parish&apos;s public website and sends that page text to
-        Anthropic&apos;s Claude API to pick out the times. Nothing about you is sent. &ldquo;My parish&rdquo; is saved only in
-        your browser (localStorage) and you can remove it at any time.
-      </p>
+        <p>
+          We do not sell your personal data. Limited analytics (Vercel Analytics) may be used to
+          understand usage patterns in aggregate. Any preferences are stored locally in your browser
+          when possible.
+        </p>
+        <p>
+          If you install the PWA and enable reminders (e.g., Angelus), notifications are scheduled
+          on your device when supported. No personal data is transmitted to third parties for this
+          feature.
+        </p>
+        <h2>Parish finder</h2>
+        <p>
+          If you choose &ldquo;Use my location&rdquo;, your browser asks first. The location is
+          rounded to about a kilometre and sent once to our server to find nearby churches; it is
+          not stored or logged, and it is sent in the request body, not the address. ZIP code and
+          city searches are looked up with OpenStreetMap&apos;s Nominatim service from our server,
+          without your IP address.
+        </p>
+        <p>
+          To show Mass and confession times, our server reads the parish&apos;s public website and
+          sends that page text to Anthropic&apos;s Claude API to pick out the times. Nothing about
+          you is sent. &ldquo;My parish&rdquo; is saved only in your browser (localStorage) and you
+          can remove it at any time.
+        </p>
       </div>
     </div>
   )

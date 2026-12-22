@@ -21,7 +21,9 @@ test('the sharing image and RSS feed are served', async ({ request, page }) => {
   expect(image.ok()).toBeTruthy()
   expect(image.headers()['content-type']).toBe('image/png')
 
-  const feedHref = await page.locator('link[rel="alternate"][type="application/rss+xml"]').getAttribute('href')
+  const feedHref = await page
+    .locator('link[rel="alternate"][type="application/rss+xml"]')
+    .getAttribute('href')
   expect(feedHref).toContain('/feed.xml')
   const feed = await request.get('/feed.xml')
   expect(feed.ok()).toBeTruthy()

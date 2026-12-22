@@ -25,14 +25,23 @@ export function holyDayEveReminder(now: Date, holyDays: HolyDay[]): Reminder | n
     const [y, m, d] = h.date.split('-').map(Number)
     const at = new Date(y, m - 1, d - 1, HOLY_DAY_EVE_HOUR, 0, 0, 0)
     if (at > now) {
-      return { at, title: 'Tomorrow is a holy day of obligation', body: h.name, tag: `holyday-${h.date}` }
+      return {
+        at,
+        title: 'Tomorrow is a holy day of obligation',
+        body: h.name,
+        tag: `holyday-${h.date}`,
+      }
     }
   }
   return null
 }
 
 /** An hour before the next time the chosen weekend Mass comes round. */
-export function massReminder(now: Date, choice: MassChoice | null | undefined, parishName: string): Reminder | null {
+export function massReminder(
+  now: Date,
+  choice: MassChoice | null | undefined,
+  parishName: string,
+): Reminder | null {
   if (!choice || !DAYS.includes(choice.day)) return null
   let mass = nextOccurrence(choice.day, choice.time, now)
   if (mass.getTime() - MASS_LEAD_MS <= now.getTime()) {

@@ -26,6 +26,6 @@ describe('adapters fallbacks', () => {
     const l = await getLiturgical(today)
     expect(l.date).toMatch(/^\d{4}-\d{2}-\d{2}$/)
     expect(typeof l.season).toBe('string')
-    expect(['green','white','red','violet','rose','black']).toContain(l.color)
+    expect(['green', 'white', 'red', 'violet', 'rose', 'black']).toContain(l.color)
   })
 })

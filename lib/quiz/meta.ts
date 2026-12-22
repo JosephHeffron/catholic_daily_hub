@@ -1,7 +1,16 @@
 // Units 24–25: quiz names and types that are safe in client components (no answers here;
 // the questions themselves are in lib/quiz/bank.ts, which is server only).
 
-export const CATEGORY_IDS = ['bible', 'prayers', 'history', 'saints', 'miracles', 'geography', 'latin', 'teaching'] as const
+export const CATEGORY_IDS = [
+  'bible',
+  'prayers',
+  'history',
+  'saints',
+  'miracles',
+  'geography',
+  'latin',
+  'teaching',
+] as const
 export type CategoryId = (typeof CATEGORY_IDS)[number]
 
 export const CATEGORIES: { id: CategoryId; label: string }[] = [
@@ -16,11 +25,17 @@ export const CATEGORIES: { id: CategoryId; label: string }[] = [
 ]
 
 export function categoryLabel(id: CategoryId): string {
-  return CATEGORIES.find(c => c.id === id)?.label ?? id
+  return CATEGORIES.find((c) => c.id === id)?.label ?? id
 }
 
 /** Level 1 is easy, 5 very hard; the daily quiz asks one of each, in order. */
-export const LEVEL_LABELS = ['Easy', 'Easy to moderate', 'Moderate', 'Difficult', 'Very difficult'] as const
+export const LEVEL_LABELS = [
+  'Easy',
+  'Easy to moderate',
+  'Moderate',
+  'Difficult',
+  'Very difficult',
+] as const
 
 /** What the browser sees before answering: no answer, explanation or source. */
 export type PublicQuestion = {
@@ -51,7 +66,6 @@ export const DIFFICULTY_LEVELS: Record<Difficulty, number[]> = {
   mixed: [1, 2, 3, 4, 5],
 }
 
-
 /** Learn's quiz lengths. */
 export const LEARN_LENGTHS = [5, 10, 15, 20] as const
 export type LearnLength = (typeof LEARN_LENGTHS)[number]
@@ -68,23 +82,39 @@ export type QuizBook = { slug: string; name: string; drName?: string; count: num
 
 /** Learn's choices (validated again on the server by lib/quiz/learn.ts). With `book`, the
  *  quiz is on that book of the Bible alone and the categories are ignored. */
-export type LearnSettings = { categories: CategoryId[]; length: LearnLength; difficulty: Difficulty; book?: string }
+export type LearnSettings = {
+  categories: CategoryId[]
+  length: LearnLength
+  difficulty: Difficulty
+  book?: string
+}
 
 const BOOK_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 
-export const DEFAULT_SETTINGS: LearnSettings = { categories: [...CATEGORY_IDS], length: 10, difficulty: 'mixed' }
+export const DEFAULT_SETTINGS: LearnSettings = {
+  categories: [...CATEGORY_IDS],
+  length: 10,
+  difficulty: 'mixed',
+}
 
 /** Stored settings, or the defaults if they are missing or malformed. */
 export function parseSettings(raw: unknown): LearnSettings {
   if (!raw || typeof raw !== 'object') return DEFAULT_SETTINGS
   const s = raw as Record<string, unknown>
   const categories = Array.isArray(s.categories)
-    ? CATEGORY_IDS.filter(id => (s.categories as unknown[]).includes(id))
+    ? CATEGORY_IDS.filter((id) => (s.categories as unknown[]).includes(id))
     : []
-  const length = (LEARN_LENGTHS as readonly unknown[]).includes(s.length) ? (s.length as LearnLength) : DEFAULT_SETTINGS.length
+  const length = (LEARN_LENGTHS as readonly unknown[]).includes(s.length)
+    ? (s.length as LearnLength)
+    : DEFAULT_SETTINGS.length
   const difficulty = (DIFFICULTIES as readonly unknown[]).includes(s.difficulty)
     ? (s.difficulty as Difficulty)
     : DEFAULT_SETTINGS.difficulty
   const book = typeof s.book === 'string' && BOOK_SLUG.test(s.book) ? s.book : undefined
-  return { categories: categories.length ? categories : DEFAULT_SETTINGS.categories, length, difficulty, ...(book ? { book } : {}) }
+  return {
+    categories: categories.length ? categories : DEFAULT_SETTINGS.categories,
+    length,
+    difficulty,
+    ...(book ? { book } : {}),
+  }
 }

@@ -9,7 +9,11 @@ export function monthDay(d: Date): string {
   return `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 }
 
-const MONTH_DAY = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+const MONTH_DAY = new Intl.DateTimeFormat('en-US', {
+  month: 'short',
+  day: 'numeric',
+  timeZone: 'UTC',
+})
 
 /** How to date an entry on the card for `date`: "1962", or "Oct 11, 1962" for one from a nearby date. */
 export function historyLabel(h: HistoryEvent, date: Date): string {
@@ -37,18 +41,22 @@ function offset(md: string, date: Date): number | null {
  */
 export function historyForDate(date: Date, entries: readonly HistoryEvent[]): HistoryEvent[] {
   const md = monthDay(date)
-  const exact = entries.filter(e => e.date === md)
+  const exact = entries.filter((e) => e.date === md)
   if (exact.length > 0) return [...exact].sort((a, b) => a.year - b.year)
 
   let nearest: { md: string; diff: number } | null = null
   for (const e of entries) {
     const diff = offset(e.date, date)
     if (diff === null || Math.abs(diff) > HISTORY_WINDOW_DAYS) continue
-    if (!nearest || Math.abs(diff) < Math.abs(nearest.diff) || (Math.abs(diff) === Math.abs(nearest.diff) && diff > nearest.diff)) {
+    if (
+      !nearest ||
+      Math.abs(diff) < Math.abs(nearest.diff) ||
+      (Math.abs(diff) === Math.abs(nearest.diff) && diff > nearest.diff)
+    ) {
       nearest = { md: e.date, diff }
     }
   }
   if (!nearest) return []
   const near = nearest.md
-  return entries.filter(e => e.date === near).sort((a, b) => a.year - b.year)
+  return entries.filter((e) => e.date === near).sort((a, b) => a.year - b.year)
 }

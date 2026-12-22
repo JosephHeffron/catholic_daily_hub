@@ -15,7 +15,13 @@ export async function register() {
         release: process.env.VERCEL_GIT_COMMIT_SHA,
         // Errors only: no performance tracing, and nothing about the visitor.
         tracesSampleRate: 0,
-        dataCollection: { userInfo: false, cookies: false, httpHeaders: false, httpBodies: [], urlQueryParams: false },
+        dataCollection: {
+          userInfo: false,
+          cookies: false,
+          httpHeaders: false,
+          httpBodies: [],
+          urlQueryParams: false,
+        },
       })
     }
   }

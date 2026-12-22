@@ -129,8 +129,8 @@ export function cleanSchedule(raw: ModelSchedule): ParishSchedule {
     (a: T, b: T) =>
       dayIndex(a.day) - dayIndex(b.day) || key(a).localeCompare(key(b))
   return {
-    masses: [...masses.values()].sort(byDayTime(m => m.time)),
-    confessions: [...confessions.values()].sort(byDayTime(c => c.start)),
+    masses: [...masses.values()].sort(byDayTime((m) => m.time)),
+    confessions: [...confessions.values()].sort(byDayTime((c) => c.start)),
     confessionNote: note(raw.confessionNote),
     holyDayMasses: [...holyDayMasses.values()].sort((a, b) => a.time.localeCompare(b.time)),
     holyDayNote: note(raw.holyDayNote),

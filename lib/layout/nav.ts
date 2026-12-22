@@ -12,9 +12,21 @@ export const NAV: NavEntry[] = [
     label: 'Prayer',
     items: [
       { href: '/rosary', label: 'The Rosary', description: 'Today’s mysteries, bead by bead' },
-      { href: '/confession', label: 'Confession', description: 'Examination of conscience and the rite' },
-      { href: '/plans', label: 'Advent & Lent plans', description: 'A passage and a prayer each day' },
-      { href: '/sunday', label: 'Sunday with the family', description: 'Prepare for Mass together' },
+      {
+        href: '/confession',
+        label: 'Confession',
+        description: 'Examination of conscience and the rite',
+      },
+      {
+        href: '/plans',
+        label: 'Advent & Lent plans',
+        description: 'A passage and a prayer each day',
+      },
+      {
+        href: '/sunday',
+        label: 'Sunday with the family',
+        description: 'Prepare for Mass together',
+      },
     ],
   },
   {

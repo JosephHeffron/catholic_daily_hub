@@ -17,7 +17,12 @@ export function parseYMD(yyyy: string | number, mm: string | number, dd: string 
 export function parseCalendarDate(yyyy: string, mm: string, dd: string): Date | null {
   if (!/^\d{4}$/.test(yyyy) || !/^\d{1,2}$/.test(mm) || !/^\d{1,2}$/.test(dd)) return null
   const d = parseYMD(yyyy, mm, dd)
-  if (d.getFullYear() !== Number(yyyy) || d.getMonth() !== Number(mm) - 1 || d.getDate() !== Number(dd)) return null
+  if (
+    d.getFullYear() !== Number(yyyy) ||
+    d.getMonth() !== Number(mm) - 1 ||
+    d.getDate() !== Number(dd)
+  )
+    return null
   return d
 }
 
@@ -72,7 +77,7 @@ export function todayInZone(tz: string = siteTimeZone(), now: Date = new Date())
     month: '2-digit',
     day: '2-digit',
   }).formatToParts(now)
-  const get = (type: string) => parts.find(p => p.type === type)?.value ?? ''
+  const get = (type: string) => parts.find((p) => p.type === type)?.value ?? ''
   return parseYMD(get('year'), get('month'), get('day'))
 }
 

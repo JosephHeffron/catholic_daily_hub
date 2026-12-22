@@ -68,7 +68,11 @@ export async function cacheIncr(key: string, ttlSeconds: number): Promise<number
   await ensureRedis()
   if (redis) {
     try {
-      const [n] = await redis.multi().incr(key).expire(key, ttlSeconds, 'NX').exec<[number, 0 | 1]>()
+      const [n] = await redis
+        .multi()
+        .incr(key)
+        .expire(key, ttlSeconds, 'NX')
+        .exec<[number, 0 | 1]>()
       return n
     } catch (err) {
       console.warn(

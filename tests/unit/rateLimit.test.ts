@@ -7,7 +7,11 @@ const T = 1_000_000
 describe('the /api rate limiter', () => {
   it('allows the limit within a window, then refuses', () => {
     const store = new Map<string, RateRecord>()
-    expect([hit(store, 'rl:a', T, cfg), hit(store, 'rl:a', T + 1, cfg), hit(store, 'rl:a', T + 2, cfg)]).toEqual([true, true, false])
+    expect([
+      hit(store, 'rl:a', T, cfg),
+      hit(store, 'rl:a', T + 1, cfg),
+      hit(store, 'rl:a', T + 2, cfg),
+    ]).toEqual([true, true, false])
   })
 
   it('starts an expired entry again at one', () => {

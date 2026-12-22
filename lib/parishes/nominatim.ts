@@ -19,11 +19,14 @@ export function setNominatimSpacing(ms: number) {
 async function politeWait() {
   const wait = lastCall + spacingMs - Date.now()
   lastCall = Math.max(Date.now(), lastCall + spacingMs)
-  if (wait > 0) await new Promise(r => setTimeout(r, wait))
+  if (wait > 0) await new Promise((r) => setTimeout(r, wait))
 }
 
 /** GET `/{endpoint}` with jsonv2 output. Throws on network errors and on non-JSON answers. */
-export async function nominatim(endpoint: 'search' | 'lookup', params: Record<string, string>): Promise<unknown> {
+export async function nominatim(
+  endpoint: 'search' | 'lookup',
+  params: Record<string, string>,
+): Promise<unknown> {
   await politeWait()
   const url = `${NOMINATIM}/${endpoint}?${new URLSearchParams({ ...params, format: 'jsonv2' })}`
   const res = await fetchWithTimeout(url, { timeoutMs: 6000, accept: 'application/json' })

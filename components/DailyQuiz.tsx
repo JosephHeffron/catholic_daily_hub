@@ -12,22 +12,35 @@ import { createStoredValue } from '@/lib/storedValue'
 import { copyText } from '@/lib/clipboard'
 
 const attemptStore = createStoredValue<Attempt | null>(ATTEMPT_KEY, null, {
-  parse: raw => parseAttempt(JSON.parse(raw)),
-  stringify: v => JSON.stringify(v),
+  parse: (raw) => parseAttempt(JSON.parse(raw)),
+  stringify: (v) => JSON.stringify(v),
 })
 
 const noop = () => () => {}
-const useHydrated = () => useSyncExternalStore(noop, () => true, () => false)
+const useHydrated = () =>
+  useSyncExternalStore(
+    noop,
+    () => true,
+    () => false,
+  )
 
 /**
  * Today's five questions (Unit 24). The attempt is saved after every answer, so a refresh
  * resumes it, an answered question stays answered, and the finished result stays for the day.
  */
 /** `shareUrl` is the site's origin; the shared link is its score page (`scorePath`). */
-export default function DailyQuiz({ date, questions, shareUrl }: { date: string; questions: PublicQuestion[]; shareUrl: string }) {
+export default function DailyQuiz({
+  date,
+  questions,
+  shareUrl,
+}: {
+  date: string
+  questions: PublicQuestion[]
+  shareUrl: string
+}) {
   const hydrated = useHydrated()
   const stored = attemptStore.useValue()
-  const ids = questions.map(q => q.id)
+  const ids = questions.map((q) => q.id)
   const attempt = attemptFor(stored, date, ids) ?? { date, ids, answers: [] }
   // The question on screen: the one just answered (until Next), else the first unanswered.
   const [step, setStep] = useState<number | null>(null)
@@ -46,7 +59,10 @@ export default function DailyQuiz({ date, questions, shareUrl }: { date: string;
 
   async function answer(choice: number) {
     const marked = await checkAnswer(q.id, choice)
-    const answers = [...attempt.answers, { ...marked, id: q.id, choice, question: q.question, options: q.options }]
+    const answers = [
+      ...attempt.answers,
+      { ...marked, id: q.id, choice, question: q.question, options: q.options },
+    ]
     attemptStore.write({ date, ids, answers })
     setStep(shown)
   }
@@ -79,10 +95,19 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
       <section className="card overflow-hidden text-center" aria-labelledby="quiz-result">
         <div className="bg-night px-4 py-4 text-night-fg">
           <p className="flex items-center justify-center gap-2 font-serif text-lg font-semibold">
-            <Image src="/icons/icon.svg" alt="" width={28} height={28} unoptimized className="rounded-md" />
+            <Image
+              src="/icons/icon.svg"
+              alt=""
+              width={28}
+              height={28}
+              unoptimized
+              className="rounded-md"
+            />
             Catholic Daily Hub
           </p>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-night-gold">Daily Quiz · {longDate(attempt.date)}</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-night-gold">
+            Daily Quiz · {longDate(attempt.date)}
+          </p>
         </div>
         <div className="space-y-2 px-4 py-6">
           <h2 id="quiz-result" className="sr-only">
@@ -92,7 +117,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
             {got}/{total}
           </p>
           <p className="text-2xl tracking-widest" aria-hidden="true">
-            {attempt.answers.map(a => (a.correct ? '✅' : '❌')).join('')}
+            {attempt.answers.map((a) => (a.correct ? '✅' : '❌')).join('')}
           </p>
           <p className="text-xl text-soft">{percent(got, total)}%</p>
           <p className="mx-auto max-w-prose text-lg">{performance(got, total)}</p>
@@ -118,7 +143,11 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
 }
 
 const useCanShare = () =>
-  useSyncExternalStore(noop, () => typeof navigator !== 'undefined' && typeof navigator.share === 'function', () => false)
+  useSyncExternalStore(
+    noop,
+    () => typeof navigator !== 'undefined' && typeof navigator.share === 'function',
+    () => false,
+  )
 
 /** Shares only the link: the score page's preview card shows the score, so no text goes with it. */
 function ShareButtons({ url }: { url: string }) {
@@ -151,7 +180,11 @@ function ShareButtons({ url }: { url: string }) {
     <div className="pt-3">
       <div className="flex flex-wrap justify-center gap-3">
         {canShare ? (
-          <button type="button" onClick={share} className={`${button} bg-accent text-accent-ink hover:opacity-90`}>
+          <button
+            type="button"
+            onClick={share}
+            className={`${button} bg-accent text-accent-ink hover:opacity-90`}
+          >
             Share my score
           </button>
         ) : null}
@@ -173,7 +206,7 @@ function ShareButtons({ url }: { url: string }) {
           aria-label="Your result’s link, to copy"
           rows={2}
           className="mt-2 w-full rounded-xl border border-line bg-inset p-3 text-left text-sm"
-          onFocus={e => e.currentTarget.select()}
+          onFocus={(e) => e.currentTarget.select()}
         />
       ) : null}
     </div>

@@ -18,18 +18,25 @@ test('the parish embed may be framed; the rest of the site may not', async ({ re
 
 test('the embed page builds a snippet and previews it', async ({ page }) => {
   await page.goto('/embed')
-  await expect(page.getByRole('heading', { level: 1, name: 'Put today on your website' })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { level: 1, name: 'Put today on your website' }),
+  ).toBeVisible()
   // Retried, since a click before hydration changes nothing.
   await expect(async () => {
     const saint = page.getByLabel('Saint of the day')
     if (await saint.isChecked()) await saint.click()
-    await expect(page.getByLabel('Code for your website')).toHaveValue(/\/embed\/today\?tiles=day%2Cgospel%2Cquestion%2Cquiz/, { timeout: 1000 })
+    await expect(page.getByLabel('Code for your website')).toHaveValue(
+      /\/embed\/today\?tiles=day%2Cgospel%2Cquestion%2Cquiz/,
+      { timeout: 1000 },
+    )
   }).toPass()
   const frame = page.frameLocator('iframe[title="Preview of the parish embed"]')
   await expect(frame.getByRole('link', { name: 'Take today’s quiz' })).toBeVisible()
 })
 
-test('the bulletin insert redirects to a Sunday and prints without the site’s nav', async ({ page }) => {
+test('the bulletin insert redirects to a Sunday and prints without the site’s nav', async ({
+  page,
+}) => {
   await page.goto('/bulletin/2026/12/18')
   await expect(page).toHaveURL(/\/bulletin\/2026\/12\/20$/)
   await expect(page.getByRole('heading', { name: '4th Sunday of Advent' })).toBeVisible()
@@ -47,5 +54,8 @@ test('Sunday prep redirects to the Sunday and has something for children', async
   await expect(page.getByRole('heading', { name: '4th Sunday of Advent' })).toBeVisible()
   await expect(page.getByText('For younger children')).toBeVisible()
   await expect(page.getByRole('heading', { name: '4. This week, together' })).toBeVisible()
-  await expect(page.getByRole('link', { name: 'bulletin insert for this Sunday' })).toHaveAttribute('href', '/bulletin/2026/12/20')
+  await expect(page.getByRole('link', { name: 'bulletin insert for this Sunday' })).toHaveAttribute(
+    'href',
+    '/bulletin/2026/12/20',
+  )
 })

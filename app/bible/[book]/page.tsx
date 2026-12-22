@@ -9,7 +9,7 @@ type Params = { book: string }
 // Static pages, so they work offline once opened.
 export const dynamicParams = false
 export function generateStaticParams(): Params[] {
-  return BOOKS.map(b => ({ book: b.slug }))
+  return BOOKS.map((b) => ({ book: b.slug }))
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }) {
@@ -25,11 +25,13 @@ export default async function BookPage({ params }: { params: Promise<Params> }) 
   const book = bookBySlug((await params).book)
   if (!book) notFound()
   const chapters = Array.from({ length: book.chapters }, (_, i) => i + 1)
-  const quiz = quizBooks().find(b => b.slug === book.slug)
+  const quiz = quizBooks().find((b) => b.slug === book.slug)
   return (
     <div>
       <p className="mb-4 text-sm">
-        <Link href="/bible" className="text-link underline-offset-4 hover:underline">← All books</Link>
+        <Link href="/bible" className="text-link underline-offset-4 hover:underline">
+          ← All books
+        </Link>
       </p>
       <PageHeader
         eyebrow={book.group}
@@ -37,7 +39,8 @@ export default async function BookPage({ params }: { params: Promise<Params> }) 
         aside={
           quiz ? (
             <Link href={`/learn?book=${book.slug}`} className="btn-ghost">
-              Quiz on this book <span className="font-normal text-soft">· {quiz.count} questions</span>
+              Quiz on this book{' '}
+              <span className="font-normal text-soft">· {quiz.count} questions</span>
             </Link>
           ) : null
         }
@@ -47,7 +50,7 @@ export default async function BookPage({ params }: { params: Promise<Params> }) 
       </PageHeader>
       <nav aria-label={`Chapters of ${book.name}`} className="card p-4 sm:p-6">
         <ul className="grid grid-cols-5 gap-2 sm:grid-cols-8 md:grid-cols-10">
-          {chapters.map(n => (
+          {chapters.map((n) => (
             <li key={n}>
               <Link
                 href={chapterPath(book.slug, n)}

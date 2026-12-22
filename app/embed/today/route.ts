@@ -8,13 +8,19 @@ import { gospelQuestionFor, gospelRef } from '@/lib/utils/gospel'
 // handler, not a page, so it carries none of the site's layout, scripts or service worker.
 // next.config.mjs lets only /embed/* be framed by other sites.
 
-const LONG_DATE = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
+const LONG_DATE = new Intl.DateTimeFormat('en-US', {
+  weekday: 'long',
+  month: 'long',
+  day: 'numeric',
+  year: 'numeric',
+  timeZone: 'UTC',
+})
 
 export async function GET(request: Request) {
   const date = todayInZone()
   const { bundle } = await getTodayBundle(date)
   const { liturgical, readings, saint: saints } = bundle
-  const saint = saints.find(s => s.kind !== 'day')
+  const saint = saints.find((s) => s.kind !== 'day')
   const html = embedHtml(
     {
       dateLabel: LONG_DATE.format(date),

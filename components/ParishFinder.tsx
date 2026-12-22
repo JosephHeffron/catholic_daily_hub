@@ -60,7 +60,7 @@ export default function ParishFinder() {
       }
       let announced = false
       let finished = false
-      await readSearchStream(res.body, event => {
+      await readSearchStream(res.body, (event) => {
         if (event.type === 'error') {
           finished = true
           setResult(null)
@@ -101,7 +101,7 @@ export default function ParishFinder() {
     }
     setStatus('Asking your browser for your location…')
     navigator.geolocation.getCurrentPosition(
-      pos =>
+      (pos) =>
         void search(
           { lat: round(pos.coords.latitude), lon: round(pos.coords.longitude) },
           'near you',
@@ -139,7 +139,7 @@ export default function ParishFinder() {
               autoComplete="postal-code"
               placeholder="e.g. 10001 or Omaha, NE"
               value={query}
-              onChange={e => setQuery(e.target.value)}
+              onChange={(e) => setQuery(e.target.value)}
               maxLength={100}
               className="mt-1 w-56 rounded-lg border border-line bg-page px-3 py-2"
             />
@@ -151,10 +151,10 @@ export default function ParishFinder() {
             <select
               id="parish-radius"
               value={radius}
-              onChange={e => setRadius(Number(e.target.value))}
+              onChange={(e) => setRadius(Number(e.target.value))}
               className="mt-1 rounded-lg border border-line bg-page px-3 py-2"
             >
-              {RADII.map(r => (
+              {RADII.map((r) => (
                 <option key={r} value={r}>
                   {r} miles
                 </option>
@@ -191,12 +191,12 @@ export default function ParishFinder() {
         <Results
           all={result.parishes}
           nameFilter={nameFilter}
-          onNameFilter={v => {
+          onNameFilter={(v) => {
             setNameFilter(v)
             setPage(0)
           }}
           sort={sort}
-          onSort={v => {
+          onSort={(v) => {
             setSort(v)
             setPage(0)
           }}
@@ -260,7 +260,7 @@ function Results({
             type="search"
             placeholder="e.g. St. Monica"
             value={nameFilter}
-            onChange={e => onNameFilter(e.target.value)}
+            onChange={(e) => onNameFilter(e.target.value)}
             maxLength={100}
             className="mt-1 w-56 rounded-lg border border-line bg-page px-3 py-2"
           />
@@ -272,7 +272,7 @@ function Results({
           <select
             id={`${ids}-sort`}
             value={sort}
-            onChange={e => onSort(e.target.value as ParishSort)}
+            onChange={(e) => onSort(e.target.value as ParishSort)}
             className="mt-1 rounded-lg border border-line bg-page px-3 py-2"
           >
             <option value="distance">Distance (nearest first)</option>
@@ -286,7 +286,7 @@ function Results({
         </p>
       )}
       <ul className="grid items-start gap-4 lg:grid-cols-2">
-        {shown.map(p => (
+        {shown.map((p) => (
           <li key={p.id}>
             <ParishCard parish={p} isMine={myParishId === p.id} headingLevel={4} />
           </li>
@@ -353,10 +353,14 @@ function ParishCard({
           <ChurchTitle title={parish.title} />
         </Heading>
         {typeof parish.distanceMiles === 'number' && (
-          <span className="rounded-full bg-inset px-3 py-1 text-xs font-semibold text-soft">{formatMiles(parish.distanceMiles)}</span>
+          <span className="rounded-full bg-inset px-3 py-1 text-xs font-semibold text-soft">
+            {formatMiles(parish.distanceMiles)}
+          </span>
         )}
       </div>
-      {parish.aka?.length ? <p className="text-sm text-muted">Also known as {parish.aka.join(', ')}</p> : null}
+      {parish.aka?.length ? (
+        <p className="text-sm text-muted">Also known as {parish.aka.join(', ')}</p>
+      ) : null}
       {parish.address && <p className="text-sm text-soft">{parish.address}</p>}
       <p className="text-sm">
         {parish.website && (
@@ -394,7 +398,7 @@ function ParishCard({
           type="button"
           aria-expanded={open}
           aria-controls={panelId}
-          onClick={() => setOpen(o => !o)}
+          onClick={() => setOpen((o) => !o)}
           className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium hover:bg-inset"
         >
           {open ? 'Hide times' : 'Mass & confession times'}
@@ -408,7 +412,11 @@ function ParishCard({
           {isMine ? '★ My parish (remove)' : 'Set as my parish'}
         </button>
       </div>
-      <div id={panelId} hidden={!open} className="mt-5 rounded-lg border border-line bg-page p-4 sm:p-5">
+      <div
+        id={panelId}
+        hidden={!open}
+        className="mt-5 rounded-lg border border-line bg-page p-4 sm:p-5"
+      >
         {open && <ParishDetailsPanel parish={parish} />}
       </div>
     </article>
@@ -432,12 +440,13 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
     )
 
   const s = data.schedule
-  const weekend = s?.masses.filter(m => m.vigil || m.day === 'Sunday') ?? []
-  const weekday = s?.masses.filter(m => !(m.vigil || m.day === 'Sunday')) ?? []
-  const nextHolyDays = data.holyDays.filter(h => h.obligation).slice(0, 2)
+  const weekend = s?.masses.filter((m) => m.vigil || m.day === 'Sunday') ?? []
+  const weekday = s?.masses.filter((m) => !(m.vigil || m.day === 'Sunday')) ?? []
+  const nextHolyDays = data.holyDays.filter((h) => h.obligation).slice(0, 2)
   const labelOf = (m: { day: string; vigil?: boolean }) => (m.vigil ? 'Saturday (vigil)' : m.day)
   const mass = (m: { time: string; language?: string; note?: string }) =>
-    formatTime(m.time) + (m.language || m.note ? ` (${[m.language, m.note].filter(Boolean).join(', ')})` : '')
+    formatTime(m.time) +
+    (m.language || m.note ? ` (${[m.language, m.note].filter(Boolean).join(', ')})` : '')
 
   const byRules = data.method === 'rules'
 
@@ -460,15 +469,15 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
             </p>
           )}
           {weekend.length > 0 && (
-            <TimeList title="Weekend Masses" rows={weekend.map(m => [labelOf(m), mass(m)])} />
+            <TimeList title="Weekend Masses" rows={weekend.map((m) => [labelOf(m), mass(m)])} />
           )}
           {weekday.length > 0 && (
-            <TimeList title="Weekday Masses" rows={weekday.map(m => [m.day, mass(m)])} />
+            <TimeList title="Weekday Masses" rows={weekday.map((m) => [m.day, mass(m)])} />
           )}
           {(s.confessions.length > 0 || s.confessionNote) && (
             <TimeList
               title="Confession"
-              rows={s.confessions.map(c => [
+              rows={s.confessions.map((c) => [
                 c.day,
                 `${formatTime(c.start)}${c.end ? `–${formatTime(c.end)}` : ''}${c.note ? ` (${c.note})` : ''}`,
               ])}
@@ -477,7 +486,12 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
           )}
           {(s.confessions.length > 0 || s.confessionNote) && (
             <p>
-              <Link href="/confession" className="text-link underline decoration-1 underline-offset-4 hover:decoration-2">How to go to Confession</Link>
+              <Link
+                href="/confession"
+                className="text-link underline decoration-1 underline-offset-4 hover:decoration-2"
+              >
+                How to go to Confession
+              </Link>
             </p>
           )}
           {s.adoration && (
@@ -494,13 +508,15 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
       )}
 
       <div>
-        <h5 className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Holy days of obligation</h5>
+        <h5 className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">
+          Holy days of obligation
+        </h5>
         {s && (s.holyDayMasses.length > 0 || s.holyDayNote) && (
           <p className="text-soft">
             This parish:{' '}
             {[
               s.holyDayMasses
-                .map(h => [formatTime(h.time), h.note].filter(Boolean).join(' '))
+                .map((h) => [formatTime(h.time), h.note].filter(Boolean).join(' '))
                 .join(', '),
               s.holyDayNote,
             ]
@@ -509,7 +525,7 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
           </p>
         )}
         <ul className="mt-1 space-y-1">
-          {nextHolyDays.map(h => (
+          {nextHolyDays.map((h) => (
             <li key={h.date}>
               <span className="text-soft">{formatDate(h.date)}:</span> {h.name}
               {h.note && <span className="block text-xs text-muted">{h.note}</span>}
@@ -520,9 +536,11 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
 
       {data.news.length > 0 && (
         <div>
-          <h5 className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Parish news</h5>
+          <h5 className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">
+            Parish news
+          </h5>
           <ul className="mt-1 list-disc space-y-1 pl-5">
-            {data.news.map(n => (
+            {data.news.map((n) => (
               <li key={n.link}>
                 <a
                   className="text-link underline hover:no-underline"

@@ -25,7 +25,7 @@ function fastNote(date: Date): string | undefined {
 export const dynamicParams = false
 
 export function generateStaticParams(): PlanParams[] {
-  return PLAN_IDS.map(id => ({ id }))
+  return PLAN_IDS.map((id) => ({ id }))
 }
 
 export async function generateMetadata({ params }: { params: Promise<PlanParams> }) {
@@ -38,7 +38,7 @@ export default async function PlanPage({ params }: { params: Promise<PlanParams>
   const now = todayInZone()
   const year = planYearFor(plan.id, now)
   const days = planDays(plan.id, year)
-  const today = days.find(d => dayNumber(d.date) === dayNumber(now))?.day
+  const today = days.find((d) => dayNumber(d.date) === dayNumber(now))?.day
 
   return (
     <section className="max-w-3xl space-y-4" data-lit="violet">
@@ -59,7 +59,12 @@ export default async function PlanPage({ params }: { params: Promise<PlanParams>
           <p className="text-sm">It begins on day 1 below. Come back then, or read ahead.</p>
         )}
       </PageHeader>
-      <PlanChecklist id={plan.id} year={year} today={today} days={days.map(d => checklistDay(d, fastNote(d.date)))} />
+      <PlanChecklist
+        id={plan.id}
+        year={year}
+        today={today}
+        days={days.map((d) => checklistDay(d, fastNote(d.date)))}
+      />
     </section>
   )
 }

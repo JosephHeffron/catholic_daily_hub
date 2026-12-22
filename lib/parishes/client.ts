@@ -36,7 +36,7 @@ export function setStored(parish: Parish | null) {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(saved))
     } else localStorage.removeItem(STORAGE_KEY)
   } catch {}
-  listeners.forEach(l => l())
+  listeners.forEach((l) => l())
 }
 export function parseStored(raw: string | null): Parish | null {
   if (!raw) return null
@@ -54,11 +54,11 @@ export function loadDetails(id: string): Promise<DetailsResponse | { error: stri
   let p = detailsCache.get(id)
   if (!p) {
     p = fetch(`/api/parishes/${encodeURIComponent(id)}`)
-      .then(r => r.json() as Promise<DetailsResponse | { error: string }>)
+      .then((r) => r.json() as Promise<DetailsResponse | { error: string }>)
       .catch(() => ({ error: 'Could not load this parish. Check your connection and try again.' }))
     detailsCache.set(id, p)
     // Let a failed or not-yet-ready answer be fetched again next time.
-    void p.then(d => {
+    void p.then((d) => {
       if ('error' in d || d.status !== 'ok') detailsCache.delete(id)
     })
   }
@@ -72,7 +72,7 @@ export function useDetails(id: string) {
   } | null>(null)
   useEffect(() => {
     let live = true
-    void loadDetails(id).then(data => {
+    void loadDetails(id).then((data) => {
       if (live) setState({ id, data })
     })
     return () => {

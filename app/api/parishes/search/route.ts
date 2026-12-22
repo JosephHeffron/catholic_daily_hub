@@ -9,14 +9,15 @@ import type { ParishSearchEvent, ParishSearchResult } from '@/lib/parishes/types
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
 
-const UNAVAILABLE_MESSAGE = 'The parish directory is unavailable right now. Please try again shortly.'
+const UNAVAILABLE_MESSAGE =
+  'The parish directory is unavailable right now. Please try again shortly.'
 const PARTIAL_MESSAGE =
   "OpenStreetMap's full parish directory is busy, so this list comes from a backup search; some parishes may be missing."
 const BUSY_MESSAGE =
   "OpenStreetMap's parish directory is busy right now, so no churches could be listed. Please try again shortly."
 
 // POST, not GET, so a visitor's location never sits in a URL (and so in request logs).
-const Radius = z.number().refine(r => (RADIUS_OPTIONS as readonly number[]).includes(r))
+const Radius = z.number().refine((r) => (RADIUS_OPTIONS as readonly number[]).includes(r))
 const Body = z.union([
   z.object({
     lat: z.number().min(-90).max(90),
@@ -87,10 +88,16 @@ export async function POST(req: Request) {
           center.lat,
           center.lon,
           radiusMiles,
-          found => send({ type: 'progress', center, radiusMiles, parishes: found }),
+          (found) => send({ type: 'progress', center, radiusMiles, parishes: found }),
           req.signal,
         )
-        send({ type: 'done', center, radiusMiles, parishes, ...(partial ? { message: parishes.length ? PARTIAL_MESSAGE : BUSY_MESSAGE } : {}) })
+        send({
+          type: 'done',
+          center,
+          radiusMiles,
+          parishes,
+          ...(partial ? { message: parishes.length ? PARTIAL_MESSAGE : BUSY_MESSAGE } : {}),
+        })
       } catch (err) {
         console.warn(
           `[parishes] directory search failed: ${err instanceof Error ? err.message : String(err)}`,

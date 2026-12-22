@@ -2,7 +2,12 @@ import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { toISODate } from '@/lib/utils/date'
 import { fetchWithTimeout } from '@/lib/utils/http'
 import { liturgicalSeasonForDate } from '@/lib/utils/seasons'
-import { isChallengePage, parseReadingsPage, usccbReadingsUrl, type ParsedReadings } from '@/lib/utils/usccb'
+import {
+  isChallengePage,
+  parseReadingsPage,
+  usccbReadingsUrl,
+  type ParsedReadings,
+} from '@/lib/utils/usccb'
 import type { MassReadings, ReadingRef } from '@/lib/types'
 import { blurbFor } from '@/lib/readings/blurb'
 import { gospelReflectionFor } from '@/lib/readings/reflection'
@@ -37,15 +42,24 @@ export function setRetryPause(ms: number) {
 /** Our own reflection for the day, chosen by season and day of the year. */
 export function reflectionFor(date: Date): string {
   const { season } = liturgicalSeasonForDate(date)
-  const list = (reflections as unknown as Record<string, string[]>)[season] ?? reflections['Ordinary Time']
-  const dayOfYear = Math.round((Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) - Date.UTC(date.getFullYear(), 0, 1)) / 86400000)
+  const list =
+    (reflections as unknown as Record<string, string[]>)[season] ?? reflections['Ordinary Time']
+  const dayOfYear = Math.round(
+    (Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) -
+      Date.UTC(date.getFullYear(), 0, 1)) /
+      86400000,
+  )
   return list[dayOfYear % list.length]
 }
 
 async function fetchReadings(url: string): Promise<ParsedReadings | null> {
   for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
     // Next caches 200 responses only; an hour bounds the damage if a bot check ever comes back as a 200.
-    const res = await fetchWithTimeout(url, { timeoutMs: 6000, accept: 'text/html', revalidate: TTL_FALLBACK })
+    const res = await fetchWithTimeout(url, {
+      timeoutMs: 6000,
+      accept: 'text/html',
+      revalidate: TTL_FALLBACK,
+    })
     const html = await res.text()
     if (res.ok) {
       const page = parseReadingsPage(html, sources.readingsBase)
@@ -53,10 +67,12 @@ async function fetchReadings(url: string): Promise<ParsedReadings | null> {
     }
     const botCheck = isChallengePage(html)
     if (!botCheck || attempt === ATTEMPTS) {
-      console.warn(`[readings] no citations from ${url} (HTTP ${res.status}${botCheck ? ', bot check' : ''})`)
+      console.warn(
+        `[readings] no citations from ${url} (HTTP ${res.status}${botCheck ? ', bot check' : ''})`,
+      )
       return null
     }
-    await new Promise(r => setTimeout(r, retryPauseMs * attempt))
+    await new Promise((r) => setTimeout(r, retryPauseMs * attempt))
   }
   return null
 }
@@ -66,7 +82,7 @@ const BLURBED = new Set<ReadingRef['kind']>(['first', 'second', 'reading', 'psal
 /** Adds our blurbs to the readings, the psalm and the Gospel (not the alleluia). Never throws. */
 export async function withBlurbs(refs: ReadingRef[]): Promise<ReadingRef[]> {
   return Promise.all(
-    refs.map(async r => {
+    refs.map(async (r) => {
       if (r.alternative || !BLURBED.has(r.kind)) return r
       try {
         const blurb = await blurbFor(r.ref)
@@ -103,13 +119,17 @@ export async function getByDate(date: Date): Promise<MassReadings> {
         data = { ...base, ...page }
         // Days with several Masses (Christmas) list them instead of readings: show the Mass during the Day.
         if (page.refs.length === 0 && page.alternatives?.length) {
-          const main = page.alternatives.find(a => /during the day/i.test(a.title)) ?? page.alternatives[0]
+          const main =
+            page.alternatives.find((a) => /during the day/i.test(a.title)) ?? page.alternatives[0]
           const mass = await fetchReadings(main.link)
-          if (mass) data = { ...data, refs: mass.refs, lectionary: mass.lectionary ?? data.lectionary }
+          if (mass)
+            data = { ...data, refs: mass.refs, lectionary: mass.lectionary ?? data.lectionary }
         }
       }
     } catch (err) {
-      console.warn(`[readings] could not fetch ${link}: ${err instanceof Error ? err.message : String(err)}`)
+      console.warn(
+        `[readings] could not fetch ${link}: ${err instanceof Error ? err.message : String(err)}`,
+      )
       data = base
     }
     if (data.refs.length > 0) {

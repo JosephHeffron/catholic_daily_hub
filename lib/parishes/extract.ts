@@ -45,7 +45,10 @@ export function extractionAvailable(): boolean {
 
 /** Counts this hour's extractions in the cache; false once the hourly budget is spent. */
 export async function takeBudget(now = new Date()): Promise<boolean> {
-  return (await cacheIncr(`parish:budget:${now.toISOString().slice(0, 13)}`, 3600)) <= EXTRACTIONS_PER_HOUR
+  return (
+    (await cacheIncr(`parish:budget:${now.toISOString().slice(0, 13)}`, 3600)) <=
+    EXTRACTIONS_PER_HOUR
+  )
 }
 
 export type Page = { url: string; text: string }
@@ -58,7 +61,7 @@ export async function extractSchedule(parishName: string, pages: Page[]): Promis
   if (!c) return { error: 'no-client' }
   const content = [
     `Parish: ${parishName}`,
-    ...pages.map(p => `<page url="${p.url.replace(/"/g, '%22')}">\n${p.text}\n</page>`),
+    ...pages.map((p) => `<page url="${p.url.replace(/"/g, '%22')}">\n${p.text}\n</page>`),
   ].join('\n\n')
   try {
     const res = await c.messages.parse({

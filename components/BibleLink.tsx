@@ -9,7 +9,11 @@ export default function BibleLink({ citation }: { citation: string }) {
   return (
     <>
       {' · '}
-      <Link className="whitespace-nowrap text-link underline hover:no-underline" href={link.href} aria-label={`Read ${citation} in the Douay–Rheims Bible (${where})`}>
+      <Link
+        className="whitespace-nowrap text-link underline hover:no-underline"
+        href={link.href}
+        aria-label={`Read ${citation} in the Douay–Rheims Bible (${where})`}
+      >
         Douay–Rheims
       </Link>
     </>

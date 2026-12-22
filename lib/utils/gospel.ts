@@ -14,7 +14,8 @@ const BY_GOSPEL = byGospel as Record<string, string>
  * it) when there is one, else one for the season, rotated daily.
  */
 export function gospelQuestionFor(date: Date, season: string, citation?: string): string {
-  if (citation && citation !== '_note' && Object.hasOwn(BY_GOSPEL, citation)) return BY_GOSPEL[citation]
+  if (citation && citation !== '_note' && Object.hasOwn(BY_GOSPEL, citation))
+    return BY_GOSPEL[citation]
   return pickForDate(BY_SEASON[season] ?? BY_SEASON['Ordinary Time'], date)
 }
 
@@ -23,5 +24,5 @@ export function gospelQuestionFor(date: Date, season: string, citation?: string)
  * Sunday the Gospel of the procession with palms comes first. An "or" option is skipped.
  */
 export function gospelRef(readings: MassReadings): ReadingRef | undefined {
-  return readings.refs.filter(r => r.kind === 'gospel' && !r.alternative).at(-1)
+  return readings.refs.filter((r) => r.kind === 'gospel' && !r.alternative).at(-1)
 }

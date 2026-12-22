@@ -20,14 +20,19 @@ describe('bulletinWeek', () => {
   it('lists Christmas week, with the holy day of obligation', () => {
     const { sunday, week } = bulletinWeek(new Date(2026, 11, 20))
     expect(sunday.liturgical.celebrations[0].title).toMatch(/4th Sunday of Advent/)
-    expect(week.map(d => d.date)).toEqual(['2026-12-21', '2026-12-23', '2026-12-25', '2026-12-26'])
-    expect(week.find(d => d.date === '2026-12-25')?.holyDay).toBeTruthy()
+    expect(week.map((d) => d.date)).toEqual([
+      '2026-12-21',
+      '2026-12-23',
+      '2026-12-25',
+      '2026-12-26',
+    ])
+    expect(week.find((d) => d.date === '2026-12-25')?.holyDay).toBeTruthy()
   })
   it('lists Holy Week, with Good Friday’s fast', () => {
     const { sunday, week } = bulletinWeek(new Date(2027, 2, 21))
     expect(sunday.liturgical.celebrations[0].title).toMatch(/Palm Sunday/)
-    expect(week.map(d => d.date)).toEqual(['2027-03-25', '2027-03-26', '2027-03-27'])
-    expect(week.find(d => d.date === '2027-03-26')?.fasting?.fast).toBe(true)
+    expect(week.map((d) => d.date)).toEqual(['2027-03-25', '2027-03-26', '2027-03-27'])
+    expect(week.find((d) => d.date === '2027-03-26')?.fasting?.fast).toBe(true)
   })
   it('crosses a month', () => {
     const { week } = bulletinWeek(new Date(2026, 10, 29))
@@ -39,9 +44,9 @@ describe('bulletinWeek', () => {
 describe('massGospel', () => {
   it('takes the Mass Gospel on Palm Sunday, not the procession’s', () => {
     const refs = savedReadingsFor('2027-03-21')!.refs
-    const gospels = refs.filter(r => r.kind === 'gospel')
+    const gospels = refs.filter((r) => r.kind === 'gospel')
     expect(gospels.length).toBeGreaterThan(1)
-    expect(massGospel(refs)).toBe(gospels.filter(r => !r.alternative).at(-1))
+    expect(massGospel(refs)).toBe(gospels.filter((r) => !r.alternative).at(-1))
   })
 })
 

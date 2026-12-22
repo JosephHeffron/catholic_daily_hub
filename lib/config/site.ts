@@ -2,7 +2,8 @@
 export const DEFAULT_SITE_URL = 'https://catholicdailyhub.vercel.app'
 
 export const SITE_NAME = 'Catholic Daily Hub'
-export const SITE_DESCRIPTION = 'The liturgical day, Mass readings, saints, prayers and news, refreshed every morning.'
+export const SITE_DESCRIPTION =
+  'The liturgical day, Mass readings, saints, prayers and news, refreshed every morning.'
 
 /** `SITE_URL` without a trailing slash, or the production address. */
 export function siteUrl(): string {

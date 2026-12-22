@@ -31,13 +31,20 @@ describe('nextMass', () => {
   })
 
   it('goes to the next day with Masses and wraps round the week', () => {
-    expect(nextMass(schedule, at(20, 14))).toMatchObject({ dayLabel: 'Tomorrow', day: 'Monday', time: '07:00' })
+    expect(nextMass(schedule, at(20, 14))).toMatchObject({
+      dayLabel: 'Tomorrow',
+      day: 'Monday',
+      time: '07:00',
+    })
     expect(nextMass(schedule, at(21, 8))).toMatchObject({ dayLabel: 'Saturday', time: '17:00' })
     expect(nextMass(schedule, at(21, 8))!.when).toEqual(at(26, 17))
   })
 
   it('finds the same weekday next week when the only Mass has passed', () => {
-    const weekly: ParishSchedule = { ...schedule, masses: [{ day: 'Monday', time: '07:00', vigil: false }] }
+    const weekly: ParishSchedule = {
+      ...schedule,
+      masses: [{ day: 'Monday', time: '07:00', vigil: false }],
+    }
     expect(nextMass(weekly, at(21, 9))!.when).toEqual(at(28, 7))
   })
 
@@ -49,12 +56,23 @@ describe('nextMass', () => {
 
 describe('nextConfession', () => {
   it('reports a session in progress', () => {
-    expect(nextConfession(schedule, at(19, 16))).toMatchObject({ dayLabel: 'Today', inProgress: true, end: '16:30' })
+    expect(nextConfession(schedule, at(19, 16))).toMatchObject({
+      dayLabel: 'Today',
+      inProgress: true,
+      end: '16:30',
+    })
   })
 
   it('reports the next session when none is going on', () => {
-    expect(nextConfession(schedule, at(19, 14))).toMatchObject({ dayLabel: 'Today', start: '15:30', inProgress: false })
-    expect(nextConfession(schedule, at(19, 16, 30))).toMatchObject({ dayLabel: 'Saturday', inProgress: false })
+    expect(nextConfession(schedule, at(19, 14))).toMatchObject({
+      dayLabel: 'Today',
+      start: '15:30',
+      inProgress: false,
+    })
+    expect(nextConfession(schedule, at(19, 16, 30))).toMatchObject({
+      dayLabel: 'Saturday',
+      inProgress: false,
+    })
     expect(nextConfession(schedule, at(19, 16, 30))!.when).toEqual(at(26, 15, 30))
   })
 

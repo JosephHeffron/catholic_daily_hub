@@ -5,7 +5,10 @@
  * - Without CRON_SECRET: allowed outside production (local dev, tests), refused in production
  *   so an unconfigured deployment is never open to anyone.
  */
-export function isAuthorizedCron(authHeader: string | null, env: { CRON_SECRET?: string; NODE_ENV?: string } = process.env): boolean {
+export function isAuthorizedCron(
+  authHeader: string | null,
+  env: { CRON_SECRET?: string; NODE_ENV?: string } = process.env,
+): boolean {
   const secret = env.CRON_SECRET
   if (!secret) return env.NODE_ENV !== 'production'
   return timingSafeEqual(authHeader ?? '', `Bearer ${secret}`)

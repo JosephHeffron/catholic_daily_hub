@@ -12,9 +12,11 @@ export const COMMANDMENTS: Commandment[] = data.commandments
 export const PRECEPTS: { title: string; questions: string[] } = data.precepts
 
 /** The steps of the rite, with any prayer they name looked up in data/prayers.json. */
-export const CONFESSION_STEPS: ConfessionStep[] = data.steps.map(({ prayer, ...s }: { title: string; text: string; say?: string; prayer?: string }) => {
-  if (!prayer) return s
-  const p = prayerById(prayer)
-  if (!p) throw new Error(`confession step names an unknown prayer: ${prayer}`)
-  return { ...s, prayer: p }
-})
+export const CONFESSION_STEPS: ConfessionStep[] = data.steps.map(
+  ({ prayer, ...s }: { title: string; text: string; say?: string; prayer?: string }) => {
+    if (!prayer) return s
+    const p = prayerById(prayer)
+    if (!p) throw new Error(`confession step names an unknown prayer: ${prayer}`)
+    return { ...s, prayer: p }
+  },
+)

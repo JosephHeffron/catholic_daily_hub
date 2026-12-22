@@ -1,7 +1,11 @@
 import { describe, it, expect, vi, afterEach } from 'vitest'
 import { renderHook } from '@testing-library/react'
 import { holyDayEveReminder, massReminder, type MassChoice } from '@/lib/reminders/schedule'
-import { RECHECK_MS, useScheduledNotification, type ScheduledNotification } from '@/lib/reminders/notify'
+import {
+  RECHECK_MS,
+  useScheduledNotification,
+  type ScheduledNotification,
+} from '@/lib/reminders/notify'
 import { nextOccurrence } from '@/lib/parishes/next'
 import { upcomingHolyDays } from '@/lib/utils/holyDays'
 
@@ -13,7 +17,11 @@ describe('holyDayEveReminder', () => {
   it('is 7 PM the evening before the next holy day of obligation', () => {
     const r = holyDayEveReminder(at(2026, 12, 17, 9), holyDays)!
     expect(r.at).toEqual(at(2026, 12, 24, 19))
-    expect(r).toMatchObject({ title: 'Tomorrow is a holy day of obligation', body: 'The Nativity of the Lord (Christmas)', tag: 'holyday-2026-12-25' })
+    expect(r).toMatchObject({
+      title: 'Tomorrow is a holy day of obligation',
+      body: 'The Nativity of the Lord (Christmas)',
+      tag: 'holyday-2026-12-25',
+    })
   })
 
   it('moves on once that evening has come, skipping a Jan 1 without the obligation', () => {
@@ -21,7 +29,7 @@ describe('holyDayEveReminder', () => {
     expect(holyDayEveReminder(at(2026, 12, 24, 19), holyDays)!.at).toEqual(at(2026, 12, 31, 19))
     // Jan 1, 2028 is a Saturday: not of obligation, so it is skipped.
     const y2028 = upcomingHolyDays(at(2027, 12, 1), 60)
-    expect(y2028.find(h => h.date === '2028-01-01')?.obligation).toBe(false)
+    expect(y2028.find((h) => h.date === '2028-01-01')?.obligation).toBe(false)
     expect(holyDayEveReminder(at(2027, 12, 25, 12), y2028)).toBeNull()
   })
 
@@ -70,15 +78,22 @@ describe('useScheduledNotification', () => {
   it('fires a far-off reminder once, waking in steps under the setTimeout limit', () => {
     vi.useFakeTimers({ now: at(2026, 11, 1, 9) })
     const shown: string[] = []
-    vi.stubGlobal('Notification', class {
-      constructor(title: string) { shown.push(title) }
-    })
+    vi.stubGlobal(
+      'Notification',
+      class {
+        constructor(title: string) {
+          shown.push(title)
+        }
+      },
+    )
     const target = at(2026, 12, 24, 19) // more than 40 days ahead
     const next = (now: Date): ScheduledNotification | null =>
       now < target ? { at: target, title: 'Holy day', body: '', tag: 'x' } : null
     const setTimeoutSpy = vi.spyOn(globalThis, 'setTimeout')
     renderHook(() => useScheduledNotification(true, next))
-    expect(Math.max(...setTimeoutSpy.mock.calls.map(c => Number(c[1])))).toBeLessThanOrEqual(RECHECK_MS)
+    expect(Math.max(...setTimeoutSpy.mock.calls.map((c) => Number(c[1])))).toBeLessThanOrEqual(
+      RECHECK_MS,
+    )
     vi.advanceTimersByTime(target.getTime() - Date.now() - 1000)
     expect(shown).toEqual([])
     vi.advanceTimersByTime(RECHECK_MS)
@@ -90,8 +105,22 @@ describe('useScheduledNotification', () => {
   it('does nothing while disabled', () => {
     vi.useFakeTimers({ now: at(2026, 12, 24, 18, 59) })
     const shown: string[] = []
-    vi.stubGlobal('Notification', class { constructor(t: string) { shown.push(t) } })
-    renderHook(() => useScheduledNotification(false, () => ({ at: at(2026, 12, 24, 19), title: 't', body: '', tag: 't' })))
+    vi.stubGlobal(
+      'Notification',
+      class {
+        constructor(t: string) {
+          shown.push(t)
+        }
+      },
+    )
+    renderHook(() =>
+      useScheduledNotification(false, () => ({
+        at: at(2026, 12, 24, 19),
+        title: 't',
+        body: '',
+        tag: 't',
+      })),
+    )
     vi.advanceTimersByTime(5 * 60_000)
     expect(shown).toEqual([])
   })

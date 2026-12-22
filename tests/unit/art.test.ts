@@ -19,7 +19,14 @@ describe('sacred art data', () => {
   })
 
   it('has art for every season', () => {
-    expect(Object.keys(SEASON_ART).sort()).toEqual(['Advent', 'Christmas', 'Easter', 'Lent', 'Ordinary Time', 'Triduum'])
+    expect(Object.keys(SEASON_ART).sort()).toEqual([
+      'Advent',
+      'Christmas',
+      'Easter',
+      'Lent',
+      'Ordinary Time',
+      'Triduum',
+    ])
   })
 })
 
@@ -38,8 +45,9 @@ describe('artForDate', () => {
 
   it('every feast key is a day romcal names in 2026 or 2027, so none is dead', () => {
     const seen = new Set<string>()
-    for (let d = new Date(2026, 0, 1); d.getFullYear() < 2028; d = addDays(d, 1)) seen.add(calendarEntry(d).key)
-    expect(Object.keys(FEAST_ART).filter(k => !seen.has(k))).toEqual([])
+    for (let d = new Date(2026, 0, 1); d.getFullYear() < 2028; d = addDays(d, 1))
+      seen.add(calendarEntry(d).key)
+    expect(Object.keys(FEAST_ART).filter((k) => !seen.has(k))).toEqual([])
   })
 
   it('shows the Triduum’s painting on Holy Saturday', () => {

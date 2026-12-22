@@ -22,7 +22,7 @@ export function htmlToText(html: string, max = MAX_TEXT): string {
   const body = root.querySelector('body') ?? root
   const lines = body.structuredText
     .split('\n')
-    .map(l => l.replace(/\s+/g, ' ').trim())
+    .map((l) => l.replace(/\s+/g, ' ').trim())
     .filter(Boolean)
   const out: string[] = []
   let size = 0

@@ -27,15 +27,22 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
   }
 
   const setCount = (n: number) => {
-    setCounts(c => c.map((v, i) => (i === index ? n : v)))
+    setCounts((c) => c.map((v, i) => (i === index ? n : v)))
     // The counter is disabled when the decade is done: keep focus on a live control.
     if (n === step.beads && !last) requestAnimationFrame(() => next.current?.focus())
   }
 
   return (
     <section className="card p-5 md:p-7" aria-labelledby="step-title">
-      <p className="text-sm text-muted">Step {index + 1} of {steps.length}</p>
-      <h2 id="step-title" ref={heading} tabIndex={-1} className="mt-1 text-2xl md:text-3xl font-semibold text-balance focus:outline-none">
+      <p className="text-sm text-muted">
+        Step {index + 1} of {steps.length}
+      </p>
+      <h2
+        id="step-title"
+        ref={heading}
+        tabIndex={-1}
+        className="mt-1 text-2xl md:text-3xl font-semibold text-balance focus:outline-none"
+      >
         {step.title}
       </h2>
 
@@ -68,7 +75,10 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
           {step.beadsNote && <p className="text-sm text-soft">{step.beadsNote}</p>}
           <ol className="mt-2 flex flex-wrap gap-2" aria-hidden="true">
             {Array.from({ length: step.beads }, (_, i) => (
-              <li key={i} className={`h-6 w-6 rounded-full border-2 border-fg ${i < count ? 'bg-fg' : ''}`} />
+              <li
+                key={i}
+                className={`h-6 w-6 rounded-full border-2 border-fg ${i < count ? 'bg-fg' : ''}`}
+              />
             ))}
           </ol>
           <p className="mt-2 text-sm" aria-live="polite">
@@ -105,12 +115,25 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
           ← Previous
         </button>
         {last ? (
-          <button type="button" className="rounded-lg border border-line px-4 py-2" onClick={() => { setCounts(steps.map(() => 0)); go(0) }}>
+          <button
+            type="button"
+            className="rounded-lg border border-line px-4 py-2"
+            onClick={() => {
+              setCounts(steps.map(() => 0))
+              go(0)
+            }}
+          >
             Start again
           </button>
         ) : (
-          <button ref={next} type="button" className="rounded-full bg-accent px-5 py-2 font-medium text-accent-ink" onClick={() => go(index + 1)}>
-            Next: {steps[index + 1].mystery ? steps[index + 1].mystery!.title : steps[index + 1].title} →
+          <button
+            ref={next}
+            type="button"
+            className="rounded-full bg-accent px-5 py-2 font-medium text-accent-ink"
+            onClick={() => go(index + 1)}
+          >
+            Next:{' '}
+            {steps[index + 1].mystery ? steps[index + 1].mystery!.title : steps[index + 1].title} →
           </button>
         )}
       </div>

@@ -12,17 +12,44 @@ type NovenaDef = { name: string; feast: string; feastDate: (year: number) => Dat
  * Fixed feasts keep their traditional date even in a year when the feast is moved.
  */
 const NOVENAS: NovenaDef[] = [
-  { name: 'Novena to St. Joseph', feast: 'St. Joseph', feastDate: y => new Date(y, 2, 19) },
-  { name: 'Divine Mercy Novena', feast: 'Divine Mercy Sunday', feastDate: y => addDays(easterSunday(y), 7) },
-  { name: 'Novena to the Holy Spirit', feast: 'Pentecost', feastDate: y => addDays(easterSunday(y), 49) },
-  { name: 'Novena to the Sacred Heart', feast: 'the Sacred Heart of Jesus', feastDate: y => addDays(easterSunday(y), 68) },
-  { name: 'Novena for the Assumption', feast: 'the Assumption', feastDate: y => new Date(y, 7, 15) },
-  { name: 'Novena to St. Jude', feast: 'Sts. Simon and Jude', feastDate: y => new Date(y, 9, 28) },
-  { name: 'Novena to the Immaculate Conception', feast: 'the Immaculate Conception', feastDate: y => new Date(y, 11, 8) },
-  { name: 'Novena to Our Lady of Guadalupe', feast: 'Our Lady of Guadalupe', feastDate: y => new Date(y, 11, 12) },
-  { name: 'Christmas Novena', feast: 'Christmas', feastDate: y => new Date(y, 11, 25) },
+  { name: 'Novena to St. Joseph', feast: 'St. Joseph', feastDate: (y) => new Date(y, 2, 19) },
+  {
+    name: 'Divine Mercy Novena',
+    feast: 'Divine Mercy Sunday',
+    feastDate: (y) => addDays(easterSunday(y), 7),
+  },
+  {
+    name: 'Novena to the Holy Spirit',
+    feast: 'Pentecost',
+    feastDate: (y) => addDays(easterSunday(y), 49),
+  },
+  {
+    name: 'Novena to the Sacred Heart',
+    feast: 'the Sacred Heart of Jesus',
+    feastDate: (y) => addDays(easterSunday(y), 68),
+  },
+  {
+    name: 'Novena for the Assumption',
+    feast: 'the Assumption',
+    feastDate: (y) => new Date(y, 7, 15),
+  },
+  {
+    name: 'Novena to St. Jude',
+    feast: 'Sts. Simon and Jude',
+    feastDate: (y) => new Date(y, 9, 28),
+  },
+  {
+    name: 'Novena to the Immaculate Conception',
+    feast: 'the Immaculate Conception',
+    feastDate: (y) => new Date(y, 11, 8),
+  },
+  {
+    name: 'Novena to Our Lady of Guadalupe',
+    feast: 'Our Lady of Guadalupe',
+    feastDate: (y) => new Date(y, 11, 12),
+  },
+  { name: 'Christmas Novena', feast: 'Christmas', feastDate: (y) => new Date(y, 11, 25) },
 ]
-
 
 /** Novenas running on `date`, with the day (1–9) each is on, in feast order. */
 export function activeNovenas(date: Date): Novena[] {

@@ -17,8 +17,19 @@ const underline =
 
 function Chevron({ open }: { open: boolean }) {
   return (
-    <svg aria-hidden="true" viewBox="0 0 12 12" className={`h-3 w-3 transition-transform ${open ? 'rotate-180' : ''}`}>
-      <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 12 12"
+      className={`h-3 w-3 transition-transform ${open ? 'rotate-180' : ''}`}
+    >
+      <path
+        d="M2.5 4.5 6 8l3.5-3.5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
     </svg>
   )
 }
@@ -32,7 +43,7 @@ function Dropdown({ group, pathname }: { group: NavGroup; pathname: string }) {
   const id = useId()
   const button = useRef<HTMLButtonElement>(null)
   const wrap = useRef<HTMLLIElement>(null)
-  const active = group.items.some(i => isActive(pathname, i.href))
+  const active = group.items.some((i) => isActive(pathname, i.href))
 
   useEffect(() => {
     if (!open) return
@@ -57,7 +68,7 @@ function Dropdown({ group, pathname }: { group: NavGroup; pathname: string }) {
     <li
       ref={wrap}
       className="relative"
-      onBlur={e => {
+      onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setOpen(false)
       }}
     >
@@ -67,7 +78,7 @@ function Dropdown({ group, pathname }: { group: NavGroup; pathname: string }) {
         aria-expanded={open}
         aria-controls={id}
         aria-current={active ? 'page' : undefined}
-        onClick={() => setOpen(o => !o)}
+        onClick={() => setOpen((o) => !o)}
         className={`${linkBase} ${underline}`}
       >
         {group.label}
@@ -79,7 +90,7 @@ function Dropdown({ group, pathname }: { group: NavGroup; pathname: string }) {
         className="absolute left-1/2 top-full z-50 mt-2 w-72 -translate-x-1/2 rounded-xl border border-line bg-surface p-2 shadow-lg"
       >
         <ul>
-          {group.items.map(item => (
+          {group.items.map((item) => (
             <li key={item.href}>
               <Link
                 href={item.href}
@@ -87,7 +98,9 @@ function Dropdown({ group, pathname }: { group: NavGroup; pathname: string }) {
                 className="block rounded-lg px-3 py-2.5 hover:bg-inset aria-[current=page]:bg-inset"
               >
                 <span className="block text-sm font-semibold text-fg">{item.label}</span>
-                {item.description && <span className="block text-xs text-muted">{item.description}</span>}
+                {item.description && (
+                  <span className="block text-xs text-muted">{item.description}</span>
+                )}
               </Link>
             </li>
           ))}
@@ -126,7 +139,9 @@ function MobileMenu({ pathname }: { pathname: string }) {
         className="flex items-center justify-between rounded-lg px-3 py-3 text-base font-medium text-fg hover:bg-inset aria-[current=page]:bg-inset aria-[current=page]:text-link"
       >
         {l.label}
-        {l.description && <span className="ml-3 text-right text-xs font-normal text-muted">{l.description}</span>}
+        {l.description && (
+          <span className="ml-3 text-right text-xs font-normal text-muted">{l.description}</span>
+        )}
       </Link>
     </li>
   )
@@ -138,14 +153,24 @@ function MobileMenu({ pathname }: { pathname: string }) {
         type="button"
         aria-expanded={open}
         aria-controls={id}
-        onClick={() => setOpen(o => !o)}
+        onClick={() => setOpen((o) => !o)}
         className="inline-flex h-11 items-center gap-2 rounded-full border border-line bg-surface px-4 text-sm font-semibold text-fg"
       >
         <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4">
           {open ? (
-            <path d="M5 5l10 10M15 5 5 15" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+            <path
+              d="M5 5l10 10M15 5 5 15"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+            />
           ) : (
-            <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+            <path
+              d="M3 6h14M3 10h14M3 14h14"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+            />
           )}
         </svg>
         Menu
@@ -156,7 +181,7 @@ function MobileMenu({ pathname }: { pathname: string }) {
         className="absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-line bg-page px-4 pb-6 pt-2 shadow-lg"
       >
         <ul className="space-y-0.5">
-          {NAV.map(entry =>
+          {NAV.map((entry) =>
             'items' in entry ? (
               <li key={entry.label} className="pt-3">
                 <p className="eyebrow px-3 pb-1">{entry.label}</p>
@@ -177,12 +202,16 @@ export default function SiteNav() {
   return (
     <nav aria-label="Main" className="flex items-center">
       <ul className="hidden items-center gap-x-4 xl:gap-x-6 lg:flex">
-        {NAV.map(entry =>
+        {NAV.map((entry) =>
           'items' in entry ? (
             <Dropdown key={entry.label} group={entry} pathname={pathname} />
           ) : (
             <li key={entry.href}>
-              <Link href={entry.href} aria-current={isActive(pathname, entry.href) ? 'page' : undefined} className={`${linkBase} ${underline}`}>
+              <Link
+                href={entry.href}
+                aria-current={isActive(pathname, entry.href) ? 'page' : undefined}
+                className={`${linkBase} ${underline}`}
+              >
                 {entry.label}
               </Link>
             </li>

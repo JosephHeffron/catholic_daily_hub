@@ -25,8 +25,8 @@ import { percent, performance } from '@/lib/quiz/share'
 import { createStoredValue } from '@/lib/storedValue'
 
 const settingsStore = createStoredValue<LearnSettings>('learn:settings', DEFAULT_SETTINGS, {
-  parse: raw => parseSettings(JSON.parse(raw)),
-  stringify: v => JSON.stringify(v),
+  parse: (raw) => parseSettings(JSON.parse(raw)),
+  stringify: (v) => JSON.stringify(v),
 })
 
 const DIFFICULTY_HINTS: Record<Difficulty, string> = {
@@ -37,13 +37,24 @@ const DIFFICULTY_HINTS: Record<Difficulty, string> = {
 }
 
 const noop = () => () => {}
-const useHydrated = () => useSyncExternalStore(noop, () => true, () => false)
+const useHydrated = () =>
+  useSyncExternalStore(
+    noop,
+    () => true,
+    () => false,
+  )
 
 type Phase =
   | { kind: 'setup' }
   | { kind: 'loading' }
   | { kind: 'error' }
-  | { kind: 'playing'; questions: PublicQuestion[]; answers: Answered[]; step: number | null; moved: boolean }
+  | {
+      kind: 'playing'
+      questions: PublicQuestion[]
+      answers: Answered[]
+      step: number | null
+      moved: boolean
+    }
 
 async function fetchQuestions(settings: LearnSettings): Promise<PublicQuestion[]> {
   const res = await fetch('/api/learn', {
@@ -61,7 +72,6 @@ async function fetchQuestions(settings: LearnSettings): Promise<PublicQuestion[]
 function bookLabel(b: QuizBook): string {
   return b.drName ? `${b.name} (${b.drName})` : b.name
 }
-
 
 /**
  * Unit 25: random quizzes from the Daily Quiz's bank, as many as you like. The settings are
@@ -88,7 +98,8 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
     }
   }
 
-  if (phase.kind === 'setup') return <SetupForm initial={settings} urlBook={urlBook} books={books} onStart={start} />
+  if (phase.kind === 'setup')
+    return <SetupForm initial={settings} urlBook={urlBook} books={books} onStart={start} />
 
   if (phase.kind === 'loading') {
     return (
@@ -103,10 +114,18 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
       <div className="card space-y-3 p-4 md:p-6">
         <p role="alert">Couldn’t load the questions. Check your connection and try again.</p>
         <div className="flex flex-wrap gap-3">
-          <button type="button" onClick={() => start(settings)} className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90">
+          <button
+            type="button"
+            onClick={() => start(settings)}
+            className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90"
+          >
             Try again
           </button>
-          <button type="button" onClick={() => setPhase({ kind: 'setup' })} className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-inset">
+          <button
+            type="button"
+            onClick={() => setPhase({ kind: 'setup' })}
+            className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-inset"
+          >
             Change settings
           </button>
         </div>
@@ -131,9 +150,16 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
 
   async function answer(choice: number) {
     const marked = await checkAnswer(q.id, choice)
-    setPhase(p =>
+    setPhase((p) =>
       p.kind === 'playing'
-        ? { ...p, answers: [...p.answers, { ...marked, id: q.id, choice, question: q.question, options: q.options }], step: shown }
+        ? {
+            ...p,
+            answers: [
+              ...p.answers,
+              { ...marked, id: q.id, choice, question: q.question, options: q.options },
+            ],
+            step: shown,
+          }
         : p,
     )
   }
@@ -153,7 +179,9 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
         total={questions.length}
         result={answers[shown] ?? null}
         onAnswer={answer}
-        onNext={() => setPhase(p => (p.kind === 'playing' ? { ...p, step: null, moved: true } : p))}
+        onNext={() =>
+          setPhase((p) => (p.kind === 'playing' ? { ...p, step: null, moved: true } : p))
+        }
         nextLabel={shown === questions.length - 1 ? 'See my score' : 'Next question'}
         focusOnMount={phase.moved}
       />
@@ -176,23 +204,28 @@ function SetupForm({
   const [length, setLength] = useState<LearnLength>(initial.length)
   const [difficulty, setDifficulty] = useState<Difficulty>(initial.difficulty)
   const [book, setBook] = useState<string | undefined>(() => {
-    if (books.some(b => b.slug === urlBook)) return urlBook
-    return books.some(b => b.slug === initial.book) ? initial.book : undefined
+    if (books.some((b) => b.slug === urlBook)) return urlBook
+    return books.some((b) => b.slug === initial.book) ? initial.book : undefined
   })
   const [byBook, setByBook] = useState(book !== undefined)
   const none = byBook ? book === undefined : categories.length === 0
 
   function toggle(id: CategoryId) {
-    setCategories(list => (list.includes(id) ? list.filter(c => c !== id) : CATEGORY_IDS.filter(c => c === id || list.includes(c))))
+    setCategories((list) =>
+      list.includes(id)
+        ? list.filter((c) => c !== id)
+        : CATEGORY_IDS.filter((c) => c === id || list.includes(c)),
+    )
   }
 
-  const choice = 'flex cursor-pointer items-center gap-3 rounded-xl border-2 border-line px-4 py-3 hover:bg-inset has-[:checked]:border-accent'
+  const choice =
+    'flex cursor-pointer items-center gap-3 rounded-xl border-2 border-line px-4 py-3 hover:bg-inset has-[:checked]:border-accent'
   const small = 'rounded-lg border border-line px-3 py-1 text-sm hover:bg-inset'
 
   return (
     <form
       className="card space-y-6 p-4 md:p-6"
-      onSubmit={e => {
+      onSubmit={(e) => {
         e.preventDefault()
         if (!none) onStart({ categories, length, difficulty, ...(byBook && book ? { book } : {}) })
       }}
@@ -202,7 +235,13 @@ function SetupForm({
           <legend className="text-lg font-semibold">Questions from</legend>
           <div className="mt-3 grid gap-2 sm:grid-cols-2">
             <label className={choice}>
-              <input type="radio" name="scope" className="h-5 w-5" checked={!byBook} onChange={() => setByBook(false)} />
+              <input
+                type="radio"
+                name="scope"
+                className="h-5 w-5"
+                checked={!byBook}
+                onChange={() => setByBook(false)}
+              />
               Categories
             </label>
             <label className={choice}>
@@ -213,7 +252,7 @@ function SetupForm({
                 checked={byBook}
                 onChange={() => {
                   setByBook(true)
-                  setBook(b => b ?? books[0].slug)
+                  setBook((b) => b ?? books[0].slug)
                 }}
               />
               One book of the Bible
@@ -227,16 +266,18 @@ function SetupForm({
               <select
                 id="learn-book"
                 value={book ?? ''}
-                onChange={e => setBook(e.target.value)}
+                onChange={(e) => setBook(e.target.value)}
                 className="mt-1 w-full rounded-xl border-2 border-line bg-surface px-4 py-3 text-fg"
               >
-                {books.map(b => (
+                {books.map((b) => (
                   <option key={b.slug} value={b.slug}>
                     {bookLabel(b)} · {b.count} questions
                   </option>
                 ))}
               </select>
-              <p className="mt-1 text-sm text-soft">More books are added as their questions are written.</p>
+              <p className="mt-1 text-sm text-soft">
+                More books are added as their questions are written.
+              </p>
             </div>
           ) : null}
         </fieldset>
@@ -253,9 +294,14 @@ function SetupForm({
           </button>
         </div>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
-          {CATEGORIES.map(c => (
+          {CATEGORIES.map((c) => (
             <label key={c.id} className={choice}>
-              <input type="checkbox" className="h-5 w-5" checked={categories.includes(c.id)} onChange={() => toggle(c.id)} />
+              <input
+                type="checkbox"
+                className="h-5 w-5"
+                checked={categories.includes(c.id)}
+                onChange={() => toggle(c.id)}
+              />
               {c.label}
             </label>
           ))}
@@ -265,9 +311,15 @@ function SetupForm({
       <fieldset>
         <legend className="text-lg font-semibold">Number of questions</legend>
         <div className="mt-3 grid grid-cols-4 gap-2">
-          {LEARN_LENGTHS.map(n => (
+          {LEARN_LENGTHS.map((n) => (
             <label key={n} className={`${choice} justify-center`}>
-              <input type="radio" name="length" className="h-5 w-5" checked={length === n} onChange={() => setLength(n)} />
+              <input
+                type="radio"
+                name="length"
+                className="h-5 w-5"
+                checked={length === n}
+                onChange={() => setLength(n)}
+              />
               {n}
             </label>
           ))}
@@ -277,9 +329,15 @@ function SetupForm({
       <fieldset>
         <legend className="text-lg font-semibold">Difficulty</legend>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
-          {DIFFICULTIES.map(d => (
+          {DIFFICULTIES.map((d) => (
             <label key={d} className={choice}>
-              <input type="radio" name="difficulty" className="h-5 w-5" checked={difficulty === d} onChange={() => setDifficulty(d)} />
+              <input
+                type="radio"
+                name="difficulty"
+                className="h-5 w-5"
+                checked={difficulty === d}
+                onChange={() => setDifficulty(d)}
+              />
               <span>
                 <span className="block font-medium">{DIFFICULTY_LABELS[d]}</span>
                 <span className="block text-sm text-soft">{DIFFICULTY_HINTS[d]}</span>
@@ -324,8 +382,8 @@ function LearnSummary({
   const headingRef = useRef<HTMLHeadingElement>(null)
   useEffect(() => headingRef.current?.focus(), [])
   const total = answers.length
-  const got = answers.filter(a => a.correct).length
-  const book = settings.book ? books.find(b => b.slug === settings.book) : undefined
+  const got = answers.filter((a) => a.correct).length
+  const book = settings.book ? books.find((b) => b.slug === settings.book) : undefined
   const chosen = book
     ? bookLabel(book)
     : settings.categories.length === CATEGORY_IDS.length
@@ -342,7 +400,7 @@ function LearnSummary({
           {got}/{total}
         </p>
         <p className="text-2xl tracking-widest" aria-hidden="true">
-          {answers.map(a => (a.correct ? '✅' : '❌')).join('')}
+          {answers.map((a) => (a.correct ? '✅' : '❌')).join('')}
         </p>
         <p className="text-xl text-soft">{percent(got, total)}%</p>
         <p className="mx-auto max-w-prose text-lg">{performance(got, total)}</p>
@@ -350,14 +408,24 @@ function LearnSummary({
           {chosen} · {DIFFICULTY_LABELS[settings.difficulty]}
         </p>
         <div className="flex flex-wrap justify-center gap-3 pt-3">
-          <button type="button" onClick={onAgain} className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90">
+          <button
+            type="button"
+            onClick={onAgain}
+            className="rounded-full bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90"
+          >
             Try again
           </button>
-          <button type="button" onClick={onChange} className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-inset">
+          <button
+            type="button"
+            onClick={onChange}
+            className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-inset"
+          >
             Change settings
           </button>
         </div>
-        <p className="text-sm text-soft">Try again asks new random questions with the same settings.</p>
+        <p className="text-sm text-soft">
+          Try again asks new random questions with the same settings.
+        </p>
       </section>
 
       <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="learn-recap">

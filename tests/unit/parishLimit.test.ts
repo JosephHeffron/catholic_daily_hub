@@ -24,10 +24,12 @@ describe('parish request limits', () => {
   })
 
   it('takes the visitor address from x-real-ip, then the first x-forwarded-for entry', () => {
-    expect(clientIp(headers({ 'x-real-ip': '203.0.113.7', 'x-forwarded-for': '198.51.100.1' }))).toBe(
-      '203.0.113.7',
+    expect(
+      clientIp(headers({ 'x-real-ip': '203.0.113.7', 'x-forwarded-for': '198.51.100.1' })),
+    ).toBe('203.0.113.7')
+    expect(clientIp(headers({ 'x-forwarded-for': ' 198.51.100.1 , 10.0.0.1' }))).toBe(
+      '198.51.100.1',
     )
-    expect(clientIp(headers({ 'x-forwarded-for': ' 198.51.100.1 , 10.0.0.1' }))).toBe('198.51.100.1')
     expect(clientIp(headers({}))).toBe('unknown')
   })
 

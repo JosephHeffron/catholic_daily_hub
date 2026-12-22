@@ -18,21 +18,24 @@ export default function BiblePage() {
     <div>
       <PageHeader eyebrow="Scripture" title="The Bible">
         <p>
-          All 73 books of the Catholic Bible in the Douay–Rheims translation (Challoner revision), which is in the public domain.
-          Where its name for a book differs from today’s, it is shown beside it.
+          All 73 books of the Catholic Bible in the Douay–Rheims translation (Challoner revision),
+          which is in the public domain. Where its name for a book differs from today’s, it is shown
+          beside it.
         </p>
       </PageHeader>
       <BibleContinue />
       <div className="mt-8 space-y-14">
-        {TESTAMENTS.map(t => (
+        {TESTAMENTS.map((t) => (
           <section key={t.id} aria-labelledby={`t-${t.id}`}>
-            <h2 id={`t-${t.id}`} className="section-title">{t.title}</h2>
+            <h2 id={`t-${t.id}`} className="section-title">
+              {t.title}
+            </h2>
             <div className="mt-6 space-y-8">
-              {booksByGroup(t.id).map(g => (
+              {booksByGroup(t.id).map((g) => (
                 <div key={g.group}>
                   <h3 className="eyebrow border-b border-line pb-2">{g.group}</h3>
                   <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                    {g.books.map(b => (
+                    {g.books.map((b) => (
                       <li key={b.slug}>
                         <Link
                           href={`/bible/${b.slug}`}

@@ -19,7 +19,9 @@ const EnvSchema = z.object({
   SITE_TIMEZONE: z
     .string()
     .optional()
-    .refine(tz => !tz || isValidTimeZone(tz), { message: 'must be an IANA time zone such as America/New_York' }),
+    .refine((tz) => !tz || isValidTimeZone(tz), {
+      message: 'must be an IANA time zone such as America/New_York',
+    }),
   // Required in production for /api/cron/prewarm; Vercel Cron sends it as a Bearer token.
   CRON_SECRET: z.string().optional(),
 })
@@ -31,7 +33,7 @@ export function getEnv() {
     const res = EnvSchema.safeParse(process.env)
     if (!res.success) {
       // Construct concise error message
-      const issues = res.error.issues.map(i => `${i.path.join('.')}: ${i.message}`).join('; ')
+      const issues = res.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; ')
       throw new Error(`Invalid environment configuration: ${issues}`)
     }
     parsed = res.data
@@ -43,6 +45,8 @@ export function getEnv() {
 export function validateEnvAtStartup() {
   const env = getEnv()
   if (env.NODE_ENV === 'production' && !env.CRON_SECRET) {
-    console.warn('[env] CRON_SECRET is not set: /api/cron/prewarm will refuse every request, so the daily refresh will not run.')
+    console.warn(
+      '[env] CRON_SECRET is not set: /api/cron/prewarm will refuse every request, so the daily refresh will not run.',
+    )
   }
 }
