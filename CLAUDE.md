@@ -81,7 +81,7 @@ Results are cached for 7 days (1 day for failures), and new extractions are capp
 - `ParishDetails.method` is `'ai'` or `'rules'`, and the UI shows a "may be wrong" notice for `'rules'`.
 - Rule results are cached for 7 days, like AI results.
 - If the rules find nothing either, the status stays `disabled`, `busy` or `unreadable`.
-- **My Parish on Today** (`components/MyParishCard.tsx`, client, home page only): reads the parish saved on `/parishes` and `GET /api/parishes/[id]`, and shows the next Mass, confession and holy day of obligation. `lib/parishes/next.ts` works these out from the weekly schedule on the visitor's own clock, after mount. The saved-parish store (`localStorage.myParish`) and the details fetch cache are shared with `ParishFinder` in `lib/parishes/client.ts`; status messages and time formatting are in `components/parishText.ts`.
+- **My Parish on Today** (`components/MyParishCard.tsx`, client, home page only): reads the parish saved on `/parishes` and `GET /api/parishes/[id]`, and shows the next Mass, confession and holy day of obligation. `lib/parishes/next.ts` works these out from the weekly schedule on the visitor's own clock, after mount. Client code takes `DAYS` from `lib/parishes/days.ts` and only types from `schema.ts`, which would bring zod into the home page's bundle. The saved-parish store (`localStorage.myParish`) and the details fetch cache are shared with `ParishFinder` in `lib/parishes/client.ts`; status messages and time formatting are in `components/parishText.ts`.
 
 Each parish card also links to MassTimes.org's home page, as a link only.
 

@@ -1,17 +1,11 @@
 import { z } from 'zod'
+import { DAYS } from './days'
+
+export { DAYS }
 
 // What the extractor asks Claude to return. Every field is required (nullable where it may
 // be missing) so the structured-output schema stays simple; times are checked again after.
 
-export const DAYS = [
-  'Sunday',
-  'Monday',
-  'Tuesday',
-  'Wednesday',
-  'Thursday',
-  'Friday',
-  'Saturday',
-] as const
 const Day = z.enum(DAYS)
 const Time = z.string().describe('24-hour time, HH:MM, e.g. "17:30"')
 const Note = z.string().nullable().describe('Short note in a few words, or null')
