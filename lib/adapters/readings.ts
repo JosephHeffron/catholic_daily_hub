@@ -19,21 +19,13 @@ import savedReadings from '@/data/readings.json'
 
 const TTL = 86400 // the day's readings don't change
 const TTL_FALLBACK = 3600 // retry sooner when the citations could not be read
-const ATTEMPTS = 3 // USCCB shows its bot check to some requests at random, so a retry often gets through
-const RETRY_PAUSE_MS = 1000
 
-/** Citations saved by scripts/harvest-readings.mjs, used when USCCB can't be read live. */
+/** Citations saved by scripts/harvest-readings.mjs, used first, so most dates ask USCCB nothing. */
 const saved = savedReadings as unknown as Record<string, ParsedReadings>
 
 export function savedReadingsFor(iso: string): ParsedReadings | null {
   const entry = saved[iso]
   return entry?.refs?.length ? entry : null
-}
-
-/** Test hook: no pauses between retries. */
-let retryPauseMs = RETRY_PAUSE_MS
-export function setRetryPause(ms: number) {
-  retryPauseMs = ms
 }
 
 // Licensing: the USCCB's readings are copyrighted. We keep only the citations and link
@@ -52,29 +44,22 @@ export function reflectionFor(date: Date): string {
   return list[dayOfYear % list.length]
 }
 
+/** Reads USCCB's page once: it blocks most requests from Vercel, and a retry would only keep the visitor waiting. */
 async function fetchReadings(url: string): Promise<ParsedReadings | null> {
-  for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
-    // Next caches 200 responses only; an hour bounds the damage if a bot check ever comes back as a 200.
-    const res = await fetchWithTimeout(url, {
-      timeoutMs: 6000,
-      accept: 'text/html',
-      revalidate: TTL_FALLBACK,
-    })
-    const html = await res.text()
-    if (res.ok) {
-      const page = parseReadingsPage(html, sources.readingsBase)
-      if (page) return page
-    }
-    const botCheck = isChallengePage(html)
-    if (!botCheck || attempt === ATTEMPTS) {
-      console.warn(
-        `[readings] no citations from ${url} (HTTP ${res.status}${botCheck ? ', bot check' : ''})`,
-      )
-      return null
-    }
-    await new Promise((r) => setTimeout(r, retryPauseMs * attempt))
+  // Next caches 200 responses only; an hour bounds the damage if a bot check ever comes back as a 200.
+  const res = await fetchWithTimeout(url, {
+    timeoutMs: 6000,
+    accept: 'text/html',
+    revalidate: TTL_FALLBACK,
+  })
+  const html = await res.text()
+  const page = res.ok ? parseReadingsPage(html, sources.readingsBase) : null
+  if (!page) {
+    console.warn(
+      `[readings] no citations from ${url} (HTTP ${res.status}${isChallengePage(html) ? ', bot check' : ''})`,
+    )
   }
-  return null
+  return page
 }
 
 const BLURBED = new Set<ReadingRef['kind']>(['first', 'second', 'reading', 'psalm', 'gospel'])
@@ -113,36 +98,31 @@ export async function getByDate(date: Date): Promise<MassReadings> {
   let data: MassReadings = base
   let ttl = TTL_FALLBACK
   if (features.sources.readings) {
-    try {
-      const page = await fetchReadings(link)
-      if (page) {
-        data = { ...base, ...page }
-        // Days with several Masses (Christmas) list them instead of readings: show the Mass during the Day.
-        if (page.refs.length === 0 && page.alternatives?.length) {
-          const main =
-            page.alternatives.find((a) => /during the day/i.test(a.title)) ?? page.alternatives[0]
-          const mass = await fetchReadings(main.link)
-          if (mass)
-            data = { ...data, refs: mass.refs, lectionary: mass.lectionary ?? data.lectionary }
-        }
-      }
-    } catch (err) {
-      console.warn(
-        `[readings] could not fetch ${link}: ${err instanceof Error ? err.message : String(err)}`,
-      )
-      data = base
-    }
-    if (data.refs.length > 0) {
-      ttl = TTL
+    const entry = savedReadingsFor(data.date)
+    if (entry) {
+      data = { ...base, ...entry }
     } else {
-      // USCCB couldn't be read: use the citations saved from its page, still linking to it.
-      const entry = savedReadingsFor(data.date)
-      if (entry) {
-        console.warn(`[readings] using saved citations for ${data.date}`)
-        data = { ...base, ...entry }
-        ttl = TTL
+      try {
+        const page = await fetchReadings(link)
+        if (page) {
+          data = { ...base, ...page }
+          // Days with several Masses (Christmas) list them instead of readings: show the Mass during the Day.
+          if (page.refs.length === 0 && page.alternatives?.length) {
+            const main =
+              page.alternatives.find((a) => /during the day/i.test(a.title)) ?? page.alternatives[0]
+            const mass = await fetchReadings(main.link)
+            if (mass)
+              data = { ...data, refs: mass.refs, lectionary: mass.lectionary ?? data.lectionary }
+          }
+        }
+      } catch (err) {
+        console.warn(
+          `[readings] could not fetch ${link}: ${err instanceof Error ? err.message : String(err)}`,
+        )
+        data = base
       }
     }
+    if (data.refs.length > 0) ttl = TTL
   }
 
   if (data.refs.length > 0) data = { ...data, refs: await withBlurbs(data.refs) }
