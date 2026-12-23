@@ -272,10 +272,17 @@ Requested by the owner on 2026-12-23 (`docs/owner-requests/2026-12-23.md`).
 - [x] **Unit 108 — Fast first visits.** (S)
   - The readings adapter uses the saved citations first and asks USCCB, once, only for dates outside the table. Before, a first visit to a date waited about 3 seconds for USCCB's bot check.
 
+## Phase 9 — Visitors' corrections
+
+Approved by the owner on 2026-12-23 (`docs/owner-requests/2026-12-23.md`).
+
+- [x] **Unit 109 — Correct this church.** (S)
+  - Each card in Find a Parish links to the church's own OpenStreetMap page, where anyone can correct its details or website. It is only a link: nothing is sent or stored.
+
 ## Not planned yet
 
 Each of these has a free version that stores nothing about visitors on our side. None is approved yet; the owner decides.
 
 - **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation. Free version: a private prayer list, saved only in the visitor's browser.
 - **Weekly email digest.** Needs an email provider, subscriber storage and probably a paid domain. Free version: a calendar subscription (feasts, holy days and fasting days) for Apple, Google and Outlook calendars.
-- **Times submitted by visitors or parishes.** Needs storage and moderation. Free version: a link on each parish card to the church's OpenStreetMap page, where anyone can correct its details or website.
+- **Times submitted by visitors or parishes.** Needs storage and moderation. The free version, a link to the church's OpenStreetMap page, is done (Unit 109).

@@ -212,6 +212,9 @@ test('marks times found by pattern matching and links to a Mass-times directory'
     'href',
     'https://masstimes.org/',
   )
+  await expect(
+    card.getByRole('link', { name: 'Correct this church on OpenStreetMap' }),
+  ).toHaveAttribute('href', 'https://www.openstreetmap.org/way/202')
   await card.getByRole('button', { name: 'Mass & confession times' }).click()
   await expect(card.getByText(/picked out of the website by simple pattern matching/)).toBeVisible()
   await expect(card.getByText(/^Found automatically on/)).toBeVisible()
