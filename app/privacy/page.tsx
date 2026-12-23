@@ -30,9 +30,8 @@ export default function PrivacyPage() {
         </p>
         <p>
           To show Mass and confession times, our server reads the parish&apos;s public website and
-          sends that page text to Anthropic&apos;s Claude API to pick out the times. Nothing about
-          you is sent. &ldquo;My parish&rdquo; is saved only in your browser (localStorage) and you
-          can remove it at any time.
+          picks out the times. Nothing about you is sent. &ldquo;My parish&rdquo; is saved only in
+          your browser (localStorage) and you can remove it at any time.
         </p>
       </div>
     </div>

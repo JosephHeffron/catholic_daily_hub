@@ -30,6 +30,7 @@ export const STATUS_TEXT: Record<Exclude<ParishDetails['status'], 'ok'>, string>
     "We couldn't read this parish's website just now (it may be down, or it asks automated readers not to). Please check it directly.",
   unreadable:
     "We read this parish's website but couldn't find a weekly schedule. Please check the website or bulletin.",
-  disabled: 'Reading Mass times from parish websites is not switched on for this site yet.',
+  disabled:
+    "We couldn't pick out a weekly schedule from this parish's website. Please check the website or bulletin.",
   busy: 'Many parishes are being looked up right now. Please try again in a few minutes.',
 }
