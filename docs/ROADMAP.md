@@ -266,10 +266,10 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
 
 Requested by the owner on 2026-12-23 (`docs/owner-requests/2026-12-23.md`).
 
-- [ ] **Unit 106 — The Phase 8 roadmap.** (S) This section, the free-of-charge rule and the owner's request.
-- [ ] **Unit 107 — No paid Claude API.** (S)
+- [x] **Unit 106 — The Phase 8 roadmap.** (S) This section, the free-of-charge rule and the owner's request.
+- [x] **Unit 107 — No paid Claude API.** (S)
   - `parishSchedules` and `aiBlurbs` are off in `lib/config/features.ts`, even with a key set. Mass times come from the pattern rules, and readings without our own summary use Challoner's.
-- [ ] **Unit 108 — Fast first visits.** (S)
+- [x] **Unit 108 — Fast first visits.** (S)
   - The readings adapter uses the saved citations first and asks USCCB, once, only for dates outside the table. Before, a first visit to a date waited about 3 seconds for USCCB's bot check.
 
 ## Not planned yet
