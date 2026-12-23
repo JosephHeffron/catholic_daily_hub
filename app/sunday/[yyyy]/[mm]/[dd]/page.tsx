@@ -33,12 +33,9 @@ function parse(params: SundayParams): Date {
 const when = (d: Date) =>
   LONG_DATE.format(new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())))
 
+// Rendered on every visit: no generateStaticParams here, or Next answers 500 when the adapters
+// read Redis, whose requests are never cached (tests/unit/cachedPages.test.ts).
 export const revalidate = 900
-
-// Built on the first visit, then cached for `revalidate`: without this, Next renders every visit.
-export function generateStaticParams() {
-  return []
-}
 
 export async function generateMetadata({ params }: { params: Promise<SundayParams> }) {
   const date = parse(await params)
