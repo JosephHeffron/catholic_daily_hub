@@ -3,7 +3,12 @@ import { expect, test } from '@playwright/test'
 // What only the production build does: page caching, the final headers and the service worker.
 test.skip(!process.env.CI, 'needs the production build')
 
-for (const path of ['/calendar/2026/12', '/sunday/2026/12/27', '/bulletin/2026/12/27'])
+for (const path of [
+  '/calendar/2026/12',
+  '/calendar/2026/12/25',
+  '/sunday/2026/12/27',
+  '/bulletin/2026/12/27',
+])
   test(`${path} is cached after its first visit`, async ({ request }) => {
     expect((await request.get(path)).status()).toBe(200)
     // Polled: an older build answers STALE until its copy has been refreshed.
