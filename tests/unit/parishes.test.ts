@@ -597,6 +597,40 @@ describe('parish directory (OpenStreetMap)', () => {
     expect(await getParish('bogus')).toBeNull()
   })
 
+  it('opens a church the backup search lists by its name, and still refuses the others', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const hit = (osm_id: number, name: string, more: Record<string, unknown> = {}) =>
+      nominatimHit({
+        osm_id,
+        name,
+        lat: '42.49',
+        lon: '-90.64',
+        extratags: { religion: 'christian' },
+        ...more,
+      })
+    const listed = hit(301, 'St. Mary Catholic Church')
+    const refused = [
+      hit(302, 'St. Mary Old Catholic Church', { extratags: { denomination: 'old_catholic' } }),
+      hit(303, 'St. Mary Church'),
+      hit(304, 'Catholic Charities', { category: 'office', type: 'charity' }),
+    ]
+    routeFetch({
+      'overpass-api.de': reset,
+      'overpass.private.coffee': reset,
+      'maps.mail.ru': reset,
+      'nominatim.openstreetmap.org': (url) => {
+        const id = url.searchParams.get('osm_ids')
+        const all = [listed, ...refused]
+        return Response.json(id ? all.filter((h) => `W${h.osm_id}` === id) : all)
+      },
+    })
+    const { parishes } = await findParishes(42.5, -90.66, 5)
+    expect(parishes.map((p) => p.id)).toEqual(['way-301'])
+    expect(await getParish('way-301')).toMatchObject({ name: 'St. Mary Catholic Church' })
+    for (const h of refused) expect(await getParish(`way-${h.osm_id}`)).toBeNull()
+    warn.mockRestore()
+  })
+
   it('uses Overpass for a single church when Nominatim fails', async () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
     routeFetch({
