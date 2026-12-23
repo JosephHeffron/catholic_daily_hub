@@ -20,6 +20,14 @@ jobs:
       - run: npm run format:check
       - run: npm run typecheck
       - run: npm test
+      # Production has Redis, so the build and the tests below use a stand-in for it. Set here and
+      # not for the whole job: the unit tests set their own. Neither value is a real secret.
+      - name: Start a stand-in Redis
+        run: |
+          node tests/e2e/redis.mjs 8079 &
+          curl --silent --fail --retry 20 --retry-delay 1 --retry-connrefused http://127.0.0.1:8079
+          echo "UPSTASH_REDIS_REST_URL=http://127.0.0.1:8079" >> "$GITHUB_ENV"
+          echo "UPSTASH_REDIS_REST_TOKEN=ci-only-not-secret" >> "$GITHUB_ENV"
       - run: npm run build
       # End-to-end and accessibility (axe) tests against the production build;
       # playwright.config.ts starts `npm run start` itself when CI is set.
