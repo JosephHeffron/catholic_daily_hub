@@ -79,7 +79,7 @@ Screenshots were taken of the live site on desktop (1366 px) and mobile (390 px)
    - Mass Readings, with the Gospel set apart on parchment with a liturgical-colour edge, and the "Pray with the Gospel" steps.
    - The saint and the prayer of the day beside them.
 3. **Your day:** My Parish, the Angelus, reminders, and the seasonal plan with a progress bar.
-4. **Explore:** eight tiles, each linking to an existing page (Bible, Rosary, Saints, Calendar, Latin, Confession, Plans, Find a Parish).
+4. **Explore:** eight tiles, each linking to an existing page (Bible, Rosary, Saints, Calendar, Latin, Confession, Plans, Find a Parish). (Replaced in Unit 110 by nine links inside the hero.)
 5. **Quiz band:** a dark section linking to the Daily Quiz and Learn by topic.
 6. **More for the day:** the Rosary mysteries, Hours, quote, history, catechism, novenas and news. They sit in balanced columns, so cards of different lengths pack together. "Customise this page" follows.
    - Calendar day pages show sections 1, 2 and 6, plus the plan when there is one.

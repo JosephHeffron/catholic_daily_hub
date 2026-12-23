@@ -42,6 +42,19 @@ export const NAV: NavEntry[] = [
   { href: '/parishes', label: 'Find a Parish' },
 ]
 
+/** The grid at the top of Today: the main pages, one tap from the first screen. */
+export const QUICK_LINKS: NavLink[] = [
+  { href: '/bible', label: 'Bible' },
+  { href: '/rosary', label: 'Rosary' },
+  { href: '/quiz', label: 'Daily Quiz' },
+  { href: '/calendar', label: 'Calendar' },
+  { href: '/saints', label: 'Saints' },
+  { href: '/confession', label: 'Confession' },
+  { href: '/parishes', label: 'Find a Parish' },
+  { href: '/latin', label: 'Latin' },
+  { href: '/plans', label: 'Advent & Lent' },
+]
+
 /** The footer's columns. */
 export const FOOTER: NavGroup[] = [
   {

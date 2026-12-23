@@ -6,6 +6,7 @@ import RemindersCard from '@/components/RemindersCard'
 import { COLOR_LABEL, RANK_LABEL } from '@/components/liturgicalColors'
 import Image from 'next/image'
 import Link from 'next/link'
+import { QUICK_LINKS } from '@/lib/layout/nav'
 import { artForDate } from '@/lib/utils/art'
 import { addDays, siteTimeZone, toISODate } from '@/lib/utils/date'
 import { fastingFor } from '@/lib/utils/fasting'
@@ -17,7 +18,7 @@ import { sundayPath } from '@/lib/utils/sundayPrep'
 import { angelusPrayer } from '@/lib/utils/prayers'
 import { historyLabel, monthDay } from '@/lib/utils/history'
 import { sources } from '@/lib/config/sources'
-import type { TodayBundle } from '@/lib/types'
+import type { NewsItem, TodayBundle } from '@/lib/types'
 import { HIDEABLE_CARDS, type CardId } from '@/lib/layout/cards'
 
 const FEAST_DATE = new Intl.DateTimeFormat('en-US', {
@@ -83,7 +84,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
 
   return (
     // The day's colour sets the liturgical accents below (lib/theme.ts); links use the accent.
-    <div data-lit={liturgical.color} className="space-y-14 md:space-y-20">
+    <div data-lit={liturgical.color} className="space-y-10 md:space-y-16">
       {/* 1. The day: a dark editorial hero, with the day's sacred art beside it. */}
       <section
         className="overflow-hidden rounded-2xl bg-night text-night-fg lg:flex"
@@ -131,13 +132,31 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
             <a className="text-night-gold underline-offset-4 hover:underline" href="#readings">
               Today’s readings ↓
             </a>
-            <Link
-              className="text-night-gold underline-offset-4 hover:underline"
-              href={monthPath(date.getFullYear(), date.getMonth() + 1)}
-            >
-              Month view
-            </Link>
+            {!isToday && (
+              <Link
+                className="text-night-gold underline-offset-4 hover:underline"
+                href={monthPath(date.getFullYear(), date.getMonth() + 1)}
+              >
+                Month view
+              </Link>
+            )}
           </p>
+          {isToday && (
+            <nav aria-label="Go to" className="mt-5">
+              <ul className="grid grid-cols-3 gap-2">
+                {QUICK_LINKS.map((l) => (
+                  <li key={l.href}>
+                    <Link
+                      href={l.href}
+                      className="flex h-full min-h-11 items-center justify-center rounded-lg border border-white/15 bg-white/5 px-1.5 py-2 text-center text-[0.8rem] font-semibold leading-tight text-night-fg transition-colors hover:bg-white/15 sm:text-sm"
+                    >
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
         </div>
         {art && (
           <figure
@@ -294,10 +313,12 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
               </p>
             )}
 
-            <div className="mt-8 rounded-xl border border-line bg-page p-5 sm:p-6">
-              <h3 id="pray-gospel" className="font-serif text-2xl font-semibold">
-                Pray with {isToday ? 'today’s' : 'the'} Gospel
-              </h3>
+            <details className="mt-8 rounded-xl border border-line bg-page p-5 sm:p-6">
+              <summary className="cursor-pointer">
+                <h3 id="pray-gospel" className="inline font-serif text-2xl font-semibold">
+                  Pray with {isToday ? 'today’s' : 'the'} Gospel
+                </h3>
+              </summary>
               <ol
                 className="mt-4 space-y-4 text-sm [counter-reset:step]"
                 aria-labelledby="pray-gospel"
@@ -354,7 +375,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
                   </li>
                 ))}
               </ol>
-            </div>
+            </details>
           </section>
 
           <div className="space-y-6 lg:col-span-5">
@@ -490,86 +511,10 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         </section>
       )}
 
-      {/* 4. Explore: the site's sections, each a real page. */}
-      {isToday && (
-        <section aria-labelledby="explore-heading">
-          <SectionHeading id="explore-heading" eyebrow="Explore" title="Pray, read and learn" />
-          <ul className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
-            {[
-              {
-                href: '/bible',
-                kicker: 'Scripture',
-                title: 'The Bible',
-                text: 'All 73 books of the Douay–Rheims, chapter by chapter.',
-              },
-              {
-                href: rosaryHref,
-                kicker: 'Prayer',
-                title: 'The Rosary',
-                text: `Today: the ${rosary.set} Mysteries, prayed bead by bead.`,
-              },
-              {
-                href: '/saints',
-                kicker: 'The saints',
-                title: 'Saints and feasts',
-                text: 'Every solemnity, feast and memorial of the year.',
-              },
-              {
-                href: monthPath(date.getFullYear(), date.getMonth() + 1),
-                kicker: 'Calendar',
-                title: 'The liturgical year',
-                text: 'The month’s feasts, seasons, holy days and fasts.',
-              },
-              {
-                href: '/latin',
-                kicker: 'Learn',
-                title: 'Latin',
-                text: 'The Mass, prayers, antiphons and hymns, line by line.',
-              },
-              {
-                href: '/confession',
-                kicker: 'Sacraments',
-                title: 'Confession',
-                text: 'An examination of conscience and the rite, step by step.',
-              },
-              {
-                href: '/plans',
-                kicker: 'Seasons',
-                title: 'Advent & Lent plans',
-                text: 'A passage, a prayer and a line for each day.',
-              },
-              {
-                href: '/parishes',
-                kicker: 'Near you',
-                title: 'Find a Parish',
-                text: 'Catholic churches nearby, with Mass and confession times.',
-              },
-            ].map((t) => (
-              <li key={t.href} className="bg-surface">
-                <Link
-                  href={t.href}
-                  className="group flex h-full flex-col p-6 transition-colors hover:bg-inset"
-                >
-                  <span className="eyebrow">{t.kicker}</span>
-                  <span className="mt-2 font-serif text-2xl font-semibold">{t.title}</span>
-                  <span className="mt-1 text-sm text-soft">{t.text}</span>
-                  <span className="mt-4 text-sm font-semibold text-link" aria-hidden="true">
-                    Open{' '}
-                    <span className="inline-block transition-transform group-hover:translate-x-0.5">
-                      →
-                    </span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {/* 5. Engagement: the daily quiz. */}
+      {/* 4. Engagement: the daily quiz. */}
       {isToday && (
         <section
-          className="relative overflow-hidden rounded-2xl bg-night px-7 py-10 text-night-fg sm:px-10 md:py-14"
+          className="relative overflow-hidden rounded-2xl bg-night px-7 py-7 text-night-fg sm:px-10 md:py-10"
           aria-labelledby="quiz-band"
         >
           <div className="max-w-2xl">
@@ -579,11 +524,11 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
             <h2 id="quiz-band" className="mt-3 text-3xl font-semibold sm:text-4xl">
               Five questions a day on the faith
             </h2>
-            <p className="mt-3 text-night-soft">
+            <p className="mt-3 hidden text-night-soft sm:block">
               Scripture, the saints, the sacraments, the liturgy and Church history: a new Daily
               Quiz every day, or a quiz on the topics and books you choose.
             </p>
-            <p className="mt-7 flex flex-wrap gap-3">
+            <p className="mt-5 flex flex-wrap gap-3">
               <Link href="/quiz" className="btn bg-night-gold text-night hover:opacity-90">
                 Take today’s quiz
               </Link>
@@ -598,7 +543,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         </section>
       )}
 
-      {/* 6. More for the day, in columns so cards of different lengths pack together. */}
+      {/* 5. More for the day, in columns so cards of different lengths pack together. */}
       <section aria-labelledby="more-heading">
         <SectionHeading
           id="more-heading"
@@ -611,26 +556,33 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
             <h2 id="rosary" className="mt-1 text-2xl font-semibold">
               Rosary Mysteries{isToday ? ' Today' : ''} — {rosary.set}
             </h2>
-            <ol className="mt-4 space-y-3">
-              {rosary.items.map((m, i) => (
-                <li key={i} className="grid grid-cols-[1.5rem_1fr] gap-x-2">
-                  <span
-                    aria-hidden="true"
-                    className="font-serif text-lg font-semibold text-lit-text"
-                  >
-                    {i + 1}
-                  </span>
-                  <span>
-                    <span className="font-semibold">{m.title}</span>
-                    {m.scriptureRef && (
-                      <span className="text-xs text-muted"> ({m.scriptureRef})</span>
-                    )}
-                    <span className="prayer block text-soft">{m.meditation}</span>
-                    {m.fruit && <span className="block text-xs text-muted">Fruit: {m.fruit}</span>}
-                  </span>
-                </li>
-              ))}
-            </ol>
+            <details className="mt-3">
+              <summary className="cursor-pointer text-sm text-link">
+                Show the five mysteries
+              </summary>
+              <ol className="mt-4 space-y-3">
+                {rosary.items.map((m, i) => (
+                  <li key={i} className="grid grid-cols-[1.5rem_1fr] gap-x-2">
+                    <span
+                      aria-hidden="true"
+                      className="font-serif text-lg font-semibold text-lit-text"
+                    >
+                      {i + 1}
+                    </span>
+                    <span>
+                      <span className="font-semibold">{m.title}</span>
+                      {m.scriptureRef && (
+                        <span className="text-xs text-muted"> ({m.scriptureRef})</span>
+                      )}
+                      <span className="prayer block text-soft">{m.meditation}</span>
+                      {m.fruit && (
+                        <span className="block text-xs text-muted">Fruit: {m.fruit}</span>
+                      )}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </details>
             <Link className="btn-primary mt-5" href={rosaryHref}>
               Pray the Rosary step by step
             </Link>
@@ -780,30 +732,42 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
             {bundle.news.length === 0 ? (
               <p className="mt-2 text-sm text-muted">Headlines are unavailable right now.</p>
             ) : (
-              <ul className="mt-3 divide-y divide-line">
-                {bundle.news.map((n) => (
-                  <li key={n.link} className="py-2.5 text-sm">
-                    <a
-                      className="font-medium hover:underline"
-                      href={n.link}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      {n.title}
-                    </a>
-                    <span className="block text-xs text-muted">
-                      {n.source}
-                      {n.published ? ` • ${NEWS_DATE.format(new Date(n.published))}` : ''}
-                    </span>
-                  </li>
-                ))}
-              </ul>
+              <>
+                <NewsList items={bundle.news.slice(0, NEWS_SHOWN)} />
+                {bundle.news.length > NEWS_SHOWN && (
+                  <details>
+                    <summary className="cursor-pointer text-sm text-link">More headlines</summary>
+                    <NewsList items={bundle.news.slice(NEWS_SHOWN)} />
+                  </details>
+                )}
+              </>
             )}
           </section>
         </div>
         <CustomiseCard cards={isToday ? ALL_CARDS : DAY_CARDS} />
       </section>
     </div>
+  )
+}
+
+/** Headlines shown before the rest fold. */
+const NEWS_SHOWN = 3
+
+function NewsList({ items }: { items: NewsItem[] }) {
+  return (
+    <ul className="mt-3 divide-y divide-line">
+      {items.map((n) => (
+        <li key={n.link} className="py-2.5 text-sm">
+          <a className="font-medium hover:underline" href={n.link} target="_blank" rel="noreferrer">
+            {n.title}
+          </a>
+          <span className="block text-xs text-muted">
+            {n.source}
+            {n.published ? ` • ${NEWS_DATE.format(new Date(n.published))}` : ''}
+          </span>
+        </li>
+      ))}
+    </ul>
   )
 }
 
