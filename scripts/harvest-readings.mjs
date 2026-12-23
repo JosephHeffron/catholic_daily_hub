@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds data/readings.json: the reading *citations* (never the text) for each day, read
-// from USCCB's daily readings pages. The readings adapter uses this table when USCCB's
-// bot check blocks the live request. Run it again (it resumes) to extend the table:
+// from USCCB's daily readings pages. The readings adapter uses this table first and
+// asks USCCB only for dates not in it. Run it again (it resumes) to extend the table:
 //
 //   node scripts/harvest-readings.mjs 2027-01-01 2027-12-31
 //
