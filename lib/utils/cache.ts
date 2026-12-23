@@ -23,6 +23,20 @@ async function ensureRedis() {
 
 const memory = new Map<string, { value: unknown; exp: number }>()
 
+/** Past this many keys in memory, a new key first sweeps out every expired entry. */
+export const MAX_MEMORY_KEYS = 5_000
+
+function memorySet(key: string, value: unknown, exp: number) {
+  if (memory.size >= MAX_MEMORY_KEYS && !memory.has(key)) {
+    const now = Date.now()
+    for (const [k, rec] of memory) if (rec.exp <= now) memory.delete(k)
+  }
+  memory.set(key, { value, exp })
+}
+
+/** How many entries memory holds, expired ones included. For tests. */
+export const memorySize = () => memory.size
+
 export async function cacheGet<T>(key: string): Promise<T | null> {
   const now = Date.now()
   const inMem = memory.get(key)
@@ -39,7 +53,7 @@ export async function cacheGet<T>(key: string): Promise<T | null> {
 
 export async function cacheSet<T>(key: string, value: T, ttlSeconds: number) {
   const exp = Date.now() + ttlSeconds * 1000
-  memory.set(key, { value, exp })
+  memorySet(key, value, exp)
   await ensureRedis()
   if (redis) {
     try {
@@ -84,6 +98,6 @@ export async function cacheIncr(key: string, ttlSeconds: number): Promise<number
   const rec = memory.get(key)
   const live = rec && rec.exp > now && typeof rec.value === 'number'
   const n = live ? (rec.value as number) + 1 : 1
-  memory.set(key, { value: n, exp: live ? rec.exp : now + ttlSeconds * 1000 })
+  memorySet(key, n, live ? rec.exp : now + ttlSeconds * 1000)
   return n
 }
