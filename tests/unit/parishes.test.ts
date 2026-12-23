@@ -1217,6 +1217,13 @@ describe('reading parish pages', () => {
     ])
   })
 
+  it('still scores a link with a bad percent sign', () => {
+    const page = '<a href="/100%-mass-times">Mass Times</a>'
+    expect(findScheduleLinks(page, 'https://stexample.test/')).toEqual([
+      'https://stexample.test/100%-mass-times',
+    ])
+  })
+
   it('finds the bulletin and the news feed', () => {
     expect(findBulletinLink(HOME, 'https://stexample.test/')).toBe(
       'https://bulletins.example.org/st-example/2026-12-13.pdf',
@@ -1359,6 +1366,16 @@ describe('parish details', () => {
     expect(site.requested).toContain('https://stexample.test/robots.txt')
     const sent = JSON.stringify((parse.mock.calls[0] as unknown[])[0])
     expect(sent).toContain('Saturday Vigil: 5:00 PM')
+  })
+
+  it('reads a site that has a malformed link', async () => {
+    setExtractionClient(null)
+    const site = fakeSite({
+      'https://badlink.test/': html('<p>Welcome</p><a href="/100%-mass-times">Mass Times</a>'),
+    })
+    const d = await readParishSite({ ...parish, website: 'https://badlink.test/' }, site.get)
+    expect(d.status).toBe('disabled')
+    expect(site.requested).toContain('https://badlink.test/100%-mass-times')
   })
 
   it('respects robots.txt', async () => {

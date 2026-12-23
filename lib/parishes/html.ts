@@ -57,8 +57,17 @@ const SCHEDULE_WORDS = [
   [/sacrament|mass|liturg|worship/i, 1],
 ] as const
 
+/** The path as people read it; as written when its percent signs aren't valid escapes. */
+function decodePath(path: string): string {
+  try {
+    return decodeURIComponent(path)
+  } catch {
+    return path
+  }
+}
+
 function scheduleScore(text: string, path: string): number {
-  const hay = `${text} ${decodeURIComponent(path).replace(/[-_/]/g, ' ')}`
+  const hay = `${text} ${decodePath(path).replace(/[-_/]/g, ' ')}`
   let score = 0
   for (const [re, weight] of SCHEDULE_WORDS) if (re.test(hay)) score += weight
   return score
