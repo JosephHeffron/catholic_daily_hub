@@ -84,6 +84,7 @@ export async function POST(req: Request) {
       }
       try {
         // req.signal aborts when the visitor leaves, so the backup starts no more searches.
+        // On Vercel only because vercel.json sets supportsCancellation for this route.
         const { parishes, partial } = await findParishes(
           center.lat,
           center.lon,
