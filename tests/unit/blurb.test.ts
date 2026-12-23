@@ -1,4 +1,5 @@
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { features } from '@/lib/config/features'
 import {
   BLURBS_PER_HOUR,
   blurbFor,
@@ -49,6 +50,22 @@ describe('passageText', () => {
 })
 
 describe('blurbFor', () => {
+  // Paid AI is off on the site; these tests keep its code working.
+  beforeEach(() => {
+    features.sources.aiBlurbs = true
+  })
+  afterEach(() => {
+    features.sources.aiBlurbs = false
+  })
+
+  it('never asks Claude while aiBlurbs is off, even with a key', async () => {
+    features.sources.aiBlurbs = false
+    const { client, parse } = fakeClient({ parsed_output: { blurb: 'Not this one, please.' } })
+    setBlurbClient(client)
+    expect((await blurbFor('Hebrews 1:7-13'))?.source).toBe('challoner')
+    expect(parse).not.toHaveBeenCalled()
+  })
+
   it('uses Claude’s summary of the Douay–Rheims passage', async () => {
     const { client, parse } = fakeClient({
       parsed_output: { blurb: 'God promises David  a lasting house.' },

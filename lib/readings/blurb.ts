@@ -3,6 +3,7 @@ import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod'
 import { z } from 'zod'
 import { bibleHref, normalizeCitation } from '@/lib/bible/cite'
 import { chapterText } from '@/lib/bible/text'
+import { features } from '@/lib/config/features'
 import { cacheGet, cacheIncr, cacheSet } from '@/lib/utils/cache'
 import written from '@/data/readingBlurbs.json'
 import type { ReadingBlurb } from '@/lib/types'
@@ -10,7 +11,7 @@ import type { ReadingBlurb } from '@/lib/types'
 // A short blurb under each Mass reading and the psalm. The USCCB's text is copyrighted and
 // never read. In order: our own summary written into data/readingBlurbs.json (keyed by the exact
 // citation), one written by Claude from the public-domain Douay–Rheims text we ship (data/bible)
-// when an API key is set, or Challoner's one-line summary of the chapter.
+// when features.sources.aiBlurbs is on (it is off: the API is paid) and a key is set, or Challoner's one-line summary of the chapter.
 // SERVER ONLY.
 
 export const BLURB_MODEL = 'claude-haiku-5-5'
@@ -82,6 +83,7 @@ export async function takeBudget(now = new Date()): Promise<boolean> {
 }
 
 async function askClaude(citation: string, passage: Passage): Promise<string | null> {
+  if (!features.sources.aiBlurbs) return null
   const c = getClient()
   if (!c || !(await takeBudget())) return null
   try {

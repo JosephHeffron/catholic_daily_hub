@@ -101,7 +101,7 @@ export async function readParishSite(parish: Parish, get?: Getter): Promise<Pari
 
 function ttl(status: ParishStatus): number {
   if (status === 'ok' || status === 'no-website') return OK_TTL
-  if (status === 'busy' || status === 'disabled') return BUSY_TTL
+  if (status === 'busy') return BUSY_TTL
   return RETRY_TTL
 }
 
