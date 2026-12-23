@@ -5,6 +5,7 @@ import { useId, useState, useSyncExternalStore, type FormEvent } from 'react'
 import { STATUS_TEXT, formatDate, formatMiles, formatTime } from '@/components/parishText'
 import { parseStored, readStored, setStored, subscribe, useDetails } from '@/lib/parishes/client'
 import { viewParishes, type ParishSort } from '@/lib/parishes/listView'
+import { osmPageUrl } from '@/lib/parishes/osmLink'
 import { PAGE_SIZE, pageCount, readSearchStream } from '@/lib/parishes/searchStream'
 import type { Parish, ParishSearchResult } from '@/lib/parishes/types'
 import ChurchTitle from './ChurchTitle'
@@ -345,6 +346,7 @@ function ParishCard({
   const panelId = useId()
   const [open, setOpen] = useState(initiallyOpen)
   const Heading = headingLevel === 3 ? 'h3' : 'h4'
+  const correctUrl = osmPageUrl(parish.id)
   return (
     <article className="card p-5 sm:p-6">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -393,6 +395,18 @@ function ParishCard({
           Search MassTimes.org
         </a>
       </p>
+      {correctUrl && (
+        <p className="mt-1 text-xs">
+          <a
+            className="text-muted underline hover:no-underline"
+            href={correctUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Correct this church on OpenStreetMap
+          </a>
+        </p>
+      )}
       <div className="mt-4 flex flex-wrap gap-2">
         <button
           type="button"

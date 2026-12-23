@@ -16,6 +16,12 @@ export default function ParishesPage() {
           holy-day times. Save one as your parish and it stays at the top of this page, in this
           browser only.
         </p>
+        <p className="mt-2 text-sm">
+          Something wrong with a church? Use “Correct this church” on its card. Corrections are made
+          on OpenStreetMap, the free public map our list comes from, with a free account there.
+          Adding the church’s denomination and website helps most. A change can take up to a week to
+          show here.
+        </p>
       </PageHeader>
       <ParishFinder />
       <p className="text-xs text-muted">
@@ -28,15 +34,15 @@ export default function ParishesPage() {
         >
           OpenStreetMap contributors
         </a>
-        . Times are read automatically from each parish&apos;s own website by an AI model and can be
-        wrong or out of date; always confirm with the parish. A church missing or wrong?{' '}
+        . Times are read automatically from each parish&apos;s own website and can be wrong or out
+        of date; always confirm with the parish. A church missing?{' '}
         <a
           className="underline hover:no-underline"
           href="https://www.openstreetmap.org/fixthemap"
           target="_blank"
           rel="noreferrer"
         >
-          Fix it on OpenStreetMap
+          Add it on OpenStreetMap
         </a>
         .
       </p>
