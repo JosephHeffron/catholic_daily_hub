@@ -7,13 +7,16 @@ export const ROBOTS_AGENT = 'catholicdailyhub'
 
 type Rule = { allow: boolean; pattern: string }
 
+/** Longer rules are ignored: no real path needs one. */
+const MAX_RULE = 500
+
 function parseGroups(txt: string): { agents: string[]; rules: Rule[] }[] {
   const groups: { agents: string[]; rules: Rule[] }[] = []
   let current: { agents: string[]; rules: Rule[] } | null = null
   let lastWasAgent = false
   for (const rawLine of txt.split(/\r?\n/)) {
     const line = rawLine.replace(/#.*/, '').trim()
-    const m = /^([a-z-]+)\s*:\s*(.*)$/i.exec(line)
+    const m = /^([a-z-]+)\s*:(.*)$/is.exec(line)
     if (!m) continue
     const field = m[1].toLowerCase()
     const value = m[2].trim()
@@ -25,7 +28,8 @@ function parseGroups(txt: string): { agents: string[]; rules: Rule[] }[] {
       current.agents.push(value.toLowerCase())
       lastWasAgent = true
     } else if ((field === 'allow' || field === 'disallow') && current) {
-      if (value) current.rules.push({ allow: field === 'allow', pattern: value })
+      if (value && value.length <= MAX_RULE)
+        current.rules.push({ allow: field === 'allow', pattern: value })
       lastWasAgent = false
     } else {
       lastWasAgent = false
@@ -34,13 +38,24 @@ function parseGroups(txt: string): { agents: string[]; rules: Rule[] }[] {
   return groups
 }
 
+/**
+ * Whether a rule's path matches: `*` is any run of characters and a final `$` the end of the
+ * path. It takes each piece between the stars at its first place after the one before, so it
+ * never has to go back.
+ */
 function matches(pattern: string, path: string): boolean {
   const anchored = pattern.endsWith('$')
-  const body = (anchored ? pattern.slice(0, -1) : pattern)
-    .split('*')
-    .map((s) => s.replace(/[.+?^${}()|[\]\\]/g, '\\$&'))
-    .join('.*')
-  return new RegExp(`^${body}${anchored ? '$' : ''}`).test(path)
+  const [first, ...rest] = (anchored ? pattern.slice(0, -1) : pattern).split('*')
+  if (!path.startsWith(first)) return false
+  let end = first.length
+  if (rest.length === 0) return !anchored || end === path.length
+  const last = anchored ? rest.pop()! : ''
+  for (const piece of rest) {
+    const at = path.indexOf(piece, end)
+    if (at < 0) return false
+    end = at + piece.length
+  }
+  return path.length - last.length >= end && path.endsWith(last)
 }
 
 /** Whether robots.txt lets our agent fetch `path` (path + query). */
