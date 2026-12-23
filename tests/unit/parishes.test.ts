@@ -4,6 +4,7 @@ import type { AddressInfo } from 'node:net'
 import zlib from 'node:zlib'
 import path from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { features } from '@/lib/config/features'
 import { getParishDetails, readParishSite } from '@/lib/parishes/details'
 import {
   churchTitle,
@@ -1347,6 +1348,14 @@ describe('parish details', () => {
     },
   }
 
+  // Paid AI is off on the site; these tests keep its code working.
+  beforeEach(() => {
+    features.sources.parishSchedules = true
+  })
+  afterEach(() => {
+    features.sources.parishSchedules = false
+  })
+
   it('reads the schedule pages, bulletin and news headlines', async () => {
     const { client, parse } = fakeClient({ parsed_output: modelOutput })
     setExtractionClient(client)
@@ -1419,6 +1428,15 @@ describe('parish details', () => {
     ])
     expect(d.bulletinUrl).toBeDefined()
     expect(d.news).toHaveLength(2)
+  })
+
+  it('never asks Claude while parishSchedules is off, even with a key', async () => {
+    features.sources.parishSchedules = false
+    const { client, parse } = fakeClient({ parsed_output: modelOutput })
+    setExtractionClient(client)
+    const d = await readParishSite(parish, fakeSite(sitePages).get)
+    expect(d).toMatchObject({ status: 'ok', method: 'rules' })
+    expect(parse).not.toHaveBeenCalled()
   })
 
   it('without an API key or a readable schedule, still gives the parish, bulletin and news', async () => {

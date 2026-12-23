@@ -34,7 +34,7 @@ Copy .env.example to .env.local and set values for your environment:
 - SOURCE_HOURS_BASE_URL=https://universalis.com
 - SITE_URL= # absolute links in metadata, sitemap and RSS (default https://catholicdailyhub.vercel.app)
 - SENTRY_DSN= # optional; when set, server errors are reported to Sentry (no visitor data)
-- ANTHROPIC_API_KEY= # optional; /parishes reads Mass times, and the readings card writes its blurbs, with Claude (without it: pattern matching for times, Challoner’s chapter summaries for blurbs)
+- ANTHROPIC_API_KEY= # not needed and not used: the features that call the paid Claude API are off in lib/config/features.ts
 
 ## Deploy to Vercel
 
@@ -45,7 +45,7 @@ Copy .env.example to .env.local and set values for your environment:
 
 ### Parish finder (/parishes)
 
-The parish directory comes from OpenStreetMap and needs no setup. To show Mass and confession times, add `ANTHROPIC_API_KEY` (Production and Preview) in Vercel → Project Settings → Environment Variables; the key is optional. Without it, times are picked out of parish pages by simple pattern matching, which is less accurate, and the page says so. Each parish is read at most once a week and new readings are capped at 200 an hour, so the cost stays at a fraction of a cent per parish per week. Set the Upstash variables too, so that cache and cap are shared by all serverless instances.
+The parish directory comes from OpenStreetMap and needs no setup. Mass and confession times are picked out of parish pages by simple pattern matching, which costs nothing; it can be wrong, and the page says so. Reading them with Claude instead is more accurate but uses a paid API, so it is switched off: it needs both `features.sources.parishSchedules` in `lib/config/features.ts` and an `ANTHROPIC_API_KEY`. Set the Upstash variables so that the cache is shared by all serverless instances.
 
 ### Daily refresh (Vercel Cron)
 

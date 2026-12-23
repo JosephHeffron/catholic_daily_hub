@@ -11,7 +11,7 @@ const EnvSchema = z.object({
   SOURCE_READINGS_BASE_URL: z.string().optional().default('https://bible.usccb.org'),
   SOURCE_HOURS_BASE_URL: z.string().optional().default('https://universalis.com'),
   SENTRY_DSN: z.string().optional(),
-  // Parish finder: lets Claude read Mass and confession times from parish websites. Optional.
+  // Unused while the paid Claude features are off (lib/config/features.ts). Optional.
   ANTHROPIC_API_KEY: z.string().optional(),
   // Absolute links (metadata, sitemap, RSS). Defaults to the production address.
   SITE_URL: z.union([z.literal(''), z.string().url()]).optional(),
