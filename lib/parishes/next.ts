@@ -1,4 +1,5 @@
-import { DAYS, type Confession, type Mass, type ParishSchedule } from './schema'
+import { DAYS } from './days'
+import type { Confession, Mass, ParishSchedule } from './schema'
 import type { HolyDay } from '@/lib/utils/holyDays'
 
 // "What's next" at the saved parish, from its weekly schedule. Times are the parish's

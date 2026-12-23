@@ -1,4 +1,4 @@
-import { DAYS } from '@/lib/parishes/schema'
+import { DAYS } from '@/lib/parishes/days'
 import { nextOccurrence } from '@/lib/parishes/next'
 import type { HolyDay } from '@/lib/utils/holyDays'
 

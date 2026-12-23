@@ -29,7 +29,8 @@ let client: ParseClient | null | undefined
 function getClient(): ParseClient | null {
   if (client === undefined)
     client = process.env.ANTHROPIC_API_KEY
-      ? new Anthropic({ maxRetries: 1, timeout: 45_000 })
+      ? // One short try: the route has 60 s in all, and must have time left for ruleExtract.
+        new Anthropic({ maxRetries: 0, timeout: 25_000 })
       : null
   return client
 }

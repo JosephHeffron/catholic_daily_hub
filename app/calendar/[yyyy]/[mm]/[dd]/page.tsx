@@ -13,6 +13,12 @@ function parseDate({ yyyy, mm, dd }: CalendarParams): Date {
 
 export const revalidate = 900
 
+// Built on the first visit, then cached for `revalidate`: without this, Next renders every visit.
+// The Hours links depend on today, so the daily prewarm refreshes the days they change on.
+export function generateStaticParams() {
+  return []
+}
+
 export async function generateMetadata({ params }: { params: Promise<CalendarParams> }) {
   const date = parseDate(await params)
   return {

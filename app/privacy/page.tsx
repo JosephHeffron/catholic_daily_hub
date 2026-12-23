@@ -25,6 +25,10 @@ export default function PrivacyPage() {
           without your IP address.
         </p>
         <p>
+          To prevent overuse, our server counts parish searches and lookups by IP address. Each
+          count expires within an hour.
+        </p>
+        <p>
           To show Mass and confession times, our server reads the parish&apos;s public website and
           sends that page text to Anthropic&apos;s Claude API to pick out the times. Nothing about
           you is sent. &ldquo;My parish&rdquo; is saved only in your browser (localStorage) and you

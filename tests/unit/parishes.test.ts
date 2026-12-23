@@ -1157,6 +1157,47 @@ Disallow: /
     expect(robotsAllows(ours, '/index.php?x=1')).toBe(true)
     expect(robotsAllows('User-agent: *\nDisallow: /', '/')).toBe(false)
   })
+
+  const blocks = (rule: string, path: string) =>
+    !robotsAllows(`User-agent: *\nDisallow: ${rule}`, path)
+
+  it('matches prefixes, wildcards and the end anchor', () => {
+    expect(blocks('/private', '/private/x')).toBe(true)
+    expect(blocks('/private', '/a/private')).toBe(false)
+    expect(blocks('/a*/z', '/abc/z')).toBe(true)
+    expect(blocks('/a*/z', '/abc/y')).toBe(false)
+    expect(blocks('/a*', '/abc')).toBe(true)
+    expect(blocks('/a*$', '/abc')).toBe(true)
+    expect(blocks('/a$', '/a')).toBe(true)
+    expect(blocks('/a$', '/ab')).toBe(false)
+    expect(blocks('/*.php$', '/a.php/b.php')).toBe(true)
+    // The last piece can't overlap the ones before it.
+    expect(blocks('/ab*b$', '/ab')).toBe(false)
+    expect(blocks('/ab*b$', '/abb')).toBe(true)
+    // Regular expression characters are plain text.
+    expect(blocks('/a.c', '/abc')).toBe(false)
+  })
+
+  it('prefers Allow when an Allow and a Disallow rule are equally long', () => {
+    expect(robotsAllows('User-agent: *\nDisallow: /a*\nAllow: /ab', '/abc')).toBe(true)
+  })
+
+  it('ignores rules too long to be real', () => {
+    const long = `/${'a'.repeat(600)}`
+    expect(blocks(long, long)).toBe(false)
+  })
+
+  it('reads any file quickly', () => {
+    const timed = (txt: string, path: string) => {
+      const start = performance.now()
+      robotsAllows(txt, path)
+      return performance.now() - start
+    }
+    const rule = `User-agent: *\nDisallow: /${'*a'.repeat(4)}b`
+    expect(timed(rule, `/${'a'.repeat(200)}`)).toBeLessThan(50)
+    const line = `User-agent: *\nDisallow:${' '.repeat(20_000)}y\u2028z`
+    expect(timed(line, '/')).toBeLessThan(50)
+  })
 })
 
 describe('reading parish pages', () => {
@@ -1173,6 +1214,13 @@ describe('reading parish pages', () => {
     expect(findScheduleLinks(HOME, 'https://stexample.test/')).toEqual([
       'https://stexample.test/mass-times',
       'https://stexample.test/sacraments/reconciliation',
+    ])
+  })
+
+  it('still scores a link with a bad percent sign', () => {
+    const page = '<a href="/100%-mass-times">Mass Times</a>'
+    expect(findScheduleLinks(page, 'https://stexample.test/')).toEqual([
+      'https://stexample.test/100%-mass-times',
     ])
   })
 
@@ -1318,6 +1366,16 @@ describe('parish details', () => {
     expect(site.requested).toContain('https://stexample.test/robots.txt')
     const sent = JSON.stringify((parse.mock.calls[0] as unknown[])[0])
     expect(sent).toContain('Saturday Vigil: 5:00 PM')
+  })
+
+  it('reads a site that has a malformed link', async () => {
+    setExtractionClient(null)
+    const site = fakeSite({
+      'https://badlink.test/': html('<p>Welcome</p><a href="/100%-mass-times">Mass Times</a>'),
+    })
+    const d = await readParishSite({ ...parish, website: 'https://badlink.test/' }, site.get)
+    expect(d.status).toBe('disabled')
+    expect(site.requested).toContain('https://badlink.test/100%-mass-times')
   })
 
   it('respects robots.txt', async () => {
