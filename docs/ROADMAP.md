@@ -279,6 +279,15 @@ Approved by the owner on 2026-12-23 (`docs/owner-requests/2026-12-23.md`).
 - [x] **Unit 109 — Correct this church.** (S)
   - Each card in Find a Parish links to the church's own OpenStreetMap page, where anyone can correct its details or website. It is only a link: nothing is sent or stored.
 
+## Phase 10 — A shorter Today, and a picture a day
+
+Requested by the owner on 2026-12-23 (`docs/owner-requests/2026-12-23.md`).
+
+- [x] **Unit 110 — A shorter Today page.** (M)
+  - Nine links to the main pages sit in the dark section at the top, and the large Explore tiles are gone. The Gospel prayer steps, the Rosary mysteries and all but three headlines fold. On a phone the page went from 12.8 screens to about 8.5.
+- [ ] **Unit 111 — A different picture each day.** (M)
+  - About 60 more public-domain pictures from Wikimedia Commons, a list for each season, rotated daily. Major feasts keep their own.
+
 ## Not planned yet
 
 Each of these has a free version that stores nothing about visitors on our side. None is approved yet; the owner decides.

@@ -115,13 +115,13 @@ Unit tests run with `fetch` stubbed to fail (`vitest.setup.ts`), so a test that 
   - a global `prefers-reduced-motion` rule.
 - **Page titles.** Each page has exactly one `<h1>`, its own title. Most use `components/PageHeader.tsx` (eyebrow, title, gold rule, intro, optional `aside`). The layout's wordmark is a link, not a heading.
 - **`DayCards`, in order:**
-  1. the hero (a dark section with the date, the celebration as the `<h1>`, colour, rank, season and fasting, and the sacred art beside it);
+  1. the hero (a dark section with the date, the celebration as the `<h1>`, colour, rank, season and fasting, on the home page the nine `QUICK_LINKS` of `lib/layout/nav.ts`, and the sacred art beside it);
   2. "The Daily" (readings with the Gospel set apart and "Pray with the Gospel" as an `<h3>` inside the readings section, then the saint and the prayer);
   3. "Your day" (My Parish, Angelus, reminders, plan);
-  4. Explore tiles and a quiz band (home page only);
+  4. a quiz band (home page only);
   5. "More for the day" in CSS columns (`columns-*`, `break-inside-avoid`) so cards of different lengths pack, then `CustomiseCard`.
 
-  The "Pray with the Gospel" step numbers are CSS counters, so they aren't part of each step's text.
+  The "Pray with the Gospel" step numbers are CSS counters, so they aren't part of each step's text. To keep the page short, those steps, the Rosary mysteries and the headlines after the first three are folded in `<details>`; their headings and main buttons always show.
 
 - **The OG image and `/embed/today`** use the same tokens.
 
@@ -141,7 +141,7 @@ Unit tests run with `fetch` stubbed to fail (`vitest.setup.ts`), so a test that 
 
 ## Roadmap
 
-Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, free of charge: no paid service and nothing that needs a payment card without the owner's decision, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Every unit of Phase 1 is done. Phase 2 (parish finder, Units 9–10) is done. Phase 3 (the reliability review, Unit 11) is done. Phase 4 (Units 12–20) covers the look and everyday use, with its own extra rules: offline first, personal data only in `localStorage`, and WCAG AA contrast; they apply to Phase 5 (learning: Units 21–22, Latin; Unit 23, the Bible; Units 24–25, quizzes) and Phase 6 (the Bible book by book: Unit 26, a quiz on one book; Units 27–99, questions for each book) and Phase 7 (parishes and families: Unit 101, the parish embed; Unit 102, the bulletin insert; Unit 103, Sunday prep; Units 104–105, the Advent and Lent plans) too. Phase 8 (Units 106–108) keeps the site fast and free of charge. Phase 9 (Unit 109) links each parish card to its OpenStreetMap page. Phases 6 to 9 are done: every unit in the roadmap is ticked, and only "Not planned yet" (what needs a decision first) is open. Content work since then (our own reading summaries, Gospel reflections and questions, saint write-ups, history by month) has gone in as separate PRs outside the roadmap; their descriptions say what each covers.
+Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Its ground rules (no copyrighted text, free of charge: no paid service and nothing that needs a payment card without the owner's decision, adapters never throw, CI green, new cards checked against real data on the Vercel preview) apply to every change. Every unit of Phase 1 is done. Phase 2 (parish finder, Units 9–10) is done. Phase 3 (the reliability review, Unit 11) is done. Phase 4 (Units 12–20) covers the look and everyday use, with its own extra rules: offline first, personal data only in `localStorage`, and WCAG AA contrast; they apply to Phase 5 (learning: Units 21–22, Latin; Unit 23, the Bible; Units 24–25, quizzes) and Phase 6 (the Bible book by book: Unit 26, a quiz on one book; Units 27–99, questions for each book) and Phase 7 (parishes and families: Unit 101, the parish embed; Unit 102, the bulletin insert; Unit 103, Sunday prep; Units 104–105, the Advent and Lent plans) too. Phase 8 (Units 106–108) keeps the site fast and free of charge. Phase 9 (Unit 109) links each parish card to its OpenStreetMap page. Phases 6 to 9 are done. Phase 10 shortens the Today page (Unit 110, done) and adds a picture for each day (Unit 111). "Not planned yet" lists what needs a decision first. Content work since then (our own reading summaries, Gospel reflections and questions, saint write-ups, history by month) has gone in as separate PRs outside the roadmap; their descriptions say what each covers.
 
 ## Repo conventions / gotchas
 

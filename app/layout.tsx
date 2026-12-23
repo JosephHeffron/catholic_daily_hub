@@ -99,8 +99,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </main>
           <footer className="bg-night text-night-fg print:hidden">
             <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
-              <div className="grid gap-10 md:grid-cols-[1.4fr_repeat(4,1fr)]">
-                <div>
+              <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-[1.4fr_repeat(4,1fr)] md:gap-10">
+                <div className="col-span-2 md:col-span-1">
                   <p className="font-serif text-2xl font-semibold">{SITE_NAME}</p>
                   <p className="mt-2 max-w-xs text-sm text-night-soft">
                     Pray, learn, and live the liturgical day.

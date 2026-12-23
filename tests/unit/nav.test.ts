@@ -1,11 +1,12 @@
 import { describe, it, expect } from 'vitest'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { FOOTER, NAV, isActive, type NavLink } from '@/lib/layout/nav'
+import { FOOTER, NAV, QUICK_LINKS, isActive, type NavLink } from '@/lib/layout/nav'
 
 const links: NavLink[] = [
   ...NAV.flatMap((e) => ('items' in e ? e.items : [e])),
   ...FOOTER.flatMap((g) => g.items),
+  ...QUICK_LINKS,
 ]
 
 describe('site navigation', () => {
@@ -29,6 +30,11 @@ describe('site navigation', () => {
       'Saints',
       'Find a Parish',
     ])
+  })
+
+  it('puts nine different pages on Today’s first screen', () => {
+    expect(new Set(QUICK_LINKS.map((l) => l.href)).size).toBe(9)
+    expect(QUICK_LINKS.map((l) => l.href)).not.toContain('/')
   })
 
   it('marks a section active on its sub-pages, and Today only on the home page', () => {
