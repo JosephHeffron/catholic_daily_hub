@@ -102,6 +102,24 @@ describe('the shared cache', () => {
     expect(warn).toHaveBeenCalledWith(expect.stringMatching(/^\[cache\]/))
   })
 
+  it('keeps the key out of its warning, even when the error repeats it', async () => {
+    vi.stubEnv('UPSTASH_REDIS_REST_URL', 'https://r.example.test')
+    vi.stubEnv('UPSTASH_REDIS_REST_TOKEN', 'secret')
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    const { cacheIncr } = await import('@/lib/utils/cache')
+    const key = 'counter:192.0.2.7:hour'
+    // Upstash's client adds the command it sent to some of its errors.
+    for (const message of [`ERR limit, command was: [["incr","${key}"]]`, `ERR limit on ${key}`]) {
+      exec.mockImplementationOnce(() => {
+        throw new Error(message)
+      })
+      await cacheIncr(key, 60)
+      const logged = String(warn.mock.lastCall)
+      expect(logged).toContain('ERR limit')
+      expect(logged).not.toContain('192.0.2.7')
+    }
+  })
+
   it('counts in memory without Redis', async () => {
     for (const name of [
       'UPSTASH_REDIS_REST_URL',

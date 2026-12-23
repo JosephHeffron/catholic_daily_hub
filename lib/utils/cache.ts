@@ -75,9 +75,11 @@ export async function cacheIncr(key: string, ttlSeconds: number): Promise<number
         .exec<[number, 0 | 1]>()
       return n
     } catch (err) {
-      console.warn(
-        `[cache] counter ${key} fell back to memory: ${err instanceof Error ? err.message : String(err)}`,
-      )
+      // Never the key, which can identify a visitor. Upstash ends some errors with the command.
+      const reason = (err instanceof Error ? err.message : String(err))
+        .split(', command was:')[0]
+        .replaceAll(key, '[key]')
+      console.warn(`[cache] a counter fell back to memory: ${reason}`)
     }
   }
   const now = Date.now()
