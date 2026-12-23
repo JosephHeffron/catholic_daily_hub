@@ -6,6 +6,7 @@ Each unit is one branch and one PR. Tick a unit when its PR merges. The reasons 
 
 - **Copyright:** show references, headlines, links and our own writing only. Never republish copyrighted verse text, bios or articles. Open-licence summaries (such as Wikipedia, CC BY-SA) must show attribution and a link.
 - **Fallbacks:** adapters never throw. If a source is down, the card shows a fallback with `restricted: true` and the site still renders.
+- **Free of charge:** no paid service, and nothing that needs a payment card, without the owner's decision. The site runs within the free plans of Vercel and Upstash, so new work also has to be light on them.
 - **Checks:** CI (lint, typecheck, test, build) must pass, and new cards are checked against real data on the Vercel preview before merging.
 
 ## Phase 1 — Owner requests (2026-12)
@@ -261,8 +262,20 @@ Requested by the owner on 2026-12-18 (`docs/owner-requests/2026-12-18.md`). The 
   - `/plans` and `/plans/[id]`: each day of the season has a prayer, a Bible chapter, a line of our own and a quiz link. A day is ticked off in `localStorage`, and Today links to the day during the season.
 - [x] **Unit 105 — The Lent plan.** (S) Ash Wednesday to Holy Saturday, with the fasting days marked.
 
+## Phase 8 — Fast and free
+
+Requested by the owner on 2026-12-23 (`docs/owner-requests/2026-12-23.md`).
+
+- [ ] **Unit 106 — The Phase 8 roadmap.** (S) This section, the free-of-charge rule and the owner's request.
+- [ ] **Unit 107 — No paid Claude API.** (S)
+  - `parishSchedules` and `aiBlurbs` are off in `lib/config/features.ts`, even with a key set. Mass times come from the pattern rules, and readings without our own summary use Challoner's.
+- [ ] **Unit 108 — Fast first visits.** (S)
+  - The readings adapter uses the saved citations first and asks USCCB, once, only for dates outside the table. Before, a first visit to a date waited about 3 seconds for USCCB's bot check.
+
 ## Not planned yet
 
-- **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation, so it needs an architecture decision first.
-- **Weekly email digest.** Needs an email provider and subscriber storage, so an architecture decision first.
-- **Times submitted by visitors or parishes.** Needs storage and moderation.
+Each of these has a free version that stores nothing about visitors on our side. None is approved yet; the owner decides.
+
+- **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation. Free version: a private prayer list, saved only in the visitor's browser.
+- **Weekly email digest.** Needs an email provider, subscriber storage and probably a paid domain. Free version: a calendar subscription (feasts, holy days and fasting days) for Apple, Google and Outlook calendars.
+- **Times submitted by visitors or parishes.** Needs storage and moderation. Free version: a link on each parish card to the church's OpenStreetMap page, where anyone can correct its details or website.
