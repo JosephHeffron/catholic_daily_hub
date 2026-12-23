@@ -147,6 +147,7 @@ Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked w
 
 - Use `next.config.mjs` only; `next.config.ts` is gitignored to keep it from coming back.
 - `proxy.ts` (Next 16's name for middleware) rate-limits `/api/*` per IP when `RATE_LIMIT` is set; in-memory only, so limits are per serverless instance.
+- Never log a cache key (`lib/utils/cache.ts`): some hold a visitor's IP address.
 - Route `params` are a `Promise` in Next 16 — `await params` in pages and `generateMetadata`.
 - `next-env.d.ts` is generated and gitignored; `npm run typecheck` regenerates it via `next typegen`.
 - npm 10 crashes resolving the dependency tree (`Cannot read properties of null (reading 'edgesOut')`); regenerate `package-lock.json` with `npx npm@11 install` if that happens. `npm ci` with npm 10 works fine.
