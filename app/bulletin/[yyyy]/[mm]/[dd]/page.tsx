@@ -51,6 +51,11 @@ const celebration = (day: MonthDay) =>
 
 export const revalidate = 86400
 
+// Built on the first visit, then cached for `revalidate`: without this, Next renders every visit.
+export function generateStaticParams() {
+  return []
+}
+
 export async function generateMetadata({ params }: { params: Promise<BulletinParams> }) {
   const date = parse(await params)
   const { sunday } = bulletinWeek(date)

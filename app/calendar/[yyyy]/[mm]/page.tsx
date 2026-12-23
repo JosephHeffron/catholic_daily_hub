@@ -32,6 +32,11 @@ const monthName = (year: number, month: number) =>
 
 export const revalidate = 900
 
+// Built on the first visit, then cached for `revalidate`: without this, Next renders every visit.
+export function generateStaticParams() {
+  return []
+}
+
 export async function generateMetadata({ params }: { params: Promise<MonthParams> }) {
   const { year, month } = parse(await params)
   return {
