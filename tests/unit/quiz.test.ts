@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { POST as check } from '@/app/api/quiz/check/route'
 import { bookBySlug } from '@/lib/bible/books'
 import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Answered } from '@/lib/quiz/attempt'
@@ -15,6 +15,8 @@ import {
 import { cellOrder, dailyCategory, dailyQuiz } from '@/lib/quiz/daily'
 import { CATEGORIES, CATEGORY_IDS } from '@/lib/quiz/meta'
 import { longDate, parseScore, percent, performance, scorePath } from '@/lib/quiz/share'
+import { todaysQuestions } from '@/lib/quiz/today'
+import { cacheSet } from '@/lib/utils/cache'
 import { addDays, parseYMD } from '@/lib/utils/date'
 import { latinBySlug } from '@/lib/utils/latin'
 import { ROSARY_SETS } from '@/lib/utils/rosary'
@@ -261,6 +263,44 @@ describe('dailyQuiz', () => {
       for (let l = 1; l <= 5; l++)
         counts.set(dailyCategory(k, l), (counts.get(dailyCategory(k, l)) ?? 0) + 1)
     expect([...counts.values()]).toEqual(Array(8).fill(50))
+  })
+})
+
+describe('todaysQuestions', () => {
+  const tz = process.env.TZ
+  afterEach(() => {
+    vi.useRealTimers()
+    process.env.TZ = tz
+    if (tz === undefined) delete process.env.TZ
+  })
+  const at = async (iso: string) => {
+    vi.setSystemTime(new Date(iso))
+    const { date, questions } = await todaysQuestions()
+    return { date, ids: questions.map((q) => q.id) }
+  }
+
+  it('changes at midnight Eastern, whatever time zone the server runs in', async () => {
+    vi.useFakeTimers({ toFake: ['Date'] })
+    const day = { date: '2027-03-01', ids: dailyQuiz(parseYMD(2027, 3, 1)).ids }
+    const next = { date: '2027-03-02', ids: dailyQuiz(parseYMD(2027, 3, 2)).ids }
+    for (const zone of ['UTC', 'Asia/Tokyo', 'America/Los_Angeles']) {
+      process.env.TZ = zone
+      expect(await at('2027-03-01T05:00:01Z'), zone).toEqual(day)
+      expect(await at('2027-03-02T04:59:59Z'), zone).toEqual(day)
+      expect(await at('2027-03-02T05:00:01Z'), zone).toEqual(next)
+    }
+  })
+
+  it('keeps the day’s saved questions when the bank changes', async () => {
+    vi.useFakeTimers({ toFake: ['Date'] })
+    vi.setSystemTime(new Date('2027-04-10T16:00:00Z'))
+    // What an older bank chose that day.
+    const saved = dailyQuiz(parseYMD(2027, 4, 11)).ids
+    await cacheSet('quiz:daily:2027-04-10', saved, 3600)
+    expect(await at('2027-04-10T16:00:00Z')).toEqual({ date: '2027-04-10', ids: saved })
+    // A saved question that has since been removed can't be asked.
+    await cacheSet('quiz:daily:2027-04-10', [...saved.slice(1), 'bible-removed'], 3600)
+    expect((await at('2027-04-10T16:00:00Z')).ids).toEqual(dailyQuiz(parseYMD(2027, 4, 10)).ids)
   })
 })
 
