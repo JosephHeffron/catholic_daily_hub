@@ -26,3 +26,35 @@ test('dated pages still refuse bad dates and move on to Sunday', async ({ reques
       expect(res.headers()['location']).toBe(`/${section}/2026/12/27`)
     }
 })
+
+test('pages name no framework and connect only to us and Wikimedia', async ({ request }) => {
+  for (const path of ['/', '/serwist/sw.js']) {
+    const headers = (await request.get(path)).headers()
+    expect(headers['x-powered-by'], path).toBeUndefined()
+    expect(headers['content-security-policy'], path).toContain(
+      "connect-src 'self' https://upload.wikimedia.org;",
+    )
+  }
+})
+
+test('the sacred art loads through the service worker', async ({ page, context }) => {
+  const pixel = Buffer.from(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg==',
+    'base64',
+  )
+  const byWorker: boolean[] = []
+  // On the context, not the page: only this sees the requests the worker makes.
+  await context.route('https://upload.wikimedia.org/**', (route) => {
+    byWorker.push(route.request().serviceWorker() !== null)
+    return route.fulfill({ status: 200, contentType: 'image/png', body: pixel })
+  })
+  await page.goto('/offline')
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null)
+  await page.goto('/calendar/2026/12/25')
+  const img = page.locator('[data-card="art"]').getByRole('img')
+  await img.scrollIntoViewIfNeeded()
+  await expect
+    .poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth))
+    .toBe(1)
+  expect(byWorker).toContain(true)
+})

@@ -3,6 +3,8 @@ import { withSerwist } from '@serwist/turbopack'
 const isDev = process.env.NODE_ENV !== 'production'
 
 // 'unsafe-eval' is only needed by the dev server (React Refresh), never in production.
+// connect-src: the browser calls only our own API, but the service worker fetches Wikimedia's
+// images (sacred art) itself, and a worker's fetches count as connections.
 // 'unsafe-inline' stays in script-src on purpose: a per-request nonce would make every static page dynamic.
 const csp = `
 default-src 'self';
@@ -10,7 +12,7 @@ script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''};
 style-src 'self' 'unsafe-inline';
 img-src 'self' blob: data: https:;
 font-src 'self' data:;
-connect-src 'self' https:;
+connect-src 'self' https://upload.wikimedia.org;
 frame-ancestors 'none';
 base-uri 'self';
 form-action 'self';
@@ -26,6 +28,7 @@ const embedCsp =
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  poweredByHeader: false,
   // Exact hosts only: a wildcard lets anyone use the image optimizer as an open proxy.
   // Sacred art (lib/utils/art.ts) comes from Wikimedia Commons. It is rendered unoptimized,
   // so the visitor's browser loads Wikimedia's own thumbnail; this keeps the optimizer
