@@ -387,8 +387,11 @@ function quarters(b: Box): Box[] {
   ]
 }
 
-/** A tagged Catholic church, or an untagged place of worship that calls itself Catholic. */
-function keepBackupHit(el: OsmElement | null): el is OsmElement {
+/**
+ * A tagged Catholic church, or an untagged place of worship that calls itself Catholic. The
+ * backup search and `getParish` share this rule, so every church a search lists can be opened.
+ */
+function isListedChurch(el: OsmElement | null): el is OsmElement {
   if (!el?.tags) return false
   if (isCatholicPlace(el.tags, `${el.type}-${el.id}`)) return true
   return (
@@ -463,7 +466,7 @@ export async function nominatimSearch(
       if (!Array.isArray(hits)) throw new Error('nominatim: unexpected response')
       answered++
       for (const el of (hits as NominatimHit[]).map(fromNominatim)) {
-        if (keepBackupHit(el)) elements.set(`${el.type}-${el.id}`, el)
+        if (isListedChurch(el)) elements.set(`${el.type}-${el.id}`, el)
       }
       if (depth > 0 && hits.length >= NOMINATIM_LIMIT)
         queue.push(...quarters(box).map((b) => ({ q, box: b, depth: depth - 1 })))
@@ -603,7 +606,7 @@ export async function getParish(id: string): Promise<Parish | null> {
   const cached = await cacheGet<Parish | { none: true }>(key)
   if (cached) return 'none' in cached ? null : cached
   const el = await lookupElement(id)
-  const parish = el?.tags && isCatholicPlace(el.tags, id) ? toParish(el) : null
+  const parish = isListedChurch(el) ? toParish(el) : null
   await cacheSet(key, parish ?? { none: true }, parish ? PARISH_TTL : 24 * 3600)
   return parish
 }
