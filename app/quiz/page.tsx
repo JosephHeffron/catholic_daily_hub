@@ -1,12 +1,11 @@
 import Link from 'next/link'
 import PageHeader from '@/components/PageHeader'
 import DailyQuiz from '@/components/DailyQuiz'
-import { publicQuestion, questionById, type Question } from '@/lib/quiz/bank'
-import { dailyQuiz } from '@/lib/quiz/daily'
+import { publicQuestion } from '@/lib/quiz/bank'
 import { longDate } from '@/lib/quiz/share'
+import { todaysQuestions } from '@/lib/quiz/today'
 import { siteUrl } from '@/lib/config/site'
-import { cacheGet, cacheSet } from '@/lib/utils/cache'
-import { todayInZone } from '@/lib/utils/date'
+import { siteTimeZone } from '@/lib/utils/date'
 
 export const revalidate = 900
 
@@ -14,22 +13,6 @@ export const metadata = {
   title: 'Daily Catholic Quiz — Catholic Daily Hub',
   description:
     'Five questions a day on the Bible, the saints, prayers, Church history and more, from easy to very hard.',
-}
-
-/**
- * Today's questions. The assignment is a pure function of the date, and is also cached for
- * two days (in Redis when configured), so a deploy that adds questions mid-day doesn't change it.
- */
-async function todaysQuestions(): Promise<{ date: string; questions: Question[] }> {
-  const quiz = dailyQuiz(todayInZone())
-  const key = `quiz:daily:${quiz.date}`
-  const cached = await cacheGet<string[]>(key).catch(() => null)
-  const fromCache = cached?.map(questionById)
-  if (fromCache && fromCache.length === 5 && fromCache.every((q) => q !== null)) {
-    return { date: quiz.date, questions: fromCache as Question[] }
-  }
-  await cacheSet(key, quiz.ids, 2 * 24 * 3600).catch(() => {})
-  return { date: quiz.date, questions: quiz.ids.map((id) => questionById(id) as Question) }
 }
 
 export default async function QuizPage() {
@@ -46,7 +29,13 @@ export default async function QuizPage() {
           .
         </p>
       </PageHeader>
-      <DailyQuiz date={date} questions={questions.map(publicQuestion)} shareUrl={siteUrl()} />
+      <DailyQuiz
+        key={date}
+        date={date}
+        timeZone={siteTimeZone()}
+        questions={questions.map(publicQuestion)}
+        shareUrl={siteUrl()}
+      />
     </div>
   )
 }

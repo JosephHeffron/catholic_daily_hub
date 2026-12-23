@@ -2,7 +2,8 @@
 
 import Image from 'next/image'
 import Link from 'next/link'
-import { useState, useSyncExternalStore } from 'react'
+import { useRouter } from 'next/navigation'
+import { useEffect, useState, useSyncExternalStore } from 'react'
 import QuizQuestion, { checkAnswer } from '@/components/QuizQuestion'
 import QuizRecap from '@/components/QuizRecap'
 import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Attempt } from '@/lib/quiz/attempt'
@@ -10,6 +11,7 @@ import type { PublicQuestion } from '@/lib/quiz/meta'
 import { longDate, percent, performance, scorePath } from '@/lib/quiz/share'
 import { createStoredValue } from '@/lib/storedValue'
 import { copyText } from '@/lib/clipboard'
+import { toISODate, todayInZone } from '@/lib/utils/date'
 
 const attemptStore = createStoredValue<Attempt | null>(ATTEMPT_KEY, null, {
   parse: (raw) => parseAttempt(JSON.parse(raw)),
@@ -25,19 +27,45 @@ const useHydrated = () =>
   )
 
 /**
+ * Loads the new day's quiz when the visitor comes back to a page left open since an earlier
+ * day, so that everyone answers the same questions. Never while they are looking at it.
+ */
+function useTodaysQuiz(date: string, timeZone: string) {
+  const router = useRouter()
+  useEffect(() => {
+    const check = () => {
+      if (document.visibilityState !== 'visible' || !navigator.onLine) return
+      if (toISODate(todayInZone(timeZone)) !== date) router.refresh()
+    }
+    document.addEventListener('visibilitychange', check)
+    window.addEventListener('pageshow', check)
+    return () => {
+      document.removeEventListener('visibilitychange', check)
+      window.removeEventListener('pageshow', check)
+    }
+  }, [date, timeZone, router])
+}
+
+/**
  * Today's five questions (Unit 24). The attempt is saved after every answer, so a refresh
  * resumes it, an answered question stays answered, and the finished result stays for the day.
  */
-/** `shareUrl` is the site's origin; the shared link is its score page (`scorePath`). */
+/**
+ * `shareUrl` is the site's origin; the shared link is its score page (`scorePath`). `timeZone`
+ * is the site's, which decides the day. The page keys this by date, so a new day starts afresh.
+ */
 export default function DailyQuiz({
   date,
+  timeZone,
   questions,
   shareUrl,
 }: {
   date: string
+  timeZone: string
   questions: PublicQuestion[]
   shareUrl: string
 }) {
+  useTodaysQuiz(date, timeZone)
   const hydrated = useHydrated()
   const stored = attemptStore.useValue()
   const ids = questions.map((q) => q.id)
