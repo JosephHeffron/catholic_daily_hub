@@ -1,5 +1,5 @@
 {
-  "_note": "Unit 19. Hand-chosen public-domain paintings from Wikimedia Commons. Feasts are keyed by romcal key, seasons by liturgicalSeasonForDate. src is a Wikimedia thumbnail loaded by the visitor's browser; width/height are its pixel size. Alt text is our own.",
+  "_note": "Units 19 and 111. Hand-chosen public-domain pictures from Wikimedia Commons. Feasts are keyed by romcal key; each season (liturgicalSeasonForDate) has a list, one picture a day. src is a Wikimedia thumbnail loaded by the visitor's browser; width/height are its pixel size. year is left out when the Commons page gives none. Alt text is our own.",
   "feasts": {
     "christmas": {
       "title": "Adoration of the Shepherds",
@@ -278,71 +278,783 @@
     }
   },
   "seasons": {
-    "Advent": {
-      "title": "The Sermon of Saint John the Baptist",
-      "artist": "Pieter Bruegel the Elder",
-      "year": "1566",
-      "licence": "Public domain",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg/960px-Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
-      "width": 960,
-      "height": 571,
-      "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
-      "alt": "A great crowd gathers at the edge of a forest to hear John the Baptist preach."
-    },
-    "Christmas": {
-      "title": "The Nativity",
-      "artist": "Giotto",
-      "year": "c. 1305",
-      "licence": "Public domain",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Giotto_-_Scrovegni_-_-17-_-_Nativity%2C_Birth_of_Jesus.jpg",
-      "width": 960,
-      "height": 970,
-      "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-17-_-_Nativity,_Birth_of_Jesus.jpg",
-      "alt": "Mary lays the newborn Jesus in the manger under a rocky shelter, with angels above and shepherds and their sheep nearby."
-    },
-    "Lent": {
-      "title": "The Return of the Prodigal Son",
-      "artist": "Rembrandt",
-      "year": "c. 1668",
-      "licence": "Public domain",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/960px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
-      "width": 960,
-      "height": 1253,
-      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
-      "alt": "The father embraces his ragged son, who kneels before him, while the elder brother watches."
-    },
-    "Triduum": {
-      "title": "The Lamentation",
-      "artist": "Giotto",
-      "year": "c. 1305",
-      "licence": "Public domain",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29_adj.jpg/960px-Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29_adj.jpg",
-      "width": 960,
-      "height": 888,
-      "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg",
-      "alt": "Mary holds the body of her dead Son while the disciples mourn around him and angels weep in the sky."
-    },
-    "Easter": {
-      "title": "Noli me tangere",
-      "artist": "Fra Angelico",
-      "year": "1440–1442",
-      "licence": "Public domain",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Noli_me_tangere%2C_fresco_by_Fra_Angelico.jpg",
-      "width": 960,
-      "height": 1271,
-      "page": "https://commons.wikimedia.org/wiki/File:Noli_me_tangere,_fresco_by_Fra_Angelico.jpg",
-      "alt": "The risen Christ, holding a hoe, meets Mary Magdalene in a garden of flowers outside the empty tomb."
-    },
-    "Ordinary Time": {
-      "title": "Christ in the Storm on the Sea of Galilee",
-      "artist": "Rembrandt",
-      "year": "1633",
-      "licence": "Public domain",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg/960px-Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
-      "width": 960,
-      "height": 1193,
-      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
-      "alt": "The disciples struggle with the sail and the rudder as a great wave lifts their boat; Christ is woken at the stern."
-    }
+    "Advent": [
+      {
+        "title": "The Sermon of Saint John the Baptist",
+        "artist": "Pieter Bruegel the Elder",
+        "year": "1566",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg/960px-Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 571,
+        "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
+        "alt": "A great crowd gathers at the edge of a forest to hear John the Baptist preach."
+      },
+      {
+        "title": "The Annunciation",
+        "artist": "Robert Campin",
+        "year": "1415–1425",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Robert_Campin_006.jpg/960px-Robert_Campin_006.jpg",
+        "width": 960,
+        "height": 926,
+        "page": "https://commons.wikimedia.org/wiki/File:Robert_Campin_006.jpg",
+        "alt": "In a homely room, Gabriel kneels by a round table while Mary, in red, is still reading her book."
+      },
+      {
+        "title": "The Cestello Annunciation",
+        "artist": "Sandro Botticelli",
+        "year": "1489–1490",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Botticelli%2C_annunciazione_di_cestello_02.jpg/960px-Botticelli%2C_annunciazione_di_cestello_02.jpg",
+        "width": 960,
+        "height": 904,
+        "page": "https://commons.wikimedia.org/wiki/File:Botticelli,_annunciazione_di_cestello_02.jpg",
+        "alt": "Gabriel kneels and raises his hand to Mary, who bends towards him; a slender tree stands beyond the doorway."
+      },
+      {
+        "title": "The Annunciation",
+        "artist": "Leonardo da Vinci",
+        "year": "1472",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg/960px-Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 435,
+        "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg",
+        "alt": "In a walled garden, Gabriel kneels among the flowers with a lily before Mary at her reading desk."
+      },
+      {
+        "title": "The Census at Bethlehem",
+        "artist": "Pieter Bruegel the Elder",
+        "year": "1566",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Pieter_Bruegel_der_%C3%84ltere_-_Volksz%C3%A4hlung_zu_Bethlehem.jpg/960px-Pieter_Bruegel_der_%C3%84ltere_-_Volksz%C3%A4hlung_zu_Bethlehem.jpg",
+        "width": 960,
+        "height": 665,
+        "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_der_%C3%84ltere_-_Volksz%C3%A4hlung_zu_Bethlehem.jpg",
+        "alt": "In a snowy village crowded with people, Mary rides a donkey led by Joseph towards the inn to be counted."
+      },
+      {
+        "title": "The Dream of Saint Joseph",
+        "artist": "Philippe de Champaigne",
+        "year": "1642–1643",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Philippe_de_Champaigne_%281602-1674%29_-_The_Dream_of_Saint_Joseph_-_NG6276_-_National_Gallery.jpg/960px-Philippe_de_Champaigne_%281602-1674%29_-_The_Dream_of_Saint_Joseph_-_NG6276_-_National_Gallery.jpg",
+        "width": 960,
+        "height": 1303,
+        "page": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_(1602-1674)_-_The_Dream_of_Saint_Joseph_-_NG6276_-_National_Gallery.jpg",
+        "alt": "Joseph sleeps in his chair, his tools at his feet, as an angel above him points to Mary at prayer."
+      },
+      {
+        "title": "Virgin Annunciate",
+        "artist": "Antonello da Messina",
+        "year": "1475",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Virgin_Annunciate_%28by_Antonello_da_Messina%29_-_Galleria_Regionale_della_Sicilia%2C_Palermo.jpg/960px-Virgin_Annunciate_%28by_Antonello_da_Messina%29_-_Galleria_Regionale_della_Sicilia%2C_Palermo.jpg",
+        "width": 960,
+        "height": 1251,
+        "page": "https://commons.wikimedia.org/wiki/File:Virgin_Annunciate_(by_Antonello_da_Messina)_-_Galleria_Regionale_della_Sicilia,_Palermo.jpg",
+        "alt": "Mary, in a blue veil, looks up from her book with one hand raised, as if the angel stood before her."
+      },
+      {
+        "title": "The Annunciation",
+        "artist": "Henry Ossawa Tanner",
+        "year": "1898",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Annunciation%2C_Philadelphia_Museum_of_Art%2C_W1899-1-1-pma%2C_by_Henry_Ossawa_Tanner.jpg/960px-The_Annunciation%2C_Philadelphia_Museum_of_Art%2C_W1899-1-1-pma%2C_by_Henry_Ossawa_Tanner.jpg",
+        "width": 960,
+        "height": 770,
+        "page": "https://commons.wikimedia.org/wiki/File:The_Annunciation,_Philadelphia_Museum_of_Art,_W1899-1-1-pma,_by_Henry_Ossawa_Tanner.jpg",
+        "alt": "Mary, a young girl sitting on her bed, looks towards the angel, who appears as a column of golden light."
+      },
+      {
+        "title": "The Visitation",
+        "artist": "Domenico Ghirlandaio",
+        "year": "1491",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/La_Visitation_avec_Marie-Jacobie_et_Marie-Salom%C3%A9_-_Domenico_Ghirlandaio_-_Mus%C3%A9e_du_Louvre_Peintures_INV_297_%3B_MR_240.jpg/960px-La_Visitation_avec_Marie-Jacobie_et_Marie-Salom%C3%A9_-_Domenico_Ghirlandaio_-_Mus%C3%A9e_du_Louvre_Peintures_INV_297_%3B_MR_240.jpg",
+        "width": 960,
+        "height": 987,
+        "page": "https://commons.wikimedia.org/wiki/File:La_Visitation_avec_Marie-Jacobie_et_Marie-Salom%C3%A9_-_Domenico_Ghirlandaio_-_Mus%C3%A9e_du_Louvre_Peintures_INV_297_;_MR_240.jpg",
+        "alt": "Elizabeth kneels to greet Mary, who bends to embrace her, with two women standing on either side."
+      }
+    ],
+    "Christmas": [
+      {
+        "title": "The Nativity",
+        "artist": "Giotto",
+        "year": "c. 1305",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Giotto_-_Scrovegni_-_-17-_-_Nativity%2C_Birth_of_Jesus.jpg",
+        "width": 960,
+        "height": 970,
+        "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-17-_-_Nativity,_Birth_of_Jesus.jpg",
+        "alt": "Mary lays the newborn Jesus in the manger under a rocky shelter, with angels above and shepherds and their sheep nearby."
+      },
+      {
+        "title": "Adoration of the Shepherds",
+        "artist": "Giorgione",
+        "year": "1505–1510",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Giorgione_-_Adoration_of_the_Shepherds_-_National_Gallery_of_Art.jpg/960px-Giorgione_-_Adoration_of_the_Shepherds_-_National_Gallery_of_Art.jpg",
+        "width": 960,
+        "height": 785,
+        "page": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Adoration_of_the_Shepherds_-_National_Gallery_of_Art.jpg",
+        "alt": "Two shepherds bow before the Child lying on the ground at the mouth of a cave, with Mary and Joseph in prayer."
+      },
+      {
+        "title": "Adoration of the Magi",
+        "artist": "Sandro Botticelli",
+        "year": "c. 1474–1476",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Botticelli_-_Adoration_of_the_Magi_%28Zanobi_Altar%29_-_Uffizi.jpg/960px-Botticelli_-_Adoration_of_the_Magi_%28Zanobi_Altar%29_-_Uffizi.jpg",
+        "width": 960,
+        "height": 782,
+        "page": "https://commons.wikimedia.org/wiki/File:Botticelli_-_Adoration_of_the_Magi_(Zanobi_Altar)_-_Uffizi.jpg",
+        "alt": "The Magi and their followers gather below Mary and the Child, who sit under the roof of a ruined building."
+      },
+      {
+        "title": "The Nativity at Night",
+        "artist": "Geertgen tot Sint Jans",
+        "year": "1490",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Geertgen_tot_Sint_Jans%2C_The_Nativity_at_Night%2C_c_1490.jpg/960px-Geertgen_tot_Sint_Jans%2C_The_Nativity_at_Night%2C_c_1490.jpg",
+        "width": 960,
+        "height": 1300,
+        "page": "https://commons.wikimedia.org/wiki/File:Geertgen_tot_Sint_Jans,_The_Nativity_at_Night,_c_1490.jpg",
+        "alt": "In the dark stable, light from the Child in the manger shines on the faces of Mary and the angels."
+      },
+      {
+        "title": "Mystic Nativity",
+        "artist": "Sandro Botticelli",
+        "year": "1500",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Mystic_Nativity%2C_Sandro_Botticelli.jpg/960px-Mystic_Nativity%2C_Sandro_Botticelli.jpg",
+        "width": 960,
+        "height": 1390,
+        "page": "https://commons.wikimedia.org/wiki/File:Mystic_Nativity,_Sandro_Botticelli.jpg",
+        "alt": "Angels dance in a ring in the sky above the stable, where Mary kneels to the Child, and embrace people below."
+      }
+    ],
+    "Lent": [
+      {
+        "title": "The Return of the Prodigal Son",
+        "artist": "Rembrandt",
+        "year": "c. 1668",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/960px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 1253,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+        "alt": "The father embraces his ragged son, who kneels before him, while the elder brother watches."
+      },
+      {
+        "title": "The Denial of Saint Peter",
+        "artist": "Rembrandt",
+        "year": "1660",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Rembrandt_Harmensz._van_Rijn_012.jpg/960px-Rembrandt_Harmensz._van_Rijn_012.jpg",
+        "width": 960,
+        "height": 878,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_012.jpg",
+        "alt": "A servant girl holds a candle to Peter’s face as he denies knowing Christ, who looks back from the shadows."
+      },
+      {
+        "title": "Moses with the Tablets of the Law",
+        "artist": "Rembrandt",
+        "year": "1659",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rembrandt_Harmensz._van_Rijn_079.jpg/960px-Rembrandt_Harmensz._van_Rijn_079.jpg",
+        "width": 960,
+        "height": 1261,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_079.jpg",
+        "alt": "Moses lifts the dark stone tablets of the commandments high above his head."
+      },
+      {
+        "title": "Agnus Dei",
+        "artist": "Francisco de Zurbarán",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Francisco_de_Zurbar%C3%A1n_006.jpg/960px-Francisco_de_Zurbar%C3%A1n_006.jpg",
+        "width": 960,
+        "height": 569,
+        "page": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_006.jpg",
+        "alt": "A lamb lies on a bare table against the dark, its feet bound together."
+      },
+      {
+        "title": "The Temptations of Christ",
+        "artist": "Sandro Botticelli",
+        "year": "1481–1482",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/05_Tentaciones_de_Cristo_%28Botticelli%29.jpg/960px-05_Tentaciones_de_Cristo_%28Botticelli%29.jpg",
+        "width": 960,
+        "height": 598,
+        "page": "https://commons.wikimedia.org/wiki/File:05_Tentaciones_de_Cristo_(Botticelli).jpg",
+        "alt": "A crowd gathers at a sacrifice before a temple; high in the background, the devil tempts Christ three times."
+      },
+      {
+        "title": "Christ Washing the Disciples’ Feet",
+        "artist": "Jacopo Tintoretto",
+        "year": "1548–1549",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/El_Lavatorio_%28Tintoretto%29.jpg/960px-El_Lavatorio_%28Tintoretto%29.jpg",
+        "width": 960,
+        "height": 373,
+        "page": "https://commons.wikimedia.org/wiki/File:El_Lavatorio_(Tintoretto).jpg",
+        "alt": "In a long hall, Christ kneels at the right to wash Peter’s feet while the other disciples take off their shoes."
+      },
+      {
+        "title": "The Raising of Lazarus",
+        "artist": "Rembrandt",
+        "year": "c. 1630–1632",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Rembrandt_Harmensz._van_Rijn_-_The_Raising_of_Lazarus_-_Google_Art_Project.jpg/960px-Rembrandt_Harmensz._van_Rijn_-_The_Raising_of_Lazarus_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 1145,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_The_Raising_of_Lazarus_-_Google_Art_Project.jpg",
+        "alt": "Christ stands with his hand raised in a dark cave as Lazarus sits up in his tomb before his astonished family."
+      },
+      {
+        "title": "The Agony in the Garden",
+        "artist": "Andrea Mantegna",
+        "year": "c. 1455–1456",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mantegna%2C_Andrea_-_Agony_in_the_Garden_-_National_Gallery%2C_London.jpg/960px-Mantegna%2C_Andrea_-_Agony_in_the_Garden_-_National_Gallery%2C_London.jpg",
+        "width": 960,
+        "height": 744,
+        "page": "https://commons.wikimedia.org/wiki/File:Mantegna,_Andrea_-_Agony_in_the_Garden_-_National_Gallery,_London.jpg",
+        "alt": "Christ kneels in prayer on a rock while three disciples sleep below; Judas leads the soldiers out from the city."
+      },
+      {
+        "title": "Saint Francis in Prayer",
+        "artist": "Caravaggio",
+        "year": "c. 1606–1607",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Saint_Francis_in_Prayer-Caravaggio_%28c.1606%29.jpg/960px-Saint_Francis_in_Prayer-Caravaggio_%28c.1606%29.jpg",
+        "width": 960,
+        "height": 1283,
+        "page": "https://commons.wikimedia.org/wiki/File:Saint_Francis_in_Prayer-Caravaggio_(c.1606).jpg",
+        "alt": "Francis, in a patched habit, kneels and gazes at a skull in his hands, with a plain wooden cross before him."
+      },
+      {
+        "title": "The Raising of Lazarus",
+        "artist": "Sebastiano del Piombo",
+        "year": "c. 1517–1519",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Sebastiano_del_Piombo%2C_The_Raising_of_Lazarus.jpg/960px-Sebastiano_del_Piombo%2C_The_Raising_of_Lazarus.jpg",
+        "width": 960,
+        "height": 1274,
+        "page": "https://commons.wikimedia.org/wiki/File:Sebastiano_del_Piombo,_The_Raising_of_Lazarus.jpg",
+        "alt": "Christ points to Lazarus, who pulls off his burial cloths, while Mary kneels and the crowd looks on in wonder."
+      },
+      {
+        "title": "Christ and the Woman Taken in Adultery",
+        "artist": "Pieter Bruegel the Elder",
+        "year": "1565",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Pieter_Bruegel_the_Elder_-_Christ_and_the_Woman_Taken_in_Adultery_-_WGA03469.jpg/960px-Pieter_Bruegel_the_Elder_-_Christ_and_the_Woman_Taken_in_Adultery_-_WGA03469.jpg",
+        "width": 960,
+        "height": 693,
+        "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Christ_and_the_Woman_Taken_in_Adultery_-_WGA03469.jpg",
+        "alt": "In a painting all in greys, Christ stoops to write on the ground before the accused woman and her accusers."
+      }
+    ],
+    "Triduum": [
+      {
+        "title": "The Lamentation",
+        "artist": "Giotto",
+        "year": "c. 1305",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29_adj.jpg/960px-Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29_adj.jpg",
+        "width": 960,
+        "height": 888,
+        "page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg",
+        "alt": "Mary holds the body of her dead Son while the disciples mourn around him and angels weep in the sky."
+      }
+    ],
+    "Easter": [
+      {
+        "title": "Noli me tangere",
+        "artist": "Fra Angelico",
+        "year": "1440–1442",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Noli_me_tangere%2C_fresco_by_Fra_Angelico.jpg",
+        "width": 960,
+        "height": 1271,
+        "page": "https://commons.wikimedia.org/wiki/File:Noli_me_tangere,_fresco_by_Fra_Angelico.jpg",
+        "alt": "The risen Christ, holding a hoe, meets Mary Magdalene in a garden of flowers outside the empty tomb."
+      },
+      {
+        "title": "Supper at Emmaus",
+        "artist": "Caravaggio",
+        "year": "1601",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/1602-3_Caravaggio%2CSupper_at_Emmaus_National_Gallery%2C_London.jpg/960px-1602-3_Caravaggio%2CSupper_at_Emmaus_National_Gallery%2C_London.jpg",
+        "width": 960,
+        "height": 682,
+        "page": "https://commons.wikimedia.org/wiki/File:1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg",
+        "alt": "Christ blesses the bread at table, and the two disciples start up in amazement as they recognise him."
+      },
+      {
+        "title": "The Resurrection of Christ",
+        "artist": "Raphael",
+        "year": "1499–1502",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Rafael_-_ressureicaocristo01.jpg/960px-Rafael_-_ressureicaocristo01.jpg",
+        "width": 960,
+        "height": 1169,
+        "page": "https://commons.wikimedia.org/wiki/File:Rafael_-_ressureicaocristo01.jpg",
+        "alt": "Christ rises above the open tomb with a banner in his hand, between two angels, while the guards fall back."
+      },
+      {
+        "title": "The Three Marys at the Tomb",
+        "artist": "Jan or Hubert van Eyck",
+        "year": "1425–1435",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Hubert_van_Eyck_or_Jan_van_Eyck_or_both_-_The_Three_Marys_at_the_Tomb_-_Google_Art_Project.jpg/960px-Hubert_van_Eyck_or_Jan_van_Eyck_or_both_-_The_Three_Marys_at_the_Tomb_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 762,
+        "page": "https://commons.wikimedia.org/wiki/File:Hubert_van_Eyck_or_Jan_van_Eyck_or_both_-_The_Three_Marys_at_the_Tomb_-_Google_Art_Project.jpg",
+        "alt": "Three women with jars of ointment find an angel seated on the open tomb while the guards sleep around it."
+      },
+      {
+        "title": "The Supper at Emmaus",
+        "artist": "Rembrandt",
+        "year": "1648",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Rembrandt_The_Supper_at_Emmaus.jpg/960px-Rembrandt_The_Supper_at_Emmaus.jpg",
+        "width": 960,
+        "height": 995,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_The_Supper_at_Emmaus.jpg",
+        "alt": "At a table beneath a great stone arch, Christ breaks the bread, a soft light about his head."
+      },
+      {
+        "title": "The Resurrection of Christ",
+        "artist": "Giovanni Bellini",
+        "year": "1475–1479",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Die_Auferstehung_Christi_-_Gem%C3%A4ldegalerie_Berlin_-_5193421.jpg/960px-Die_Auferstehung_Christi_-_Gem%C3%A4ldegalerie_Berlin_-_5193421.jpg",
+        "width": 960,
+        "height": 1123,
+        "page": "https://commons.wikimedia.org/wiki/File:Die_Auferstehung_Christi_-_Gem%C3%A4ldegalerie_Berlin_-_5193421.jpg",
+        "alt": "Christ rises into the dawn sky above the empty tomb as the soldiers look up and the women approach."
+      },
+      {
+        "title": "The Disciples Peter and John Running to the Tomb",
+        "artist": "Eugène Burnand",
+        "year": "1898",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Burnand_Les_Disciples_Jean_et_Pierre_Courant_au_S%C3%A9pulcre.jpg/960px-Burnand_Les_Disciples_Jean_et_Pierre_Courant_au_S%C3%A9pulcre.jpg",
+        "width": 960,
+        "height": 625,
+        "page": "https://commons.wikimedia.org/wiki/File:Burnand_Les_Disciples_Jean_et_Pierre_Courant_au_S%C3%A9pulcre.jpg",
+        "alt": "Peter and John hurry through the early morning, leaning forward, their faces anxious and full of hope."
+      },
+      {
+        "title": "The Road to Emmaus",
+        "artist": "Duccio di Buoninsegna",
+        "year": "1308–1311",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Duccio_di_Buoninsegna_Emaus.jpg/960px-Duccio_di_Buoninsegna_Emaus.jpg",
+        "width": 960,
+        "height": 847,
+        "page": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_Emaus.jpg",
+        "alt": "Two disciples point to the gate of a village and invite Christ, dressed as a pilgrim, to stay with them."
+      },
+      {
+        "title": "The Ascension of Christ",
+        "artist": "Rembrandt",
+        "year": "1636",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Rembrandt_van_Rijn_192.jpg/960px-Rembrandt_van_Rijn_192.jpg",
+        "width": 960,
+        "height": 1319,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_192.jpg",
+        "alt": "Christ in white rises on a cloud into a burst of light, his arms open, as the apostles gaze up from the dark."
+      },
+      {
+        "title": "The Road to Emmaus",
+        "artist": "Altobello Melone",
+        "year": "c. 1516–1517",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Altobello_Melone_-_The_Road_to_Emmaus_-_Google_Art_Project.jpg/960px-Altobello_Melone_-_The_Road_to_Emmaus_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 919,
+        "page": "https://commons.wikimedia.org/wiki/File:Altobello_Melone_-_The_Road_to_Emmaus_-_Google_Art_Project.jpg",
+        "alt": "The risen Christ, with a pilgrim’s hat and staff, catches up with two disciples on the road."
+      },
+      {
+        "title": "Christ’s Appearance to Mary Magdalene",
+        "artist": "Alexander Ivanov",
+        "year": "1835",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Alexander_Ivanov_-_Christ%27s_Appearance_to_Mary_Magdalene_after_the_Resurrection_-_Google_Art_Project.jpg/960px-Alexander_Ivanov_-_Christ%27s_Appearance_to_Mary_Magdalene_after_the_Resurrection_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 722,
+        "page": "https://commons.wikimedia.org/wiki/File:Alexander_Ivanov_-_Christ%27s_Appearance_to_Mary_Magdalene_after_the_Resurrection_-_Google_Art_Project.jpg",
+        "alt": "Mary Magdalene, on her knees, reaches towards the risen Christ, who holds out his hand to stop her."
+      },
+      {
+        "title": "Christ’s Charge to Peter",
+        "artist": "Peter Paul Rubens",
+        "year": "c. 1616",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Peter_Paul_Rubens_-_Christ%27s_Charge_to_Peter.jpg/960px-Peter_Paul_Rubens_-_Christ%27s_Charge_to_Peter.jpg",
+        "width": 960,
+        "height": 1180,
+        "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Christ%27s_Charge_to_Peter.jpg",
+        "alt": "Peter kneels to kiss the keys in Christ’s hand, while Christ points to two sheep at his side."
+      }
+    ],
+    "Ordinary Time": [
+      {
+        "title": "Christ in the Storm on the Sea of Galilee",
+        "artist": "Rembrandt",
+        "year": "1633",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg/960px-Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+        "width": 960,
+        "height": 1193,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+        "alt": "The disciples struggle with the sail and the rudder as a great wave lifts their boat; Christ is woken at the stern."
+      },
+      {
+        "title": "Saint Jerome in His Study",
+        "artist": "Antonello da Messina",
+        "year": "c. 1474",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg/960px-Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg",
+        "width": 960,
+        "height": 1218,
+        "page": "https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg",
+        "alt": "Seen through a stone arch, Jerome in cardinal’s red reads at his desk; a peacock and a partridge stand on the step."
+      },
+      {
+        "title": "Saint Martin and the Beggar",
+        "artist": "El Greco",
+        "year": "c. 1597–1599",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/El_Greco_-_San_Mart%C3%ADn_y_el_mendigo.jpg/960px-El_Greco_-_San_Mart%C3%ADn_y_el_mendigo.jpg",
+        "width": 960,
+        "height": 1779,
+        "page": "https://commons.wikimedia.org/wiki/File:El_Greco_-_San_Mart%C3%ADn_y_el_mendigo.jpg",
+        "alt": "Martin, a young soldier on a white horse, cuts his green cloak to share it with a beggar beside him."
+      },
+      {
+        "title": "Coronation of the Virgin",
+        "artist": "Diego Velázquez",
+        "year": "1635–1636",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Diego_Vel%C3%A1zquez_-_Coronation_of_the_Virgin_-_Prado.jpg/960px-Diego_Vel%C3%A1zquez_-_Coronation_of_the_Virgin_-_Prado.jpg",
+        "width": 960,
+        "height": 1278,
+        "page": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_-_Coronation_of_the_Virgin_-_Prado.jpg",
+        "alt": "The Father and the Son hold a crown of roses over Mary, seated on clouds, with the Holy Spirit as a dove above."
+      },
+      {
+        "title": "The Wedding at Cana",
+        "artist": "Paolo Veronese",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Paolo_Veronese_008.jpg/960px-Paolo_Veronese_008.jpg",
+        "width": 960,
+        "height": 652,
+        "page": "https://commons.wikimedia.org/wiki/File:Paolo_Veronese_008.jpg",
+        "alt": "Christ and Mary sit at the centre of a great crowded banquet, with musicians in front and servants pouring from the jars."
+      },
+      {
+        "title": "The Tribute Money",
+        "artist": "Masaccio",
+        "year": "1425",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Tribute_Money_by_Masaccio.jpg/960px-The_Tribute_Money_by_Masaccio.jpg",
+        "width": 960,
+        "height": 443,
+        "page": "https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg",
+        "alt": "Christ stands among the apostles and points Peter to the lake; at the right, Peter pays the tax collector."
+      },
+      {
+        "title": "The Hundred Guilder Print",
+        "artist": "Rembrandt",
+        "year": "c. 1646–1650",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Rembrandt_The_Hundred_Guilder_Print.jpg/960px-Rembrandt_The_Hundred_Guilder_Print.jpg",
+        "width": 960,
+        "height": 697,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_The_Hundred_Guilder_Print.jpg",
+        "alt": "Christ, shining with light, stands among the sick, who are carried and helped towards him out of the dark."
+      },
+      {
+        "title": "Calling of the Apostles",
+        "artist": "Domenico Ghirlandaio",
+        "year": "1481",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Ghirlandaio%2C_Domenico_-_Calling_of_the_Apostles_-_1481.jpg/960px-Ghirlandaio%2C_Domenico_-_Calling_of_the_Apostles_-_1481.jpg",
+        "width": 960,
+        "height": 578,
+        "page": "https://commons.wikimedia.org/wiki/File:Ghirlandaio,_Domenico_-_Calling_of_the_Apostles_-_1481.jpg",
+        "alt": "Peter and Andrew kneel before Christ on the shore of a lake between mountains, with a crowd on either side."
+      },
+      {
+        "title": "Madonna della Seggiola",
+        "artist": "Raphael",
+        "year": "1513–1514",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Raphael_Madonna_della_seggiola.jpg/960px-Raphael_Madonna_della_seggiola.jpg",
+        "width": 960,
+        "height": 981,
+        "page": "https://commons.wikimedia.org/wiki/File:Raphael_Madonna_della_seggiola.jpg",
+        "alt": "Mary, seated, holds the Child Jesus close to her cheek, with the young John the Baptist beside them."
+      },
+      {
+        "title": "The Good Shepherd",
+        "artist": "Bartolomé Esteban Murillo",
+        "year": "c. 1660",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/BuenPastorMurillo1660.jpg/960px-BuenPastorMurillo1660.jpg",
+        "width": 960,
+        "height": 1196,
+        "page": "https://commons.wikimedia.org/wiki/File:BuenPastorMurillo1660.jpg",
+        "alt": "Christ as a young boy sits with a shepherd’s staff, one hand resting on a sheep at his side."
+      },
+      {
+        "title": "Jesus among the Doctors",
+        "artist": "Albrecht Dürer",
+        "year": "1506",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Albrecht_D%C3%BCrer_-_Jesus_among_the_Doctors_-_Google_Art_Project.jpg/960px-Albrecht_D%C3%BCrer_-_Jesus_among_the_Doctors_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 770,
+        "page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Jesus_among_the_Doctors_-_Google_Art_Project.jpg",
+        "alt": "The boy Jesus counts his points on his fingers, closely surrounded by old teachers with their books."
+      },
+      {
+        "title": "Jeremiah Lamenting the Destruction of Jerusalem",
+        "artist": "Rembrandt",
+        "year": "1630",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg/960px-Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 1220,
+        "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+        "alt": "The old prophet leans his head on his hand in sorrow while a city burns in the distance."
+      },
+      {
+        "title": "Christ in the House of His Parents",
+        "artist": "John Everett Millais",
+        "year": "1849–1850",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/John_Everett_Millais_-_Christ_in_the_House_of_His_Parents_%28%60The_Carpenter%27s_Shop%27%29_-_Google_Art_Project.jpg/960px-John_Everett_Millais_-_Christ_in_the_House_of_His_Parents_%28%60The_Carpenter%27s_Shop%27%29_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 583,
+        "page": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Christ_in_the_House_of_His_Parents_(%60The_Carpenter%27s_Shop%27)_-_Google_Art_Project.jpg",
+        "alt": "In Joseph’s workshop, Mary kneels to comfort the boy Jesus, who has hurt his hand, while young John brings a bowl of water."
+      },
+      {
+        "title": "Conversion on the Way to Damascus",
+        "artist": "Caravaggio",
+        "year": "c. 1600–1601",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Conversion_on_the_Way_to_Damascus-Caravaggio_%28c.1600-1%29.jpg/960px-Conversion_on_the_Way_to_Damascus-Caravaggio_%28c.1600-1%29.jpg",
+        "width": 960,
+        "height": 1261,
+        "page": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+        "alt": "Saul lies on the ground beneath his horse, his eyes closed and his arms stretched up to the light."
+      },
+      {
+        "title": "Saint Jerome Writing",
+        "artist": "Caravaggio",
+        "year": "1605–1606",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Saint_Jerome_Writing-Caravaggio_%281605-6%29.jpg/960px-Saint_Jerome_Writing-Caravaggio_%281605-6%29.jpg",
+        "width": 960,
+        "height": 685,
+        "page": "https://commons.wikimedia.org/wiki/File:Saint_Jerome_Writing-Caravaggio_(1605-6).jpg",
+        "alt": "Jerome, wrapped in red, bends over a book and reaches out with his pen; a skull rests on the desk."
+      },
+      {
+        "title": "The Sistine Madonna",
+        "artist": "Raphael",
+        "year": "c. 1512–1513",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister%2C_Dresden%2C_1513-14._%C3%93leo_sobre_lienzo%2C_265_x_196_cm%29.jpg/960px-RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister%2C_Dresden%2C_1513-14._%C3%93leo_sobre_lienzo%2C_265_x_196_cm%29.jpg",
+        "width": 960,
+        "height": 1316,
+        "page": "https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_(Gem%C3%A4ldegalerie_Alter_Meister,_Dresden,_1513-14._%C3%93leo_sobre_lienzo,_265_x_196_cm).jpg",
+        "alt": "Mary walks on the clouds with the Child in her arms, between Saint Sixtus and Saint Barbara; two small angels look up from below."
+      },
+      {
+        "title": "The Angelus",
+        "artist": "Jean-François Millet",
+        "year": "1857–1859",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg/960px-JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg",
+        "width": 960,
+        "height": 798,
+        "page": "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg",
+        "alt": "At dusk a farmer and his wife stop work in a potato field and bow their heads to pray."
+      },
+      {
+        "title": "Christ in the House of Martha and Mary",
+        "artist": "Johannes Vermeer",
+        "year": "c. 1654–1655",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Johannes_%28Jan%29_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg/960px-Johannes_%28Jan%29_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 1110,
+        "page": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
+        "alt": "Martha sets down a basket of bread as Christ, speaking to her, points to Mary listening at his feet."
+      },
+      {
+        "title": "Saint George and the Dragon",
+        "artist": "Raphael",
+        "year": "c. 1506",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Raphael_-_Saint_George_and_the_Dragon_-_Google_Art_Project.jpg/960px-Raphael_-_Saint_George_and_the_Dragon_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 1261,
+        "page": "https://commons.wikimedia.org/wiki/File:Raphael_-_Saint_George_and_the_Dragon_-_Google_Art_Project.jpg",
+        "alt": "George, in armour on a white horse, drives his lance into the dragon while the princess kneels in prayer behind."
+      },
+      {
+        "title": "Adoration of the Trinity",
+        "artist": "Albrecht Dürer",
+        "year": "1511",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Albrecht_D%C3%BCrer_-_Adoration_of_the_Trinity_%28Landauer_Altar%29_-_Google_Art_Project.jpg/960px-Albrecht_D%C3%BCrer_-_Adoration_of_the_Trinity_%28Landauer_Altar%29_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 1050,
+        "page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Adoration_of_the_Trinity_(Landauer_Altar)_-_Google_Art_Project.jpg",
+        "alt": "The Father holds up his Son on the cross beneath the dove, adored by crowds of saints and people in the sky."
+      },
+      {
+        "title": "Saint Francis in the Desert",
+        "artist": "Giovanni Bellini",
+        "year": "c. 1480",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg/960px-Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 842,
+        "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Bellini_-_Saint_Francis_in_the_Desert_-_Google_Art_Project.jpg",
+        "alt": "Francis steps out from his cell among the rocks, arms open, and looks up into the morning light."
+      },
+      {
+        "title": "Christ Giving the Keys to Saint Peter",
+        "artist": "Pietro Perugino",
+        "year": "1481–1482",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Entrega_de_las_llaves_a_San_Pedro_%28Perugino%29.jpg/960px-Entrega_de_las_llaves_a_San_Pedro_%28Perugino%29.jpg",
+        "width": 960,
+        "height": 579,
+        "page": "https://commons.wikimedia.org/wiki/File:Entrega_de_las_llaves_a_San_Pedro_(Perugino).jpg",
+        "alt": "Peter kneels in a wide paved square to receive the keys from Christ, with the apostles standing on both sides."
+      },
+      {
+        "title": "Madonna of the Magnificat",
+        "artist": "Sandro Botticelli",
+        "year": "1483",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Magnificat_Madonna_-_Botticelli_%28uffici%29_b.jpg/960px-Magnificat_Madonna_-_Botticelli_%28uffici%29_b.jpg",
+        "width": 960,
+        "height": 954,
+        "page": "https://commons.wikimedia.org/wiki/File:Magnificat_Madonna_-_Botticelli_(uffici)_b.jpg",
+        "alt": "Crowned by angels, Mary dips her pen to write in a book while the Child on her lap looks up at her."
+      },
+      {
+        "title": "Madonna del Granduca",
+        "artist": "Raphael",
+        "year": "1506–1507",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Madona_del_gran_duque%2C_por_Rafael.jpg/960px-Madona_del_gran_duque%2C_por_Rafael.jpg",
+        "width": 960,
+        "height": 1413,
+        "page": "https://commons.wikimedia.org/wiki/File:Madona_del_gran_duque,_por_Rafael.jpg",
+        "alt": "Mary stands against a dark background with her eyes lowered, holding the Child Jesus in her arms."
+      },
+      {
+        "title": "Our Lady of Vladimir",
+        "artist": "Unknown Byzantine artist",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Virgin_of_Vladimir.jpg/960px-Virgin_of_Vladimir.jpg",
+        "width": 960,
+        "height": 1398,
+        "page": "https://commons.wikimedia.org/wiki/File:Virgin_of_Vladimir.jpg",
+        "alt": "An old and worn icon: the Child Jesus presses his cheek to his Mother’s and puts his arm about her neck."
+      },
+      {
+        "title": "The Calling of Saint Matthew",
+        "artist": "Caravaggio",
+        "year": "1599–1600",
+        "licence": "CC0",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/960px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+        "width": 960,
+        "height": 907,
+        "page": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+        "alt": "A beam of light falls across a dark room as Christ, at the right, points to Matthew at the counting table."
+      },
+      {
+        "title": "The Marriage at Cana",
+        "artist": "Marten de Vos",
+        "year": "1596–1597",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Marten_de_Vos_Cana.jpg/960px-Marten_de_Vos_Cana.jpg",
+        "width": 960,
+        "height": 1096,
+        "page": "https://commons.wikimedia.org/wiki/File:Marten_de_Vos_Cana.jpg",
+        "alt": "Christ, in red, sits in front of the wedding table and speaks to the servants filling the great jars."
+      },
+      {
+        "title": "Saint Catherine of Alexandria",
+        "artist": "Raphael",
+        "year": "c. 1507",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Raffael_020.jpg/960px-Raffael_020.jpg",
+        "width": 960,
+        "height": 1250,
+        "page": "https://commons.wikimedia.org/wiki/File:Raffael_020.jpg",
+        "alt": "Catherine leans on her wheel and lifts her eyes to a golden light in the sky, her hand on her heart."
+      },
+      {
+        "title": "The Miraculous Draught of Fishes",
+        "artist": "Raphael",
+        "year": "c. 1515–1516",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg/960px-Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg",
+        "width": 960,
+        "height": 775,
+        "page": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg",
+        "alt": "Peter kneels before Christ in a boat full of fish while the others haul in the nets."
+      },
+      {
+        "title": "The Miraculous Haul of Fishes",
+        "artist": "Henry Ossawa Tanner",
+        "year": "c. 1913–1914",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Henry_Ossawa_Tanner_-_The_Miraculous_Haul_of_Fishes_%281913-14%29.jpg/960px-Henry_Ossawa_Tanner_-_The_Miraculous_Haul_of_Fishes_%281913-14%29.jpg",
+        "width": 960,
+        "height": 765,
+        "page": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Miraculous_Haul_of_Fishes_(1913-14).jpg",
+        "alt": "Seen from above, fishermen in a tilting boat strain to pull a shining, heavy net out of the green sea."
+      },
+      {
+        "title": "The Miraculous Draught of Fishes",
+        "artist": "Konrad Witz",
+        "year": "1444",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Miraculous_Draught_%28Witz%29.jpg/960px-Miraculous_Draught_%28Witz%29.jpg",
+        "width": 960,
+        "height": 836,
+        "page": "https://commons.wikimedia.org/wiki/File:Miraculous_Draught_(Witz).jpg",
+        "alt": "Christ, in a red robe, stands on the water of a wide lake among green hills as Peter swims to him from the fishing boat."
+      },
+      {
+        "title": "Saint Paul Preaching at Athens",
+        "artist": "Raphael",
+        "licence": "Public domain",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Raphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg/960px-Raphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg",
+        "width": 960,
+        "height": 743,
+        "page": "https://commons.wikimedia.org/wiki/File:Raphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg",
+        "alt": "Paul stands at the top of some steps, both arms raised, and speaks to a circle of listening Athenians."
+      }
+    ]
   }
 }
