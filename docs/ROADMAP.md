@@ -315,7 +315,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-surroundin
   - The Batesville Deanery of the Archdiocese of Indianapolis (Batesville, Lawrenceburg, Aurora, Brookville, Greensburg, Shelbyville and nearby towns): 24 churches, 19 with Mass times, all read from the parishes' own websites and bulletins. The other five parishes' websites refuse automated visits, and so does the archdiocese's, so its directory isn't used.
 - [x] **Unit 120 — Columbus and its suburbs.** (L)
   - Deaneries 6 to 10 of the Diocese of Columbus, with the suburban parishes of deaneries 1 and 5 (Delaware, Marysville, Johnstown, New Albany and others): 53 churches, 33 with Mass times and 28 with confession times, all read from the parishes' own websites. Of the other 20, 17 have websites that refuse automated visits, 1 has a website that doesn't answer, and 2 have no working website. The diocese publishes no weekly times (its parish finder sends visitors to each parish's website), so nothing fills those gaps.
-- [ ] **Unit 121 — The rest of the Diocese of Columbus.** (L)
+- [x] **Unit 121 — The rest of the Diocese of Columbus.** (L)
+  - The other churches of deaneries 1 to 5, in three regions (north, east and south of Columbus): 41 churches, 21 with Mass and confession times, all read from the parishes' own websites and bulletins. The other 20 have websites that refuse automated visits. St. Vincent de Paul in Mount Vernon is closed for restoration after a fire, so its page says where Mass is until it reopens; read it again when it does.
 
 ## Not planned yet
 

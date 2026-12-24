@@ -15394,5 +15394,1401 @@
     "lon": -82.8217,
     "website": "https://www.cotrna.org/",
     "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-marion",
+    "name": "St. Mary",
+    "town": "Marion",
+    "region": "North of Columbus",
+    "address": "251 N Main St, Marion, OH 43302",
+    "lat": 40.5918,
+    "lon": -83.1291,
+    "website": "https://www.marionstmary.org/",
+    "source": "https://www.marionstmary.org/mass-adoration",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://www.marionstmary.org/"
+  },
+  {
+    "id": "sacred-hearts-cardington",
+    "name": "Sacred Hearts",
+    "town": "Cardington",
+    "region": "North of Columbus",
+    "address": "4680 US Highway 42, Cardington, OH 43315",
+    "lat": 40.5163,
+    "lon": -82.8478,
+    "website": "https://www.sacredheartschurch.org/",
+    "source": "https://www.sacredheartschurch.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:45",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-mount-vernon",
+    "name": "St. Vincent de Paul",
+    "town": "Mount Vernon",
+    "region": "North of Columbus",
+    "address": "303 E High St, Mount Vernon, OH 43050",
+    "lat": 40.3934,
+    "lon": -82.4797,
+    "website": "https://www.knoxcatholic.org/",
+    "source": "https://www.knoxcatholic.org/_files/ugd/331345_4f022b199d5f4c8591047683f677811e.pdf",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "school gym"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "school gym, in Spanish on the last Sunday"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school gym"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false,
+        "note": "parish office chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "parish office chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "parish office chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "parish office chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "school gym"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "note": "parish office"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "note": "parish office"
+      }
+    ],
+    "note": "The church is closed for restoration after a fire. Until it reopens, Masses are in the school gym, 206 E Chestnut St, or the parish office chapel, 303 E High St. From the parish’s bulletin of December 6, 2026, which is newer than its Mass times page."
+  },
+  {
+    "id": "st-luke-danville",
+    "name": "St. Luke",
+    "town": "Danville",
+    "region": "North of Columbus",
+    "address": "307 S Market St, Danville, OH 43014",
+    "lat": 40.4481,
+    "lon": -82.2604,
+    "website": "https://www.knoxcatholic.org/",
+    "source": "https://www.knoxcatholic.org/_files/ugd/331345_4f022b199d5f4c8591047683f677811e.pdf",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "note": "Shares a parish with St. Vincent de Paul, Mount Vernon. From the parish’s bulletin of December 6, 2026, which is newer than its Mass times page."
+  },
+  {
+    "id": "sacred-heart-coshocton",
+    "name": "Sacred Heart",
+    "town": "Coshocton",
+    "region": "North of Columbus",
+    "address": "805 Main St, Coshocton, OH 43812",
+    "lat": 40.2737,
+    "lon": -81.8581,
+    "website": "https://sacredheartcoshocton.org/",
+    "source": "https://sacredheartcoshocton.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-millersburg",
+    "name": "St. Peter",
+    "town": "Millersburg",
+    "region": "North of Columbus",
+    "address": "379 S Crawford St, Millersburg, OH 44654",
+    "lat": 40.5507,
+    "lon": -81.9152,
+    "website": "https://stpetermillersburg.org/",
+    "source": "https://stpetermillersburg.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:15",
+        "end": "17:15"
+      }
+    ],
+    "confessionNote": "Another page of the parish site gives Sunday’s as 10:30 to 11:15 AM, so check first."
+  },
+  {
+    "id": "sacred-heart-new-philadelphia",
+    "name": "Sacred Heart",
+    "town": "New Philadelphia",
+    "region": "North of Columbus",
+    "address": "139 3rd St NE, New Philadelphia, OH 44663",
+    "lat": 40.4899,
+    "lon": -81.4408,
+    "website": "https://www.sacredheartnewphila.org/",
+    "source": "https://www.sacredheartnewphila.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-dennison",
+    "name": "Immaculate Conception",
+    "town": "Dennison",
+    "region": "North of Columbus",
+    "address": "206 N 1st St, Dennison, OH 44621",
+    "lat": 40.3943,
+    "lon": -81.3363,
+    "website": "https://www.icdennisonoh.org/",
+    "source": "https://www.icdennisonoh.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-trinity-bolivar",
+    "name": "Holy Trinity",
+    "town": "Bolivar",
+    "region": "North of Columbus",
+    "address": "1835 Dover Zoar Rd NE, Bolivar, OH 44612",
+    "lat": 40.6199,
+    "lon": -81.4185,
+    "website": "https://www.holytrinityzoar.net/",
+    "source": "https://www.holytrinityzoar.net/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:15",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionNote": "The parish’s home page starts Saturday’s at 2:00 PM."
+  },
+  {
+    "id": "immaculate-conception-kenton",
+    "name": "Immaculate Conception",
+    "town": "Kenton",
+    "region": "North of Columbus",
+    "address": "215 E North St, Kenton, OH 43326",
+    "lat": 40.6504,
+    "lon": -83.6064,
+    "website": "https://oliccatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-lourdes-ada",
+    "name": "Our Lady of Lourdes",
+    "town": "Ada",
+    "region": "North of Columbus",
+    "address": "300 E Highland Ave, Ada, OH 45810",
+    "lat": 40.7724,
+    "lon": -83.82,
+    "website": "https://oliccatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-dover",
+    "name": "St. Joseph",
+    "town": "Dover",
+    "region": "North of Columbus",
+    "address": "613 N Tuscarawas Ave, Dover, OH 44622",
+    "lat": 40.5231,
+    "lon": -81.4832,
+    "website": "https://www.stjosephdover.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-de-sales-newark",
+    "name": "St. Francis de Sales",
+    "town": "Newark",
+    "region": "East of Columbus",
+    "address": "40 Granville St, Newark, OH 43055",
+    "lat": 40.06,
+    "lon": -82.4087,
+    "website": "https://stfrancisparish.net/",
+    "source": "https://stfrancisparish.net/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:45",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mount-carmel-buckeye-lake",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Buckeye Lake",
+    "region": "East of Columbus",
+    "address": "5133 Walnut Rd SE, Buckeye Lake, OH 43008",
+    "lat": 39.931,
+    "lon": -82.4832,
+    "website": "https://www.olmcbuckeyelake.org/",
+    "source": "https://www.olmcbuckeyelake.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "basilica-of-st-mary-lancaster",
+    "name": "Basilica of St. Mary of the Assumption",
+    "town": "Lancaster",
+    "region": "East of Columbus",
+    "address": "132 S High St, Lancaster, OH 43130",
+    "lat": 39.7128,
+    "lon": -82.5993,
+    "website": "https://stmarylancaster.org/2018/",
+    "source": "https://stmarylancaster.org/2018/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:15",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://stmarylancaster.org/2018/worship/"
+  },
+  {
+    "id": "st-john-the-evangelist-logan",
+    "name": "St. John the Evangelist",
+    "town": "Logan",
+    "region": "East of Columbus",
+    "address": "351 N Market St, Logan, OH 43138",
+    "lat": 39.5429,
+    "lon": -82.4086,
+    "website": "https://saintjohnevangelistchurch.org/",
+    "source": "https://saintjohnevangelistchurch.org/visit-us/mass-and-sacraments",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:45"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-aquinas-zanesville",
+    "name": "St. Thomas Aquinas",
+    "town": "Zanesville",
+    "region": "East of Columbus",
+    "address": "144 N 5th St, Zanesville, OH 43701",
+    "lat": 39.9427,
+    "lon": -82.0063,
+    "website": "https://saintthomaszanesville.org/",
+    "source": "https://saintthomaszanesville.org/liturgy/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "blessed-sacrament-newark",
+    "name": "Blessed Sacrament",
+    "town": "Newark",
+    "region": "East of Columbus",
+    "address": "394 E Main St, Newark, OH 43055",
+    "lat": 40.0595,
+    "lon": -82.3853,
+    "website": "https://blessedsacramentnewark.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-edward-the-confessor-granville",
+    "name": "St. Edward the Confessor",
+    "town": "Granville",
+    "region": "East of Columbus",
+    "address": "785 Newark Granville Rd, Granville, OH 43023",
+    "lat": 40.0675,
+    "lon": -82.5071,
+    "website": "https://www.saintedwards.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernadette-lancaster",
+    "name": "St. Bernadette",
+    "town": "Lancaster",
+    "region": "East of Columbus",
+    "address": "1343 Wheeling Rd NE, Lancaster, OH 43130",
+    "lat": 39.7262,
+    "lon": -82.5565,
+    "website": "https://stbernadetteparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-nicholas-zanesville",
+    "name": "St. Nicholas",
+    "town": "Zanesville",
+    "region": "East of Columbus",
+    "address": "925 E Main St, Zanesville, OH 43701",
+    "lat": 39.9399,
+    "lon": -82.0012,
+    "website": "https://www.stnickparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-somerset",
+    "name": "Holy Trinity",
+    "town": "Somerset",
+    "region": "East of Columbus",
+    "address": "228 S Columbus St, Somerset, OH 43783",
+    "lat": 39.8055,
+    "lon": -82.2977,
+    "website": "https://holytrinitycatholicparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-somerset",
+    "name": "St. Joseph",
+    "town": "Somerset",
+    "region": "East of Columbus",
+    "address": "5757 State Route 383, Somerset, OH 43783",
+    "lat": 39.7774,
+    "lon": -82.2768,
+    "website": "https://holytrinitycatholicparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-dresden",
+    "name": "St. Ann",
+    "town": "Dresden",
+    "region": "East of Columbus",
+    "address": "405 Chestnut St, Dresden, OH 43821",
+    "lat": 40.1246,
+    "lon": -82.0141,
+    "website": "https://stannstmary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-mattingly-settlement",
+    "name": "St. Mary, Mattingly Settlement",
+    "town": "Nashport",
+    "region": "East of Columbus",
+    "address": "6280 St. Marys Rd, Nashport, OH 43830",
+    "lat": 40.04,
+    "lon": -82.0699,
+    "website": "https://stannstmary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-new-lexington",
+    "name": "St. Rose of Lima",
+    "town": "New Lexington",
+    "region": "East of Columbus",
+    "address": "309 N Main St, New Lexington, OH 43764",
+    "lat": 39.7157,
+    "lon": -82.2094,
+    "website": "https://www.strosepcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-junction-city",
+    "name": "St. Patrick",
+    "town": "Junction City",
+    "region": "East of Columbus",
+    "address": "1170 State Route 668 S, Junction City, OH 43748",
+    "lat": 39.7075,
+    "lon": -82.2928,
+    "website": "https://www.strosepcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "church-of-the-atonement-crooksville",
+    "name": "Church of the Atonement",
+    "town": "Crooksville",
+    "region": "East of Columbus",
+    "address": "300 Winter St, Crooksville, OH 43731",
+    "lat": 39.7672,
+    "lon": -82.0929,
+    "website": "https://www.strosepcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard-corning",
+    "name": "St. Bernard",
+    "town": "Corning",
+    "region": "East of Columbus",
+    "address": "425 Adams St, Corning, OH 43730",
+    "lat": 39.6078,
+    "lon": -82.0886,
+    "website": "https://www.strosepcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-jackson",
+    "name": "Holy Trinity",
+    "town": "Jackson",
+    "region": "South of Columbus",
+    "address": "214 Columbia St, Jackson, OH 45640",
+    "lat": 39.0508,
+    "lon": -82.634,
+    "website": "https://jacksonvintoncatholic.org/",
+    "source": "https://jacksonvintoncatholic.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30"
+      }
+    ],
+    "confessionNote": "A half hour before every Mass.",
+    "note": "Part of Divine Mercy Parish."
+  },
+  {
+    "id": "sts-peter-and-paul-wellston",
+    "name": "Sts. Peter and Paul",
+    "town": "Wellston",
+    "region": "South of Columbus",
+    "address": "229 S New York Ave, Wellston, OH 45692",
+    "lat": 39.1211,
+    "lon": -82.5321,
+    "website": "https://jacksonvintoncatholic.org/",
+    "source": "https://jacksonvintoncatholic.org/bulletins",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "confessionNote": "A half hour before every Mass.",
+    "note": "Part of Divine Mercy Parish. The Sunday 5:30 PM Mass is in the parish’s bulletin of December 6, 2026, though its Mass times page leaves it out."
+  },
+  {
+    "id": "st-sylvester-zaleski",
+    "name": "St. Sylvester",
+    "town": "Zaleski",
+    "region": "South of Columbus",
+    "address": "119 N 2nd St, Zaleski, OH 45698",
+    "lat": 39.2837,
+    "lon": -82.3939,
+    "website": "https://jacksonvintoncatholic.org/",
+    "source": "https://jacksonvintoncatholic.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      }
+    ],
+    "confessionNote": "A half hour before every Mass.",
+    "note": "Part of Divine Mercy Parish."
+  },
+  {
+    "id": "st-mary-portsmouth",
+    "name": "St. Mary",
+    "town": "Portsmouth",
+    "region": "South of Columbus",
+    "address": "514 Market St, Portsmouth, OH 45662",
+    "lat": 38.7343,
+    "lon": -83.0028,
+    "website": "https://www.sciotocatholic.org/",
+    "source": "https://www.sciotocatholic.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "11:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00"
+      }
+    ],
+    "note": "Part of St. John Paul II Scioto Catholic Parish. There is also a Mass on Wednesday at 1:00 PM at Hillview Retirement Center, open to all, with confessions at 12:30 PM."
+  },
+  {
+    "id": "holy-redeemer-portsmouth",
+    "name": "Holy Redeemer",
+    "town": "Portsmouth",
+    "region": "South of Columbus",
+    "address": "1325 Gallia St, Portsmouth, OH 45662",
+    "lat": 38.7354,
+    "lon": -82.9872,
+    "website": "https://www.sciotocatholic.org/",
+    "source": "https://www.sciotocatholic.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "18:10",
+        "note": "in Spanish"
+      }
+    ],
+    "note": "Part of St. John Paul II Scioto Catholic Parish. The Saturday 9:00 AM Mass is the ordinary form of the Mass, in Latin."
+  },
+  {
+    "id": "holy-trinity-west-portsmouth",
+    "name": "Holy Trinity",
+    "town": "West Portsmouth",
+    "region": "South of Columbus",
+    "address": "9493 Careys Run Rd, West Portsmouth, OH 45663",
+    "lat": 38.8091,
+    "lon": -83.0593,
+    "website": "https://www.sciotocatholic.org/",
+    "source": "https://www.sciotocatholic.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "Part of St. John Paul II Scioto Catholic Parish."
+  },
+  {
+    "id": "st-peter-in-chains-wheelersburg",
+    "name": "St. Peter in Chains",
+    "town": "Wheelersburg",
+    "region": "South of Columbus",
+    "address": "2167 Lick Run Lyra Rd, Wheelersburg, OH 45694",
+    "lat": 38.726,
+    "lon": -82.8409,
+    "website": "https://www.sciotocatholic.org/",
+    "source": "https://www.sciotocatholic.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:45"
+      }
+    ],
+    "note": "Part of St. John Paul II Scioto Catholic Parish."
+  },
+  {
+    "id": "st-peter-chillicothe",
+    "name": "St. Peter",
+    "town": "Chillicothe",
+    "region": "South of Columbus",
+    "address": "118 Church St, Chillicothe, OH 45601",
+    "lat": 39.3347,
+    "lon": -82.9907,
+    "website": "https://olqaparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-chillicothe",
+    "name": "St. Mary",
+    "town": "Chillicothe",
+    "region": "South of Columbus",
+    "address": "61 S Paint St, Chillicothe, OH 45601",
+    "lat": 39.3318,
+    "lon": -82.9817,
+    "website": "https://olqaparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-waverly",
+    "name": "St. Mary",
+    "town": "Waverly",
+    "region": "South of Columbus",
+    "address": "403 S Market St, Waverly, OH 45690",
+    "lat": 39.1239,
+    "lon": -82.9816,
+    "website": "https://olqaparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-colman-of-cloyne-washington-court-house",
+    "name": "St. Colman of Cloyne",
+    "town": "Washington Court House",
+    "region": "South of Columbus",
+    "address": "219 S North St, Washington Court House, OH 43160",
+    "lat": 39.5362,
+    "lon": -83.4365,
+    "website": "https://stcolmanwch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-circleville",
+    "name": "St. Joseph",
+    "town": "Circleville",
+    "region": "South of Columbus",
+    "address": "134 W Mound St, Circleville, OH 43113",
+    "lat": 39.6001,
+    "lon": -82.9471,
+    "website": "https://www.saintjosephcircleville.com/",
+    "noTimes": "blocked"
   }
 ]

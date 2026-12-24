@@ -14,6 +14,11 @@ const COVERS: Record<Region, string> = {
   'Northern Kentucky': 'Covington, Newport, Florence, Maysville and nearby counties',
   'Southeast Indiana': 'Lawrenceburg, Batesville, Brookville, Greensburg, Shelbyville and nearby',
   Columbus: 'Columbus and its suburbs, Delaware, Marysville, London and Johnstown',
+  'North of Columbus':
+    'Marion, Mount Vernon, Coshocton, Millersburg, Dover, New Philadelphia and nearby',
+  'East of Columbus': 'Newark, Lancaster, Zanesville, Logan, Somerset and nearby',
+  'South of Columbus':
+    'Chillicothe, Circleville, Washington Court House, Jackson, Portsmouth and nearby',
 }
 
 export const metadata = {
