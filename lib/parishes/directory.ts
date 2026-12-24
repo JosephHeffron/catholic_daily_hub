@@ -537,7 +537,7 @@ export async function findParishes(
   const key = searchKey(center, radiusMiles)
   const cached =
     (await cacheGet<DirectoryResult>(key)) ?? (await fromWiderSearch(center, radiusMiles))
-  if (cached) return cached
+  if (cached) return { ...cached, parishes: cached.parishes.map(applyConfirmed) }
 
   let overpassDone = false
   let backup: Promise<Parish[]> | null = null
@@ -604,7 +604,7 @@ export async function getParish(id: string): Promise<Parish | null> {
   if (!isParishId(id)) return null
   const key = `osm:${id}`
   const cached = await cacheGet<Parish | { none: true }>(key)
-  if (cached) return 'none' in cached ? null : cached
+  if (cached) return 'none' in cached ? null : applyConfirmed(cached)
   const el = await lookupElement(id)
   const parish = isListedChurch(el) ? toParish(el) : null
   await cacheSet(key, parish ?? { none: true }, parish ? PARISH_TTL : 24 * 3600)
