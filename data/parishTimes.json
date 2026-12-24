@@ -6359,5 +6359,1930 @@
     "lon": -84.3576,
     "website": "https://catholicaoc.org/beacons-of-light/parish-families/northeast-deanery-family-8-updated",
     "noTimes": "unclear"
+  },
+  {
+    "id": "holy-trinity-coldwater",
+    "name": "Holy Trinity",
+    "town": "Coldwater",
+    "region": "Northwest",
+    "address": "120 E Main St, Coldwater, OH 45828",
+    "lat": 40.4801,
+    "lon": -84.6283,
+    "website": "https://www.holycrossfop.org/",
+    "source": "https://www.holycrossfop.org/holy-trinity-1-1-1",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:25"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:25"
+      },
+      {
+        "day": "Sunday",
+        "start": "17:15",
+        "end": "17:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "Also after Mass on Mondays and Fridays."
+  },
+  {
+    "id": "st-anthony-fort-recovery",
+    "name": "St. Anthony",
+    "town": "Fort Recovery",
+    "region": "Northwest",
+    "address": "471 St Anthony Rd, Fort Recovery, OH 45846",
+    "lat": 40.5089,
+    "lon": -84.7852,
+    "website": "https://www.holycrossfop.org/",
+    "source": "https://www.holycrossfop.org/st-anthony",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "18:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:45",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-philothea",
+    "name": "St. Mary",
+    "town": "Philothea",
+    "region": "Northwest",
+    "address": "3821 Philothea Rd, Coldwater, OH 45828",
+    "lat": 40.4509,
+    "lon": -84.655,
+    "website": "https://www.holycrossfop.org/",
+    "source": "https://www.holycrossfop.org/st-mary-1-1",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:25",
+        "end": "11:45"
+      }
+    ],
+    "confessionNote": "Also after Mass on Tuesdays."
+  },
+  {
+    "id": "mary-help-of-christians-fort-recovery",
+    "name": "Mary Help of Christians",
+    "town": "Fort Recovery",
+    "region": "Northwest",
+    "address": "403 Sharpsburg Rd, Fort Recovery, OH 45846",
+    "lat": 40.4083,
+    "lon": -84.774,
+    "website": "https://www.holycrossfop.org/",
+    "source": "https://www.holycrossfop.org/mary-help-of-christians-1-1",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:25"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      }
+    ],
+    "confessionNote": "Also after Mass on Wednesdays."
+  },
+  {
+    "id": "st-joseph-fort-recovery",
+    "name": "St. Joseph",
+    "town": "Fort Recovery",
+    "region": "Northwest",
+    "address": "1689 St Joe Rd, Fort Recovery, OH 45846",
+    "lat": 40.4281,
+    "lon": -84.7386,
+    "website": "https://www.holycrossfop.org/",
+    "source": "https://www.holycrossfop.org/st-joseph",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:45",
+        "end": "18:30"
+      }
+    ],
+    "confessionNote": "Also after Mass on Saturdays."
+  },
+  {
+    "id": "st-paul-sharpsburg",
+    "name": "St. Paul",
+    "town": "Sharpsburg",
+    "region": "Northwest",
+    "address": "517 Meiring Rd, Fort Recovery, OH 45846",
+    "lat": 40.3675,
+    "lon": -84.7116,
+    "website": "https://www.holycrossfop.org/",
+    "source": "https://www.holycrossfop.org/st-paul-1",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:25",
+        "end": "10:45"
+      }
+    ],
+    "confessionNote": "Also after Mass on Thursdays."
+  },
+  {
+    "id": "st-peter-fort-recovery",
+    "name": "St. Peter",
+    "town": "Fort Recovery",
+    "region": "Northwest",
+    "address": "3512 St Peter Rd, Fort Recovery, OH 45846",
+    "lat": 40.4508,
+    "lon": -84.7472,
+    "website": "https://www.holycrossfop.org/",
+    "source": "https://www.holycrossfop.org/st-peter",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:25",
+        "end": "10:45"
+      },
+      {
+        "day": "Monday",
+        "start": "17:45",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-st-marys",
+    "name": "Holy Rosary",
+    "town": "St. Marys",
+    "region": "Northwest",
+    "address": "511 E Spring St, St Marys, OH 45885",
+    "lat": 40.5448,
+    "lon": -84.3824,
+    "website": "https://www.stisidorefamily.org/",
+    "source": "https://www.stisidorefamily.org/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-celina",
+    "name": "Immaculate Conception",
+    "town": "Celina",
+    "region": "Northwest",
+    "address": "229 W Anthony St, Celina, OH 45822",
+    "lat": 40.5522,
+    "lon": -84.573,
+    "website": "https://www.stisidorefamily.org/",
+    "source": "https://www.stisidorefamily.org/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-guadalupe-montezuma",
+    "name": "Our Lady of Guadalupe",
+    "town": "Montezuma",
+    "region": "Northwest",
+    "address": "6701 OH-219, Celina, OH 45822",
+    "lat": 40.4894,
+    "lon": -84.5429,
+    "website": "https://www.stisidorefamily.org/",
+    "source": "https://www.stisidorefamily.org/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45",
+        "note": "before the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-glynwood",
+    "name": "St. Patrick",
+    "town": "Glynwood",
+    "region": "Northwest",
+    "address": "6959 Glynwood Rd, St Marys, OH 45885",
+    "lat": 40.5831,
+    "lon": -84.3178,
+    "website": "https://www.stisidorefamily.org/",
+    "source": "https://www.stisidorefamily.org/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-teresa-rockford",
+    "name": "St. Teresa",
+    "town": "Rockford",
+    "region": "Northwest",
+    "address": "4227 OH-707, Rockford, OH 45882",
+    "lat": 40.6554,
+    "lon": -84.6388,
+    "website": "https://www.stisidorefamily.org/",
+    "source": "https://www.stisidorefamily.org/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30",
+        "end": "18:55"
+      }
+    ]
+  },
+  {
+    "id": "st-henry-st-henry",
+    "name": "St. Henry",
+    "town": "St. Henry",
+    "region": "Northwest",
+    "address": "272 E Main St, St Henry, OH 45883",
+    "lat": 40.4173,
+    "lon": -84.6375,
+    "website": "https://www.sainthenryparish.org/",
+    "source": "https://www.sainthenryparish.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "19:30",
+        "end": "20:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:30",
+        "end": "20:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "note": "after Mass"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.sainthenryparish.org/confession"
+  },
+  {
+    "id": "st-bernard-burkettsville",
+    "name": "St. Bernard",
+    "town": "Burkettsville",
+    "region": "Northwest",
+    "address": "71 Main St, Burkettsville, OH 45310",
+    "lat": 40.3523,
+    "lon": -84.646,
+    "website": "https://www.sainthenryparish.org/",
+    "source": "https://www.sainthenryparish.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:00",
+        "note": "after Mass"
+      }
+    ],
+    "confessionSource": "https://www.sainthenryparish.org/confession"
+  },
+  {
+    "id": "st-aloysius-carthagena",
+    "name": "St. Aloysius",
+    "town": "Carthagena",
+    "region": "Northwest",
+    "address": "6063 OH-274, Celina, OH 45822",
+    "lat": 40.4364,
+    "lon": -84.57,
+    "website": "https://www.sainthenryparish.org/",
+    "source": "https://www.sainthenryparish.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "first Sunday"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:00",
+        "note": "after Mass"
+      }
+    ],
+    "confessionSource": "https://www.sainthenryparish.org/confession",
+    "note": "The Sunday 7:30 AM Mass moves between St. Aloysius, St. Francis and St. Wendelin."
+  },
+  {
+    "id": "st-francis-cranberry-prairie",
+    "name": "St. Francis",
+    "town": "Cranberry Prairie",
+    "region": "Northwest",
+    "address": "1509 Cranberry Rd, St Henry, OH 45883",
+    "lat": 40.3929,
+    "lon": -84.5817,
+    "website": "https://www.sainthenryparish.org/",
+    "source": "https://www.sainthenryparish.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "2nd/4th/5th of the month"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "note": "after Mass"
+      }
+    ],
+    "confessionSource": "https://www.sainthenryparish.org/confession",
+    "note": "The Sunday 7:30 AM Mass moves between St. Aloysius, St. Francis and St. Wendelin."
+  },
+  {
+    "id": "st-wendelin",
+    "name": "St. Wendelin",
+    "town": "St. Henry",
+    "region": "Northwest",
+    "address": "2997 Fort Recovery-Minster Rd, St Henry, OH 45883",
+    "lat": 40.3989,
+    "lon": -84.6901,
+    "website": "https://www.sainthenryparish.org/",
+    "source": "https://www.sainthenryparish.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "third Sunday"
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:00",
+        "note": "after Mass"
+      }
+    ],
+    "confessionSource": "https://www.sainthenryparish.org/confession",
+    "note": "The Sunday 7:30 AM Mass moves between St. Aloysius, St. Francis and St. Wendelin."
+  },
+  {
+    "id": "immaculate-conception-botkins",
+    "name": "Immaculate Conception",
+    "town": "Botkins",
+    "region": "Northwest",
+    "address": "116 N Mill St, Botkins, OH 45306",
+    "lat": 40.4695,
+    "lon": -84.1825,
+    "website": "https://holyfaceparish.org/",
+    "source": "https://holyfaceparish.org/about-us/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:40"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:40"
+      },
+      {
+        "day": "Friday",
+        "start": "08:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ],
+    "note": "One of the four churches of Holy Face of Jesus Parish."
+  },
+  {
+    "id": "st-joseph-wapakoneta",
+    "name": "St. Joseph",
+    "town": "Wapakoneta",
+    "region": "Northwest",
+    "address": "101 W Pearl St, Wapakoneta, OH 45895",
+    "lat": 40.5677,
+    "lon": -84.1951,
+    "website": "https://holyfaceparish.org/",
+    "source": "https://holyfaceparish.org/about-us/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:40"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:40"
+      },
+      {
+        "day": "Friday",
+        "start": "08:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ],
+    "note": "One of the four churches of Holy Face of Jesus Parish."
+  },
+  {
+    "id": "st-john-fryburg",
+    "name": "St. John the Evangelist",
+    "town": "Fryburg",
+    "region": "Northwest",
+    "address": "11319 Van Buren St, Wapakoneta, OH 45895",
+    "lat": 40.5159,
+    "lon": -84.1483,
+    "website": "https://holyfaceparish.org/",
+    "source": "https://holyfaceparish.org/about-us/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:40"
+      }
+    ],
+    "note": "One of the four churches of Holy Face of Jesus Parish."
+  },
+  {
+    "id": "st-lawrence-rhine",
+    "name": "St. Lawrence",
+    "town": "Rhine",
+    "region": "Northwest",
+    "address": "16053 Botkins Rd, Botkins, OH 45306",
+    "lat": 40.4684,
+    "lon": -84.1247,
+    "website": "https://holyfaceparish.org/",
+    "source": "https://holyfaceparish.org/about-us/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:40"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ],
+    "note": "One of the four churches of Holy Face of Jesus Parish."
+  },
+  {
+    "id": "st-denis-versailles",
+    "name": "St. Denis",
+    "town": "Versailles",
+    "region": "Northwest",
+    "address": "14 E Wood St, Versailles, OH 45380",
+    "lat": 40.2214,
+    "lon": -84.4838,
+    "website": "https://www.nwv.church/",
+    "source": "https://www.nwv.church/mass-confession-adoration",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:10",
+        "vigil": false,
+        "note": "6:30 AM on first Fridays, September–May"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "10:45"
+      },
+      {
+        "day": "Monday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:15",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30",
+        "note": "except the first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-frenchtown",
+    "name": "Holy Family",
+    "town": "Frenchtown",
+    "region": "Northwest",
+    "address": "11239 OH-185, Versailles, OH 45380",
+    "lat": 40.2463,
+    "lon": -84.5242,
+    "website": "https://www.nwv.church/",
+    "source": "https://www.nwv.church/mass-confession-adoration",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "20:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "15:30",
+        "end": "16:15"
+      },
+      {
+        "day": "Friday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:45",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-louis-north-star",
+    "name": "St. Louis",
+    "town": "North Star",
+    "region": "Northwest",
+    "address": "15 E Star Rd, North Star, OH 45350",
+    "lat": 40.3247,
+    "lon": -84.5705,
+    "website": "https://www.nwv.church/",
+    "source": "https://www.nwv.church/mass-confession-adoration",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "January–June"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "July–December"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "July–December"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:15",
+        "note": "January–June"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:45",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45",
+        "note": "July–December"
+      }
+    ],
+    "note": "Its weekend times change places with St. Nicholas, Osgood, in January and July."
+  },
+  {
+    "id": "st-nicholas-osgood",
+    "name": "St. Nicholas",
+    "town": "Osgood",
+    "region": "Northwest",
+    "address": "128 Church St, Osgood, OH 45351",
+    "lat": 40.3403,
+    "lon": -84.4926,
+    "website": "https://www.nwv.church/",
+    "source": "https://www.nwv.church/mass-confession-adoration",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "July–December"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "January–June"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "January–June"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:15",
+        "note": "July–December"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:15",
+        "end": "16:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:30",
+        "end": "20:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45",
+        "note": "January–June"
+      }
+    ],
+    "note": "Its weekend times change places with St. Louis, North Star, in January and July."
+  },
+  {
+    "id": "st-mary-greenville",
+    "name": "St. Mary",
+    "town": "Greenville",
+    "region": "Northwest",
+    "address": "233 W 3rd St, Greenville, OH 45331",
+    "lat": 40.0999,
+    "lon": -84.6346,
+    "website": "https://www.nwv.church/",
+    "source": "https://www.nwv.church/mass-confession-adoration",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Monday",
+        "start": "16:45",
+        "end": "17:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-remy-russia",
+    "name": "St. Remy",
+    "town": "Russia",
+    "region": "Northwest",
+    "address": "108 E Main St, Russia, OH 45363",
+    "lat": 40.2342,
+    "lon": -84.4084,
+    "website": "https://www.nwv.church/",
+    "source": "https://www.nwv.church/mass-confession-adoration",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "7:00 AM on first Fridays in the school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:45",
+        "note": "most weeks"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "10:45",
+        "note": "most second Sundays"
+      },
+      {
+        "day": "Thursday",
+        "start": "15:00",
+        "end": "16:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "note": "In Lent and Advent the weekday Masses are at 7:00 AM."
+  },
+  {
+    "id": "st-patrick-troy",
+    "name": "St. Patrick",
+    "town": "Troy",
+    "region": "Northwest",
+    "address": "409 E Main St, Troy, OH 45373",
+    "lat": 40.0382,
+    "lon": -84.1991,
+    "website": "https://stpattroy.org/",
+    "source": "https://stpattroy.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Wednesday confessions start at 5:00 PM in Lent and Advent. Another parish page has them until 7:00 PM.",
+    "note": "Confessions are from the parish family’s schedule (PDF), linked on the home page."
+  },
+  {
+    "id": "st-boniface-piqua",
+    "name": "St. Boniface",
+    "town": "Piqua",
+    "region": "Northwest",
+    "address": "310 S Downing St, Piqua, OH 45356",
+    "lat": 40.1441,
+    "lon": -84.2424,
+    "website": "https://stpattroy.org/",
+    "source": "https://stpattroy.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "15:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:15",
+        "end": "11:45"
+      }
+    ],
+    "note": "From the parish family’s Mass and confession schedules (PDF) on St. Patrick’s website."
+  },
+  {
+    "id": "st-mary-piqua",
+    "name": "St. Mary",
+    "town": "Piqua",
+    "region": "Northwest",
+    "address": "528 Broadway, Piqua, OH 45356",
+    "lat": 40.1515,
+    "lon": -84.2456,
+    "website": "https://stpattroy.org/",
+    "source": "https://stpattroy.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:15"
+      }
+    ],
+    "note": "From the parish family’s Mass and confession schedules (PDF) on St. Patrick’s website."
+  },
+  {
+    "id": "st-teresa-covington",
+    "name": "St. Teresa of the Infant Jesus",
+    "town": "Covington",
+    "region": "Northwest",
+    "address": "6925 W US-36, Covington, OH 45318",
+    "lat": 40.1254,
+    "lon": -84.3354,
+    "website": "https://stteresacovington.org/",
+    "source": "https://stteresacovington.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "note": "From the parish family’s Mass and confession schedules (PDF), linked on its home page."
+  },
+  {
+    "id": "transfiguration-west-milton",
+    "name": "Transfiguration",
+    "town": "West Milton",
+    "region": "Northwest",
+    "address": "972 S Miami St, West Milton, OH 45383",
+    "lat": 39.9488,
+    "lon": -84.3214,
+    "website": "https://www.transfigurationcatholicchurch.org/",
+    "source": "https://www.transfigurationcatholicchurch.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "18:45"
+      }
+    ],
+    "confessionNote": "Thursday confessions start at 5:00 PM in Lent and Advent. An older parish page also lists Saturdays from 3:30 to 4:30 PM."
+  },
+  {
+    "id": "holy-angels-sidney",
+    "name": "Holy Angels",
+    "town": "Sidney",
+    "region": "Northwest",
+    "address": "324 S Ohio Ave, Sidney, OH 45365",
+    "lat": 40.2821,
+    "lon": -84.1552,
+    "website": "https://www.holyangelssidney.com/",
+    "source": "https://www.holyangelssidney.com/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "end": "17:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "holy-redeemer-new-bremen",
+    "name": "Holy Redeemer",
+    "town": "New Bremen",
+    "region": "Northwest",
+    "address": "120 S Eastmoor Dr, New Bremen, OH 45869",
+    "lat": 40.4344,
+    "lon": -84.3729,
+    "website": "https://hrcatholic.org/",
+    "source": "https://hrcatholic.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-minster",
+    "name": "St. Augustine",
+    "town": "Minster",
+    "region": "Northwest",
+    "address": "48 N Hanover St, Minster, OH 45865",
+    "lat": 40.3941,
+    "lon": -84.3799,
+    "website": "https://www.staugie.com/",
+    "source": "https://www.staugie.com/mass-confession-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "12:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      }
+    ],
+    "note": "On Mondays at 8:00 AM there is a Communion service, not a Mass."
+  },
+  {
+    "id": "st-joseph-egypt",
+    "name": "St. Joseph",
+    "town": "Egypt",
+    "region": "Northwest",
+    "address": "2441 OH-364, Minster, OH 45865",
+    "lat": 40.3848,
+    "lon": -84.4342,
+    "website": "https://www.staugie.com/",
+    "source": "https://www.staugie.com/mass-confession-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-mccartyville",
+    "name": "Sacred Heart of Jesus",
+    "town": "McCartyville",
+    "region": "Northwest",
+    "address": "9377 OH-119, Anna, OH 45302",
+    "lat": 40.3951,
+    "lon": -84.2543,
+    "website": "http://www.sacredheartohio.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "nativity-cassella",
+    "name": "Nativity of the Blessed Virgin Mary",
+    "town": "Cassella",
+    "region": "Northwest",
+    "address": "6524 OH-119, Maria Stein, OH 45860",
+    "lat": 40.4069,
+    "lon": -84.5505,
+    "website": "https://marioncatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "precious-blood-chickasaw",
+    "name": "Precious Blood",
+    "town": "Chickasaw",
+    "region": "Northwest",
+    "address": "35 Maple St, Maria Stein, OH 45860",
+    "lat": 40.4359,
+    "lon": -84.493,
+    "website": "https://marioncatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-maria-stein",
+    "name": "St. John the Baptist",
+    "town": "Maria Stein",
+    "region": "Northwest",
+    "address": "8533 OH-119, Maria Stein, OH 45860",
+    "lat": 40.408,
+    "lon": -84.4735,
+    "website": "https://marioncatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-mercer-county",
+    "name": "St. Rose",
+    "town": "Maria Stein",
+    "region": "Northwest",
+    "address": "7428 OH-119, Maria Stein, OH 45860",
+    "lat": 40.4073,
+    "lon": -84.5151,
+    "website": "https://marioncatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-sebastian",
+    "name": "St. Sebastian",
+    "town": "Celina",
+    "region": "Northwest",
+    "address": "3280 Co Rd 716A, Celina, OH 45822",
+    "lat": 40.4449,
+    "lon": -84.5171,
+    "website": "https://marioncatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-fort-loramie",
+    "name": "St. Michael",
+    "town": "Fort Loramie",
+    "region": "Northwest",
+    "address": "33 Elm St, Fort Loramie, OH 45845",
+    "lat": 40.3512,
+    "lon": -84.3717,
+    "website": "https://catholicaoc.org/beacons-of-light/parish-families/northwest-deanery-family-7-updated",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "sts-peter-and-paul-newport",
+    "name": "Sts. Peter and Paul",
+    "town": "Newport",
+    "region": "Northwest",
+    "address": "6788 OH-66, Fort Loramie, OH 45845",
+    "lat": 40.2965,
+    "lon": -84.369,
+    "website": "https://catholicaoc.org/beacons-of-light/parish-families/northwest-deanery-family-7-updated",
+    "noTimes": "unclear"
   }
 ]

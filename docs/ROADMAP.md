@@ -302,7 +302,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24.md`): the 
   - 9 of its 26 churches have times. Of the other 17, 14 have websites that refuse automated visits, and 3 have no weekly schedule on a site of their own.
 - [x] **Unit 116 — Northeast region.** (M)
   - 39 of its 43 churches have times, most from websites that several parishes share. Of the other 4, 2 have websites that refuse automated visits, and 2 have no working website. The three Champaign County churches whose Masses are held at St. Mary, Urbana, are left out, with a note there.
-- [ ] **Unit 117 — Northwest region.** (M)
+- [x] **Unit 117 — Northwest region.** (M)
+  - 36 of its 44 churches have times. Of the other 8, 6 have websites that refuse automated visits, and 2 share a website whose security certificate has expired. Immaculate Conception, Bradford, is left out: its family's schedule gives it no Masses. This completes the archdiocese: 139 of 202 churches have times.
 
 ## Not planned yet
 
