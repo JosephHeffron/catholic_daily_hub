@@ -135,16 +135,25 @@ const vars = (n: Neutrals) =>
 
 const litVars = (l: Lit) => `--lit-band:${l.band};--lit-ink:${l.ink};--lit-text:${l.text};`
 
-function schemeCss(scheme: Scheme): string {
+function schemeCss(scheme: Scheme, root = ':root'): string {
   const lit = LITURGICAL[scheme]
   return [
     // Green (Ordinary Time) is the default until a page sets data-lit.
-    `:root{${vars(NEUTRALS[scheme])}${litVars(lit.green)}}`,
-    ...Object.entries(lit).map(([color, l]) => `[data-lit="${color}"]{${litVars(l)}}`),
+    `${root}{${vars(NEUTRALS[scheme])}${litVars(lit.green)}color-scheme:${scheme}}`,
+    ...Object.entries(lit).map(
+      ([color, l]) => `${root}[data-lit="${color}"],${root} [data-lit="${color}"]{${litVars(l)}}`,
+    ),
   ].join('')
 }
 
-/** The CSS variables for both schemes; dark follows the visitor's system setting. */
+/**
+ * The CSS variables for both schemes. Dark follows the visitor's system setting, unless they chose
+ * with the button in the header (data-theme on <html>, lib/layout/themeChoice.ts).
+ */
 export function themeCss(): string {
-  return `${schemeCss('light')}@media (prefers-color-scheme: dark){${schemeCss('dark')}}`
+  return [
+    schemeCss('light'),
+    `@media (prefers-color-scheme: dark){${schemeCss('dark', ':root:not([data-theme="light"])')}}`,
+    schemeCss('dark', ':root[data-theme="dark"]'),
+  ].join('')
 }

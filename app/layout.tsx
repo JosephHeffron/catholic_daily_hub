@@ -10,6 +10,7 @@ import { liturgicalDayOffline } from '@/lib/utils/liturgicalDay'
 import { todayInZone } from '@/lib/utils/date'
 import { THEME_COLOR, themeCss } from '@/lib/theme'
 import { HIDE_SCRIPT, hideCss } from '@/lib/layout/cards'
+import { THEME_SCRIPT } from '@/lib/layout/themeChoice'
 import { features } from '@/lib/config/features'
 import { FOOTER } from '@/lib/layout/nav'
 import { SITE_DESCRIPTION, SITE_NAME, siteUrl } from '@/lib/config/site'
@@ -62,7 +63,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   // The header follows today's liturgical colour; a day page sets its own on its cards.
   const today = liturgicalDayOffline(todayInZone())
   return (
-    // suppressHydrationWarning: HIDE_SCRIPT sets data-hide on <html> before React hydrates.
+    // suppressHydrationWarning: the scripts set data-hide and data-theme on <html> before React
+    // hydrates.
     <html
       lang="en"
       className={`${serif.variable} ${sans.variable}`}
@@ -71,8 +73,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     >
       <head>
         <style>{THEME_CSS}</style>
-        {/* Hidden cards (lib/layout/cards.ts), applied before paint. */}
-        <script dangerouslySetInnerHTML={{ __html: HIDE_SCRIPT }} />
+        {/* A chosen theme (lib/layout/themeChoice.ts) and hidden cards (lib/layout/cards.ts),
+            applied before paint. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT + HIDE_SCRIPT }} />
       </head>
       <body className="bg-page text-fg antialiased">
         {/* The service worker is production-only, so the dev server always serves fresh code. */}
@@ -86,7 +89,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           {/* Today's liturgical colour, as a thin band above everything. */}
           <div className="h-1 bg-lit print:hidden" aria-hidden="true" />
           <header className="sticky top-0 z-40 border-b border-line bg-page print:hidden">
-            <div className="relative mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6">
+            <div className="relative mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-4 sm:gap-6 sm:px-6">
               <Link href="/" className="group flex items-baseline gap-2">
                 <span className="font-serif text-2xl font-semibold leading-none tracking-tight text-fg sm:text-[1.7rem]">
                   Catholic Daily Hub

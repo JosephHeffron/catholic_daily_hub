@@ -68,6 +68,7 @@ Screenshots were taken of the live site on desktop (1366 px) and mobile (390 px)
   - The current page (or its section) has `aria-current="page"` and a burgundy underline.
   - Dropdowns open on click or keyboard. They close with Escape (focus returns to the button), on a click outside, on blur, and on navigation.
   - Phones get a Menu button with the full list, grouped.
+- **Light or dark.** A round sun/moon button at the end of the header, beside Menu on phones. The site follows the device until it is pressed; the choice stays in the browser, and pressing it back to what the device uses follows the device again. On screens narrower than 375px the Menu button shows its icon only, so that both fit.
 - **Footer.** A dark section with four columns (Pray, Learn, Tools, About). It holds everything that left the top nav (Widgets, Install, For parishes, Bulletin, About, Privacy, Terms).
 - **Headings.** One `<h1>` per page, the page's own title.
 
@@ -103,7 +104,7 @@ Done:
   - no horizontal scrolling on any page at 360, 768 or 1024 px;
   - the standalone "more" links are at least 32 px tall;
   - the other small targets are links inside text lists or checkboxes with a clickable label (the WCAG 2.2 spacing and inline exceptions);
-  - the hero painting is capped at 20rem on phones.
+  - the hero painting is capped at 20rem on phones, 28rem on tablets and 30rem on wide screens, and always shows whole (`object-contain`), never cropped.
 - Dark-scheme screenshots checked.
 - CLAUDE.md updated.
 - Tests: the nav unit test, e2e updates, and axe in both schemes.

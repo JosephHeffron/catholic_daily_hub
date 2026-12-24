@@ -48,9 +48,22 @@ describe('theme colours (WCAG AA)', () => {
   it('writes variables for both schemes and every liturgical colour', () => {
     const css = themeCss()
     expect(css).toMatch(/^:root\{--page:#f8f6f0;/)
-    expect(css).toContain('@media (prefers-color-scheme: dark){:root{--page:#111419;')
+    // Dark follows the device unless light was chosen, and applies on any device when chosen.
+    const device = '@media (prefers-color-scheme: dark){:root:not([data-theme="light"])'
+    const chosen = ':root[data-theme="dark"]'
+    expect(css).toContain(`${device}{--page:#111419;`)
+    expect(css).toContain(`}${chosen}{--page:#111419;`)
+    expect(css.match(/color-scheme:(light|dark)\}/g)).toEqual([
+      'color-scheme:light}',
+      'color-scheme:dark}',
+      'color-scheme:dark}',
+    ])
+    // Each colour, on <html> and inside the page, in all three.
     for (const color of Object.keys(LITURGICAL.light))
-      expect(css.match(new RegExp(`\\[data-lit="${color}"\\]`, 'g'))).toHaveLength(2)
+      for (const root of ['}:root', ':root:not([data-theme="light"])', chosen]) {
+        const lit = `[data-lit="${color}"]`
+        expect(css).toContain(`${root}${lit},${root.replace('}', '')} ${lit}{--lit-band:`)
+      }
     expect(css).toContain('--night-fg:#f5f1e8;')
     expect(css).not.toMatch(/[<>]/) // safe to inline in a <style> tag
   })

@@ -1,11 +1,19 @@
 import type { Config } from 'tailwindcss'
 
 // Colours are CSS variables from lib/theme.ts (light and dark, plus the liturgical colour
-// of the day), so every class works in both schemes without a `dark:` variant.
+// of the day), so every class works in both schemes without a `dark:` variant. `dark:` is only
+// for showing something else in the dark, as the header's sun and moon do. It follows the same
+// rule as themeCss(): the visitor's choice, else the device.
 const v = (name: string) => `var(--${name})`
 
 const config: Config = {
-  darkMode: 'media',
+  darkMode: [
+    'variant',
+    [
+      '@media (prefers-color-scheme: dark) { &:not([data-theme="light"] *) }',
+      '&:is([data-theme="dark"] *)',
+    ],
+  ],
   content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}'],
   theme: {
     extend: {

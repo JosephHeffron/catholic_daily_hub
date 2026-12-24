@@ -160,7 +160,7 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
         </div>
         {art && (
           <figure
-            className="relative border-t border-white/10 bg-black/20 lg:w-[42%] lg:border-l lg:border-t-0"
+            className="border-t border-white/10 bg-black/20 lg:flex lg:w-[42%] lg:flex-col lg:justify-center lg:border-l lg:border-t-0"
             aria-labelledby="art"
             data-card="art"
           >
@@ -177,9 +177,10 @@ export default function DayCards({ bundle, date, isToday = false }: Props) {
               priority={isToday}
               // Wikimedia serves the thumbnail itself; see next.config.mjs and lib/utils/art.ts.
               unoptimized
-              className="h-auto max-h-[20rem] w-full object-contain sm:max-h-[28rem] lg:h-full lg:max-h-none lg:object-cover"
+              // Always the whole painting, capped so that a tall one doesn't stretch the hero.
+              className="h-auto max-h-[20rem] w-full object-contain sm:max-h-[28rem] lg:max-h-[30rem]"
             />
-            <figcaption className="px-6 py-4 text-sm lg:absolute lg:inset-x-0 lg:bottom-0 lg:bg-gradient-to-t lg:from-black/85 lg:to-black/0 lg:pt-16">
+            <figcaption className="px-6 py-4 text-sm">
               <span className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-night-gold">
                 Sacred Art
               </span>

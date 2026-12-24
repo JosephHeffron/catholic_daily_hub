@@ -251,6 +251,31 @@ test('the sacred art card shows the feast’s painting with its credit', async (
   )
 })
 
+test('a wide painting shows whole, and a tall one doesn’t stretch the top of the page', async ({
+  page,
+}) => {
+  // Leonardo's Annunciation (twice as wide as tall), and El Greco's Pentecost (twice as
+  // tall as wide), at their own sizes.
+  for (const [day, title, width, height] of [
+    ['2026/12/24', 'The Annunciation', 960, 435],
+    ['2027/05/16', 'Pentecost', 960, 2085],
+  ]) {
+    await page.route('https://upload.wikimedia.org/**', (route) =>
+      route.fulfill({
+        contentType: 'image/svg+xml',
+        body: `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"/>`,
+      }),
+    )
+    await page.goto(`/calendar/${day}`)
+    const card = page.locator('[data-card="art"]')
+    await expect(card).toContainText(String(title))
+    const img = card.getByRole('img')
+    await expect(img).toHaveJSProperty('naturalHeight', height)
+    await expect(img).toHaveCSS('object-fit', 'contain')
+    expect((await img.boundingBox())!.height).toBeLessThanOrEqual(480)
+  }
+})
+
 test('the saint index filters as you type and links to each day', async ({ page }) => {
   await page.goto('/saints')
   await expect(
