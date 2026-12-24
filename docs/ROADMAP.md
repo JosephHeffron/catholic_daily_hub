@@ -90,7 +90,7 @@ Ground rules from Phase 1 still apply: no copyrighted text, adapters never throw
 new cards checked against real data on the Vercel preview. Also:
 
 - **Offline first:** prefer data we already compute (romcal, holy days, saved parish) over new fetches.
-- **Privacy:** anything personal (saved parish, hidden cards, reminders) stays in the browser (`localStorage`); nothing about visitors is stored on the server.
+- **Privacy:** anything personal (saved parish, hidden cards, reminders) stays in the browser (`localStorage`); nothing about visitors is stored on the server. Since Phase 13, what a member gives with an account is the one exception.
 - **Accessibility:** every new colour pair passes WCAG AA contrast, and axe stays clean in CI.
 
 - [x] **Unit 12 — Liturgical look: colour theme, hero card, typography.** (M)
@@ -318,10 +318,22 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-surroundin
 - [x] **Unit 121 — The rest of the Diocese of Columbus.** (L)
   - The other churches of deaneries 1 to 5, in three regions (north, east and south of Columbus): 41 churches, 21 with Mass and confession times, all read from the parishes' own websites and bulletins. The other 20 have websites that refuse automated visits. St. Vincent de Paul in Mount Vernon is closed for restoration after a fire, so its page says where Mass is until it reopens; read it again when it does.
 
+## Phase 13 — Accounts, contributions, questions and quiz stats
+
+Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-accounts.md`). Everything stays free: accounts use the free Upstash database the site already has, with no new service or package, and every page still works without an account. Only the username is public.
+
+- [x] **Unit 122 — Accounts and the owner page.** (L)
+  - `/account`: create an account (username, email, password, 13 or older), sign in, change the password, delete the account. "Forgot password?" flags the account. `/owner`, for the account named in `OWNER_USERNAME` only: password requests, each with a temporary password and an email ready to send, and members, who can be blocked. Privacy and Terms say what is kept.
+- [ ] **Unit 123 — Quiz stats.** (M)
+  - On `/account`: what a member excels in and what to keep practising, by subject, difficulty and book of the Bible, and their daily scores.
+- [ ] **Unit 124 — The contribution page.** (L)
+  - `/contribute`: Mass and confession times for a church in the table or a missing one, and corrections to any page. Times go live once the owner approves them, marked as sent in by a visitor.
+- [ ] **Unit 125 — The question board.** (L)
+  - `/questions`: questions, posts and replies in plain text, with reports. A member's first post waits for the owner.
+
 ## Not planned yet
 
 Each of these has a free version that stores nothing about visitors on our side. None is approved yet; the owner decides.
 
 - **Prayer intentions** (`features.ui.prayerIntentions`). Collecting submissions needs storage and moderation. Free version: a private prayer list, saved only in the visitor's browser.
 - **Weekly email digest.** Needs an email provider, subscriber storage and probably a paid domain. Free version: a calendar subscription (feasts, holy days and fasting days) for Apple, Google and Outlook calendars.
-- **Times submitted by visitors or parishes.** Needs storage and moderation. The free version, a link to the church's OpenStreetMap page, is done (Unit 109).

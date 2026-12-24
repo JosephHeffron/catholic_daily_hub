@@ -21,6 +21,12 @@ async function ensureRedis() {
   }
 }
 
+/** The Redis client, or null when none is configured. For lib/store.ts, which keeps accounts in it. */
+export async function getRedis(): Promise<Redis | null> {
+  await ensureRedis()
+  return redis ?? null
+}
+
 const memory = new Map<string, { value: unknown; exp: number }>()
 
 /** Past this many keys in memory, a new key first sweeps out every expired entry. */

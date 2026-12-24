@@ -24,6 +24,8 @@ const EnvSchema = z.object({
     }),
   // Required in production for /api/cron/prewarm; Vercel Cron sends it as a Bearer token.
   CRON_SECRET: z.string().optional(),
+  // The username of the owner's own account, which opens /owner. Create the account first.
+  OWNER_USERNAME: z.string().optional(),
 })
 
 let parsed: z.infer<typeof EnvSchema> | null = null

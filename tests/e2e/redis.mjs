@@ -1,6 +1,6 @@
 // A stand-in for Upstash Redis, so CI builds and tests the site with a shared cache, as production
-// runs. It answers the commands lib/utils/cache.ts sends, keeps everything in memory and has no
-// password. `GET /` lists the keys, so a test can check the site really uses it.
+// runs. It answers the commands lib/utils/cache.ts and lib/store.ts send, keeps everything in memory
+// and has no password. `GET /` lists the keys, so a test can check the site really uses it.
 // Run: node tests/e2e/redis.mjs [port]
 import { createServer } from 'node:http'
 
@@ -13,12 +13,15 @@ const live = (key) => {
 
 const commands = {
   get: (key) => live(key)?.value ?? null,
-  set(key, value, option, seconds) {
-    const ttl = String(option).toLowerCase() === 'ex' ? Number(seconds) : Infinity
+  mget: (...keys) => keys.map((key) => live(key)?.value ?? null),
+  set(key, value, ...options) {
+    const names = options.map((o) => String(o).toLowerCase())
+    if (names.includes(live(key) ? 'nx' : 'xx')) return null
+    const ttl = names.includes('ex') ? Number(options[names.indexOf('ex') + 1]) : Infinity
     store.set(key, { value: String(value), exp: Date.now() + ttl * 1000 })
     return 'OK'
   },
-  del: (key) => Number(store.delete(key)),
+  del: (...keys) => keys.filter((key) => store.delete(key)).length,
   incr(key) {
     const rec = live(key) ?? { value: '0', exp: Infinity }
     store.set(key, { ...rec, value: String(Number(rec.value) + 1) })
@@ -29,6 +32,22 @@ const commands = {
     if (!rec || (String(option).toLowerCase() === 'nx' && rec.exp !== Infinity)) return 0
     rec.exp = Date.now() + Number(seconds) * 1000
     return 1
+  },
+  // Sorted sets: a Map of each member's score.
+  zadd(key, score, member) {
+    const set = live(key)?.value ?? new Map()
+    const added = !set.has(member)
+    store.set(key, { value: set.set(String(member), Number(score)), exp: Infinity })
+    return Number(added)
+  },
+  zrem: (key, member) => Number(live(key)?.value.delete(String(member)) ?? false),
+  zcard: (key) => live(key)?.value.size ?? 0,
+  zrange(key, from, to, order) {
+    const members = [...(live(key)?.value ?? [])].sort(
+      (a, b) => a[1] - b[1] || (a[0] < b[0] ? -1 : 1),
+    )
+    if (String(order).toLowerCase() === 'rev') members.reverse()
+    return members.slice(Number(from), Number(to) + 1).map(([member]) => member)
   },
 }
 
@@ -45,9 +64,11 @@ createServer(async (req, res) => {
   const run = ([name, ...args]) => {
     const command = commands[String(name).toLowerCase()]
     if (!command) return { error: `ERR the stand-in has no ${name}: add it to tests/e2e/redis.mjs` }
-    const result = command(...args)
-    const encode = base64 && typeof result === 'string' && result !== 'OK'
-    return { result: encode ? Buffer.from(result).toString('base64') : result }
+    const encode = (v) => {
+      if (Array.isArray(v)) return v.map(encode)
+      return base64 && typeof v === 'string' && v !== 'OK' ? Buffer.from(v).toString('base64') : v
+    }
+    return { result: encode(command(...args)) }
   }
   const sent = JSON.parse(body)
   // One command, or a list of them (/pipeline and /multi-exec).

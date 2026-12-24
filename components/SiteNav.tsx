@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useId, useRef, useState } from 'react'
+import AccountLink, { Waiting, useSignedIn } from '@/components/AccountLink'
 import { NAV, isActive, isGroupActive, type NavGroup, type NavLink } from '@/lib/layout/nav'
 
 // The main navigation: a row of links with two dropdowns on wide screens, and a menu button
@@ -118,6 +119,7 @@ function MobileMenu({ pathname }: { pathname: string }) {
     setOpenOn(next === true || (typeof next === 'function' && next(open)) ? pathname : null)
   const id = useId()
   const button = useRef<HTMLButtonElement>(null)
+  const { name, waiting } = useSignedIn()
 
   useEffect(() => {
     if (!open) return
@@ -174,6 +176,7 @@ function MobileMenu({ pathname }: { pathname: string }) {
           )}
         </svg>
         Menu
+        <Waiting count={waiting} />
       </button>
       <div
         id={id}
@@ -191,6 +194,16 @@ function MobileMenu({ pathname }: { pathname: string }) {
               item(entry)
             ),
           )}
+          <li className="pt-3">
+            <p className="eyebrow px-3 pb-1">Account</p>
+            <ul>
+              {item({
+                href: '/account',
+                label: name ?? 'Sign in',
+                description: name ? 'Your account' : 'Or create an account',
+              })}
+            </ul>
+          </li>
         </ul>
       </div>
     </div>
@@ -217,6 +230,9 @@ export default function SiteNav() {
             </li>
           ),
         )}
+        <li>
+          <AccountLink pathname={pathname} />
+        </li>
       </ul>
       <MobileMenu pathname={pathname} />
     </nav>
