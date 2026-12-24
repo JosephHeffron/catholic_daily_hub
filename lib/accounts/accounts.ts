@@ -10,6 +10,7 @@ import {
   storeSet,
 } from '@/lib/store'
 import { forgetSent, waitingCount } from '@/lib/contribute/sent'
+import { forgetUnshown, forgetWriter, forOwnerCount } from '@/lib/board/posts'
 import { hashPassword, pretendToVerify, temporaryPassword, verifyPassword } from './password'
 import {
   emailProblem,
@@ -30,6 +31,7 @@ import {
 //   resets             ids that asked for a new password, by the time they asked
 //   stats:<id>         their quiz stats (stats.ts)
 //   sent-by:<id>       what they sent in (lib/contribute/sent.ts)
+//   posts-by:<id>      what they wrote on the question board (lib/board/posts.ts)
 //   session:<hash>     a sign-in (Session), by a hash of the cookie's token
 
 export type Account = {
@@ -43,6 +45,8 @@ export type Account = {
   /** Goes up when the password changes or the account is blocked, which ends every sign-in. */
   version: number
   blocked?: boolean
+  /** The owner approved something they wrote on the question board. */
+  mayPost?: boolean
   /** A temporary password the owner made, and the ISO time it stops working. */
   temp?: { hash: string; until: string }
 }
@@ -67,6 +71,9 @@ const sessionKey = (token: string) => `session:${sha256(token)}`
 const ownerName = () => (process.env.OWNER_USERNAME ?? '').trim().toLowerCase()
 export const isOwner = (account: Account) =>
   ownerName() !== '' && account.username.toLowerCase() === ownerName()
+
+/** Whether what they write on the question board appears at once, or waits for the owner. */
+export const mayPost = (account: Account) => account.mayPost === true || isOwner(account)
 
 const day = (iso: string) => iso.slice(0, 10)
 const byId = (id: string) => storeGet<Account>(userKey(id))
@@ -209,6 +216,8 @@ export async function deleteAccount(account: Account, password: string): Promise
   if (!(await verifyPassword(password, account.hash)))
     return { problem: 'That isn’t your current password.', field: 'current' }
   await forgetSent(account.id)
+  await forgetUnshown(account.id)
+  await forgetWriter(account.id)
   await storeDelete(
     userKey(account.id),
     nameKey(account.username),
@@ -227,8 +236,12 @@ export async function askForReset(who: string): Promise<void> {
 }
 
 const waitingForOwner = async () => {
-  const [resets, sent] = await Promise.all([listSize('resets'), waitingCount()])
-  return resets + sent
+  const [resets, sent, board] = await Promise.all([
+    listSize('resets'),
+    waitingCount(),
+    forOwnerCount(),
+  ])
+  return resets + sent + board
 }
 
 export async function describe({ account, mustChange }: SignedIn): Promise<Me> {
@@ -239,6 +252,7 @@ export async function describe({ account, mustChange }: SignedIn): Promise<Me> {
     joined: day(account.joined),
     owner,
     mustChange,
+    mayPost: mayPost(account),
     ...(owner && !mustChange ? { waiting: await waitingForOwner() } : {}),
   }
 }
@@ -296,8 +310,20 @@ export const usernames = async (ids: string[]): Promise<Map<string, string>> =>
   new Map((await accountsOf([...new Set(ids)])).map((a) => [a.id, a.username]))
 
 /**
- * Blocks or unblocks a member. Blocking ends their sign-ins and removes what they sent in. The
- * owner can't be blocked.
+ * The names to show on the question board, by account id: null for someone who is blocked, whose
+ * words aren't shown. Ids whose account is gone are left out.
+ */
+export const authors = async (ids: string[]): Promise<Map<string, string | null>> =>
+  new Map((await accountsOf([...new Set(ids)])).map((a) => [a.id, a.blocked ? null : a.username]))
+
+/** From now on, what this member writes on the question board appears at once. */
+export const letPost = async (id: string): Promise<void> => {
+  await update(id, (now) => ({ ...now, mayPost: true }))
+}
+
+/**
+ * Blocks or unblocks a member. Blocking ends their sign-ins, removes what they sent in, and
+ * takes what they wrote off the question board while it lasts. The owner can't be blocked.
  */
 export async function setBlocked(id: string, blocked: boolean): Promise<Member | null> {
   const account = await byId(id)
@@ -310,6 +336,7 @@ export async function setBlocked(id: string, blocked: boolean): Promise<Member |
   if (blocked) {
     await listRemove('resets', id)
     await forgetSent(id)
+    await forgetUnshown(id)
   }
   return updated && member(updated)
 }

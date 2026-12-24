@@ -23,6 +23,10 @@ export const LIMITS = {
   /** Times and corrections sent in: from one member, and in all. */
   sentPerHour: 10,
   sentPerDay: 200,
+  /** Questions, posts and replies written: by one member, and in all. */
+  postsPerHour: 15,
+  postsPerDay: 300,
+  reportsPerHour: 20,
 } as const
 
 export const LIMIT_MESSAGE = 'Too many tries. Please wait an hour and try again.'
@@ -69,3 +73,12 @@ export const allowSend = (id: string) =>
     [`send:${id}:${hourKey()}`, HOUR, LIMITS.sentPerHour],
     [`send:all:${dayKey()}`, DAY, LIMITS.sentPerDay],
   ])
+
+export const allowPost = (id: string) =>
+  allow([
+    [`post:${id}:${hourKey()}`, HOUR, LIMITS.postsPerHour],
+    [`post:all:${dayKey()}`, DAY, LIMITS.postsPerDay],
+  ])
+
+export const allowReport = (id: string) =>
+  allow([[`report:${id}:${hourKey()}`, HOUR, LIMITS.reportsPerHour]])

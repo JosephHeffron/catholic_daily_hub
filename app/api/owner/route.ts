@@ -2,6 +2,7 @@ import { z } from 'zod'
 import {
   dismissReset,
   findMember,
+  letPost,
   makeTemporaryPassword,
   members,
   resetRequests,
@@ -9,6 +10,8 @@ import {
   usernames,
 } from '@/lib/accounts/accounts'
 import { guarded, readBody, refuse, reply, signedInOwner } from '@/lib/accounts/http'
+import { approve, dropFromOwner, entry, hide, ID } from '@/lib/board/posts'
+import { ownerBoard } from '@/lib/board/view'
 import { linesOf, type Waiting } from '@/lib/contribute/rules'
 import { decide, waiting, waitingCount, waitingOne } from '@/lib/contribute/sent'
 import {
@@ -33,6 +36,7 @@ const Body = z.discriminatedUnion('do', [
   z.object({ do: z.literal('approve'), id: SentId }),
   z.object({ do: z.literal('decline'), id: SentId }),
   z.object({ do: z.literal('take-down'), id: z.string().min(1).max(200) }),
+  z.object({ do: z.enum(['show-post', 'hide-post', 'keep-post']), id: z.string().regex(ID) }),
 ])
 
 const notOwner = () => refuse('Only the site’s owner can open this page.', 403)
@@ -62,14 +66,15 @@ async function sentIn(): Promise<Waiting[]> {
 export const GET = (req: Request) =>
   guarded(async () => {
     if (!(await signedInOwner(req))) return notOwner()
-    const [resets, list, sent, sentTotal, published] = await Promise.all([
+    const [resets, list, sent, sentTotal, published, board] = await Promise.all([
       resetRequests(),
       members(),
       sentIn(),
       waitingCount(),
       publishedTimes(),
+      ownerBoard(),
     ])
-    return reply({ resets, members: list, sent, sentTotal, published })
+    return reply({ resets, members: list, sent, sentTotal, published, board })
   })
 
 /** POST /api/owner {do, id | who} → one action on a member's account or what they sent in. */
@@ -109,6 +114,20 @@ export const POST = (req: Request) =>
       case 'take-down':
         await takeDownTimes(body.id)
         return reply({ ok: true })
+      case 'show-post':
+      case 'hide-post':
+      case 'keep-post': {
+        const post = await entry(body.id)
+        const from = { 'show-post': 'waiting', 'keep-post': 'shown', 'hide-post': post?.status }
+        if (!post || post.status === 'hidden' || post.status !== from[body.do])
+          return refuse('That is no longer there.', 404)
+        if (body.do === 'show-post') {
+          await approve(post)
+          await letPost(post.by)
+        } else if (body.do === 'hide-post') await hide(post)
+        else await dropFromOwner(post.id)
+        return reply({ ok: true })
+      }
       default: {
         const member = await setBlocked(body.id, body.do === 'block')
         return member ? reply({ member }) : gone()

@@ -43,6 +43,12 @@ export default function PrivacyPage() {
             name.
           </li>
           <li>
+            If you write on the question board, anyone can read it, with your username and the day.
+            Your first one is read by the person who runs this site before it appears. You can
+            delete what you wrote at any time. If you report something, only that person can see
+            that it was reported; your name isn&apos;t shown.
+          </li>
+          <li>
             One cookie keeps you signed in for up to 30 days. It isn&apos;t used to follow you. To
             stop people guessing passwords, we count sign-in tries by IP address; each count expires
             within a day.
@@ -54,7 +60,10 @@ export default function PrivacyPage() {
           <li>
             You can delete your account at any time on your account page. That removes your
             username, email address and everything kept with your account. Mass times you sent in
-            that are already on the site stay, since nothing in them is about you.
+            that are already on the site stay, since nothing in them is about you. Questions, posts
+            and replies that others can see stay too, marked &ldquo;Deleted member&rdquo; instead of
+            your name, so that conversations still make sense. If you don&apos;t want that, delete
+            them before you delete your account.
           </li>
         </ul>
         <h2>Parish finder</h2>

@@ -328,8 +328,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-accounts.m
   - On `/account`: what a member excels in and what to keep practicing, by subject, difficulty and book of the Bible, and their Daily Quiz scores for the last 30 days. Each subject links to a practice quiz on it. The Daily Quiz and Learn count from the day someone signs in; without an account they work as before.
 - [x] **Unit 124 — The contribution page.** (L)
   - `/contribute`: Mass and confession times for a church in the table or a missing one, and corrections to any page. Times go live once the owner approves them, marked as sent in by a visitor; the owner can take them down again. At each re-reading they move into the main data file. Corrections reach the owner as a note.
-- [ ] **Unit 125 — The question board.** (L)
-  - `/questions`: questions, posts and replies in plain text, with reports. A member's first post waits for the owner.
+- [x] **Unit 125 — The question board.** (L)
+  - `/questions`: questions, longer posts and replies, in plain text. Everyone can read them; members write, delete their own and report others'. What a new member writes waits until the owner approves their first one. The owner can hide anything, and blocking a member hides everything they wrote. Someone who deletes their account leaves what others can see, marked "Deleted member".
 
 ## Not planned yet
 
