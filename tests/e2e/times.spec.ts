@@ -92,7 +92,7 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('172 churches')
+  await expect(status).toContainText('194 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
@@ -104,15 +104,29 @@ test('groups the regions by diocese, and shows Northern Kentucky', async ({ page
     }),
   ).toHaveCount(1)
   await region.selectOption('Northern Kentucky')
-  await expect(page.getByRole('status')).toContainText('33 churches')
+  await expect(page.getByRole('status')).toContainText('55 churches')
   await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
   await expect(page.getByRole('button', { name: /Cathedral Basilica/ }).first()).toBeVisible()
-  // A church with no website of its own links to the diocese's directory, and the page says so.
+  // Times from the diocese's directory are marked, in the table and in the church's details.
+  const savior = page.getByRole('button', { name: /Our Savior/ })
+  await expect(savior).toContainText('from the diocese’s directory')
+  await savior.click()
+  const dialog = page.getByRole('dialog', { name: 'Our Savior' })
+  await expect(dialog).toContainText('come from the Diocese of Covington’s 2027 directory')
+  await expect(dialog.getByRole('link', { name: 'Where these times are from' })).toHaveAttribute(
+    'href',
+    'https://covdio.org/diocesan-directory/',
+  )
+  // It has no website of its own, so there is no link that says so.
+  await expect(dialog.getByRole('link', { name: 'Parish website' })).toHaveCount(0)
+  await page.keyboard.press('Escape')
+  await page.locator('label', { hasText: /^Confession$/ }).click()
   await expect(page.getByText('no working website of their own')).toBeVisible()
   await expect(page.getByRole('link', { name: 'Our Savior' })).toHaveAttribute(
     'href',
     'https://covdio.org/diocesan-directory/',
   )
+  await page.locator('label', { hasText: /^Mass$/ }).click()
   await page.getByText('What each region covers').click()
   await expect(page.getByText('Covington, Newport, Florence, Maysville')).toBeVisible()
   const { violations } = await new AxeBuilder({ page }).analyze()
@@ -141,7 +155,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('172 churches')
+    await expect(status).toContainText('194 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {

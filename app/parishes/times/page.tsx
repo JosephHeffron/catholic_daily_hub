@@ -33,8 +33,8 @@ export default function ParishTimesPage() {
         }
       >
         <p>
-          The regular weekly times, read from each parish’s own website. Choose a region, or use
-          “Near me” to look across all of them.
+          The regular weekly times, read from each parish’s own website or, where that gives none,
+          its diocese’s directory. Choose a region, or use “Near me” to look across all of them.
         </p>
         <details className="mt-2 text-sm">
           <summary className="cursor-pointer font-medium text-link">

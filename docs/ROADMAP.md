@@ -310,7 +310,7 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24.md`): the 
 Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-surrounding-areas.md`): the same table for the cities and areas around the archdiocese, on the same page, with the regions grouped by diocese.
 
 - [x] **Unit 118 — Northern Kentucky.** (M)
-  - The Diocese of Covington: 33 of its 55 churches have times, and the region filter is grouped by diocese. Of the other 22, 7 have websites that refuse automated visits, 9 have a website that is down, has an expired certificate or states no schedule, and 6 have no working website of their own, so they link to the diocese's directory.
+  - The Diocese of Covington: all 55 churches have times, and the region filter is grouped by diocese. 33 are read from the parish's own website. The other 22 have websites that can't be read or give no schedule, or none of their own, so their times come from the diocese's 2027 directory and the page says so.
 - [ ] **Unit 119 — Southeast Indiana.** (M)
   - Batesville, Lawrenceburg, Aurora, Brookville and nearby towns, in the Archdiocese of Indianapolis.
 - [ ] **Unit 120 — Columbus and its suburbs.** (L)

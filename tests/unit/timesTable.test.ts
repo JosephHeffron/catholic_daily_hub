@@ -6,6 +6,7 @@ import {
   buildTable,
   DIOCESES,
   filterChurches,
+  hasOwnSite,
   hasTimesFor,
   isStale,
   REGIONS,
@@ -24,6 +25,11 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     // Falmouth
     'Diocese of Covington': { lat: 38.68, lon: -84.33, miles: 60 },
   }
+
+/** The dioceses whose own directory we may take times from, and where it is published. */
+const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>> = {
+  'Diocese of Covington': 'covdio.org',
+}
 
 describe('data/parishTimes.json', () => {
   it('gives every church an id, a place in the area and an http(s) website', () => {
@@ -56,15 +62,18 @@ describe('data/parishTimes.json', () => {
     for (const c of CHURCHES) {
       if (c.masses?.length) {
         expect(new URL(c.source!).protocol, c.id).toMatch(/^https?:$/)
-        // The times come from the parish's own site.
+        // The times come from the parish's own site or, marked as such, its diocese's directory.
         const host = (u: string) => new URL(u).hostname.replace(/^www\./, '')
-        expect(host(c.source!), c.id).toBe(host(c.website))
+        const diocese = DIOCESES.find((d) => ([...d.regions] as string[]).includes(c.region))!.name
+        if (c.directory) expect(c.directory, c.id).toContain(diocese)
+        expect(host(c.source!), c.id).toBe(c.directory ? DIRECTORY_HOSTS[diocese] : host(c.website))
         if (c.confessionSource) expect(host(c.confessionSource), c.id).toBe(host(c.website))
         expect(c.checked, c.id).toMatch(/^20\d\d-\d\d-\d\d$/)
         expect(c.noTimes, c.id).toBeUndefined()
       } else {
         expect(c.noTimes, c.id).toMatch(/^(blocked|unclear|nosite)$/)
         expect(c.confessions ?? [], c.id).toEqual([])
+        expect(c.directory, c.id).toBeUndefined()
       }
     }
   })
@@ -171,6 +180,19 @@ describe('filterChurches', () => {
     expect(ids({ near, miles: 5 })).toEqual(['Ann', 'Clare'])
     expect(ids({ near, miles: 100 })).toHaveLength(3)
     expect(ids({ near })).toHaveLength(3)
+  })
+})
+
+describe('hasOwnSite', () => {
+  it('is false only when the website is the diocese’s directory', () => {
+    const directory = 'Diocese of Covington’s 2027 directory'
+    const at = (o: Partial<TimesChurch>) => hasOwnSite(church('Site', o))
+    const dir = 'https://covdio.org/diocesan-directory/'
+    expect(at({})).toBe(true)
+    expect(at({ noTimes: 'blocked' })).toBe(true)
+    expect(at({ noTimes: 'nosite', website: dir })).toBe(false)
+    expect(at({ directory, source: dir })).toBe(true)
+    expect(at({ directory, source: dir, website: dir })).toBe(false)
   })
 })
 

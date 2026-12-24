@@ -10551,7 +10551,46 @@
     "lat": 39.0258,
     "lon": -84.7085,
     "website": "https://www.ihm-ky.org/",
-    "noTimes": "blocked"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Thursday, healing Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also after the 9:30 AM Mass.",
+    "note": "Other weekday Mass times vary; ask the parish.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-john-covington-ky",
@@ -10562,7 +10601,38 @@
     "lat": 39.0771,
     "lon": -84.5214,
     "website": "https://www.stjohnstanncovington.com/",
-    "noTimes": "blocked"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-ann-covington",
@@ -10573,7 +10643,28 @@
     "lat": 39.0903,
     "lon": -84.5331,
     "website": "https://www.stjohnstanncovington.com/",
-    "noTimes": "blocked"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment only.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-joseph-camp-springs",
@@ -10584,7 +10675,71 @@
     "lat": 38.9929,
     "lon": -84.363,
     "website": "https://www.stjosephcampsprings.org/",
-    "noTimes": "blocked"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "16:50"
+      }
+    ],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-thomas-fort-thomas",
@@ -10595,7 +10750,63 @@
     "lat": 39.0727,
     "lon": -84.4464,
     "website": "https://www.stthomasnky.org/",
-    "noTimes": "blocked"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "end": "20:00"
+      }
+    ],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-william-williamstown",
@@ -10606,7 +10817,54 @@
     "lat": 38.6482,
     "lon": -84.5594,
     "website": "https://www.saint-william.org/",
-    "noTimes": "blocked"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "second Monday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-john-dividing-ridge",
@@ -10617,7 +10875,23 @@
     "lat": 38.7417,
     "lon": -84.4671,
     "website": "https://www.saint-william.org/",
-    "noTimes": "blocked"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the 10:30 AM Mass on the first Wednesday of the month.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-benedict-covington",
@@ -10628,7 +10902,47 @@
     "lat": 39.0714,
     "lon": -84.5013,
     "website": "https://www.stbenedictcovington.com/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "cristo-rey-florence",
@@ -10639,7 +10953,92 @@
     "lat": 39.0097,
     "lon": -84.6319,
     "website": "https://www.micristorey.com/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before and after Mass.",
+    "note": "There may be a 9:00 AM Mass on Thursdays too; ask the parish.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-mary-alexandria",
@@ -10650,7 +11049,39 @@
     "lat": 38.958,
     "lon": -84.3908,
     "website": "https://saintmaryparish.com/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "note": "The directory gives no weekday Mass times; ask the parish.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-patrick-maysville",
@@ -10661,7 +11092,45 @@
     "lat": 38.6456,
     "lon": -83.7626,
     "website": "https://www.stpatmaysville.com/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "note": "The directory gives no weekday Mass times; ask the parish.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-james-minerva",
@@ -10672,7 +11141,17 @@
     "lat": 38.7287,
     "lon": -83.9014,
     "website": "https://www.stpatmaysville.com/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-augustine-augusta",
@@ -10683,7 +11162,48 @@
     "lat": 38.7715,
     "lon": -84.0042,
     "website": "https://www.saintaugustine-augusta.org/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "17:15"
+      }
+    ],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "holy-family-oratory-union",
@@ -10694,7 +11214,25 @@
     "lat": 38.8849,
     "lon": -84.7297,
     "website": "https://www.ololparish.org/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "2nd/4th of the month"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the Saturday morning Mass.",
+    "note": "Served by Our Lady of Lourdes, Park Hills, the diocese’s Latin Mass parish.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-joseph-warsaw",
@@ -10705,7 +11243,38 @@
     "lat": 38.7802,
     "lon": -84.9002,
     "website": "http://www.sjseky.org/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Mass on Saturdays and after Mass on Wednesdays.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-edward-owenton",
@@ -10716,7 +11285,25 @@
     "lat": 38.5365,
     "lon": -84.8419,
     "website": "http://www.sjseky.org/",
-    "noTimes": "unclear"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "11:00",
+        "note": "fourth Saturday"
+      }
+    ],
+    "note": "There is a Sunday Mass too, but the directory gives two different times for it, so ask the parish.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-james-brooksville",
@@ -10727,7 +11314,34 @@
     "lat": 38.6819,
     "lon": -84.0633,
     "website": "https://covdio.org/diocesan-directory/",
-    "noTimes": "nosite"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ],
+    "note": "The directory lists a Sunday Mass in one place and not in another, so ask the parish.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-charles-flemingsburg",
@@ -10738,7 +11352,37 @@
     "lat": 38.4232,
     "lon": -83.7327,
     "website": "https://covdio.org/diocesan-directory/",
-    "noTimes": "nosite"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-rose-of-lima-mays-lick",
@@ -10749,7 +11393,36 @@
     "lat": 38.5178,
     "lon": -83.84,
     "website": "https://covdio.org/diocesan-directory/",
-    "noTimes": "nosite"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:10",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Monday",
+        "start": "18:10"
+      }
+    ],
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "holy-redeemer-vanceburg",
@@ -10760,7 +11433,18 @@
     "lat": 38.5822,
     "lon": -83.3274,
     "website": "https://covdio.org/diocesan-directory/",
-    "noTimes": "nosite"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "On request.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "st-john-the-baptist-wilder",
@@ -10771,7 +11455,23 @@
     "lat": 39.0468,
     "lon": -84.4854,
     "website": "https://covdio.org/diocesan-directory/",
-    "noTimes": "nosite"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before all Masses.",
+    "directory": "Diocese of Covington’s 2027 directory"
   },
   {
     "id": "our-savior-covington",
@@ -10782,6 +11482,16 @@
     "lat": 39.0813,
     "lon": -84.5054,
     "website": "https://covdio.org/diocesan-directory/",
-    "noTimes": "nosite"
+    "source": "https://covdio.org/diocesan-directory/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Covington’s 2027 directory"
   }
 ]
