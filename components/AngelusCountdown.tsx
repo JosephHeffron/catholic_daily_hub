@@ -89,11 +89,7 @@ export default function AngelusCountdown({ prayer }: Props) {
             Notifications are blocked for this site in your browser.
           </p>
         ) : (
-          <button
-            type="button"
-            onClick={toggle}
-            className="mt-2 rounded border border-line px-2 py-1 text-sm hover:bg-inset"
-          >
+          <button type="button" onClick={toggle} className="btn-ghost mt-2">
             {reminders ? 'Stop reminders' : 'Remind me'}
           </button>
         ))}

@@ -217,23 +217,18 @@ function ShareButtons({ url }: { url: string }) {
     }
   }
 
-  const button = 'rounded-xl px-5 py-3 font-semibold'
   return (
     <div className="pt-3">
       <div className="flex flex-wrap justify-center gap-3">
         {canShare ? (
-          <button
-            type="button"
-            onClick={share}
-            className={`${button} bg-accent text-accent-ink hover:opacity-90`}
-          >
+          <button type="button" onClick={share} className="btn-primary px-6 py-3 text-base">
             Share my score
           </button>
         ) : null}
         <button
           type="button"
           onClick={copy}
-          className={`${button} ${canShare ? 'border-2 border-line hover:bg-inset' : 'bg-accent text-accent-ink hover:opacity-90'}`}
+          className={`${canShare ? 'btn-ghost' : 'btn-primary'} px-6 py-3 text-base`}
         >
           Copy link
         </button>

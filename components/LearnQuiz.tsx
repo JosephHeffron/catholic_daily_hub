@@ -248,7 +248,6 @@ function SetupForm({
 
   const choice =
     'flex cursor-pointer items-center gap-3 rounded-xl border-2 border-line px-4 py-3 hover:bg-inset has-[:checked]:border-accent'
-  const small = 'rounded-lg border border-line px-3 py-1 text-sm hover:bg-inset'
 
   return (
     <form
@@ -314,10 +313,14 @@ function SetupForm({
       <fieldset hidden={byBook}>
         <legend className="text-lg font-semibold">Categories</legend>
         <div className="mt-2 flex gap-2">
-          <button type="button" className={small} onClick={() => setCategories([...CATEGORY_IDS])}>
+          <button
+            type="button"
+            className="btn-ghost"
+            onClick={() => setCategories([...CATEGORY_IDS])}
+          >
             Select all
           </button>
-          <button type="button" className={small} onClick={() => setCategories([])}>
+          <button type="button" className="btn-ghost" onClick={() => setCategories([])}>
             Clear
           </button>
         </div>
