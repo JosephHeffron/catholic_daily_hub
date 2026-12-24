@@ -2,10 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Colours come from lib/theme.ts (injected in app/layout.tsx). */
-:root {
-  color-scheme: light dark;
-}
+/* Colours, and color-scheme, come from lib/theme.ts (injected in app/layout.tsx). */
 
 @layer base {
   html {

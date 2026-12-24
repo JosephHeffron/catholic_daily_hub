@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useId, useRef, useState } from 'react'
 import AccountLink, { Waiting, useSignedIn } from '@/components/AccountLink'
+import ThemeToggle from '@/components/ThemeToggle'
 import { NAV, isActive, isGroupActive, type NavGroup, type NavLink } from '@/lib/layout/nav'
 
 // The main navigation: a row of links with two dropdowns on wide screens, and a menu button
@@ -175,7 +176,7 @@ function MobileMenu({ pathname }: { pathname: string }) {
             />
           )}
         </svg>
-        Menu
+        <span className="max-[374px]:sr-only">Menu</span>
         <Waiting count={waiting} />
       </button>
       <div
@@ -213,7 +214,7 @@ function MobileMenu({ pathname }: { pathname: string }) {
 export default function SiteNav() {
   const pathname = usePathname() ?? '/'
   return (
-    <nav aria-label="Main" className="flex items-center">
+    <nav aria-label="Main" className="flex items-center gap-2 lg:gap-3">
       <ul className="hidden items-center gap-x-4 xl:gap-x-6 lg:flex">
         {NAV.map((entry) =>
           'items' in entry ? (
@@ -234,6 +235,7 @@ export default function SiteNav() {
           <AccountLink pathname={pathname} />
         </li>
       </ul>
+      <ThemeToggle />
       <MobileMenu pathname={pathname} />
     </nav>
   )
