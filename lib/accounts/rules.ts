@@ -71,6 +71,8 @@ export type Member = {
   email: string
   joined: string
   blocked: boolean
+  /** The owner's own account, which can't be blocked. */
+  owner: boolean
 }
 
 /** A forgotten password waiting for the owner. */

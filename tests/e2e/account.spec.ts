@@ -155,6 +155,7 @@ test.describe('accounts', () => {
     await fromNewAddress(owner)
     await signIn(owner, OWNER!, PASSWORD)
     await owner.getByRole('link', { name: /Owner page \(\d+ waiting\)/ }).click()
+    await expect(owner.getByRole('button', { name: `Block ${OWNER}`, exact: true })).toHaveCount(0)
     const request = owner.getByRole('listitem').filter({ hasText: name }).first()
     await request.getByRole('button', { name: 'Make temporary password' }).click()
     const temporary = await request.locator('code').innerText()

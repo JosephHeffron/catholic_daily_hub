@@ -199,10 +199,14 @@ function MemberRow({ member, onChanged }: { member: Member; onChanged: () => Pro
           {error}
         </p>
       </div>
-      <button type="button" className="btn-ghost" onClick={change} disabled={busy}>
-        {member.blocked ? 'Unblock' : 'Block'}
-        <span className="sr-only"> {member.username}</span>
-      </button>
+      {member.owner ? (
+        <span className="text-sm text-soft">You</span>
+      ) : (
+        <button type="button" className="btn-ghost" onClick={change} disabled={busy}>
+          {member.blocked ? 'Unblock' : 'Block'}
+          <span className="sr-only"> {member.username}</span>
+        </button>
+      )}
     </li>
   )
 }

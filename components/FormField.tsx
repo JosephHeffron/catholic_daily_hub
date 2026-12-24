@@ -25,7 +25,7 @@ export default function FormField({ label, value, onValue, hint, error, ...input
         onChange={(e) => onValue(e.target.value)}
         aria-invalid={error ? true : undefined}
         aria-describedby={error || hint ? `${id}-note` : undefined}
-        className={`mt-1 w-full rounded-xl border-2 bg-surface px-4 py-3 text-base text-fg ${error ? 'border-accent' : 'border-line'}`}
+        className={`mt-1 w-full rounded-xl border-2 bg-surface px-4 py-3 text-base text-fg placeholder:text-muted ${error ? 'border-accent' : 'border-line'}`}
         {...input}
       />
       {error || hint ? (

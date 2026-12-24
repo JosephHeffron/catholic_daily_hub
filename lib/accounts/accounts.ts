@@ -236,6 +236,7 @@ const member = (a: Account): Member => ({
   email: a.email,
   joined: day(a.joined),
   blocked: a.blocked === true,
+  owner: isOwner(a),
 })
 
 const accountsOf = async (ids: string[]) =>

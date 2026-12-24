@@ -242,6 +242,7 @@ describe('/api/owner', () => {
       'Joseph',
       'Agnes',
     ])
+    expect(page.members.newest.map((m: { owner: boolean }) => m.owner)).toEqual([true, false])
     expect(JSON.stringify(page)).not.toMatch(/scrypt|hash/)
 
     const { password: temporary } = await (
