@@ -88,7 +88,7 @@ function Item({ item, onDone }: { item: Waiting; onDone: (words: string) => Prom
   }
 
   return (
-    <li className="card space-y-4 p-5">
+    <li className="card space-y-4 p-5 sm:p-6">
       <div>
         <h3 className="break-words text-lg">{item.title}</h3>
         <p className="text-sm text-soft">
@@ -287,7 +287,10 @@ export function PublishedTimes({
       </p>
       <ul className="card mt-4 divide-y divide-line">
         {list.map((p) => (
-          <li key={p.id} className="flex flex-wrap items-center justify-between gap-3 px-5 py-3">
+          <li
+            key={p.id}
+            className="flex flex-wrap items-center justify-between gap-3 px-5 py-3 sm:px-6"
+          >
             <p className="min-w-0 break-words">
               <span className="font-semibold">{p.name}</span>{' '}
               <span className="text-sm text-soft">

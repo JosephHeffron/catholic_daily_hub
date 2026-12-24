@@ -5,6 +5,7 @@ import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import FormField from '@/components/FormField'
 import { ReportedPosts, WaitingPosts } from '@/components/OwnerBoard'
 import { PublishedTimes, SentIn } from '@/components/OwnerSent'
+import { formatDate } from '@/components/parishText'
 import { loadAccount, send, type Answer } from '@/lib/accounts/client'
 import { passwordEmail } from '@/lib/accounts/email'
 import type { Member, ResetRequest } from '@/lib/accounts/rules'
@@ -122,7 +123,7 @@ function Reset({ request, onDone }: { request: ResetRequest; onDone: () => Promi
   }
 
   return (
-    <li className="card space-y-3 p-5">
+    <li className="card space-y-3 p-5 sm:p-6">
       <div>
         <h3 className="break-words text-lg">{request.username}</h3>
         <p className="break-words text-sm text-soft">{request.email}</p>
@@ -202,14 +203,14 @@ function MemberRow({ member, onChanged }: { member: Member; onChanged: () => Pro
     if (got.ok) await onChanged()
   }
   return (
-    <li className="flex flex-wrap items-center justify-between gap-3 px-5 py-3">
+    <li className="flex flex-wrap items-center justify-between gap-3 px-5 py-3 sm:px-6">
       <div className="min-w-0">
         <p className="break-words font-semibold">
           {member.username}
           {member.blocked ? <span className="font-normal text-link"> · blocked</span> : null}
         </p>
         <p className="break-words text-sm text-soft">
-          {member.email} · joined {member.joined}
+          {member.email} · joined {formatDate(member.joined)}
         </p>
         <p role="alert" className="text-sm font-medium empty:hidden">
           {error}
@@ -241,7 +242,7 @@ function FindMember({ onChanged }: { onChanged: () => Promise<void> }) {
     )
   }
   return (
-    <div className="mt-4">
+    <div className="card mt-4 p-5 sm:p-6">
       <form onSubmit={find} className="flex max-w-xl flex-wrap items-end gap-3">
         <div className="min-w-0 flex-1">
           <FormField
@@ -254,7 +255,7 @@ function FindMember({ onChanged }: { onChanged: () => Promise<void> }) {
             spellCheck={false}
           />
         </div>
-        <button type="submit" className="btn-ghost mb-1.5">
+        <button type="submit" className="btn-ghost">
           Find
         </button>
       </form>
@@ -262,7 +263,7 @@ function FindMember({ onChanged }: { onChanged: () => Promise<void> }) {
         {status}
       </p>
       {found ? (
-        <ul className="card mt-3">
+        <ul className="mt-4 rounded-xl border border-line">
           <MemberRow
             member={found}
             onChanged={async () => {

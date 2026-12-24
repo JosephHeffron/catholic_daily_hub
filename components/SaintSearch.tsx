@@ -66,7 +66,7 @@ export default function SaintSearch({ entries }: { entries: SaintIndexEntry[] })
           onChange={(e) => setQuery(e.target.value)}
           placeholder="e.g. Joseph, Teresa, martyrs"
           autoComplete="off"
-          className="mt-1 block w-full rounded-lg border border-line bg-surface px-3 py-2 text-fg"
+          className="field mt-1 block w-full"
         />
         <p className="mt-1 text-sm text-muted" aria-live="polite">
           {words.length === 0

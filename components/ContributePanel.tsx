@@ -82,20 +82,14 @@ function Contribute({ churches: ours }: { churches: TimesChurch[] }) {
       ) : (
         <section className="card space-y-6 p-5 sm:p-6">
           <h2 className="text-2xl font-semibold outline-none">What would you like to send?</h2>
-          <div className="flex flex-wrap gap-2">
+          <div className="switch">
             {(
               [
-                ['times', 'Mass or confession times'],
-                ['correction', 'A correction to a page'],
+                ['times', 'Church times'],
+                ['correction', 'A correction'],
               ] as const
             ).map(([k, label]) => (
-              <button
-                key={k}
-                type="button"
-                aria-pressed={kind === k}
-                onClick={() => setKind(k)}
-                className="rounded-full border border-line bg-page px-4 py-2 font-semibold text-soft hover:text-fg aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-accent-ink"
-              >
+              <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}>
                 {label}
               </button>
             ))}
@@ -458,8 +452,6 @@ function TimesForm({
   )
 }
 
-const CONTROL = 'rounded-lg border-2 border-line bg-surface px-2 py-2 text-base text-fg'
-
 function RegionField({
   value,
   onValue,
@@ -477,7 +469,7 @@ function RegionField({
         id={id}
         value={value}
         onChange={(e) => onValue(e.target.value as NewChurch['region'])}
-        className={`mt-1 w-full max-w-sm ${CONTROL} py-3`}
+        className="field mt-1 w-full max-w-sm"
       >
         {DIOCESES.map((d) => (
           <optgroup key={d.name} label={d.name}>
@@ -510,7 +502,7 @@ function TimeInput({
       aria-invalid={bad || undefined}
       value={value}
       onChange={(e) => onValue(e.target.value)}
-      className={`${CONTROL} min-w-0 ${bad ? 'border-accent' : ''}`}
+      className="field h-11 min-w-0"
     />
   )
 }
@@ -557,7 +549,7 @@ function Lines<T extends { day: Day; detail: string }>({
                 autoFocus={row.added}
                 value={row.day}
                 onChange={(e) => change({ day: e.target.value as Day } as Partial<T>)}
-                className={CONTROL}
+                className="field h-11"
               >
                 {DAYS.map((d) => (
                   <option key={d}>{d}</option>
@@ -570,11 +562,11 @@ function Lines<T extends { day: Day; detail: string }>({
                 value={row.detail}
                 onChange={(e) => change({ detail: e.target.value } as Partial<T>)}
                 maxLength={MAX.detail}
-                className={`${CONTROL} min-w-0 flex-1 basis-40 placeholder:text-muted`}
+                className="field h-11 min-w-0 flex-1 basis-40"
               />
               <button
                 type="button"
-                className="rounded-lg px-3 py-2 text-sm font-semibold text-link hover:bg-inset"
+                className="more"
                 onClick={() => {
                   onList(list.filter((r) => r.line !== row.line))
                   add.current?.focus()

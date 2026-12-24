@@ -96,7 +96,7 @@
 
   /* Buttons and button-like links. */
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors duration-150;
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors duration-150 disabled:opacity-60;
   }
   .btn-primary {
     @apply btn bg-accent text-accent-ink hover:opacity-90;
@@ -107,6 +107,28 @@
   /* A link with an arrow, for "read more" and the like. */
   .more {
     @apply inline-flex min-h-8 items-center gap-1 text-sm font-semibold text-link underline-offset-4 hover:underline;
+  }
+
+  /* A text box, list or search box. One marked wrong (aria-invalid) takes the accent. */
+  .field {
+    @apply rounded-lg border border-line bg-page px-3 py-2 text-base text-fg placeholder:text-muted;
+  }
+  .field[aria-invalid='true'] {
+    @apply border-accent;
+  }
+  /* A choice between two things (Mass or Confession): buttons, or labels around radio inputs. */
+  .switch {
+    @apply inline-flex rounded-full border border-line bg-page p-1;
+  }
+  .switch > * {
+    @apply cursor-pointer rounded-full px-3 py-2 text-sm font-semibold text-soft transition-colors duration-150 hover:text-fg sm:px-4;
+  }
+  .switch > :is([aria-pressed='true'], :has(:checked)) {
+    @apply bg-accent text-accent-ink;
+  }
+  /* A short message inside a card. */
+  .notice {
+    @apply rounded-xl border border-line bg-inset p-3 text-sm;
   }
 }
 

@@ -42,7 +42,7 @@ export default function InstallButton() {
 
   if (standalone || done) {
     return (
-      <p role="status" className="rounded-xl border border-line bg-inset p-3 text-sm">
+      <p role="status" className="notice">
         Catholic Daily Hub is installed on this device. Open it from your home screen.
       </p>
     )

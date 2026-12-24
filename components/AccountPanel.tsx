@@ -105,7 +105,7 @@ export function useSubmit() {
 
 export function Problem({ children }: { children: ReactNode }) {
   return (
-    <p role="alert" className={children ? 'rounded-lg bg-inset p-3 text-sm font-medium' : ''}>
+    <p role="alert" className={children ? 'notice font-medium' : ''}>
       {children}
     </p>
   )
@@ -131,18 +131,13 @@ function SignedOut() {
   const [who, setWho] = useState('')
   if (mode === 'forgot') return <Forgot who={who} setWho={setWho} back={() => setMode('signin')} />
   const tab = (m: Mode, label: string) => (
-    <button
-      type="button"
-      aria-pressed={mode === m}
-      onClick={() => setMode(m)}
-      className="rounded-full px-4 py-2 text-sm font-semibold text-soft hover:text-fg aria-pressed:bg-accent aria-pressed:text-accent-ink"
-    >
+    <button type="button" aria-pressed={mode === m} onClick={() => setMode(m)}>
       {label}
     </button>
   )
   return (
     <div className="card space-y-6 p-5 sm:p-6">
-      <div className="inline-flex gap-1 rounded-full border border-line bg-inset p-1">
+      <div className="switch">
         {tab('signin', 'Sign in')}
         {tab('signup', 'Create an account')}
       </div>
@@ -255,9 +250,6 @@ function SignUp() {
       }
     >
       <h2 className="text-2xl font-semibold">Create an account</h2>
-      <p className="text-sm text-soft">
-        It’s free. Everything on the site still works without one.
-      </p>
       <Problem>{general}</Problem>
       <FormField
         label="Username"
@@ -488,7 +480,6 @@ const longDate = (iso: string) =>
 function SignedInView({ me }: { me: Me }) {
   const [status, setStatus] = useState('')
   const [busy, setBusy] = useState(false)
-  const summary = 'cursor-pointer text-lg font-semibold'
 
   async function signOut() {
     setBusy(true)
@@ -556,7 +547,9 @@ function SignedInView({ me }: { me: Me }) {
       </section>
 
       <details className="card p-5 sm:p-6">
-        <summary className={summary}>Change password</summary>
+        <summary className="cursor-pointer">
+          <h2 className="inline text-2xl font-semibold">Change password</h2>
+        </summary>
         <div className="mt-4 max-w-md">
           <PasswordForm
             me={me}
@@ -568,7 +561,9 @@ function SignedInView({ me }: { me: Me }) {
 
       {me.owner ? null : (
         <details className="card p-5 sm:p-6">
-          <summary className={summary}>Delete my account</summary>
+          <summary className="cursor-pointer">
+            <h2 className="inline text-2xl font-semibold">Delete my account</h2>
+          </summary>
           <div className="mt-4 max-w-md">
             <DeleteForm />
           </div>

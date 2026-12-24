@@ -44,7 +44,7 @@ export default function QuizStats() {
       aria-busy={!got}
       className="card min-h-[16rem] scroll-mt-24 space-y-8 p-5 sm:p-6"
     >
-      <h2 id="quiz-stats-title" className="text-2xl font-semibold">
+      <h2 id="quiz-stats-title" className="-mb-4 text-2xl font-semibold">
         Your quiz stats
       </h2>
       {!got ? null : !got.ok ? (
