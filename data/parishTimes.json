@@ -11493,5 +11493,907 @@
     ],
     "confessions": [],
     "directory": "Diocese of Covington’s 2027 directory"
+  },
+  {
+    "id": "st-john-the-baptist-dover-in",
+    "name": "St. John the Baptist",
+    "town": "Dover, IN",
+    "region": "Southeast Indiana",
+    "address": "25743 State Route 1, Guilford, IN 47022",
+    "lat": 39.2445,
+    "lon": -84.9479,
+    "website": "https://allsaintscatholic.net/",
+    "source": "https://allsaintscatholic.net/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:00"
+      }
+    ],
+    "confessionSource": "https://allsaintscatholic.net/worship/sacraments/",
+    "note": "One of the four churches of All Saints Parish. Its home page lists each week’s Masses, which change around holy days."
+  },
+  {
+    "id": "st-joseph-st-leon",
+    "name": "St. Joseph",
+    "town": "St. Leon",
+    "region": "Southeast Indiana",
+    "address": "7536 Church Ln, West Harrison, IN 47060",
+    "lat": 39.292,
+    "lon": -84.9581,
+    "website": "https://allsaintscatholic.net/",
+    "source": "https://allsaintscatholic.net/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:15"
+      }
+    ],
+    "confessionSource": "https://allsaintscatholic.net/worship/sacraments/",
+    "note": "One of the four churches of All Saints Parish. Its home page lists each week’s Masses, which change around holy days."
+  },
+  {
+    "id": "st-martin-yorkville",
+    "name": "St. Martin",
+    "town": "Yorkville",
+    "region": "Southeast Indiana",
+    "address": "8044 Yorkridge Rd, Guilford, IN 47022",
+    "lat": 39.2053,
+    "lon": -84.9677,
+    "website": "https://allsaintscatholic.net/",
+    "source": "https://allsaintscatholic.net/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "21:00",
+        "note": "first Friday"
+      }
+    ],
+    "confessionSource": "https://allsaintscatholic.net/worship/sacraments/",
+    "note": "One of the four churches of All Saints Parish. Its home page lists each week’s Masses, which change around holy days."
+  },
+  {
+    "id": "st-paul-new-alsace",
+    "name": "St. Paul",
+    "town": "New Alsace",
+    "region": "Southeast Indiana",
+    "address": "9788 N Dearborn Rd, Guilford, IN 47022",
+    "lat": 39.2341,
+    "lon": -84.9993,
+    "website": "https://allsaintscatholic.net/",
+    "source": "https://allsaintscatholic.net/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:00"
+      }
+    ],
+    "confessionSource": "https://allsaintscatholic.net/worship/sacraments/",
+    "note": "One of the four churches of All Saints Parish. Its home page lists each week’s Masses, which change around holy days."
+  },
+  {
+    "id": "st-lawrence-lawrenceburg",
+    "name": "St. Lawrence",
+    "town": "Lawrenceburg",
+    "region": "Southeast Indiana",
+    "address": "542 Walnut St, Lawrenceburg, IN 47025",
+    "lat": 39.0969,
+    "lon": -84.8531,
+    "website": "https://www.stlawrencecc.org/",
+    "source": "https://www.stlawrencecc.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false,
+        "note": "church being restored: ask where this Mass is held"
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false,
+        "note": "church being restored: ask where this Mass is held"
+      }
+    ],
+    "confessions": [],
+    "note": "While the church is being restored, the parish’s Saturday 5:30 PM Mass is at St. Mary of the Immaculate Conception, Aurora, and its Sunday 9:15 AM Mass is at St. Teresa Benedicta of the Cross, Bright."
+  },
+  {
+    "id": "st-mary-aurora-in",
+    "name": "St. Mary of the Immaculate Conception",
+    "town": "Aurora, IN",
+    "region": "Southeast Indiana",
+    "address": "203 4th St, Aurora, IN 47001",
+    "lat": 39.0541,
+    "lon": -84.8995,
+    "website": "https://www.stmaryscc.org/",
+    "source": "https://www.stmaryscc.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true,
+        "note": "St. Lawrence parish’s Mass"
+      }
+    ],
+    "confessions": [],
+    "note": "The Saturday Mass is St. Lawrence parish’s, held here while its church in Lawrenceburg is being restored."
+  },
+  {
+    "id": "st-teresa-benedicta-bright",
+    "name": "St. Teresa Benedicta of the Cross",
+    "town": "Bright",
+    "region": "Southeast Indiana",
+    "address": "23455 Gavin Ln, Lawrenceburg, IN 47025",
+    "lat": 39.2093,
+    "lon": -84.8592,
+    "website": "https://www.stteresacc.org/",
+    "source": "https://www.stteresacc.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false,
+        "note": "St. Lawrence parish’s Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The Sunday 9:15 AM Mass is St. Lawrence parish’s, held here while its church in Lawrenceburg is being restored."
+  },
+  {
+    "id": "st-michael-brookville-in",
+    "name": "St. Michael the Archangel",
+    "town": "Brookville, IN",
+    "region": "Southeast Indiana",
+    "address": "145 E St Michaels Blvd, Brookville, IN 47012",
+    "lat": 39.4166,
+    "lon": -85.0101,
+    "website": "https://www.brookvilleparishes.com/",
+    "source": "https://www.brookvilleparishes.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:35",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:35",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:50"
+      }
+    ],
+    "confessionNote": "Also for 30 minutes after weekday Masses."
+  },
+  {
+    "id": "st-peter-brookville-in",
+    "name": "St. Peter",
+    "town": "Brookville, IN",
+    "region": "Southeast Indiana",
+    "address": "1207 East Rd, Brookville, IN 47012",
+    "lat": 39.3208,
+    "lon": -85.0318,
+    "website": "https://www.brookvilleparishes.com/",
+    "source": "https://www.brookvilleparishes.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:00"
+      }
+    ],
+    "confessionNote": "Also for 30 minutes after the Wednesday Mass, and after the Saturday Mass unless there is a baptism."
+  },
+  {
+    "id": "holy-guardian-angels-cedar-grove",
+    "name": "Holy Guardian Angels Oratory",
+    "town": "Cedar Grove",
+    "region": "Southeast Indiana",
+    "address": "405 US Highway 52, Cedar Grove, IN 47016",
+    "lat": 39.3572,
+    "lon": -84.9374,
+    "website": "https://www.brookvilleparishes.com/",
+    "source": "https://www.brookvilleparishes.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "For 30 minutes after weekday Masses.",
+    "note": "Served by the parishes of St. Michael and St. Peter, Brookville."
+  },
+  {
+    "id": "sts-philomena-and-cecilia-brookville-in",
+    "name": "Oratory of Sts. Philomena and Cecilia",
+    "town": "Brookville, IN",
+    "region": "Southeast Indiana",
+    "address": "16194 St Marys Rd, Brookville, IN 47012",
+    "lat": 39.3877,
+    "lon": -85.0856,
+    "website": "https://latinmassbrookville.org/",
+    "source": "https://latinmassbrookville.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30"
+      }
+    ],
+    "note": "An apostolate of the Priestly Fraternity of St. Peter. All Masses are in the traditional Latin rite."
+  },
+  {
+    "id": "st-maurice-greensburg-in",
+    "name": "St. Maurice",
+    "town": "Greensburg, IN",
+    "region": "Southeast Indiana",
+    "address": "1963 N St John St, Greensburg, IN 47240",
+    "lat": 39.3665,
+    "lon": -85.3359,
+    "website": "https://stcatherinegreensburg.com/",
+    "source": "https://stcatherinegreensburg.com/weekly-bulletin/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the Saturday and Sunday Masses on the weekend after the first Friday of the month, or by appointment.",
+    "note": "Part of St. Catherine of Siena Parish. From the bulletin of December 20, 2026; an older page of the website gives the Wednesday Mass as 8:00 AM."
+  },
+  {
+    "id": "st-john-enochsburg",
+    "name": "St. John the Evangelist",
+    "town": "Enochsburg",
+    "region": "Southeast Indiana",
+    "address": "9995 E Base Rd, Greensburg, IN 47240",
+    "lat": 39.3343,
+    "lon": -85.2974,
+    "website": "https://stcatherinegreensburg.com/",
+    "source": "https://stcatherinegreensburg.com/weekly-bulletin/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The website also gives confessions here on the first Friday of the month, after Mass until 9:30 AM.",
+    "note": "Part of St. Catherine of Siena Parish. From the bulletin of December 20, 2026; an older page of the website gives the Thursday Mass as 8:00 AM."
+  },
+  {
+    "id": "st-mary-greensburg-in",
+    "name": "St. Mary",
+    "town": "Greensburg, IN",
+    "region": "Southeast Indiana",
+    "address": "1331 E Hunter Robbins Way, Greensburg, IN 47240",
+    "lat": 39.3212,
+    "lon": -85.4663,
+    "website": "https://church.stmarysgreensburg.com/",
+    "source": "https://church.stmarysgreensburg.com/?page_id=174",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "except the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "07:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:00"
+      }
+    ],
+    "note": "From the parish’s bulletins of autumn 2026. Weekday times can change from week to week, so check the latest one."
+  },
+  {
+    "id": "st-joseph-shelbyville-in",
+    "name": "St. Joseph",
+    "town": "Shelbyville",
+    "region": "Southeast Indiana",
+    "address": "125 E Broadway St, Shelbyville, IN 46176",
+    "lat": 39.5229,
+    "lon": -85.7736,
+    "website": "https://shelbycatholic.org/",
+    "source": "https://shelbycatholic.org/worship/mass-confession-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "21:00",
+        "note": "third Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-shelbyville-in",
+    "name": "St. Vincent de Paul",
+    "town": "Shelbyville",
+    "region": "Southeast Indiana",
+    "address": "4218 E Michigan Rd, Shelbyville, IN 46176",
+    "lat": 39.4955,
+    "lon": -85.698,
+    "website": "https://shelbycatholic.org/",
+    "source": "https://shelbycatholic.org/worship/mass-confession-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:25"
+      },
+      {
+        "day": "Monday",
+        "start": "17:30",
+        "end": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-millhousen",
+    "name": "Immaculate Conception",
+    "town": "Millhousen",
+    "region": "Southeast Indiana",
+    "address": "2081 E County Road 820 S, Greensburg, IN 47240",
+    "lat": 39.211,
+    "lon": -85.4377,
+    "website": "https://millhousenchurch.com/",
+    "source": "https://millhousenchurch.com/about/mass/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:10",
+        "end": "17:25"
+      }
+    ]
+  },
+  {
+    "id": "st-maurice-napoleon-in",
+    "name": "St. Maurice",
+    "town": "Napoleon, IN",
+    "region": "Southeast Indiana",
+    "address": "8874 N Harrison St, Napoleon, IN 47034",
+    "lat": 39.2046,
+    "lon": -85.3277,
+    "website": "http://stmauricechurch.org/",
+    "source": "http://stmauricechurch.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-osgood-in",
+    "name": "St. John the Baptist",
+    "town": "Osgood, IN",
+    "region": "Southeast Indiana",
+    "address": "331 S Buckeye St, Osgood, IN 47037",
+    "lat": 39.1271,
+    "lon": -85.2906,
+    "website": "https://www.stjohncatholicchurchosgood.com/",
+    "source": "https://www.stjohncatholicchurchosgood.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "15:00",
+        "end": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:45"
+      }
+    ],
+    "confessionNote": "The same page also gives Saturday’s as 4:30 to 4:50 PM."
+  },
+  {
+    "id": "st-louis-batesville",
+    "name": "St. Louis",
+    "town": "Batesville",
+    "region": "Southeast Indiana",
+    "address": "13 St Louis Pl, Batesville, IN 47006",
+    "lat": 39.2969,
+    "lon": -85.2251,
+    "website": "https://stlouis-batesville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-oldenburg",
+    "name": "Holy Family",
+    "town": "Oldenburg",
+    "region": "Southeast Indiana",
+    "address": "3027 Pearl St, Oldenburg, IN 47036",
+    "lat": 39.3394,
+    "lon": -85.2039,
+    "website": "https://holyfamilyoldenburg.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-nicholas-sunman",
+    "name": "St. Nicholas",
+    "town": "Sunman",
+    "region": "Southeast Indiana",
+    "address": "6461 E St Nicholas Dr, Sunman, IN 47041",
+    "lat": 39.2226,
+    "lon": -85.1454,
+    "website": "https://www.stnicholas-sunman.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-morris",
+    "name": "St. Anthony of Padua",
+    "town": "Morris",
+    "region": "Southeast Indiana",
+    "address": "4773 E Morris Church St, Morris, IN 47033",
+    "lat": 39.2804,
+    "lon": -85.1741,
+    "website": "https://www.stanthonymorris.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-charles-milan-in",
+    "name": "St. Charles Borromeo",
+    "town": "Milan, IN",
+    "region": "Southeast Indiana",
+    "address": "213 W Ripley St, Milan, IN 47031",
+    "lat": 39.1259,
+    "lon": -85.1328,
+    "website": "https://stcharlesmilan.org/",
+    "noTimes": "blocked"
   }
 ]
