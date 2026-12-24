@@ -3,12 +3,20 @@
 import Link from 'next/link'
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import FormField from '@/components/FormField'
+import { PublishedTimes, SentIn } from '@/components/OwnerSent'
 import { loadAccount, send, type Answer } from '@/lib/accounts/client'
 import { passwordEmail } from '@/lib/accounts/email'
 import type { Member, ResetRequest } from '@/lib/accounts/rules'
 import { copyText } from '@/lib/clipboard'
+import type { Published, Waiting } from '@/lib/contribute/rules'
 
-type Data = { resets: ResetRequest[]; members: { total: number; newest: Member[] } }
+type Data = {
+  resets: ResetRequest[]
+  sent: Waiting[]
+  sentTotal: number
+  published: Published[]
+  members: { total: number; newest: Member[] }
+}
 type Made = { password: string; until: string }
 
 const until = (iso: string) =>
@@ -44,7 +52,7 @@ export default function OwnerPanel() {
       </div>
     )
 
-  const { resets, members } = got.data
+  const { resets, sent, sentTotal, published, members } = got.data
   return (
     <div className="space-y-10">
       <section aria-labelledby="owner-resets">
@@ -61,6 +69,9 @@ export default function OwnerPanel() {
           <p className="mt-3 text-soft">Nobody is waiting for a new password.</p>
         )}
       </section>
+
+      <SentIn list={sent} total={sentTotal} onDone={load} />
+      <PublishedTimes list={published} onDone={load} />
 
       <section aria-labelledby="owner-members">
         <h2 id="owner-members" className="section-title">
@@ -174,7 +185,7 @@ function MemberRow({ member, onChanged }: { member: Member; onChanged: () => Pro
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   async function change() {
-    const question = `Block ${member.username}? They’ll be signed out and won’t be able to sign in.`
+    const question = `Block ${member.username}? They’ll be signed out and won’t be able to sign in, and everything they sent in is removed. Times you approved stay.`
     if (!member.blocked && !window.confirm(question)) return
     setBusy(true)
     const got = await send('/api/owner', 'POST', {

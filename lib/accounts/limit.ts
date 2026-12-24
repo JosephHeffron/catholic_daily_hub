@@ -20,6 +20,9 @@ export const LIMITS = {
   forgotPerHour: 5,
   /** Finished quizzes counted for one member: more than anyone could take. */
   quizzesPerHour: 120,
+  /** Times and corrections sent in: from one member, and in all. */
+  sentPerHour: 10,
+  sentPerDay: 200,
 } as const
 
 export const LIMIT_MESSAGE = 'Too many tries. Please wait an hour and try again.'
@@ -60,3 +63,9 @@ export const allowForgot = (ip: string) =>
 
 export const allowQuiz = (id: string) =>
   allow([[`quiz:${id}:${hourKey()}`, HOUR, LIMITS.quizzesPerHour]])
+
+export const allowSend = (id: string) =>
+  allow([
+    [`send:${id}:${hourKey()}`, HOUR, LIMITS.sentPerHour],
+    [`send:all:${dayKey()}`, DAY, LIMITS.sentPerDay],
+  ])

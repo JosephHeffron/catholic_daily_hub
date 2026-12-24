@@ -1,7 +1,9 @@
 'use client'
 
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react'
+import Link from 'next/link'
 import { formatDate, formatTime } from '@/components/parishText'
+import { useSentTimes } from '@/components/useSentTimes'
 import { DAYS } from '@/lib/parishes/days'
 import {
   buildTable,
@@ -42,7 +44,10 @@ function snapshot(): string {
 
 const CONTROL = 'mt-1 rounded-lg border border-line bg-page px-3 py-2'
 
-export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
+const sendHref = (c: TimesChurch) => `/contribute?church=${encodeURIComponent(c.id)}`
+
+export default function TimesTable({ churches: ours }: { churches: TimesChurch[] }) {
+  const { churches } = useSentTimes(ours)
   const [today, weekday, screen] = useSyncExternalStore(subscribe, snapshot, () => '').split('|')
   const [kind, setKind] = useState<TimesKind>('mass')
   const regions = REGIONS.filter((r) => churches.some((c) => c.region === r))
@@ -291,7 +296,8 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
                 : 'These parishes’ websites don’t allow automated reading, so we have no times for them. Please check with the parish.'
               : 'We couldn’t find a weekly confession time for these churches. Please check with the parish.'}
             {missing.some((c) => !hasOwnSite(c)) &&
-              ' A few have no working website of their own, so their links go to their diocese’s parish directory.'}
+              ' A few have no working website of their own, so their links go to their diocese’s parish directory.'}{' '}
+            If you know a church’s times, you can send them in with a free account.
           </p>
           <ul className="grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
             {missing.map((c) => (
@@ -304,7 +310,17 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
                 >
                   {c.name}
                 </a>{' '}
-                <span className="text-muted">{c.town}</span>
+                <span className="text-muted">{c.town}</span>{' '}
+                <Link
+                  href={sendHref(c)}
+                  className="whitespace-nowrap text-xs text-link underline hover:no-underline"
+                >
+                  Send its times
+                  <span className="sr-only">
+                    {' '}
+                    for {c.name}, {c.town}
+                  </span>
+                </Link>
                 {c.confessionNote && kind === 'confession' && (
                   <span className="block text-muted">{c.confessionNote}</span>
                 )}
@@ -362,6 +378,7 @@ function Entry({ entry, onOpen }: { entry: TableEntry; onOpen: () => void }) {
       {church.directory && (
         <span className="block text-xs text-soft">from the diocese’s directory</span>
       )}
+      {church.sentIn && <span className="block text-xs text-soft">sent in by a visitor</span>}
     </button>
   )
 }
@@ -478,13 +495,21 @@ function ChurchDetails({
       </p>
       {church.checked && (
         <p className="text-xs text-muted">
-          Checked {formatDate(church.checked)}.{' '}
+          {church.sentIn
+            ? `Sent in by a visitor on ${formatDate(church.checked)}.`
+            : `Checked ${formatDate(church.checked)}.`}{' '}
           {today && isStale(church.checked, today) && (
             <strong>That is more than six months ago, so these times may be out of date. </strong>
           )}
           Confirm with the parish before you go.
         </p>
       )}
+      <p className="text-sm">
+        Something wrong?{' '}
+        <Link href={sendHref(church)} className="text-link underline hover:no-underline">
+          Correct these times
+        </Link>
+      </p>
     </div>
   )
 }

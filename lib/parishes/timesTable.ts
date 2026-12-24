@@ -59,11 +59,81 @@ export type TimesChurch = {
    * church has no working site of its own (`website` is then the diocese's directory).
    */
   noTimes?: 'blocked' | 'unclear' | 'nosite'
+  /** The times were sent in by a member and approved by the owner; `checked` is that day. */
+  sentIn?: boolean
+}
+
+/** Approved times that a member sent in (lib/contribute/times.ts). */
+export type SentTimes = {
+  id: string
+  masses: Mass[]
+  confessions: Confession[]
+  source: string
+  /** The day the member read them, YYYY-MM-DD. */
+  checked: string
+  /** For a church that isn't in data/parishTimes.json. */
+  church?: Pick<TimesChurch, 'name' | 'town' | 'region' | 'address' | 'lat' | 'lon' | 'website'>
 }
 
 /** False when `website` is only its diocese's directory, for want of a working site of its own. */
 export function hasOwnSite(church: TimesChurch): boolean {
   return church.noTimes !== 'nosite' && !(church.directory && church.website === church.source)
+}
+
+const sameTimes = (a: (Mass | Confession)[] = [], b: (Mass | Confession)[] = []) => {
+  const words = (list: (Mass | Confession)[]) =>
+    list
+      .map((x) => {
+        const language = 'language' in x ? x.language : undefined
+        const detail = [language, x.note].filter(Boolean).join(', ')
+        return 'time' in x
+          ? `${x.day} ${x.time} ${detail}`
+          : `${x.day} ${x.start} ${x.end} ${detail}`
+      })
+      .sort()
+      .join('|')
+  return words(a) === words(b)
+}
+
+/** The church with the times sent in, less our own notes about times they replace. */
+function withSentTimes(church: TimesChurch, sent: SentTimes): TimesChurch {
+  const {
+    note,
+    confessionNote,
+    confessionSource,
+    noTimes: _why,
+    directory: _from,
+    ...rest
+  } = church
+  const { masses, confessions, source, checked } = sent
+  const sameConfessions = sameTimes(church.confessions, confessions)
+  return {
+    ...rest,
+    website: hasOwnSite(church) ? church.website : source,
+    masses,
+    confessions,
+    source,
+    checked,
+    ...(note && sameTimes(church.masses, masses) ? { note } : {}),
+    ...(sameConfessions && confessionNote ? { confessionNote } : {}),
+    ...(sameConfessions && confessionSource ? { confessionSource } : {}),
+    sentIn: true,
+  }
+}
+
+/** Our own list with the times sent in, unless we have read that church's page since. */
+export function applySentTimes(churches: TimesChurch[], sent: SentTimes[]): TimesChurch[] {
+  if (!sent.length) return churches
+  const waiting = new Map(sent.map((s) => [s.id, s]))
+  const listed = churches.map((c) => {
+    const s = waiting.get(c.id)
+    waiting.delete(c.id)
+    return s && s.checked >= (c.checked ?? '') ? withSentTimes(c, s) : c
+  })
+  const added = [...waiting.values()].flatMap(({ church, ...times }) =>
+    church ? [{ ...church, ...times, sentIn: true }] : [],
+  )
+  return [...listed, ...added]
 }
 
 export type TimesKind = 'mass' | 'confession'

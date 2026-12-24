@@ -40,6 +40,7 @@ const pages = [
   '/offline',
   '/account',
   '/owner',
+  '/contribute',
 ]
 
 // Both colour schemes: the theme (lib/theme.ts) follows prefers-color-scheme. Reduced motion

@@ -9,6 +9,7 @@ import {
   storeGetMany,
   storeSet,
 } from '@/lib/store'
+import { forgetSent, waitingCount } from '@/lib/contribute/sent'
 import { hashPassword, pretendToVerify, temporaryPassword, verifyPassword } from './password'
 import {
   emailProblem,
@@ -28,6 +29,7 @@ import {
 //   users              every id, by the time it joined
 //   resets             ids that asked for a new password, by the time they asked
 //   stats:<id>         their quiz stats (stats.ts)
+//   sent-by:<id>       what they sent in (lib/contribute/sent.ts)
 //   session:<hash>     a sign-in (Session), by a hash of the cookie's token
 
 export type Account = {
@@ -206,6 +208,7 @@ export async function deleteAccount(account: Account, password: string): Promise
     return { problem: 'The owner’s account can’t be deleted here, or nobody could open /owner.' }
   if (!(await verifyPassword(password, account.hash)))
     return { problem: 'That isn’t your current password.', field: 'current' }
+  await forgetSent(account.id)
   await storeDelete(
     userKey(account.id),
     nameKey(account.username),
@@ -223,6 +226,11 @@ export async function askForReset(who: string): Promise<void> {
   if (account && !account.blocked) await listAdd('resets', Date.now(), account.id)
 }
 
+const waitingForOwner = async () => {
+  const [resets, sent] = await Promise.all([listSize('resets'), waitingCount()])
+  return resets + sent
+}
+
 export async function describe({ account, mustChange }: SignedIn): Promise<Me> {
   const owner = isOwner(account)
   return {
@@ -231,7 +239,7 @@ export async function describe({ account, mustChange }: SignedIn): Promise<Me> {
     joined: day(account.joined),
     owner,
     mustChange,
-    ...(owner && !mustChange ? { waiting: await listSize('resets') } : {}),
+    ...(owner && !mustChange ? { waiting: await waitingForOwner() } : {}),
   }
 }
 
@@ -283,7 +291,14 @@ export async function makeTemporaryPassword(
 /** Takes a request off the list; the account stays as it is. */
 export const dismissReset = (id: string) => listRemove('resets', id)
 
-/** Blocks or unblocks a member; blocking ends their sign-ins. The owner can't be blocked. */
+/** Usernames by account id. Ids whose account is gone are left out. */
+export const usernames = async (ids: string[]): Promise<Map<string, string>> =>
+  new Map((await accountsOf([...new Set(ids)])).map((a) => [a.id, a.username]))
+
+/**
+ * Blocks or unblocks a member. Blocking ends their sign-ins and removes what they sent in. The
+ * owner can't be blocked.
+ */
 export async function setBlocked(id: string, blocked: boolean): Promise<Member | null> {
   const account = await byId(id)
   if (!account || isOwner(account)) return null
@@ -292,6 +307,9 @@ export async function setBlocked(id: string, blocked: boolean): Promise<Member |
     blocked,
     version: now.version + (blocked ? 1 : 0),
   }))
-  if (blocked) await listRemove('resets', id)
+  if (blocked) {
+    await listRemove('resets', id)
+    await forgetSent(id)
+  }
   return updated && member(updated)
 }

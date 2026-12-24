@@ -93,6 +93,7 @@ export const FOOTER: NavGroup[] = [
       { href: '/embed', label: 'For parishes' },
       { href: '/bulletin', label: 'Bulletin insert' },
       { href: '/account', label: 'Your account' },
+      { href: '/contribute', label: 'Send in times or corrections' },
     ],
   },
   {
