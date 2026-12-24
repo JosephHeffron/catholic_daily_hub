@@ -60,6 +60,8 @@ export type Me = {
   owner: boolean
   /** Signed in with a temporary password: a new one must be chosen first. */
   mustChange: boolean
+  /** What they write on the question board appears at once, without waiting for the owner. */
+  mayPost: boolean
   /** For the owner: how many things wait on /owner. */
   waiting?: number
 }

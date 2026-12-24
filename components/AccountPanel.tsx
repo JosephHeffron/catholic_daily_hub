@@ -31,11 +31,13 @@ export default function AccountPanel({ signedIn }: { signedIn?: ReactNode }) {
     void loadAccount()
   }, [])
   // Signing in or out swaps the whole view, often with the page scrolled down to a button that is
-  // now gone, so go back to the top and tell screen readers where they are.
+  // now gone, so go back up and tell screen readers where they are.
   useEffect(() => {
     if (!view) return
     if (shown.current && shown.current !== view) {
-      window.scrollTo(0, 0)
+      // Further down a long page (a reply on the question board), only to the top of this panel.
+      const top = (box.current?.getBoundingClientRect().top ?? 0) + window.scrollY
+      window.scrollTo(0, top < window.innerHeight ? 0 : top - 100)
       const heading = box.current?.querySelector<HTMLElement>('h2')
       heading?.setAttribute('tabindex', '-1')
       heading?.focus({ preventScroll: true })
@@ -538,6 +540,21 @@ function SignedInView({ me }: { me: Me }) {
         </Link>
       </section>
 
+      <section className="card space-y-3 p-5 sm:p-6" aria-labelledby="account-questions">
+        <h2 id="account-questions" className="text-2xl font-semibold">
+          Questions and posts
+        </h2>
+        <p className="text-soft">Ask about the faith, share something you wrote, or reply.</p>
+        <div className="flex flex-wrap gap-3">
+          <Link href="/questions" className="btn-ghost">
+            Read the questions
+          </Link>
+          <Link href="/questions?mine=1" className="btn-ghost">
+            What you’ve written
+          </Link>
+        </div>
+      </section>
+
       <details className="card p-5 sm:p-6">
         <summary className={summary}>Change password</summary>
         <div className="mt-4 max-w-md">
@@ -582,7 +599,11 @@ function DeleteForm() {
     >
       <p className="text-soft">
         This removes your username, email and everything kept with your account, at once and for
-        good.
+        good. What you wrote on the question board stays, without your name. If you don’t want that,{' '}
+        <Link href="/questions?mine=1" className="text-link underline hover:no-underline">
+          delete it first
+        </Link>
+        .
       </p>
       <Problem>{general}</Problem>
       <FormField

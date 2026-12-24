@@ -39,6 +39,7 @@ export const NAV: NavEntry[] = [
     items: [
       { href: '/learn', label: 'Learn by topic', description: 'Choose a subject and a difficulty' },
       { href: '/latin', label: 'Latin', description: 'Prayers, hymns and the Mass' },
+      { href: '/questions', label: 'Questions', description: 'Ask, reply, or share a post' },
     ],
   },
   { href: '/quiz', label: 'Quizzes' },
@@ -78,6 +79,7 @@ export const FOOTER: NavGroup[] = [
       { href: '/bible', label: 'The Bible' },
       { href: '/quiz', label: 'Daily Quiz' },
       { href: '/learn', label: 'Learn by topic' },
+      { href: '/questions', label: 'Questions' },
       { href: '/latin', label: 'Latin' },
       { href: '/saints', label: 'Saints and feasts' },
       { href: '/calendar', label: 'Calendar' },

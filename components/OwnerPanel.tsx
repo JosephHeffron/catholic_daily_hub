@@ -3,10 +3,12 @@
 import Link from 'next/link'
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import FormField from '@/components/FormField'
+import { ReportedPosts, WaitingPosts } from '@/components/OwnerBoard'
 import { PublishedTimes, SentIn } from '@/components/OwnerSent'
 import { loadAccount, send, type Answer } from '@/lib/accounts/client'
 import { passwordEmail } from '@/lib/accounts/email'
 import type { Member, ResetRequest } from '@/lib/accounts/rules'
+import type { OwnerBoard } from '@/lib/board/rules'
 import { copyText } from '@/lib/clipboard'
 import type { Published, Waiting } from '@/lib/contribute/rules'
 
@@ -15,6 +17,7 @@ type Data = {
   sent: Waiting[]
   sentTotal: number
   published: Published[]
+  board: OwnerBoard
   members: { total: number; newest: Member[] }
 }
 type Made = { password: string; until: string }
@@ -52,7 +55,7 @@ export default function OwnerPanel() {
       </div>
     )
 
-  const { resets, sent, sentTotal, published, members } = got.data
+  const { resets, sent, sentTotal, published, board, members } = got.data
   return (
     <div className="space-y-10">
       <section aria-labelledby="owner-resets">
@@ -70,6 +73,8 @@ export default function OwnerPanel() {
         )}
       </section>
 
+      <WaitingPosts list={board.waiting} onDone={load} />
+      <ReportedPosts list={board.reported} onDone={load} />
       <SentIn list={sent} total={sentTotal} onDone={load} />
       <PublishedTimes list={published} onDone={load} />
 
@@ -185,7 +190,7 @@ function MemberRow({ member, onChanged }: { member: Member; onChanged: () => Pro
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   async function change() {
-    const question = `Block ${member.username}? They’ll be signed out and won’t be able to sign in, and everything they sent in is removed. Times you approved stay.`
+    const question = `Block ${member.username}? They’ll be signed out and won’t be able to sign in, everything they sent in is removed, and what they wrote on the question board is hidden while they’re blocked. Times you approved stay.`
     if (!member.blocked && !window.confirm(question)) return
     setBusy(true)
     const got = await send('/api/owner', 'POST', {

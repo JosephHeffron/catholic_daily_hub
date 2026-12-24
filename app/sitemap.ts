@@ -49,6 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/plans/advent`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${base}/plans/lent`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${base}/learn`, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${base}/questions`, changeFrequency: 'daily', priority: 0.4 },
     { url: `${base}/latin`, changeFrequency: 'monthly', priority: 0.5 },
     ...LATIN_TEXTS.map((t) => ({
       url: `${base}/latin/${t.slug}`,

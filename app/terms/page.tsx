@@ -24,6 +24,13 @@ export default function TermsPage() {
           leave it out. Send only what you wrote or read yourself, and don&apos;t paste someone
           else&apos;s copyrighted text.
         </p>
+        <h2>The question board</h2>
+        <p>
+          Be kind, tell the truth as well as you can, and use your own words. No advertising, no
+          insults, nothing unlawful, and no private details about you or anyone else. What members
+          write is their own view, not the Church&apos;s teaching or this site&apos;s. You let us
+          show it here, and we may hide it.
+        </p>
       </div>
     </div>
   )

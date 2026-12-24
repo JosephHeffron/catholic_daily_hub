@@ -41,6 +41,8 @@ const pages = [
   '/account',
   '/owner',
   '/contribute',
+  '/questions',
+  '/questions?write=1',
 ]
 
 // Both colour schemes: the theme (lib/theme.ts) follows prefers-color-scheme. Reduced motion
