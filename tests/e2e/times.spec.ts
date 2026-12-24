@@ -87,8 +87,10 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await expect(status).toContainText('9 churches')
   await expect(page.getByText('for others we found no weekly schedule')).toBeVisible()
   await expect(page.getByRole('link', { name: 'St. Lawrence' })).toBeVisible()
+  await region.selectOption('Northeast')
+  await expect(status).toContainText('39 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('64 churches')
+  await expect(status).toContainText('103 churches')
 })
 
 test.describe('near me', () => {
@@ -113,7 +115,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('64 churches')
+    await expect(status).toContainText('103 churches')
   })
 })
 

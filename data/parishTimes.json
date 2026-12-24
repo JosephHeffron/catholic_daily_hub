@@ -4343,5 +4343,2021 @@
     "lon": -84.6233,
     "website": "https://saintantoninus.org/",
     "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-bellefontaine",
+    "name": "St. Patrick",
+    "town": "Bellefontaine",
+    "region": "Northeast",
+    "address": "316 E Patterson Ave, Bellefontaine, OH 43311",
+    "lat": 40.3565,
+    "lon": -83.7555,
+    "website": "https://www.queenofangelsfamily.com/",
+    "source": "https://www.queenofangelsfamily.com/loganco",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:15",
+        "vigil": false,
+        "note": "1st/3rd/5th of the month"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:45",
+        "end": "19:45",
+        "note": "1st/3rd/5th of the month"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-the-woods",
+    "name": "St. Mary of the Woods",
+    "town": "Russells Point",
+    "region": "Northeast",
+    "address": "464 Madison Ave, Russells Point, OH 43348",
+    "lat": 40.4673,
+    "lon": -83.8907,
+    "website": "https://www.queenofangelsfamily.com/",
+    "source": "https://www.queenofangelsfamily.com/loganco",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:15",
+        "vigil": false,
+        "note": "2nd/4th of the month"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:45",
+        "end": "19:45",
+        "note": "2nd/4th of the month"
+      },
+      {
+        "day": "Friday",
+        "start": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-urbana",
+    "name": "St. Mary",
+    "town": "Urbana",
+    "region": "Northeast",
+    "address": "231 Washington Ave, Urbana, OH 43078",
+    "lat": 40.1126,
+    "lon": -83.7493,
+    "website": "https://champaigncatholics.org/",
+    "source": "https://champaigncatholics.org/st-mary-parish/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:15",
+        "end": "10:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:15",
+        "end": "10:45",
+        "note": "first Saturday"
+      }
+    ],
+    "note": "The parish’s schedule for Standard Time (winter). The Masses for Immaculate Conception (North Lewisburg), Sacred Heart (St. Paris) and St. Michael (Mechanicsburg) are held here."
+  },
+  {
+    "id": "st-bernard-springfield",
+    "name": "St. Bernard",
+    "town": "Springfield",
+    "region": "Northeast",
+    "address": "910 Lagonda Ave, Springfield, OH 45503",
+    "lat": 39.9254,
+    "lon": -83.7959,
+    "website": "https://www.stbernard-springfield.org/",
+    "source": "https://www.stbernard-springfield.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "note": "The parish announces a new weekday schedule from January 1, 2027. An older page still lists the Sunday Mass at 9:00 AM."
+  },
+  {
+    "id": "st-teresa-springfield",
+    "name": "St. Teresa of the Child Jesus",
+    "town": "Springfield",
+    "region": "Northeast",
+    "address": "1827 N Limestone St, Springfield, OH 45503",
+    "lat": 39.9482,
+    "lon": -83.8049,
+    "website": "https://www.stbernard-springfield.org/",
+    "source": "https://www.stbernard-springfield.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "06:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [],
+    "note": "From the parish family’s list on St. Bernard’s website. It announces a new weekday schedule from January 1, 2027."
+  },
+  {
+    "id": "st-charles-south-charleston",
+    "name": "St. Charles Borromeo",
+    "town": "South Charleston",
+    "region": "Northeast",
+    "address": "31 N Chillicothe St, South Charleston, OH 45368",
+    "lat": 39.8248,
+    "lon": -83.635,
+    "website": "https://www.stbernard-springfield.org/",
+    "source": "https://www.stbernard-springfield.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "From the parish family’s list on St. Bernard’s website."
+  },
+  {
+    "id": "st-joseph-springfield",
+    "name": "St. Joseph",
+    "town": "Springfield",
+    "region": "Northeast",
+    "address": "801 Kenton St, Springfield, OH 45505",
+    "lat": 39.916,
+    "lon": -83.7977,
+    "website": "https://www.stbernard-springfield.org/",
+    "source": "https://www.stbernard-springfield.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "From the parish family’s list on St. Bernard’s website."
+  },
+  {
+    "id": "st-raphael-springfield",
+    "name": "St. Raphael",
+    "town": "Springfield",
+    "region": "Northeast",
+    "address": "225 E High St, Springfield, OH 45505",
+    "lat": 39.9229,
+    "lon": -83.8053,
+    "website": "https://www.stbernard-springfield.org/",
+    "source": "https://www.stbernard-springfield.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "15:30",
+        "vigil": false,
+        "note": "in another language"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "From the parish family’s list on St. Bernard’s website. It announces a new weekday schedule from January 1, 2027."
+  },
+  {
+    "id": "st-augustine-jamestown",
+    "name": "St. Augustine",
+    "town": "Jamestown",
+    "region": "Northeast",
+    "address": "44 E Washington St, Jamestown, OH 45335",
+    "lat": 39.6575,
+    "lon": -83.7307,
+    "website": "https://www.smafp.org/",
+    "source": "https://www.smafp.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-brigid-xenia",
+    "name": "St. Brigid",
+    "town": "Xenia",
+    "region": "Northeast",
+    "address": "312 Fairground Rd, Xenia, OH 45385",
+    "lat": 39.7039,
+    "lon": -83.9463,
+    "website": "https://www.smafp.org/",
+    "source": "https://www.smafp.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-yellow-springs",
+    "name": "St. Paul",
+    "town": "Yellow Springs",
+    "region": "Northeast",
+    "address": "308 Phillips St, Yellow Springs, OH 45387",
+    "lat": 39.8058,
+    "lon": -83.8933,
+    "website": "https://www.smafp.org/",
+    "source": "https://www.smafp.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "mary-help-of-christians",
+    "name": "Mary, Help of Christians",
+    "town": "Fairborn",
+    "region": "Northeast",
+    "address": "954 N Maple Ave, Fairborn, OH 45324",
+    "lat": 39.8326,
+    "lon": -84.0166,
+    "website": "https://www.smafp.org/",
+    "source": "https://www.smafp.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-beavercreek",
+    "name": "St. Luke",
+    "town": "Beavercreek",
+    "region": "Northeast",
+    "address": "1440 N Fairfield Rd, Beavercreek, OH 45432",
+    "lat": 39.7318,
+    "lon": -84.0565,
+    "website": "https://www.smafp.org/",
+    "source": "https://www.smafp.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "14:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-new-carlisle",
+    "name": "Sacred Heart",
+    "town": "New Carlisle",
+    "region": "Northeast",
+    "address": "209 W Lake Ave, New Carlisle, OH 45344",
+    "lat": 39.9413,
+    "lon": -84.0276,
+    "website": "https://www.smafp.org/",
+    "source": "https://www.smafp.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "incarnation-centerville",
+    "name": "Church of the Incarnation",
+    "town": "Centerville",
+    "region": "Northeast",
+    "address": "7415 Far Hills Avenue, Centerville, OH 45459",
+    "lat": 39.6369,
+    "lon": -84.159,
+    "website": "https://www.olldayton.org/",
+    "source": "https://www.olldayton.org/mass.html",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ],
+    "confessionSource": "https://www.olldayton.org/confession.html"
+  },
+  {
+    "id": "st-francis-of-assisi-centerville",
+    "name": "St. Francis of Assisi",
+    "town": "Centerville",
+    "region": "Northeast",
+    "address": "6245 Wilmington Pike, Dayton, OH 45459",
+    "lat": 39.6477,
+    "lon": -84.1118,
+    "website": "https://www.olldayton.org/",
+    "source": "https://www.olldayton.org/mass.html",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "12:30",
+        "end": "13:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:30",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.olldayton.org/confession.html"
+  },
+  {
+    "id": "st-charles-borromeo-kettering",
+    "name": "St. Charles Borromeo",
+    "town": "Kettering",
+    "region": "Northeast",
+    "address": "4500 Ackerman Blvd, Kettering, OH 45429",
+    "lat": 39.6801,
+    "lon": -84.1541,
+    "website": "https://www.mgparish.org/",
+    "source": "https://www.mgparish.org/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:30"
+      }
+    ],
+    "confessionSource": "https://www.mgparish.org/confession"
+  },
+  {
+    "id": "st-albert-the-great",
+    "name": "St. Albert the Great",
+    "town": "Kettering",
+    "region": "Northeast",
+    "address": "3033 Far Hills Ave, Dayton, OH 45429",
+    "lat": 39.7038,
+    "lon": -84.1711,
+    "website": "https://www.mgparish.org/",
+    "source": "https://www.mgparish.org/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.mgparish.org/confession",
+    "confessionNote": "Also on Fridays after the noon Mass."
+  },
+  {
+    "id": "ascension-kettering",
+    "name": "Church of the Ascension",
+    "town": "Kettering",
+    "region": "Northeast",
+    "address": "2025 Woodman Dr, Kettering, OH 45420",
+    "lat": 39.7182,
+    "lon": -84.1252,
+    "website": "https://www.mgparish.org/",
+    "source": "https://www.mgparish.org/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:00",
+        "end": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.mgparish.org/confession"
+  },
+  {
+    "id": "precious-blood-dayton",
+    "name": "Precious Blood",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "4961 Salem Ave, Dayton, OH 45416",
+    "lat": 39.8157,
+    "lon": -84.2726,
+    "website": "https://northwestdaytoncatholic.org/",
+    "source": "https://northwestdaytoncatholic.org/dayton-catholic-mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The Saturday Mass and confessions move between St. Paul, St. Rita and Precious Blood every four months."
+  },
+  {
+    "id": "st-paul-englewood",
+    "name": "St. Paul",
+    "town": "Englewood",
+    "region": "Northeast",
+    "address": "1000 Wenger Rd, Englewood, OH 45322",
+    "lat": 39.8612,
+    "lon": -84.3196,
+    "website": "https://northwestdaytoncatholic.org/",
+    "source": "https://northwestdaytoncatholic.org/dayton-catholic-mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The Saturday Mass and confessions move between St. Paul, St. Rita and Precious Blood every four months."
+  },
+  {
+    "id": "st-rita-dayton",
+    "name": "St. Rita",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "5401 N Main St, Dayton, OH 45415",
+    "lat": 39.8168,
+    "lon": -84.2318,
+    "website": "https://northwestdaytoncatholic.org/",
+    "source": "https://northwestdaytoncatholic.org/dayton-catholic-mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "note": "The Saturday Mass and confessions move between St. Paul, St. Rita and Precious Blood every four months. St. Rita’s are shown here, as the parish lists them now."
+  },
+  {
+    "id": "emmanuel-dayton",
+    "name": "Emmanuel",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "149 Franklin St, Dayton, OH 45402",
+    "lat": 39.7534,
+    "lon": -84.1936,
+    "website": "https://www.st-gasparfpdayton.org/",
+    "source": "https://www.st-gasparfpdayton.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-trinity-dayton",
+    "name": "Holy Trinity",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "272 Bainbridge St, Dayton, OH 45402",
+    "lat": 39.7577,
+    "lon": -84.18,
+    "website": "https://www.st-gasparfpdayton.org/",
+    "source": "https://www.st-gasparfpdayton.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:25"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-dayton",
+    "name": "St. Joseph",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "411 E 2nd St, Dayton, OH 45402",
+    "lat": 39.7625,
+    "lon": -84.1849,
+    "website": "https://www.st-gasparfpdayton.org/",
+    "source": "https://www.st-gasparfpdayton.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:20"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-dayton",
+    "name": "Immaculate Conception",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "2300 S Smithville Rd, Dayton, OH 45420",
+    "lat": 39.7331,
+    "lon": -84.1401,
+    "website": "https://www.icparishdayton.org/",
+    "source": "https://www.icparishdayton.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      }
+    ],
+    "confessionSource": "https://www.icparishdayton.org/sacraments/reconciliation"
+  },
+  {
+    "id": "st-helen-riverside",
+    "name": "St. Helen",
+    "town": "Riverside",
+    "region": "Northeast",
+    "address": "605 Granville Pl, Dayton, OH 45431",
+    "lat": 39.7586,
+    "lon": -84.1177,
+    "website": "https://www.sthelenparish.org/",
+    "source": "https://www.sthelenparish.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-dayton",
+    "name": "St. Mary",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "310 Allen St, Dayton, OH 45410",
+    "lat": 39.7534,
+    "lon": -84.1682,
+    "website": "http://www.stmarydayton.org/",
+    "source": "http://www.stmarydayton.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "the parish family’s page says 6:00 PM"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "the parish family’s page says 6:00 PM"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "the parish family’s page says 6:00 PM"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "the parish family’s page says 6:00 PM"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-dayton",
+    "name": "St. Anthony",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "830 Bowen St, Dayton, OH 45410",
+    "lat": 39.7486,
+    "lon": -84.1541,
+    "website": "https://stanthonydayton.org/",
+    "source": "https://stanthonydayton.org/mass-schedule/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-angels-dayton",
+    "name": "Holy Angels",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "1322 Brown St, Dayton, OH 45409",
+    "lat": 39.7394,
+    "lon": -84.1815,
+    "website": "https://www.holyangelschurchdayton.org/",
+    "source": "https://www.holyangelschurchdayton.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-good-hope",
+    "name": "Our Lady of Good Hope",
+    "town": "Miamisburg",
+    "region": "Northeast",
+    "address": "6 S 3rd St, Miamisburg, OH 45342",
+    "lat": 39.6413,
+    "lon": -84.2854,
+    "website": "https://www.stjohnpaulii.org/",
+    "source": "https://www.stjohnpaulii.org/visit-us",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-henry-dayton",
+    "name": "St. Henry",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "6696 N Springboro Pike, Dayton, OH 45449",
+    "lat": 39.6548,
+    "lon": -84.2219,
+    "website": "https://www.stjohnpaulii.org/",
+    "source": "https://www.stjohnpaulii.org/visit-us",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "10:15"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-springboro",
+    "name": "St. Mary of the Assumption",
+    "town": "Springboro",
+    "region": "Northeast",
+    "address": "9579 Yankee Rd, Springboro, OH 45066",
+    "lat": 39.5793,
+    "lon": -84.2029,
+    "website": "https://www.stjohnpaulii.org/",
+    "source": "https://www.stjohnpaulii.org/visit-us",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-huber-heights",
+    "name": "St. Peter",
+    "town": "Huber Heights",
+    "region": "Northeast",
+    "address": "6161 Chambersburg Rd, Huber Heights, OH 45424",
+    "lat": 39.8477,
+    "lon": -84.1177,
+    "website": "https://www.sgfp.org/",
+    "source": "https://www.sgfp.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "note": "Neocatechumenal Way"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:00",
+        "end": "16:30",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:00",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "18:15",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionNote": "Also after the 6:30 AM Mass on Tuesdays and the 8:30 AM Mass on Saturdays."
+  },
+  {
+    "id": "our-lady-of-the-rosary-dayton",
+    "name": "Our Lady of the Rosary",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "22 Notre Dame Ave, Dayton, OH 45404",
+    "lat": 39.7757,
+    "lon": -84.1719,
+    "website": "https://www.sgfp.org/",
+    "source": "https://www.sgfp.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:30",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30",
+        "end": "18:00",
+        "note": "in Spanish"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-dayton",
+    "name": "Holy Cross",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "1924 Leo St, Dayton, OH 45404",
+    "lat": 39.7817,
+    "lon": -84.1674,
+    "website": "https://www.sgfp.org/",
+    "source": "https://www.sgfp.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-christopher-vandalia",
+    "name": "St. Christopher",
+    "town": "Vandalia",
+    "region": "Northeast",
+    "address": "435 E National Rd, Vandalia, OH 45377",
+    "lat": 39.8922,
+    "lon": -84.1911,
+    "website": "https://www.sgfp.org/",
+    "source": "https://www.sgfp.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:05",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also on Fridays after the 9:00 AM Mass."
+  },
+  {
+    "id": "st-john-the-baptist-tipp-city",
+    "name": "St. John the Baptist",
+    "town": "Tipp City",
+    "region": "Northeast",
+    "address": "753 S Hyatt St, Tipp City, OH 45371",
+    "lat": 39.9511,
+    "lon": -84.1761,
+    "website": "https://www.sgfp.org/",
+    "source": "https://www.sgfp.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-dayton",
+    "name": "Holy Family",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "140 S Findlay St #2025, Dayton, OH 45403",
+    "lat": 39.7618,
+    "lon": -84.156,
+    "website": "https://www.daytonlatinmass.org/",
+    "source": "https://www.daytonlatinmass.org/about/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      }
+    ],
+    "confessionNote": "Also on Fridays and Saturdays, 20 minutes before Mass.",
+    "note": "The parish gives its weekday Masses in its bulletin. All Masses are in the traditional Latin rite."
+  },
+  {
+    "id": "queen-of-martyrs",
+    "name": "Queen of Martyrs",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "4134 Cedar Ridge Rd, Dayton, OH 45414",
+    "lat": 39.806,
+    "lon": -84.1984,
+    "website": "http://www.qmdayton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-grace-dayton",
+    "name": "Our Lady of Grace",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "220 W Siebenthaler Ave, Dayton, OH 45405",
+    "lat": 39.7974,
+    "lon": -84.22,
+    "website": "http://ourladyofgracedayton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-benedict-the-moor",
+    "name": "St. Benedict the Moor",
+    "town": "Dayton",
+    "region": "Northeast",
+    "address": "519 Liscum Dr, Dayton, OH 45417",
+    "lat": 39.7366,
+    "lon": -84.2692,
+    "website": "https://catholicaoc.org/beacons-of-light/parish-families/northeast-deanery-family-8-updated",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-augustine-germantown",
+    "name": "St. Augustine",
+    "town": "Germantown",
+    "region": "Northeast",
+    "address": "6939 Weaver Road, Germantown OH 45327",
+    "lat": 39.6342,
+    "lon": -84.3576,
+    "website": "https://catholicaoc.org/beacons-of-light/parish-families/northeast-deanery-family-8-updated",
+    "noTimes": "unclear"
   }
 ]

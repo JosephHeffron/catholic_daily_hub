@@ -300,7 +300,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24.md`): the 
   - 28 of their 43 churches have times: 10 of 19 in Central and 18 of 24 in Southeast. The other 15 are listed with a link. The region filter now shows, starting on the South.
 - [x] **Unit 115 — Southwest region.** (M)
   - 9 of its 26 churches have times. Of the other 17, 14 have websites that refuse automated visits, and 3 have no weekly schedule on a site of their own.
-- [ ] **Unit 116 — Northeast region.** (M)
+- [x] **Unit 116 — Northeast region.** (M)
+  - 39 of its 43 churches have times, most from websites that several parishes share. Of the other 4, 2 have websites that refuse automated visits, and 2 have no working website. The three Champaign County churches whose Masses are held at St. Mary, Urbana, are left out, with a note there.
 - [ ] **Unit 117 — Northwest region.** (M)
 
 ## Not planned yet
