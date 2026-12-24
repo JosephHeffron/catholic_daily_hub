@@ -294,8 +294,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24.md`): the 
 
 - [x] **Unit 112 — The cathedral's website.** (S)
   - OpenStreetMap lists an address that is no longer the cathedral's. Our checked list can now replace a wrong website, not only a missing one.
-- [ ] **Unit 113 — The times page, with the South region.** (L)
-  - `/parishes/times`, from our own saved table. Each time comes from the parish's own website, with the page and the date checked.
+- [x] **Unit 113 — The times page, with the South region.** (L)
+  - `/parishes/times`, from our own saved table: 27 of the region's 46 churches have times, each from the parish's own website with the page and the date checked. The other 19 are listed with a link, because their websites refuse automated visits.
 - [ ] **Unit 114 — Central and Southeast regions.** (M)
 - [ ] **Unit 115 — Southwest region.** (M)
 - [ ] **Unit 116 — Northeast region.** (M)

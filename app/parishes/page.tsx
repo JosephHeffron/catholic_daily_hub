@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import ParishFinder from '@/components/ParishFinder'
 import PageHeader from '@/components/PageHeader'
 
@@ -10,7 +11,15 @@ export const metadata = {
 export default function ParishesPage() {
   return (
     <section className="space-y-6">
-      <PageHeader eyebrow="Near you" title="Find a Parish">
+      <PageHeader
+        eyebrow="Near you"
+        title="Find a Parish"
+        aside={
+          <Link className="btn-ghost" href="/parishes/times">
+            Cincinnati Mass & confession times
+          </Link>
+        }
+      >
         <p>
           Search near you or by ZIP code, then open a parish to see its Mass, confession and
           holy-day times. Save one as your parish and it stays at the top of this page, in this

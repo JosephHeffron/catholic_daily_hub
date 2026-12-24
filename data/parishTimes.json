@@ -1,0 +1,2073 @@
+[
+  {
+    "id": "st-gabriel-glendale",
+    "name": "St. Gabriel",
+    "town": "Glendale",
+    "region": "South",
+    "address": "48 W Sharon Ave, Cincinnati, OH 45246",
+    "lat": 39.2735,
+    "lon": -84.47,
+    "website": "https://www.stcarlocincy.org/",
+    "source": "https://www.stcarlocincy.org/worship.html",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school days"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-west-chester",
+    "name": "St. John the Evangelist",
+    "town": "West Chester",
+    "region": "South",
+    "address": "9080 Cincinnati Dayton Rd, West Chester Township, OH 45069",
+    "lat": 39.3283,
+    "lon": -84.4077,
+    "website": "https://www.stcarlocincy.org/",
+    "source": "https://www.stcarlocincy.org/worship.html",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-sharonville",
+    "name": "St. Michael",
+    "town": "Sharonville",
+    "region": "South",
+    "address": "11144 Spinner Ave, Cincinnati, OH 45241",
+    "lat": 39.2709,
+    "lon": -84.4102,
+    "website": "https://www.stcarlocincy.org/",
+    "source": "https://www.stcarlocincy.org/worship.html",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school days"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "note": "another parish page says 4:00 PM"
+      }
+    ]
+  },
+  {
+    "id": "guardian-angels",
+    "name": "Guardian Angels",
+    "town": "Mt. Washington",
+    "region": "South",
+    "address": "6539 Beechmont Ave, Cincinnati, OH 45230",
+    "lat": 39.0848,
+    "lon": -84.377,
+    "website": "https://sggparish.org/",
+    "source": "https://sggparish.org/mass-confession-adoration/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "15:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-heart-of-mary",
+    "name": "Immaculate Heart of Mary",
+    "town": "Anderson Township",
+    "region": "South",
+    "address": "7820 Beechmont Ave, Cincinnati, OH 45255",
+    "lat": 39.0733,
+    "lon": -84.3402,
+    "website": "https://sggparish.org/",
+    "source": "https://sggparish.org/mass-confession-adoration/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-fisher",
+    "name": "St. John Fisher",
+    "town": "Newtown",
+    "region": "South",
+    "address": "3227 Church St, Cincinnati, OH 45244",
+    "lat": 39.1193,
+    "lon": -84.3665,
+    "website": "https://sggparish.org/",
+    "source": "https://sggparish.org/mass-confession-adoration/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "during adoration"
+      }
+    ]
+  },
+  {
+    "id": "cathedral-basilica",
+    "name": "Cathedral Basilica of St. Peter in Chains",
+    "town": "Downtown",
+    "region": "South",
+    "address": "325 W 8th St, Cincinnati, OH 45202",
+    "lat": 39.1035,
+    "lon": -84.5195,
+    "website": "https://cathedralaoc.org/",
+    "source": "https://cathedralaoc.org/mass-and-sacraments/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "15:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Monday",
+        "start": "12:00",
+        "end": "12:30"
+      },
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "12:00",
+        "end": "12:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "12:00",
+        "end": "12:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:00",
+        "end": "12:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "end": "12:30"
+      },
+      {
+        "day": "Friday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph",
+    "name": "St. Joseph",
+    "town": "West End",
+    "region": "South",
+    "address": "745 Ezzard Charles Dr, Cincinnati, OH 45203",
+    "lat": 39.1089,
+    "lon": -84.5275,
+    "website": "https://stjosephcincinnati.org/",
+    "source": "https://stjosephcincinnati.org/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "resurrection",
+    "name": "Church of the Resurrection",
+    "town": "Bond Hill",
+    "region": "South",
+    "address": "1619 California Ave, Cincinnati, OH 45237",
+    "lat": 39.1758,
+    "lon": -84.4696,
+    "website": "https://www.cor-parish.org/",
+    "source": "https://www.cor-parish.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The parish also lists a Wednesday 9:30 AM service, without saying whether it is a Mass."
+  },
+  {
+    "id": "holy-cross-immaculata",
+    "name": "Holy Cross–Immaculata",
+    "town": "Mt. Adams",
+    "region": "South",
+    "address": "30 Guido St, Cincinnati, OH 45202",
+    "lat": 39.1069,
+    "lon": -84.4967,
+    "website": "https://riverviewcatholics.org/",
+    "source": "https://riverviewcatholics.org/about-us/mass-times-2/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "st-rose",
+    "name": "St. Rose of Lima",
+    "town": "East End",
+    "region": "South",
+    "address": "2501 Riverside Dr, Cincinnati, OH 45202",
+    "lat": 39.1238,
+    "lon": -84.4617,
+    "website": "https://riverviewcatholics.org/",
+    "source": "https://riverviewcatholics.org/about-us/mass-times-2/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king",
+    "name": "Our Lord Christ the King",
+    "town": "Mt. Lookout",
+    "region": "South",
+    "address": "3223 Linwood Ave, Cincinnati, OH 45226",
+    "lat": 39.1275,
+    "lon": -84.43,
+    "website": "https://riverviewcatholics.org/",
+    "source": "https://riverviewcatholics.org/about-us/mass-times-2/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-stephen",
+    "name": "St. Stephen",
+    "town": "Columbia-Tusculum",
+    "region": "South",
+    "address": "3804 Eastern Ave, Cincinnati, OH 45226",
+    "lat": 39.1117,
+    "lon": -84.4354,
+    "website": "https://riverviewcatholics.org/",
+    "source": "https://riverviewcatholics.org/about-us/mass-times-2/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-hyde-park",
+    "name": "St. Mary",
+    "town": "Hyde Park",
+    "region": "South",
+    "address": "2853 Erie Ave, Cincinnati, OH 45208",
+    "lat": 39.1388,
+    "lon": -84.4381,
+    "website": "https://www.smchp.org/",
+    "source": "https://www.smchp.org/about-st-mary-church/mass/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "10:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:05",
+        "end": "18:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also after the 5:30 PM Mass, Monday to Thursday."
+  },
+  {
+    "id": "st-francis-de-sales",
+    "name": "St. Francis de Sales",
+    "town": "Walnut Hills",
+    "region": "South",
+    "address": "1600 Madison Rd, Cincinnati, OH 45206",
+    "lat": 39.13,
+    "lon": -84.4765,
+    "website": "https://stfrancisds.com/",
+    "source": "https://stfrancisds.com/about/times-location/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "in the rectory"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-vincent-ferrer",
+    "name": "St. Vincent Ferrer",
+    "town": "Kenwood",
+    "region": "South",
+    "address": "7754 Montgomery Rd, Cincinnati, OH 45236",
+    "lat": 39.1961,
+    "lon": -84.3824,
+    "website": "https://svfchurch.org/",
+    "source": "https://svfchurch.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:20",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:20",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:20",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:20",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-therese-little-flower",
+    "name": "St. Therese, Little Flower",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "5560 Kirby Ave, Cincinnati, OH 45239",
+    "lat": 39.1938,
+    "lon": -84.5718,
+    "website": "https://www.littleflower-church.org/",
+    "source": "https://www.littleflower-church.org/mass-schedulef996855b",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface",
+    "name": "St. Boniface",
+    "town": "Northside",
+    "region": "South",
+    "address": "1750 Chase Ave, Cincinnati, OH 45223",
+    "lat": 39.1645,
+    "lon": -84.5455,
+    "website": "http://www.stbonifacecincinnati.com/",
+    "source": "http://www.stbonifacecincinnati.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The parish’s pages give different confession times, so none are listed here. Please check with the parish."
+  },
+  {
+    "id": "holy-family",
+    "name": "Holy Family",
+    "town": "Price Hill",
+    "region": "South",
+    "address": "3006 W 8th St, Cincinnati, OH 45205",
+    "lat": 39.1058,
+    "lon": -84.5616,
+    "website": "https://holyfamilycincinnati.org/",
+    "source": "https://holyfamilycincinnati.org/Home/MassSchedules.aspx",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "English and Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://holyfamilycincinnati.org/OurParish/Sacraments/Reconciliation.aspx"
+  },
+  {
+    "id": "san-antonio",
+    "name": "San Antonio",
+    "town": "South Fairmount",
+    "region": "South",
+    "address": "White Street, Cincinnati, OH 45225",
+    "lat": 39.1274,
+    "lon": -84.5642,
+    "website": "https://holyfamilycincinnati.org/",
+    "source": "https://holyfamilycincinnati.org/Home/MassSchedules.aspx",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-gertrude",
+    "name": "St. Gertrude",
+    "town": "Madeira",
+    "region": "South",
+    "address": "6543 Miami Ave, Cincinnati, OH 45243",
+    "lat": 39.1811,
+    "lon": -84.3646,
+    "website": "https://stgertrude.org/",
+    "source": "https://stgertrude.org/worship-and-music/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:30",
+        "end": "20:30",
+        "note": "during the holy hour"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-clement",
+    "name": "St. Clement",
+    "town": "St. Bernard",
+    "region": "South",
+    "address": "4536 Vine St, Cincinnati, OH 45217",
+    "lat": 39.1659,
+    "lon": -84.5002,
+    "website": "https://www.stclementcincinnati.org/",
+    "source": "https://www.stclementcincinnati.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:30",
+        "end": "12:00",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier",
+    "name": "St. Francis Xavier",
+    "town": "Downtown",
+    "region": "South",
+    "address": "611 Sycamore St, Cincinnati, OH 45202",
+    "lat": 39.1035,
+    "lon": -84.509,
+    "website": "https://stxchurch.org/",
+    "source": "https://stxchurch.org/mass-and-confession-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "bellarmine-chapel",
+    "name": "Bellarmine Chapel",
+    "town": "Xavier University",
+    "region": "South",
+    "address": "3801 St Francis Xavier Way, Cincinnati, OH 45207",
+    "lat": 39.149,
+    "lon": -84.4745,
+    "website": "https://bellarminechapel.org/",
+    "source": "https://bellarminechapel.org/liturgy-prayer/mass-schedule/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "22:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "20:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "15:00",
+        "end": "15:45",
+        "note": "academic year"
+      },
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "end": "19:45",
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:45",
+        "end": "09:30"
+      },
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "09:30"
+      }
+    ],
+    "confessionSource": "https://bellarminechapel.org/sacraments/reconcilliation/"
+  },
+  {
+    "id": "old-st-marys",
+    "name": "Old St. Mary’s",
+    "town": "Over-the-Rhine",
+    "region": "South",
+    "address": "123 E 13th St, Cincinnati, OH 45202",
+    "lat": 39.1097,
+    "lon": -84.5124,
+    "website": "https://www.oldstmarys.org/",
+    "source": "https://www.oldstmarys.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "German"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "12:30",
+        "end": "12:45"
+      },
+      {
+        "day": "Monday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "19:15",
+        "end": "20:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Friday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:15",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart",
+    "name": "Sacred Heart",
+    "town": "Camp Washington",
+    "region": "South",
+    "address": "2733 Massachusetts Ave, Cincinnati, OH 45225",
+    "lat": 39.1318,
+    "lon": -84.5334,
+    "website": "https://www.sacredheartcincinnati.com/",
+    "source": "https://www.sacredheartcincinnati.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "10:45"
+      },
+      {
+        "day": "Friday",
+        "start": "08:15",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "st-jerome",
+    "name": "St. Jerome",
+    "town": "California",
+    "region": "South",
+    "address": "5858 Kellogg Ave, Cincinnati, OH 45230",
+    "lat": 39.0658,
+    "lon": -84.4236,
+    "website": "https://stjeromecinci.org/",
+    "source": "https://stjeromecinci.org/wp-content/uploads/2026/12/Combined-12-20-2026-1.pdf",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "good-shepherd",
+    "name": "Good Shepherd",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "8815 E Kemper Rd, Cincinnati, OH 45249",
+    "lat": 39.2658,
+    "lon": -84.3198,
+    "website": "http://www.good-shepherd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-rosary",
+    "name": "Our Lady of the Rosary",
+    "town": "Greenhills",
+    "region": "South",
+    "address": "17 Farragut Rd, Cincinnati, OH 45218",
+    "lat": 39.2669,
+    "lon": -84.5229,
+    "website": "https://qoacincy.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-of-the-valley",
+    "name": "St. James of the Valley",
+    "town": "Wyoming",
+    "region": "South",
+    "address": "411 Springfield Pike, Wyoming, OH 45215",
+    "lat": 39.2255,
+    "lon": -84.4736,
+    "website": "https://qoacincy.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-valley",
+    "name": "Our Lady of the Valley",
+    "town": "Reading",
+    "region": "South",
+    "address": "330 W Vine St, Cincinnati, OH 45215",
+    "lat": 39.2263,
+    "lon": -84.4454,
+    "website": "https://qoacincy.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-saviour",
+    "name": "St. Saviour",
+    "town": "Blue Ash–Deer Park",
+    "region": "South",
+    "address": "4136 Myrtle Ave, Cincinnati, OH 45236",
+    "lat": 39.2105,
+    "lon": -84.3967,
+    "website": "https://crescentparishes.org/st-saviour",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-deer-park",
+    "name": "St. John the Evangelist",
+    "town": "Deer Park",
+    "region": "South",
+    "address": "7121 Plainfield Rd, Cincinnati, OH 45236",
+    "lat": 39.1979,
+    "lon": -84.4005,
+    "website": "https://crescentparishes.org/st-john-the-evangelist",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "nativity",
+    "name": "Nativity of Our Lord",
+    "town": "Pleasant Ridge",
+    "region": "South",
+    "address": "5935 Pandora Ave, Cincinnati, OH 45213",
+    "lat": 39.1804,
+    "lon": -84.4264,
+    "website": "https://crescentparishes.org/nativity",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-norwood",
+    "name": "Holy Trinity",
+    "town": "Norwood",
+    "region": "South",
+    "address": "2420 Drex Ave, Cincinnati, OH 45212",
+    "lat": 39.1713,
+    "lon": -84.4472,
+    "website": "https://crescentparishes.org/holy-trinity",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bartholomew",
+    "name": "St. Bartholomew",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "9375 Winton Rd, Cincinnati, OH 45231",
+    "lat": 39.2369,
+    "lon": -84.51,
+    "website": "https://olodp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "assumption-mt-healthy",
+    "name": "Assumption",
+    "town": "Mt. Healthy",
+    "region": "South",
+    "address": "7711 Joseph Street Cincinnati, OH 45231",
+    "lat": 39.234,
+    "lon": -84.5436,
+    "website": "https://olodp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-vivian",
+    "name": "St. Vivian",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "7600 Winton Rd, Cincinnati, OH 45224",
+    "lat": 39.2114,
+    "lon": -84.5179,
+    "website": "https://olodp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clare",
+    "name": "St. Clare",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "1443 Cedar Ave, Cincinnati, OH 45224",
+    "lat": 39.1978,
+    "lon": -84.5441,
+    "website": "https://olodp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard",
+    "name": "St. Bernard",
+    "town": "Spring Grove Village",
+    "region": "South",
+    "address": "735 Derby Ave, Cincinnati, OH 45232",
+    "lat": 39.171,
+    "lon": -84.5181,
+    "website": "https://olodp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-cecilia",
+    "name": "St. Cecilia",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "3105 Madison Rd, Cincinnati, OH 45209",
+    "lat": 39.1529,
+    "lon": -84.4298,
+    "website": "http://stceciliacincinnati.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony",
+    "name": "St. Anthony",
+    "town": "Madisonville",
+    "region": "South",
+    "address": "6104 Desmond St, Cincinnati, OH 45227",
+    "lat": 39.1626,
+    "lon": -84.3897,
+    "website": "https://eastsidefaith.org/oratory-of-st-john-vianney",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-monica-st-george",
+    "name": "St. Monica–St. George",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "328 W McMillan St, Cincinnati, OH 45219",
+    "lat": 39.1283,
+    "lon": -84.5243,
+    "website": "https://uptowncatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "annunciation",
+    "name": "Annunciation",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "3547 Clifton Ave, Cincinnati, OH 45220",
+    "lat": 39.1471,
+    "lon": -84.5195,
+    "website": "https://uptowncatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "all-saints",
+    "name": "All Saints",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "8939 Montgomery Rd, Cincinnati, OH 45236",
+    "lat": 39.2187,
+    "lon": -84.3585,
+    "website": "http://allsaints.cc/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-leo-the-great",
+    "name": "St. Leo the Great",
+    "town": "Cincinnati",
+    "region": "South",
+    "address": "2573 St Leo Pl, Cincinnati, OH 45225",
+    "lat": 39.1343,
+    "lon": -84.557,
+    "website": "http://www.saint-leo.org/",
+    "noTimes": "blocked"
+  }
+]

@@ -27,6 +27,11 @@ export const NAV: NavEntry[] = [
         label: 'Sunday with the family',
         description: 'Prepare for Mass together',
       },
+      {
+        href: '/parishes/times',
+        label: 'Mass & confession times',
+        description: 'Archdiocese of Cincinnati, day by day',
+      },
     ],
   },
   {
@@ -82,6 +87,7 @@ export const FOOTER: NavGroup[] = [
     label: 'Tools',
     items: [
       { href: '/parishes', label: 'Find a Parish' },
+      { href: '/parishes/times', label: 'Mass & confession times' },
       { href: '/widgets', label: 'Widgets' },
       { href: '/install', label: 'Add to your home screen' },
       { href: '/embed', label: 'For parishes' },
