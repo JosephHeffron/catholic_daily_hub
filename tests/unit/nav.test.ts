@@ -1,7 +1,15 @@
 import { describe, it, expect } from 'vitest'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { FOOTER, NAV, QUICK_LINKS, isActive, type NavLink } from '@/lib/layout/nav'
+import {
+  FOOTER,
+  NAV,
+  QUICK_LINKS,
+  isActive,
+  isGroupActive,
+  type NavGroup,
+  type NavLink,
+} from '@/lib/layout/nav'
 
 const links: NavLink[] = [
   ...NAV.flatMap((e) => ('items' in e ? e.items : [e])),
@@ -43,5 +51,18 @@ describe('site navigation', () => {
     expect(isActive('/bible/genesis/1', '/bible')).toBe(true)
     expect(isActive('/bibles', '/bible')).toBe(false)
     expect(isActive('/calendar/2026/12', '/calendar')).toBe(true)
+  })
+
+  it('marks one top-level entry on every page', () => {
+    const groups = NAV.filter((e): e is NavGroup => 'items' in e)
+    const marked = (path: string) =>
+      NAV.filter((e) => ('items' in e ? isGroupActive(path, e) : isActive(path, e.href))).map(
+        (e) => e.label,
+      )
+    // In the Prayer menu, but under Find a Parish.
+    expect(marked('/parishes/times')).toEqual(['Find a Parish'])
+    expect(marked('/rosary/joyful')).toEqual(['Prayer'])
+    for (const { href } of groups.flatMap((g) => g.items))
+      expect(marked(href), href).toHaveLength(1)
   })
 })

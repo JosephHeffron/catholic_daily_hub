@@ -109,3 +109,12 @@ export function isActive(pathname: string, href: string): boolean {
   if (href === '/') return pathname === '/'
   return pathname === href || pathname.startsWith(`${href}/`)
 }
+
+/**
+ * Whether a dropdown holds the current page. Not when a top-level link does too (the Mass
+ * times are in the Prayer menu but under Find a Parish), so only one entry is underlined.
+ */
+export function isGroupActive(pathname: string, group: NavGroup): boolean {
+  const own = NAV.some((e) => !('items' in e) && isActive(pathname, e.href))
+  return !own && group.items.some((i) => isActive(pathname, i.href))
+}

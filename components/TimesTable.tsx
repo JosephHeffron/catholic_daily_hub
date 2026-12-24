@@ -9,6 +9,7 @@ import {
   hasTimesFor,
   isStale,
   REGIONS,
+  specialTimes,
   type Day,
   type Region,
   type TableEntry,
@@ -201,6 +202,8 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
         </p>
       </section>
 
+      <SpecialTimesNotice today={today} />
+
       {rows.length > 0 ? (
         <div
           role="region"
@@ -313,6 +316,18 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
         )}
       </dialog>
     </div>
+  )
+}
+
+/** On days when parishes leave their weekly times, says so above the table. */
+function SpecialTimesNotice({ today }: { today: string }) {
+  const special = specialTimes(today)
+  if (!special) return null
+  return (
+    <p role="note" className="card border-l-4 border-l-gold p-4">
+      <strong>{special}:</strong> parishes often keep different times. This table shows an ordinary
+      week, so check the parish’s website before you go.
+    </p>
   )
 }
 

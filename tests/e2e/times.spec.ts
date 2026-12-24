@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
+import { wideNav } from './nav'
 
 // A fixed Sunday, so "today" is known.
 test.beforeEach(async ({ page }) => {
@@ -90,4 +91,26 @@ test.describe('near me', () => {
     await page.getByRole('button', { name: 'Any distance' }).click()
     await expect(status).toContainText('27 churches')
   })
+})
+
+test('says on Christmas Eve that parishes keep other times, and not in an ordinary week', async ({
+  page,
+}) => {
+  await expect(page.getByRole('table')).toBeVisible()
+  await expect(page.getByRole('note')).toHaveCount(0)
+  await page.clock.setFixedTime(new Date('2026-12-24T12:00:00-05:00'))
+  await page.reload()
+  await expect(page.getByRole('note')).toContainText('Christmas season: parishes often keep')
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('underlines only Find a Parish in the menu', async ({ page }) => {
+  test.skip(!wideNav(page), 'the row of links shows on wide screens')
+  const nav = page.getByRole('navigation', { name: 'Main' })
+  await expect(nav.getByRole('link', { name: 'Find a Parish' })).toHaveAttribute(
+    'aria-current',
+    'page',
+  )
+  await expect(nav.getByRole('button', { name: 'Prayer' })).not.toHaveAttribute('aria-current')
 })

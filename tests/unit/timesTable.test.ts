@@ -8,6 +8,7 @@ import {
   hasTimesFor,
   isStale,
   REGIONS,
+  specialTimes,
   type TimesChurch,
 } from '@/lib/parishes/timesTable'
 import data from '@/data/parishTimes.json'
@@ -170,5 +171,38 @@ describe('hasTimesFor and isStale', () => {
     expect(isStale('2026-12-24', '2027-06-25')).toBe(true)
     expect(isStale('2026-08-31', '2027-02-28')).toBe(false)
     expect(isStale('2026-08-31', '2027-03-04')).toBe(true)
+  })
+})
+
+describe('specialTimes', () => {
+  it('names the season when parishes leave their weekly times', () => {
+    for (const d of ['2026-12-24', '2026-12-25', '2026-12-28', '2027-01-01'])
+      expect(specialTimes(d), d).toBe('Christmas season')
+    // Easter 2027 is March 28.
+    for (const d of ['2027-03-25', '2027-03-26', '2027-03-28', '2027-03-29'])
+      expect(specialTimes(d), d).toBe('Holy Week and Easter')
+  })
+
+  it('names a holy day of obligation, on the day and the day before', () => {
+    // 2028: August 15 is a Tuesday, December 8 a Friday.
+    for (const d of ['2028-08-14', '2028-08-15'])
+      expect(specialTimes(d), d).toBe('The Assumption of the Blessed Virgin Mary')
+    expect(specialTimes('2028-12-08')).toMatch(/Immaculate Conception/)
+  })
+
+  it('is empty in an ordinary week, on Sundays, and without the obligation', () => {
+    for (const d of [
+      '2026-12-23',
+      '2027-01-02',
+      '2027-01-14',
+      '2027-03-24',
+      '2027-03-30',
+      // The Ascension, kept on Sunday in Ohio; the Assumption on a Sunday, then on a Saturday.
+      '2027-05-09',
+      '2027-08-15',
+      '2026-08-15',
+      '',
+    ])
+      expect(specialTimes(d), d).toBeNull()
   })
 })

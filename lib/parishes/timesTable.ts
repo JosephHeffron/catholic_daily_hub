@@ -1,3 +1,6 @@
+import { addDays, parseISODate, toISODate } from '@/lib/utils/date'
+import { easterSunday } from '@/lib/utils/easter'
+import { holyDaysInYear } from '@/lib/utils/holyDays'
 import { DAYS } from './days'
 import { haversineMiles } from './distance'
 import { matchesName } from './listView'
@@ -111,4 +114,27 @@ export function filterChurches(
 export function isStale(checked: string, today: string): boolean {
   const [y, m, d] = checked.split('-').map(Number)
   return new Date(Date.UTC(y, m - 1 + 6, d)).toISOString().slice(0, 10) < today
+}
+
+/**
+ * Why the weekly times may not apply on `today` (YYYY-MM-DD), or null: December 24 to
+ * January 1, Holy Thursday to Easter Monday, and a holy day of obligation or the day before
+ * it. A holy day on a Sunday keeps the Sunday times.
+ */
+export function specialTimes(today: string): string | null {
+  const date = parseISODate(today)
+  if (!date) return null
+  const monthDay = today.slice(5)
+  if (monthDay >= '12-24' || monthDay === '01-01') return 'Christmas season'
+  const easter = easterSunday(date.getFullYear())
+  if (today >= toISODate(addDays(easter, -3)) && today <= toISODate(addDays(easter, 1)))
+    return 'Holy Week and Easter'
+  const tomorrow = toISODate(addDays(date, 1))
+  const holyDay = holyDaysInYear(date.getFullYear()).find(
+    (h) =>
+      h.obligation &&
+      (h.date === today || h.date === tomorrow) &&
+      parseISODate(h.date)?.getDay() !== 0,
+  )
+  return holyDay?.name ?? null
 }
