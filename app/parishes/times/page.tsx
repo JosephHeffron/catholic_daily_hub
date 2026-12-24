@@ -65,7 +65,11 @@ export default function ParishTimesPage() {
           </dl>
         </details>
         <p className="mt-2 text-sm">
-          Times change, above all around holy days, Christmas and Easter. Always confirm with the
+          Know a church’s times, or see one that’s wrong?{' '}
+          <Link className="text-link underline hover:no-underline" href="/contribute">
+            Send them in
+          </Link>
+          . Times change, above all around holy days, Christmas and Easter. Always confirm with the
           parish.
         </p>
       </PageHeader>

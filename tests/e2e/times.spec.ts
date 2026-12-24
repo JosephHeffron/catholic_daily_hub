@@ -5,6 +5,8 @@ import { wideNav } from './nav'
 // A fixed Sunday, so "today" is known.
 test.beforeEach(async ({ page }) => {
   await page.clock.setFixedTime(new Date('2027-01-10T12:00:00-05:00'))
+  // Our own times only: tests/e2e/contribute.spec.ts adds some at the same moment.
+  await page.route('**/api/parishes/times', (r) => r.fulfill({ json: { churches: [] } }))
   await page.goto('/parishes')
   await page.getByRole('link', { name: 'Mass & confession times table' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Mass and Confession Times')
@@ -62,7 +64,7 @@ test('opens a church with its week, source and date, and closes it', async ({ pa
 
 test('lists the churches without times, with their websites', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Churches without times here' })).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Good Shepherd' })).toHaveAttribute(
+  await expect(page.getByRole('link', { name: 'Good Shepherd', exact: true })).toHaveAttribute(
     'href',
     'http://www.good-shepherd.org/',
   )
@@ -79,14 +81,14 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Central')
   await expect(status).toContainText('10 churches')
   await expect(table.getByRole('button', { name: /St\. Susanna/ })).toHaveCount(4)
-  await expect(page.getByRole('link', { name: 'St. Julie Billiart' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'St. Julie Billiart', exact: true })).toBeVisible()
   await region.selectOption('Southeast')
   await expect(status).toContainText('18 churches')
   await expect(page.getByText('for others we found no weekly schedule')).toHaveCount(0)
   await region.selectOption('Southwest')
   await expect(status).toContainText('9 churches')
   await expect(page.getByText('for others we found no weekly schedule')).toBeVisible()
-  await expect(page.getByRole('link', { name: 'St. Lawrence' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'St. Lawrence', exact: true })).toBeVisible()
   await region.selectOption('Northeast')
   await expect(status).toContainText('39 churches')
   await region.selectOption('Northwest')
@@ -122,7 +124,7 @@ test('groups the regions by diocese, and shows Northern Kentucky', async ({ page
   await page.keyboard.press('Escape')
   await page.locator('label', { hasText: /^Confession$/ }).click()
   await expect(page.getByText('no working website of their own')).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Our Savior' })).toHaveAttribute(
+  await expect(page.getByRole('link', { name: 'Our Savior', exact: true })).toHaveAttribute(
     'href',
     'https://covdio.org/diocesan-directory/',
   )
@@ -144,7 +146,7 @@ test('shows Southeast Indiana, and where a parish meets while its church is rest
   ).toHaveCount(1)
   await region.selectOption('Southeast Indiana')
   await expect(page.getByRole('status')).toContainText('19 churches')
-  await expect(page.getByRole('link', { name: 'St. Louis' })).toHaveAttribute(
+  await expect(page.getByRole('link', { name: 'St. Louis', exact: true })).toHaveAttribute(
     'href',
     'https://stlouis-batesville.org/',
   )
@@ -169,15 +171,14 @@ test('shows Columbus, and links to the diocese for a church with no website', as
   ])
   await region.selectOption('Columbus')
   await expect(page.getByRole('status')).toContainText('33 churches')
-  await expect(page.getByRole('link', { name: 'St. Dominic' })).toHaveAttribute(
+  await expect(page.getByRole('link', { name: 'St. Dominic', exact: true })).toHaveAttribute(
     'href',
     'https://stdominic-church.org/',
   )
   await expect(page.getByText('no working website of their own')).toBeVisible()
-  await expect(page.getByRole('link', { name: 'St. Stephen the Martyr' })).toHaveAttribute(
-    'href',
-    'https://columbuscatholic.org/find-a-parish/',
-  )
+  await expect(
+    page.getByRole('link', { name: 'St. Stephen the Martyr', exact: true }),
+  ).toHaveAttribute('href', 'https://columbuscatholic.org/find-a-parish/')
   await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
   await expect(page.getByRole('button', { name: /St\. Joseph Cathedral/ })).toHaveCount(3)
   await page
@@ -198,7 +199,7 @@ test('shows the regions around Columbus, and where Mass is while a church is clo
   const status = page.getByRole('status')
   await region.selectOption('East of Columbus')
   await expect(status).toContainText('5 churches')
-  await expect(page.getByRole('link', { name: 'St. Bernadette' })).toHaveAttribute(
+  await expect(page.getByRole('link', { name: 'St. Bernadette', exact: true })).toHaveAttribute(
     'href',
     'https://stbernadetteparish.net/',
   )

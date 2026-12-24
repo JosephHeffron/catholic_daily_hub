@@ -18,8 +18,11 @@ import {
 type Wrong = { message: string; field?: string }
 type Mode = 'signin' | 'signup' | 'forgot'
 
-/** The account page: sign in, make an account or ask for a new password; or, once in, manage it. */
-export default function AccountPanel() {
+/**
+ * Sign in, make an account or ask for a new password; then `signedIn` for a member, or their
+ * account to manage.
+ */
+export default function AccountPanel({ signedIn }: { signedIn?: ReactNode }) {
   const { status, me, error } = useAccount()
   const box = useRef<HTMLDivElement>(null)
   const shown = useRef<string>(undefined)
@@ -58,12 +61,13 @@ export default function AccountPanel() {
       )
     if (status !== 'ready') return <div className="card min-h-[24rem]" aria-busy="true" />
     if (!me) return <SignedOut />
-    return me.mustChange ? <NewPassword me={me} /> : <SignedInView me={me} />
+    if (me.mustChange) return <NewPassword me={me} />
+    return signedIn ?? <SignedInView me={me} />
   }
 }
 
 /** Sends a form once at a time and keeps what went wrong. */
-function useSubmit() {
+export function useSubmit() {
   const [busy, setBusy] = useState(false)
   const [wrong, setWrong] = useState<Wrong | null>(null)
   const form = useRef<HTMLFormElement>(null)
@@ -97,7 +101,7 @@ function useSubmit() {
   return { form, busy, submit, errorOf, general, clear: () => setWrong(null) }
 }
 
-function Problem({ children }: { children: ReactNode }) {
+export function Problem({ children }: { children: ReactNode }) {
   return (
     <p role="alert" className={children ? 'rounded-lg bg-inset p-3 text-sm font-medium' : ''}>
       {children}
@@ -520,6 +524,19 @@ function SignedInView({ me }: { me: Me }) {
       </section>
 
       <QuizStats />
+
+      <section className="card space-y-3 p-5 sm:p-6" aria-labelledby="account-contribute">
+        <h2 id="account-contribute" className="text-2xl font-semibold">
+          Help keep the site right
+        </h2>
+        <p className="text-soft">
+          Send in Mass and confession times, or a correction to any page, and see what became of
+          what you sent.
+        </p>
+        <Link href="/contribute" className="btn-ghost">
+          Contribute
+        </Link>
+      </section>
 
       <details className="card p-5 sm:p-6">
         <summary className={summary}>Change password</summary>

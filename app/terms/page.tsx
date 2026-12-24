@@ -11,13 +11,19 @@ export default function TermsPage() {
           restricted content from upstream sources. We link to canonical sources and provide
           original reflections to respect licensing.
         </p>
+        <p>The site may change or discontinue features at any time.</p>
         <h2>Accounts</h2>
         <p>
           Accounts are free and for people aged 13 or older. Use your own email address, keep your
           password to yourself, and don&apos;t pretend to be someone else. We may block or delete an
           account that is misused.
         </p>
-        <p>The site may change or discontinue features at any time.</p>
+        <h2>What you send in</h2>
+        <p>
+          When you send in Mass times or a correction, you let us use it on this site, change it, or
+          leave it out. Send only what you wrote or read yourself, and don&apos;t paste someone
+          else&apos;s copyrighted text.
+        </p>
       </div>
     </div>
   )

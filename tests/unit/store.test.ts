@@ -102,10 +102,20 @@ describe.each([
       await s.listAdd('l', score, id)
     expect(await s.listNewest('l', 10)).toEqual(['ua', 'uc', 'ub'])
     expect(await s.listNewest('l', 2)).toEqual(['ua', 'uc'])
+    expect(await s.listOldest('l', 2)).toEqual(['ub', 'uc'])
     expect(await s.listSize('l')).toBe(3)
     await s.listRemove('l', 'uc')
     await s.listRemove('l', 'nobody')
     expect(await s.listNewest('l', 10)).toEqual(['ua', 'ub'])
+  })
+
+  it('deletes a list as it does a value', async () => {
+    const s = await open()
+    await s.listAdd('l', 1, 'ua')
+    await s.storeSet('a', 1)
+    await s.storeDelete('l', 'a', 'nothing')
+    expect(await s.listNewest('l', 10)).toEqual([])
+    expect(await s.storeGet('a')).toBeNull()
   })
 
   it('keeps a preview’s data apart from the live site’s', async () => {

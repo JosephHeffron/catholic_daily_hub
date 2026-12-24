@@ -37,6 +37,12 @@ export default function PrivacyPage() {
             scores for the last 30 days. No other visitor can see them.
           </li>
           <li>
+            If you send in Mass times or a correction, we keep what you wrote, with your account, so
+            the person who runs this site can check it and you can see whether it was used. It is
+            removed 90 days after it is checked. Times that are used go on the site without your
+            name.
+          </li>
+          <li>
             One cookie keeps you signed in for up to 30 days. It isn&apos;t used to follow you. To
             stop people guessing passwords, we count sign-in tries by IP address; each count expires
             within a day.
@@ -47,7 +53,8 @@ export default function PrivacyPage() {
           </li>
           <li>
             You can delete your account at any time on your account page. That removes your
-            username, email address and everything kept with your account.
+            username, email address and everything kept with your account. Mass times you sent in
+            that are already on the site stay, since nothing in them is about you.
           </li>
         </ul>
         <h2>Parish finder</h2>

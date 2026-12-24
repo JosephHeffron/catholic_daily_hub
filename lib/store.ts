@@ -105,12 +105,13 @@ export function storeSet(
   )
 }
 
+/** Deletes values and lists. */
 export async function storeDelete(...keys: string[]): Promise<void> {
   if (!keys.length) return
   const ks = keys.map(full)
   await run(
     (r) => r.del(...ks),
-    () => ks.filter((k) => memory().values.delete(k)).length,
+    () => ks.filter((k) => memory().values.delete(k) || memory().sets.delete(k)).length,
   )
 }
 
@@ -136,18 +137,23 @@ export async function listRemove(key: string, member: string): Promise<void> {
   )
 }
 
-/** Up to `count` members, highest score (the newest) first. */
-export function listNewest(key: string, count: number): Promise<string[]> {
+function listed(key: string, count: number, newestFirst: boolean): Promise<string[]> {
   const k = full(key)
   return run(
-    (r) => r.zrange<string[]>(k, 0, count - 1, { rev: true }),
-    () =>
-      [...(memory().sets.get(k) ?? [])]
-        .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? 1 : -1))
-        .slice(0, count)
-        .map(([member]) => member),
+    (r) => r.zrange<string[]>(k, 0, count - 1, newestFirst ? { rev: true } : {}),
+    () => {
+      const members = [...(memory().sets.get(k) ?? [])]
+        .sort((a, b) => a[1] - b[1] || (a[0] < b[0] ? -1 : 1))
+        .map(([member]) => member)
+      return (newestFirst ? members.reverse() : members).slice(0, count)
+    },
   )
 }
+
+/** Up to `count` members, highest score (the newest) first. */
+export const listNewest = (key: string, count: number) => listed(key, count, true)
+/** Up to `count` members, lowest score (the oldest) first. */
+export const listOldest = (key: string, count: number) => listed(key, count, false)
 
 export function listSize(key: string): Promise<number> {
   const k = full(key)

@@ -4,6 +4,7 @@ import type { ReactNode } from 'react'
 import { SerwistProvider } from '@serwist/turbopack/react'
 import { Cormorant_Garamond, Inter } from 'next/font/google'
 import Link from 'next/link'
+import CorrectionLink from '@/components/CorrectionLink'
 import SiteNav from '@/components/SiteNav'
 import { liturgicalDayOffline } from '@/lib/utils/liturgicalDay'
 import { todayInZone } from '@/lib/utils/date'
@@ -127,7 +128,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   </nav>
                 ))}
               </div>
-              <p className="mt-12 border-t border-white/10 pt-6 text-xs text-night-soft">
+              <CorrectionLink />
+              <p className="mt-6 border-t border-white/10 pt-6 text-xs text-night-soft">
                 &copy; {new Date().getFullYear()} {SITE_NAME}. Scripture from the Douay–Rheims Bible
                 (public domain). Readings are linked, never copied.
               </p>

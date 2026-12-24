@@ -1,24 +1,18 @@
-import AxeBuilder from '@axe-core/playwright'
-import { expect, test, type Page } from '@playwright/test'
-import { createAccount } from '@/lib/accounts/accounts'
-import { fromNewAddress, newName, PASSWORD, signUp } from './member'
+import { expect, test } from '@playwright/test'
+import {
+  canBeOwner,
+  expectAccessible,
+  fromNewAddress,
+  newName,
+  OWNER,
+  PASSWORD,
+  signIn,
+  signInAsOwner,
+  signUp,
+} from './member'
 import { openMainNav, wideNav } from './nav'
 
 const NEW_PASSWORD = 'garden lantern stone'
-const OWNER = process.env.OWNER_USERNAME
-
-async function signIn(page: Page, who: string, password: string) {
-  await page.goto('/account')
-  await page.getByLabel('Username or email').fill(who)
-  await page.getByLabel('Password', { exact: true }).fill(password)
-  await page.getByRole('button', { name: 'Sign in', exact: true }).last().click()
-}
-async function expectAccessible(page: Page) {
-  const { violations } = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
-    .analyze()
-  expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(', ')}`)).toEqual([])
-}
 
 test.describe('accounts', () => {
   // The worker's own requests don't carry the test's address; it has a test of its own below.
@@ -116,14 +110,8 @@ test.describe('accounts', () => {
     page,
     browser,
   }) => {
-    test.skip(!OWNER || !process.env.UPSTASH_REDIS_REST_URL, 'needs OWNER_USERNAME and Redis')
+    test.skip(!canBeOwner, 'needs OWNER_USERNAME and Redis')
     test.setTimeout(60_000)
-    // Nobody can sign up with the owner's name, so the account is put in the stand-in Redis. The
-    // other project may have done it already.
-    delete process.env.OWNER_USERNAME
-    await createAccount({ username: OWNER!, email: 'owner@example.com', password: PASSWORD })
-    process.env.OWNER_USERNAME = OWNER
-
     const name = await signUp(page)
     await page.getByRole('button', { name: 'Sign out' }).click()
     await page.getByRole('button', { name: 'Forgot password?' }).click()
@@ -131,10 +119,7 @@ test.describe('accounts', () => {
     await page.getByRole('button', { name: 'Ask for a new password' }).click()
     await expect(page.getByRole('heading', { name: 'Your request is in' })).toBeFocused()
 
-    const context = await browser.newContext({ serviceWorkers: 'block' })
-    const owner = await context.newPage()
-    await fromNewAddress(owner)
-    await signIn(owner, OWNER!, PASSWORD)
+    const owner = await signInAsOwner(browser)
     await owner.getByRole('link', { name: /Owner page \(\d+ waiting\)/ }).click()
     await expect(owner.getByRole('button', { name: `Block ${OWNER}`, exact: true })).toHaveCount(0)
     const request = owner.getByRole('listitem').filter({ hasText: name }).first()
@@ -172,7 +157,7 @@ test.describe('accounts', () => {
     await expect(page.getByRole('heading', { name: 'Sign in', level: 2 })).toBeVisible()
     await signIn(page, name, NEW_PASSWORD)
     await expect(page.getByRole('alert').filter({ hasText: 'blocked' })).toBeVisible()
-    await context.close()
+    await owner.context().close()
   })
 })
 
