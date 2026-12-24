@@ -87,7 +87,7 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
           <div className="mt-2 flex flex-wrap gap-2">
             <button
               type="button"
-              className="min-h-12 rounded-lg bg-accent px-5 py-3 font-medium text-accent-ink disabled:opacity-60"
+              className="btn-primary min-h-12 text-base"
               disabled={count === step.beads}
               onClick={() => setCount(count + 1)}
             >
@@ -95,7 +95,7 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
             </button>
             <button
               type="button"
-              className="rounded-lg border border-line px-4 py-2 text-sm disabled:opacity-60"
+              className="btn-ghost"
               disabled={count === 0}
               onClick={() => setCount(count - 1)}
             >
@@ -108,7 +108,7 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
       <div className="mt-6 flex flex-wrap justify-between gap-2 border-t border-line pt-4">
         <button
           type="button"
-          className="rounded-lg border border-line px-4 py-2 disabled:opacity-60"
+          className="btn-ghost text-base"
           disabled={index === 0}
           onClick={() => go(index - 1)}
         >
@@ -117,7 +117,7 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
         {last ? (
           <button
             type="button"
-            className="rounded-lg border border-line px-4 py-2"
+            className="btn-ghost text-base"
             onClick={() => {
               setCounts(steps.map(() => 0))
               go(0)
@@ -129,7 +129,7 @@ export default function RosaryStepper({ steps }: { steps: RosaryStep[] }) {
           <button
             ref={next}
             type="button"
-            className="rounded-full bg-accent px-5 py-2 font-medium text-accent-ink"
+            className="btn-primary text-base"
             onClick={() => go(index + 1)}
           >
             Next:{' '}

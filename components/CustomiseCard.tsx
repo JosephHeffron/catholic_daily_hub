@@ -57,7 +57,7 @@ export default function CustomiseCard({ cards }: { cards: readonly CardId[] }) {
       <div className="mt-3 flex flex-wrap items-center gap-3">
         <button
           type="button"
-          className="rounded-lg border border-line px-3 py-1.5 text-sm disabled:opacity-60"
+          className="btn-ghost"
           disabled={hidden.length === 0}
           onClick={() => hiddenStore.write(null)}
         >

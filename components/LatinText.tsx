@@ -19,12 +19,7 @@ export default function LatinText({ stanzas }: { stanzas: LatinStanza[] }) {
   return (
     <div className="card p-5 sm:p-6">
       <div className="flex justify-end">
-        <button
-          type="button"
-          aria-pressed={hidden}
-          onClick={toggleHidden}
-          className="rounded-lg border border-line px-3 py-1 text-sm hover:bg-inset"
-        >
+        <button type="button" aria-pressed={hidden} onClick={toggleHidden} className="btn-ghost">
           {hidden ? 'Show all English' : 'Hide English'}
         </button>
       </div>
@@ -61,7 +56,7 @@ export default function LatinText({ stanzas }: { stanzas: LatinStanza[] }) {
                     type="button"
                     aria-label={`Show English of verse ${i + 1}`}
                     onClick={() => setShown((prev) => new Set(prev).add(i))}
-                    className="rounded-lg border border-dashed border-line px-3 py-1 text-sm text-link hover:bg-inset"
+                    className="btn-ghost border-dashed px-4 py-1.5 text-link"
                   >
                     Show English
                   </button>
