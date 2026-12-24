@@ -68,6 +68,24 @@ test('lists the churches without times, with their websites', async ({ page }) =
   )
 })
 
+test('starts on the South region, and shows another or all of them', async ({ page }) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  const table = page.getByRole('table')
+  await expect(region).toHaveValue('South')
+  await expect(status).toContainText('27 churches')
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  await expect(table.getByRole('button', { name: /St\. Susanna/ })).toHaveCount(0)
+  await region.selectOption('Central')
+  await expect(status).toContainText('10 churches')
+  await expect(table.getByRole('button', { name: /St\. Susanna/ })).toHaveCount(4)
+  await expect(page.getByRole('link', { name: 'St. Julie Billiart' })).toBeVisible()
+  await region.selectOption('Southeast')
+  await expect(status).toContainText('18 churches')
+  await region.selectOption('all')
+  await expect(status).toContainText('55 churches')
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -88,8 +106,9 @@ test.describe('near me', () => {
     await expect(page.getByRole('button', { name: /St\. John Fisher/ }).first()).toBeVisible()
     await expect(page.getByRole('button', { name: /West Chester/ })).toHaveCount(0)
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
+    // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('27 churches')
+    await expect(status).toContainText('55 churches')
   })
 })
 
