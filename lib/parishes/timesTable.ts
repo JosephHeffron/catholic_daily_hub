@@ -20,6 +20,7 @@ export const DIOCESES = [
     regions: ['South', 'Central', 'Southeast', 'Southwest', 'Northeast', 'Northwest'],
   },
   { name: 'Diocese of Covington', regions: ['Northern Kentucky'] },
+  { name: 'Archdiocese of Indianapolis', regions: ['Southeast Indiana'] },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)

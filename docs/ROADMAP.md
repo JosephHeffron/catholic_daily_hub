@@ -311,8 +311,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-surroundin
 
 - [x] **Unit 118 — Northern Kentucky.** (M)
   - The Diocese of Covington: all 55 churches have times, and the region filter is grouped by diocese. 33 are read from the parish's own website. The other 22 have websites that can't be read or give no schedule, or none of their own, so their times come from the diocese's 2027 directory and the page says so.
-- [ ] **Unit 119 — Southeast Indiana.** (M)
-  - Batesville, Lawrenceburg, Aurora, Brookville and nearby towns, in the Archdiocese of Indianapolis.
+- [x] **Unit 119 — Southeast Indiana.** (M)
+  - The Batesville Deanery of the Archdiocese of Indianapolis (Batesville, Lawrenceburg, Aurora, Brookville, Greensburg, Shelbyville and nearby towns): 24 churches, 19 with Mass times, all read from the parishes' own websites and bulletins. The other five parishes' websites refuse automated visits, and so does the archdiocese's, so its directory isn't used.
 - [ ] **Unit 120 — Columbus and its suburbs.** (L)
 - [ ] **Unit 121 — The rest of the Diocese of Columbus.** (L)
 

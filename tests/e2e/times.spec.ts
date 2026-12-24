@@ -92,12 +92,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('194 churches')
+  await expect(status).toContainText('213 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(2)
+  await expect(region.locator('optgroup')).toHaveCount(3)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -133,6 +133,32 @@ test('groups the regions by diocese, and shows Northern Kentucky', async ({ page
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows Southeast Indiana, and where a parish meets while its church is restored', async ({
+  page,
+}) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  await expect(
+    region.locator('optgroup[label="Archdiocese of Indianapolis"] option', {
+      hasText: 'Southeast Indiana',
+    }),
+  ).toHaveCount(1)
+  await region.selectOption('Southeast Indiana')
+  await expect(page.getByRole('status')).toContainText('19 churches')
+  await expect(page.getByRole('link', { name: 'St. Louis' })).toHaveAttribute(
+    'href',
+    'https://stlouis-batesville.org/',
+  )
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Saturday')
+  await expect(page.getByRole('button', { name: /Aurora, IN/ })).toHaveCount(1)
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Tuesday')
+  await page.getByRole('button', { name: /St\. Lawrence/ }).click()
+  await expect(page.getByRole('dialog', { name: 'St. Lawrence' })).toContainText(
+    'Saturday 5:30 PM Mass is at St. Mary of the Immaculate Conception, Aurora',
+  )
+  const { violations } = await new AxeBuilder({ page }).include('dialog').analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -155,7 +181,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('194 churches')
+    await expect(status).toContainText('213 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {

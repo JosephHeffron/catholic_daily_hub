@@ -24,6 +24,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Archdiocese of Cincinnati': { lat: 39.76, lon: -84.19, miles: 90 },
     // Falmouth
     'Diocese of Covington': { lat: 38.68, lon: -84.33, miles: 60 },
+    // Batesville
+    'Archdiocese of Indianapolis': { lat: 39.3, lon: -85.22, miles: 40 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */

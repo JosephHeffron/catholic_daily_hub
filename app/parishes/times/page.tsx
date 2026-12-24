@@ -12,12 +12,13 @@ const COVERS: Record<Region, string> = {
   Northeast: 'Dayton, Springfield and nearby counties',
   Northwest: 'Troy, Sidney, Celina and nearby counties',
   'Northern Kentucky': 'Covington, Newport, Florence, Maysville and nearby counties',
+  'Southeast Indiana': 'Lawrenceburg, Batesville, Brookville, Greensburg, Shelbyville and nearby',
 }
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in Cincinnati, Dayton, Northern Kentucky and nearby: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {
