@@ -104,7 +104,7 @@ Done:
   - no horizontal scrolling on any page at 360, 768 or 1024 px;
   - the standalone "more" links are at least 32 px tall;
   - the other small targets are links inside text lists or checkboxes with a clickable label (the WCAG 2.2 spacing and inline exceptions);
-  - the hero painting is capped at 20rem on phones.
+  - the hero painting is capped at 20rem on phones, 28rem on tablets and 30rem on wide screens, and always shows whole (`object-contain`), never cropped.
 - Dark-scheme screenshots checked.
 - CLAUDE.md updated.
 - Tests: the nav unit test, e2e updates, and axe in both schemes.
