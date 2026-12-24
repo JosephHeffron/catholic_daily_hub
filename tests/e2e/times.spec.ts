@@ -92,12 +92,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('213 churches')
+  await expect(status).toContainText('246 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(3)
+  await expect(region.locator('optgroup')).toHaveCount(4)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -159,6 +159,35 @@ test('shows Southeast Indiana, and where a parish meets while its church is rest
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows Columbus, and links to the diocese for a church with no website', async ({ page }) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  await expect(
+    region.locator('optgroup[label="Diocese of Columbus"] option', { hasText: 'Columbus' }),
+  ).toHaveCount(1)
+  await region.selectOption('Columbus')
+  await expect(page.getByRole('status')).toContainText('33 churches')
+  await expect(page.getByRole('link', { name: 'St. Dominic' })).toHaveAttribute(
+    'href',
+    'https://stdominic-church.org/',
+  )
+  await expect(page.getByText('no working website of their own')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'St. Stephen the Martyr' })).toHaveAttribute(
+    'href',
+    'https://columbuscatholic.org/find-a-parish/',
+  )
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  await expect(page.getByRole('button', { name: /St\. Joseph Cathedral/ })).toHaveCount(3)
+  await page
+    .getByRole('button', { name: /St\. Augustine & Gabriel/ })
+    .first()
+    .click()
+  await expect(page.getByRole('dialog', { name: 'St. Augustine & Gabriel' })).toContainText(
+    'These Sunday times start on January 3, 2027.',
+  )
+  const { violations } = await new AxeBuilder({ page }).include('dialog').analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -181,7 +210,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('213 churches')
+    await expect(status).toContainText('246 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {

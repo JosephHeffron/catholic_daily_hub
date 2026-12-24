@@ -313,7 +313,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-surroundin
   - The Diocese of Covington: all 55 churches have times, and the region filter is grouped by diocese. 33 are read from the parish's own website. The other 22 have websites that can't be read or give no schedule, or none of their own, so their times come from the diocese's 2027 directory and the page says so.
 - [x] **Unit 119 — Southeast Indiana.** (M)
   - The Batesville Deanery of the Archdiocese of Indianapolis (Batesville, Lawrenceburg, Aurora, Brookville, Greensburg, Shelbyville and nearby towns): 24 churches, 19 with Mass times, all read from the parishes' own websites and bulletins. The other five parishes' websites refuse automated visits, and so does the archdiocese's, so its directory isn't used.
-- [ ] **Unit 120 — Columbus and its suburbs.** (L)
+- [x] **Unit 120 — Columbus and its suburbs.** (L)
+  - Deaneries 6 to 10 of the Diocese of Columbus, with the suburban parishes of deaneries 1 and 5 (Delaware, Marysville, Johnstown, New Albany and others): 53 churches, 33 with Mass times and 28 with confession times, all read from the parishes' own websites. Of the other 20, 17 have websites that refuse automated visits, 1 has a website that doesn't answer, and 2 have no working website. The diocese publishes no weekly times (its parish finder sends visitors to each parish's website), so nothing fills those gaps.
 - [ ] **Unit 121 — The rest of the Diocese of Columbus.** (L)
 
 ## Not planned yet

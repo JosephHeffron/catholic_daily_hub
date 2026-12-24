@@ -12395,5 +12395,3004 @@
     "lon": -85.1328,
     "website": "https://stcharlesmilan.org/",
     "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-cathedral-columbus",
+    "name": "St. Joseph Cathedral",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "212 E Broad St, Columbus, OH 43215",
+    "lat": 39.9629,
+    "lon": -82.9948,
+    "website": "https://sjchcc.org/",
+    "source": "https://sjchcc.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "10:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "10:45",
+        "end": "11:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00",
+        "note": "Holy Hour"
+      },
+      {
+        "day": "Thursday",
+        "start": "10:45",
+        "end": "11:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-columbus",
+    "name": "Holy Cross",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "204 S 5th St, Columbus, OH 43215",
+    "lat": 39.9588,
+    "lon": -82.9935,
+    "website": "https://sjchcc.org/",
+    "source": "https://sjchcc.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the Saturday 11:30 AM Mass.",
+    "note": "Shares a parish with St. Joseph Cathedral."
+  },
+  {
+    "id": "st-augustine-and-gabriel-columbus",
+    "name": "St. Augustine & Gabriel",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "1550 E Hudson St, Columbus, OH 43211",
+    "lat": 40.0138,
+    "lon": -82.9685,
+    "website": "https://www.ssagcolumbus.org/",
+    "source": "https://www.ssagcolumbus.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "These Sunday times start on January 3, 2027. On December 27 the Masses are at 10:00 AM, and at noon in Vietnamese."
+  },
+  {
+    "id": "st-mary-german-village",
+    "name": "St. Mary, German Village",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "684 S 3rd St, Columbus, OH 43206",
+    "lat": 39.9485,
+    "lon": -82.9952,
+    "website": "https://stmarychurchgv.org/",
+    "source": "https://stmarychurchgv.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "09:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "11:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "12:00",
+        "end": "12:20",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:00"
+      }
+    ],
+    "confessionNote": "Another page also lists Tuesday 5:15 to 6:20 PM; the Mass times page gives that for Lent only."
+  },
+  {
+    "id": "st-patrick-columbus",
+    "name": "St. Patrick",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "280 N Grant Ave, Columbus, OH 43215",
+    "lat": 39.9691,
+    "lon": -82.9921,
+    "website": "https://www.stpatrickcolumbus.org/",
+    "source": "https://www.stpatrickcolumbus.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "06:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:30"
+      },
+      {
+        "day": "Monday",
+        "start": "12:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "12:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "12:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "note": "first Wednesday"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:15"
+      },
+      {
+        "day": "Friday",
+        "start": "12:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "06:30",
+        "end": "07:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "confessionNote": "Weekday confessions go on until all are heard. None on holy days of obligation or major civic holidays."
+  },
+  {
+    "id": "st-leo-oratory-columbus",
+    "name": "St. Leo the Great Oratory",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "221 Hanford St, Columbus, OH 43206",
+    "lat": 39.9365,
+    "lon": -82.99,
+    "website": "https://institute-christ-king.org/columbus-home",
+    "source": "https://institute-christ-king.org/columbus-home",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45"
+      },
+      {
+        "day": "Monday",
+        "start": "07:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:50"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30"
+      },
+      {
+        "day": "Friday",
+        "start": "17:50",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ],
+    "note": "Served by the Institute of Christ the King. All Masses are in the traditional Latin rite."
+  },
+  {
+    "id": "our-lady-of-victory-columbus",
+    "name": "Our Lady of Victory",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "1559 Roxbury Rd, Columbus, OH 43212",
+    "lat": 39.9879,
+    "lon": -83.0615,
+    "website": "https://olvcolumbus.org/",
+    "source": "https://olvcolumbus.org/weekly-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "Maronite rite"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also after the Wednesday noon Mass.",
+    "note": "The Sunday 11:30 AM Mass is in the Maronite rite, for Our Lady of Lebanon Mission."
+  },
+  {
+    "id": "st-agatha-upper-arlington",
+    "name": "St. Agatha",
+    "town": "Upper Arlington",
+    "region": "Columbus",
+    "address": "1860 Northam Rd, Columbus, OH 43221",
+    "lat": 40.012,
+    "lon": -83.061,
+    "website": "https://st-agatha.org/",
+    "source": "https://st-agatha.org/about/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionSource": "https://st-agatha.org/sacraments/reconciliation/"
+  },
+  {
+    "id": "st-andrew-upper-arlington",
+    "name": "St. Andrew",
+    "town": "Upper Arlington",
+    "region": "Columbus",
+    "address": "1899 McCoy Rd, Columbus, OH 43220",
+    "lat": 40.0406,
+    "lon": -83.069,
+    "website": "https://www.standrewparish.cc/",
+    "source": "https://www.standrewparish.cc/about-us/mass-time/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-brendan-hilliard",
+    "name": "St. Brendan the Navigator",
+    "town": "Hilliard",
+    "region": "Columbus",
+    "address": "4475 Dublin Rd, Hilliard, OH 43026",
+    "lat": 40.0538,
+    "lon": -83.1067,
+    "website": "https://stbrendans.net/",
+    "source": "https://stbrendans.net/about/worship-confession/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "June–August"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-brigid-dublin",
+    "name": "St. Brigid of Kildare",
+    "town": "Dublin",
+    "region": "Columbus",
+    "address": "7179 Avery Rd, Dublin, OH 43017",
+    "lat": 40.1174,
+    "lon": -83.1581,
+    "website": "https://stbrigidofkildare.org/",
+    "source": "https://stbrigidofkildare.org/welcome/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "st-timothy-columbus",
+    "name": "St. Timothy",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "1088 Thomas Ln, Columbus, OH 43220",
+    "lat": 40.0331,
+    "lon": -83.0458,
+    "website": "https://www.sttimchurch.org/",
+    "source": "https://www.sttimchurch.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-columbus",
+    "name": "Immaculate Conception",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "414 E North Broadway, Columbus, OH 43214",
+    "lat": 40.0314,
+    "lon": -83.0039,
+    "website": "https://www.iccols.org/",
+    "source": "https://www.iccols.org/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:15",
+        "end": "19:15"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-kim-columbus",
+    "name": "St. Andrew Kim Dae-geon",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "1300 Urban Dr, Columbus, OH 43229",
+    "lat": 40.0667,
+    "lon": -82.9839,
+    "website": "https://www.kcolumbus.org/wp/",
+    "source": "https://www.kcolumbus.org/wp/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Korean"
+      }
+    ],
+    "confessions": [],
+    "note": "The Korean Catholic community’s church."
+  },
+  {
+    "id": "st-james-the-less-columbus",
+    "name": "St. James the Less",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "1652 Oakland Park Ave, Columbus, OH 43224",
+    "lat": 40.0316,
+    "lon": -82.9688,
+    "website": "https://www.stjames-cpps.org/",
+    "source": "https://www.stjames-cpps.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "Holy Hour"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-josephine-bakhita-columbus",
+    "name": "St. Josephine Bakhita",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "6077 Sharon Woods Blvd, Columbus, OH 43229",
+    "lat": 40.0918,
+    "lon": -82.9708,
+    "website": "https://www.bakhitacolumbus.org/",
+    "source": "https://www.bakhitacolumbus.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Swahili",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "note": "first and third Sundays, Nigerian community"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Wednesday, Filipino community"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "note": "first Saturday, Filipino community"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionNote": "Every Saturday in Advent and Lent."
+  },
+  {
+    "id": "st-michael-worthington",
+    "name": "St. Michael the Archangel",
+    "town": "Worthington",
+    "region": "Columbus",
+    "address": "5750 N High St, Worthington, OH 43085",
+    "lat": 40.0789,
+    "lon": -83.0186,
+    "website": "https://www.saintmichael-cd.org/",
+    "source": "https://www.saintmichael-cd.org/about-us/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ],
+    "confessionNote": "Also on Sundays before the 8:30 AM, 10:30 AM and 12:30 PM Masses. Another page ends Wednesday’s at 7:00 PM."
+  },
+  {
+    "id": "st-thomas-more-newman-center",
+    "name": "St. Thomas More Newman Center",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "64 W Lane Ave, Columbus, OH 43201",
+    "lat": 40.0061,
+    "lon": -83.011,
+    "website": "https://www.buckeyecatholic.com/",
+    "source": "https://www.buckeyecatholic.com/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Sunday",
+        "time": "21:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "academic year"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:50",
+        "note": "academic year"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:00",
+        "end": "11:50",
+        "note": "academic year"
+      },
+      {
+        "day": "Sunday",
+        "start": "17:00",
+        "end": "17:50",
+        "note": "academic year"
+      },
+      {
+        "day": "Sunday",
+        "start": "20:00",
+        "end": "20:50",
+        "note": "academic year"
+      },
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:30",
+        "note": "academic year"
+      },
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "academic year"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:30",
+        "note": "academic year"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:30",
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "academic year"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:30",
+        "note": "academic year"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "academic year"
+      },
+      {
+        "day": "Friday",
+        "start": "16:30",
+        "end": "17:30",
+        "note": "academic year"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "academic year"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "note": "academic year"
+      }
+    ],
+    "note": "At Ohio State University. There are fewer Masses in university breaks; the full schedule resumes on January 10, 2027."
+  },
+  {
+    "id": "holy-family-columbus",
+    "name": "Holy Family",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "584 W Broad St, Columbus, OH 43215",
+    "lat": 39.9604,
+    "lon": -83.0158,
+    "website": "https://www.holyfamilycolumbus.org/",
+    "source": "https://www.holyfamilycolumbus.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "16:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "19:30"
+      },
+      {
+        "day": "Monday",
+        "start": "11:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30"
+      }
+    ],
+    "note": "The same page also calls the Saturday 9:00 AM Mass a monthly one, on first Saturdays, so check before you go."
+  },
+  {
+    "id": "our-lady-of-perpetual-help-grove-city",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Grove City",
+    "region": "Columbus",
+    "address": "3730 Broadway, Grove City, OH 43123",
+    "lat": 39.8881,
+    "lon": -83.0884,
+    "website": "https://www.ourladygc.org/",
+    "source": "https://www.ourladygc.org/mass-times-",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ],
+    "confessionNote": "Also after the 8:30 AM Mass, Monday to Sunday."
+  },
+  {
+    "id": "st-cecilia-columbus",
+    "name": "St. Cecilia",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "434 Norton Rd, Columbus, OH 43228",
+    "lat": 39.9429,
+    "lon": -83.1421,
+    "website": "https://www.saintceciliachurch.org/",
+    "source": "https://www.saintceciliachurch.org/mass-schedule/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:45",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-magdalene-columbus",
+    "name": "St. Mary Magdalene",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "473 S Roys Ave, Columbus, OH 43204",
+    "lat": 39.9449,
+    "lon": -83.0769,
+    "website": "https://www.stmarymagdalenecolumbus.org/",
+    "source": "https://www.stmarymagdalenecolumbus.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "st-agnes-columbus",
+    "name": "St. Agnes",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "2364 W Mound St, Columbus, OH 43204",
+    "lat": 39.9392,
+    "lon": -83.0601,
+    "website": "https://www.stmarymagdalenecolumbus.org/",
+    "source": "https://www.stmarymagdalenecolumbus.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment.",
+    "note": "Part of St. Mary Magdalene Parish."
+  },
+  {
+    "id": "seton-pickerington",
+    "name": "Seton Parish",
+    "town": "Pickerington",
+    "region": "Columbus",
+    "address": "600 Hill Rd N, Pickerington, OH 43147",
+    "lat": 39.898,
+    "lon": -82.7635,
+    "website": "https://www.setonparish.com/",
+    "source": "https://www.setonparish.com/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "Also after the Friday 8:30 AM Mass."
+  },
+  {
+    "id": "st-catharine-columbus",
+    "name": "St. Catharine of Siena",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "500 S Gould Rd, Columbus, OH 43209",
+    "lat": 39.9607,
+    "lon": -82.9241,
+    "website": "https://stcatharine.com/",
+    "source": "https://stcatharine.com/mass",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "ASL interpreted"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ],
+    "confessionSource": "https://stcatharine.com/confession",
+    "confessionNote": "Both go on until all are heard."
+  },
+  {
+    "id": "immaculate-heart-canal-winchester",
+    "name": "Immaculate Heart of the Blessed Virgin Mary",
+    "town": "Canal Winchester",
+    "region": "Columbus",
+    "address": "5170 Winchester Southern Rd NW, Canal Winchester, OH 43110",
+    "lat": 39.8123,
+    "lon": -82.8226,
+    "website": "https://ihbvm.org/",
+    "source": "https://ihbvm.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-westerville",
+    "name": "St. Paul the Apostle",
+    "town": "Westerville",
+    "region": "Columbus",
+    "address": "313 N State St, Westerville, OH 43082",
+    "lat": 40.1338,
+    "lon": -82.9324,
+    "website": "https://stpacc.org/",
+    "source": "https://stpacc.org/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joan-of-arc-powell",
+    "name": "St. Joan of Arc",
+    "town": "Powell",
+    "region": "Columbus",
+    "address": "10700 Liberty Rd S, Powell, OH 43065",
+    "lat": 40.1394,
+    "lon": -83.0723,
+    "website": "https://spsjoa.org/",
+    "source": "https://spsjoa.org/home/mass-times-2/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "09:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "09:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "09:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "09:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ],
+    "note": "One of the two churches of St. Peter and St. Joan of Arc Parish."
+  },
+  {
+    "id": "st-peter-columbus",
+    "name": "St. Peter",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "6899 Smoky Row Rd, Columbus, OH 43235",
+    "lat": 40.1056,
+    "lon": -83.0644,
+    "website": "https://spsjoa.org/",
+    "source": "https://spsjoa.org/home/mass-times-2/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00"
+      }
+    ],
+    "note": "One of the two churches of St. Peter and St. Joan of Arc Parish."
+  },
+  {
+    "id": "st-mary-delaware",
+    "name": "St. Mary",
+    "town": "Delaware",
+    "region": "Columbus",
+    "address": "82 E William St, Delaware, OH 43015",
+    "lat": 40.2986,
+    "lon": -83.0648,
+    "website": "https://www.delawarestmary.org/",
+    "source": "https://www.delawarestmary.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:10"
+      }
+    ],
+    "confessionNote": "Also on Thursday, from after the 5:30 PM Mass until 7:30 PM."
+  },
+  {
+    "id": "st-john-neumann-sunbury",
+    "name": "St. John Neumann",
+    "town": "Sunbury",
+    "region": "Columbus",
+    "address": "9633 E State Route 37, Sunbury, OH 43074",
+    "lat": 40.2619,
+    "lon": -82.8916,
+    "website": "https://saintjohnsunbury.org/",
+    "source": "https://saintjohnsunbury.org/mass-schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "10:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "16:30",
+        "end": "16:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Friday",
+        "start": "10:00",
+        "end": "10:50",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      }
+    ],
+    "confessionSource": "https://saintjohnsunbury.org/confession"
+  },
+  {
+    "id": "st-joseph-plain-city",
+    "name": "St. Joseph",
+    "town": "Plain City",
+    "region": "Columbus",
+    "address": "140 West Ave, Plain City, OH 43064",
+    "lat": 40.1038,
+    "lon": -83.2666,
+    "website": "https://stjosephpc.org/",
+    "source": "https://stjosephpc.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "Parish Activity Center"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "note": "The Sunday 11:00 AM Mass is at the Parish Activity Center, 670 W Main St."
+  },
+  {
+    "id": "church-of-the-ascension-johnstown",
+    "name": "Church of the Ascension",
+    "town": "Johnstown",
+    "region": "Columbus",
+    "address": "555 S Main St, Johnstown, OH 43031",
+    "lat": 40.146,
+    "lon": -82.6775,
+    "website": "https://www.cotaj.org/",
+    "source": "https://www.cotaj.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "18:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      }
+    ],
+    "note": "The parish’s times for 2027. Until the end of 2026 there is also an 8:00 AM Mass on Monday and on every Saturday."
+  },
+  {
+    "id": "st-dominic-columbus",
+    "name": "St. Dominic",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "453 N 20th St, Columbus, OH 43203",
+    "lat": 39.9749,
+    "lon": -82.9732,
+    "website": "https://stdominic-church.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-christopher-columbus",
+    "name": "St. Christopher",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "1420 Grandview Ave, Columbus, OH 43212",
+    "lat": 39.9868,
+    "lon": -83.0445,
+    "website": "https://saintchristophercc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-margaret-of-cortona-columbus",
+    "name": "St. Margaret of Cortona",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "1600 N Hague Ave, Columbus, OH 43204",
+    "lat": 39.9868,
+    "lon": -83.0894,
+    "website": "https://www.stmargaretcolumbus.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-guadalupe-columbus",
+    "name": "Shrine of Our Lady of Guadalupe",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "154 E Patterson Ave, Columbus, OH 43202",
+    "lat": 40.0099,
+    "lon": -83.0058,
+    "website": "https://olgstar.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-peace-columbus",
+    "name": "Our Lady of Peace",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "20 E Dominion Blvd, Columbus, OH 43214",
+    "lat": 40.0536,
+    "lon": -83.0194,
+    "website": "https://www.olp-parish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-columbus",
+    "name": "Sacred Heart",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "893 Hamlet St, Columbus, OH 43201",
+    "lat": 39.9807,
+    "lon": -82.9997,
+    "website": "https://sacredheartchurchcolumbus.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-columbus",
+    "name": "St. Francis of Assisi",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "386 Buttles Ave, Columbus, OH 43215",
+    "lat": 39.9776,
+    "lon": -83.0141,
+    "website": "https://sfacolumbus.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-columbus",
+    "name": "St. John the Baptist",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "168 E Lincoln St, Columbus, OH 43215",
+    "lat": 39.9772,
+    "lon": -82.9992,
+    "website": "https://www.sjbitaliana.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-aloysius-columbus",
+    "name": "St. Aloysius",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "2165 W Broad St, Columbus, OH 43223",
+    "lat": 39.9556,
+    "lon": -83.0583,
+    "website": "https://saintals.life/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-stephen-the-martyr-columbus",
+    "name": "St. Stephen the Martyr",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "4131 Clime Rd, Columbus, OH 43228",
+    "lat": 39.9314,
+    "lon": -83.1087,
+    "website": "https://columbuscatholic.org/find-a-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-london",
+    "name": "St. Patrick",
+    "town": "London",
+    "region": "Columbus",
+    "address": "61 S Union St, London, OH 43140",
+    "lat": 39.8861,
+    "lon": -83.4466,
+    "website": "https://www.stpatricklondon.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sts-simon-and-jude-west-jefferson",
+    "name": "Sts. Simon and Jude",
+    "town": "West Jefferson",
+    "region": "Columbus",
+    "address": "9350 High Free Pike, West Jefferson, OH 43162",
+    "lat": 39.9775,
+    "lon": -83.2523,
+    "website": "https://stsimonjude.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-columbus",
+    "name": "Christ the King",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "2777 E Livingston Ave, Columbus, OH 43209",
+    "lat": 39.9472,
+    "lon": -82.9225,
+    "website": "https://jmjcolumbus.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-the-apostle-columbus",
+    "name": "St. Thomas the Apostle",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "2692 E 5th Ave, Columbus, OH 43219",
+    "lat": 39.9852,
+    "lon": -82.9318,
+    "website": "https://jmjcolumbus.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-spirit-columbus",
+    "name": "Holy Spirit",
+    "town": "Whitehall",
+    "region": "Columbus",
+    "address": "4383 E Broad St, Columbus, OH 43213",
+    "lat": 39.975,
+    "lon": -82.8841,
+    "website": "https://holyspiritcolumbus.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-miraculous-medal-columbus",
+    "name": "Our Lady of the Miraculous Medal",
+    "town": "Columbus",
+    "region": "Columbus",
+    "address": "5225 Refugee Rd, Columbus, OH 43232",
+    "lat": 39.9211,
+    "lon": -82.851,
+    "website": "https://columbuscatholic.org/find-a-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-matthew-gahanna",
+    "name": "St. Matthew the Apostle",
+    "town": "Gahanna",
+    "region": "Columbus",
+    "address": "807 Havens Corners Rd, Gahanna, OH 43230",
+    "lat": 40.0176,
+    "lon": -82.8527,
+    "website": "https://www.stmatthew.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-pius-x-reynoldsburg",
+    "name": "St. Pius X",
+    "town": "Reynoldsburg",
+    "region": "Columbus",
+    "address": "1051 Waggoner Rd, Reynoldsburg, OH 43068",
+    "lat": 39.9625,
+    "lon": -82.7938,
+    "website": "https://www.spxreynoldsburg.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-lourdes-marysville",
+    "name": "Our Lady of Lourdes",
+    "town": "Marysville",
+    "region": "Columbus",
+    "address": "1033 W 5th St, Marysville, OH 43040",
+    "lat": 40.2392,
+    "lon": -83.3841,
+    "website": "https://www.olol.cc/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "church-of-the-resurrection-new-albany",
+    "name": "Church of the Resurrection",
+    "town": "New Albany",
+    "region": "Columbus",
+    "address": "6300 E Dublin Granville Rd, New Albany, OH 43054",
+    "lat": 40.082,
+    "lon": -82.8217,
+    "website": "https://www.cotrna.org/",
+    "noTimes": "blocked"
   }
 ]
