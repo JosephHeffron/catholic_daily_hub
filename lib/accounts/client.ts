@@ -45,7 +45,10 @@ export const useAccount = () =>
 
 export const setAccount = (me: Me | null) => set({ status: 'ready', me })
 
-export type Answer<T> = { ok: true; data: T } | { ok: false; error: string; field?: string }
+export type Answer<T> =
+  | { ok: true; data: T }
+  /** `status` is 0 when the site couldn't be reached. */
+  | { ok: false; status: number; error: string; field?: string }
 
 /** Calls one of our routes. Never throws: a failure comes back as words to show. */
 export async function send<T>(path: string, method = 'GET', body?: unknown): Promise<Answer<T>> {
@@ -61,11 +64,16 @@ export async function send<T>(path: string, method = 'GET', body?: unknown): Pro
     if (res.ok) return { ok: true, data }
     return {
       ok: false,
+      status: res.status,
       error: data.error ?? 'Something went wrong. Please try again.',
       field: data.field,
     }
   } catch {
-    return { ok: false, error: 'Couldn’t reach the site. Check your connection and try again.' }
+    return {
+      ok: false,
+      status: 0,
+      error: 'Couldn’t reach the site. Check your connection and try again.',
+    }
   }
 }
 

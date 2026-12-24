@@ -324,8 +324,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-accounts.m
 
 - [x] **Unit 122 — Accounts and the owner page.** (L)
   - `/account`: create an account (username, email, password, 13 or older), sign in, change the password, delete the account. "Forgot password?" flags the account. `/owner`, for the account named in `OWNER_USERNAME` only: password requests, each with a temporary password and an email ready to send, and members, who can be blocked. Privacy and Terms say what is kept.
-- [ ] **Unit 123 — Quiz stats.** (M)
-  - On `/account`: what a member excels in and what to keep practising, by subject, difficulty and book of the Bible, and their daily scores.
+- [x] **Unit 123 — Quiz stats.** (M)
+  - On `/account`: what a member excels in and what to keep practicing, by subject, difficulty and book of the Bible, and their Daily Quiz scores for the last 30 days. Each subject links to a practice quiz on it. The Daily Quiz and Learn count from the day someone signs in; without an account they work as before.
 - [ ] **Unit 124 — The contribution page.** (L)
   - `/contribute`: Mass and confession times for a church in the table or a missing one, and corrections to any page. Times go live once the owner approves them, marked as sent in by a visitor.
 - [ ] **Unit 125 — The question board.** (L)

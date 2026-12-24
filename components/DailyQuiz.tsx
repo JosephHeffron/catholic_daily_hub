@@ -6,6 +6,8 @@ import { useRouter } from 'next/navigation'
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import QuizQuestion, { checkAnswer } from '@/components/QuizQuestion'
 import QuizRecap from '@/components/QuizRecap'
+import SavedToStats from '@/components/SavedToStats'
+import { useSaveQuiz, type SaveQuiz } from '@/lib/accounts/saveQuiz'
 import { ATTEMPT_KEY, attemptFor, parseAttempt, score, type Attempt } from '@/lib/quiz/attempt'
 import type { PublicQuestion } from '@/lib/quiz/meta'
 import { longDate, percent, performance, scorePath } from '@/lib/quiz/share'
@@ -73,6 +75,9 @@ export default function DailyQuiz({
   // The question on screen: the one just answered (until Next), else the first unanswered.
   const [step, setStep] = useState<number | null>(null)
   const [moved, setMoved] = useState(false)
+  // Also when someone finishes it first and signs in later the same day.
+  const finished = attempt.answers.length === attempt.ids.length
+  const saved = useSaveQuiz(`daily:${date}`, finished ? attempt.answers : null, date)
 
   if (!hydrated) {
     return <div className="card min-h-[28rem] p-4 md:p-6" aria-busy="true" />
@@ -80,7 +85,7 @@ export default function DailyQuiz({
 
   const shown = step ?? attempt.answers.length
   if (shown >= questions.length || shown >= attempt.ids.length) {
-    return <QuizResult attempt={attempt} shareUrl={shareUrl} />
+    return <QuizResult attempt={attempt} shareUrl={shareUrl} saved={saved} />
   }
   const q = questions[shown]
   const result = attempt.answers[shown] ?? null
@@ -115,7 +120,15 @@ export default function DailyQuiz({
   )
 }
 
-function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string }) {
+function QuizResult({
+  attempt,
+  shareUrl,
+  saved,
+}: {
+  attempt: Attempt
+  shareUrl: string
+  saved: SaveQuiz
+}) {
   const total = attempt.answers.length
   const got = score(attempt.answers)
   return (
@@ -150,6 +163,7 @@ function QuizResult({ attempt, shareUrl }: { attempt: Attempt; shareUrl: string 
           <p className="text-xl text-soft">{percent(got, total)}%</p>
           <p className="mx-auto max-w-prose text-lg">{performance(got, total)}</p>
           <ShareButtons url={`${shareUrl}${scorePath(attempt.date, attempt.answers)}`} />
+          <SavedToStats saved={saved} />
         </div>
       </section>
 

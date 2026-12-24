@@ -18,6 +18,8 @@ export const LIMITS = {
   signUpsPerHour: 5,
   signUpsPerDay: 50,
   forgotPerHour: 5,
+  /** Finished quizzes counted for one member: more than anyone could take. */
+  quizzesPerHour: 120,
 } as const
 
 export const LIMIT_MESSAGE = 'Too many tries. Please wait an hour and try again.'
@@ -55,3 +57,6 @@ export const allowSignUp = (ip: string) =>
 
 export const allowForgot = (ip: string) =>
   allow([[`forgot:ip:${ip}:${hourKey()}`, HOUR, LIMITS.forgotPerHour]])
+
+export const allowQuiz = (id: string) =>
+  allow([[`quiz:${id}:${hourKey()}`, HOUR, LIMITS.quizzesPerHour]])

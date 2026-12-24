@@ -31,6 +31,12 @@ export default function PrivacyPage() {
             Your username can be shown to other visitors beside anything you choose to publish.
           </li>
           <li>
+            If you take quizzes while signed in, we keep how you did, so your account page can show
+            what you know best: for each subject, difficulty and book of the Bible, how many
+            questions you have answered and whether your last 40 answers were right, and your daily
+            scores for the last 30 days. No other visitor can see them.
+          </li>
+          <li>
             One cookie keeps you signed in for up to 30 days. It isn&apos;t used to follow you. To
             stop people guessing passwords, we count sign-in tries by IP address; each count expires
             within a day.

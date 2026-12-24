@@ -4,6 +4,8 @@ import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { useSearchParams } from 'next/navigation'
 import QuizQuestion, { checkAnswer } from '@/components/QuizQuestion'
 import QuizRecap from '@/components/QuizRecap'
+import SavedToStats from '@/components/SavedToStats'
+import { useSaveQuiz, type SaveQuiz } from '@/lib/accounts/saveQuiz'
 import type { Answered } from '@/lib/quiz/attempt'
 import {
   CATEGORIES,
@@ -18,6 +20,7 @@ import {
   type LearnSettings,
   type PublicQuestion,
   type QuizBook,
+  isCategoryId,
   DEFAULT_SETTINGS,
   parseSettings,
 } from '@/lib/quiz/meta'
@@ -50,6 +53,8 @@ type Phase =
   | { kind: 'error' }
   | {
       kind: 'playing'
+      /** Tells one quiz from the next, so that each is counted once in a member's stats. */
+      run: string
       questions: PublicQuestion[]
       answers: Answered[]
       step: number | null
@@ -82,8 +87,16 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
   const hydrated = useHydrated()
   const settings = settingsStore.useValue()
   // /learn?book=genesis (the "Quiz on this book" link) preselects that book.
-  const urlBook = useSearchParams().get('book') ?? undefined
+  const params = useSearchParams()
+  const urlBook = params.get('book') ?? undefined
+  // /learn?category=latin (a "Practice" link in a member's stats) preselects that category.
+  const urlCategory = params.get('category') ?? undefined
   const [phase, setPhase] = useState<Phase>({ kind: 'setup' })
+  const finished = phase.kind === 'playing' && phase.answers.length === phase.questions.length
+  const saved = useSaveQuiz(
+    phase.kind === 'playing' ? `learn:${phase.run}` : '',
+    finished ? phase.answers : null,
+  )
 
   if (!hydrated) return <div className="card min-h-[28rem] p-4 md:p-6" aria-busy="true" />
 
@@ -92,14 +105,23 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
     setPhase({ kind: 'loading' })
     try {
       const questions = await fetchQuestions(next)
-      setPhase({ kind: 'playing', questions, answers: [], step: null, moved: true })
+      const run = String(Date.now())
+      setPhase({ kind: 'playing', run, questions, answers: [], step: null, moved: true })
     } catch {
       setPhase({ kind: 'error' })
     }
   }
 
   if (phase.kind === 'setup')
-    return <SetupForm initial={settings} urlBook={urlBook} books={books} onStart={start} />
+    return (
+      <SetupForm
+        initial={settings}
+        urlBook={urlBook}
+        urlCategory={isCategoryId(urlCategory) ? urlCategory : undefined}
+        books={books}
+        onStart={start}
+      />
+    )
 
   if (phase.kind === 'loading') {
     return (
@@ -139,6 +161,7 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
     return (
       <LearnSummary
         answers={answers}
+        saved={saved}
         settings={settings}
         books={books}
         onAgain={() => start(settings)}
@@ -192,19 +215,24 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
 function SetupForm({
   initial,
   urlBook,
+  urlCategory,
   books,
   onStart,
 }: {
   initial: LearnSettings
   urlBook?: string
+  urlCategory?: CategoryId
   books: QuizBook[]
   onStart: (s: LearnSettings) => void
 }) {
-  const [categories, setCategories] = useState<CategoryId[]>(initial.categories)
+  const [categories, setCategories] = useState<CategoryId[]>(
+    urlCategory ? [urlCategory] : initial.categories,
+  )
   const [length, setLength] = useState<LearnLength>(initial.length)
   const [difficulty, setDifficulty] = useState<Difficulty>(initial.difficulty)
   const [book, setBook] = useState<string | undefined>(() => {
     if (books.some((b) => b.slug === urlBook)) return urlBook
+    if (urlCategory) return undefined
     return books.some((b) => b.slug === initial.book) ? initial.book : undefined
   })
   const [byBook, setByBook] = useState(book !== undefined)
@@ -368,12 +396,14 @@ function SetupForm({
 
 function LearnSummary({
   answers,
+  saved,
   settings,
   books,
   onAgain,
   onChange,
 }: {
   answers: Answered[]
+  saved: SaveQuiz
   settings: LearnSettings
   books: QuizBook[]
   onAgain: () => void
@@ -426,6 +456,7 @@ function LearnSummary({
         <p className="text-sm text-soft">
           Try again asks new random questions with the same settings.
         </p>
+        <SavedToStats saved={saved} />
       </section>
 
       <section className="card p-5 sm:p-6 md:p-6" aria-labelledby="learn-recap">

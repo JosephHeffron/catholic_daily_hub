@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import FormField from '@/components/FormField'
+import QuizStats from '@/components/QuizStats'
 import { loadAccount, send, setAccount, useAccount } from '@/lib/accounts/client'
 import {
   PASSWORD_MIN,
@@ -517,6 +518,8 @@ function SignedInView({ me }: { me: Me }) {
           {status}
         </p>
       </section>
+
+      <QuizStats />
 
       <details className="card p-5 sm:p-6">
         <summary className={summary}>Change password</summary>

@@ -24,6 +24,9 @@ export const CATEGORIES: { id: CategoryId; label: string }[] = [
   { id: 'teaching', label: 'Catholic Teachings' },
 ]
 
+export const isCategoryId = (v: unknown): v is CategoryId =>
+  (CATEGORY_IDS as readonly unknown[]).includes(v)
+
 export function categoryLabel(id: CategoryId): string {
   return CATEGORIES.find((c) => c.id === id)?.label ?? id
 }
@@ -118,3 +121,14 @@ export function parseSettings(raw: unknown): LearnSettings {
     ...(book ? { book } : {}),
   }
 }
+
+// A member's quiz stats (lib/quiz/stats.ts, components/QuizStats.tsx).
+
+/** Only a subject's newest answers count, so the figures show how someone is doing now. */
+export const RECENT = 40
+/** Fewer answers than this say too little: two lucky guesses aren't a strength. */
+export const ENOUGH = 10
+/** The percentage from which a subject is a strength; below it, it is worth practicing. */
+export const STRONG = 75
+/** How many days of daily scores are kept and shown. */
+export const DAILY_DAYS = 30

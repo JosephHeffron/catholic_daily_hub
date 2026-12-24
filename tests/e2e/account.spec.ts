@@ -1,31 +1,12 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
 import { createAccount } from '@/lib/accounts/accounts'
+import { fromNewAddress, newName, PASSWORD, signUp } from './member'
 import { openMainNav, wideNav } from './nav'
 
-const PASSWORD = 'candle river window'
 const NEW_PASSWORD = 'garden lantern stone'
 const OWNER = process.env.OWNER_USERNAME
 
-let count = 0
-const newName = () =>
-  `T${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}${++count}`
-
-/** Each test comes from an address of its own, or they would use up one another's limits. */
-const fromNewAddress = (page: Page) =>
-  page.setExtraHTTPHeaders({ 'x-real-ip': `e2e-${Math.random()}` })
-
-async function signUp(page: Page, name = newName()) {
-  await page.goto('/account')
-  await page.getByRole('button', { name: 'Create an account' }).click()
-  await page.getByLabel('Username').fill(name)
-  await page.getByLabel('Email').fill(`${name}@example.com`)
-  await page.getByLabel('Password', { exact: true }).fill(PASSWORD)
-  await page.getByRole('checkbox', { name: /13 or older/ }).check()
-  await page.getByRole('button', { name: 'Create my account' }).click()
-  await expect(page.getByRole('heading', { name, level: 2 })).toBeFocused()
-  return name
-}
 async function signIn(page: Page, who: string, password: string) {
   await page.goto('/account')
   await page.getByLabel('Username or email').fill(who)
