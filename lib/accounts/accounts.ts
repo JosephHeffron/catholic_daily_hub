@@ -27,6 +27,7 @@ import {
 //   mail:<hash>        its id, by a hash of the email, so no key shows an address
 //   users              every id, by the time it joined
 //   resets             ids that asked for a new password, by the time they asked
+//   stats:<id>         their quiz stats (stats.ts)
 //   session:<hash>     a sign-in (Session), by a hash of the cookie's token
 
 export type Account = {
@@ -55,6 +56,7 @@ export const MEMBERS_SHOWN = 50
 
 const sha256 = (s: string) => createHash('sha256').update(s).digest('hex')
 const userKey = (id: string) => `user:${id}`
+export const statsKey = (id: string) => `stats:${id}`
 const nameKey = (username: string) => `name:${username.toLowerCase()}`
 const mailKey = (email: string) => `mail:${sha256(normalizeEmail(email))}`
 const sessionKey = (token: string) => `session:${sha256(token)}`
@@ -204,7 +206,12 @@ export async function deleteAccount(account: Account, password: string): Promise
     return { problem: 'The owner’s account can’t be deleted here, or nobody could open /owner.' }
   if (!(await verifyPassword(password, account.hash)))
     return { problem: 'That isn’t your current password.', field: 'current' }
-  await storeDelete(userKey(account.id), nameKey(account.username), mailKey(account.email))
+  await storeDelete(
+    userKey(account.id),
+    nameKey(account.username),
+    mailKey(account.email),
+    statsKey(account.id),
+  )
   await listRemove('users', account.id)
   await listRemove('resets', account.id)
   return null
