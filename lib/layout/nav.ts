@@ -30,7 +30,7 @@ export const NAV: NavEntry[] = [
       {
         href: '/parishes/times',
         label: 'Mass & confession times',
-        description: 'Archdiocese of Cincinnati, day by day',
+        description: 'Cincinnati and nearby, day by day',
       },
     ],
   },

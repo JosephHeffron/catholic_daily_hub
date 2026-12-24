@@ -6,7 +6,7 @@ import { wideNav } from './nav'
 test.beforeEach(async ({ page }) => {
   await page.clock.setFixedTime(new Date('2027-01-10T12:00:00-05:00'))
   await page.goto('/parishes')
-  await page.getByRole('link', { name: 'Cincinnati Mass & confession times' }).click()
+  await page.getByRole('link', { name: 'Mass & confession times table' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Mass and Confession Times')
 })
 
@@ -92,7 +92,45 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('139 churches')
+  await expect(status).toContainText('194 churches')
+})
+
+test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  await expect(region.locator('optgroup')).toHaveCount(2)
+  await expect(
+    region.locator('optgroup[label="Diocese of Covington"] option', {
+      hasText: 'Northern Kentucky',
+    }),
+  ).toHaveCount(1)
+  await region.selectOption('Northern Kentucky')
+  await expect(page.getByRole('status')).toContainText('55 churches')
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  await expect(page.getByRole('button', { name: /Cathedral Basilica/ }).first()).toBeVisible()
+  // Times from the diocese's directory are marked, in the table and in the church's details.
+  const savior = page.getByRole('button', { name: /Our Savior/ })
+  await expect(savior).toContainText('from the diocese’s directory')
+  await savior.click()
+  const dialog = page.getByRole('dialog', { name: 'Our Savior' })
+  await expect(dialog).toContainText('come from the Diocese of Covington’s 2027 directory')
+  await expect(dialog.getByRole('link', { name: 'Where these times are from' })).toHaveAttribute(
+    'href',
+    'https://covdio.org/diocesan-directory/',
+  )
+  // It has no website of its own, so there is no link that says so.
+  await expect(dialog.getByRole('link', { name: 'Parish website' })).toHaveCount(0)
+  await page.keyboard.press('Escape')
+  await page.locator('label', { hasText: /^Confession$/ }).click()
+  await expect(page.getByText('no working website of their own')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Our Savior' })).toHaveAttribute(
+    'href',
+    'https://covdio.org/diocesan-directory/',
+  )
+  await page.locator('label', { hasText: /^Mass$/ }).click()
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText('Covington, Newport, Florence, Maysville')).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
 })
 
 test.describe('near me', () => {
@@ -117,7 +155,18 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('139 churches')
+    await expect(status).toContainText('194 churches')
+  })
+
+  test('reaches across the river', async ({ page, context }) => {
+    // Downtown Cincinnati, a mile and a half from Covington's cathedral.
+    await context.setGeolocation({ latitude: 39.1, longitude: -84.512 })
+    await page.getByRole('button', { name: 'Near me' }).click()
+    await page.getByRole('combobox', { name: 'Within', exact: true }).selectOption('5')
+    await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+    await expect(page.getByRole('button', { name: /Cathedral Basilica/ }).first()).toBeVisible()
+    await expect(page.getByRole('button', { name: /Old St\. Mary’s/ }).first()).toBeVisible()
+    await expect(page.getByRole('button', { name: /Cynthiana/ })).toHaveCount(0)
   })
 })
 

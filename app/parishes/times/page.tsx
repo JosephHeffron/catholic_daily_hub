@@ -2,19 +2,29 @@ import Link from 'next/link'
 import PageHeader from '@/components/PageHeader'
 import TimesTable from '@/components/TimesTable'
 import data from '@/data/parishTimes.json'
-import type { TimesChurch } from '@/lib/parishes/timesTable'
+import { DIOCESES, type Region, type TimesChurch } from '@/lib/parishes/timesTable'
+
+const COVERS: Record<Region, string> = {
+  South: 'Cincinnati and its suburbs',
+  Central: 'Middletown, Hamilton and Mason',
+  Southeast: 'Clermont, Brown and nearby counties',
+  Southwest: 'Cincinnati’s West Side and Harrison',
+  Northeast: 'Dayton, Springfield and nearby counties',
+  Northwest: 'Troy, Sidney, Celina and nearby counties',
+  'Northern Kentucky': 'Covington, Newport, Florence, Maysville and nearby counties',
+}
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in the Archdiocese of Cincinnati: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Northern Kentucky and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {
   return (
     <section className="space-y-6">
       <PageHeader
-        eyebrow="Archdiocese of Cincinnati"
+        eyebrow="Cincinnati and nearby"
         title="Mass and Confession Times"
         aside={
           <Link className="btn-ghost" href="/parishes">
@@ -23,18 +33,48 @@ export default function ParishTimesPage() {
         }
       >
         <p>
-          The regular weekly times, read from each parish’s own website, in all six regions of the
-          archdiocese: South (Cincinnati and its suburbs), Central (Middletown, Hamilton and Mason),
-          Southeast (Clermont, Brown and nearby counties), Southwest (Cincinnati’s West Side and
-          Harrison), Northeast (Dayton, Springfield and nearby counties) and Northwest (Troy,
-          Sidney, Celina and nearby counties).
+          The regular weekly times, read from each parish’s own website or, where that gives none,
+          its diocese’s directory. Choose a region, or use “Near me” to look across all of them.
         </p>
+        <details className="mt-2 text-sm">
+          <summary className="cursor-pointer font-medium text-link">
+            What each region covers
+          </summary>
+          <dl className="mt-2 space-y-3">
+            {DIOCESES.map((d) => (
+              <div key={d.name}>
+                <dt className="font-semibold">{d.name}</dt>
+                <dd>
+                  <ul className="mt-1 list-disc space-y-1 pl-5">
+                    {d.regions.map((r) => (
+                      <li key={r}>
+                        {r}: {COVERS[r]}
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </details>
         <p className="mt-2 text-sm">
           Times change, above all around holy days, Christmas and Easter. Always confirm with the
           parish.
         </p>
       </PageHeader>
       <TimesTable churches={data as TimesChurch[]} />
+      <p className="text-xs text-muted">
+        Some church locations ©{' '}
+        <a
+          className="underline hover:no-underline"
+          href="https://www.openstreetmap.org/copyright"
+          target="_blank"
+          rel="noreferrer"
+        >
+          OpenStreetMap contributors
+        </a>
+        .
+      </p>
     </section>
   )
 }

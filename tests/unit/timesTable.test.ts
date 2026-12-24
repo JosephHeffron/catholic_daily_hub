@@ -4,7 +4,9 @@ import { cleanSchedule } from '@/lib/parishes/schema'
 import { DAYS } from '@/lib/parishes/days'
 import {
   buildTable,
+  DIOCESES,
   filterChurches,
+  hasOwnSite,
   hasTimesFor,
   isStale,
   REGIONS,
@@ -15,8 +17,19 @@ import data from '@/data/parishTimes.json'
 
 const CHURCHES = data as TimesChurch[]
 
-/** The archdiocese's churches are all within this distance of Dayton. */
-const DAYTON = { lat: 39.76, lon: -84.19 }
+/** Each diocese's churches here are all within so many miles of a central town. */
+const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number; miles: number }> =
+  {
+    // Dayton
+    'Archdiocese of Cincinnati': { lat: 39.76, lon: -84.19, miles: 90 },
+    // Falmouth
+    'Diocese of Covington': { lat: 38.68, lon: -84.33, miles: 60 },
+  }
+
+/** The dioceses whose own directory we may take times from, and where it is published. */
+const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>> = {
+  'Diocese of Covington': 'covdio.org',
+}
 
 describe('data/parishTimes.json', () => {
   it('gives every church an id, a place in the area and an http(s) website', () => {
@@ -25,9 +38,19 @@ describe('data/parishTimes.json', () => {
       expect(c.id, c.name).toMatch(/^[a-z0-9-]+$/)
       expect(c.name && c.town && c.address, c.id).toBeTruthy()
       expect(REGIONS, c.id).toContain(c.region)
-      expect(haversineMiles(DAYTON, c), c.id).toBeLessThan(90)
+      const area = AREA[DIOCESES.find((d) => ([...d.regions] as string[]).includes(c.region))!.name]
+      expect(haversineMiles(area, c), c.id).toBeLessThan(area.miles)
       expect(new URL(c.website).protocol, c.id).toMatch(/^https?:$/)
     }
+  })
+
+  it('lists each region under one diocese, and has churches in every region', () => {
+    expect(new Set(REGIONS).size).toBe(REGIONS.length)
+    for (const r of REGIONS)
+      expect(
+        CHURCHES.some((c) => c.region === r),
+        r,
+      ).toBe(true)
   })
 
   it('tells apart churches with the same name by their town', () => {
@@ -39,15 +62,18 @@ describe('data/parishTimes.json', () => {
     for (const c of CHURCHES) {
       if (c.masses?.length) {
         expect(new URL(c.source!).protocol, c.id).toMatch(/^https?:$/)
-        // The times come from the parish's own site.
+        // The times come from the parish's own site or, marked as such, its diocese's directory.
         const host = (u: string) => new URL(u).hostname.replace(/^www\./, '')
-        expect(host(c.source!), c.id).toBe(host(c.website))
+        const diocese = DIOCESES.find((d) => ([...d.regions] as string[]).includes(c.region))!.name
+        if (c.directory) expect(c.directory, c.id).toContain(diocese)
+        expect(host(c.source!), c.id).toBe(c.directory ? DIRECTORY_HOSTS[diocese] : host(c.website))
         if (c.confessionSource) expect(host(c.confessionSource), c.id).toBe(host(c.website))
         expect(c.checked, c.id).toMatch(/^20\d\d-\d\d-\d\d$/)
         expect(c.noTimes, c.id).toBeUndefined()
       } else {
-        expect(c.noTimes, c.id).toMatch(/^(blocked|unclear)$/)
+        expect(c.noTimes, c.id).toMatch(/^(blocked|unclear|nosite)$/)
         expect(c.confessions ?? [], c.id).toEqual([])
+        expect(c.directory, c.id).toBeUndefined()
       }
     }
   })
@@ -154,6 +180,19 @@ describe('filterChurches', () => {
     expect(ids({ near, miles: 5 })).toEqual(['Ann', 'Clare'])
     expect(ids({ near, miles: 100 })).toHaveLength(3)
     expect(ids({ near })).toHaveLength(3)
+  })
+})
+
+describe('hasOwnSite', () => {
+  it('is false only when the website is the diocese’s directory', () => {
+    const directory = 'Diocese of Covington’s 2027 directory'
+    const at = (o: Partial<TimesChurch>) => hasOwnSite(church('Site', o))
+    const dir = 'https://covdio.org/diocesan-directory/'
+    expect(at({})).toBe(true)
+    expect(at({ noTimes: 'blocked' })).toBe(true)
+    expect(at({ noTimes: 'nosite', website: dir })).toBe(false)
+    expect(at({ directory, source: dir })).toBe(true)
+    expect(at({ directory, source: dir, website: dir })).toBe(false)
   })
 })
 

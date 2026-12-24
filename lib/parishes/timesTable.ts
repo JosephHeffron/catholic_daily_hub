@@ -7,21 +7,22 @@ import { matchesName } from './listView'
 import type { Confession, Mass } from './schema'
 
 // The Mass and confession times table (/parishes/times), built from data/parishTimes.json:
-// times read from each parish's own website and saved with the page and the date checked.
+// times read from each parish's own website, or its diocese's directory where that gives none, and
+// saved with the page and the date checked.
 // Pure, and safe in client components (only types from schema.ts).
 
 export type Day = (typeof DAYS)[number]
 
-/** The archdiocese's own regions, as its parish map groups them. */
-export const REGIONS = [
-  'South',
-  'Central',
-  'Southeast',
-  'Southwest',
-  'Northeast',
-  'Northwest',
+/** Each diocese's regions, in the order the filter lists them. Cincinnati's are the archdiocese's own. */
+export const DIOCESES = [
+  {
+    name: 'Archdiocese of Cincinnati',
+    regions: ['South', 'Central', 'Southeast', 'Southwest', 'Northeast', 'Northwest'],
+  },
+  { name: 'Diocese of Covington', regions: ['Northern Kentucky'] },
 ] as const
-export type Region = (typeof REGIONS)[number]
+export type Region = (typeof DIOCESES)[number]['regions'][number]
+export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)
 
 export type TimesChurch = {
   id: string
@@ -33,8 +34,13 @@ export type TimesChurch = {
   lat: number
   lon: number
   website: string
-  /** The page on the parish's own site that the times came from. */
+  /** The page the times came from: on the parish's own site, unless `directory` is set. */
   source?: string
+  /**
+   * The diocese's directory the times came from, when the parish's own site gives none, such as
+   * "Diocese of Covington’s 2027 directory". The page then says so.
+   */
+  directory?: string
   /** The page the confession times came from, when it is another. */
   confessionSource?: string
   /** The day we read it, YYYY-MM-DD. */
@@ -43,8 +49,16 @@ export type TimesChurch = {
   confessions?: Confession[]
   confessionNote?: string
   note?: string
-  /** Why there are no times: the site refuses automated visits, or states none clearly. */
-  noTimes?: 'blocked' | 'unclear'
+  /**
+   * Why there are no times: the site refuses automated visits, states none clearly, or the
+   * church has no working site of its own (`website` is then the diocese's directory).
+   */
+  noTimes?: 'blocked' | 'unclear' | 'nosite'
+}
+
+/** False when `website` is only its diocese's directory, for want of a working site of its own. */
+export function hasOwnSite(church: TimesChurch): boolean {
+  return church.noTimes !== 'nosite' && !(church.directory && church.website === church.source)
 }
 
 export type TimesKind = 'mass' | 'confession'

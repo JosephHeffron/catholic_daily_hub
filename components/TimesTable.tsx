@@ -5,8 +5,10 @@ import { formatDate, formatTime } from '@/components/parishText'
 import { DAYS } from '@/lib/parishes/days'
 import {
   buildTable,
+  DIOCESES,
   filterChurches,
   hasTimesFor,
+  hasOwnSite,
   isStale,
   REGIONS,
   specialTimes,
@@ -138,10 +140,16 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
                 className={`${CONTROL} text-base text-fg`}
               >
                 <option value="all">All regions</option>
-                {regions.map((r) => (
-                  <option key={r} value={r}>
-                    {r}
-                  </option>
+                {DIOCESES.map((d) => (
+                  <optgroup key={d.name} label={d.name}>
+                    {regions
+                      .filter((r) => (d.regions as readonly Region[]).includes(r))
+                      .map((r) => (
+                        <option key={r} value={r}>
+                          {r}
+                        </option>
+                      ))}
+                  </optgroup>
                 ))}
               </select>
             </label>
@@ -278,10 +286,12 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
           </h2>
           <p className="text-sm text-soft">
             {kind === 'mass'
-              ? missing.some((c) => c.noTimes === 'unclear')
+              ? missing.some((c) => c.noTimes !== 'blocked')
                 ? 'Some of these parishes’ websites don’t allow automated reading, and for others we found no weekly schedule to go by. Please check with the parish.'
                 : 'These parishes’ websites don’t allow automated reading, so we have no times for them. Please check with the parish.'
               : 'We couldn’t find a weekly confession time for these churches. Please check with the parish.'}
+            {missing.some((c) => !hasOwnSite(c)) &&
+              ' A few have no working website of their own, so their links go to their diocese’s parish directory.'}
           </p>
           <ul className="grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
             {missing.map((c) => (
@@ -348,6 +358,9 @@ function Entry({ entry, onOpen }: { entry: TableEntry; onOpen: () => void }) {
       <span className="block text-muted">{church.town}</span>
       {marks.some(Boolean) && (
         <span className="block text-xs text-soft">{marks.filter(Boolean).join(' · ')}</span>
+      )}
+      {church.directory && (
+        <span className="block text-xs text-soft">from the diocese’s directory</span>
       )}
     </button>
   )
@@ -420,16 +433,26 @@ function ChurchDetails({
       />
       {church.confessionNote && <p className="text-sm">{church.confessionNote}</p>}
       {church.note && <p className="text-sm">{church.note}</p>}
+      {church.directory && (
+        <p className="text-sm">
+          These times come from the {church.directory}, not the parish’s website, so they may be out
+          of date.
+        </p>
+      )}
       <p className="text-sm">
-        <a
-          className="text-link underline hover:no-underline"
-          href={church.website}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Parish website
-        </a>{' '}
-        ·{' '}
+        {hasOwnSite(church) && (
+          <>
+            <a
+              className="text-link underline hover:no-underline"
+              href={church.website}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Parish website
+            </a>{' '}
+            ·{' '}
+          </>
+        )}
         <a
           className="text-link underline hover:no-underline"
           href={church.source}
