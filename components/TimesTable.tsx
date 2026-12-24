@@ -278,7 +278,9 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
           </h2>
           <p className="text-sm text-soft">
             {kind === 'mass'
-              ? 'These parishes’ websites don’t allow automated reading, so we have no times for them. Please check with the parish.'
+              ? missing.some((c) => c.noTimes === 'unclear')
+                ? 'Some of these parishes’ websites don’t allow automated reading, and for others we found no weekly schedule to go by. Please check with the parish.'
+                : 'These parishes’ websites don’t allow automated reading, so we have no times for them. Please check with the parish.'
               : 'We couldn’t find a weekly confession time for these churches. Please check with the parish.'}
           </p>
           <ul className="grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2 lg:grid-cols-3">

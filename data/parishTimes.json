@@ -3623,5 +3623,725 @@
     "lon": -84.2181,
     "website": "https://saintmarymagdalene.org/",
     "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-north-bend",
+    "name": "St. Joseph",
+    "town": "North Bend",
+    "region": "Southwest",
+    "address": "25 E Harrison Ave, North Bend, OH 45052",
+    "lat": 39.1528,
+    "lon": -84.7463,
+    "website": "https://divinemercyfam.org/",
+    "source": "https://divinemercyfam.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "15:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "14:30"
+      }
+    ],
+    "note": "Read from the parish calendar for the weeks after January 4, 2027."
+  },
+  {
+    "id": "visitation-green-township",
+    "name": "Our Lady of the Visitation",
+    "town": "Green Township",
+    "region": "Southwest",
+    "address": "3172 South Rd, Cincinnati, OH 45248",
+    "lat": 39.1464,
+    "lon": -84.6681,
+    "website": "https://divinemercyfam.org/",
+    "source": "https://divinemercyfam.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ],
+    "note": "Read from the parish calendar for the weeks after January 4, 2027."
+  },
+  {
+    "id": "st-jude",
+    "name": "St. Jude",
+    "town": "Bridgetown",
+    "region": "Southwest",
+    "address": "5924 Bridgetown Rd, Cincinnati, OH 45248",
+    "lat": 39.1599,
+    "lon": -84.6441,
+    "website": "https://divinemercyfam.org/",
+    "source": "https://divinemercyfam.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "note": "Read from the parish calendar for the weeks after January 4, 2027."
+  },
+  {
+    "id": "st-john-harrison",
+    "name": "St. John the Baptist",
+    "town": "Harrison",
+    "region": "Southwest",
+    "address": "10010 Carolina Trace Rd, Harrison, OH 45030",
+    "lat": 39.2604,
+    "lon": -84.7867,
+    "website": "https://stjb.net/",
+    "source": "https://stjb.net/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:15",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "09:00"
+      }
+    ],
+    "confessionNote": "Also on Tuesdays after the 7:30 AM Mass."
+  },
+  {
+    "id": "our-lady-of-victory",
+    "name": "Our Lady of Victory",
+    "town": "Delhi Township",
+    "region": "Southwest",
+    "address": "810 Neeb Rd, Cincinnati, OH 45233",
+    "lat": 39.1088,
+    "lon": -84.6352,
+    "website": "https://www.olvdelhi.org/",
+    "source": "https://www.olvdelhi.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "19:30",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-aloysius-on-the-ohio",
+    "name": "St. Aloysius on the Ohio",
+    "town": "Sayler Park",
+    "region": "Southwest",
+    "address": "6218 Portage St, Cincinnati, OH 45233",
+    "lat": 39.1055,
+    "lon": -84.6844,
+    "website": "https://www.stalsontheohio.org/",
+    "source": "https://www.stalsontheohio.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-simon",
+    "name": "St. Simon the Apostle",
+    "town": "Delhi Township",
+    "region": "Southwest",
+    "address": "825 Pontius Rd, Cincinnati, OH 45233",
+    "lat": 39.1108,
+    "lon": -84.6638,
+    "website": "http://stsimonparish.org/",
+    "source": "http://stsimonparish.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "The parish’s page dates this schedule to 2021, so check it first."
+  },
+  {
+    "id": "st-dominic",
+    "name": "St. Dominic",
+    "town": "Delhi Township",
+    "region": "Southwest",
+    "address": "4551 Delhi Pike, Cincinnati, OH 45238",
+    "lat": 39.0939,
+    "lon": -84.6005,
+    "website": "https://stdominicdelhi.org/",
+    "source": "https://stdominicdelhi.org/Worship/Mass-Schedule",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "09:30"
+      }
+    ],
+    "confessionSource": "https://stdominicdelhi.org/Worship/Sacraments/Reconciliation"
+  },
+  {
+    "id": "st-ignatius-loyola",
+    "name": "St. Ignatius of Loyola",
+    "town": "Monfort Heights",
+    "region": "Southwest",
+    "address": "5222 N Bend Rd, Cincinnati, OH 45247",
+    "lat": 39.1825,
+    "lon": -84.6032,
+    "website": "https://sainti.org/church/",
+    "source": "https://sainti.org/church/worship-sacraments/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionNote": "Also Tuesday to Friday after the 7:00 AM Mass."
+  },
+  {
+    "id": "st-lawrence",
+    "name": "St. Lawrence",
+    "town": "Price Hill",
+    "region": "Southwest",
+    "address": "3680 Warsaw Ave, Cincinnati, OH 45205",
+    "lat": 39.1116,
+    "lon": -84.5732,
+    "website": "https://stlawrenceparish.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "resurrection-price-hill",
+    "name": "Resurrection of Our Lord",
+    "town": "Price Hill",
+    "region": "Southwest",
+    "address": "1750 1st Ave, Cincinnati, OH 45205",
+    "lat": 39.1216,
+    "lon": -84.5782,
+    "website": "https://catholicaoc.org/beacons-of-light/parish-families/southwest-deanery-family-4-updated",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-vincent-de-paul",
+    "name": "St. Vincent de Paul",
+    "town": "Riverside",
+    "region": "Southwest",
+    "address": "4026 River Rd, Cincinnati, OH 45204",
+    "lat": 39.077,
+    "lon": -84.6093,
+    "website": "https://catholicaoc.org/beacons-of-light/parish-families/southwest-deanery-family-3-updated",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-teresa-of-avila",
+    "name": "St. Teresa of Avila",
+    "town": "Price Hill",
+    "region": "Southwest",
+    "address": "1175 Overlook Ave, Cincinnati, OH 45238",
+    "lat": 39.1172,
+    "lon": -84.5989,
+    "website": "http://www.stteresa-avila.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-william",
+    "name": "St. William",
+    "town": "Price Hill",
+    "region": "Southwest",
+    "address": "4108 W 8th St, Cincinnati, OH 45205",
+    "lat": 39.1076,
+    "lon": -84.5863,
+    "website": "http://saintwilliam.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-white-oak",
+    "name": "St. James the Greater",
+    "town": "White Oak",
+    "region": "Southwest",
+    "address": "3565 Hubble Rd, Cincinnati, OH 45247",
+    "lat": 39.2039,
+    "lon": -84.6013,
+    "website": "http://www.stjameswhiteoak.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-groesbeck",
+    "name": "St. Ann",
+    "town": "Groesbeck",
+    "region": "Southwest",
+    "address": "2900 Galbraith Rd, Cincinnati, OH 45239",
+    "lat": 39.2207,
+    "lon": -84.5826,
+    "website": "http://www.saintannparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-margaret-mary",
+    "name": "St. Margaret Mary",
+    "town": "North College Hill",
+    "region": "Southwest",
+    "address": "1830 Galbraith Rd, North College Hill, OH 45239",
+    "lat": 39.2184,
+    "lon": -84.5556,
+    "website": "https://stmargaretmaryparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard-taylor-creek",
+    "name": "St. Bernard of Clairvaux",
+    "town": "Taylor Creek",
+    "region": "Southwest",
+    "address": "7130 Harrison Ave, Cincinnati, OH 45247",
+    "lat": 39.2138,
+    "lon": -84.6754,
+    "website": "http://stbernardtc.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-dry-ridge",
+    "name": "St. John the Baptist",
+    "town": "Dry Ridge",
+    "region": "Southwest",
+    "address": "5361 Dry Ridge Rd, Cincinnati, OH 45252",
+    "lat": 39.2607,
+    "lon": -84.62,
+    "website": "https://theblessedtrinityfamily.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "corpus-christi",
+    "name": "Corpus Christi",
+    "town": "New Burlington",
+    "region": "Southwest",
+    "address": "2014 Springdale Rd, Cincinnati, OH 45231",
+    "lat": 39.2611,
+    "lon": -84.5586,
+    "website": "https://theblessedtrinityfamily.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-neumann",
+    "name": "St. John Neumann",
+    "town": "Cincinnati",
+    "region": "Southwest",
+    "address": "12191 Mill Rd, Cincinnati, OH 45240",
+    "lat": 39.3054,
+    "lon": -84.5433,
+    "website": "https://theblessedtrinityfamily.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-lourdes",
+    "name": "Our Lady of Lourdes",
+    "town": "Westwood",
+    "region": "Southwest",
+    "address": "2832 Rosebud Drive, Cincinnati 45238",
+    "lat": 39.1376,
+    "lon": -84.6173,
+    "website": "http://lourdes.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martin-of-tours",
+    "name": "St. Martin of Tours",
+    "town": "Cheviot",
+    "region": "Southwest",
+    "address": "3720 St Martins Pl, Cincinnati, OH 45211",
+    "lat": 39.1539,
+    "lon": -84.6128,
+    "website": "http://saintmartin.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-aloysius-gonzaga",
+    "name": "St. Aloysius Gonzaga",
+    "town": "Bridgetown",
+    "region": "Southwest",
+    "address": "4366 Bridgetown Rd, Cincinnati, OH 45211",
+    "lat": 39.1582,
+    "lon": -84.6237,
+    "website": "https://www.stalsbridgetown.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-catharine-of-siena",
+    "name": "St. Catharine of Siena",
+    "town": "Westwood",
+    "region": "Southwest",
+    "address": "2848 Fischer Pl, Cincinnati, OH 45211",
+    "lat": 39.1465,
+    "lon": -84.5919,
+    "website": "https://stcathos.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-antoninus",
+    "name": "St. Antoninus",
+    "town": "Cincinnati",
+    "region": "Southwest",
+    "address": "1500 Linneman Road, Cincinnati, Ohio 45238",
+    "lat": 39.1228,
+    "lon": -84.6233,
+    "website": "https://saintantoninus.org/",
+    "noTimes": "blocked"
   }
 ]

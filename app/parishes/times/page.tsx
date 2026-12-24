@@ -25,7 +25,8 @@ export default function ParishTimesPage() {
         <p>
           The regular weekly times, read from each parish’s own website. We are adding the
           archdiocese region by region. So far: South (Cincinnati and its suburbs), Central
-          (Middletown, Hamilton and Mason) and Southeast (Clermont, Brown and nearby counties).
+          (Middletown, Hamilton and Mason), Southeast (Clermont, Brown and nearby counties) and
+          Southwest (Cincinnati’s West Side and Harrison).
         </p>
         <p className="mt-2 text-sm">
           Times change, above all around holy days, Christmas and Easter. Always confirm with the

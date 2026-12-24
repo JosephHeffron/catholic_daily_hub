@@ -298,7 +298,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24.md`): the 
   - `/parishes/times`, from our own saved table: 27 of the region's 46 churches have times, each from the parish's own website with the page and the date checked. The other 19 are listed with a link, because their websites refuse automated visits.
 - [x] **Unit 114 — Central and Southeast regions.** (M)
   - 28 of their 43 churches have times: 10 of 19 in Central and 18 of 24 in Southeast. The other 15 are listed with a link. The region filter now shows, starting on the South.
-- [ ] **Unit 115 — Southwest region.** (M)
+- [x] **Unit 115 — Southwest region.** (M)
+  - 9 of its 26 churches have times. Of the other 17, 14 have websites that refuse automated visits, and 3 have no weekly schedule on a site of their own.
 - [ ] **Unit 116 — Northeast region.** (M)
 - [ ] **Unit 117 — Northwest region.** (M)
 
