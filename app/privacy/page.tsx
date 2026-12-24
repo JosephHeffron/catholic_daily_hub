@@ -9,13 +9,41 @@ export default function PrivacyPage() {
         <p>
           We do not sell your personal data. Limited analytics (Vercel Analytics) may be used to
           understand usage patterns in aggregate. Any preferences are stored locally in your browser
-          when possible.
+          when possible. Our server keeps details about you only if you make an account.
         </p>
         <p>
           If you install the PWA and enable reminders (e.g., Angelus), notifications are scheduled
           on your device when supported. No personal data is transmitted to third parties for this
           feature.
         </p>
+        <h2>Accounts</h2>
+        <p>
+          You don&apos;t need an account: every page works without one. If you make one, we keep
+          your username, your email address, your password in a scrambled form that nobody can read
+          back, and the day you joined. Accounts are for people aged 13 or older.
+        </p>
+        <ul>
+          <li>
+            Only the person who runs this site can see your email address. It is used to send you a
+            temporary password if you forget yours, and for nothing else.
+          </li>
+          <li>
+            Your username can be shown to other visitors beside anything you choose to publish.
+          </li>
+          <li>
+            One cookie keeps you signed in for up to 30 days. It isn&apos;t used to follow you. To
+            stop people guessing passwords, we count sign-in tries by IP address; each count expires
+            within a day.
+          </li>
+          <li>
+            Account data is stored with Upstash, the database service this site runs on. We
+            don&apos;t share it with anyone else.
+          </li>
+          <li>
+            You can delete your account at any time on your account page. That removes your
+            username, email address and everything kept with your account.
+          </li>
+        </ul>
         <h2>Parish finder</h2>
         <p>
           If you choose &ldquo;Use my location&rdquo;, your browser asks first. The location is

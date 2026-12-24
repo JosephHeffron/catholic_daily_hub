@@ -1,0 +1,17 @@
+import OwnerPanel from '@/components/OwnerPanel'
+import PageHeader from '@/components/PageHeader'
+
+export const metadata = {
+  title: 'Owner — Catholic Daily Hub',
+  robots: { index: false },
+}
+
+// Static and empty: /api/owner answers only the owner (OWNER_USERNAME), who sees the rest.
+export default function OwnerPage() {
+  return (
+    <div className="mx-auto max-w-3xl">
+      <PageHeader eyebrow="For the owner" title="Owner Page" />
+      <OwnerPanel />
+    </div>
+  )
+}

@@ -38,6 +38,8 @@ const pages = [
   '/privacy',
   '/terms',
   '/offline',
+  '/account',
+  '/owner',
 ]
 
 // Both colour schemes: the theme (lib/theme.ts) follows prefers-color-scheme. Reduced motion
