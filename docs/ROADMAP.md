@@ -305,6 +305,17 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24.md`): the 
 - [x] **Unit 117 — Northwest region.** (M)
   - 36 of its 44 churches have times. Of the other 8, 6 have websites that refuse automated visits, and 2 share a website whose security certificate has expired. Immaculate Conception, Bradford, is left out: its family's schedule gives it no Masses. This completes the archdiocese: 139 of 202 churches have times.
 
+## Phase 12 — Times for the surrounding areas
+
+Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-surrounding-areas.md`): the same table for the cities and areas around the archdiocese, on the same page, with the regions grouped by diocese.
+
+- [x] **Unit 118 — Northern Kentucky.** (M)
+  - The Diocese of Covington: 33 of its 55 churches have times, and the region filter is grouped by diocese. Of the other 22, 7 have websites that refuse automated visits, 9 have a website that is down, has an expired certificate or states no schedule, and 6 have no working website of their own, so they link to the diocese's directory.
+- [ ] **Unit 119 — Southeast Indiana.** (M)
+  - Batesville, Lawrenceburg, Aurora, Brookville and nearby towns, in the Archdiocese of Indianapolis.
+- [ ] **Unit 120 — Columbus and its suburbs.** (L)
+- [ ] **Unit 121 — The rest of the Diocese of Columbus.** (L)
+
 ## Not planned yet
 
 Each of these has a free version that stores nothing about visitors on our side. None is approved yet; the owner decides.

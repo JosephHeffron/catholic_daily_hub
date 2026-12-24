@@ -5,6 +5,7 @@ import { formatDate, formatTime } from '@/components/parishText'
 import { DAYS } from '@/lib/parishes/days'
 import {
   buildTable,
+  DIOCESES,
   filterChurches,
   hasTimesFor,
   isStale,
@@ -138,10 +139,16 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
                 className={`${CONTROL} text-base text-fg`}
               >
                 <option value="all">All regions</option>
-                {regions.map((r) => (
-                  <option key={r} value={r}>
-                    {r}
-                  </option>
+                {DIOCESES.map((d) => (
+                  <optgroup key={d.name} label={d.name}>
+                    {regions
+                      .filter((r) => (d.regions as readonly Region[]).includes(r))
+                      .map((r) => (
+                        <option key={r} value={r}>
+                          {r}
+                        </option>
+                      ))}
+                  </optgroup>
                 ))}
               </select>
             </label>
@@ -278,10 +285,12 @@ export default function TimesTable({ churches }: { churches: TimesChurch[] }) {
           </h2>
           <p className="text-sm text-soft">
             {kind === 'mass'
-              ? missing.some((c) => c.noTimes === 'unclear')
+              ? missing.some((c) => c.noTimes !== 'blocked')
                 ? 'Some of these parishes’ websites don’t allow automated reading, and for others we found no weekly schedule to go by. Please check with the parish.'
                 : 'These parishes’ websites don’t allow automated reading, so we have no times for them. Please check with the parish.'
               : 'We couldn’t find a weekly confession time for these churches. Please check with the parish.'}
+            {missing.some((c) => c.noTimes === 'nosite') &&
+              ' A few have no working website of their own, so their links go to their diocese’s parish directory.'}
           </p>
           <ul className="grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2 lg:grid-cols-3">
             {missing.map((c) => (

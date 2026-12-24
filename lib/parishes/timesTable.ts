@@ -12,16 +12,16 @@ import type { Confession, Mass } from './schema'
 
 export type Day = (typeof DAYS)[number]
 
-/** The archdiocese's own regions, as its parish map groups them. */
-export const REGIONS = [
-  'South',
-  'Central',
-  'Southeast',
-  'Southwest',
-  'Northeast',
-  'Northwest',
+/** Each diocese's regions, in the order the filter lists them. Cincinnati's are the archdiocese's own. */
+export const DIOCESES = [
+  {
+    name: 'Archdiocese of Cincinnati',
+    regions: ['South', 'Central', 'Southeast', 'Southwest', 'Northeast', 'Northwest'],
+  },
+  { name: 'Diocese of Covington', regions: ['Northern Kentucky'] },
 ] as const
-export type Region = (typeof REGIONS)[number]
+export type Region = (typeof DIOCESES)[number]['regions'][number]
+export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)
 
 export type TimesChurch = {
   id: string
@@ -43,8 +43,11 @@ export type TimesChurch = {
   confessions?: Confession[]
   confessionNote?: string
   note?: string
-  /** Why there are no times: the site refuses automated visits, or states none clearly. */
-  noTimes?: 'blocked' | 'unclear'
+  /**
+   * Why there are no times: the site refuses automated visits, states none clearly, or the
+   * church has no working site of its own (`website` is then the diocese's directory).
+   */
+  noTimes?: 'blocked' | 'unclear' | 'nosite'
 }
 
 export type TimesKind = 'mass' | 'confession'

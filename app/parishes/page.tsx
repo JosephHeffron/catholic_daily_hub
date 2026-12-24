@@ -16,7 +16,7 @@ export default function ParishesPage() {
         title="Find a Parish"
         aside={
           <Link className="btn-ghost" href="/parishes/times">
-            Cincinnati Mass & confession times
+            Mass & confession times table
           </Link>
         }
       >

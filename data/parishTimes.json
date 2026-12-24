@@ -8284,5 +8284,2504 @@
     "lon": -84.369,
     "website": "https://catholicaoc.org/beacons-of-light/parish-families/northwest-deanery-family-7-updated",
     "noTimes": "unclear"
+  },
+  {
+    "id": "cathedral-basilica-assumption",
+    "name": "Cathedral Basilica of the Assumption",
+    "town": "Covington, KY",
+    "region": "Northern Kentucky",
+    "address": "1130 Madison Ave, Covington, KY 41011",
+    "lat": 39.0779,
+    "lon": -84.5086,
+    "website": "https://covcathedral.com/",
+    "source": "https://covcathedral.com/sacraments-liturgies/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-fort-wright",
+    "name": "St. Agnes",
+    "town": "Fort Wright",
+    "region": "Northern Kentucky",
+    "address": "1680 Dixie Hwy, Fort Wright, KY 41011",
+    "lat": 39.064,
+    "lon": -84.5347,
+    "website": "https://saintagnes.com/",
+    "source": "https://saintagnes.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-walton",
+    "name": "All Saints",
+    "town": "Walton",
+    "region": "Northern Kentucky",
+    "address": "62 Needmore St, Walton, KY 41094",
+    "lat": 38.86,
+    "lon": -84.6156,
+    "website": "https://www.allsaintswalton.com/",
+    "source": "https://www.allsaintswalton.com/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "20:00",
+        "note": "second Monday"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-taylor-mill",
+    "name": "St. Anthony",
+    "town": "Taylor Mill",
+    "region": "Northern Kentucky",
+    "address": "485 Grand Ave, Taylor Mill, KY 41015",
+    "lat": 39.0344,
+    "lon": -84.505,
+    "website": "https://www.saintanthonytaylormill.org/",
+    "source": "https://www.saintanthonytaylormill.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-covington",
+    "name": "St. Augustine",
+    "town": "Covington, KY",
+    "region": "Northern Kentucky",
+    "address": "413 W 19th St, Covington, KY 41014",
+    "lat": 39.0655,
+    "lon": -84.5123,
+    "website": "https://www.staugustines.net/",
+    "source": "https://www.staugustines.net/copy-of-sacraments",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-barbara-erlanger",
+    "name": "St. Barbara",
+    "town": "Erlanger",
+    "region": "Northern Kentucky",
+    "address": "4042 Turkeyfoot Rd, Erlanger, KY 41018",
+    "lat": 38.9727,
+    "lon": -84.5967,
+    "website": "https://www.stbarbaraky.org/",
+    "source": "https://www.stbarbaraky.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      }
+    ],
+    "note": "On Mondays at 10:00 AM there is a Communion service, not a Mass."
+  },
+  {
+    "id": "divine-mercy-bellevue",
+    "name": "Divine Mercy",
+    "town": "Bellevue",
+    "region": "Northern Kentucky",
+    "address": "318 Division St, Bellevue, KY 41073",
+    "lat": 39.1037,
+    "lon": -84.4812,
+    "website": "https://dmsbcatholic.com/",
+    "source": "https://dmsbcatholic.com/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:45",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "10:50"
+      },
+      {
+        "day": "Monday",
+        "start": "18:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:15",
+        "end": "17:35"
+      }
+    ],
+    "confessionNote": "On weekdays the church is locked at 6:10 PM."
+  },
+  {
+    "id": "st-bernard-dayton-ky",
+    "name": "St. Bernard",
+    "town": "Dayton, KY",
+    "region": "Northern Kentucky",
+    "address": "401 Berry St, Dayton, KY 41074",
+    "lat": 39.1149,
+    "lon": -84.4723,
+    "website": "https://dmsbcatholic.com/",
+    "source": "https://dmsbcatholic.com/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:05"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "blessed-sacrament-fort-mitchell",
+    "name": "Blessed Sacrament",
+    "town": "Fort Mitchell",
+    "region": "Northern Kentucky",
+    "address": "2409 Dixie Hwy, Fort Mitchell, KY 41017",
+    "lat": 39.0389,
+    "lon": -84.557,
+    "website": "https://www.bscky.org/",
+    "source": "https://www.bscky.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "10:30",
+        "note": "before the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.bscky.org/sacraments"
+  },
+  {
+    "id": "sts-boniface-and-james",
+    "name": "Sts. Boniface and James",
+    "town": "Ludlow",
+    "region": "Northern Kentucky",
+    "address": "304 Oak St, Ludlow, KY 41016",
+    "lat": 39.0928,
+    "lon": -84.5481,
+    "website": "https://www.bonifaceandjames.org/",
+    "source": "https://www.bonifaceandjames.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "note": "Weekday Mass is in the day chapel, at the end of the driveway between the church and the rectory."
+  },
+  {
+    "id": "st-catherine-of-siena-fort-thomas",
+    "name": "St. Catherine of Siena",
+    "town": "Fort Thomas",
+    "region": "Northern Kentucky",
+    "address": "1803 N Fort Thomas Ave, Fort Thomas, KY 41075",
+    "lat": 39.0978,
+    "lon": -84.4501,
+    "website": "https://www.stcky.org/",
+    "source": "https://www.stcky.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:30"
+      }
+    ],
+    "confessionNote": "Also after the 8:00 AM Mass on Saturdays.",
+    "note": "Another page of the parish site gives Friday Mass as 8:30 AM, or 8:00 AM in summer."
+  },
+  {
+    "id": "st-cecilia-independence",
+    "name": "St. Cecilia",
+    "town": "Independence",
+    "region": "Northern Kentucky",
+    "address": "5313 Madison Pike, Independence, KY 41051",
+    "lat": 38.9405,
+    "lon": -84.5447,
+    "website": "https://stceciliaky.org/",
+    "source": "https://stceciliaky.org/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "st-edward-cynthiana",
+    "name": "St. Edward",
+    "town": "Cynthiana",
+    "region": "Northern Kentucky",
+    "address": "107 N Walnut St, Cynthiana, KY 41031",
+    "lat": 38.3909,
+    "lon": -84.2958,
+    "website": "https://www.stedwardky.org/",
+    "source": "https://www.stedwardky.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-falmouth",
+    "name": "St. Francis Xavier",
+    "town": "Falmouth",
+    "region": "Northern Kentucky",
+    "address": "202 W 2nd St, Falmouth, KY 41040",
+    "lat": 38.6784,
+    "lon": -84.3306,
+    "website": "https://stxfalmouth.com/",
+    "source": "https://stxfalmouth.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-henry-elsmere",
+    "name": "St. Henry",
+    "town": "Elsmere",
+    "region": "Northern Kentucky",
+    "address": "3813 Dixie Hwy, Elsmere, KY 41018",
+    "lat": 39.0141,
+    "lon": -84.6047,
+    "website": "https://www.sthenrychurch.net/",
+    "source": "https://www.sthenrychurch.net/liturgy-schedule/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-latonia",
+    "name": "Holy Cross",
+    "town": "Latonia",
+    "region": "Northern Kentucky",
+    "address": "3612 Church St, Covington, KY 41015",
+    "lat": 39.0485,
+    "lon": -84.5018,
+    "website": "https://holycrosscov.org/",
+    "source": "https://holycrosscov.org/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "21:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Friday",
+        "start": "20:00",
+        "end": "20:45",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-newport",
+    "name": "Holy Spirit",
+    "town": "Newport, KY",
+    "region": "Northern Kentucky",
+    "address": "825 Washington Ave, Newport, KY 41071",
+    "lat": 39.0906,
+    "lon": -84.4885,
+    "website": "https://www.holyspiritnky.org/",
+    "source": "https://www.holyspiritnky.org/mass-times.html",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-carrollton",
+    "name": "St. John the Evangelist",
+    "town": "Carrollton",
+    "region": "Northern Kentucky",
+    "address": "503 5th St, Carrollton, KY 41008",
+    "lat": 38.6771,
+    "lon": -85.1793,
+    "website": "https://stjohncarrollton.org/",
+    "source": "https://stjohncarrollton.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "There is also a Spanish Mass on Sundays; the website’s time for it is unclear, so ask the parish."
+  },
+  {
+    "id": "transfiguration-perry-park",
+    "name": "Transfiguration of Our Lord",
+    "town": "Perry Park",
+    "region": "Northern Kentucky",
+    "address": "260 Inverness Rd, Perry Park, KY 40363",
+    "lat": 38.5445,
+    "lon": -85.0056,
+    "website": "https://transfigurationpp.org/",
+    "source": "https://transfigurationpp.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:15",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-cold-spring",
+    "name": "St. Joseph",
+    "town": "Cold Spring",
+    "region": "Northern Kentucky",
+    "address": "4011 Alexandria Pike, Cold Spring, KY 41076",
+    "lat": 39.023,
+    "lon": -84.4414,
+    "website": "https://stjosephcoldspring.com/church/",
+    "source": "https://stjosephcoldspring.com/church/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-crescent-springs",
+    "name": "St. Joseph",
+    "town": "Crescent Springs",
+    "region": "Northern Kentucky",
+    "address": "2470 Lorraine Ct, Crescent Springs, KY 41017",
+    "lat": 39.0525,
+    "lon": -84.5812,
+    "website": "https://www.stjosephcrescent.com/",
+    "source": "https://www.stjosephcrescent.com/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30"
+      }
+    ],
+    "note": "The website gives no weekday Mass times; see the bulletin."
+  },
+  {
+    "id": "mary-queen-of-heaven-erlanger",
+    "name": "Mary, Queen of Heaven",
+    "town": "Erlanger",
+    "region": "Northern Kentucky",
+    "address": "1150 Donaldson Rd, Erlanger, KY 41018",
+    "lat": 39.0355,
+    "lon": -84.6285,
+    "website": "https://mqhparish.com/",
+    "source": "https://mqhparish.com/mass-schedules/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://mqhparish.com/sacraments/reconciliation/",
+    "note": "Fridays in the school year may be at 8:30 AM instead; check with the parish."
+  },
+  {
+    "id": "st-matthew-kenton",
+    "name": "St. Matthew",
+    "town": "Kenton",
+    "region": "Northern Kentucky",
+    "address": "13782 Decoursey Pike, Morning View, KY 41063",
+    "lat": 38.8755,
+    "lon": -84.4522,
+    "website": "https://stmatthewskenton.org/",
+    "source": "https://stmatthewskenton.org/mass-times",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "mother-of-god-covington",
+    "name": "Mother of God",
+    "town": "Covington, KY",
+    "region": "Northern Kentucky",
+    "address": "119 W 6th St, Covington, KY 41011",
+    "lat": 39.0843,
+    "lon": -84.5123,
+    "website": "https://www.mother-of-god.org/",
+    "source": "https://www.mother-of-god.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "ASL interpreted"
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ],
+    "confessionSource": "https://www.mother-of-god.org/sacraments-amp-worship"
+  },
+  {
+    "id": "our-lady-of-lourdes-park-hills",
+    "name": "Our Lady of Lourdes",
+    "town": "Park Hills",
+    "region": "Northern Kentucky",
+    "address": "1101 Amsterdam Rd, Park Hills, KY 41011",
+    "lat": 39.0715,
+    "lon": -84.5324,
+    "website": "https://www.ololparish.org/",
+    "source": "https://www.ololparish.org/mass-times/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "1st/3rd/5th of the month"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Generally in the 30 minutes before each Mass.",
+    "note": "The diocese’s Latin Mass parish. It asks visitors to check the bulletin for weekday times."
+  },
+  {
+    "id": "st-patrick-taylor-mill",
+    "name": "St. Patrick",
+    "town": "Taylor Mill",
+    "region": "Northern Kentucky",
+    "address": "3285 Mills Rd, Taylor Mill, KY 41015",
+    "lat": 38.9476,
+    "lon": -84.4993,
+    "website": "https://www.stpatrickchurch.us/",
+    "source": "https://www.stpatrickchurch.us/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:35",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:35",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:35",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:35",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "12:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-florence",
+    "name": "St. Paul",
+    "town": "Florence",
+    "region": "Northern Kentucky",
+    "address": "7301 Dixie Hwy, Florence, KY 41042",
+    "lat": 38.9976,
+    "lon": -84.6261,
+    "website": "https://stpaulnky.org/",
+    "source": "https://stpaulnky.org/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "sts-peter-and-paul-california",
+    "name": "Sts. Peter and Paul",
+    "town": "California, KY",
+    "region": "Northern Kentucky",
+    "address": "2162 California Cross Rd, California, KY 41007",
+    "lat": 38.8758,
+    "lon": -84.3146,
+    "website": "https://parish.stspp.com/",
+    "source": "https://parish.stspp.com/mass-sacraments",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-philip-melbourne",
+    "name": "St. Philip",
+    "town": "Melbourne",
+    "region": "Northern Kentucky",
+    "address": "5746 Mary Ingles Hwy, Melbourne, KY 41059",
+    "lat": 39.0294,
+    "lon": -84.3616,
+    "website": "https://sites.google.com/a/stphilipky.org/stphilip/st-philip-parish",
+    "source": "https://sites.google.com/a/stphilipky.org/stphilip/st-philip-parish",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://sites.google.com/a/stphilipky.org/stphilip/st-philip-parish/sacraments"
+  },
+  {
+    "id": "st-pius-x-edgewood",
+    "name": "St. Pius X",
+    "town": "Edgewood",
+    "region": "Northern Kentucky",
+    "address": "348 Dudley Rd, Edgewood, KY 41017",
+    "lat": 39.0089,
+    "lon": -84.5675,
+    "website": "https://parish.stpiusx.com/",
+    "source": "https://parish.stpiusx.com/worship",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-therese-southgate",
+    "name": "St. Therese",
+    "town": "Southgate",
+    "region": "Northern Kentucky",
+    "address": "11 Temple Pl, Southgate, KY 41071",
+    "lat": 39.0713,
+    "lon": -84.4705,
+    "website": "https://www.sainttherese.ws/",
+    "source": "https://www.sainttherese.ws/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.sainttherese.ws/embrace-the-faith/sacraments/reconciliation",
+    "confessionNote": "Also after the 8:15 AM Mass on the first Saturday of the month.",
+    "note": "For weekday Masses the parish asks visitors to see its bulletin."
+  },
+  {
+    "id": "st-timothy-union",
+    "name": "St. Timothy",
+    "town": "Union",
+    "region": "Northern Kentucky",
+    "address": "10272 US Highway 42, Union, KY 41091",
+    "lat": 38.9383,
+    "lon": -84.6758,
+    "website": "https://saint-timothy.org/",
+    "source": "https://saint-timothy.org/masses/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "20:00",
+        "note": "first Tuesday, except June and July"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://saint-timothy.org/"
+  },
+  {
+    "id": "mary-seat-of-wisdom-crestview-hills",
+    "name": "Mary, Seat of Wisdom Chapel",
+    "town": "Crestview Hills",
+    "region": "Northern Kentucky",
+    "address": "333 Thomas More Pkwy, Crestview Hills, KY 41017",
+    "lat": 39.0238,
+    "lon": -84.5656,
+    "website": "https://www.thomasmore.edu/student-affairs/campus-ministry/",
+    "source": "https://www.thomasmore.edu/student-affairs/campus-ministry/",
+    "checked": "2026-12-24",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "academic year"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "19:00",
+        "end": "19:50",
+        "note": "academic year"
+      },
+      {
+        "day": "Monday",
+        "start": "15:30",
+        "end": "16:00",
+        "note": "academic year"
+      }
+    ],
+    "note": "The chapel of Thomas More University. The schedule follows its academic year, with breaks at Thanksgiving and Christmas."
+  },
+  {
+    "id": "immaculate-heart-of-mary-burlington",
+    "name": "Immaculate Heart of Mary",
+    "town": "Burlington",
+    "region": "Northern Kentucky",
+    "address": "5876 Veterans Way, Burlington, KY 41005",
+    "lat": 39.0258,
+    "lon": -84.7085,
+    "website": "https://www.ihm-ky.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-covington-ky",
+    "name": "St. John the Evangelist",
+    "town": "Covington, KY",
+    "region": "Northern Kentucky",
+    "address": "627 Pike St, Covington, KY 41011",
+    "lat": 39.0771,
+    "lon": -84.5214,
+    "website": "https://www.stjohnstanncovington.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-covington",
+    "name": "St. Ann",
+    "town": "Covington, KY",
+    "region": "Northern Kentucky",
+    "address": "1268 Parkway Ave, Covington, KY 41011",
+    "lat": 39.0903,
+    "lon": -84.5331,
+    "website": "https://www.stjohnstanncovington.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-camp-springs",
+    "name": "St. Joseph",
+    "town": "Camp Springs",
+    "region": "Northern Kentucky",
+    "address": "6833 Four Mile Rd, Camp Springs, KY 41059",
+    "lat": 38.9929,
+    "lon": -84.363,
+    "website": "https://www.stjosephcampsprings.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-fort-thomas",
+    "name": "St. Thomas",
+    "town": "Fort Thomas",
+    "region": "Northern Kentucky",
+    "address": "500 S Fort Thomas Ave, Fort Thomas, KY 41075",
+    "lat": 39.0727,
+    "lon": -84.4464,
+    "website": "https://www.stthomasnky.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-william-williamstown",
+    "name": "St. William",
+    "town": "Williamstown",
+    "region": "Northern Kentucky",
+    "address": "6 Church St, Williamstown, KY 41097",
+    "lat": 38.6482,
+    "lon": -84.5594,
+    "website": "https://www.saint-william.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-dividing-ridge",
+    "name": "St. John",
+    "town": "Dividing Ridge",
+    "region": "Northern Kentucky",
+    "address": "834 Center Ridge Rd, Demossville, KY 41033",
+    "lat": 38.7417,
+    "lon": -84.4671,
+    "website": "https://www.saint-william.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-benedict-covington",
+    "name": "St. Benedict",
+    "town": "Covington, KY",
+    "region": "Northern Kentucky",
+    "address": "338 E 17th St, Covington, KY 41014",
+    "lat": 39.0714,
+    "lon": -84.5013,
+    "website": "https://www.stbenedictcovington.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "cristo-rey-florence",
+    "name": "Cristo Rey",
+    "town": "Florence",
+    "region": "Northern Kentucky",
+    "address": "25 Cavalier Blvd, Florence, KY 41042",
+    "lat": 39.0097,
+    "lon": -84.6319,
+    "website": "https://www.micristorey.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-mary-alexandria",
+    "name": "St. Mary of the Assumption",
+    "town": "Alexandria",
+    "region": "Northern Kentucky",
+    "address": "8246 E Main St, Alexandria, KY 41001",
+    "lat": 38.958,
+    "lon": -84.3908,
+    "website": "https://saintmaryparish.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-patrick-maysville",
+    "name": "St. Patrick",
+    "town": "Maysville",
+    "region": "Northern Kentucky",
+    "address": "110 E 3rd St, Maysville, KY 41056",
+    "lat": 38.6456,
+    "lon": -83.7626,
+    "website": "https://www.stpatmaysville.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-james-minerva",
+    "name": "St. James",
+    "town": "Minerva",
+    "region": "Northern Kentucky",
+    "address": "3221 Dover Minerva Rd, Dover, KY 41034",
+    "lat": 38.7287,
+    "lon": -83.9014,
+    "website": "https://www.stpatmaysville.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-augustine-augusta",
+    "name": "St. Augustine",
+    "town": "Augusta",
+    "region": "Northern Kentucky",
+    "address": "215 E 4th St, Augusta, KY 41002",
+    "lat": 38.7715,
+    "lon": -84.0042,
+    "website": "https://www.saintaugustine-augusta.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "holy-family-oratory-union",
+    "name": "Oratory of the Holy Family",
+    "town": "Union",
+    "region": "Northern Kentucky",
+    "address": "2750 Beaver Rd, Union, KY 41091",
+    "lat": 38.8849,
+    "lon": -84.7297,
+    "website": "https://www.ololparish.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-joseph-warsaw",
+    "name": "St. Joseph",
+    "town": "Warsaw",
+    "region": "Northern Kentucky",
+    "address": "602 Sparta Pike, Warsaw, KY 41095",
+    "lat": 38.7802,
+    "lon": -84.9002,
+    "website": "http://www.sjseky.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-edward-owenton",
+    "name": "St. Edward",
+    "town": "Owenton",
+    "region": "Northern Kentucky",
+    "address": "1335 Highway 22 E, Owenton, KY 40359",
+    "lat": 38.5365,
+    "lon": -84.8419,
+    "website": "http://www.sjseky.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-james-brooksville",
+    "name": "St. James",
+    "town": "Brooksville",
+    "region": "Northern Kentucky",
+    "address": "122 Garrett Ave, Brooksville, KY 41004",
+    "lat": 38.6819,
+    "lon": -84.0633,
+    "website": "https://covdio.org/diocesan-directory/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-charles-flemingsburg",
+    "name": "St. Charles Borromeo",
+    "town": "Flemingsburg",
+    "region": "Northern Kentucky",
+    "address": "211 Mount Carmel Ave, Flemingsburg, KY 41041",
+    "lat": 38.4232,
+    "lon": -83.7327,
+    "website": "https://covdio.org/diocesan-directory/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-rose-of-lima-mays-lick",
+    "name": "St. Rose of Lima",
+    "town": "Mays Lick",
+    "region": "Northern Kentucky",
+    "address": "5011 Raymond Rd, Mays Lick, KY 41055",
+    "lat": 38.5178,
+    "lon": -83.84,
+    "website": "https://covdio.org/diocesan-directory/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-redeemer-vanceburg",
+    "name": "Holy Redeemer",
+    "town": "Vanceburg",
+    "region": "Northern Kentucky",
+    "address": "239 KY 59, Vanceburg, KY 41179",
+    "lat": 38.5822,
+    "lon": -83.3274,
+    "website": "https://covdio.org/diocesan-directory/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-wilder",
+    "name": "St. John the Baptist",
+    "town": "Wilder",
+    "region": "Northern Kentucky",
+    "address": "1307 Johns Hill Rd, Wilder, KY 41076",
+    "lat": 39.0468,
+    "lon": -84.4854,
+    "website": "https://covdio.org/diocesan-directory/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-savior-covington",
+    "name": "Our Savior",
+    "town": "Covington, KY",
+    "region": "Northern Kentucky",
+    "address": "246 E 10th St, Covington, KY 41011",
+    "lat": 39.0813,
+    "lon": -84.5054,
+    "website": "https://covdio.org/diocesan-directory/",
+    "noTimes": "nosite"
   }
 ]

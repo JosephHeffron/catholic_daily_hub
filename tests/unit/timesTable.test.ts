@@ -4,6 +4,7 @@ import { cleanSchedule } from '@/lib/parishes/schema'
 import { DAYS } from '@/lib/parishes/days'
 import {
   buildTable,
+  DIOCESES,
   filterChurches,
   hasTimesFor,
   isStale,
@@ -15,8 +16,14 @@ import data from '@/data/parishTimes.json'
 
 const CHURCHES = data as TimesChurch[]
 
-/** The archdiocese's churches are all within this distance of Dayton. */
-const DAYTON = { lat: 39.76, lon: -84.19 }
+/** Each diocese's churches here are all within so many miles of a central town. */
+const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number; miles: number }> =
+  {
+    // Dayton
+    'Archdiocese of Cincinnati': { lat: 39.76, lon: -84.19, miles: 90 },
+    // Falmouth
+    'Diocese of Covington': { lat: 38.68, lon: -84.33, miles: 60 },
+  }
 
 describe('data/parishTimes.json', () => {
   it('gives every church an id, a place in the area and an http(s) website', () => {
@@ -25,9 +32,19 @@ describe('data/parishTimes.json', () => {
       expect(c.id, c.name).toMatch(/^[a-z0-9-]+$/)
       expect(c.name && c.town && c.address, c.id).toBeTruthy()
       expect(REGIONS, c.id).toContain(c.region)
-      expect(haversineMiles(DAYTON, c), c.id).toBeLessThan(90)
+      const area = AREA[DIOCESES.find((d) => ([...d.regions] as string[]).includes(c.region))!.name]
+      expect(haversineMiles(area, c), c.id).toBeLessThan(area.miles)
       expect(new URL(c.website).protocol, c.id).toMatch(/^https?:$/)
     }
+  })
+
+  it('lists each region under one diocese, and has churches in every region', () => {
+    expect(new Set(REGIONS).size).toBe(REGIONS.length)
+    for (const r of REGIONS)
+      expect(
+        CHURCHES.some((c) => c.region === r),
+        r,
+      ).toBe(true)
   })
 
   it('tells apart churches with the same name by their town', () => {
@@ -46,7 +63,7 @@ describe('data/parishTimes.json', () => {
         expect(c.checked, c.id).toMatch(/^20\d\d-\d\d-\d\d$/)
         expect(c.noTimes, c.id).toBeUndefined()
       } else {
-        expect(c.noTimes, c.id).toMatch(/^(blocked|unclear)$/)
+        expect(c.noTimes, c.id).toMatch(/^(blocked|unclear|nosite)$/)
         expect(c.confessions ?? [], c.id).toEqual([])
       }
     }
