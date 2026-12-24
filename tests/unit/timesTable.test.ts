@@ -26,7 +26,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Covington': { lat: 38.68, lon: -84.33, miles: 60 },
     // Batesville
     'Archdiocese of Indianapolis': { lat: 39.3, lon: -85.22, miles: 40 },
-    'Diocese of Columbus': { lat: 39.96, lon: -83, miles: 35 },
+    // It runs from Ada and Bolivar in the north to Portsmouth on the Ohio River.
+    'Diocese of Columbus': { lat: 39.96, lon: -83, miles: 100 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */

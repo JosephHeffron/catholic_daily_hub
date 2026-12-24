@@ -92,7 +92,7 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('246 churches')
+  await expect(status).toContainText('267 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
@@ -161,9 +161,12 @@ test('shows Southeast Indiana, and where a parish meets while its church is rest
 
 test('shows Columbus, and links to the diocese for a church with no website', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(
-    region.locator('optgroup[label="Diocese of Columbus"] option', { hasText: 'Columbus' }),
-  ).toHaveCount(1)
+  await expect(region.locator('optgroup[label="Diocese of Columbus"] option')).toHaveText([
+    'Columbus',
+    'North of Columbus',
+    'East of Columbus',
+    'South of Columbus',
+  ])
   await region.selectOption('Columbus')
   await expect(page.getByRole('status')).toContainText('33 churches')
   await expect(page.getByRole('link', { name: 'St. Dominic' })).toHaveAttribute(
@@ -183,6 +186,32 @@ test('shows Columbus, and links to the diocese for a church with no website', as
     .click()
   await expect(page.getByRole('dialog', { name: 'St. Augustine & Gabriel' })).toContainText(
     'These Sunday times start on January 3, 2027.',
+  )
+  const { violations } = await new AxeBuilder({ page }).include('dialog').analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows the regions around Columbus, and where Mass is while a church is closed', async ({
+  page,
+}) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await region.selectOption('East of Columbus')
+  await expect(status).toContainText('5 churches')
+  await expect(page.getByRole('link', { name: 'St. Bernadette' })).toHaveAttribute(
+    'href',
+    'https://stbernadetteparish.net/',
+  )
+  await region.selectOption('South of Columbus')
+  await expect(status).toContainText('7 churches')
+  await region.selectOption('North of Columbus')
+  await expect(status).toContainText('9 churches')
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  const mount = page.getByRole('button', { name: /St\. Vincent de Paul/ })
+  await expect(mount).toHaveCount(2)
+  await mount.first().click()
+  await expect(page.getByRole('dialog', { name: 'St. Vincent de Paul' })).toContainText(
+    'The church is closed for restoration after a fire.',
   )
   const { violations } = await new AxeBuilder({ page }).include('dialog').analyze()
   expect(violations.map((v) => v.id)).toEqual([])
@@ -210,7 +239,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('246 churches')
+    await expect(status).toContainText('267 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {
