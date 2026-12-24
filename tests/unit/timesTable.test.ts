@@ -1,0 +1,208 @@
+import { describe, expect, it } from 'vitest'
+import { haversineMiles } from '@/lib/parishes/distance'
+import { cleanSchedule } from '@/lib/parishes/schema'
+import { DAYS } from '@/lib/parishes/days'
+import {
+  buildTable,
+  filterChurches,
+  hasTimesFor,
+  isStale,
+  REGIONS,
+  specialTimes,
+  type TimesChurch,
+} from '@/lib/parishes/timesTable'
+import data from '@/data/parishTimes.json'
+
+const CHURCHES = data as TimesChurch[]
+
+/** The archdiocese's churches are all within this distance of Dayton. */
+const DAYTON = { lat: 39.76, lon: -84.19 }
+
+describe('data/parishTimes.json', () => {
+  it('gives every church an id, a place in the area and an http(s) website', () => {
+    expect(new Set(CHURCHES.map((c) => c.id)).size).toBe(CHURCHES.length)
+    for (const c of CHURCHES) {
+      expect(c.id, c.name).toMatch(/^[a-z0-9-]+$/)
+      expect(c.name && c.town && c.address, c.id).toBeTruthy()
+      expect(REGIONS, c.id).toContain(c.region)
+      expect(haversineMiles(DAYTON, c), c.id).toBeLessThan(90)
+      expect(new URL(c.website).protocol, c.id).toMatch(/^https?:$/)
+    }
+  })
+
+  it('tells apart churches with the same name by their town', () => {
+    const labels = CHURCHES.map((c) => `${c.name}, ${c.town}`)
+    expect(new Set(labels).size).toBe(labels.length)
+  })
+
+  it('has times with their source page and date, or else a reason for having none', () => {
+    for (const c of CHURCHES) {
+      if (c.masses?.length) {
+        expect(new URL(c.source!).protocol, c.id).toMatch(/^https?:$/)
+        // The times come from the parish's own site.
+        const host = (u: string) => new URL(u).hostname.replace(/^www\./, '')
+        expect(host(c.source!), c.id).toBe(host(c.website))
+        if (c.confessionSource) expect(host(c.confessionSource), c.id).toBe(host(c.website))
+        expect(c.checked, c.id).toMatch(/^20\d\d-\d\d-\d\d$/)
+        expect(c.noTimes, c.id).toBeUndefined()
+      } else {
+        expect(c.noTimes, c.id).toMatch(/^(blocked|unclear)$/)
+        expect(c.confessions ?? [], c.id).toEqual([])
+      }
+    }
+  })
+
+  it('has only times the schedule cleaner accepts, none twice, vigils on Saturday afternoon', () => {
+    for (const c of CHURCHES) {
+      const masses = c.masses ?? []
+      const confessions = c.confessions ?? []
+      const clean = cleanSchedule({
+        masses: masses.map((m) => ({ language: null, note: null, ...m })),
+        confessions: confessions.map((x) => ({ end: null, note: null, ...x })),
+        confessionNote: null,
+        holyDayMasses: [],
+        holyDayNote: null,
+        adoration: null,
+        officeHours: null,
+        confidence: 'high',
+      })
+      const key = (day: string, time: string) => `${day} ${time}`
+      const same = (a: string[], b: string[]) => expect([...a].sort(), c.id).toEqual([...b].sort())
+      same(
+        masses.map((m) => key(m.day, m.time)),
+        clean.masses.map((m) => key(m.day, m.time)),
+      )
+      same(
+        confessions.map((x) => key(x.day, x.start)),
+        clean.confessions.map((x) => key(x.day, x.start)),
+      )
+      expect(new Set(masses.map((m) => key(m.day, m.time))).size, c.id).toBe(masses.length)
+      for (const m of masses) {
+        if (m.vigil) expect(m.day === 'Saturday' && m.time >= '12:00', c.id).toBe(true)
+        if (m.day === 'Saturday' && m.time >= '15:00') expect(m.vigil, c.id).toBe(true)
+      }
+      for (const x of confessions) if (x.end) expect(x.end > x.start, c.id).toBe(true)
+    }
+  })
+})
+
+const church = (id: string, extra: Partial<TimesChurch>): TimesChurch => ({
+  id,
+  name: `St. ${id}`,
+  town: 'Cincinnati',
+  region: 'South',
+  address: '1 Main St',
+  lat: 39.1,
+  lon: -84.5,
+  website: 'https://example.org/',
+  ...extra,
+})
+const mass = (day: (typeof DAYS)[number], time: string, vigil = false) => ({ day, time, vigil })
+
+const ANN = church('Ann', {
+  masses: [mass('Sunday', '09:00'), mass('Saturday', '17:00', true)],
+  confessions: [{ day: 'Saturday', start: '16:00', end: '16:30' }],
+})
+const BEDE = church('Bede', {
+  town: 'Dayton',
+  region: 'Northeast',
+  lat: 39.76,
+  lon: -84.19,
+  masses: [mass('Sunday', '09:00'), mass('Sunday', '07:30'), mass('Monday', '09:00')],
+  confessions: [],
+})
+const CLARE = church('Clare', { name: 'Sainte Claré', noTimes: 'blocked' })
+const ALL = [BEDE, ANN, CLARE]
+
+describe('buildTable', () => {
+  it('has a row for each time, earliest first, and the churches under each day by name', () => {
+    const rows = buildTable(ALL, 'mass')
+    expect(rows.map((r) => r.time)).toEqual(['07:30', '09:00', '17:00'])
+    expect(rows[1].cells.Sunday.map((e) => e.church.id)).toEqual(['Ann', 'Bede'])
+    expect(rows[1].cells.Monday.map((e) => e.church.id)).toEqual(['Bede'])
+    expect(rows[1].cells.Tuesday).toEqual([])
+    expect(rows[2].cells.Saturday[0]).toMatchObject({ church: ANN, vigil: true })
+    expect(Object.keys(rows[0].cells)).toEqual([...DAYS])
+  })
+
+  it('shows confessions by their start, with the end', () => {
+    const rows = buildTable(ALL, 'confession')
+    expect(rows.map((r) => r.time)).toEqual(['16:00'])
+    expect(rows[0].cells.Saturday[0]).toMatchObject({ church: ANN, end: '16:30' })
+  })
+
+  it('keeps only the rows of the chosen day', () => {
+    expect(buildTable(ALL, 'mass', 'Monday').map((r) => r.time)).toEqual(['09:00'])
+    expect(buildTable(ALL, 'mass', 'Friday')).toEqual([])
+  })
+})
+
+describe('filterChurches', () => {
+  const ids = (f: Parameters<typeof filterChurches>[1]) => filterChurches(ALL, f).map((c) => c.id)
+
+  it('filters by region, and by name or town without regard to case, accents or St/Saint', () => {
+    expect(ids({})).toHaveLength(3)
+    expect(ids({ region: 'Northeast' })).toEqual(['Bede'])
+    expect(ids({ query: 'saint ann' })).toEqual(['Ann'])
+    expect(ids({ query: 'CLARE' })).toEqual(['Clare'])
+    expect(ids({ query: 'dayton' })).toEqual(['Bede'])
+    expect(ids({ query: 'nowhere' })).toEqual([])
+  })
+
+  it('filters by distance from a place', () => {
+    const near = { lat: 39.11, lon: -84.51 }
+    expect(ids({ near, miles: 5 })).toEqual(['Ann', 'Clare'])
+    expect(ids({ near, miles: 100 })).toHaveLength(3)
+    expect(ids({ near })).toHaveLength(3)
+  })
+})
+
+describe('hasTimesFor and isStale', () => {
+  it('knows which churches the table can’t show', () => {
+    expect(ALL.filter((c) => !hasTimesFor(c, 'mass')).map((c) => c.id)).toEqual(['Clare'])
+    expect(ALL.filter((c) => !hasTimesFor(c, 'confession')).map((c) => c.id)).toEqual([
+      'Bede',
+      'Clare',
+    ])
+  })
+
+  it('calls times old after six months', () => {
+    expect(isStale('2026-12-24', '2027-06-24')).toBe(false)
+    expect(isStale('2026-12-24', '2027-06-25')).toBe(true)
+    expect(isStale('2026-08-31', '2027-02-28')).toBe(false)
+    expect(isStale('2026-08-31', '2027-03-04')).toBe(true)
+  })
+})
+
+describe('specialTimes', () => {
+  it('names the season when parishes leave their weekly times', () => {
+    for (const d of ['2026-12-24', '2026-12-25', '2026-12-28', '2027-01-01'])
+      expect(specialTimes(d), d).toBe('Christmas season')
+    // Easter 2027 is March 28.
+    for (const d of ['2027-03-25', '2027-03-26', '2027-03-28', '2027-03-29'])
+      expect(specialTimes(d), d).toBe('Holy Week and Easter')
+  })
+
+  it('names a holy day of obligation, on the day and the day before', () => {
+    // 2028: August 15 is a Tuesday, December 8 a Friday.
+    for (const d of ['2028-08-14', '2028-08-15'])
+      expect(specialTimes(d), d).toBe('The Assumption of the Blessed Virgin Mary')
+    expect(specialTimes('2028-12-08')).toMatch(/Immaculate Conception/)
+  })
+
+  it('is empty in an ordinary week, on Sundays, and without the obligation', () => {
+    for (const d of [
+      '2026-12-23',
+      '2027-01-02',
+      '2027-01-14',
+      '2027-03-24',
+      '2027-03-30',
+      // The Ascension, kept on Sunday in Ohio; the Assumption on a Sunday, then on a Saturday.
+      '2027-05-09',
+      '2027-08-15',
+      '2026-08-15',
+      '',
+    ])
+      expect(specialTimes(d), d).toBeNull()
+  })
+})

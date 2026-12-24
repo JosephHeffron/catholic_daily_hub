@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.6,
     },
+    { url: `${base}/parishes/times`, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/widgets`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.5 },
     { url: `${base}/confession`, changeFrequency: 'yearly', priority: 0.5 },
     { url: `${base}/saints`, changeFrequency: 'monthly', priority: 0.5 },

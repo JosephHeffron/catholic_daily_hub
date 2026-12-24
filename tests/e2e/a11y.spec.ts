@@ -4,6 +4,7 @@ import AxeBuilder from '@axe-core/playwright'
 const pages = [
   '/',
   '/parishes',
+  '/parishes/times',
   '/widgets',
   '/calendar/2026/12/25',
   '/calendar/2026/12/13',

@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useId, useRef, useState } from 'react'
-import { NAV, isActive, type NavGroup, type NavLink } from '@/lib/layout/nav'
+import { NAV, isActive, isGroupActive, type NavGroup, type NavLink } from '@/lib/layout/nav'
 
 // The main navigation: a row of links with two dropdowns on wide screens, and a menu button
 // on phones. The current page is marked with aria-current and a burgundy underline. Menus
@@ -43,7 +43,7 @@ function Dropdown({ group, pathname }: { group: NavGroup; pathname: string }) {
   const id = useId()
   const button = useRef<HTMLButtonElement>(null)
   const wrap = useRef<HTMLLIElement>(null)
-  const active = group.items.some((i) => isActive(pathname, i.href))
+  const active = isGroupActive(pathname, group)
 
   useEffect(() => {
     if (!open) return

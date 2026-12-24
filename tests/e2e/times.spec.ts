@@ -1,0 +1,116 @@
+import { test, expect } from '@playwright/test'
+import AxeBuilder from '@axe-core/playwright'
+import { wideNav } from './nav'
+
+// A fixed Sunday, so "today" is known.
+test.beforeEach(async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-01-10T12:00:00-05:00'))
+  await page.goto('/parishes')
+  await page.getByRole('link', { name: 'Cincinnati Mass & confession times' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Mass and Confession Times')
+})
+
+test('shows a row for each time and a column for each day, or today on a phone', async ({
+  page,
+}) => {
+  const table = page.getByRole('table')
+  const phone = (page.viewportSize()?.width ?? 0) < 768
+  await expect(table.getByRole('columnheader')).toHaveCount(phone ? 2 : 8)
+  await expect(table.getByRole('columnheader', { name: 'Sunday (today)' })).toBeVisible()
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('all')
+  await expect(table.getByRole('columnheader')).toHaveCount(8)
+  const noon = table.getByRole('row').filter({
+    has: page.getByRole('rowheader', { name: '12:10 PM', exact: true }),
+  })
+  await expect(noon.getByRole('button', { name: /St\. Rose of Lima/ })).toHaveCount(4)
+  // The page itself never scrolls sideways; only the table does.
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0)
+})
+
+test('switches to confessions with the keyboard, and filters by day and name', async ({ page }) => {
+  const table = page.getByRole('table')
+  await page.getByRole('radio', { name: 'Mass' }).focus()
+  await page.keyboard.press('ArrowRight')
+  await expect(page.getByRole('radio', { name: 'Confession' })).toBeChecked()
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Tuesday')
+  await expect(table.getByRole('columnheader')).toHaveText(['Starts', 'Tuesday'])
+  await page.getByLabel('Church or town').fill('hyde park')
+  await expect(table.getByRole('row')).toHaveCount(2)
+  await expect(table.getByRole('row').nth(1)).toContainText('6:05 PM')
+  await expect(table.getByRole('row').nth(1)).toContainText('to 6:50 PM')
+  await expect(page.getByRole('status')).toHaveText('Confession times at 1 church, Tuesday shown.')
+  await page.getByLabel('Church or town').fill('nowhere')
+  await expect(page.getByText('No confession times to show for these choices.')).toBeVisible()
+})
+
+test('opens a church with its week, source and date, and closes it', async ({ page }) => {
+  const opener = page.getByRole('button', { name: /Old St\. Mary’s/ }).first()
+  await opener.click()
+  const dialog = page.getByRole('dialog', { name: 'Old St. Mary’s' })
+  await expect(dialog).toContainText('Checked Thu, Dec 24, 2026')
+  await expect(dialog).not.toContainText('out of date')
+  await expect(dialog.getByRole('link', { name: 'Where these times are from' })).toHaveAttribute(
+    'href',
+    'https://www.oldstmarys.org/',
+  )
+  const { violations } = await new AxeBuilder({ page }).include('dialog').analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+  await page.keyboard.press('Escape')
+  await expect(dialog).toBeHidden()
+  await expect(opener).toBeFocused()
+})
+
+test('lists the churches without times, with their websites', async ({ page }) => {
+  await expect(page.getByRole('heading', { name: 'Churches without times here' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Good Shepherd' })).toHaveAttribute(
+    'href',
+    'http://www.good-shepherd.org/',
+  )
+})
+
+test.describe('near me', () => {
+  test.use({
+    permissions: ['geolocation'],
+    // Newtown, near St. John Fisher.
+    geolocation: { latitude: 39.124, longitude: -84.36 },
+  })
+  test('narrows the table by distance and sends the location nowhere', async ({ page }) => {
+    const status = page.getByRole('status')
+    await expect(status).toContainText('27 churches')
+    const sent: string[] = []
+    page.on('request', (r) => {
+      if (!r.isNavigationRequest()) sent.push(r.url() + (r.postData() ?? ''))
+    })
+    await page.getByRole('button', { name: 'Near me' }).click()
+    await page.getByRole('combobox', { name: 'Within', exact: true }).selectOption('5')
+    await expect(status).not.toContainText('27 churches')
+    await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+    await expect(page.getByRole('button', { name: /St\. John Fisher/ }).first()).toBeVisible()
+    await expect(page.getByRole('button', { name: /West Chester/ })).toHaveCount(0)
+    expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
+    await page.getByRole('button', { name: 'Any distance' }).click()
+    await expect(status).toContainText('27 churches')
+  })
+})
+
+test('says on Christmas Eve that parishes keep other times, and not in an ordinary week', async ({
+  page,
+}) => {
+  await expect(page.getByRole('table')).toBeVisible()
+  await expect(page.getByRole('note')).toHaveCount(0)
+  await page.clock.setFixedTime(new Date('2026-12-24T12:00:00-05:00'))
+  await page.reload()
+  await expect(page.getByRole('note')).toContainText('Christmas season: parishes often keep')
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('underlines only Find a Parish in the menu', async ({ page }) => {
+  test.skip(!wideNav(page), 'the row of links shows on wide screens')
+  const nav = page.getByRole('navigation', { name: 'Main' })
+  await expect(nav.getByRole('link', { name: 'Find a Parish' })).toHaveAttribute(
+    'aria-current',
+    'page',
+  )
+  await expect(nav.getByRole('button', { name: 'Prayer' })).not.toHaveAttribute('aria-current')
+})

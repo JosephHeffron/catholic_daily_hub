@@ -1,0 +1,140 @@
+import { addDays, parseISODate, toISODate } from '@/lib/utils/date'
+import { easterSunday } from '@/lib/utils/easter'
+import { holyDaysInYear } from '@/lib/utils/holyDays'
+import { DAYS } from './days'
+import { haversineMiles } from './distance'
+import { matchesName } from './listView'
+import type { Confession, Mass } from './schema'
+
+// The Mass and confession times table (/parishes/times), built from data/parishTimes.json:
+// times read from each parish's own website and saved with the page and the date checked.
+// Pure, and safe in client components (only types from schema.ts).
+
+export type Day = (typeof DAYS)[number]
+
+/** The archdiocese's own regions, as its parish map groups them. */
+export const REGIONS = [
+  'South',
+  'Central',
+  'Southeast',
+  'Southwest',
+  'Northeast',
+  'Northwest',
+] as const
+export type Region = (typeof REGIONS)[number]
+
+export type TimesChurch = {
+  id: string
+  name: string
+  /** Town or neighbourhood; tells churches of the same name apart. */
+  town: string
+  region: Region
+  address: string
+  lat: number
+  lon: number
+  website: string
+  /** The page on the parish's own site that the times came from. */
+  source?: string
+  /** The page the confession times came from, when it is another. */
+  confessionSource?: string
+  /** The day we read it, YYYY-MM-DD. */
+  checked?: string
+  masses?: Mass[]
+  confessions?: Confession[]
+  confessionNote?: string
+  note?: string
+  /** Why there are no times: the site refuses automated visits, or states none clearly. */
+  noTimes?: 'blocked' | 'unclear'
+}
+
+export type TimesKind = 'mass' | 'confession'
+
+export type TableEntry = {
+  church: TimesChurch
+  end?: string
+  vigil?: boolean
+  language?: string
+  note?: string
+}
+export type TableRow = { time: string; cells: Record<Day, TableEntry[]> }
+
+type Slot = TableEntry & { day: Day; time: string }
+
+function slots(church: TimesChurch, kind: TimesKind): Slot[] {
+  return kind === 'mass'
+    ? (church.masses ?? []).map((m) => ({ ...m, church }))
+    : (church.confessions ?? []).map(({ start, ...c }) => ({ ...c, time: start, church }))
+}
+
+export function hasTimesFor(church: TimesChurch, kind: TimesKind): boolean {
+  return slots(church, kind).length > 0
+}
+
+/** A row for each time, earliest first, with the churches under each day, by name. */
+export function buildTable(
+  churches: TimesChurch[],
+  kind: TimesKind,
+  day: Day | 'all' = 'all',
+): TableRow[] {
+  const rows = new Map<string, TableRow>()
+  const byName = [...churches].sort((a, b) => a.name.localeCompare(b.name))
+  for (const { day: d, time, ...entry } of byName.flatMap((c) => slots(c, kind))) {
+    if (day !== 'all' && d !== day) continue
+    let row = rows.get(time)
+    if (!row) {
+      const cells = Object.fromEntries(DAYS.map((x) => [x, []])) as unknown as TableRow['cells']
+      row = { time, cells }
+      rows.set(time, row)
+    }
+    row.cells[d].push(entry)
+  }
+  return [...rows.values()].sort((a, b) => a.time.localeCompare(b.time))
+}
+
+export type TimesFilter = {
+  region?: Region | 'all'
+  query?: string
+  near?: { lat: number; lon: number }
+  miles?: number
+}
+
+export function filterChurches(
+  churches: TimesChurch[],
+  { region = 'all', query = '', near, miles }: TimesFilter,
+): TimesChurch[] {
+  return churches.filter(
+    (c) =>
+      (region === 'all' || c.region === region) &&
+      matchesName({ ...c, aka: [c.town] }, query) &&
+      (!near || !miles || haversineMiles(near, c) <= miles),
+  )
+}
+
+/** More than six months between two YYYY-MM-DD days. */
+export function isStale(checked: string, today: string): boolean {
+  const [y, m, d] = checked.split('-').map(Number)
+  return new Date(Date.UTC(y, m - 1 + 6, d)).toISOString().slice(0, 10) < today
+}
+
+/**
+ * Why the weekly times may not apply on `today` (YYYY-MM-DD), or null: December 24 to
+ * January 1, Holy Thursday to Easter Monday, and a holy day of obligation or the day before
+ * it. A holy day on a Sunday keeps the Sunday times.
+ */
+export function specialTimes(today: string): string | null {
+  const date = parseISODate(today)
+  if (!date) return null
+  const monthDay = today.slice(5)
+  if (monthDay >= '12-24' || monthDay === '01-01') return 'Christmas season'
+  const easter = easterSunday(date.getFullYear())
+  if (today >= toISODate(addDays(easter, -3)) && today <= toISODate(addDays(easter, 1)))
+    return 'Holy Week and Easter'
+  const tomorrow = toISODate(addDays(date, 1))
+  const holyDay = holyDaysInYear(date.getFullYear()).find(
+    (h) =>
+      h.obligation &&
+      (h.date === today || h.date === tomorrow) &&
+      parseISODate(h.date)?.getDay() !== 0,
+  )
+  return holyDay?.name ?? null
+}
