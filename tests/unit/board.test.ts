@@ -71,9 +71,16 @@ describe('the routes', () => {
     vi.stubEnv('OWNER_USERNAME', 'keeper')
     return cookie
   }
-  const post = (cookie: string, body: unknown, origin?: string) =>
-    board.POST(request('POST', cookie, body, origin))
-  const act = (cookie: string, body: unknown) => owner.POST(request('POST', cookie, body))
+  // The board keeps things in order by the millisecond, so no two may be sent in the same one.
+  const nextMoment = () => new Promise((resolve) => setTimeout(resolve, 2))
+  const post = async (cookie: string, body: unknown, origin?: string) => {
+    await nextMoment()
+    return board.POST(request('POST', cookie, body, origin))
+  }
+  const act = async (cookie: string, body: unknown) => {
+    await nextMoment()
+    return owner.POST(request('POST', cookie, body))
+  }
   const ask = async (cookie: string, title = 'Why ashes?', text = 'On Ash Wednesday.') => {
     const res = await post(cookie, { do: 'write', kind: 'question', title, text })
     return (await res.json()) as { entry: PublicEntry; shown: boolean }
