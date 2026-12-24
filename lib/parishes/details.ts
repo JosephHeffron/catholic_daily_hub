@@ -2,6 +2,7 @@ import { features } from '@/lib/config/features'
 import type { NewsItem } from '@/lib/types'
 import { cacheGet, cacheSet } from '@/lib/utils/cache'
 import { parseFeed } from '@/lib/utils/rss'
+import { applyConfirmed } from './confirmed'
 import { getParish, isParishId } from './directory'
 import { extractSchedule, extractionAvailable, takeBudget, type Page } from './extract'
 import { safeFetch, type Getter } from './fetchSite'
@@ -105,6 +106,11 @@ function ttl(status: ParishStatus): number {
   return RETRY_TTL
 }
 
+/** True when our list has since corrected the website, so cached times and news aren't the parish's. */
+export function hasOldWebsite({ parish }: ParishDetails): boolean {
+  return applyConfirmed(parish).website !== parish.website
+}
+
 /**
  * Details for an OSM id like "node-123": null for an id that is not a Catholic church in
  * OpenStreetMap. Throws only when OpenStreetMap itself can't be reached.
@@ -113,7 +119,7 @@ export async function getParishDetails(id: string): Promise<ParishDetails | null
   if (!isParishId(id)) return null
   const key = `parish:details:${id}`
   const cached = await cacheGet<ParishDetails>(key)
-  if (cached) return cached
+  if (cached && !hasOldWebsite(cached)) return cached
 
   const running = inflight.get(id)
   if (running) return running

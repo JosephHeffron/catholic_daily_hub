@@ -288,6 +288,19 @@ Requested by the owner on 2026-12-23 (`docs/owner-requests/2026-12-23.md`).
 - [x] **Unit 111 — A different picture each day.** (M)
   - 64 more public-domain pictures from Wikimedia Commons, 95 in all: a list for each season, a different one each day. Major feasts keep their own.
 
+## Phase 11 — Mass and confession times
+
+Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24.md`): the Archdiocese of Cincinnati's Mass and confession times in a table, a row for each time and a column for each day.
+
+- [x] **Unit 112 — The cathedral's website.** (S)
+  - OpenStreetMap lists an address that is no longer the cathedral's. Our checked list can now replace a wrong website, not only a missing one.
+- [ ] **Unit 113 — The times page, with the South region.** (L)
+  - `/parishes/times`, from our own saved table. Each time comes from the parish's own website, with the page and the date checked.
+- [ ] **Unit 114 — Central and Southeast regions.** (M)
+- [ ] **Unit 115 — Southwest region.** (M)
+- [ ] **Unit 116 — Northeast region.** (M)
+- [ ] **Unit 117 — Northwest region.** (M)
+
 ## Not planned yet
 
 Each of these has a free version that stores nothing about visitors on our side. None is approved yet; the owner decides.

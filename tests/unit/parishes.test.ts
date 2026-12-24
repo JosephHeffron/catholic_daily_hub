@@ -5,7 +5,7 @@ import zlib from 'node:zlib'
 import path from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { features } from '@/lib/config/features'
-import { getParishDetails, readParishSite } from '@/lib/parishes/details'
+import { getParishDetails, hasOldWebsite, readParishSite } from '@/lib/parishes/details'
 import {
   churchTitle,
   findParishes,
@@ -26,6 +26,7 @@ import {
   parseOverpass,
   radiusQuery,
 } from '@/lib/parishes/directory'
+import { parseStored } from '@/lib/parishes/client'
 import { haversineMiles, roundCoord } from '@/lib/parishes/distance'
 import {
   EXTRACTIONS_PER_HOUR,
@@ -52,7 +53,7 @@ import { findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from '@
 import { robotsAllows } from '@/lib/parishes/robots'
 import { cleanSchedule, normalizeTime, type ModelSchedule } from '@/lib/parishes/schema'
 import { cacheDelete, cacheGet, cacheSet } from '@/lib/utils/cache'
-import type { Parish } from '@/lib/parishes/types'
+import type { Parish, ParishDetails } from '@/lib/parishes/types'
 
 const fixture = (name: string) =>
   readFileSync(path.join(__dirname, '../fixtures/parishes', name), 'utf8')
@@ -960,6 +961,60 @@ describe('parish directory (OpenStreetMap)', () => {
       )
     })
 
+    describe('a website that is no longer the church’s', () => {
+      const OLD = 'https://www.stpeterinchainscathedral.org/'
+      const NEW = 'https://cathedralaoc.org/'
+      const cathedral = (website: string) => ({
+        type: 'way',
+        id: 34230640,
+        lat: 39.1034226,
+        lon: -84.5194701,
+        tags: {
+          amenity: 'place_of_worship',
+          denomination: 'catholic',
+          name: 'Cathedral Basilica of Saint Peter in Chains',
+          website,
+        },
+      })
+      const at = { lat: 39.1, lon: -84.52 }
+      const stored = { id: 'way-34230640', name: 'Cathedral', ...at, website: OLD }
+
+      it('is replaced by the one on our list, with or without www', () => {
+        for (const old of [OLD, 'http://stpeterinchainscathedral.org/masstimes']) {
+          const [p] = parseOverpass({ elements: [cathedral(old)] }, at)
+          expect(p).toMatchObject({ website: NEW, title: 'Cathedral Basilica' })
+        }
+      })
+
+      it('gives way to OSM again once OSM lists another site', () => {
+        const [p] = parseOverpass({ elements: [cathedral('https://example.org/')] }, at)
+        expect(p.website).toBe('https://example.org/')
+      })
+
+      it('is replaced in answers cached and parishes saved before it was listed', async () => {
+        await cacheSet('parishes:v2:39.1:-84.52:5', { parishes: [stored] }, 60)
+        await cacheSet('osm:way-34230640', stored, 60)
+        expect((await findParishes(39.1, -84.52, 5)).parishes[0].website).toBe(NEW)
+        expect((await getParish('way-34230640'))?.website).toBe(NEW)
+        expect(parseStored(JSON.stringify(stored))?.website).toBe(NEW)
+        await cacheDelete('parishes:v2:39.1:-84.52:5')
+        await cacheDelete('osm:way-34230640')
+      })
+
+      it('makes cached details stale: their headlines came from the old site', () => {
+        const cached: ParishDetails = {
+          parish: stored,
+          status: 'disabled',
+          sources: [],
+          news: [],
+          checkedAt: '',
+        }
+        expect(hasOldWebsite(cached)).toBe(true)
+        expect(hasOldWebsite({ ...cached, parish: { ...stored, website: NEW } })).toBe(false)
+        expect(hasOldWebsite({ ...cached, parish: { ...stored, id: 'way-1' } })).toBe(false)
+      })
+    })
+
     it('reads a listed church by id', async () => {
       routeFetch({
         'nominatim.openstreetmap.org': () =>
@@ -989,7 +1044,11 @@ describe('parish directory (OpenStreetMap)', () => {
           Response.json([nominatimHit({ lat: '39.14', lon: '-84.51' })]),
       })
       const near = await findParishes(39.13, -84.52, 5)
-      expect(near.parishes.map((p) => p.name)).toEqual(['St. Monica–St. George', 'St. Example'])
+      expect(near.parishes.map((p) => p.name)).toEqual([
+        'St. Monica–St. George',
+        'St. Example',
+        'Cathedral Basilica of Saint Peter in Chains',
+      ])
       routeFetch({ 'nominatim.openstreetmap.org': () => Response.json([]) })
       expect((await findParishes(40.0, -84.52, 5)).parishes).toEqual([])
       warn.mockRestore()

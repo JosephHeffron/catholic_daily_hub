@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { applyConfirmed } from '@/lib/parishes/confirmed'
 import type { Parish, ParishDetails } from '@/lib/parishes/types'
 import type { HolyDay } from '@/lib/utils/holyDays'
 
@@ -42,7 +43,7 @@ export function parseStored(raw: string | null): Parish | null {
   if (!raw) return null
   try {
     const p = JSON.parse(raw) as Parish
-    return typeof p?.id === 'string' && typeof p?.name === 'string' ? p : null
+    return typeof p?.id === 'string' && typeof p?.name === 'string' ? applyConfirmed(p) : null
   } catch {
     return null
   }
