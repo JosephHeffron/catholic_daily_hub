@@ -13,19 +13,20 @@ const COVERS: Record<Region, string> = {
   Northwest: 'Troy, Sidney, Celina and nearby counties',
   'Northern Kentucky': 'Covington, Newport, Florence, Maysville and nearby counties',
   'Southeast Indiana': 'Lawrenceburg, Batesville, Brookville, Greensburg, Shelbyville and nearby',
+  Columbus: 'Columbus and its suburbs, Delaware, Marysville, London and Johnstown',
 }
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in Cincinnati, Dayton, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {
   return (
     <section className="space-y-6">
       <PageHeader
-        eyebrow="Cincinnati and nearby"
+        eyebrow="Cincinnati, Columbus and nearby"
         title="Mass and Confession Times"
         aside={
           <Link className="btn-ghost" href="/parishes">
