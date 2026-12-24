@@ -71,7 +71,7 @@ function Posts({
       {list.length ? (
         <ul className="mt-4 space-y-4">
           {list.map((e) => (
-            <li key={e.id} className="card space-y-3 p-5">
+            <li key={e.id} className="card space-y-3 p-5 sm:p-6">
               <div>
                 <h3 className="break-words text-lg">
                   {KIND[e.kind]} by {e.by}

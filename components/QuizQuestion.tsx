@@ -141,7 +141,7 @@ export default function QuizQuestion({
 
       <div aria-live="polite">
         {error ? (
-          <p role="alert" className="rounded-xl border border-line bg-inset p-3 text-sm">
+          <p role="alert" className="notice">
             Couldn’t check your answer. Check your connection and try again.
           </p>
         ) : null}

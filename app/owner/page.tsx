@@ -10,7 +10,9 @@ export const metadata = {
 export default function OwnerPage() {
   return (
     <div className="mx-auto max-w-3xl">
-      <PageHeader eyebrow="For the owner" title="Owner Page" />
+      <PageHeader eyebrow="For the owner" title="Owner Page">
+        <p>Answer forgotten passwords, and check what members write and send in.</p>
+      </PageHeader>
       <OwnerPanel />
     </div>
   )

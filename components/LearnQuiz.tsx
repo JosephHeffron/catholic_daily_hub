@@ -190,7 +190,7 @@ export default function LearnQuiz({ books }: { books: QuizBook[] }) {
   return (
     <div className="card space-y-4 p-4 md:p-6">
       {questions.length < settings.length ? (
-        <p className="rounded-xl border border-line bg-inset p-3 text-sm">
+        <p className="notice">
           Only {questions.length} questions match your choices, so this quiz is shorter.{' '}
           {settings.book ? 'Choose Mixed for more.' : 'Add categories or choose Mixed for more.'}
         </p>
@@ -295,7 +295,7 @@ function SetupForm({
                 id="learn-book"
                 value={book ?? ''}
                 onChange={(e) => setBook(e.target.value)}
-                className="mt-1 w-full rounded-xl border-2 border-line bg-surface px-4 py-3 text-fg"
+                className="field mt-1 w-full"
               >
                 {books.map((b) => (
                   <option key={b.slug} value={b.slug}>

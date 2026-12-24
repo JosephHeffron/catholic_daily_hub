@@ -21,7 +21,6 @@ import {
 
 const PATH = '/api/account/board'
 const link = 'text-link underline hover:no-underline'
-const small = 'rounded-lg px-2 py-1 text-sm font-semibold text-link hover:bg-inset'
 const threadHref = (id: string) => `/questions?id=${id}`
 
 /**
@@ -106,10 +105,13 @@ function List({ page }: { page: number }) {
       ) : got.data.threads.length ? (
         <ul className="card divide-y divide-line">
           {got.data.threads.map((t) => (
-            <li key={t.id} className="space-y-1 p-5">
+            <li key={t.id} className="space-y-1 p-5 sm:p-6">
               <p className="eyebrow">{KIND[t.kind as ThreadKind]}</p>
               <h2 className="break-words text-xl">
-                <Link href={threadHref(t.id)} className="hover:underline">
+                <Link
+                  href={threadHref(t.id)}
+                  className="text-link underline decoration-1 underline-offset-4 hover:decoration-2"
+                >
                   {t.title}
                 </Link>
               </h2>
@@ -211,13 +213,13 @@ function Thread({ id }: { id: string }) {
         />
       </article>
       <section aria-labelledby="replies" className="space-y-4">
-        <h2 id="replies" className="section-title lining-nums">
+        <h2 id="replies" className="text-2xl font-semibold lining-nums">
           {replies(shown.length)}
         </h2>
         {shown.length ? (
           <ul className="space-y-4">
             {shown.map((r) => (
-              <li key={r.id} className="card space-y-3 p-5">
+              <li key={r.id} className="card space-y-3 p-5 sm:p-6">
                 <Words entry={r} />
                 <Actions
                   entry={r}
@@ -294,7 +296,7 @@ function Actions({
       {own ? (
         <button
           type="button"
-          className={`-ml-2 ${small}`}
+          className="more"
           disabled={busy}
           onClick={() =>
             act(warning, PATH, { do: 'delete', id: entry.id }, () =>
@@ -307,7 +309,7 @@ function Actions({
       ) : flag.owner ? (
         <button
           type="button"
-          className={`-ml-2 ${small}`}
+          className="more"
           disabled={busy}
           onClick={() =>
             act('Hide this from everyone?', '/api/owner', { do: 'hide-post', id: entry.id }, () =>
@@ -320,7 +322,7 @@ function Actions({
       ) : (
         <button
           type="button"
-          className={`-ml-2 ${small}`}
+          className="more"
           disabled={busy}
           onClick={() =>
             act(
@@ -371,7 +373,7 @@ function Reply({ to, onSent }: { to: string; onSent: (written: Written) => void 
 function FirstWaits() {
   const { me } = useAccount()
   return !me || me.mayPost ? null : (
-    <p className="rounded-lg bg-inset p-3 text-sm">
+    <p className="notice">
       Your first one is checked before it appears. After that, what you write appears at once.
     </p>
   )
@@ -483,7 +485,7 @@ function Compose() {
         }
       >
         <h2 className="text-2xl font-semibold outline-none">What would you like to write?</h2>
-        <div className="flex flex-wrap gap-2">
+        <div className="switch">
           {(
             [
               ['question', 'A question'],
@@ -498,7 +500,6 @@ function Compose() {
                 setKind(k)
                 clear()
               }}
-              className="rounded-full border border-line bg-page px-4 py-2 font-semibold text-soft hover:text-fg aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-accent-ink"
             >
               {label}
             </button>
@@ -587,7 +588,7 @@ function Mine() {
                     <span className="font-semibold">{STATUS[e.status]}</span>
                   </p>
                 </div>
-                <button type="button" className={small} disabled={busy} onClick={() => remove(e)}>
+                <button type="button" className="more" disabled={busy} onClick={() => remove(e)}>
                   Delete<span className="sr-only">: {e.words}</span>
                 </button>
               </li>

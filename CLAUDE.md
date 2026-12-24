@@ -126,6 +126,7 @@ Unit tests run with `fetch` stubbed to fail (`vitest.setup.ts`), so a test that 
 - **Shared classes** (`app/globals.css`, in `@layer components`):
   - `.card`, `.eyebrow`, `.page-title`, `.page-lede`, `.section-title`, `.rule-gold`;
   - `.btn-primary`, `.btn-ghost`, `.more`;
+  - `.field` for every text box, list and search box (`components/FormField.tsx` adds its label, hint and error), `.switch` for a choice between two things, `.notice` for a short message in a card;
   - one `:focus-visible` ring;
   - a global `prefers-reduced-motion` rule.
 - **Page titles.** Each page has exactly one `<h1>`, its own title. Most use `components/PageHeader.tsx` (eyebrow, title, gold rule, intro, optional `aside`). The layout's wordmark is a link, not a heading.

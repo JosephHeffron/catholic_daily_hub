@@ -42,8 +42,6 @@ function snapshot(): string {
   return `${iso}|${DAYS[now.getDay()]}|${window.matchMedia(PHONE).matches ? 'phone' : 'wide'}`
 }
 
-const CONTROL = 'mt-1 rounded-lg border border-line bg-page px-3 py-2'
-
 const sendHref = (c: TimesChurch) => `/contribute?church=${encodeURIComponent(c.id)}`
 
 export default function TimesTable({ churches: ours }: { churches: TimesChurch[] }) {
@@ -99,13 +97,11 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
       <section aria-label="Filters" className="card space-y-4 p-5 sm:p-6">
         <fieldset>
           <legend className="sr-only">Show</legend>
-          <div className="inline-flex rounded-full border border-line bg-page p-1">
+          <div className="switch">
             {(['mass', 'confession'] as const).map((k) => (
               <label
                 key={k}
-                className={`cursor-pointer rounded-full px-5 py-2 font-medium has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-current ${
-                  kind === k ? 'bg-accent text-accent-ink' : 'text-soft hover:bg-inset'
-                }`}
+                className="has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-link"
               >
                 <input
                   type="radio"
@@ -126,7 +122,7 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
             <select
               value={day}
               onChange={(e) => setChosenDay(e.target.value as Day | 'all')}
-              className={`${CONTROL} text-base text-fg`}
+              className="field mt-1"
             >
               <option value="all">Whole week</option>
               {DAYS.map((d) => (
@@ -142,7 +138,7 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
               <select
                 value={region}
                 onChange={(e) => setRegion(e.target.value as Region | 'all')}
-                className={`${CONTROL} text-base text-fg`}
+                className="field mt-1"
               >
                 <option value="all">All regions</option>
                 {DIOCESES.map((d) => (
@@ -167,7 +163,7 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
               onChange={(e) => setQuery(e.target.value)}
               maxLength={60}
               placeholder="e.g. St. Mary or Norwood"
-              className={`${CONTROL} w-60 max-w-full text-base text-fg`}
+              className="field mt-1 w-60 max-w-full"
             />
           </label>
           {near ? (
@@ -177,7 +173,7 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
                 <select
                   value={miles}
                   onChange={(e) => setMiles(Number(e.target.value))}
-                  className={`${CONTROL} text-base text-fg`}
+                  className="field mt-1"
                 >
                   {MILES.map((m) => (
                     <option key={m} value={m}>
@@ -186,20 +182,12 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
                   ))}
                 </select>
               </label>
-              <button
-                type="button"
-                onClick={() => setNear(null)}
-                className="rounded-lg border border-line px-4 py-2 hover:bg-inset"
-              >
+              <button type="button" onClick={() => setNear(null)} className="btn-ghost">
                 Any distance
               </button>
             </>
           ) : (
-            <button
-              type="button"
-              onClick={useLocation}
-              className="rounded-lg border border-line px-4 py-2 hover:bg-inset"
-            >
+            <button type="button" onClick={useLocation} className="btn-ghost">
               Near me
             </button>
           )}
@@ -426,11 +414,7 @@ function ChurchDetails({
           </h2>
           <p className="text-sm text-soft">{church.address}</p>
         </div>
-        <button
-          type="button"
-          onClick={onClose}
-          className="rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-inset"
-        >
+        <button type="button" onClick={onClose} className="btn-ghost">
           Close
         </button>
       </div>

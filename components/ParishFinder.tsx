@@ -142,7 +142,7 @@ export default function ParishFinder() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               maxLength={100}
-              className="mt-1 w-56 rounded-lg border border-line bg-page px-3 py-2"
+              className="field mt-1 w-56"
             />
           </div>
           <div className="flex flex-col">
@@ -153,7 +153,7 @@ export default function ParishFinder() {
               id="parish-radius"
               value={radius}
               onChange={(e) => setRadius(Number(e.target.value))}
-              className="mt-1 rounded-lg border border-line bg-page px-3 py-2"
+              className="field mt-1"
             >
               {RADII.map((r) => (
                 <option key={r} value={r}>
@@ -162,19 +162,10 @@ export default function ParishFinder() {
               ))}
             </select>
           </div>
-          <button
-            type="submit"
-            disabled={busy}
-            className="rounded-full bg-accent px-5 py-2 font-medium text-accent-ink hover:opacity-90 disabled:opacity-60"
-          >
+          <button type="submit" disabled={busy} className="btn-primary">
             Search
           </button>
-          <button
-            type="button"
-            disabled={busy}
-            onClick={useLocation}
-            className="rounded-lg border border-line px-4 py-2 hover:bg-inset disabled:opacity-60"
-          >
+          <button type="button" disabled={busy} onClick={useLocation} className="btn-ghost">
             Use my location
           </button>
         </form>
@@ -263,7 +254,7 @@ function Results({
             value={nameFilter}
             onChange={(e) => onNameFilter(e.target.value)}
             maxLength={100}
-            className="mt-1 w-56 rounded-lg border border-line bg-page px-3 py-2"
+            className="field mt-1 w-56"
           />
         </div>
         <div className="flex flex-col">
@@ -274,7 +265,7 @@ function Results({
             id={`${ids}-sort`}
             value={sort}
             onChange={(e) => onSort(e.target.value as ParishSort)}
-            className="mt-1 rounded-lg border border-line bg-page px-3 py-2"
+            className="field mt-1"
           >
             <option value="distance">Distance (nearest first)</option>
             <option value="name">Name (A–Z)</option>

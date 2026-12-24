@@ -57,6 +57,7 @@ Screenshots were taken of the live site on desktop (1366 px) and mobile (390 px)
 - `.card` (hairline border, `rounded-xl`)
 - `.eyebrow`, `.page-title`, `.page-lede`, `.section-title`, `.rule-gold`
 - `.btn-primary`, `.btn-ghost`, `.more`
+- `.field`, `.switch`, `.notice` (added when the later pages were checked, below)
 - one `:focus-visible` ring
 - a global `prefers-reduced-motion` rule
 
@@ -120,3 +121,11 @@ Second pass (the remaining pages):
 - Two notices used raw amber classes; they now use tokens.
 - A global `scroll-margin-top`, so anchors such as `#day-21` and `#readings` stop below the sticky header.
 - Checkboxes and radios take the accent.
+
+Later pages (the times table, accounts, quiz stats, Contribute, Questions and the owner's page), checked against this plan after Phase 13:
+
+- They already used the tokens, fonts, cards and `PageHeader`.
+- Account and Owner had no introduction under the title; they have one now.
+- Text boxes came in four styles and two-way choices in three. Each has one shared class, `.field` and `.switch`, used on the earlier pages too.
+- The times table's and Find a Parish's square buttons are round, and small text buttons (Delete, Report, Remove) use `.more`.
+- "Change password" and "Delete my account" have serif titles like the cards beside them. On a question's page, the number of replies is no longer larger than the question.
