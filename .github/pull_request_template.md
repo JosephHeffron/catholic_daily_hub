@@ -1,48 +1,29 @@
-## PR Title
-
-chore: normalize line endings; fix husky CRLF
-
 ## Summary
 
-- Enforce LF for Husky hooks and shell scripts via .gitattributes
-- Keep CRLF for Windows-native scripts (.bat/.cmd/.ps1)
-- Add .editorconfig to guide editors
-- Update docs with renormalization steps and Windows guidance
+<!-- What changes, and why. A short list is fine. -->
+
+-
 
 ## BEFORE / AFTER
 
-- Before: `git add .` produced warning about CRLF/LF for `.husky/pre-push` on Windows/WSL.
-- After: No warnings; hooks remain LF and executable, Windows scripts use CRLF.
+<!-- What a visitor sees or what the code did, before and after. Add pictures for anything visible: phone and computer, light and dark. -->
 
-## Verification Outputs (paste results)
+- Before:
+- After:
 
-```
-# Clean status after commit
-git status
+## Verification Outputs
 
-# No warnings on add
-git add .
+<!-- What you ran and what it showed. Say plainly what you didn't check. -->
 
-# Husky hook header and file type (should be LF)
-head -n1 .husky/pre-push
-file .husky/pre-push  # should not show CRLF
-
-# Repo-scoped config
-git config --get core.autocrlf   # expect: input
-git config --get core.eol        # expect: lf
-git config --get core.safecrlf   # expect: warn
-
-# If needed, set executable bit and verify
-# git update-index --chmod=+x .husky/pre-push
-# git ls-files --stage .husky/pre-push  # mode should be 100755
-```
+- [ ] Lint, format check, typecheck and unit tests pass (the pre-push hook runs them)
+- [ ] New behavior has a test
+- [ ] Checked on a phone size and a computer size, in light and dark (visible changes only)
+- [ ] New or changed content checked against real data on the Vercel preview
 
 ## Notes for Reviewers
 
-- If line-ending churn appears on your machine, run:
+<!-- Anything to look at closely, left out on purpose, or to do after merging. -->
 
-```
-git add --renormalize .
-```
-
-- Windows users: Prefer WSL or ensure your editor honors .editorconfig. `.gitattributes` forces LF for hooks even with global `core.autocrlf=true`.
+- [ ] No copyrighted text (readings, modern Bible translations, the Catechism, articles)
+- [ ] Free of charge: no paid service, and light on the free plans
+- [ ] `CLAUDE.md` or the area's guide in `.claude/rules/` still matches the code
