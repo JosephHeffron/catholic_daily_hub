@@ -27,17 +27,17 @@ Then open http://localhost:3000. Every setting is optional in development, so `.
 
 ## Commands
 
-| Command                                  | What it does                                                                         |
-| ---------------------------------------- | ------------------------------------------------------------------------------------ |
-| `npm run dev`                            | Starts the site for development                                                      |
-| `npm run build`, then `npm start`        | Builds the site as it runs in production, then starts it on port 3000                |
-| `npm run lint`                           | Checks the code with ESLint                                                          |
-| `npm run typecheck`                      | Checks the types                                                                     |
-| `npm run format`, `npm run format:check` | Formats every file with Prettier, or only checks                                     |
-| `npm test`                               | Runs the unit tests, and fails if they cover less than 80% of `lib/`                 |
-| `npm run test:unit`                      | Runs the unit tests without measuring coverage, which is faster                      |
-| `npm run test:e2e`                       | Runs the browser and accessibility tests, starting the site itself                   |
-| `bash scripts/local-smoke.sh`            | Opens the main pages of a running development site, with an error for any that fails |
+| Command                                  | What it does                                                                |
+| ---------------------------------------- | --------------------------------------------------------------------------- |
+| `npm run dev`                            | Starts the site for development                                             |
+| `npm run build`, then `npm start`        | Builds the site as it runs in production, then starts it on port 3000       |
+| `npm run lint`                           | Checks the code with ESLint                                                 |
+| `npm run typecheck`                      | Checks the types                                                            |
+| `npm run format`, `npm run format:check` | Formats every file with Prettier, or only checks                            |
+| `npm test`                               | Runs the unit tests, and fails if they cover less than 80% of `lib/`        |
+| `npm run test:unit`                      | Runs the unit tests without measuring coverage, which is faster             |
+| `npm run test:e2e`                       | Runs the browser and accessibility tests, starting the site itself          |
+| `bash scripts/local-smoke.sh`            | Opens the main pages of a running development site, and lists any that fail |
 
 Run `npx playwright install chromium` once before the first browser tests.
 

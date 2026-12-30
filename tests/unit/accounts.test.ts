@@ -19,11 +19,26 @@ import {
   startSession,
   dismissReset,
   type Account,
+  type SignedIn,
 } from '@/lib/accounts/accounts'
 import { passwordEmail } from '@/lib/accounts/email'
 import { hashPassword, temporaryPassword, verifyPassword } from '@/lib/accounts/password'
 import { emailProblem, passwordProblem, usernameProblem } from '@/lib/accounts/rules'
 import { clearMemoryStore, storeGet } from '@/lib/store'
+
+// Passwords are scrambled for real; a test can hold the next one just before it is saved.
+const gate = vi.hoisted(() => ({ hold: null as (() => Promise<void>) | null }))
+vi.mock('@/lib/accounts/password', async (original) => {
+  const real = await original<typeof import('@/lib/accounts/password')>()
+  return {
+    ...real,
+    hashPassword: async (password: string) => {
+      const hash = await real.hashPassword(password)
+      await gate.hold?.()
+      return hash
+    },
+  }
+})
 
 const PASSWORD = 'candle river window'
 const make = async (username = 'Agnes', email = 'agnes@example.com', password = PASSWORD) => {
@@ -32,6 +47,25 @@ const make = async (username = 'Agnes', email = 'agnes@example.com', password = 
   return made
 }
 const fresh = async (a: Account) => (await findAccount(a.username))!
+
+/** Starts a password change and holds it just before it is saved; call the result to finish it. */
+async function changeUnderWay(me: SignedIn) {
+  let release = () => {}
+  const held = new Promise<void>((resolve) => (release = resolve))
+  const reached = new Promise<void>((resolve) => {
+    gate.hold = () => {
+      gate.hold = null
+      resolve()
+      return held
+    }
+  })
+  const changing = changePassword(me, PASSWORD, 'garden lantern stone')
+  await reached
+  return () => {
+    release()
+    return changing
+  }
+}
 
 beforeEach(() => {
   clearMemoryStore()
@@ -45,6 +79,7 @@ beforeEach(() => {
     vi.stubEnv(name, '')
 })
 afterEach(() => {
+  gate.hold = null
   vi.unstubAllEnvs()
   vi.useRealTimers()
 })
@@ -186,9 +221,9 @@ describe('accounts', () => {
     const a = await make()
     const token = await startSession(a)
     const me = (await sessionAccount(token))!
-    const changing = changePassword(me, PASSWORD, 'garden lantern stone')
-    await deleteAccount(a, PASSWORD)
-    expect(await changing).toMatchObject({ problem: expect.stringMatching(/no longer exists/) })
+    const finish = await changeUnderWay(me)
+    expect(await deleteAccount(a, PASSWORD)).toBeNull()
+    expect(await finish()).toMatchObject({ problem: expect.stringMatching(/no longer exists/) })
     expect(await sessionAccount(token)).toBeNull()
     expect(await members()).toEqual({ total: 0, newest: [] })
   })
@@ -337,9 +372,9 @@ describe('the owner', () => {
   it('stays blocked when a password change was already under way', async () => {
     const a = await make()
     const me = (await sessionAccount(await startSession(a)))!
-    const changing = changePassword(me, PASSWORD, 'garden lantern stone')
+    const finish = await changeUnderWay(me)
     await setBlocked(a.id, true)
-    await changing
+    expect(await finish()).toMatchObject({ blocked: true })
     expect(await findMember('Agnes')).toMatchObject({ blocked: true })
   })
 
