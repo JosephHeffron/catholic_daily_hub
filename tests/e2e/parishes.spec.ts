@@ -225,6 +225,56 @@ test('marks times found by pattern matching and links to a Mass-times directory'
   expect(violations.map((v) => `${v.id}: ${v.help}`)).toEqual([])
 })
 
+// The church as the finder gives it when its times are in our own table.
+const byHand = {
+  ...details,
+  method: 'hand',
+  schedule: { ...details.schedule, holyDayMasses: [] },
+  ours: { checked: '2026-12-15', note: 'Mass is in the school gym for now.' },
+  sources: ['https://stexample.test/mass-times', 'https://stexample.test/confession'],
+}
+
+for (const colorScheme of ['light', 'dark'] as const) {
+  test.describe(`${colorScheme} mode`, () => {
+    test.use({ colorScheme })
+
+    test('shows the times read by hand, with where they are from and when', async ({ page }) => {
+      await mockApis(page)
+      // OpenStreetMap lists no website for it, but we know it.
+      await page.route('**/api/parishes/search', (route) =>
+        route.fulfill({
+          contentType: 'application/x-ndjson',
+          body: ndjson(10, [{ ...parish, website: undefined }]),
+        }),
+      )
+      await page.route('**/api/parishes/way-202', (route) => route.fulfill({ json: byHand }))
+      await page.clock.install({ time: new Date(2026, 11, 19, 14, 0) })
+      await page.goto('/parishes')
+      await page.getByLabel('ZIP code or city').fill('10001')
+      await page.getByRole('button', { name: 'Search', exact: true }).click()
+      const card = page.getByRole('article').filter({ hasText: 'St. Example Church' })
+      await expect(card.getByRole('link', { name: 'Parish website' })).toHaveCount(0)
+      await card.getByRole('button', { name: 'Mass & confession times' }).click()
+      await expect(card.getByText(/^Read by hand on Tue, Dec 15, 2026, from/)).toBeVisible()
+      await expect(card.getByText('Mass is in the school gym for now.')).toBeVisible()
+      await expect(card.getByRole('link', { name: 'the parish’s website' })).toHaveAttribute(
+        'href',
+        'https://stexample.test/mass-times',
+      )
+      await expect(card.getByRole('link', { name: 'Parish website' })).toHaveAttribute(
+        'href',
+        'https://stexample.test/',
+      )
+      await expect(card.getByText('Saturday (vigil)')).toBeVisible()
+      await expect(card.getByText(/pattern matching|automatically|six months/)).toHaveCount(0)
+      const { violations } = await new AxeBuilder({ page })
+        .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+        .analyze()
+      expect(violations.map((v) => `${v.id}: ${v.help}`)).toEqual([])
+    })
+  })
+}
+
 test('shows a message for a place that cannot be found', async ({ page }) => {
   await mockApis(page)
   await page.goto('/parishes')
@@ -293,6 +343,32 @@ test('the My Parish card warns about times found by pattern matching', async ({ 
   ).toHaveText('Today, 1:00 PM (Spanish)')
 })
 
+test('the My Parish card says when the times read by hand are old or from a directory', async ({
+  page,
+}) => {
+  await saveParish(page)
+  await page.route('**/api/parishes/way-202', (route) =>
+    route.fulfill({
+      json: {
+        ...byHand,
+        ours: { checked: '2026-05-01', directory: 'Diocese of Example’s 2026 directory' },
+      },
+    }),
+  )
+  await page.clock.install({ time: new Date(2026, 11, 20, 9, 0) })
+  await page.goto('/')
+  const card = page.getByRole('region', { name: 'My Parish' })
+  await expect(
+    card.locator('dt', { hasText: 'Next Mass' }).locator('xpath=following-sibling::dd[1]'),
+  ).toHaveText('Today, 1:00 PM (Spanish)')
+  await expect(card.getByText(/^Read by hand on Fri, May 1, 2026, from/)).toBeVisible()
+  await expect(
+    card.getByRole('link', { name: /Diocese of Example’s 2026 directory/ }),
+  ).toBeVisible()
+  await expect(card.getByText(/more than six months ago/)).toBeVisible()
+  await expect(card.getByText(/pattern matching/)).toHaveCount(0)
+})
+
 test('without a saved parish, Today links to the parish finder', async ({ page }) => {
   await page.goto('/')
   const card = page.getByRole('region', { name: 'My Parish' })
@@ -353,6 +429,8 @@ test('reminds me an hour before the Sunday Mass I choose at my parish', async ({
   await page.clock.install({ time: new Date(2026, 11, 20, 6, 58) })
   await page.goto('/')
   const card = page.getByRole('region', { name: 'Reminders' })
+  // A Mass's language is in its label.
+  await expect(card.getByLabel('Which Mass')).toContainText('Sunday 1:00 PM (Spanish)')
   await card.getByLabel('Which Mass').selectOption({ label: 'Sunday 8:00 AM' })
   await card.getByLabel('An hour before Sunday Mass at St. Example Church').check()
   await page.clock.runFor(3 * 60_000)

@@ -37,8 +37,43 @@ export function nextOccurrence(day: (typeof DAYS)[number], time: string, from: D
   return when >= from ? when : at(from, offset + 7, time)
 }
 
-/** Occurrences of weekly entries from `now` over the next 7 days, soonest first. */
-function upcoming<T extends { day: (typeof DAYS)[number] }>(
+const ORDINALS = [
+  ['first', '1st'],
+  ['second', '2nd'],
+  ['third', '3rd'],
+  ['fourth', '4th'],
+  ['fifth', '5th'],
+]
+const MONTHS =
+  'january february march april may june july august september october november december'.split(' ')
+
+/**
+ * Whether the note on a time says it isn't held on that date: "first Friday", "2nd/4th of the
+ * month", "except the first Saturday" or "July–December". Anything else, such as "school year",
+ * can't be worked out, so the time stays, with its note.
+ */
+export function ruledOut(note: string | undefined, when: Date): boolean {
+  const text = note?.toLowerCase() ?? ''
+  const isWeek = (words: string) =>
+    ORDINALS[Math.ceil(when.getDate() / 7) - 1].some((w) => words.includes(w))
+  const [, except, week] =
+    text.match(/^(except the )?(first|second|third|fourth|fifth) \w+day\b/) ?? []
+  if (week) return except ? isWeek(week) : !isWeek(week)
+  const weeks = text.match(/^((?:1st|2nd|3rd|4th|5th)(?:\/|, | and )?)+(?= of the month)/)?.[0]
+  if (weeks) return !isWeek(weeks)
+  const [from, to] = (text.match(/^([a-z]+)–([a-z]+)$/) ?? [])
+    .slice(1)
+    .map((m) => MONTHS.indexOf(m))
+  if (from === undefined || from < 0 || to < 0) return false
+  const month = when.getMonth()
+  return from <= to ? month < from || month > to : month < from && month > to
+}
+
+/**
+ * Occurrences of weekly entries from `now` over the next 7 days, soonest first, leaving out those
+ * their own note rules out (unless that leaves none).
+ */
+function upcoming<T extends { day: (typeof DAYS)[number]; note?: string }>(
   entries: T[],
   now: Date,
   start: (e: T) => string,
@@ -57,7 +92,8 @@ function upcoming<T extends { day: (typeof DAYS)[number] }>(
         out.push({ ...e, when, dayLabel: labelFor(offset, when), inProgress })
     }
   }
-  return out.sort((a, b) => a.when.getTime() - b.when.getTime())
+  const held = out.filter((e) => !ruledOut(e.note, e.when))
+  return (held.length ? held : out).sort((a, b) => a.when.getTime() - b.when.getTime())
 }
 
 /** The next Mass at or after `now` (a Mass starting this minute still counts). */

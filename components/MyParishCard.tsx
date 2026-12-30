@@ -8,6 +8,7 @@ import { nextConfession, nextHolyDay, nextMass } from '@/lib/parishes/next'
 import type { Parish } from '@/lib/parishes/types'
 import { toISODate } from '@/lib/utils/date'
 import ChurchTitle from './ChurchTitle'
+import OurTimesNote from './OurTimesNote'
 
 const SHORT_DATE = (iso: string) => {
   const [y, m, d] = iso.split('-').map(Number)
@@ -57,13 +58,14 @@ function ParishSummary({ parish }: { parish: Parish }) {
     return () => clearInterval(id)
   }, [])
 
+  const website = parish.website ?? (data && 'parish' in data ? data.parish.website : undefined)
   const links = (
     <p className="mt-3 text-sm">
-      {parish.website && (
+      {website && (
         <>
           <a
             className="text-link underline hover:no-underline"
-            href={parish.website}
+            href={website}
             target="_blank"
             rel="noreferrer"
           >
@@ -174,6 +176,11 @@ function ParishSummary({ parish }: { parish: Parish }) {
             How to go to Confession
           </Link>
         </p>
+      )}
+      {data.ours && (
+        <div className="mt-3">
+          <OurTimesNote data={data} today={toISODate(now)} />
+        </div>
       )}
       {links}
     </>
