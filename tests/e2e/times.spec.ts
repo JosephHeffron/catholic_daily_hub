@@ -94,12 +94,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('366 churches')
+  await expect(status).toContainText('439 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(5)
+  await expect(region.locator('optgroup')).toHaveCount(6)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -251,6 +251,45 @@ test('shows the Diocese of Toledo, and a Mass that moves between two churches', 
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows Cleveland and its suburbs, with the language of each Mass', async ({ page }) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup[label="Diocese of Cleveland"] option')).toHaveText([
+    'Cleveland',
+    'Cleveland’s eastern suburbs',
+    'Cleveland’s western suburbs',
+    'Cleveland’s southern suburbs',
+  ])
+  await region.selectOption('Cleveland’s eastern suburbs')
+  await expect(status).toContainText('11 churches')
+  await region.selectOption('Cleveland’s southern suburbs')
+  await expect(status).toContainText('12 churches')
+  await region.selectOption('Cleveland’s western suburbs')
+  await expect(status).toContainText('16 churches')
+  await region.selectOption('Cleveland')
+  await expect(status).toContainText('34 churches')
+  // The diocese's own page for a church with no website of its own.
+  await expect(page.getByRole('link', { name: 'St. Barbara', exact: true })).toHaveAttribute(
+    'href',
+    'https://www.dioceseofcleveland.org/directories/parish-directory/st-barbara',
+  )
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  await expect(
+    page.getByRole('button', { name: /St\. Stanislaus/ }).filter({ hasText: 'Polish' }),
+  ).toHaveCount(1)
+  await expect(
+    page.getByRole('button', { name: /St\. Casimir \(Lithuanian\)/ }).filter({
+      hasText: 'Lithuanian',
+    }),
+  ).toHaveCount(2)
+  await page.getByRole('button', { name: /St\. Elizabeth of Hungary Shrine/ }).click()
+  await expect(page.getByRole('dialog', { name: 'St. Elizabeth of Hungary Shrine' })).toContainText(
+    'Part of St. Emeric parish.',
+  )
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -273,7 +312,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('366 churches')
+    await expect(status).toContainText('439 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {

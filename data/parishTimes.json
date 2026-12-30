@@ -22698,5 +22698,4762 @@
     "lon": -82.9557,
     "website": "https://toledodiocese.org/find-a-parish",
     "noTimes": "nosite"
+  },
+  {
+    "id": "blessed-trinity-cleveland",
+    "name": "Blessed Trinity",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "14040 Puritas Ave, Cleveland, OH 44135",
+    "lat": 41.4336,
+    "lon": -81.7913,
+    "osm": ["node-357462380"],
+    "website": "https://blessedtrinitycleveland.org/",
+    "source": "https://blessedtrinitycleveland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "cathedral-of-st-john-the-evangelist-cleveland",
+    "name": "Cathedral of St. John the Evangelist",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "1007 Superior Ave NE, Cleveland, OH 44114",
+    "lat": 41.5027,
+    "lon": -81.6877,
+    "osm": ["way-294598602"],
+    "website": "http://saintjohncathedral.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-name-cleveland",
+    "name": "Holy Name",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "8328 Broadway Ave SE, Cleveland, OH 44105",
+    "lat": 41.45,
+    "lon": -81.6293,
+    "osm": ["node-357462484"],
+    "website": "https://www.holynamecleveland.com/",
+    "source": "https://www.holynamecleveland.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-redeemer-cleveland",
+    "name": "Holy Redeemer",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "15712 Kipling Ave, Cleveland, OH 44110",
+    "lat": 41.5551,
+    "lon": -81.5684,
+    "osm": ["way-637366181"],
+    "website": "https://www.holyredeemer-cleveland.org/",
+    "source": "https://www.holyredeemer-cleveland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-cleveland",
+    "name": "Holy Rosary",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "12021 Mayfield Rd, Cleveland, OH 44106",
+    "lat": 41.509,
+    "lon": -81.5988,
+    "osm": ["way-531468207"],
+    "website": "https://holy-rosary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-oratory-cleveland",
+    "name": "Immaculate Conception Oratory",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "4129 Superior Ave, Cleveland, OH 44103",
+    "lat": 41.5145,
+    "lon": -81.6608,
+    "osm": ["node-357485572"],
+    "website": "https://institute-christ-king.org/cleveland-home",
+    "source": "https://institute-christ-king.org/cleveland-home",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Monday",
+        "start": "07:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:00"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ],
+    "confessionNote": "Half an hour before every Mass.",
+    "note": "Served by the Institute of Christ the King. Weekday Masses can change; check the bulletin."
+  },
+  {
+    "id": "immaculate-heart-of-mary-cleveland",
+    "name": "Immaculate Heart of Mary",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "6700 Lansing Ave, Cleveland, OH 44105",
+    "lat": 41.4526,
+    "lon": -81.6432,
+    "osm": ["way-374343898"],
+    "website": "http://www.immaculateheartchurch.org/",
+    "source": "http://www.immaculateheartchurch.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the convent chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the convent chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the convent chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the convent chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the convent chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Polish",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "mary-queen-of-peace-cleveland",
+    "name": "Mary Queen of Peace",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "4423 Pearl Rd, Cleveland, OH 44109",
+    "lat": 41.4355,
+    "lon": -81.7098,
+    "osm": ["way-100764369"],
+    "website": "https://maryqop.org/",
+    "source": "https://maryqop.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "06:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-angels-cleveland",
+    "name": "Our Lady of Angels",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "3644 Rocky River Dr, Cleveland, OH 44111",
+    "lat": 41.4541,
+    "lon": -81.8159,
+    "osm": ["node-3494254837"],
+    "website": "https://olangels.org/",
+    "source": "https://olangels.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-cleveland",
+    "name": "Our Lady of Lourdes",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "3395 E 53rd St, Cleveland, OH 44127",
+    "lat": 41.4649,
+    "lon": -81.6529,
+    "osm": ["way-734498752"],
+    "website": "https://www.ourladyoflourdes-cle.com/",
+    "source": "https://www.ourladyoflourdes-cle.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mount-carmel-cleveland",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "6928 Detroit Ave, Cleveland, OH 44102",
+    "lat": 41.4835,
+    "lon": -81.7326,
+    "osm": ["way-482921520"],
+    "website": "https://www.olmccleveland.org/",
+    "source": "https://www.olmccleveland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "our-lady-of-peace-cleveland",
+    "name": "Our Lady of Peace",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "12503 Buckingham Ave, Cleveland, OH 44120",
+    "lat": 41.4851,
+    "lon": -81.596,
+    "osm": ["way-346399940"],
+    "website": "http://www.olpchurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sagrada-familia-cleveland",
+    "name": "Sagrada Familia",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "7719 Detroit Ave, Cleveland, OH 44102",
+    "lat": 41.482,
+    "lon": -81.7377,
+    "osm": ["node-357518885"],
+    "website": "https://lasagradafamiliaparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-adalbert-cleveland",
+    "name": "St. Adalbert",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "2347 E 83rd St, Cleveland, OH 44104",
+    "lat": 41.4949,
+    "lon": -81.6295,
+    "osm": ["node-357462494"],
+    "website": "http://www.olpchurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-agnes-our-lady-of-fatima-cleveland",
+    "name": "St. Agnes–Our Lady of Fatima",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "6800 Lexington Ave, Cleveland, OH 44103",
+    "lat": 41.511,
+    "lon": -81.6428,
+    "osm": ["node-357479383"],
+    "website": "https://www.saolf.org/",
+    "source": "https://www.saolf.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-aloysius-st-agatha-cleveland",
+    "name": "St. Aloysius–St. Agatha",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "10932 St Clair Ave, Cleveland, OH 44108",
+    "lat": 41.5403,
+    "lon": -81.6095,
+    "osm": ["way-928990012"],
+    "website": "http://saintaloysiuscleveland.com/",
+    "source": "http://saintaloysiuscleveland.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before the Sunday Mass or by appointment."
+  },
+  {
+    "id": "st-andrew-kim-cleveland",
+    "name": "St. Andrew Kim",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "2310 W 14th St, Cleveland, OH 44113",
+    "lat": 41.4804,
+    "lon": -81.6914,
+    "osm": ["way-552902171"],
+    "website": "https://www.clekcc.org/",
+    "source": "https://www.clekcc.org/%EB%B3%B8%EB%8B%B9%EC%86%8C%EC%8B%9D/%EB%B3%B8%EB%8B%B9%EC%9D%BC%EC%A0%95",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:30",
+        "vigil": false,
+        "language": "Korean"
+      }
+    ],
+    "confessions": [],
+    "note": "The Korean Catholic community. From the calendar on its website."
+  },
+  {
+    "id": "st-augustine-cleveland",
+    "name": "St. Augustine",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "2486 W 14th St, Cleveland, OH 44113",
+    "lat": 41.4783,
+    "lon": -81.6914,
+    "osm": ["way-551479280"],
+    "website": "https://www.staugustinecleveland.org/",
+    "source": "https://www.staugustinecleveland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "interpreted for the Deaf"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "signed for the Deaf"
+      },
+      {
+        "day": "Monday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true,
+        "note": "interpreted for the Deaf"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-barbara-cleveland",
+    "name": "St. Barbara",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "1505 Denison Ave, Cleveland, OH 44109",
+    "lat": 41.4515,
+    "lon": -81.6917,
+    "osm": ["node-357515202"],
+    "website": "https://www.dioceseofcleveland.org/directories/parish-directory/st-barbara",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-boniface-cleveland",
+    "name": "St. Boniface",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "3545 W 54th St, Cleveland, OH 44102",
+    "lat": 41.458,
+    "lon": -81.7249,
+    "osm": ["way-766748060"],
+    "website": "https://www.dioceseofcleveland.org/directories/parish-directory/st-boniface",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-casimir-lithuanian-cleveland",
+    "name": "St. Casimir (Lithuanian)",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "18022 Neff Rd, Cleveland, OH 44119",
+    "lat": 41.5844,
+    "lon": -81.5532,
+    "osm": ["node-357462218"],
+    "website": "https://www.saintcasimirparish.org/",
+    "source": "https://www.saintcasimirparish.org/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Lithuanian"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-casimir-polish-cleveland",
+    "name": "St. Casimir (Polish)",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "8223 Sowinski Ave, Cleveland, OH 44103",
+    "lat": 41.5241,
+    "lon": -81.6305,
+    "osm": ["way-657043117"],
+    "website": "https://www.stcasimir.com/",
+    "source": "https://www.stcasimir.com/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before and after Mass."
+  },
+  {
+    "id": "st-colman-cleveland",
+    "name": "St. Colman",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "2027 W 65th St, Cleveland, OH 44102",
+    "lat": 41.4763,
+    "lon": -81.7301,
+    "osm": ["way-576014905"],
+    "website": "https://stcolmanparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-emeric-cleveland",
+    "name": "St. Emeric",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "1860 W 22nd St, Cleveland, OH 44113",
+    "lat": 41.4869,
+    "lon": -81.7022,
+    "osm": ["way-400846194"],
+    "website": "https://stemeric.com/",
+    "source": "https://stemeric.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Hungarian"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Mass or by appointment."
+  },
+  {
+    "id": "st-elizabeth-of-hungary-shrine-cleveland",
+    "name": "St. Elizabeth of Hungary Shrine",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "9016 Buckeye Rd, Cleveland, OH 44104",
+    "lat": 41.4854,
+    "lon": -81.6233,
+    "osm": ["node-357471361"],
+    "website": "https://stemeric.com/",
+    "source": "https://stemeric.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Mass or by appointment.",
+    "note": "Part of St. Emeric parish."
+  },
+  {
+    "id": "st-ignatius-of-antioch-cleveland",
+    "name": "St. Ignatius of Antioch",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "10205 Lorain Ave, Cleveland, OH 44111",
+    "lat": 41.4663,
+    "lon": -81.7553,
+    "osm": ["node-357462436"],
+    "website": "https://sioaparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jerome-cleveland",
+    "name": "St. Jerome",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "15000 Lake Shore Blvd, Cleveland, OH 44110",
+    "lat": 41.5734,
+    "lon": -81.5773,
+    "osm": ["node-357462326"],
+    "website": "https://www.stjeromecleveland.org/",
+    "source": "https://www.stjeromecleveland.org/church",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-cantius-cleveland",
+    "name": "St. John Cantius",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "906 College Ave, Cleveland, OH 44113",
+    "lat": 41.4805,
+    "lon": -81.6858,
+    "osm": ["node-2527186201"],
+    "website": "https://stjohncantiuschurch.org/",
+    "source": "https://stjohncantiuschurch.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "st-john-nepomucene-cleveland",
+    "name": "St. John Nepomucene",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "3785 Independence Rd, Cleveland, OH 44105",
+    "lat": 41.4555,
+    "lon": -81.6557,
+    "osm": ["way-636044381"],
+    "website": "https://st-john-nepomucene.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-leo-the-great-cleveland",
+    "name": "St. Leo the Great",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "4940 Broadview Rd, Cleveland, OH 44109",
+    "lat": 41.4227,
+    "lon": -81.6963,
+    "osm": ["node-357462480"],
+    "website": "https://www.leothegreat.org/",
+    "source": "https://www.leothegreat.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "second Sunday, in the chapel"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "16:15",
+        "end": "16:50",
+        "note": "second Sunday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-malachi-oratory-cleveland",
+    "name": "St. Malachi Oratory",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "1371 W 25th St, Cleveland, OH 44113",
+    "lat": 41.4933,
+    "lon": -81.7088,
+    "osm": ["node-357479450"],
+    "website": "https://www.patrickmalachicleveland.org/",
+    "source": "https://www.patrickmalachicleveland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "12:30"
+      }
+    ],
+    "note": "Part of St. Patrick parish, Bridge Avenue."
+  },
+  {
+    "id": "st-mark-cleveland",
+    "name": "St. Mark",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "15800 Montrose Ave, Cleveland, OH 44111",
+    "lat": 41.4673,
+    "lon": -81.8076,
+    "osm": ["way-1200035101"],
+    "website": "https://www.stmarkcleveland.com/",
+    "source": "https://www.stmarkcleveland.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.stmarkcleveland.com/confessions"
+  },
+  {
+    "id": "st-mary-collinwood-cleveland",
+    "name": "St. Mary, Collinwood",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "15519 Holmes Ave, Cleveland, OH 44110",
+    "lat": 41.5603,
+    "lon": -81.5734,
+    "osm": ["way-637366673"],
+    "website": "https://www.stmaryscollinwood.com/",
+    "source": "https://www.stmaryscollinwood.com/services/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false,
+        "language": "Slovenian"
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mel-cleveland",
+    "name": "St. Mel",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "14436 Triskett Rd, Cleveland, OH 44111",
+    "lat": 41.4614,
+    "lon": -81.7947,
+    "osm": ["node-357462411"],
+    "website": "https://www.stmel.net/",
+    "source": "https://www.stmel.net/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At St. Mark, Cleveland, on Saturday at 3:00 PM."
+  },
+  {
+    "id": "st-michael-the-archangel-cleveland",
+    "name": "St. Michael the Archangel",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "3114 Scranton Rd, Cleveland, OH 44109",
+    "lat": 41.4696,
+    "lon": -81.6971,
+    "osm": ["node-357508698"],
+    "website": "https://www.smacleveland.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-bridge-avenue-cleveland",
+    "name": "St. Patrick, Bridge Avenue",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "3602 Bridge Ave, Cleveland, OH 44113",
+    "lat": 41.483,
+    "lon": -81.7113,
+    "osm": ["way-416718102"],
+    "website": "https://www.patrickmalachicleveland.org/",
+    "source": "https://www.patrickmalachicleveland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the rectory chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:50",
+        "end": "17:20"
+      }
+    ],
+    "note": "Also Fridays in Lent and Advent at 5:30 PM."
+  },
+  {
+    "id": "st-patrick-west-park-cleveland",
+    "name": "St. Patrick, West Park",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "4427 Rocky River Dr, Cleveland, OH 44135",
+    "lat": 41.4349,
+    "lon": -81.8219,
+    "osm": ["node-357462401"],
+    "website": "https://www.2parishes1faithcle.org/",
+    "source": "https://www.2parishes1faithcle.org/news/mass-confession-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "The Thursday 8:30 AM Mass moves between this church and St. Vincent de Paul; it is there in January."
+  },
+  {
+    "id": "st-paul-cleveland",
+    "name": "St. Paul",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "1369 E 40th St, Cleveland, OH 44103",
+    "lat": 41.5161,
+    "lon": -81.6639,
+    "website": "https://stpaulcroatianchurch.org/",
+    "source": "https://stpaulcroatianchurch.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Croatian"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Croatian"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Croatian"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Croatian"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Croatian"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Croatian"
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Croatian"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "note": "The Croatian parish."
+  },
+  {
+    "id": "st-peter-cleveland",
+    "name": "St. Peter",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "1533 E 17th St, Cleveland, OH 44114",
+    "lat": 41.5056,
+    "lon": -81.6814,
+    "osm": ["way-709805017"],
+    "website": "https://www.stpetercleveland.org/",
+    "source": "https://www.stpetercleveland.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment, and on the Sundays of Advent."
+  },
+  {
+    "id": "st-rocco-cleveland",
+    "name": "St. Rocco",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "3205 Fulton Rd, Cleveland, OH 44109",
+    "lat": 41.4667,
+    "lon": -81.7075,
+    "osm": ["way-445512023"],
+    "website": "https://saintroccocleveland.com/",
+    "source": "https://saintroccocleveland.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-stanislaus-cleveland",
+    "name": "St. Stanislaus",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "3649 E 65th St, Cleveland, OH 44105",
+    "lat": 41.4592,
+    "lon": -81.6445,
+    "osm": ["way-557044720"],
+    "website": "https://www.ststanislaus.org/",
+    "source": "https://www.ststanislaus.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-stephen-cleveland",
+    "name": "St. Stephen",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "1930 W 54th St, Cleveland, OH 44102",
+    "lat": 41.4786,
+    "lon": -81.7237,
+    "website": "https://ststephencleveland.org/",
+    "source": "https://ststephencleveland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "in German on the first Sunday"
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "in Latin on the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-cleveland",
+    "name": "St. Vincent de Paul",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "13400 Lorain Ave, Cleveland, OH 44111",
+    "lat": 41.4573,
+    "lon": -81.7834,
+    "osm": ["node-357462431"],
+    "website": "https://www.2parishes1faithcle.org/",
+    "source": "https://www.2parishes1faithcle.org/news/mass-confession-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "in January; in turn with St. Patrick, West Park"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-vitus-cleveland",
+    "name": "St. Vitus",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "6019 Lausche Ave, Cleveland, OH 44103",
+    "lat": 41.5223,
+    "lon": -81.6493,
+    "osm": ["node-357462297"],
+    "website": "https://saintvitus.org/",
+    "source": "https://saintvitus.org/worship/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Slovenian"
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in St. Vitus Chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in St. Vitus Chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in St. Vitus Chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in St. Vitus Chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in St. Vitus Chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "st-wendelin-cleveland",
+    "name": "St. Wendelin",
+    "town": "Cleveland",
+    "region": "Cleveland",
+    "address": "2281 Columbus Rd, Cleveland, OH 44113",
+    "lat": 41.4815,
+    "lon": -81.7004,
+    "website": "https://www.stwendelincleveland.org/",
+    "source": "https://www.stwendelincleveland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "communion-of-saints-st-ann-cleveland-heights",
+    "name": "Communion of Saints, St. Ann",
+    "town": "Cleveland Heights",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "2175 Coventry Rd, Cleveland Heights, OH 44118",
+    "lat": 41.5005,
+    "lon": -81.5799,
+    "osm": ["way-340024939"],
+    "website": "https://www.communionofsaintsparish.org/",
+    "source": "https://www.communionofsaintsparish.org/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.communionofsaintsparish.org/reconciliation"
+  },
+  {
+    "id": "communion-of-saints-st-philomena-east-cleveland",
+    "name": "Communion of Saints, St. Philomena",
+    "town": "East Cleveland",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "13824 Euclid Ave, Cleveland, OH 44112",
+    "lat": 41.5261,
+    "lon": -81.5863,
+    "osm": ["node-8875597364"],
+    "website": "https://www.communionofsaintsparish.org/",
+    "source": "https://www.communionofsaintsparish.org/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At St. Ann, Cleveland Heights, on Saturday from 3:00 to 3:30 PM."
+  },
+  {
+    "id": "gesu-university-heights",
+    "name": "Gesu",
+    "town": "University Heights",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "2470 Miramar Blvd, University Heights, OH 44118",
+    "lat": 41.4908,
+    "lon": -81.533,
+    "osm": ["node-909522776"],
+    "website": "https://www.churchofthegesu.org/",
+    "source": "https://www.churchofthegesu.org/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-lake-euclid",
+    "name": "Our Lady of the Lake",
+    "town": "Euclid",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "19951 Lake Shore Blvd, Euclid, OH 44123",
+    "lat": 41.601,
+    "lon": -81.5408,
+    "osm": ["way-474477251"],
+    "website": "https://olleuclid.org/",
+    "source": "https://olleuclid.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false,
+        "note": "school year, at Villa Angela-St. Joseph High School"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "when school is out"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-national-shrine-euclid",
+    "name": "Our Lady of Lourdes National Shrine",
+    "town": "Euclid",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "21281 Chardon Rd, Euclid, OH 44117",
+    "lat": 41.5687,
+    "lon": -81.5315,
+    "osm": ["node-357462240"],
+    "website": "https://www.srstrinity.com/",
+    "source": "https://www.srstrinity.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "May–October"
+      }
+    ],
+    "confessions": [],
+    "note": "A shrine, not a parish. Mass is also said there on weekdays; ask the shrine for the times."
+  },
+  {
+    "id": "resurrection-of-our-lord-solon",
+    "name": "Resurrection of Our Lord",
+    "town": "Solon",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "32001 Cannon Rd, Solon, OH 44139",
+    "lat": 41.4093,
+    "lon": -81.4523,
+    "website": "https://www.churchofresurrection.org/",
+    "source": "https://www.churchofresurrection.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-of-jesus-south-euclid",
+    "name": "Sacred Heart of Jesus",
+    "town": "South Euclid",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "1545 S Green Rd, South Euclid, OH 44121",
+    "lat": 41.5181,
+    "lon": -81.5193,
+    "osm": ["node-357462276"],
+    "website": "https://www.sacredheartofjesusparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sts-robert-and-william-euclid",
+    "name": "Sts. Robert and William",
+    "town": "Euclid",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "367 E 260th St, Euclid, OH 44132",
+    "lat": 41.6163,
+    "lon": -81.503,
+    "osm": ["way-462221188"],
+    "website": "http://www.srweuclid.cc/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clare-lyndhurst",
+    "name": "St. Clare",
+    "town": "Lyndhurst",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "5659 Mayfield Rd, Lyndhurst, OH 44124",
+    "lat": 41.5201,
+    "lon": -81.4756,
+    "osm": ["node-357462288"],
+    "website": "http://www.saintclare.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-dominic-shaker-heights",
+    "name": "St. Dominic",
+    "town": "Shaker Heights",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "3450 Norwood Rd, Shaker Heights, OH 44122",
+    "lat": 41.4658,
+    "lon": -81.5458,
+    "osm": ["way-522130603"],
+    "website": "https://www.stdominicchurch.net/",
+    "source": "https://www.stdominicchurch.net/worship/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment.",
+    "confessionSource": "https://www.stdominicchurch.net/worship/sacraments"
+  },
+  {
+    "id": "st-francis-of-assisi-gates-mills",
+    "name": "St. Francis of Assisi",
+    "town": "Gates Mills",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "6850 Mayfield Rd, Gates Mills, OH 44040",
+    "lat": 41.52,
+    "lon": -81.4312,
+    "osm": ["way-256260354"],
+    "website": "https://www.stfrancisgm.org/",
+    "source": "https://www.stfrancisgm.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionNote": "Also on Monday evenings; the parish’s pages give different times."
+  },
+  {
+    "id": "st-joan-of-arc-chagrin-falls",
+    "name": "St. Joan of Arc",
+    "town": "Chagrin Falls",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "496 E Washington St, Chagrin Falls, OH 44022",
+    "lat": 41.4268,
+    "lon": -81.3751,
+    "osm": ["way-470112287"],
+    "website": "https://www.stjoanofarcchurch.org/",
+    "source": "https://www.stjoanofarcchurch.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-of-the-cross-euclid",
+    "name": "St. John of the Cross",
+    "town": "Euclid",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "140 Richmond Rd, Euclid, OH 44143",
+    "lat": 41.5838,
+    "lon": -81.4999,
+    "osm": ["node-6782812251"],
+    "website": "https://saintjohnofthecross.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paschal-baylon-highland-heights",
+    "name": "St. Paschal Baylon",
+    "town": "Highland Heights",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "5384 Wilson Mills Rd, Highland Heights, OH 44143",
+    "lat": 41.5375,
+    "lon": -81.4859,
+    "osm": ["way-264553427"],
+    "website": "https://church.saintpaschal.com/",
+    "source": "https://church.saintpaschal.com/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "in St. Ann Shrine"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "in St. Ann Shrine"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "in St. Ann Shrine"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "in St. Ann Shrine"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "in St. Ann Shrine"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-rita-solon",
+    "name": "St. Rita",
+    "town": "Solon",
+    "region": "Cleveland’s eastern suburbs",
+    "address": "32820 Baldwin Rd, Solon, OH 44139",
+    "lat": 41.3851,
+    "lon": -81.4457,
+    "osm": ["way-549494627"],
+    "website": "https://www.stritaparish.com/",
+    "source": "https://www.stritaparish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "mary-queen-of-the-apostles-brook-park",
+    "name": "Mary Queen of the Apostles",
+    "town": "Brook Park",
+    "region": "Cleveland’s western suburbs",
+    "address": "6455 Engle Rd, Brook Park, OH 44142",
+    "lat": 41.3917,
+    "lon": -81.8235,
+    "website": "https://www.mqabrookpark.org/",
+    "source": "https://www.mqabrookpark.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-adalbert-berea",
+    "name": "St. Adalbert",
+    "town": "Berea",
+    "region": "Cleveland’s western suburbs",
+    "address": "66 Adalbert St, Berea, OH 44017",
+    "lat": 41.3747,
+    "lon": -81.8548,
+    "osm": ["node-357462537"],
+    "website": "https://www.saintadalbertparish.org/",
+    "source": "https://www.saintadalbertparish.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-angela-merici-fairview-park",
+    "name": "St. Angela Merici",
+    "town": "Fairview Park",
+    "region": "Cleveland’s western suburbs",
+    "address": "20970 Lorain Rd, Fairview Park, OH 44126",
+    "lat": 41.4466,
+    "lon": -81.8527,
+    "osm": ["node-357462344"],
+    "website": "https://www.samparish.org/",
+    "source": "https://www.samparish.org/mass-confession-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-bartholomew-middleburg-heights",
+    "name": "St. Bartholomew",
+    "town": "Middleburg Heights",
+    "region": "Cleveland’s western suburbs",
+    "address": "14865 E Bagley Rd, Middleburg Heights, OH 44130",
+    "lat": 41.3673,
+    "lon": -81.8026,
+    "osm": ["node-357462539", "way-769750334"],
+    "website": "https://www.stbartholomewparish.org/",
+    "source": "https://www.stbartholomewparish.org/parish-liturgical-information",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:05",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:15"
+      }
+    ]
+  },
+  {
+    "id": "st-bernadette-westlake",
+    "name": "St. Bernadette",
+    "town": "Westlake",
+    "region": "Cleveland’s western suburbs",
+    "address": "2256 Clague Rd, Westlake, OH 44145",
+    "lat": 41.4546,
+    "lon": -81.8832,
+    "osm": ["node-357485655"],
+    "website": "https://www.saintbernadetteparish.org/",
+    "source": "https://www.saintbernadetteparish.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-brendan-north-olmsted",
+    "name": "St. Brendan",
+    "town": "North Olmsted",
+    "region": "Cleveland’s western suburbs",
+    "address": "4242 Brendan Ln, North Olmsted, OH 44070",
+    "lat": 41.4273,
+    "lon": -81.8805,
+    "website": "https://www.stbrendannortholmsted.org/",
+    "source": "https://www.stbrendannortholmsted.org/LiturgySchedule.aspx",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-christopher-rocky-river",
+    "name": "St. Christopher",
+    "town": "Rocky River",
+    "region": "Cleveland’s western suburbs",
+    "address": "20141 Detroit Rd, Rocky River, OH 44116",
+    "lat": 41.4784,
+    "lon": -81.8443,
+    "osm": ["way-1034658069"],
+    "website": "https://stchrisparish.com/",
+    "source": "https://stchrisparish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-clarence-north-olmsted",
+    "name": "St. Clarence",
+    "town": "North Olmsted",
+    "region": "Cleveland’s western suburbs",
+    "address": "30106 Lorain Rd, North Olmsted, OH 44070",
+    "lat": 41.4015,
+    "lon": -81.9532,
+    "osm": ["relation-10153058"],
+    "website": "https://www.st-clarence.org/",
+    "source": "https://www.st-clarence.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-clement-lakewood",
+    "name": "St. Clement",
+    "town": "Lakewood",
+    "region": "Cleveland’s western suburbs",
+    "address": "2022 Lincoln Ave, Lakewood, OH 44107",
+    "lat": 41.4765,
+    "lon": -81.795,
+    "osm": ["way-582329245"],
+    "website": "https://www.stclementlakewood.com/",
+    "source": "https://www.stclementlakewood.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-james-lakewood",
+    "name": "St. James",
+    "town": "Lakewood",
+    "region": "Cleveland’s western suburbs",
+    "address": "17514 Detroit Ave, Lakewood, OH 44107",
+    "lat": 41.4852,
+    "lon": -81.8178,
+    "osm": ["way-529559877"],
+    "website": "https://www.stjameslakewood.com/",
+    "source": "https://www.stjameslakewood.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment; also at St. Clement, Lakewood, on Saturday from 3:00 to 3:30 PM.",
+    "confessionSource": "https://www.stjameslakewood.com/confession"
+  },
+  {
+    "id": "st-john-neumann-strongsville",
+    "name": "St. John Neumann",
+    "town": "Strongsville",
+    "region": "Cleveland’s western suburbs",
+    "address": "16271 Pearl Rd, Strongsville, OH 44136",
+    "lat": 41.2983,
+    "lon": -81.8351,
+    "osm": ["node-357519568"],
+    "website": "https://sjnohio.com/",
+    "source": "https://sjnohio.com/mass-times-and-confession/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:15",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "17:15",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-strongsville",
+    "name": "St. Joseph",
+    "town": "Strongsville",
+    "region": "Cleveland’s western suburbs",
+    "address": "12700 Pearl Rd, Strongsville, OH 44136",
+    "lat": 41.3215,
+    "lon": -81.8363,
+    "osm": ["way-724462446"],
+    "website": "https://sjohio.org/",
+    "source": "https://sjohio.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "June–August"
+      },
+      {
+        "day": "Friday",
+        "time": "08:05",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:30",
+        "end": "20:00",
+        "note": "before the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-ladislas-westlake",
+    "name": "St. Ladislas",
+    "town": "Westlake",
+    "region": "Cleveland’s western suburbs",
+    "address": "2345 Bassett Rd, Westlake, OH 44145",
+    "lat": 41.4542,
+    "lon": -81.9449,
+    "osm": ["way-632244525"],
+    "website": "https://stladislas.org/",
+    "source": "https://stladislas.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-lakewood",
+    "name": "St. Luke",
+    "town": "Lakewood",
+    "region": "Cleveland’s western suburbs",
+    "address": "1212 Bunts Rd, Lakewood, OH 44107",
+    "lat": 41.4909,
+    "lon": -81.7898,
+    "osm": ["node-357462445"],
+    "website": "https://stlukelakewood.org/",
+    "source": "https://stlukelakewood.org/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-berea",
+    "name": "St. Mary",
+    "town": "Berea",
+    "region": "Cleveland’s western suburbs",
+    "address": "250 Kraft St, Berea, OH 44017",
+    "lat": 41.3658,
+    "lon": -81.866,
+    "osm": ["node-357465518"],
+    "website": "https://stmaryberea.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-falls-olmsted-falls",
+    "name": "St. Mary of the Falls",
+    "town": "Olmsted Falls",
+    "region": "Cleveland’s western suburbs",
+    "address": "25615 Bagley Rd, Olmsted Falls, OH 44138",
+    "lat": 41.3727,
+    "lon": -81.9032,
+    "osm": ["node-357462532"],
+    "website": "https://stmaryofthefalls.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-raphael-bay-village",
+    "name": "St. Raphael",
+    "town": "Bay Village",
+    "region": "Cleveland’s western suburbs",
+    "address": "525 Dover Center Rd, Bay Village, OH 44140",
+    "lat": 41.4794,
+    "lon": -81.921,
+    "osm": ["node-357462333"],
+    "website": "https://www.saintraphaelparish.com/",
+    "source": "https://www.saintraphaelparish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-richard-north-olmsted",
+    "name": "St. Richard",
+    "town": "North Olmsted",
+    "region": "Cleveland’s western suburbs",
+    "address": "26855 Lorain Rd, North Olmsted, OH 44070",
+    "lat": 41.4177,
+    "lon": -81.9193,
+    "osm": ["node-8944400937"],
+    "website": "https://www.stbrendannortholmsted.org/",
+    "source": "https://www.stbrendannortholmsted.org/LiturgySchedule.aspx",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "From the schedule on the website of its sister parish, St. Brendan, North Olmsted."
+  },
+  {
+    "id": "transfiguration-lakewood",
+    "name": "Transfiguration",
+    "town": "Lakewood",
+    "region": "Cleveland’s western suburbs",
+    "address": "12608 Madison Ave, Lakewood, OH 44107",
+    "lat": 41.477,
+    "lon": -81.7765,
+    "osm": ["way-416444638"],
+    "website": "https://www.dioceseofcleveland.org/directories/parish-directory/transfiguration-in-lakewood",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "assumption-broadview-heights",
+    "name": "Assumption",
+    "town": "Broadview Heights",
+    "region": "Cleveland’s southern suburbs",
+    "address": "9183 Broadview Rd, Broadview Heights, OH 44147",
+    "lat": 41.316,
+    "lon": -81.6846,
+    "website": "https://www.coabvm.org/",
+    "source": "https://www.coabvm.org/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also after the Saturday 4:00 PM Mass."
+  },
+  {
+    "id": "holy-family-parma",
+    "name": "Holy Family",
+    "town": "Parma",
+    "region": "Cleveland’s southern suburbs",
+    "address": "7367 York Rd, Parma, OH 44130",
+    "lat": 41.3651,
+    "lon": -81.7597,
+    "osm": ["way-635697936"],
+    "website": "https://holyfamparma.org/",
+    "source": "https://holyfamparma.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-garfield-heights",
+    "name": "Holy Spirit",
+    "town": "Garfield Heights",
+    "region": "Cleveland’s southern suburbs",
+    "address": "4341 E 131st St, Garfield Heights, OH 44105",
+    "lat": 41.4415,
+    "lon": -81.591,
+    "osm": ["node-357462508"],
+    "website": "https://www.holyspiritcleveland.org/",
+    "source": "https://www.holyspiritcleveland.org/about-us/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "16:50"
+      }
+    ]
+  },
+  {
+    "id": "st-basil-the-great-brecksville",
+    "name": "St. Basil the Great",
+    "town": "Brecksville",
+    "region": "Cleveland’s southern suburbs",
+    "address": "8700 Brecksville Rd, Brecksville, OH 44141",
+    "lat": 41.3257,
+    "lon": -81.6269,
+    "osm": ["node-357462554"],
+    "website": "https://basilthegreat.org/",
+    "source": "https://basilthegreat.org/masstimes/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "st-bridget-of-kildare-parma",
+    "name": "St. Bridget of Kildare",
+    "town": "Parma",
+    "region": "Cleveland’s southern suburbs",
+    "address": "5620 Hauserman Rd, Parma, OH 44130",
+    "lat": 41.4089,
+    "lon": -81.7576,
+    "website": "https://www.stbridgetparma.com/",
+    "source": "https://www.stbridgetparma.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-columbkille-parma",
+    "name": "St. Columbkille",
+    "town": "Parma",
+    "region": "Cleveland’s southern suburbs",
+    "address": "6740 Broadview Rd, Parma, OH 44134",
+    "lat": 41.3819,
+    "lon": -81.6848,
+    "osm": ["way-597953733"],
+    "website": "https://www.stcolumbkilleparish.org/",
+    "source": "https://www.stcolumbkilleparish.org/worship",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "before the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://www.stcolumbkilleparish.org/"
+  },
+  {
+    "id": "st-francis-de-sales-parma",
+    "name": "St. Francis de Sales",
+    "town": "Parma",
+    "region": "Cleveland’s southern suburbs",
+    "address": "3434 George Ave, Parma, OH 44134",
+    "lat": 41.4036,
+    "lon": -81.7085,
+    "osm": ["way-545831066"],
+    "website": "https://www.stfrancisdesales-church.org/",
+    "source": "https://www.stfrancisdesales-church.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-bosco-parma-heights",
+    "name": "St. John Bosco",
+    "town": "Parma Heights",
+    "region": "Cleveland’s southern suburbs",
+    "address": "6480 Pearl Rd, Parma Heights, OH 44130",
+    "lat": 41.3868,
+    "lon": -81.7719,
+    "osm": ["node-4458304577"],
+    "website": "https://sjbparmaheights.org/",
+    "source": "https://sjbparmaheights.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:15",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-albert-the-great-north-royalton",
+    "name": "St. Albert the Great",
+    "town": "North Royalton",
+    "region": "Cleveland’s southern suburbs",
+    "address": "6667 Wallings Rd, North Royalton, OH 44133",
+    "lat": 41.3258,
+    "lon": -81.734,
+    "osm": ["node-357462568"],
+    "website": "https://saint-albert.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-of-padua-parma",
+    "name": "St. Anthony of Padua",
+    "town": "Parma",
+    "region": "Cleveland’s southern suburbs",
+    "address": "6750 State Rd, Parma, OH 44134",
+    "lat": 41.3811,
+    "lon": -81.7122,
+    "osm": ["way-588781338"],
+    "website": "http://www.stanthonypaduaparma.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-charles-borromeo-parma",
+    "name": "St. Charles Borromeo",
+    "town": "Parma",
+    "region": "Cleveland’s southern suburbs",
+    "address": "5891 Ridge Rd, Parma, OH 44129",
+    "lat": 41.4025,
+    "lon": -81.7345,
+    "osm": ["way-531682753"],
+    "website": "http://www.stcharlesonline.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martin-of-tours-maple-heights",
+    "name": "St. Martin of Tours",
+    "town": "Maple Heights",
+    "region": "Cleveland’s southern suburbs",
+    "address": "14600 Turney Rd, Maple Heights, OH 44137",
+    "lat": 41.3937,
+    "lon": -81.5807,
+    "osm": ["way-503459304"],
+    "website": "https://www.stmartinoftours.info/",
+    "source": "https://www.stmartinoftours.info/weekly-bulletin",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30",
+        "end": "18:00"
+      }
+    ],
+    "confessionNote": "Also between the Sunday Masses before the first Friday.",
+    "note": "From the parish bulletin of December 20, 2026."
+  },
+  {
+    "id": "st-mary-bedford",
+    "name": "St. Mary",
+    "town": "Bedford",
+    "region": "Cleveland’s southern suburbs",
+    "address": "340 Union St, Bedford, OH 44146",
+    "lat": 41.3806,
+    "lon": -81.5249,
+    "osm": ["node-357473837"],
+    "website": "https://saintmarybedford.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthias-parma",
+    "name": "St. Matthias",
+    "town": "Parma",
+    "region": "Cleveland’s southern suburbs",
+    "address": "1200 W Sprague Rd, Parma, OH 44134",
+    "lat": 41.351,
+    "lon": -81.6868,
+    "osm": ["node-5237911510"],
+    "website": "http://www.stmatthiaschurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-independence",
+    "name": "St. Michael",
+    "town": "Independence",
+    "region": "Cleveland’s southern suburbs",
+    "address": "6912 Chestnut Rd, Independence, OH 44131",
+    "lat": 41.3849,
+    "lon": -81.6423,
+    "website": "http://www.stmichaelchurchindependence.org/index.html",
+    "source": "http://www.stmichaelchurchindependence.org/index.html",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "except the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-monica-garfield-heights",
+    "name": "St. Monica",
+    "town": "Garfield Heights",
+    "region": "Cleveland’s southern suburbs",
+    "address": "13623 Rockside Rd, Garfield Heights, OH 44125",
+    "lat": 41.4019,
+    "lon": -81.5877,
+    "osm": ["way-554618832"],
+    "website": "https://www.saintmonicachurch.net/",
+    "source": "https://www.saintmonicachurch.net/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "sts-peter-and-paul-garfield-heights",
+    "name": "Sts. Peter and Paul",
+    "town": "Garfield Heights",
+    "region": "Cleveland’s southern suburbs",
+    "address": "4750 Turney Rd, Garfield Heights, OH 44125",
+    "lat": 41.4312,
+    "lon": -81.6166,
+    "osm": ["way-410080066"],
+    "website": "https://www.dioceseofcleveland.org/directories/parish-directory/ss-peter-paul-parish-garfield-heights",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-therese-garfield-heights",
+    "name": "St. Therese",
+    "town": "Garfield Heights",
+    "region": "Cleveland’s southern suburbs",
+    "address": "5276 E 105th St, Garfield Heights, OH 44125",
+    "lat": 41.4182,
+    "lon": -81.6114,
+    "osm": ["way-410080067"],
+    "website": "https://www.sttheresegarfield.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-more-brooklyn",
+    "name": "St. Thomas More",
+    "town": "Brooklyn",
+    "region": "Cleveland’s southern suburbs",
+    "address": "4170 N Amber Dr, Brooklyn, OH 44144",
+    "lat": 41.4431,
+    "lon": -81.7384,
+    "osm": ["way-545862566"],
+    "website": "https://www.stmparish.net/",
+    "source": "https://www.stmparish.net/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
   }
 ]
