@@ -348,6 +348,19 @@ Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`): Mass
 - [x] **Unit 131 — Diocese of Steubenville.** (M)
   - 54 more churches, in three regions: Steubenville and Carrollton, St. Clairsville and Cambridge, and Marietta and Athens. 31 have Mass times and 24 have confession times, all from the parish’s own website or one it shares. Of the other 23, 16 have websites that refuse automated visits or don’t open, and 7 have no website that could be found; each is listed with a link.
 
+## Phases 15–22 — Every parish in the US
+
+Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`). The plan, with every diocese and its number of parishes, is in [`us-parishes.md`](us-parishes.md).
+
+- [ ] **Phase 15 — Groundwork** (Units 132–135): the reading tools in the repo, a page for each state, “Near me” across state lines, and a way to check saved times again.
+- [ ] **Phase 16 — Ohio’s neighbors:** 2,158 parishes, about 24 pull requests.
+- [ ] **Phase 17 — The rest of the Midwest:** 2,940 parishes, about 33 pull requests.
+- [ ] **Phase 18 — The Northeast:** 3,113 parishes, about 36 pull requests.
+- [ ] **Phase 19 — The South:** 2,051 parishes, about 25 pull requests.
+- [ ] **Phase 20 — Texas and the Plains:** 2,295 parishes, about 26 pull requests.
+- [ ] **Phase 21 — The West:** 2,502 parishes, about 32 pull requests.
+- [ ] **Phase 22 — Eastern Catholic churches and the Ordinariate:** 698 parishes, about 7 pull requests.
+
 ## Not planned yet
 
 Each of these has a free version that stores nothing about visitors on our side. None is approved yet; the owner decides.
