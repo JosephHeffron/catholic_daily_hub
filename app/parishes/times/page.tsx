@@ -44,12 +44,18 @@ const COVERS: Record<Region, string> = {
     'Warren, Niles, Girard, Hubbard, Cortland, Ashtabula, Conneaut, Geneva and nearby',
   'Canton and Kent':
     'Canton, Massillon, North Canton, Alliance, Kent, Ravenna, Streetsboro, Aurora and nearby',
+  'Steubenville and Carrollton':
+    'Steubenville, Wintersville, Toronto, Carrollton, Minerva, Malvern, Cadiz, Hopedale and nearby',
+  'St. Clairsville and Cambridge':
+    'St. Clairsville, Martins Ferry, Bellaire, Barnesville, Cambridge, Caldwell, Woodsfield and nearby',
+  'Marietta and Athens':
+    'Marietta, Beverly, McConnelsville, Athens, Pomeroy, Gallipolis, Ironton, Chesapeake and nearby',
 }
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Canton, Youngstown, Toledo, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {

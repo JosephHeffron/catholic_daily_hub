@@ -345,7 +345,8 @@ Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`): Mass
   - 88 more churches, in four regions: Akron, Lorain and Elyria, Mentor and Chardon, and Medina and Wooster. 58 have Mass times and 53 have confession times. Of the other 30, 28 have websites that refuse automated visits, and 2 have no working website; each is listed with a link. St. Anne in Rittman is left out: it has had no regular Masses since September 2025.
 - [x] **Unit 130 — Diocese of Youngstown.** (L)
   - 83 more churches, in three regions: Youngstown and Salem, Warren and Ashtabula, and Canton and Kent. 82 have Mass times and 57 have confession times: 69 from the parish’s own website or one it shares, and 13 from the diocese’s online directory, marked as such, where the parish has no website of its own or one that refuses automated visits. The other one, a campus chapel, is listed with a link. Six more are left out, because their parish or the diocese lists no regular Mass there.
-- [ ] **Unit 131 — Diocese of Steubenville.** (M)
+- [x] **Unit 131 — Diocese of Steubenville.** (M)
+  - 54 more churches, in three regions: Steubenville and Carrollton, St. Clairsville and Cambridge, and Marietta and Athens. 31 have Mass times and 24 have confession times, all from the parish’s own website or one it shares. Of the other 23, 16 have websites that refuse automated visits or don’t open, and 7 have no website that could be found; each is listed with a link.
 
 ## Not planned yet
 

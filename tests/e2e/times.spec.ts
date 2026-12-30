@@ -94,12 +94,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('579 churches')
+  await expect(status).toContainText('610 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(7)
+  await expect(region.locator('optgroup')).toHaveCount(8)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -375,6 +375,43 @@ test('shows the Diocese of Youngstown, and which times are from its directory', 
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows the Diocese of Steubenville, and a parish whose times are about to change', async ({
+  page,
+}) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup[label="Diocese of Steubenville"] option')).toHaveText([
+    'Steubenville and Carrollton',
+    'St. Clairsville and Cambridge',
+    'Marietta and Athens',
+  ])
+  await region.selectOption('Steubenville and Carrollton')
+  await expect(status).toContainText('14 churches')
+  await region.selectOption('St. Clairsville and Cambridge')
+  await expect(status).toContainText('7 churches')
+  // One whose website refuses automated visits, and one with none, are listed with a link.
+  await expect(page.getByRole('link', { name: 'St. Stephen', exact: true })).toHaveAttribute(
+    'href',
+    'http://nccchurches.org/',
+  )
+  await expect(page.getByRole('link', { name: 'St. Henry', exact: true })).toHaveAttribute(
+    'href',
+    'https://www.diosteub.org/parishfinder',
+  )
+  await region.selectOption('Marietta and Athens')
+  await expect(status).toContainText('10 churches')
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  await page
+    .getByRole('button', { name: /St\. Ann/ })
+    .first()
+    .click()
+  await expect(page.getByRole('dialog', { name: 'St. Ann' })).toContainText(
+    'New times from January 5, 2027.',
+  )
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -397,7 +434,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('579 churches')
+    await expect(status).toContainText('610 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {
