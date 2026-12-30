@@ -94,7 +94,7 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('439 churches')
+  await expect(status).toContainText('497 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
@@ -259,6 +259,10 @@ test('shows Cleveland and its suburbs, with the language of each Mass', async ({
     'Cleveland’s eastern suburbs',
     'Cleveland’s western suburbs',
     'Cleveland’s southern suburbs',
+    'Akron',
+    'Lorain and Elyria',
+    'Mentor and Chardon',
+    'Medina and Wooster',
   ])
   await region.selectOption('Cleveland’s eastern suburbs')
   await expect(status).toContainText('11 churches')
@@ -290,6 +294,45 @@ test('shows Cleveland and its suburbs, with the language of each Mass', async ({
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows the rest of the Diocese of Cleveland, and whose website a time is from', async ({
+  page,
+}) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await region.selectOption('Lorain and Elyria')
+  await expect(status).toContainText('14 churches')
+  await region.selectOption('Medina and Wooster')
+  await expect(status).toContainText('12 churches')
+  await region.selectOption('Mentor and Chardon')
+  await expect(status).toContainText('15 churches')
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  await expect(
+    page.getByRole('button', { name: /St\. Mary/ }).filter({ hasText: 'Spanish' }),
+  ).toHaveCount(2)
+  await region.selectOption('Akron')
+  await expect(status).toContainText('17 churches')
+  // One whose website refuses automated visits, and one with none, are listed with a link.
+  await expect(page.getByRole('link', { name: 'St. Bernard', exact: true })).toHaveAttribute(
+    'href',
+    'https://www.stbernardakron.org/',
+  )
+  await expect(
+    page.getByRole('link', { name: 'St. John the Baptist', exact: true }),
+  ).toHaveAttribute(
+    'href',
+    'https://www.dioceseofcleveland.org/directories/parish-directory/st-john-the-baptist-parish-akron',
+  )
+  await page
+    .getByRole('button', { name: /Our Lady of Victory/ })
+    .first()
+    .click()
+  await expect(page.getByRole('dialog', { name: 'Our Lady of Victory' })).toContainText(
+    'From the website of St. Matthew, Akron, its partner parish.',
+  )
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -312,7 +355,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('439 churches')
+    await expect(status).toContainText('497 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {

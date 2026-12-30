@@ -31,12 +31,19 @@ const COVERS: Record<Region, string> = {
     'Lakewood, Rocky River, Westlake, North Olmsted, Berea, Strongsville and nearby',
   'Cleveland’s southern suburbs':
     'Parma, Garfield Heights, Independence, Brecksville, North Royalton, Bedford and nearby',
+  Akron: 'Akron, Cuyahoga Falls, Stow, Hudson, Fairlawn, Barberton, Norton, Twinsburg and nearby',
+  'Lorain and Elyria':
+    'Lorain, Elyria, Avon, Avon Lake, Amherst, North Ridgeville, Oberlin, Wellington and nearby',
+  'Mentor and Chardon':
+    'Mentor, Willoughby, Painesville, Kirtland, Madison, Chardon, Middlefield and nearby',
+  'Medina and Wooster':
+    'Medina, Brunswick, Wadsworth, Wooster, Orrville, Ashland, Loudonville and nearby',
 }
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Toledo, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Toledo, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {
