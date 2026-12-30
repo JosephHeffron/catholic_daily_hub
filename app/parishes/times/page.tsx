@@ -19,19 +19,24 @@ const COVERS: Record<Region, string> = {
   'East of Columbus': 'Newark, Lancaster, Zanesville, Logan, Somerset and nearby',
   'South of Columbus':
     'Chillicothe, Circleville, Washington Court House, Jackson, Portsmouth and nearby',
+  Toledo: 'Toledo and its suburbs, Perrysburg, Bowling Green, Swanton and nearby',
+  'West of Toledo': 'Defiance, Bryan, Napoleon, Wauseon, Paulding and nearby',
+  'Lima and Findlay': 'Lima, Findlay, Ottawa, Delphos, Van Wert and nearby',
+  'Sandusky and Mansfield':
+    'Sandusky, Fremont, Tiffin, Fostoria, Norwalk, Bucyrus, Mansfield, Shelby and nearby',
 }
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Toledo, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {
   return (
     <section className="space-y-6">
       <PageHeader
-        eyebrow="Cincinnati, Columbus and nearby"
+        eyebrow="Cincinnati, Columbus, Toledo and nearby"
         title="Mass and Confession Times"
         aside={
           <Link className="btn-ghost" href="/parishes">

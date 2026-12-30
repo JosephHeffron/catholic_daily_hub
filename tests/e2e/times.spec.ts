@@ -94,12 +94,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('267 churches')
+  await expect(status).toContainText('366 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(4)
+  await expect(region.locator('optgroup')).toHaveCount(5)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -218,6 +218,39 @@ test('shows the regions around Columbus, and where Mass is while a church is clo
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows the Diocese of Toledo, and a Mass that moves between two churches', async ({
+  page,
+}) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup[label="Diocese of Toledo"] option')).toHaveText([
+    'Toledo',
+    'West of Toledo',
+    'Lima and Findlay',
+    'Sandusky and Mansfield',
+  ])
+  await region.selectOption('Toledo')
+  await expect(status).toContainText('37 churches')
+  await expect(
+    page.getByRole('link', { name: 'St. Francis de Sales Chapel', exact: true }),
+  ).toHaveAttribute('href', 'https://toledodiocese.org/find-a-parish')
+  await region.selectOption('Lima and Findlay')
+  await expect(status).toContainText('15 churches')
+  await region.selectOption('Sandusky and Mansfield')
+  await expect(status).toContainText('30 churches')
+  await region.selectOption('West of Toledo')
+  await expect(status).toContainText('17 churches')
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Saturday')
+  await expect(page.getByRole('button', { name: /Hicksville/ })).toContainText('odd months')
+  await expect(page.getByRole('button', { name: /Edgerton/ })).toContainText('even months')
+  await page.getByRole('button', { name: /St\. Mary.*Holy Cross Catholic School/ }).click()
+  await expect(page.getByRole('dialog', { name: 'St. Mary' })).toContainText(
+    'its weekend Masses in the chapel of Holy Cross Catholic School',
+  )
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -240,7 +273,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('267 churches')
+    await expect(status).toContainText('366 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {

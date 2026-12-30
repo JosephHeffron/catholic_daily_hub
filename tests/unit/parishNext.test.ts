@@ -72,6 +72,10 @@ describe('a time held only on some days', () => {
     ['July–December', on(2026, 12, 27), false],
     ['September–May', on(2027, 1, 3), false],
     ['September–May', on(2027, 6, 6), true],
+    ['odd months', on(2027, 1, 2), false],
+    ['odd months', on(2026, 12, 26), true],
+    ['even months', on(2026, 12, 26), false],
+    ['even months', on(2027, 1, 2), true],
     // Not something a date can settle: the time stays, with its note.
     ['school year', on(2027, 7, 4), false],
     ['before the first Friday', on(2027, 1, 20), false],

@@ -49,8 +49,8 @@ const MONTHS =
 
 /**
  * Whether the note on a time says it isn't held on that date: "first Friday", "2nd/4th of the
- * month", "except the first Saturday" or "July–December". Anything else, such as "school year",
- * can't be worked out, so the time stays, with its note.
+ * month", "except the first Saturday", "July–December" or "odd months" (January, March…). Anything
+ * else, such as "school year", can't be worked out, so the time stays, with its note.
  */
 export function ruledOut(note: string | undefined, when: Date): boolean {
   const text = note?.toLowerCase() ?? ''
@@ -61,6 +61,8 @@ export function ruledOut(note: string | undefined, when: Date): boolean {
   if (week) return except ? isWeek(week) : !isWeek(week)
   const weeks = text.match(/^((?:1st|2nd|3rd|4th|5th)(?:\/|, | and )?)+(?= of the month)/)?.[0]
   if (weeks) return !isWeek(weeks)
+  const months = text.match(/^(odd|even) months\b/)?.[1]
+  if (months) return (when.getMonth() % 2 === 0) !== (months === 'odd')
   const [from, to] = (text.match(/^([a-z]+)–([a-z]+)$/) ?? [])
     .slice(1)
     .map((m) => MONTHS.indexOf(m))
