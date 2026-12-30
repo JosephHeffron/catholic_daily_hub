@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { nextConfession, nextHolyDay, nextMass } from '@/lib/parishes/next'
+import { nextConfession, nextHolyDay, nextMass, ruledOut } from '@/lib/parishes/next'
 import type { ParishSchedule } from '@/lib/parishes/schema'
 
 const schedule: ParishSchedule = {
@@ -51,6 +51,51 @@ describe('nextMass', () => {
   it('is null without Masses', () => {
     expect(nextMass({ ...schedule, masses: [] }, at(19, 14))).toBeNull()
     expect(nextMass(undefined, at(19, 14))).toBeNull()
+  })
+})
+
+describe('a time held only on some days', () => {
+  const on = (year: number, month: number, day: number) => new Date(year, month - 1, day, 9)
+
+  it.each([
+    // Thursday, December 31, 2026 is a fifth Thursday; January 7, 2027 is a first one.
+    ['first Thursday, healing Mass', on(2026, 12, 31), true],
+    ['first Thursday, healing Mass', on(2027, 1, 7), false],
+    ['Third Sunday', on(2027, 1, 17), false],
+    ['third Sunday', on(2027, 1, 24), true],
+    ['1st/3rd/5th of the month', on(2027, 1, 31), false],
+    ['1st/3rd/5th of the month', on(2027, 1, 10), true],
+    ['2nd and 4th of the month', on(2027, 1, 10), false],
+    ['except the first Saturday', on(2027, 1, 2), true],
+    ['except the first Saturday', on(2027, 1, 9), false],
+    ['July–December', on(2027, 1, 3), true],
+    ['July–December', on(2026, 12, 27), false],
+    ['September–May', on(2027, 1, 3), false],
+    ['September–May', on(2027, 6, 6), true],
+    // Not something a date can settle: the time stays, with its note.
+    ['school year', on(2027, 7, 4), false],
+    ['before the first Friday', on(2027, 1, 20), false],
+    ['6:30 AM on first Fridays, September–May', on(2027, 7, 2), false],
+    [undefined, on(2027, 1, 3), false],
+  ])('%s on %s: ruled out is %s', (note, when, out) => {
+    expect(ruledOut(note, when)).toBe(out)
+  })
+
+  it('is passed over for the next one that is held, unless there is no other', () => {
+    const monthly = {
+      day: 'Thursday',
+      time: '19:00',
+      vigil: false,
+      note: 'first Thursday',
+    } as const
+    const now = on(2026, 12, 30)
+    expect(nextMass({ ...schedule, masses: [monthly, ...schedule.masses] }, now)).toMatchObject({
+      day: 'Saturday',
+      time: '17:00',
+    })
+    expect(nextMass({ ...schedule, masses: [monthly] }, now)).toMatchObject({
+      note: 'first Thursday',
+    })
   })
 })
 

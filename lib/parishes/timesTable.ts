@@ -38,6 +38,11 @@ export type TimesChurch = {
   address: string
   lat: number
   lon: number
+  /**
+   * The church on OpenStreetMap, such as "way-123", checked by hand: the parish finder then shows
+   * these times. More than one when it is mapped twice.
+   */
+  osm?: string[]
   website: string
   /** The page the times came from: on the parish's own site, unless `directory` is set. */
   source?: string

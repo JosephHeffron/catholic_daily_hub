@@ -8,7 +8,9 @@ import { viewParishes, type ParishSort } from '@/lib/parishes/listView'
 import { osmPageUrl } from '@/lib/parishes/osmLink'
 import { PAGE_SIZE, pageCount, readSearchStream } from '@/lib/parishes/searchStream'
 import type { Parish, ParishSearchResult } from '@/lib/parishes/types'
+import { toISODate } from '@/lib/utils/date'
 import ChurchTitle from './ChurchTitle'
+import OurTimesNote from './OurTimesNote'
 
 // The site's home page: its search link format could not be checked, so we don't build one.
 const MASS_TIMES_DIRECTORY = 'https://masstimes.org/'
@@ -458,7 +460,20 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
   return (
     <div className="space-y-4 text-sm">
       {data.status !== 'ok' && <p className="text-soft">{STATUS_TEXT[data.status]}</p>}
-      {data.parish.serviceTimes && (
+      {/* OpenStreetMap lists none, but we know it from reading the church's times. */}
+      {!parish.website && data.parish.website && (
+        <p>
+          <a
+            className="text-link underline hover:no-underline"
+            href={data.parish.website}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Parish website
+          </a>
+        </p>
+      )}
+      {data.parish.serviceTimes && !data.ours && (
         <p className="text-soft">
           <span className="font-medium">Listed in OpenStreetMap:</span> {data.parish.serviceTimes}
         </p>
@@ -573,7 +588,8 @@ function ParishDetailsPanel({ parish }: { parish: Parish }) {
         </p>
       )}
 
-      {data.status === 'ok' && (
+      <OurTimesNote data={data} today={toISODate(new Date())} />
+      {data.status === 'ok' && !data.ours && (
         <p className="text-xs text-muted">
           {byRules ? 'Found automatically on' : 'Read automatically by an AI model from'}{' '}
           {data.sources.map((u, i) => (

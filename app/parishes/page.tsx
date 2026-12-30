@@ -43,8 +43,12 @@ export default function ParishesPage() {
         >
           OpenStreetMap contributors
         </a>
-        . Times are read automatically from each parish&apos;s own website and can be wrong or out
-        of date; always confirm with the parish. A church missing?{' '}
+        . For churches in our{' '}
+        <Link className="underline hover:no-underline" href="/parishes/times">
+          times table
+        </Link>
+        , you see the times we read by hand. Others are read automatically from the parish&apos;s
+        own website and can be wrong. Always confirm with the parish. A church missing?{' '}
         <a
           className="underline hover:no-underline"
           href="https://www.openstreetmap.org/fixthemap"

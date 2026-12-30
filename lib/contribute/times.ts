@@ -27,6 +27,9 @@ export const approvedTimes = async (): Promise<SentTimes[]> =>
     (t): t is SentTimes => t !== null,
   )
 
+/** One church's approved times, by its id in our list. */
+export const approvedTimesFor = (id: string) => storeGet<SentTimes>(timesKey(id))
+
 /** The table as visitors see it. */
 export const shownChurches = async (): Promise<TimesChurch[]> =>
   applySentTimes(data as TimesChurch[], await approvedTimes())

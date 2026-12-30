@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { isParishId } from '@/lib/parishes/directory'
 import { haversineMiles } from '@/lib/parishes/distance'
 import { cleanSchedule } from '@/lib/parishes/schema'
 import { DAYS } from '@/lib/parishes/days'
@@ -46,6 +47,14 @@ describe('data/parishTimes.json', () => {
       expect(haversineMiles(area, c), c.id).toBeLessThan(area.miles)
       expect(new URL(c.website).protocol, c.id).toMatch(/^https?:$/)
     }
+  })
+
+  it('gives each OpenStreetMap id to one church only', () => {
+    const ids = CHURCHES.flatMap((c) => c.osm ?? [])
+    expect(ids.length).toBeGreaterThan(0)
+    for (const id of ids) expect(isParishId(id), id).toBe(true)
+    expect(new Set(ids).size).toBe(ids.length)
+    expect(CHURCHES.filter((c) => c.osm?.length === 0)).toEqual([])
   })
 
   it('lists each region under one diocese, and has churches in every region', () => {

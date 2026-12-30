@@ -4,6 +4,7 @@ import { useCallback, useEffect, useId, useState, useSyncExternalStore } from 'r
 import Link from 'next/link'
 import { formatTime } from '@/components/parishText'
 import { parseStored, readStored, subscribe, useDetails } from '@/lib/parishes/client'
+import type { Mass } from '@/lib/parishes/schema'
 import type { Parish } from '@/lib/parishes/types'
 import {
   createStoredValue,
@@ -25,8 +26,11 @@ const settingsStore = createStoredValue<Settings>('reminders', {})
 
 const optionKey = (m: { day: string; time: string; vigil: boolean }) =>
   `${m.day}|${m.time}|${m.vigil}`
-const optionLabel = (m: { day: string; time: string; vigil: boolean }) =>
-  `${m.day} ${formatTime(m.time)}${m.vigil ? ' (vigil)' : ''}`
+/** With what sets a Mass apart, such as its language or "July–December". */
+const optionLabel = (m: Pick<Mass, 'day' | 'time' | 'vigil' | 'language' | 'note'>) => {
+  const about = [m.vigil && 'vigil', m.language, m.note].filter(Boolean).join(', ')
+  return `${m.day} ${formatTime(m.time)}${about ? ` (${about})` : ''}`
+}
 
 const holyDayReminder = (now: Date) => holyDayEveReminder(now, upcomingHolyDays(now, 400))
 
@@ -159,16 +163,19 @@ function MassReminder({
   const weekend =
     'error' in data || data.status !== 'ok'
       ? []
-      : (data.schedule?.masses ?? [])
-          .filter((m) => m.vigil || m.day === 'Sunday')
-          .map((m) => ({ day: m.day as MassChoice['day'], time: m.time, vigil: m.vigil }))
+      : (data.schedule?.masses ?? []).filter((m) => m.vigil || m.day === 'Sunday')
   if (weekend.length === 0) {
     return <p className="text-soft">We couldn’t read the weekend Mass times at {parish.name}.</p>
   }
 
   const selectedKey = picked ?? (choice ? optionKey(choice) : optionKey(weekend[0]))
   const selected = weekend.find((m) => optionKey(m) === selectedKey) ?? weekend[0]
-  const toChoice = (m: (typeof weekend)[number]): MassChoice => ({ parishId: parish.id, ...m })
+  const toChoice = (m: Mass): MassChoice => ({
+    parishId: parish.id,
+    day: m.day as MassChoice['day'],
+    time: m.time,
+    vigil: m.vigil,
+  })
 
   return (
     <div>

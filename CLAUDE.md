@@ -84,7 +84,7 @@ When you change how an area works, update its file. Keep this one to what every 
 
 ## Roadmap
 
-Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Phases 1–13 are done, and "Not planned yet" lists what needs a decision first. Its ground rules apply to every change: no copyrighted text, free of charge, adapters never throw, CI green, and new cards checked against real data on the Vercel preview. So do those Phase 4 added: offline first, personal data only in `localStorage` (accounts are the one exception), and WCAG AA contrast. Content work (our own reading summaries, Gospel reflections and questions, saint write-ups, history) goes in as separate PRs outside the roadmap; their descriptions say what each covers.
+Work is planned in `docs/ROADMAP.md`: one unit = one branch and one PR, ticked when it merges; the owner's original requests are in `docs/owner-requests/`. Phases 1–13 are done, Phase 14 (Mass times across the country) is under way, and "Not planned yet" lists what needs a decision first. Its ground rules apply to every change: no copyrighted text, free of charge, adapters never throw, CI green, and new cards checked against real data on the Vercel preview. So do those Phase 4 added: offline first, personal data only in `localStorage` (accounts are the one exception), and WCAG AA contrast. Content work (our own reading summaries, Gospel reflections and questions, saint write-ups, history) goes in as separate PRs outside the roadmap; their descriptions say what each covers.
 
 ## Repo conventions / gotchas
 

@@ -52,12 +52,28 @@ export type ParishStatus =
   /** Too many new parishes were read this hour; try again later. */
   | 'busy'
 
+export type OurTimes = {
+  /** The day they were read, YYYY-MM-DD. */
+  checked: string
+  /** The diocese's directory they came from, when the parish's own site gives none. */
+  directory?: string
+  /** A member sent them in and the owner approved them. */
+  sentIn?: boolean
+  /** Something to know about the church, such as where Mass is while it is closed. */
+  note?: string
+}
+
 export type ParishDetails = {
   parish: Parish
   status: ParishStatus
   schedule?: ParishSchedule
-  /** How `schedule` was read: by Claude, or by the pattern-matching fallback (less reliable). */
-  method?: 'ai' | 'rules'
+  /**
+   * How `schedule` was read: by hand (`ours`), by Claude, or by the pattern-matching fallback
+   * (less reliable).
+   */
+  method?: 'hand' | 'ai' | 'rules'
+  /** About times from our own list, the one the times table shows (`ourTimes.ts`). */
+  ours?: OurTimes
   /** Pages the times were read from. */
   sources: string[]
   bulletinUrl?: string

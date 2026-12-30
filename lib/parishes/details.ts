@@ -7,13 +7,15 @@ import { getParish, isParishId } from './directory'
 import { extractSchedule, extractionAvailable, takeBudget, type Page } from './extract'
 import { safeFetch, type Getter } from './fetchSite'
 import { MAX_TEXT, findBulletinLink, findFeedLink, findScheduleLinks, htmlToText } from './html'
+import { withOurTimes } from './ourTimes'
 import { allowedByRobots } from './robots'
 import { ruleExtract } from './ruleExtract'
 import type { Parish, ParishDetails, ParishStatus } from './types'
 
 // One parish's page: its OSM record, then its website (schedule pages, bulletin link, RSS
-// headlines), then Claude's reading of the times. Never throws for a site problem; the
-// visitor always gets at least the parish's name, address and website link.
+// headlines), then the times: ours when we have read them by hand (ourTimes.ts), else an automatic
+// reading. Never throws for a site problem; the visitor always gets at least the parish's name,
+// address and website link.
 
 const OK_TTL = 7 * 24 * 3600
 const RETRY_TTL = 24 * 3600
@@ -113,9 +115,15 @@ export function hasOldWebsite({ parish }: ParishDetails): boolean {
 
 /**
  * Details for an OSM id like "node-123": null for an id that is not a Catholic church in
- * OpenStreetMap. Throws only when OpenStreetMap itself can't be reached.
+ * OpenStreetMap. Throws only when OpenStreetMap itself can't be reached. The times we read by hand
+ * go in last, not into the cache, so a correction to them shows at once.
  */
 export async function getParishDetails(id: string): Promise<ParishDetails | null> {
+  const details = await readDetails(id)
+  return details && withOurTimes(details)
+}
+
+async function readDetails(id: string): Promise<ParishDetails | null> {
   if (!isParishId(id)) return null
   const key = `parish:details:${id}`
   const cached = await cacheGet<ParishDetails>(key)
