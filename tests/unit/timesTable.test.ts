@@ -29,6 +29,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Archdiocese of Indianapolis': { lat: 39.3, lon: -85.22, miles: 40 },
     // It runs from Ada and Bolivar in the north to Portsmouth on the Ohio River.
     'Diocese of Columbus': { lat: 39.96, lon: -83, miles: 100 },
+    // Fostoria
+    'Diocese of Toledo': { lat: 41.16, lon: -83.42, miles: 75 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */

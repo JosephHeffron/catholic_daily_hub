@@ -337,7 +337,8 @@ Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`): Mass
 
 - [x] **Unit 126 — Our times in the parish finder.** (M)
   - For a church in the times table, Find a Parish, My Parish and the Mass reminder show the times read by hand, with where and when they were read, instead of the automatic ones.
-- [ ] **Unit 127 — Diocese of Toledo.** (L)
+- [x] **Unit 127 — Diocese of Toledo.** (L)
+  - 131 more churches, in four regions: Toledo, West of Toledo, Lima and Findlay, and Sandusky and Mansfield. 99 have times; the others refuse automated reading or have no working website, and are listed with a link.
 - [ ] **Unit 128 — Diocese of Cleveland: Cuyahoga County.** (L)
 - [ ] **Unit 129 — Diocese of Cleveland: the other counties.** (L)
 - [ ] **Unit 130 — Diocese of Youngstown.** (L)
