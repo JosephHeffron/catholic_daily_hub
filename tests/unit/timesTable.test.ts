@@ -33,11 +33,14 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Toledo': { lat: 41.16, lon: -83.42, miles: 75 },
     // Near Akron, halfway between Madison and Loudonville.
     'Diocese of Cleveland': { lat: 41.22, lon: -81.64, miles: 52 },
+    // Near Newton Falls; it runs from Conneaut on Lake Erie to East Liverpool on the Ohio River.
+    'Diocese of Youngstown': { lat: 41.28, lon: -80.96, miles: 55 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
 const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>> = {
   'Diocese of Covington': 'covdio.org',
+  'Diocese of Youngstown': 'doy.org',
 }
 
 describe('data/parishTimes.json', () => {
