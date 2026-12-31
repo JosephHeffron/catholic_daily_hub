@@ -27,6 +27,7 @@ const FILES: Record<DioceseSlug, () => Promise<{ default: unknown }>> = {
   lexington: () => import('@/data/times/lexington.json'),
   owensboro: () => import('@/data/times/owensboro.json'),
   'wheeling-charleston': () => import('@/data/times/wheeling-charleston.json'),
+  detroit: () => import('@/data/times/detroit.json'),
   'grand-rapids': () => import('@/data/times/grand-rapids.json'),
   lansing: () => import('@/data/times/lansing.json'),
   kalamazoo: () => import('@/data/times/kalamazoo.json'),

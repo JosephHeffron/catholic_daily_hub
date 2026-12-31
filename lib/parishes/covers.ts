@@ -105,6 +105,26 @@ export const COVERS: Record<Region, string> = {
     'Charleston, Huntington, Hurricane, St. Albans, Madison, Logan, Williamson, Gassaway and nearby',
   'Beckley and Bluefield':
     'Beckley, Oak Hill, Bluefield, Princeton, Welch, White Sulphur Springs, Summersville, Marlinton and nearby',
+  Detroit: 'Detroit and Hamtramck',
+  'Grosse Pointe and St. Clair Shores':
+    'Grosse Pointe Farms, Grosse Pointe Park, Grosse Pointe Woods and St. Clair Shores',
+  'Dearborn and Downriver':
+    'Dearborn, Dearborn Heights, Allen Park, Lincoln Park, Taylor, Southgate, Wyandotte, Trenton and nearby',
+  'Livonia and Canton':
+    'Livonia, Redford, Westland, Garden City, Canton, Plymouth, Northville, Belleville and nearby',
+  'Southfield and Royal Oak':
+    'Southfield, Royal Oak, Berkley, Birmingham, Clawson, Madison Heights, Oak Park, Troy and nearby',
+  'Farmington and Novi':
+    'Farmington, Farmington Hills, Novi, South Lyon, Walled Lake, West Bloomfield, Milford, White Lake and nearby',
+  'Pontiac and Rochester':
+    'Pontiac, Auburn Hills, Bloomfield Hills, Rochester, Rochester Hills, Clarkston, Lake Orion, Waterford and nearby',
+  'Warren and Sterling Heights':
+    'Warren, Center Line, Eastpointe, Roseville, Sterling Heights, Utica, Clinton Township, Mount Clemens and nearby',
+  'Shelby Township and Romeo':
+    'Shelby Township, Macomb Township, Romeo, Armada, New Baltimore, Richmond, Memphis and nearby',
+  'Port Huron and Lapeer':
+    'Port Huron, Marysville, St. Clair, Marine City, Algonac, Yale, Imlay City, Lapeer and nearby',
+  'Monroe County': 'Monroe, Carleton, Newport, Ida, Erie, Temperance and nearby',
   'Grand Rapids':
     'Grand Rapids, Wyoming, Kentwood, Grandville, Rockford, Lowell, Sparta, Cedar Springs and nearby',
   'Holland and Grand Haven':

@@ -668,8 +668,19 @@ test('shows Michigan, with its western counties in Central Time', async ({ page 
   await openState(page, 'michigan')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
-  await expect(region.locator('optgroup')).toHaveCount(6)
+  await expect(region.locator('optgroup')).toHaveCount(7)
   for (const [name, count] of [
+    ['Detroit', 23],
+    ['Grosse Pointe and St. Clair Shores', 2],
+    ['Dearborn and Downriver', 18],
+    ['Livonia and Canton', 11],
+    ['Southfield and Royal Oak', 8],
+    ['Farmington and Novi', 5],
+    ['Pontiac and Rochester', 10],
+    ['Warren and Sterling Heights', 15],
+    ['Shelby Township and Romeo', 6],
+    ['Port Huron and Lapeer', 12],
+    ['Monroe County', 7],
     ['Grand Rapids', 35],
     ['Holland and Grand Haven', 10],
     ['Muskegon and Ludington', 25],

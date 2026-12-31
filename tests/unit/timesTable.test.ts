@@ -57,6 +57,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Owensboro': { lat: 37.15, lon: -87.7, miles: 95 },
     // Near Buckhannon; it runs from Williamson to Harpers Ferry, and from Chester to Bluefield.
     'Diocese of Wheeling-Charleston': { lat: 38.75, lon: -80.15, miles: 140 },
+    // Between Detroit and Troy; it runs from Temperance by Ohio to North Branch and Port Huron.
+    'Archdiocese of Detroit': { lat: 42.5, lon: -83.05, miles: 60 },
     // Near Newaygo; it runs from Holland to Irons.
     'Diocese of Grand Rapids': { lat: 43.46, lon: -85.64, miles: 60 },
     // Near Howell; it runs from Hillsdale to Clio and Otisville.
