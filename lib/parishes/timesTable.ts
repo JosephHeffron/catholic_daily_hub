@@ -19,6 +19,7 @@ export const STATES = [
   { slug: 'indiana', name: 'Indiana' },
   { slug: 'kentucky', name: 'Kentucky' },
   { slug: 'west-virginia', name: 'West Virginia' },
+  { slug: 'michigan', name: 'Michigan' },
 ] as const
 export type State = (typeof STATES)[number]
 export type StateSlug = State['slug']
@@ -163,6 +164,62 @@ export const DIOCESES = [
       'Parkersburg and New Martinsville',
       'Charleston and Huntington',
       'Beckley and Bluefield',
+    ],
+  },
+  {
+    name: 'Diocese of Grand Rapids',
+    slug: 'grand-rapids',
+    state: 'michigan',
+    regions: [
+      'Grand Rapids',
+      'Holland and Grand Haven',
+      'Muskegon and Ludington',
+      'Big Rapids and Ionia',
+    ],
+  },
+  {
+    name: 'Diocese of Lansing',
+    slug: 'lansing',
+    state: 'michigan',
+    regions: [
+      'Greater Lansing',
+      'Flint and Genesee County',
+      'Ann Arbor and Livingston County',
+      'Jackson, Adrian and Hillsdale',
+    ],
+  },
+  {
+    name: 'Diocese of Kalamazoo',
+    slug: 'kalamazoo',
+    state: 'michigan',
+    regions: ['Kalamazoo and Battle Creek', 'St. Joseph and South Haven'],
+  },
+  {
+    name: 'Diocese of Saginaw',
+    slug: 'saginaw',
+    state: 'michigan',
+    regions: ['Saginaw', 'Bay City and Midland', 'Michigan’s Thumb', 'Mount Pleasant and Alma'],
+  },
+  {
+    name: 'Diocese of Gaylord',
+    slug: 'gaylord',
+    state: 'michigan',
+    regions: [
+      'Traverse City and Manistee',
+      'Gaylord and Petoskey',
+      'Alpena and Oscoda',
+      'Cadillac and West Branch',
+    ],
+  },
+  {
+    name: 'Diocese of Marquette',
+    slug: 'marquette',
+    state: 'michigan',
+    regions: [
+      'Marquette and Munising',
+      'Sault Ste. Marie and St. Ignace',
+      'Escanaba and Iron Mountain',
+      'Houghton and Ironwood',
     ],
   },
 ] as const

@@ -1,0 +1,3199 @@
+[
+  {
+    "id": "st-mary-cathedral-lansing",
+    "name": "St. Mary Cathedral",
+    "town": "Lansing",
+    "region": "Greater Lansing",
+    "address": "219 Seymour Ave, Lansing, MI 48933",
+    "lat": 42.7356,
+    "lon": -84.556,
+    "osm": ["way-42504709"],
+    "website": "http://www.stmarylansing.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "church-of-the-resurrection-lansing",
+    "name": "Church of the Resurrection",
+    "town": "Lansing",
+    "region": "Greater Lansing",
+    "address": "1505 E Michigan Ave, Lansing, MI 48912",
+    "lat": 42.7339,
+    "lon": -84.5287,
+    "osm": ["way-272060813"],
+    "website": "https://www.corlansing.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "cristo-rey-lansing",
+    "name": "Cristo Rey",
+    "town": "Lansing",
+    "region": "Greater Lansing",
+    "address": "201 W Miller Rd, Lansing, MI 48911",
+    "lat": 42.6692,
+    "lon": -84.5541,
+    "website": "https://www.cristoreychurch.org/",
+    "source": "https://www.cristoreychurch.org/mass-times-and-confessions",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "English and Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "second and fourth Fridays at the Cristo Rey Center, 1717 N High St"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-heart-of-mary-lansing",
+    "name": "Immaculate Heart of Mary",
+    "town": "Lansing",
+    "region": "Greater Lansing",
+    "address": "3815 S Cedar St, Lansing, MI 48910",
+    "lat": 42.6933,
+    "lon": -84.5476,
+    "osm": ["node-3312916261"],
+    "website": "https://www.ihmlansing.org/",
+    "source": "https://www.ihmlansing.org/mass-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "09:45"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-dung-lac-lansing",
+    "name": "St. Andrew Dung-Lac",
+    "town": "Lansing",
+    "region": "Greater Lansing",
+    "address": "1611 W Oakland Ave, Lansing, MI 48915",
+    "lat": 42.7429,
+    "lon": -84.573,
+    "website": "https://www.dioceseoflansing.org/parish/st-andrew-dung-lac-lansing",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-gerard-lansing",
+    "name": "St. Gerard",
+    "town": "Lansing",
+    "region": "Greater Lansing",
+    "address": "4437 W Willow Hwy, Lansing, MI 48917",
+    "lat": 42.7483,
+    "lon": -84.6114,
+    "website": "http://www.stgerard.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-therese-lansing",
+    "name": "St. Therese",
+    "town": "Lansing",
+    "region": "Greater Lansing",
+    "address": "102 W Randolph St, Lansing, MI 48906",
+    "lat": 42.7601,
+    "lon": -84.5529,
+    "website": "http://www.sttherese.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-aquinas-east-lansing",
+    "name": "St. Thomas Aquinas",
+    "town": "East Lansing",
+    "region": "Greater Lansing",
+    "address": "955 Alton Rd, East Lansing, MI 48823",
+    "lat": 42.744,
+    "lon": -84.4743,
+    "osm": ["way-758011259"],
+    "website": "http://www.elcatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martha-okemos",
+    "name": "St. Martha",
+    "town": "Okemos",
+    "region": "Greater Lansing",
+    "address": "1100 W Grand River Ave, Okemos, MI 48864",
+    "lat": 42.7136,
+    "lon": -84.3858,
+    "website": "http://www.st-martha.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-williamston",
+    "name": "St. Mary",
+    "town": "Williamston",
+    "region": "Greater Lansing",
+    "address": "157 High St, Williamston, MI 48895",
+    "lat": 42.6898,
+    "lon": -84.2818,
+    "website": "https://stmarywilliamston.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-mason-mi",
+    "name": "St. James",
+    "town": "Mason, MI",
+    "region": "Greater Lansing",
+    "address": "1010 S Lansing St, Mason, MI 48854",
+    "lat": 42.5714,
+    "lon": -84.4443,
+    "website": "https://www.saintsjcc.org/",
+    "source": "https://www.saintsjcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "sts-cornelius-and-cyprian-bunker-hill",
+    "name": "Sts. Cornelius and Cyprian",
+    "town": "Bunker Hill",
+    "region": "Greater Lansing",
+    "address": "1320 Catholic Church Rd, Leslie, MI 49251",
+    "lat": 42.4898,
+    "lon": -84.3058,
+    "website": "https://www.saintsjcc.org/",
+    "source": "https://www.saintsjcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:45"
+      }
+    ],
+    "note": "Part of the Catholic Community of St. James, Mason."
+  },
+  {
+    "id": "st-jude-dewitt",
+    "name": "St. Jude",
+    "town": "DeWitt",
+    "region": "Greater Lansing",
+    "address": "801 N Bridge St, DeWitt, MI 48820",
+    "lat": 42.8482,
+    "lon": -84.5701,
+    "osm": ["way-733860958"],
+    "website": "http://www.stjudedewitt.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-grand-ledge",
+    "name": "St. Michael",
+    "town": "Grand Ledge",
+    "region": "Greater Lansing",
+    "address": "345 Edwards St, Grand Ledge, MI 48837",
+    "lat": 42.7445,
+    "lon": -84.7467,
+    "website": "http://www.stmichaelgl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-charlotte",
+    "name": "St. Mary",
+    "town": "Charlotte",
+    "region": "Greater Lansing",
+    "address": "807 St Marys Blvd, Charlotte, MI 48813",
+    "lat": 42.5513,
+    "lon": -84.829,
+    "osm": ["node-1123499711"],
+    "website": "http://www.stmarycharlotte.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-eaton-rapids",
+    "name": "St. Peter",
+    "town": "Eaton Rapids",
+    "region": "Greater Lansing",
+    "address": "515 E Knight St, Eaton Rapids, MI 48827",
+    "lat": 42.5126,
+    "lon": -84.6474,
+    "website": "https://spceatonrapids.org/",
+    "source": "https://spceatonrapids.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-st-johns",
+    "name": "St. Joseph",
+    "town": "St. Johns",
+    "region": "Greater Lansing",
+    "address": "109 Linden St, St. Johns, MI 48879",
+    "lat": 43.0004,
+    "lon": -84.5574,
+    "osm": ["node-3393938146"],
+    "website": "https://www.stjoecatholic.com/",
+    "source": "https://www.stjoecatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "17:45"
+      }
+    ],
+    "confessionNote": "Also before Saturday’s 5:00 PM Mass.",
+    "note": "Weekday Masses are listed week by week, so check the parish’s website."
+  },
+  {
+    "id": "most-holy-trinity-fowler-mi",
+    "name": "Most Holy Trinity",
+    "town": "Fowler, MI",
+    "region": "Greater Lansing",
+    "address": "545 N Maple St, Fowler, MI 48835",
+    "lat": 43.0069,
+    "lon": -84.7414,
+    "osm": ["node-11919665733"],
+    "website": "https://www.mhtparish.com/",
+    "source": "https://www.mhtparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Friday",
+        "start": "08:45",
+        "end": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-westphalia",
+    "name": "St. Mary",
+    "town": "Westphalia",
+    "region": "Greater Lansing",
+    "address": "201 Westphalia St, Westphalia, MI 48894",
+    "lat": 42.9307,
+    "lon": -84.7996,
+    "osm": ["node-11919766472"],
+    "website": "http://www.stmarychurch.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-ovid",
+    "name": "Holy Family",
+    "town": "Ovid",
+    "region": "Greater Lansing",
+    "address": "510 N Mabbitt Rd, Ovid, MI 48866",
+    "lat": 43.0082,
+    "lon": -84.3628,
+    "osm": ["way-1327590148"],
+    "website": "https://www.saintisidoreholyfamily.org/",
+    "source": "https://www.saintisidoreholyfamily.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-isidore-laingsburg",
+    "name": "St. Isidore",
+    "town": "Laingsburg",
+    "region": "Greater Lansing",
+    "address": "310 Crum St, Laingsburg, MI 48848",
+    "lat": 42.895,
+    "lon": -84.3516,
+    "osm": ["node-11784019234"],
+    "website": "https://www.saintisidoreholyfamily.org/",
+    "source": "https://www.saintisidoreholyfamily.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:20"
+      }
+    ],
+    "confessionNote": "Also after Wednesday’s Mass, until 7:30 PM."
+  },
+  {
+    "id": "st-mary-morrice",
+    "name": "St. Mary",
+    "town": "Morrice",
+    "region": "Greater Lansing",
+    "address": "509 N Main St, Morrice, MI 48857",
+    "lat": 42.8408,
+    "lon": -84.1781,
+    "website": "http://stmarymorrice.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-owosso",
+    "name": "St. Paul",
+    "town": "Owosso",
+    "region": "Greater Lansing",
+    "address": "111 N Howell St, Owosso, MI 48867",
+    "lat": 42.9978,
+    "lon": -84.1797,
+    "website": "https://www.stpaulowosso.org/",
+    "source": "https://www.stpaulowosso.org/mass---confession-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-oratory-owosso",
+    "name": "St. Joseph Oratory",
+    "town": "Owosso",
+    "region": "Greater Lansing",
+    "address": "915 E Oliver St, Owosso, MI 48867",
+    "lat": 43.0017,
+    "lon": -84.1588,
+    "website": "https://www.stpaulowosso.org/",
+    "source": "https://www.stpaulowosso.org/mass---confession-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of St. Paul Parish."
+  },
+  {
+    "id": "st-mary-durand",
+    "name": "St. Mary",
+    "town": "Durand",
+    "region": "Greater Lansing",
+    "address": "700 Columbia Dr, Durand, MI 48429",
+    "lat": 42.9155,
+    "lon": -83.9774,
+    "website": "https://stmarystjoseph.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-gaines",
+    "name": "St. Joseph",
+    "town": "Gaines",
+    "region": "Flint and Genesee County",
+    "address": "9450 Duffield Rd, Gaines, MI 48436",
+    "lat": 42.8915,
+    "lon": -83.9091,
+    "website": "https://stmarystjoseph.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-flint",
+    "name": "Christ the King",
+    "town": "Flint",
+    "region": "Flint and Genesee County",
+    "address": "1832 Seymour Ave, Flint, MI 48503",
+    "lat": 43.0088,
+    "lon": -83.662,
+    "website": "https://www.dioceseoflansing.org/parish/christ-king-flint",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-rosary-flint",
+    "name": "Holy Rosary",
+    "town": "Flint",
+    "region": "Flint and Genesee County",
+    "address": "5199 Richfield Rd, Flint, MI 48506",
+    "lat": 43.0521,
+    "lon": -83.6087,
+    "website": "https://holyrosaryflint.com/",
+    "source": "https://holyrosaryflint.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-guadalupe-flint",
+    "name": "Our Lady of Guadalupe",
+    "town": "Flint",
+    "region": "Flint and Genesee County",
+    "address": "2316 W Coldwater Rd, Flint, MI 48505",
+    "lat": 43.0902,
+    "lon": -83.7258,
+    "osm": ["way-1536490392"],
+    "website": "http://ologflint.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-vianney-flint",
+    "name": "St. John Vianney",
+    "town": "Flint",
+    "region": "Flint and Genesee County",
+    "address": "2415 Bagley St, Flint, MI 48504",
+    "lat": 43.0202,
+    "lon": -83.7217,
+    "osm": ["relation-16363146"],
+    "website": "http://www.flintcatholic.org/stjohnvianney",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthew-flint",
+    "name": "St. Matthew",
+    "town": "Flint",
+    "region": "Flint and Genesee County",
+    "address": "706 Beach St, Flint, MI 48502",
+    "lat": 43.0131,
+    "lon": -83.6907,
+    "osm": ["way-670848324"],
+    "website": "https://www.stmatthewflint.org/",
+    "source": "https://www.stmatthewflint.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "13:30"
+      },
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:30",
+        "end": "11:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-redeemer-burton",
+    "name": "Holy Redeemer",
+    "town": "Burton",
+    "region": "Flint and Genesee County",
+    "address": "1227 E Bristol Rd, Burton, MI 48529",
+    "lat": 42.9749,
+    "lon": -83.6837,
+    "osm": ["way-755542472"],
+    "website": "http://www.holyredeemerburton.org/",
+    "source": "http://www.holyredeemerburton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "interpreted in American Sign Language"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "18:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-davison",
+    "name": "St. John the Evangelist",
+    "town": "Davison",
+    "region": "Flint and Genesee County",
+    "address": "404 N Dayton St, Davison, MI 48423",
+    "lat": 43.033,
+    "lon": -83.5206,
+    "osm": ["way-608988538"],
+    "website": "https://stjohndavison.org/",
+    "source": "https://stjohndavison.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "6:00 PM from Memorial Day to Labor Day"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "blessed-sacrament-burton",
+    "name": "Blessed Sacrament",
+    "town": "Burton",
+    "region": "Flint and Genesee County",
+    "address": "6340 Roberta St, Burton, MI 48509",
+    "lat": 43.0083,
+    "lon": -83.5827,
+    "osm": ["way-636390334"],
+    "website": "https://stjohndavison.org/",
+    "source": "https://stjohndavison.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:50"
+      }
+    ],
+    "note": "Part of St. John the Evangelist Parish, Davison."
+  },
+  {
+    "id": "st-francis-xavier-otisville",
+    "name": "St. Francis Xavier",
+    "town": "Otisville",
+    "region": "Flint and Genesee County",
+    "address": "212 Center St, Otisville, MI 48463",
+    "lat": 43.1699,
+    "lon": -83.5196,
+    "osm": ["way-1302133551"],
+    "website": "https://www.dioceseoflansing.org/parish/st-francis-xavier-otisville",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-mount-morris",
+    "name": "St. Mary",
+    "town": "Mount Morris",
+    "region": "Flint and Genesee County",
+    "address": "11110 N Saginaw St, Mount Morris, MI 48458",
+    "lat": 43.1129,
+    "lon": -83.6937,
+    "osm": ["way-755642195"],
+    "website": "https://stmarymountmorris.org/",
+    "source": "https://stmarymountmorris.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "sts-charles-and-helena-clio",
+    "name": "Sts. Charles and Helena",
+    "town": "Clio",
+    "region": "Flint and Genesee County",
+    "address": "230 E Vienna St, Clio, MI 48420",
+    "lat": 43.1759,
+    "lon": -83.7303,
+    "osm": ["way-1327590149"],
+    "website": "http://sscharlesandhelena.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "good-shepherd-montrose",
+    "name": "Good Shepherd",
+    "town": "Montrose",
+    "region": "Flint and Genesee County",
+    "address": "400 N Saginaw St, Montrose, MI 48457",
+    "lat": 43.1838,
+    "lon": -83.8918,
+    "osm": ["way-1193647105"],
+    "website": "https://www.goodshepherdmontrose.org/",
+    "source": "https://www.goodshepherdmontrose.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-robert-bellarmine-flushing",
+    "name": "St. Robert Bellarmine",
+    "town": "Flushing",
+    "region": "Flint and Genesee County",
+    "address": "310 N Cherry St, Flushing, MI 48433",
+    "lat": 43.0651,
+    "lon": -83.8532,
+    "osm": ["way-547344837"],
+    "website": "https://srbcatholic.com/",
+    "source": "https://srbcatholic.com/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-queen-of-angels-swartz-creek",
+    "name": "St. Mary, Queen of Angels",
+    "town": "Swartz Creek",
+    "region": "Flint and Genesee County",
+    "address": "4413 Morrish Rd, Swartz Creek, MI 48473",
+    "lat": 42.96,
+    "lon": -83.8307,
+    "website": "https://smqa.net/",
+    "source": "https://smqa.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-family-grand-blanc",
+    "name": "Holy Family",
+    "town": "Grand Blanc",
+    "region": "Flint and Genesee County",
+    "address": "11804 S Saginaw St, Grand Blanc, MI 48439",
+    "lat": 42.9247,
+    "lon": -83.6276,
+    "osm": ["way-755323757"],
+    "website": "https://hfgb.org/",
+    "source": "https://hfgb.org/im-new/sunday-mass-experience/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      }
+    ],
+    "confessionNote": "Also after Saturday’s 8:00 AM Mass."
+  },
+  {
+    "id": "st-mark-the-evangelist-grand-blanc",
+    "name": "St. Mark the Evangelist",
+    "town": "Grand Blanc",
+    "region": "Flint and Genesee County",
+    "address": "7296 Gale Rd, Grand Blanc, MI 48439",
+    "lat": 42.9252,
+    "lon": -83.5341,
+    "website": "http://www.stmarkgoodrich.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-evangelist-fenton",
+    "name": "St. John the Evangelist",
+    "town": "Fenton",
+    "region": "Flint and Genesee County",
+    "address": "600 N Adelaide St, Fenton, MI 48430",
+    "lat": 42.8013,
+    "lon": -83.7097,
+    "osm": ["node-11787603405", "node-13087869148"],
+    "website": "https://www.stjohnfenton.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "christ-the-king-ann-arbor",
+    "name": "Christ the King",
+    "town": "Ann Arbor",
+    "region": "Ann Arbor and Livingston County",
+    "address": "4000 Ave Maria Dr, Ann Arbor, MI 48105",
+    "lat": 42.312,
+    "lon": -83.6827,
+    "osm": ["way-405600196"],
+    "website": "https://www.ctkcc.net/",
+    "source": "https://www.ctkcc.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "11:00"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:40",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-ann-arbor",
+    "name": "St. Francis of Assisi",
+    "town": "Ann Arbor",
+    "region": "Ann Arbor and Livingston County",
+    "address": "2250 E Stadium Blvd, Ann Arbor, MI 48104",
+    "lat": 42.2603,
+    "lon": -83.7179,
+    "osm": ["way-337200618"],
+    "website": "https://www.stfrancisa2.org/",
+    "source": "https://www.stfrancisa2.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "10:15",
+        "end": "10:45",
+        "note": "first Thursday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.stfrancisa2.org/reconciliation"
+  },
+  {
+    "id": "st-mary-student-parish-ann-arbor",
+    "name": "St. Mary Student Parish",
+    "town": "Ann Arbor",
+    "region": "Ann Arbor and Livingston County",
+    "address": "331 Thompson St, Ann Arbor, MI 48104",
+    "lat": 42.2782,
+    "lon": -83.7429,
+    "osm": ["way-330164668"],
+    "website": "http://www.stmarystudentparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "old-st-patrick-ann-arbor",
+    "name": "Old St. Patrick",
+    "town": "Ann Arbor",
+    "region": "Ann Arbor and Livingston County",
+    "address": "5671 Whitmore Lake Rd, Ann Arbor, MI 48105",
+    "lat": 42.3572,
+    "lon": -83.7508,
+    "website": "https://stpatricka2.org/",
+    "source": "https://stpatricka2.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "second Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-the-apostle-ann-arbor",
+    "name": "St. Thomas the Apostle",
+    "town": "Ann Arbor",
+    "region": "Ann Arbor and Livingston County",
+    "address": "530 Elizabeth St, Ann Arbor, MI 48104",
+    "lat": 42.2851,
+    "lon": -83.7414,
+    "osm": ["way-330177242"],
+    "website": "https://sta2.org/church/",
+    "source": "https://sta2.org/church/mass-confession/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "Extraordinary Form"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "15:30",
+        "end": "17:30"
+      },
+      {
+        "day": "Friday",
+        "start": "14:00",
+        "end": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "16:00"
+      }
+    ],
+    "note": "There is also a monthly Mass in Arabic. See the parish’s calendar."
+  },
+  {
+    "id": "st-john-the-baptist-ypsilanti",
+    "name": "St. John the Baptist",
+    "town": "Ypsilanti",
+    "region": "Ann Arbor and Livingston County",
+    "address": "411 Florence St, Ypsilanti, MI 48197",
+    "lat": 42.2461,
+    "lon": -83.6179,
+    "osm": ["node-1300125970"],
+    "website": "https://www.ypsicatholic.org/",
+    "source": "https://www.ypsicatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-ypsilanti",
+    "name": "St. Joseph",
+    "town": "Ypsilanti",
+    "region": "Ann Arbor and Livingston County",
+    "address": "9425 Whittaker Rd, Ypsilanti, MI 48197",
+    "lat": 42.1514,
+    "lon": -83.5995,
+    "osm": ["way-837915300"],
+    "website": "https://www.sjypsi.com/",
+    "source": "https://www.sjypsi.com/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "15:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://www.sjypsi.com/newpage"
+  },
+  {
+    "id": "st-andrew-the-apostle-saline",
+    "name": "St. Andrew the Apostle",
+    "town": "Saline",
+    "region": "Ann Arbor and Livingston County",
+    "address": "910 Austin Dr, Saline, MI 48176",
+    "lat": 42.1626,
+    "lon": -83.7978,
+    "osm": ["way-551688066"],
+    "website": "http://standrewsaline.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-milan-mi",
+    "name": "Immaculate Conception",
+    "town": "Milan, MI",
+    "region": "Ann Arbor and Livingston County",
+    "address": "420 North St, Milan, MI 48160",
+    "lat": 42.089,
+    "lon": -83.6822,
+    "osm": ["way-559492734"],
+    "website": "https://www.iccmilan.com/",
+    "source": "https://www.iccmilan.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:00"
+      }
+    ],
+    "confessionNote": "Also after Mass from Tuesday to Friday."
+  },
+  {
+    "id": "st-joseph-country-church-dexter",
+    "name": "St. Joseph (Country Church)",
+    "town": "Dexter",
+    "region": "Ann Arbor and Livingston County",
+    "address": "6805 Mast Rd, Dexter, MI 48130",
+    "lat": 42.3818,
+    "lon": -83.8772,
+    "osm": ["way-607115107"],
+    "website": "https://stjos.com/",
+    "source": "https://stjos.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-village-church-dexter",
+    "name": "St. Joseph (Village Church)",
+    "town": "Dexter",
+    "region": "Ann Arbor and Livingston County",
+    "address": "3430 Dover St, Dexter, MI 48130",
+    "lat": 42.3375,
+    "lon": -83.8825,
+    "website": "https://stjos.com/",
+    "source": "https://stjos.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-chelsea",
+    "name": "St. Mary",
+    "town": "Chelsea",
+    "region": "Ann Arbor and Livingston County",
+    "address": "14200 E Old US 12, Chelsea, MI 48118",
+    "lat": 42.3048,
+    "lon": -84.0108,
+    "osm": ["way-560543671"],
+    "website": "https://www.stmarychelsea.org/",
+    "source": "https://www.stmarychelsea.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "12:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-manchester-mi",
+    "name": "St. Mary",
+    "town": "Manchester, MI",
+    "region": "Ann Arbor and Livingston County",
+    "address": "210 W Main St, Manchester, MI 48158",
+    "lat": 42.1489,
+    "lon": -84.0426,
+    "osm": ["way-256791233"],
+    "website": "https://stmarymanchester.com/",
+    "source": "https://stmarymanchester.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ],
+    "note": "The parish’s home page says weekday Masses are not being offered for now."
+  },
+  {
+    "id": "st-patrick-brighton",
+    "name": "St. Patrick",
+    "town": "Brighton",
+    "region": "Ann Arbor and Livingston County",
+    "address": "711 Rickett Rd, Brighton, MI 48116",
+    "lat": 42.523,
+    "lon": -83.7766,
+    "website": "https://www.stpatrickcatholicparish.org/",
+    "source": "https://www.stpatrickcatholicparish.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in Latin and English"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.stpatrickcatholicparish.org/confession"
+  },
+  {
+    "id": "holy-spirit-brighton",
+    "name": "Holy Spirit",
+    "town": "Brighton",
+    "region": "Ann Arbor and Livingston County",
+    "address": "9565 Musch Rd, Brighton, MI 48116",
+    "lat": 42.4627,
+    "lon": -83.7755,
+    "website": "https://holyspiritparishbrighton.org/",
+    "source": "https://holyspiritparishbrighton.org/mass-and-confession",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "8:05 AM on school days"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "8:05 AM on school days"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "8:05 AM on school days"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "note": "Lent"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:45"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "note": "Lent"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-magdalen-brighton",
+    "name": "St. Mary Magdalen",
+    "town": "Brighton",
+    "region": "Ann Arbor and Livingston County",
+    "address": "2201 S Old US 23, Brighton, MI 48114",
+    "lat": 42.5716,
+    "lon": -83.7528,
+    "website": "http://www.saintmarymagdalen.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-howell",
+    "name": "St. Joseph",
+    "town": "Howell",
+    "region": "Ann Arbor and Livingston County",
+    "address": "440 E Washington St, Howell, MI 48843",
+    "lat": 42.6031,
+    "lon": -83.924,
+    "website": "http://www.stjosephhowell.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-howell",
+    "name": "St. John the Baptist",
+    "town": "Howell",
+    "region": "Ann Arbor and Livingston County",
+    "address": "2099 N Hacker Rd, Howell, MI 48855",
+    "lat": 42.6327,
+    "lon": -83.7973,
+    "website": "http://stjohnhowell.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-augustine-deerfield-township",
+    "name": "St. Augustine",
+    "town": "Deerfield Township",
+    "region": "Ann Arbor and Livingston County",
+    "address": "6481 Faussett Rd, Howell, MI 48855",
+    "lat": 42.7058,
+    "lon": -83.8217,
+    "website": "https://www.staugustinehowell.com/",
+    "source": "https://www.staugustinehowell.com/contact.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-fowlerville",
+    "name": "St. Agnes",
+    "town": "Fowlerville",
+    "region": "Ann Arbor and Livingston County",
+    "address": "855 E Grand River Ave, Fowlerville, MI 48836",
+    "lat": 42.662,
+    "lon": -84.0611,
+    "osm": ["way-1144350709"],
+    "website": "https://www.dioceseoflansing.org/parish/st-agnes-fowlerville",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-pinckney",
+    "name": "St. Mary",
+    "town": "Pinckney",
+    "region": "Ann Arbor and Livingston County",
+    "address": "10601 Dexter Pinckney Rd, Pinckney, MI 48169",
+    "lat": 42.4457,
+    "lon": -83.936,
+    "website": "https://www.stmarypinckney.org/",
+    "source": "https://www.stmarypinckney.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "queen-of-the-miraculous-medal-jackson-mi",
+    "name": "Queen of the Miraculous Medal",
+    "town": "Jackson, MI",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "606 S Wisner St, Jackson, MI 49203",
+    "lat": 42.2429,
+    "lon": -84.4283,
+    "website": "https://queenschurch.com/",
+    "source": "https://queenschurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-jackson-mi",
+    "name": "St. John the Evangelist",
+    "town": "Jackson, MI",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "711 N Martin Luther King Jr Dr, Jackson, MI 49201",
+    "lat": 42.2545,
+    "lon": -84.4037,
+    "osm": ["node-459413386"],
+    "website": "https://saintjohnjackson.org/",
+    "source": "https://saintjohnjackson.org/mass-and-confession-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also after Thursday’s Mass."
+  },
+  {
+    "id": "st-joseph-oratory-jackson-mi",
+    "name": "St. Joseph Oratory",
+    "town": "Jackson, MI",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "705 N Waterloo Ave, Jackson, MI 49202",
+    "lat": 42.2567,
+    "lon": -84.3956,
+    "website": "https://saintjohnjackson.org/",
+    "source": "https://saintjohnjackson.org/mass-and-confession-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of St. John the Evangelist Parish."
+  },
+  {
+    "id": "st-mary-star-of-the-sea-jackson-mi",
+    "name": "St. Mary Star of the Sea",
+    "town": "Jackson, MI",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "120 E Wesley St, Jackson, MI 49201",
+    "lat": 42.245,
+    "lon": -84.4054,
+    "osm": ["node-3081659957"],
+    "website": "http://stmaryjackson.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stanislaus-kostka-chapel-jackson-mi",
+    "name": "St. Stanislaus Kostka Chapel",
+    "town": "Jackson, MI",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "608 S Elm Ave, Jackson, MI 49203",
+    "lat": 42.2465,
+    "lon": -84.3846,
+    "website": "http://stmaryjackson.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-fatima-michigan-center",
+    "name": "Our Lady of Fatima",
+    "town": "Michigan Center",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "913 Napoleon Rd, Michigan Center, MI 49254",
+    "lat": 42.2217,
+    "lon": -84.3079,
+    "website": "http://www.fatimaparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rita-clarklake",
+    "name": "St. Rita",
+    "town": "Clarklake",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "10516 Hayes Rd, Clarklake, MI 49234",
+    "lat": 42.1073,
+    "lon": -84.3159,
+    "website": "https://www.stritacatholicparish.com/",
+    "source": "https://www.stritacatholicparish.com/mass-confessions/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "10:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-catherine-laboure-concord",
+    "name": "St. Catherine Labouré",
+    "town": "Concord",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "211 Harmon St, Concord, MI 49237",
+    "lat": 42.1685,
+    "lon": -84.6436,
+    "website": "http://stcatherinelaboureconcord.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-shrine-brooklyn-mi",
+    "name": "St. Joseph Shrine",
+    "town": "Brooklyn, MI",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "8743 US 12, Brooklyn, MI 49230",
+    "lat": 42.057,
+    "lon": -84.1651,
+    "osm": ["node-354044785"],
+    "website": "https://stjosephbrooklynmi.com/",
+    "source": "https://stjosephbrooklynmi.com/mass-confession/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "Memorial Day–Labor Day"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "in the Family Center, 8956 US 12"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also after Tuesday’s Mass."
+  },
+  {
+    "id": "st-mary-of-good-counsel-adrian",
+    "name": "St. Mary of Good Counsel",
+    "town": "Adrian",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "305 Division St, Adrian, MI 49221",
+    "lat": 41.8947,
+    "lon": -84.0333,
+    "osm": ["node-354033678"],
+    "website": "https://holyfamilyadrian.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-oratory-adrian",
+    "name": "St. Joseph Oratory",
+    "town": "Adrian",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "415 Ormsby St, Adrian, MI 49221",
+    "lat": 41.8996,
+    "lon": -84.0264,
+    "website": "https://holyfamilyadrian.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-tecumseh",
+    "name": "St. Elizabeth",
+    "town": "Tecumseh",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "506 N Union St, Tecumseh, MI 49286",
+    "lat": 42.012,
+    "lon": -83.9495,
+    "osm": ["way-1549177581"],
+    "website": "http://stelizabethstdominic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-dominic-chapel-clinton-mi",
+    "name": "St. Dominic Chapel",
+    "town": "Clinton, MI",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "220 Brown St, Clinton, MI 49236",
+    "lat": 42.0728,
+    "lon": -83.9744,
+    "website": "http://stelizabethstdominic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-alphonsus-deerfield",
+    "name": "St. Alphonsus",
+    "town": "Deerfield",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "222 Carey St, Deerfield, MI 49238",
+    "lat": 41.8909,
+    "lon": -83.7793,
+    "website": "https://www.dioceseoflansing.org/parish/light-christ-deerfield",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-peter-the-apostle-blissfield",
+    "name": "St. Peter the Apostle",
+    "town": "Blissfield",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "309 S Lane St, Blissfield, MI 49228",
+    "lat": 41.8301,
+    "lon": -83.8638,
+    "website": "https://www.dioceseoflansing.org/parish/light-christ-deerfield",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-hudson-mi",
+    "name": "Sacred Heart",
+    "town": "Hudson, MI",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "207 S Market St, Hudson, MI 49247",
+    "lat": 41.8533,
+    "lon": -84.3534,
+    "osm": ["way-941986105"],
+    "website": "https://www.sacredhearthudson.org/",
+    "source": "https://www.sacredhearthudson.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "9:00 AM in the school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-on-the-lake-manitou-beach",
+    "name": "St. Mary on the Lake",
+    "town": "Manitou Beach",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "450 Manitou Rd, Manitou Beach, MI 49253",
+    "lat": 41.9656,
+    "lon": -84.3041,
+    "osm": ["way-928079372"],
+    "website": "https://www.saintmarymanitoubeach.org/",
+    "source": "https://www.saintmarymanitoubeach.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "Memorial Day–Labor Day"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-hillsdale",
+    "name": "St. Anthony",
+    "town": "Hillsdale",
+    "region": "Jackson, Adrian and Hillsdale",
+    "address": "11 N Broad St, Hillsdale, MI 49242",
+    "lat": 41.9207,
+    "lon": -84.6306,
+    "osm": ["way-546850083"],
+    "website": "https://stanthonyhillsdale.com/",
+    "source": "https://stanthonyhillsdale.com/sacrament-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "with Greek and Latin responses"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "16:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:55"
+      }
+    ],
+    "note": "Weekday Masses are read from the parish’s calendar for December 2026."
+  }
+]

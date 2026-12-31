@@ -1,0 +1,2426 @@
+[
+  {
+    "id": "immaculate-conception-traverse-city",
+    "name": "Immaculate Conception",
+    "town": "Traverse City",
+    "region": "Traverse City and Manistee",
+    "address": "308 N Cedar St, Traverse City, MI 49684",
+    "lat": 44.7656,
+    "lon": -85.6358,
+    "osm": ["relation-21008275"],
+    "website": "https://www.immaculatetc.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-francis-of-assisi-traverse-city",
+    "name": "St. Francis of Assisi",
+    "town": "Traverse City",
+    "region": "Traverse City and Manistee",
+    "address": "1025 S Union St, Traverse City, MI 49684",
+    "lat": 44.7532,
+    "lon": -85.6233,
+    "osm": ["way-270726584"],
+    "website": "https://www.sfparish.org/",
+    "source": "https://www.sfparish.org/calendar-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-traverse-city",
+    "name": "St. Patrick",
+    "town": "Traverse City",
+    "region": "Traverse City and Manistee",
+    "address": "630 W Silver Lake Rd S, Traverse City, MI 49685",
+    "lat": 44.6771,
+    "lon": -85.6921,
+    "osm": ["way-1000590782"],
+    "website": "http://www.stpatricktc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-mapleton",
+    "name": "St. Joseph",
+    "town": "Mapleton",
+    "region": "Traverse City and Manistee",
+    "address": "12675 Center Rd, Traverse City, MI 49686",
+    "lat": 44.872,
+    "lon": -85.5184,
+    "osm": ["node-7894699545"],
+    "website": "https://www.stjosephtc.org/",
+    "source": "https://www.stjosephtc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:45",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionNote": "Also after Mass on Monday, Wednesday and Friday."
+  },
+  {
+    "id": "christ-the-king-acme",
+    "name": "Christ the King",
+    "town": "Acme",
+    "region": "Traverse City and Manistee",
+    "address": "3801 Shore Rd, Williamsburg, MI 49690",
+    "lat": 44.7777,
+    "lon": -85.5002,
+    "osm": ["way-743345406"],
+    "website": "https://christkingchurch.org/",
+    "source": "https://christkingchurch.org/mass-confession-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-elk-rapids",
+    "name": "Sacred Heart",
+    "town": "Elk Rapids",
+    "region": "Traverse City and Manistee",
+    "address": "143 Charles St, Elk Rapids, MI 49629",
+    "lat": 44.8969,
+    "lon": -85.3979,
+    "osm": ["node-354044009"],
+    "website": "https://sacredheartelkrapids.org/about-us/",
+    "source": "https://sacredheartelkrapids.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "10:30",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "note": "Weekend Mass times are different in summer."
+  },
+  {
+    "id": "st-luke-the-evangelist-bellaire-mi",
+    "name": "St. Luke the Evangelist",
+    "town": "Bellaire, MI",
+    "region": "Traverse City and Manistee",
+    "address": "3088 S M-88, Bellaire, MI 49615",
+    "lat": 44.9886,
+    "lon": -85.2111,
+    "osm": ["node-354042933"],
+    "website": "https://dioceseofgaylord.org/parish/st-luke-evangelist-bellaire",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthony-of-padua-mancelona",
+    "name": "St. Anthony of Padua",
+    "town": "Mancelona",
+    "region": "Traverse City and Manistee",
+    "address": "209 N Jefferson St, Mancelona, MI 49659",
+    "lat": 44.9042,
+    "lon": -85.065,
+    "osm": ["node-354042791"],
+    "website": "https://dioceseofgaylord.org/parish/st-anthony-padua-mancelona",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-rosary-cedar",
+    "name": "Holy Rosary",
+    "town": "Cedar",
+    "region": "Traverse City and Manistee",
+    "address": "6982 S Schomberg Rd, Cedar, MI 49621",
+    "lat": 44.8777,
+    "lon": -85.7763,
+    "osm": ["way-1043811178"],
+    "website": "https://www.holyrosarycedar.org/",
+    "source": "https://www.holyrosarycedar.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-lake-leelanau",
+    "name": "St. Mary",
+    "town": "Lake Leelanau",
+    "region": "Traverse City and Manistee",
+    "address": "403 St Mary St, Lake Leelanau, MI 49653",
+    "lat": 44.979,
+    "lon": -85.713,
+    "osm": ["way-306625879"],
+    "website": "https://stmaryparishll.org/",
+    "source": "https://stmaryparishll.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:50",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:50",
+        "vigil": false,
+        "note": "first Friday, school Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-the-archangel-suttons-bay",
+    "name": "St. Michael the Archangel",
+    "town": "Suttons Bay",
+    "region": "Traverse City and Manistee",
+    "address": "104 S Elm St, Suttons Bay, MI 49682",
+    "lat": 44.9744,
+    "lon": -85.6544,
+    "website": "https://dioceseofgaylord.org/parish/st-michael-archangel-suttons-bay",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-kateri-tekakwitha-peshawbestown",
+    "name": "St. Kateri Tekakwitha",
+    "town": "Peshawbestown",
+    "region": "Traverse City and Manistee",
+    "address": "2753 N West Bay Shore Dr, Suttons Bay, MI 49682",
+    "lat": 45.0226,
+    "lon": -85.6021,
+    "website": "https://dioceseofgaylord.org/parish/st-kateri-tekakwitha-peshawbestown",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-philip-neri-empire",
+    "name": "St. Philip Neri",
+    "town": "Empire",
+    "region": "Traverse City and Manistee",
+    "address": "11411 S LaCore Rd, Empire, MI 49630",
+    "lat": 44.8161,
+    "lon": -86.0569,
+    "osm": ["way-907180444"],
+    "website": "https://www.stphilipneriempire.org/",
+    "source": "https://www.stphilipneriempire.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ann-frankfort-mi",
+    "name": "St. Ann",
+    "town": "Frankfort, MI",
+    "region": "Traverse City and Manistee",
+    "address": "508 Crystal Ave, Frankfort, MI 49635",
+    "lat": 44.6376,
+    "lon": -86.2354,
+    "osm": ["node-2032917458"],
+    "website": "https://www.saintannoffrankfort.org/",
+    "source": "https://www.saintannoffrankfort.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.saintannoffrankfort.org/receiving-sacraments-from-our-parish.html",
+    "note": "These are the winter times."
+  },
+  {
+    "id": "st-mary-hannah",
+    "name": "St. Mary",
+    "town": "Hannah",
+    "region": "Traverse City and Manistee",
+    "address": "2912 W M-113, Kingsley, MI 49649",
+    "lat": 44.5851,
+    "lon": -85.6349,
+    "osm": ["way-387405149"],
+    "website": "https://www.stmaryhannah.org/",
+    "source": "https://www.stmaryhannah.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "09:30",
+        "end": "11:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:30",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-the-woods-kalkaska",
+    "name": "St. Mary of the Woods",
+    "town": "Kalkaska",
+    "region": "Traverse City and Manistee",
+    "address": "438 County Rd 612 NE, Kalkaska, MI 49646",
+    "lat": 44.7427,
+    "lon": -85.1657,
+    "website": "https://www.maryaloysius.org/",
+    "source": "https://www.maryaloysius.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ],
+    "note": "See the parish bulletin for weekday Masses."
+  },
+  {
+    "id": "st-aloysius-fife-lake",
+    "name": "St. Aloysius",
+    "town": "Fife Lake",
+    "region": "Traverse City and Manistee",
+    "address": "403 E Merritt St, Fife Lake, MI 49633",
+    "lat": 44.5772,
+    "lon": -85.3444,
+    "osm": ["way-698921669", "node-354040909"],
+    "website": "https://www.maryaloysius.org/",
+    "source": "https://www.maryaloysius.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15"
+      }
+    ]
+  },
+  {
+    "id": "divine-mercy-manistee",
+    "name": "Divine Mercy",
+    "town": "Manistee",
+    "region": "Traverse City and Manistee",
+    "address": "254 6th St, Manistee, MI 49660",
+    "lat": 44.2401,
+    "lon": -86.3161,
+    "osm": ["node-354039775"],
+    "website": "https://divinemercymanistee.org/",
+    "source": "https://divinemercymanistee.org/worship-and-prayer/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "See the parish’s calendar for weekday Masses.",
+    "confessionNote": "Also half an hour before each weekday Mass."
+  },
+  {
+    "id": "st-joseph-onekama",
+    "name": "St. Joseph",
+    "town": "Onekama",
+    "region": "Traverse City and Manistee",
+    "address": "8380 5th St, Onekama, MI 49675",
+    "lat": 44.3657,
+    "lon": -86.1948,
+    "osm": ["way-281473040"],
+    "website": "https://www.stjosephonekama.org/",
+    "source": "https://www.stjosephonekama.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:00",
+        "end": "11:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "10:00",
+        "end": "10:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "10:00",
+        "end": "10:20"
+      },
+      {
+        "day": "Thursday",
+        "start": "10:00",
+        "end": "10:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30",
+        "end": "17:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-cathedral-gaylord",
+    "name": "St. Mary Cathedral",
+    "town": "Gaylord",
+    "region": "Gaylord and Petoskey",
+    "address": "606 N Ohio Ave, Gaylord, MI 49735",
+    "lat": 45.0335,
+    "lon": -84.683,
+    "osm": ["way-772677139"],
+    "website": "https://www.stmarycathedral.org/",
+    "source": "https://www.stmarycathedral.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:45"
+      },
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.stmarycathedral.org/reconciliation/confession"
+  },
+  {
+    "id": "st-francis-xavier-petoskey",
+    "name": "St. Francis Xavier",
+    "town": "Petoskey",
+    "region": "Gaylord and Petoskey",
+    "address": "513 Howard St, Petoskey, MI 49770",
+    "lat": 45.3727,
+    "lon": -84.9555,
+    "website": "https://petoskeysfx.org/",
+    "source": "https://petoskeysfx.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "13:00",
+        "end": "15:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "10:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-childhood-of-jesus-harbor-springs",
+    "name": "Holy Childhood of Jesus",
+    "town": "Harbor Springs",
+    "region": "Gaylord and Petoskey",
+    "address": "150 W Main St, Harbor Springs, MI 49740",
+    "lat": 45.4285,
+    "lon": -84.9921,
+    "website": "https://www.holychildhoodchurch.org/",
+    "source": "https://www.holychildhoodchurch.org/mass-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:45"
+      },
+      {
+        "day": "Friday",
+        "start": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-cross-village",
+    "name": "Holy Cross",
+    "town": "Cross Village",
+    "region": "Gaylord and Petoskey",
+    "address": "6624 N Lake Shore Dr, Cross Village, MI 49723",
+    "lat": 45.6462,
+    "lon": -85.0289,
+    "website": "https://dioceseofgaylord.org/parish/holy-cross-cross-village",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-nicholas-larks-lake",
+    "name": "St. Nicholas",
+    "town": "Larks Lake",
+    "region": "Gaylord and Petoskey",
+    "address": "1987 Zulski Rd, Pellston, MI 49769",
+    "lat": 45.6082,
+    "lon": -84.9556,
+    "website": "https://dioceseofgaylord.org/parish/st-nicholas-larks-lake",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-clement-pellston",
+    "name": "St. Clement",
+    "town": "Pellston",
+    "region": "Gaylord and Petoskey",
+    "address": "202 N Maple St, Pellston, MI 49769",
+    "lat": 45.5536,
+    "lon": -84.78,
+    "osm": ["node-354034804"],
+    "website": "https://cprparishes.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-mary-of-the-assumption-charlevoix",
+    "name": "St. Mary of the Assumption",
+    "town": "Charlevoix",
+    "region": "Gaylord and Petoskey",
+    "address": "1003 Bridge St, Charlevoix, MI 49720",
+    "lat": 45.3112,
+    "lon": -85.2591,
+    "osm": ["node-354035580"],
+    "website": "https://stmarycharlevoix.com/",
+    "source": "https://stmarycharlevoix.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:30",
+        "vigil": false,
+        "note": "8:30 AM on first Fridays"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "end": "12:30",
+        "note": "until 1:00 PM on first Fridays"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-matthew-boyne-city",
+    "name": "St. Matthew",
+    "town": "Boyne City",
+    "region": "Gaylord and Petoskey",
+    "address": "1303 Boyne Ave, Boyne City, MI 49712",
+    "lat": 45.2049,
+    "lon": -84.993,
+    "website": "https://jamcc.org/",
+    "source": "https://jamcc.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-boyne-falls",
+    "name": "St. Augustine",
+    "town": "Boyne Falls",
+    "region": "Gaylord and Petoskey",
+    "address": "2347 Grove St, Boyne Falls, MI 49713",
+    "lat": 45.1697,
+    "lon": -84.9116,
+    "osm": ["way-640276035"],
+    "website": "https://jamcc.org/",
+    "source": "https://jamcc.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-east-jordan",
+    "name": "St. Joseph",
+    "town": "East Jordan",
+    "region": "Gaylord and Petoskey",
+    "address": "207 Nichols St, East Jordan, MI 49727",
+    "lat": 45.1593,
+    "lon": -85.1255,
+    "osm": ["way-839787688"],
+    "website": "https://www.stjosepheastjordan.org/",
+    "source": "https://www.stjosepheastjordan.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Half an hour before each Mass."
+  },
+  {
+    "id": "holy-cross-beaver-island",
+    "name": "Holy Cross",
+    "town": "Beaver Island",
+    "region": "Gaylord and Petoskey",
+    "address": "37860 Kings Hwy, Beaver Island, MI 49782",
+    "lat": 45.7451,
+    "lon": -85.5222,
+    "osm": ["way-415530474"],
+    "website": "https://www.holycrossbeaverisland.com/",
+    "source": "https://www.holycrossbeaverisland.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekday Mass times vary."
+  },
+  {
+    "id": "cross-in-the-woods-catholic-shrine-indian-river",
+    "name": "Cross in the Woods Catholic Shrine",
+    "town": "Indian River",
+    "region": "Gaylord and Petoskey",
+    "address": "7078 M-68, Indian River, MI 49749",
+    "lat": 45.3979,
+    "lon": -84.6309,
+    "osm": ["way-940984353", "way-1302867345"],
+    "website": "https://crossinthewoods.com/",
+    "source": "https://crossinthewoods.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "Another page of the shrine also has a Sunday Mass at 8:30 AM, and Saturday’s vigil at 4:30 PM."
+  },
+  {
+    "id": "st-mary-st-charles-cheboygan",
+    "name": "St. Mary–St. Charles",
+    "town": "Cheboygan",
+    "region": "Gaylord and Petoskey",
+    "address": "120 N D St, Cheboygan, MI 49721",
+    "lat": 45.645,
+    "lon": -84.4679,
+    "osm": ["way-803528267"],
+    "website": "https://cprparishes.org/",
+    "source": "https://cprparishes.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "June–August"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-riggsville",
+    "name": "Sacred Heart",
+    "town": "Riggsville",
+    "region": "Gaylord and Petoskey",
+    "address": "4989 Polish Line Rd, Cheboygan, MI 49721",
+    "lat": 45.5631,
+    "lon": -84.5901,
+    "website": "https://cprparishes.org/",
+    "source": "https://cprparishes.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "June–August"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anthony-of-padua-mackinaw-city",
+    "name": "St. Anthony of Padua",
+    "town": "Mackinaw City",
+    "region": "Gaylord and Petoskey",
+    "address": "600 W Central Ave, Mackinaw City, MI 49701",
+    "lat": 45.7823,
+    "lon": -84.7447,
+    "osm": ["way-707037187"],
+    "website": "https://cprparishes.org/",
+    "source": "https://cprparishes.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "all-saints-st-anne-church-alpena",
+    "name": "All Saints (St. Anne Church)",
+    "town": "Alpena",
+    "region": "Alpena and Oscoda",
+    "address": "817 Sable St, Alpena, MI 49707",
+    "lat": 45.0686,
+    "lon": -83.4431,
+    "osm": ["way-879956102"],
+    "website": "https://alpenacatholics.org/",
+    "source": "https://alpenacatholics.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-catherine-ossineke",
+    "name": "St. Catherine",
+    "town": "Ossineke",
+    "region": "Alpena and Oscoda",
+    "address": "2188 W Nicholson Hill Rd, Ossineke, MI 49766",
+    "lat": 44.9035,
+    "lon": -83.49,
+    "osm": ["way-1260644471"],
+    "website": "https://dioceseofgaylord.org/parish/st-catherine-ossineke",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anne-harrisville",
+    "name": "St. Anne",
+    "town": "Harrisville",
+    "region": "Alpena and Oscoda",
+    "address": "110 S State St, Harrisville, MI 48740",
+    "lat": 44.6564,
+    "lon": -83.2955,
+    "website": "https://resurrectionacgr.org/",
+    "source": "https://resurrectionacgr.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-oscoda",
+    "name": "Sacred Heart",
+    "town": "Oscoda",
+    "region": "Alpena and Oscoda",
+    "address": "5300 N US-23, Oscoda, MI 48750",
+    "lat": 44.4339,
+    "lon": -83.3301,
+    "website": "https://resurrectionacgr.org/",
+    "source": "https://resurrectionacgr.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-casimir-posen",
+    "name": "St. Casimir",
+    "town": "Posen",
+    "region": "Alpena and Oscoda",
+    "address": "10075 M-65 N, Posen, MI 49776",
+    "lat": 45.2757,
+    "lon": -83.6978,
+    "osm": ["way-1265563591"],
+    "website": "https://posencatholics.org/",
+    "source": "https://posencatholics.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://posencatholics.org/mass-times/"
+  },
+  {
+    "id": "st-ignatius-of-loyola-rogers-city",
+    "name": "St. Ignatius of Loyola",
+    "town": "Rogers City",
+    "region": "Alpena and Oscoda",
+    "address": "585 S Third St, Rogers City, MI 49779",
+    "lat": 45.414,
+    "lon": -83.8104,
+    "osm": ["way-1173423479"],
+    "website": "http://www.stignatiusrc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-onaway",
+    "name": "St. Paul",
+    "town": "Onaway",
+    "region": "Alpena and Oscoda",
+    "address": "3856 Oak St, Onaway, MI 49765",
+    "lat": 45.3565,
+    "lon": -84.2298,
+    "osm": ["way-493116255"],
+    "website": "https://www.stpaul-onaway.com/",
+    "source": "https://www.stpaul-onaway.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-hillman",
+    "name": "St. Augustine",
+    "town": "Hillman",
+    "region": "Alpena and Oscoda",
+    "address": "24138 Veterans Memorial Hwy, Hillman, MI 49746",
+    "lat": 45.0597,
+    "lon": -83.8975,
+    "osm": ["way-1209410056"],
+    "website": "https://restfulhearts.org/",
+    "source": "https://restfulhearts.org/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also after weekday morning Masses."
+  },
+  {
+    "id": "st-francis-of-assisi-lewiston",
+    "name": "St. Francis of Assisi",
+    "town": "Lewiston",
+    "region": "Alpena and Oscoda",
+    "address": "4086 Sailing St, Lewiston, MI 49756",
+    "lat": 44.884,
+    "lon": -84.3112,
+    "website": "https://stfrancislewiston.org/",
+    "source": "https://stfrancislewiston.org/about/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:00",
+        "end": "11:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-woods-shrine-st-mary-church-mio",
+    "name": "Our Lady of the Woods Shrine (St. Mary Church)",
+    "town": "Mio",
+    "region": "Alpena and Oscoda",
+    "address": "100 Deyarmond St, Mio, MI 48647",
+    "lat": 44.6519,
+    "lon": -84.1318,
+    "osm": ["way-290425508"],
+    "website": "https://www.olwshrine.org/",
+    "source": "https://www.olwshrine.org/mass-schedule-1",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:25"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "16:25"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:25"
+      }
+    ],
+    "confessionNote": "From Memorial Day to Labor Day, Wednesday and Saturday from 5:00 to 5:25 PM."
+  },
+  {
+    "id": "holy-family-east-tawas",
+    "name": "Holy Family",
+    "town": "East Tawas",
+    "region": "Alpena and Oscoda",
+    "address": "516 W Lincoln St, East Tawas, MI 48730",
+    "lat": 44.2825,
+    "lon": -83.4972,
+    "osm": ["node-354038688"],
+    "website": "https://hftawas.org/church/",
+    "source": "https://hftawas.org/church/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-pius-x-hale",
+    "name": "St. Pius X",
+    "town": "Hale",
+    "region": "Alpena and Oscoda",
+    "address": "3900 M-65, Hale, MI 48739",
+    "lat": 44.3885,
+    "lon": -83.8059,
+    "osm": ["node-353970566"],
+    "website": "https://www.holythree.org/",
+    "source": "https://www.holythree.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ann-cadillac",
+    "name": "St. Ann",
+    "town": "Cadillac",
+    "region": "Cadillac and West Branch",
+    "address": "800 W 13th St, Cadillac, MI 49601",
+    "lat": 44.2673,
+    "lon": -85.4193,
+    "osm": ["node-354038955"],
+    "website": "https://www.stannparishcadillac.org/",
+    "source": "https://www.stannparishcadillac.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://www.stannparishcadillac.org/sacraments"
+  },
+  {
+    "id": "st-stephen-lake-city",
+    "name": "St. Stephen",
+    "town": "Lake City",
+    "region": "Cadillac and West Branch",
+    "address": "506 Union St, Lake City, MI 49651",
+    "lat": 44.3315,
+    "lon": -85.2108,
+    "osm": ["way-968577386"],
+    "website": "https://www.ststephenlakecity.org/",
+    "source": "https://www.ststephenlakecity.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:50",
+        "end": "18:10"
+      },
+      {
+        "day": "Thursday",
+        "start": "10:20",
+        "end": "11:10"
+      },
+      {
+        "day": "Friday",
+        "start": "10:20",
+        "end": "11:10"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-lake-prudenville",
+    "name": "Our Lady of the Lake",
+    "town": "Prudenville",
+    "region": "Cadillac and West Branch",
+    "address": "1037 W Houghton Lake Dr, Prudenville, MI 48651",
+    "lat": 44.2978,
+    "lon": -84.6575,
+    "osm": ["node-354038867"],
+    "website": "https://www.ollrcs.org/church/",
+    "source": "https://www.ollrcs.org/church/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ],
+    "confessionNote": "Also an hour before all Masses."
+  },
+  {
+    "id": "st-hubert-higgins-lake",
+    "name": "St. Hubert",
+    "town": "Higgins Lake",
+    "region": "Cadillac and West Branch",
+    "address": "7612 W Higgins Lake Dr, Roscommon, MI 48653",
+    "lat": 44.4653,
+    "lon": -84.7766,
+    "website": "https://www.ollrcs.org/church/",
+    "source": "https://www.ollrcs.org/church/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "Memorial Day–Labor Day"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After weekday Masses."
+  },
+  {
+    "id": "st-james-houghton-lake",
+    "name": "St. James",
+    "town": "Houghton Lake",
+    "region": "Cadillac and West Branch",
+    "address": "7878 E Houghton Lake Dr, Houghton Lake, MI 48629",
+    "lat": 44.3754,
+    "lon": -84.7164,
+    "website": "https://www.ollrcs.org/church/",
+    "source": "https://www.ollrcs.org/church/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After weekday Masses."
+  },
+  {
+    "id": "st-michael-roscommon",
+    "name": "St. Michael",
+    "town": "Roscommon",
+    "region": "Cadillac and West Branch",
+    "address": "104 N 6th St, Roscommon, MI 48653",
+    "lat": 44.5001,
+    "lon": -84.5908,
+    "website": "https://stmichaelsrosco.com/",
+    "source": "https://stmichaelsrosco.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass on Tuesday and Thursday."
+  },
+  {
+    "id": "st-mary-grayling",
+    "name": "St. Mary",
+    "town": "Grayling",
+    "region": "Cadillac and West Branch",
+    "address": "707 Spruce St, Grayling, MI 49738",
+    "lat": 44.6653,
+    "lon": -84.7166,
+    "website": "https://graylingstmary.org/",
+    "source": "https://graylingstmary.org/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-west-branch",
+    "name": "St. Joseph",
+    "town": "West Branch",
+    "region": "Cadillac and West Branch",
+    "address": "961 W Houghton Ave, West Branch, MI 48661",
+    "lat": 44.2766,
+    "lon": -84.247,
+    "osm": ["way-862387962"],
+    "website": "https://www.sotncc.org/",
+    "source": "https://www.sotncc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also after Tuesday’s Mass."
+  },
+  {
+    "id": "holy-family-klacking-creek",
+    "name": "Holy Family",
+    "town": "Klacking Creek",
+    "region": "Cadillac and West Branch",
+    "address": "402 W Peters Rd, West Branch, MI 48661",
+    "lat": 44.3352,
+    "lon": -84.1418,
+    "osm": ["way-1232222249"],
+    "website": "https://www.sotncc.org/",
+    "source": "https://www.sotncc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "second, fourth and fifth Thursdays"
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "third Thursday"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Thursday’s Mass."
+  },
+  {
+    "id": "st-stephen-king-of-hungary-skidway-lake",
+    "name": "St. Stephen, King of Hungary",
+    "town": "Skidway Lake",
+    "region": "Cadillac and West Branch",
+    "address": "2811 E Greenwood Rd, Prescott, MI 48756",
+    "lat": 44.1836,
+    "lon": -84.0132,
+    "website": "https://www.sotncc.org/",
+    "source": "https://www.sotncc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-guadalupe-chapel-traverse-city",
+    "name": "Our Lady of Guadalupe Chapel",
+    "town": "Traverse City",
+    "region": "Traverse City and Manistee",
+    "address": "9105 E Fouch Rd, Traverse City, MI 49684",
+    "lat": 44.8243,
+    "lon": -85.6741,
+    "website": "https://dioceseofgaylord.org/HispanicMinistry",
+    "source": "https://dioceseofgaylord.org/HispanicMinistry",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "English and Spanish"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass, on request."
+  }
+]

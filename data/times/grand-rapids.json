@@ -1,0 +1,4136 @@
+[
+  {
+    "id": "cathedral-of-st-andrew-grand-rapids",
+    "name": "Cathedral of St. Andrew",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "301 Sheldon Blvd SE, Grand Rapids, MI 49503",
+    "lat": 42.9581,
+    "lon": -85.6671,
+    "osm": ["way-293944198"],
+    "website": "https://grcathedral.org/",
+    "source": "https://grcathedral.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30"
+      },
+      {
+        "day": "Monday",
+        "start": "12:35"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "12:35"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "12:35"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:35"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "12:35"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "11:45"
+      }
+    ],
+    "confessionSource": "https://grcathedral.org/sacraments/reconciliation-confession/"
+  },
+  {
+    "id": "basilica-of-st-adalbert-grand-rapids",
+    "name": "Basilica of St. Adalbert",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "654 Davis Ave NW, Grand Rapids, MI 49504",
+    "lat": 42.9753,
+    "lon": -85.6846,
+    "osm": ["way-1087055195"],
+    "website": "https://basilicagr.org/",
+    "source": "https://basilicagr.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "15:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "15:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-grand-rapids",
+    "name": "St. Mary",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "423 First St NW, Grand Rapids, MI 49504",
+    "lat": 42.9718,
+    "lon": -85.68,
+    "website": "https://stmarygr.org/",
+    "source": "https://stmarygr.org/about-us/schedule-horario/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At the nearby Basilica of St. Adalbert."
+  },
+  {
+    "id": "blessed-sacrament-grand-rapids",
+    "name": "Blessed Sacrament",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "2275 Diamond Ave NE, Grand Rapids, MI 49505",
+    "lat": 43.004,
+    "lon": -85.6449,
+    "website": "http://www.bsacrament.net/",
+    "source": "https://grdiocese.org/parishes-location/blessed-sacrament-gr/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of October 2026"
+  },
+  {
+    "id": "st-alphonsus-grand-rapids",
+    "name": "St. Alphonsus",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "224 Carrier St NE, Grand Rapids, MI 49505",
+    "lat": 42.9854,
+    "lon": -85.6639,
+    "website": "https://www.stalphonsusgr.org/",
+    "source": "https://www.stalphonsusgr.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ],
+    "confessionSource": "https://www.stalphonsusgr.org/sacraments2"
+  },
+  {
+    "id": "holy-spirit-grand-rapids",
+    "name": "Holy Spirit",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "2230 Lake Michigan Dr NW, Grand Rapids, MI 49504",
+    "lat": 42.9705,
+    "lon": -85.7234,
+    "osm": ["relation-19599194"],
+    "website": "https://www.hsparish.org/",
+    "source": "https://www.hsparish.org/2026/12/13/advent-penance/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-heart-of-mary-grand-rapids",
+    "name": "Immaculate Heart of Mary",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "1935 Plymouth Ave SE, Grand Rapids, MI 49506",
+    "lat": 42.9279,
+    "lon": -85.626,
+    "osm": ["relation-21842991"],
+    "website": "https://ihmparish.com/",
+    "source": "https://ihmparish.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-of-jesus-grand-rapids",
+    "name": "Sacred Heart of Jesus",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "151 Garfield Ave SW, Grand Rapids, MI 49504",
+    "lat": 42.9604,
+    "lon": -85.6978,
+    "osm": ["way-363207706"],
+    "website": "https://www.sacredheartgr.org/",
+    "source": "https://www.sacredheartgr.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "15:00",
+        "end": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also during the 9:30 and 11:30 AM Sunday Masses when a priest is available."
+  },
+  {
+    "id": "st-anthony-of-padua-grand-rapids",
+    "name": "St. Anthony of Padua",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "2510 Richmond St NW, Grand Rapids, MI 49504",
+    "lat": 42.9963,
+    "lon": -85.7314,
+    "osm": ["way-754816846"],
+    "website": "https://saparish.com/",
+    "source": "https://saparish.com/church/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-isidore-grand-rapids",
+    "name": "St. Isidore",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "628 Diamond Ave NE, Grand Rapids, MI 49503",
+    "lat": 42.9742,
+    "lon": -85.6442,
+    "osm": ["way-1194163394"],
+    "website": "http://www.saintisidorechurch.org/",
+    "source": "https://grdiocese.org/weekend-mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Grand Rapids’ list of weekend Masses of November 2026",
+    "note": "The list gives only weekend Masses."
+  },
+  {
+    "id": "st-jude-grand-rapids",
+    "name": "St. Jude",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "1120 Four Mile Rd NE, Grand Rapids, MI 49525",
+    "lat": 43.0273,
+    "lon": -85.6418,
+    "osm": ["way-1110651805"],
+    "website": "https://stjudes.net/",
+    "source": "https://stjudes.net/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-the-apostle-grand-rapids",
+    "name": "St. Paul the Apostle",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "2750 Burton St SE, Grand Rapids, MI 49546",
+    "lat": 42.9258,
+    "lon": -85.6007,
+    "osm": ["way-1147805721"],
+    "website": "https://spagr.org/",
+    "source": "https://grdiocese.org/weekend-mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Grand Rapids’ list of weekend Masses of November 2026",
+    "note": "The list gives only weekend Masses."
+  },
+  {
+    "id": "st-thomas-the-apostle-grand-rapids",
+    "name": "St. Thomas the Apostle",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "1449 Wilcox Park Dr SE, Grand Rapids, MI 49506",
+    "lat": 42.9613,
+    "lon": -85.6341,
+    "osm": ["way-426173749"],
+    "website": "https://stthomasapostlegr.org/",
+    "source": "https://stthomasapostlegr.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-stephen-east-grand-rapids",
+    "name": "St. Stephen",
+    "town": "East Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "750 Gladstone Dr SE, East Grand Rapids, MI 49506",
+    "lat": 42.9491,
+    "lon": -85.6292,
+    "website": "https://stthomasapostlegr.org/",
+    "source": "https://stthomasapostlegr.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:45",
+        "end": "18:45"
+      }
+    ],
+    "note": "Part of St. Thomas the Apostle, Grand Rapids."
+  },
+  {
+    "id": "sts-peter-and-paul-grand-rapids",
+    "name": "Sts. Peter and Paul",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "520 Myrtle St NW, Grand Rapids, MI 49504",
+    "lat": 42.9885,
+    "lon": -85.6809,
+    "osm": ["node-1822894466"],
+    "website": "http://ssppgr.com/",
+    "source": "http://ssppgr.com/calendars-and-schedules/mass-hours",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "shrine-of-st-francis-xavier-and-our-lady-of-guadalupe-grand-rapids",
+    "name": "Shrine of St. Francis Xavier and Our Lady of Guadalupe",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "250 Brown St SE, Grand Rapids, MI 49507",
+    "lat": 42.9315,
+    "lon": -85.6608,
+    "osm": ["way-558352823"],
+    "website": "https://sfxolg.org/",
+    "source": "https://sfxolg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-sorrows-grand-rapids",
+    "name": "Our Lady of Sorrows",
+    "town": "Grand Rapids",
+    "region": "Grand Rapids",
+    "address": "101 Hall St SE, Grand Rapids, MI 49507",
+    "lat": 42.9415,
+    "lon": -85.6651,
+    "website": "https://sfxolg.org/",
+    "source": "https://sfxolg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of the Shrine of St. Francis Xavier. The parish’s website also lists weekend Masses here, but the diocese’s page of December 2026 has none."
+  },
+  {
+    "id": "st-dominic-wyoming-mi",
+    "name": "St. Dominic",
+    "town": "Wyoming, MI",
+    "region": "Grand Rapids",
+    "address": "50 Bellevue St SW, Wyoming, MI 49548",
+    "lat": 42.8886,
+    "lon": -85.6662,
+    "website": "https://sfxolg.org/",
+    "source": "https://sfxolg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:15"
+      }
+    ],
+    "note": "Part of the Shrine of St. Francis Xavier, Grand Rapids."
+  },
+  {
+    "id": "holy-name-of-jesus-wyoming-mi",
+    "name": "Holy Name of Jesus",
+    "town": "Wyoming, MI",
+    "region": "Grand Rapids",
+    "address": "1630 Godfrey Ave SW, Wyoming, MI 49509",
+    "lat": 42.9352,
+    "lon": -85.6937,
+    "osm": ["node-8204016040"],
+    "website": "http://www.holynameofjesuswyomingmichigan.com/",
+    "source": "https://grdiocese.org/weekend-mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Grand Rapids’ list of weekend Masses of November 2026",
+    "note": "The list gives only weekend Masses. An older page of the diocese also has Sunday Masses at 9:45 and 11:30 AM, so check with the parish."
+  },
+  {
+    "id": "our-lady-of-la-vang-wyoming-mi",
+    "name": "Our Lady of La Vang",
+    "town": "Wyoming, MI",
+    "region": "Grand Rapids",
+    "address": "2019 Porter St SW, Wyoming, MI 49519",
+    "lat": 42.9211,
+    "lon": -85.7161,
+    "website": "https://grdiocese.org/parishes-location/our-lady-of-la-vang-parish-wyoming/",
+    "source": "https://grdiocese.org/parishes-location/our-lady-of-la-vang-parish-wyoming/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in English and Vietnamese"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "language": "Vietnamese"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of August 2026"
+  },
+  {
+    "id": "st-john-vianney-wyoming-mi",
+    "name": "St. John Vianney",
+    "town": "Wyoming, MI",
+    "region": "Grand Rapids",
+    "address": "4101 Clyde Park Ave SW, Wyoming, MI 49509",
+    "lat": 42.8898,
+    "lon": -85.6854,
+    "website": "https://stjohnvianney.net/",
+    "source": "https://stjohnvianney.net/church/parish/mass-confession-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-the-worker-wyoming-mi",
+    "name": "St. Joseph the Worker",
+    "town": "Wyoming, MI",
+    "region": "Grand Rapids",
+    "address": "225 32nd St SW, Wyoming, MI 49548",
+    "lat": 42.906,
+    "lon": -85.6716,
+    "website": "http://sanjoseobrero.net/",
+    "source": "https://grdiocese.org/weekend-mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Grand Rapids’ list of weekend Masses of November 2026",
+    "note": "The list gives only weekend Masses."
+  },
+  {
+    "id": "st-mary-magdalen-kentwood",
+    "name": "St. Mary Magdalen",
+    "town": "Kentwood",
+    "region": "Grand Rapids",
+    "address": "1253 52nd St SE, Kentwood, MI 49508",
+    "lat": 42.8693,
+    "lon": -85.6333,
+    "website": "https://stmmagdalen.org/",
+    "source": "https://stmmagdalen.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-pius-x-grandville",
+    "name": "St. Pius X",
+    "town": "Grandville",
+    "region": "Grand Rapids",
+    "address": "3937 Wilson Ave SW, Grandville, MI 49418",
+    "lat": 42.8924,
+    "lon": -85.7645,
+    "osm": ["node-353970482"],
+    "website": "https://spxcatholic.org/",
+    "source": "https://spxcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "Another parish page has Thursday’s from 4:00 to 5:00 PM."
+  },
+  {
+    "id": "st-robert-of-newminster-ada-mi",
+    "name": "St. Robert of Newminster",
+    "town": "Ada, MI",
+    "region": "Grand Rapids",
+    "address": "6477 Ada Dr SE, Ada, MI 49301",
+    "lat": 42.9496,
+    "lon": -85.5087,
+    "website": "https://strobertchurch.org/",
+    "source": "https://strobertchurch.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-parnell",
+    "name": "St. Patrick",
+    "town": "Parnell",
+    "region": "Grand Rapids",
+    "address": "4351 Parnell Ave NE, Ada, MI 49301",
+    "lat": 43.0424,
+    "lon": -85.4114,
+    "website": "https://www.spparnell.org/",
+    "source": "https://grdiocese.org/weekend-mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ list of weekend Masses of November 2026",
+    "note": "The list gives only weekend Masses.",
+    "confessionSource": "https://www.spparnell.org/sacraments"
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-belmont",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Belmont",
+    "region": "Grand Rapids",
+    "address": "6390 Belmont Ave NE, Belmont, MI 49306",
+    "lat": 43.0788,
+    "lon": -85.6093,
+    "website": "https://assumptionbvm.com/",
+    "source": "https://assumptionbvm.com/church/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-sebastian-byron-center",
+    "name": "St. Sebastian",
+    "town": "Byron Center",
+    "region": "Grand Rapids",
+    "address": "9408 Wilson Ave SW, Byron Center, MI 49315",
+    "lat": 42.7939,
+    "lon": -85.7591,
+    "osm": ["way-1087209141"],
+    "website": "https://stsebastianmi.org/",
+    "source": "https://stsebastianmi.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "note": "Weekday Masses are in the historic church."
+  },
+  {
+    "id": "holy-family-caledonia",
+    "name": "Holy Family",
+    "town": "Caledonia",
+    "region": "Grand Rapids",
+    "address": "9669 Kraft Ave SE, Caledonia, MI 49316",
+    "lat": 42.789,
+    "lon": -85.5282,
+    "osm": ["way-366854646"],
+    "website": "https://www.holyfamilycaledonia.org/",
+    "source": "https://www.holyfamilycaledonia.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:45",
+        "end": "10:45",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-trinity-comstock-park",
+    "name": "Holy Trinity",
+    "town": "Comstock Park",
+    "region": "Grand Rapids",
+    "address": "1200 Alpine Church St NW, Comstock Park, MI 49321",
+    "lat": 43.0508,
+    "lon": -85.6997,
+    "website": "https://holytrinitycp.org/",
+    "source": "https://holytrinitycp.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-sparta",
+    "name": "Holy Family",
+    "town": "Sparta",
+    "region": "Grand Rapids",
+    "address": "425 S State St, Sparta, MI 49345",
+    "lat": 43.1534,
+    "lon": -85.7101,
+    "website": "http://www.holyfamilysparta.org/",
+    "source": "http://www.holyfamilysparta.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-consolation-rockford-mi",
+    "name": "Our Lady of Consolation",
+    "town": "Rockford, MI",
+    "region": "Grand Rapids",
+    "address": "4865 Eleven Mile Rd NE, Rockford, MI 49341",
+    "lat": 43.1298,
+    "lon": -85.5497,
+    "website": "https://olcparishrockford.com/",
+    "source": "https://grdiocese.org/parishes-location/our-lady-of-consolation-parish-rockford/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of July 2026",
+    "confessionSource": "https://olcparishrockford.com/parish/mass-times-adoration/reconciliation-schedule/"
+  },
+  {
+    "id": "st-john-paul-ii-cedar-springs",
+    "name": "St. John Paul II",
+    "town": "Cedar Springs",
+    "region": "Grand Rapids",
+    "address": "3110 17 Mile Rd NE, Cedar Springs, MI 49319",
+    "lat": 43.2196,
+    "lon": -85.5945,
+    "website": "https://jp2-mqa.org/",
+    "source": "https://jp2-mqa.org/jp2/worship/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "note": "first and third Sundays, sensory-friendly"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "mary-queen-of-apostles-sand-lake",
+    "name": "Mary Queen of Apostles",
+    "town": "Sand Lake",
+    "region": "Grand Rapids",
+    "address": "1 W Maple St, Sand Lake, MI 49343",
+    "lat": 43.2932,
+    "lon": -85.5172,
+    "website": "https://jp2-mqa.org/",
+    "source": "https://jp2-mqa.org/mqa/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-lowell-mi",
+    "name": "St. Mary",
+    "town": "Lowell, MI",
+    "region": "Grand Rapids",
+    "address": "402 Amity St, Lowell, MI 49331",
+    "lat": 42.9352,
+    "lon": -85.3451,
+    "website": "https://www.sta-stm.org/stmary",
+    "source": "https://www.sta-stm.org/stmary",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-redeemer-jenison",
+    "name": "Holy Redeemer",
+    "town": "Jenison",
+    "region": "Holland and Grand Haven",
+    "address": "2700 Baldwin St, Jenison, MI 49428",
+    "lat": 42.9061,
+    "lon": -85.8491,
+    "osm": ["way-337489378"],
+    "website": "https://holyredeemerparish.org/",
+    "source": "https://holyredeemerparish.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-university-parish-allendale",
+    "name": "St. Luke University Parish",
+    "town": "Allendale",
+    "region": "Holland and Grand Haven",
+    "address": "10144 42nd Ave, Jenison, MI 49428",
+    "lat": 42.9533,
+    "lon": -85.8875,
+    "osm": ["way-670569969"],
+    "website": "https://www.stlukegvsu.org/",
+    "source": "https://www.stlukegvsu.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "21:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-lake-holland",
+    "name": "Our Lady of the Lake",
+    "town": "Holland",
+    "region": "Holland and Grand Haven",
+    "address": "480 152nd Ave, Holland, MI 49424",
+    "lat": 42.8112,
+    "lon": -86.1584,
+    "osm": ["way-478011750"],
+    "website": "https://oll.org/",
+    "source": "https://oll.org/masstimes/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ],
+    "confessionSource": "https://oll.org/reconciliation/"
+  },
+  {
+    "id": "st-francis-de-sales-holland",
+    "name": "St. Francis de Sales",
+    "town": "Holland",
+    "region": "Holland and Grand Haven",
+    "address": "171 W 13th St, Holland, MI 49423",
+    "lat": 42.7862,
+    "lon": -86.1153,
+    "osm": ["way-428127028"],
+    "website": "https://www.stfrancisholland.org/",
+    "source": "https://www.stfrancisholland.org/worship-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "language": "English and Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:10"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00",
+        "note": "first Thursday"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:15"
+      }
+    ],
+    "note": "There is also Mass at Hope College in the academic year."
+  },
+  {
+    "id": "st-michael-coopersville",
+    "name": "St. Michael",
+    "town": "Coopersville",
+    "region": "Holland and Grand Haven",
+    "address": "17150 88th Ave, Coopersville, MI 49404",
+    "lat": 43.0831,
+    "lon": -86.007,
+    "website": "https://stmte.org/",
+    "source": "https://stmte.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "12:30",
+        "end": "13:30"
+      },
+      {
+        "day": "Friday",
+        "start": "12:30",
+        "end": "13:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "Part of St. Mark the Evangelist Parish."
+  },
+  {
+    "id": "st-mary-marne",
+    "name": "St. Mary",
+    "town": "Marne",
+    "region": "Holland and Grand Haven",
+    "address": "15164 Juniper Dr, Marne, MI 49435",
+    "lat": 43.0453,
+    "lon": -85.8467,
+    "website": "https://stmte.org/",
+    "source": "https://stmte.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "12:30",
+        "end": "13:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:30",
+        "end": "13:30"
+      }
+    ],
+    "note": "Part of St. Mark the Evangelist Parish."
+  },
+  {
+    "id": "st-mary-spring-lake",
+    "name": "St. Mary",
+    "town": "Spring Lake",
+    "region": "Holland and Grand Haven",
+    "address": "406 E Savidge St, Spring Lake, MI 49456",
+    "lat": 43.0762,
+    "lon": -86.1896,
+    "osm": ["way-1369713351"],
+    "website": "https://stmarysl.org/",
+    "source": "https://stmarysl.org/church/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:25"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-grand-haven",
+    "name": "St. Patrick",
+    "town": "Grand Haven",
+    "region": "Holland and Grand Haven",
+    "address": "920 Fulton Ave, Grand Haven, MI 49417",
+    "lat": 43.0626,
+    "lon": -86.2191,
+    "website": "http://www.stpatsgh.org/",
+    "source": "https://grdiocese.org/parishes-location/saint-patrick-parish-grand-haven/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of July 2026"
+  },
+  {
+    "id": "st-francis-xavier-conklin",
+    "name": "St. Francis Xavier",
+    "town": "Conklin",
+    "region": "Holland and Grand Haven",
+    "address": "2034 Gooding St, Conklin, MI 49403",
+    "lat": 43.1619,
+    "lon": -85.8402,
+    "website": "https://ourcluster.org/homepage/",
+    "source": "https://ourcluster.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:15",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-wright",
+    "name": "St. Joseph",
+    "town": "Wright",
+    "region": "Holland and Grand Haven",
+    "address": "18784 8th Ave, Conklin, MI 49403",
+    "lat": 43.1105,
+    "lon": -85.8085,
+    "website": "https://ourcluster.org/homepage/",
+    "source": "https://ourcluster.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-of-the-immaculate-conception-muskegon",
+    "name": "St. Mary of the Immaculate Conception",
+    "town": "Muskegon",
+    "region": "Muskegon and Ludington",
+    "address": "196 W Webster Ave, Muskegon, MI 49440",
+    "lat": 43.2358,
+    "lon": -86.2489,
+    "osm": ["way-594253848"],
+    "website": "https://stmarysmuskegon.org/",
+    "source": "https://stmarysmuskegon.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:15",
+        "vigil": false,
+        "language": "English and Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "15:30"
+      },
+      {
+        "day": "Monday",
+        "start": "11:40"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:40"
+      },
+      {
+        "day": "Friday",
+        "start": "11:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ],
+    "confessionNote": "On weekdays, 30 minutes before each Mass."
+  },
+  {
+    "id": "st-thomas-the-apostle-muskegon",
+    "name": "St. Thomas the Apostle",
+    "town": "Muskegon",
+    "region": "Muskegon and Ludington",
+    "address": "3252 Apple Ave, Muskegon, MI 49442",
+    "lat": 43.2343,
+    "lon": -86.163,
+    "website": "https://stmarysmuskegon.org/",
+    "source": "https://stmarysmuskegon.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      }
+    ],
+    "note": "Part of St. Mary’s, Muskegon.",
+    "confessionNote": "30 minutes before Mass."
+  },
+  {
+    "id": "st-michael-the-archangel-muskegon",
+    "name": "St. Michael the Archangel",
+    "town": "Muskegon",
+    "region": "Muskegon and Ludington",
+    "address": "1716 Sixth St, Muskegon, MI 49441",
+    "lat": 43.2209,
+    "lon": -86.2505,
+    "website": "https://saintmichaelsmuskegon.com/",
+    "source": "https://saintmichaelsmuskegon.com/schedules/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-de-sales-norton-shores",
+    "name": "St. Francis de Sales",
+    "town": "Norton Shores",
+    "region": "Muskegon and Ludington",
+    "address": "2929 McCracken St, Norton Shores, MI 49441",
+    "lat": 43.2001,
+    "lon": -86.2934,
+    "website": "http://stfrancisns.org/",
+    "source": "https://grdiocese.org/parishes-location/saint-francis-de-sales-parish-norton-shores/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of March 2026"
+  },
+  {
+    "id": "prince-of-peace-north-muskegon",
+    "name": "Prince of Peace",
+    "town": "North Muskegon",
+    "region": "Muskegon and Ludington",
+    "address": "1110 Dykstra Rd, North Muskegon, MI 49445",
+    "lat": 43.2719,
+    "lon": -86.2697,
+    "osm": ["node-353991813"],
+    "website": "https://princeofpeacenm.org/",
+    "source": "https://princeofpeacenm.org/about/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-the-woods-twin-lake",
+    "name": "St. Mary of the Woods",
+    "town": "Twin Lake",
+    "region": "Muskegon and Ludington",
+    "address": "150 Church St, Twin Lake, MI 49457",
+    "lat": 43.3752,
+    "lon": -86.245,
+    "website": "https://princeofpeacenm.org/",
+    "source": "https://princeofpeacenm.org/about/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Prince of Peace, North Muskegon."
+  },
+  {
+    "id": "st-james-montague",
+    "name": "St. James",
+    "town": "Montague",
+    "region": "Muskegon and Ludington",
+    "address": "5149 Dowling St, Montague, MI 49437",
+    "lat": 43.418,
+    "lon": -86.3702,
+    "osm": ["way-169375395"],
+    "website": "https://whitelakecatholics.org/",
+    "source": "https://whitelakecatholics.org/whats-happening/mass-times-livestream",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-claybanks",
+    "name": "St. John the Baptist",
+    "town": "Claybanks",
+    "region": "Muskegon and Ludington",
+    "address": "S 50th Ave, Claybanks, MI 49437",
+    "lat": 43.5225,
+    "lon": -86.4332,
+    "website": "https://whitelakecatholics.org/",
+    "source": "https://grdiocese.org/parishes-location/saint-james-parish-montague/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "Memorial Day–September"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Grand Rapids’ parish page of October 2026",
+    "note": "A mission of St. James, Montague."
+  },
+  {
+    "id": "our-lady-of-the-assumption-rothbury",
+    "name": "Our Lady of the Assumption",
+    "town": "Rothbury",
+    "region": "Muskegon and Ludington",
+    "address": "3000 W Winston Rd, Rothbury, MI 49452",
+    "lat": 43.5071,
+    "lon": -86.3522,
+    "website": "https://whitelakecatholics.org/",
+    "source": "https://whitelakecatholics.org/whats-happening/mass-times-livestream",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Shares its office with St. James, Montague."
+  },
+  {
+    "id": "st-catherine-ravenna-mi",
+    "name": "St. Catherine",
+    "town": "Ravenna, MI",
+    "region": "Muskegon and Ludington",
+    "address": "12236 Heights Ravenna Rd, Ravenna, MI 49451",
+    "lat": 43.1914,
+    "lon": -85.9434,
+    "website": "https://ourcluster.org/homepage/",
+    "source": "https://ourcluster.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-gregory-hart",
+    "name": "St. Gregory",
+    "town": "Hart",
+    "region": "Muskegon and Ludington",
+    "address": "316 Peach Ave, Hart, MI 49420",
+    "lat": 43.6998,
+    "lon": -86.3715,
+    "website": "http://www.stgregoryathart.org/",
+    "source": "https://grdiocese.org/weekend-mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Grand Rapids’ list of weekend Masses of November 2026",
+    "note": "The list gives only weekend Masses."
+  },
+  {
+    "id": "our-lady-of-fatima-shelby-mi",
+    "name": "Our Lady of Fatima",
+    "town": "Shelby, MI",
+    "region": "Muskegon and Ludington",
+    "address": "1372 S Oceana Dr, Shelby, MI 49455",
+    "lat": 43.6207,
+    "lon": -86.358,
+    "website": "http://www.stgregoryathart.org/",
+    "source": "https://grdiocese.org/weekend-mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Grand Rapids’ list of weekend Masses of November 2026",
+    "note": "The list gives only weekend Masses. Part of St. Gregory, Hart."
+  },
+  {
+    "id": "st-joseph-chapel-elbridge",
+    "name": "St. Joseph Chapel",
+    "town": "Elbridge",
+    "region": "Muskegon and Ludington",
+    "address": "3802 N 144th Ave, Hart, MI 49420",
+    "lat": 43.7111,
+    "lon": -86.199,
+    "website": "https://grdiocese.org/parishes-location/kateri-tekakwitha-native-american-center-and-saint-joseph-chapel-elbridge/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-weare",
+    "name": "St. Joseph",
+    "town": "Weare",
+    "region": "Muskegon and Ludington",
+    "address": "2380 W Jackson Rd, Hart, MI 49420",
+    "lat": 43.7465,
+    "lon": -86.338,
+    "osm": ["way-428268959"],
+    "website": "https://www.stjosephweare.org/",
+    "source": "https://www.stjosephweare.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:30"
+      }
+    ],
+    "note": "Ask the parish about weekday Masses."
+  },
+  {
+    "id": "st-vincent-pentwater",
+    "name": "St. Vincent",
+    "town": "Pentwater",
+    "region": "Muskegon and Ludington",
+    "address": "637 E Sixth St, Pentwater, MI 49449",
+    "lat": 43.7761,
+    "lon": -86.4249,
+    "website": "https://www.stjosephweare.org/",
+    "source": "https://www.stjosephweare.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "Easter–October"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "note": "A mission of St. Joseph, Weare."
+  },
+  {
+    "id": "st-simon-ludington",
+    "name": "St. Simon",
+    "town": "Ludington",
+    "region": "Muskegon and Ludington",
+    "address": "702 E Bryant Rd, Ludington, MI 49431",
+    "lat": 43.9699,
+    "lon": -86.4355,
+    "website": "http://www.stsimonchurch.com/",
+    "source": "https://grdiocese.org/parishes-location/saint-simon-parish-ludington/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of June 2026"
+  },
+  {
+    "id": "st-mary-custer",
+    "name": "St. Mary",
+    "town": "Custer",
+    "region": "Muskegon and Ludington",
+    "address": "85 S Madison St, Custer, MI 49405",
+    "lat": 43.9534,
+    "lon": -86.2207,
+    "osm": ["way-384623738"],
+    "website": "http://www.stmarycuster.org/",
+    "source": "http://www.stmarycuster.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-cantius-free-soil",
+    "name": "St. John Cantius",
+    "town": "Free Soil",
+    "region": "Muskegon and Ludington",
+    "address": "2845 E Michigan St, Free Soil, MI 49411",
+    "lat": 44.1067,
+    "lon": -86.2086,
+    "osm": ["way-1233083859"],
+    "website": "https://grdiocese.org/parishes-location/saint-john-cantius-parish-free-soil/",
+    "source": "https://grdiocese.org/parishes-location/saint-john-cantius-parish-free-soil/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of June 2026"
+  },
+  {
+    "id": "st-bernard-irons",
+    "name": "St. Bernard",
+    "town": "Irons",
+    "region": "Muskegon and Ludington",
+    "address": "5734 W 10 1/2 Mile Rd, Irons, MI 49644",
+    "lat": 44.1408,
+    "lon": -85.9169,
+    "osm": ["node-354037584"],
+    "website": "https://grdiocese.org/parishes-location/saint-bernard-parish-irons/",
+    "source": "https://grdiocese.org/parishes-location/saint-bernard-parish-irons/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of June 2026"
+  },
+  {
+    "id": "st-ann-baldwin",
+    "name": "St. Ann",
+    "town": "Baldwin",
+    "region": "Muskegon and Ludington",
+    "address": "1001 Michigan Ave, Baldwin, MI 49304",
+    "lat": 43.8981,
+    "lon": -85.852,
+    "osm": ["node-354037545"],
+    "website": "https://grdiocese.org/parishes-location/saint-ann-saint-ignatius-parish-baldwin/",
+    "source": "https://grdiocese.org/parishes-location/saint-ann-saint-ignatius-parish-baldwin/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:30"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of June 2026"
+  },
+  {
+    "id": "st-ignatius-luther",
+    "name": "St. Ignatius",
+    "town": "Luther",
+    "region": "Muskegon and Ludington",
+    "address": "701 State St, Luther, MI 49656",
+    "lat": 44.0413,
+    "lon": -85.6827,
+    "osm": ["way-982251092"],
+    "website": "https://grdiocese.org/parishes-location/saint-ann-saint-ignatius-parish-baldwin/",
+    "source": "https://grdiocese.org/parishes-location/saint-ann-saint-ignatius-parish-baldwin/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of June 2026"
+  },
+  {
+    "id": "st-bartholomew-newaygo",
+    "name": "St. Bartholomew",
+    "town": "Newaygo",
+    "region": "Muskegon and Ludington",
+    "address": "599 W Brooks St, Newaygo, MI 49337",
+    "lat": 43.4106,
+    "lon": -85.8079,
+    "website": "https://stbart-stjoe.org/",
+    "source": "https://stbart-stjoe.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Friday",
+        "start": "20:00",
+        "end": "21:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://stbart-stjoe.org/reconciliation/"
+  },
+  {
+    "id": "st-joseph-white-cloud",
+    "name": "St. Joseph",
+    "town": "White Cloud",
+    "region": "Muskegon and Ludington",
+    "address": "965 Newell St, White Cloud, MI 49349",
+    "lat": 43.549,
+    "lon": -85.7778,
+    "website": "https://stbart-stjoe.org/",
+    "source": "https://stbart-stjoe.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "19:00",
+        "note": "first Thursday"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ],
+    "confessionSource": "https://stbart-stjoe.org/reconciliation/",
+    "note": "It has the Wednesday and Thursday Masses while St. Bartholomew, Newaygo, is renovated."
+  },
+  {
+    "id": "all-saints-fremont-mi",
+    "name": "All Saints",
+    "town": "Fremont, MI",
+    "region": "Muskegon and Ludington",
+    "address": "500 Iroquois Dr, Fremont, MI 49412",
+    "lat": 43.463,
+    "lon": -85.928,
+    "osm": ["node-5631563361"],
+    "website": "https://allsaintsfremont.org/",
+    "source": "https://allsaintsfremont.org/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-brunswick-mi",
+    "name": "St. Michael",
+    "town": "Brunswick, MI",
+    "region": "Muskegon and Ludington",
+    "address": "6382 S Maple Island Rd, Fremont, MI 49412",
+    "lat": 43.4253,
+    "lon": -86.0392,
+    "website": "https://stmichaelctk.org/",
+    "source": "https://stmichaelctk.org/about/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "christ-the-king-chapel-hesperia",
+    "name": "Christ the King Chapel",
+    "town": "Hesperia",
+    "region": "Muskegon and Ludington",
+    "address": "263 Elm St, Hesperia, MI 49421",
+    "lat": 43.5645,
+    "lon": -86.0413,
+    "website": "https://stmichaelctk.org/",
+    "source": "https://stmichaelctk.org/about/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "note": "Part of St. Michael, Brunswick."
+  },
+  {
+    "id": "st-mary-big-rapids",
+    "name": "St. Mary",
+    "town": "Big Rapids",
+    "region": "Big Rapids and Ionia",
+    "address": "1009 Marion Ave, Big Rapids, MI 49307",
+    "lat": 43.7107,
+    "lon": -85.4858,
+    "website": "https://stmarystpaulbr.org/",
+    "source": "https://stmarystpaulbr.org/church/liturgies/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "Memorial Day–Labor Day"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "September–May"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "Memorial Day–Labor Day"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "In summer, Saturday from 4:00 to 4:45 PM."
+  },
+  {
+    "id": "st-paul-campus-church-big-rapids",
+    "name": "St. Paul Campus Church",
+    "town": "Big Rapids",
+    "region": "Big Rapids and Ionia",
+    "address": "1 Damascus Rd, Big Rapids, MI 49307",
+    "lat": 43.685,
+    "lon": -85.4771,
+    "website": "https://stmarystpaulbr.org/",
+    "source": "https://stmarystpaulbr.org/church/liturgies/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "20:15",
+        "vigil": false,
+        "note": "when Ferris State is in session"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:30",
+        "note": "when Ferris State is in session"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-the-archangel-remus",
+    "name": "St. Michael the Archangel",
+    "town": "Remus",
+    "region": "Big Rapids and Ionia",
+    "address": "8929 50th Ave, Remus, MI 49340",
+    "lat": 43.5959,
+    "lon": -85.1848,
+    "website": "https://stmichaelremus.com/",
+    "source": "https://stmichaelremus.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-evart",
+    "name": "Sacred Heart",
+    "town": "Evart",
+    "region": "Big Rapids and Ionia",
+    "address": "9878 US-10, Evart, MI 49631",
+    "lat": 43.9006,
+    "lon": -85.2835,
+    "website": "https://www.osceolaparishes.org/",
+    "source": "https://www.osceolaparishes.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-marion-mi",
+    "name": "St. Agnes",
+    "town": "Marion, MI",
+    "region": "Big Rapids and Ionia",
+    "address": "603 E Main St, Marion, MI 49665",
+    "lat": 44.1025,
+    "lon": -85.1384,
+    "website": "https://www.osceolaparishes.org/",
+    "source": "https://www.osceolaparishes.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-philip-neri-st-anne-reed-city",
+    "name": "St. Philip Neri–St. Anne",
+    "town": "Reed City",
+    "region": "Big Rapids and Ionia",
+    "address": "831 S Chestnut St, Reed City, MI 49677",
+    "lat": 43.8642,
+    "lon": -85.5125,
+    "osm": ["node-354047897"],
+    "website": "https://www.osceolaparishes.org/",
+    "source": "https://www.osceolaparishes.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-howard-city",
+    "name": "Christ the King",
+    "town": "Howard City",
+    "region": "Big Rapids and Ionia",
+    "address": "9596 N Reed Rd, Howard City, MI 49329",
+    "lat": 43.434,
+    "lon": -85.4625,
+    "website": "https://ctknsf.org/",
+    "source": "https://ctknsf.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-de-sales-lakeview",
+    "name": "St. Francis de Sales",
+    "town": "Lakeview",
+    "region": "Big Rapids and Ionia",
+    "address": "829 E Richardson Ave, Lakeview, MI 48850",
+    "lat": 43.4404,
+    "lon": -85.272,
+    "website": "https://ctknsf.org/",
+    "source": "https://ctknsf.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-bernadette-of-lourdes-stanton-mi",
+    "name": "St. Bernadette of Lourdes",
+    "town": "Stanton, MI",
+    "region": "Big Rapids and Ionia",
+    "address": "991 E Main St, Stanton, MI 48888",
+    "lat": 43.2926,
+    "lon": -85.0703,
+    "website": "https://ctknsf.org/",
+    "source": "https://ctknsf.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-charles-borromeo-greenville-mi",
+    "name": "St. Charles Borromeo",
+    "town": "Greenville, MI",
+    "region": "Big Rapids and Ionia",
+    "address": "505 S Lafayette St, Greenville, MI 48838",
+    "lat": 43.1762,
+    "lon": -85.2537,
+    "osm": ["node-11910242557"],
+    "website": "https://saintscjm.com/",
+    "source": "https://saintscjm.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "20:00",
+        "end": "21:00"
+      }
+    ],
+    "note": "On the second Wednesday the 8:30 AM Mass moves to a nursing home, at 10:00 AM."
+  },
+  {
+    "id": "st-joseph-belding",
+    "name": "St. Joseph",
+    "town": "Belding",
+    "region": "Big Rapids and Ionia",
+    "address": "409 S Bridge St, Belding, MI 48809",
+    "lat": 43.095,
+    "lon": -85.2291,
+    "osm": ["node-1742017166"],
+    "website": "https://saintscjm.com/",
+    "source": "https://saintscjm.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "note": "On the second Thursday the 8:30 AM Mass moves to a nursing home, at 10:00 AM."
+  },
+  {
+    "id": "st-mary-chapel-belding",
+    "name": "St. Mary Chapel",
+    "town": "Belding",
+    "region": "Big Rapids and Ionia",
+    "address": "9041 Krupp Rd, Belding, MI 48809",
+    "lat": 43.0375,
+    "lon": -85.2615,
+    "website": "https://saintscjm.com/",
+    "source": "https://saintscjm.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-carson-city",
+    "name": "St. Mary",
+    "town": "Carson City",
+    "region": "Big Rapids and Ionia",
+    "address": "406 N Division St, Carson City, MI 48811",
+    "lat": 43.1802,
+    "lon": -84.846,
+    "osm": ["way-1450415758"],
+    "website": "https://www.stmarystjohn.net/",
+    "source": "https://www.stmarystjohn.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.stmarystjohn.net/penance"
+  },
+  {
+    "id": "st-john-the-baptist-hubbardston",
+    "name": "St. John the Baptist",
+    "town": "Hubbardston",
+    "region": "Big Rapids and Ionia",
+    "address": "342 S Washington St, Hubbardston, MI 48845",
+    "lat": 43.0911,
+    "lon": -84.8455,
+    "website": "https://www.stmarystjohn.net/",
+    "source": "https://www.stmarystjohn.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:30"
+      }
+    ],
+    "confessionSource": "https://www.stmarystjohn.net/penance"
+  },
+  {
+    "id": "sts-peter-and-paul-ionia",
+    "name": "Sts. Peter and Paul",
+    "town": "Ionia",
+    "region": "Big Rapids and Ionia",
+    "address": "434 High St, Ionia, MI 48846",
+    "lat": 42.984,
+    "lon": -85.0699,
+    "website": "https://www.saintspeterandpaulionia.org/",
+    "source": "https://grdiocese.org/parishes-location/saints-peter-and-paul-parish-ionia/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Grand Rapids’ parish page of July 2026"
+  },
+  {
+    "id": "st-edward-lake-odessa",
+    "name": "St. Edward",
+    "town": "Lake Odessa",
+    "region": "Big Rapids and Ionia",
+    "address": "531 Jordan Lake St, Lake Odessa, MI 48849",
+    "lat": 42.7778,
+    "lon": -85.1443,
+    "osm": ["node-4643512497"],
+    "website": "https://www.stedwardslakeodessa.org/",
+    "source": "https://www.stedwardslakeodessa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "20:00"
+      }
+    ],
+    "confessionNote": "Also after the 9:00 AM Mass on first Fridays."
+  },
+  {
+    "id": "st-anthony-saranac",
+    "name": "St. Anthony",
+    "town": "Saranac",
+    "region": "Big Rapids and Ionia",
+    "address": "6070 David Hwy, Saranac, MI 48881",
+    "lat": 42.9299,
+    "lon": -85.1954,
+    "website": "https://www.sta-stm.org/stanthony",
+    "source": "https://www.sta-stm.org/stanthony",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "10:00"
+      },
+      {
+        "day": "Friday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-pewamo",
+    "name": "St. Joseph",
+    "town": "Pewamo",
+    "region": "Big Rapids and Ionia",
+    "address": "126 East St, Pewamo, MI 48873",
+    "lat": 43.0003,
+    "lon": -84.8426,
+    "website": "https://www.stjosephpewamo.org/",
+    "source": "https://www.stjosephpewamo.org/parish-site",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:45"
+      },
+      {
+        "day": "Friday",
+        "start": "06:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-portland-mi",
+    "name": "St. Patrick",
+    "town": "Portland, MI",
+    "region": "Big Rapids and Ionia",
+    "address": "520 W Grand River Ave, Portland, MI 48875",
+    "lat": 42.872,
+    "lon": -84.9083,
+    "osm": ["way-544545088"],
+    "website": "https://portlandstpats.com/",
+    "source": "https://portlandstpats.com/church/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  }
+]
