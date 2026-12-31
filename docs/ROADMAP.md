@@ -341,7 +341,8 @@ Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`): Mass
   - 131 more churches, in four regions: Toledo, West of Toledo, Lima and Findlay, and Sandusky and Mansfield. 99 have times; the others refuse automated reading or have no working website, and are listed with a link.
 - [x] **Unit 128 — Diocese of Cleveland: Cuyahoga County.** (L)
   - 98 more churches, in four regions: Cleveland, and its eastern, western and southern suburbs. 73 have Mass times and 53 have confession times. Of the other 25, 21 have websites that refuse automated visits or don't open, and 4 have no working website; each is listed with a link.
-- [ ] **Unit 129 — Diocese of Cleveland: the other counties.** (L)
+- [x] **Unit 129 — Diocese of Cleveland: the other counties.** (L)
+  - 88 more churches, in four regions: Akron, Lorain and Elyria, Mentor and Chardon, and Medina and Wooster. 58 have Mass times and 53 have confession times. Of the other 30, 28 have websites that refuse automated visits, and 2 have no working website; each is listed with a link. St. Anne in Rittman is left out: it has had no regular Masses since September 2025.
 - [ ] **Unit 130 — Diocese of Youngstown.** (L)
 - [ ] **Unit 131 — Diocese of Steubenville.** (M)
 

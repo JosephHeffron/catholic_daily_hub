@@ -31,8 +31,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Columbus': { lat: 39.96, lon: -83, miles: 100 },
     // Fostoria
     'Diocese of Toledo': { lat: 41.16, lon: -83.42, miles: 75 },
-    // Parma; so far only Cuyahoga County's churches are here.
-    'Diocese of Cleveland': { lat: 41.4, lon: -81.7, miles: 25 },
+    // Near Akron, halfway between Madison and Loudonville.
+    'Diocese of Cleveland': { lat: 41.22, lon: -81.64, miles: 52 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */

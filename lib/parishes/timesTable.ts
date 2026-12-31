@@ -36,6 +36,10 @@ export const DIOCESES = [
       'Cleveland’s eastern suburbs',
       'Cleveland’s western suburbs',
       'Cleveland’s southern suburbs',
+      'Akron',
+      'Lorain and Elyria',
+      'Mentor and Chardon',
+      'Medina and Wooster',
     ],
   },
 ] as const
