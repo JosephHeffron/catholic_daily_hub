@@ -1,0 +1,3470 @@
+[
+  {
+    "id": "cathedral-of-the-blessed-sacrament-altoona",
+    "name": "Cathedral of the Blessed Sacrament",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "1 Cathedral Sq, Altoona, PA 16601",
+    "lat": 40.5158,
+    "lon": -78.4039,
+    "osm": ["way-307094287"],
+    "website": "https://www.altoonacathedral.org/",
+    "source": "https://www.altoonacathedral.org/mass-times-schedules/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:30"
+      }
+    ]
+  },
+  {
+    "id": "chapel-of-the-assumption-altoona",
+    "name": "Chapel of the Assumption",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "1523 Adams Ave, Altoona, PA 16602",
+    "lat": 40.5029,
+    "lon": -78.3885,
+    "osm": ["way-1411636086"],
+    "website": "https://mountcarmelaltoona.weebly.com/",
+    "source": "https://mountcarmelaltoona.weebly.com/mass-schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-altoona",
+    "name": "Holy Rosary",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "900 N 4th Ave, Altoona, PA 16601",
+    "lat": 40.5381,
+    "lon": -78.3886,
+    "osm": ["way-1411638538"],
+    "website": "https://www.churchofsaintmarks.org/",
+    "source": "https://www.churchofsaintmarks.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "weekday Mass times are in the bulletin",
+    "confessionNote": "Saturdays from noon to 12:30 PM; the bulletin says which month at Holy Rosary and which at St. Mark"
+  },
+  {
+    "id": "our-lady-of-fatima-altoona",
+    "name": "Our Lady of Fatima",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "2000 12th Ave, Altoona, PA 16601",
+    "lat": 40.5112,
+    "lon": -78.4115,
+    "osm": ["way-1411924126"],
+    "website": "https://www.ourladyoffatimaaltoona.org/",
+    "source": "https://www.ourladyoffatimaaltoona.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:00",
+        "end": "11:25"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-altoona",
+    "name": "Our Lady of Lourdes",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "2716 Broad Ave, Altoona, PA 16601",
+    "lat": 40.5014,
+    "lon": -78.4135,
+    "osm": ["way-1411957607"],
+    "website": "https://ourladyoflourdesaltoona.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-mount-carmel-altoona",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "1100 8th Ave, Altoona, PA 16602",
+    "lat": 40.5146,
+    "lon": -78.3973,
+    "osm": ["way-1391627000"],
+    "website": "https://mountcarmelaltoona.weebly.com/",
+    "source": "https://mountcarmelaltoona.weebly.com/mass-schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "15:00",
+        "note": "before first Friday"
+      },
+      {
+        "day": "Friday",
+        "start": "18:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-altoona",
+    "name": "Sacred Heart",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "513 20th St, Altoona, PA 16602",
+    "lat": 40.5052,
+    "lon": -78.4023,
+    "osm": ["way-1412093982"],
+    "website": "https://sacredheartaltoona.org/",
+    "source": "https://sacredheartaltoona.org/schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "12:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-altoona",
+    "name": "St. John the Evangelist",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "344 Baynton Ave, Altoona, PA 16602",
+    "lat": 40.4644,
+    "lon": -78.394,
+    "osm": ["way-970937696"],
+    "website": "https://stjohnsaltoona.org/",
+    "source": "https://stjohnsaltoona.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mark-altoona",
+    "name": "St. Mark",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "416 6th Ave, Altoona, PA 16602",
+    "lat": 40.5193,
+    "lon": -78.3903,
+    "osm": ["way-689204651"],
+    "website": "https://www.churchofsaintmarks.org/",
+    "source": "https://www.churchofsaintmarks.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "weekday Mass times are in the bulletin",
+    "confessionNote": "Saturdays from noon to 12:30 PM; the bulletin says which month at St. Mark and which at Holy Rosary"
+  },
+  {
+    "id": "st-mary-altoona",
+    "name": "St. Mary",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "1401 5th Ave, Altoona, PA 16602",
+    "lat": 40.5098,
+    "lon": -78.3968,
+    "osm": ["way-1412335100"],
+    "website": "https://stmaryschurchaltoona.wixsite.com/saintmarys",
+    "source": "https://stmaryschurchaltoona.wixsite.com/saintmarys/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-rose-of-lima-altoona",
+    "name": "St. Rose of Lima",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "5514 Roselawn Ave, Altoona, PA 16602",
+    "lat": 40.4742,
+    "lon": -78.4218,
+    "website": "https://saintroselima.wordpress.com/",
+    "source": "https://saintroselima.wordpress.com/ordinary-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-therese-of-the-child-jesus-altoona",
+    "name": "St. Therese of the Child Jesus",
+    "town": "Altoona",
+    "region": "Altoona and Bedford",
+    "address": "2301 5th St, Altoona, PA 16601",
+    "lat": 40.5279,
+    "lon": -78.4066,
+    "osm": ["way-1412336837"],
+    "website": "https://sainttheresealtoona.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-the-apostle-bedford-pa",
+    "name": "St. Thomas the Apostle",
+    "town": "Bedford, PA",
+    "region": "Altoona and Bedford",
+    "address": "215 E Penn St, Bedford, PA 15522",
+    "lat": 40.0178,
+    "lon": -78.5013,
+    "osm": ["way-961469132"],
+    "website": "https://webparish.com/aj/thomas/",
+    "source": "https://webparish.com/aj/thomas/index.php?PG=masstimeschedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://webparish.com/aj/thomas/",
+    "confessionNote": "also after the 3:00 PM Holy Hour on Fridays, and after the 8:00 AM Mass on first Saturdays"
+  },
+  {
+    "id": "st-joseph-bellwood",
+    "name": "St. Joseph",
+    "town": "Bellwood",
+    "region": "Altoona and Bedford",
+    "address": "619 E 3rd St, Bellwood, PA 16617",
+    "lat": 40.6014,
+    "lon": -78.3296,
+    "osm": ["way-1306709452"],
+    "website": "https://www.saintjosephbellwood.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "seven-dolors-of-the-blessed-virgin-mary-clearville",
+    "name": "Seven Dolors of the Blessed Virgin Mary",
+    "town": "Clearville",
+    "region": "Altoona and Bedford",
+    "address": "2174 Beans Cove Rd, Clearville, PA 15535",
+    "lat": 39.776,
+    "lon": -78.5993,
+    "osm": ["way-1412535592"],
+    "website": "https://webparish.com/aj/thomas/",
+    "source": "https://webparish.com/aj/thomas/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-dudley",
+    "name": "Immaculate Conception",
+    "town": "Dudley",
+    "region": "Altoona and Bedford",
+    "address": "1416 Dudley Rd, Dudley, PA 16634",
+    "lat": 40.1997,
+    "lon": -78.185,
+    "osm": ["way-851624828"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-catherine-of-siena-duncansville",
+    "name": "St. Catherine of Siena",
+    "town": "Duncansville",
+    "region": "Altoona and Bedford",
+    "address": "308 Old Route 22, Duncansville, PA 16635",
+    "lat": 40.4216,
+    "lon": -78.4448,
+    "osm": ["way-550489494"],
+    "website": "https://www.duncansvillecatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-evangelist-everett",
+    "name": "St. John the Evangelist",
+    "town": "Everett",
+    "region": "Altoona and Bedford",
+    "address": "163 E 1st Ave, Everett, PA 15537",
+    "lat": 40.006,
+    "lon": -78.3607,
+    "osm": ["way-1034005684"],
+    "website": "https://www.stjohneverettpa.org/",
+    "source": "https://www.stjohneverettpa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-hollidaysburg",
+    "name": "St. Mary",
+    "town": "Hollidaysburg",
+    "region": "Altoona and Bedford",
+    "address": "312 Clark St, Hollidaysburg, PA 16648",
+    "lat": 40.43,
+    "lon": -78.3885,
+    "osm": ["way-610043394"],
+    "website": "https://stmichael-hldg-pa.org/",
+    "source": "https://stmichael-hldg-pa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "note": "before first Friday"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-hollidaysburg",
+    "name": "St. Michael",
+    "town": "Hollidaysburg",
+    "region": "Altoona and Bedford",
+    "address": "606 N Montgomery St, Hollidaysburg, PA 16648",
+    "lat": 40.4314,
+    "lon": -78.396,
+    "osm": ["way-220412153"],
+    "website": "https://stmichael-hldg-pa.org/",
+    "source": "https://stmichael-hldg-pa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "most-holy-trinity-huntingdon",
+    "name": "Most Holy Trinity",
+    "town": "Huntingdon",
+    "region": "Altoona and Bedford",
+    "address": "524 Mifflin St, Huntingdon, PA 16652",
+    "lat": 40.4863,
+    "lon": -78.0128,
+    "osm": ["way-1412945950"],
+    "website": "https://www.mhtcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stephen-mcconnellsburg",
+    "name": "St. Stephen",
+    "town": "McConnellsburg",
+    "region": "Altoona and Bedford",
+    "address": "303 Lincoln Way E, McConnellsburg, PA 17233",
+    "lat": 39.9315,
+    "lon": -77.997,
+    "osm": ["way-1323500734"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-catherine-of-siena-mount-union",
+    "name": "St. Catherine of Siena",
+    "town": "Mount Union",
+    "region": "Altoona and Bedford",
+    "address": "205 W Market St, Mount Union, PA 17066",
+    "lat": 40.385,
+    "lon": -77.8874,
+    "osm": ["way-1413585434"],
+    "website": "http://www.scosmu.org/",
+    "source": "http://www.scosmu.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-newry",
+    "name": "St. Patrick",
+    "town": "Newry",
+    "region": "Altoona and Bedford",
+    "address": "708 Patrick Ln, Newry, PA 16665",
+    "lat": 40.3928,
+    "lon": -78.4331,
+    "osm": ["way-1413959118"],
+    "website": "https://www.stpatricknewry.org/",
+    "source": "https://www.stpatricknewry.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-orbisonia",
+    "name": "St. Mary",
+    "town": "Orbisonia",
+    "region": "Altoona and Bedford",
+    "address": "20896 Croghan Pike, Orbisonia, PA 17243",
+    "lat": 40.2061,
+    "lon": -77.8786,
+    "osm": ["way-1414015904"],
+    "website": "https://stmarysinshadevalley.weebly.com/",
+    "source": "https://stmarysinshadevalley.weebly.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      }
+    ],
+    "confessionSource": "https://stmarysinshadevalley.weebly.com/sacraments.html"
+  },
+  {
+    "id": "st-thomas-more-roaring-spring",
+    "name": "St. Thomas More",
+    "town": "Roaring Spring",
+    "region": "Altoona and Bedford",
+    "address": "619 E Main St, Roaring Spring, PA 16673",
+    "lat": 40.3354,
+    "lon": -78.3967,
+    "osm": ["way-1414012549"],
+    "website": "https://www.stpatricknewry.org/",
+    "source": "https://www.stpatricknewry.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-matthew-tyrone",
+    "name": "St. Matthew",
+    "town": "Tyrone",
+    "region": "Altoona and Bedford",
+    "address": "1105 Cameron Ave, Tyrone, PA 16686",
+    "lat": 40.673,
+    "lon": -78.2425,
+    "website": "https://stmatthewtyrone.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-williamsburg-pa",
+    "name": "St. Joseph",
+    "town": "Williamsburg, PA",
+    "region": "Altoona and Bedford",
+    "address": "628 W 1st St, Williamsburg, PA 16693",
+    "lat": 40.4641,
+    "lon": -78.2051,
+    "osm": ["way-1349846648"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-thomas-aquinas-ashville",
+    "name": "St. Thomas Aquinas",
+    "town": "Ashville",
+    "region": "Johnstown and Somerset",
+    "address": "159 Hickory St, Ashville, PA 16613",
+    "lat": 40.5583,
+    "lon": -78.547,
+    "osm": ["way-1412340921"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "all-saints-boswell",
+    "name": "All Saints",
+    "town": "Boswell",
+    "region": "Johnstown and Somerset",
+    "address": "325 Quemahoning St, Boswell, PA 15531",
+    "lat": 40.1624,
+    "lon": -79.0267,
+    "osm": ["way-807424189"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-benedict-carrolltown",
+    "name": "St. Benedict",
+    "town": "Carrolltown",
+    "region": "Johnstown and Somerset",
+    "address": "100 S Main St, Carrolltown, PA 15722",
+    "lat": 40.6025,
+    "lon": -78.7085,
+    "osm": ["way-994005391"],
+    "website": "http://www.saintbenedictschurch.com/",
+    "source": "http://www.saintbenedictschurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-central-city-pa",
+    "name": "Sacred Heart",
+    "town": "Central City, PA",
+    "region": "Johnstown and Somerset",
+    "address": "738 Sunshine Ave, Central City, PA 15926",
+    "lat": 40.112,
+    "lon": -78.801,
+    "osm": ["way-750966673"],
+    "website": "https://www.ladyqueenofangels.org/",
+    "source": "https://www.ladyqueenofangels.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "from the Monday after Pentecost to Christ the King"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "from the Monday after Pentecost to Christ the King"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-the-baptist-central-city-pa",
+    "name": "St. John the Baptist",
+    "town": "Central City, PA",
+    "region": "Johnstown and Somerset",
+    "address": "162 Wheeler St, Central City, PA 15926",
+    "lat": 40.1067,
+    "lon": -78.8086,
+    "osm": ["way-750966426"],
+    "website": "https://www.ladyqueenofangels.org/",
+    "source": "https://www.ladyqueenofangels.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "from Advent to Pentecost"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "from Advent to Pentecost"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-monica-chest-springs",
+    "name": "St. Monica",
+    "town": "Chest Springs",
+    "region": "Johnstown and Somerset",
+    "address": "3037 Colonel Drake Hwy, Chest Springs, PA 16624",
+    "lat": 40.5799,
+    "lon": -78.6061,
+    "osm": ["way-1412636448"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-family-colver",
+    "name": "Holy Family",
+    "town": "Colver",
+    "region": "Johnstown and Somerset",
+    "address": "562 5th St, Colver, PA 15927",
+    "lat": 40.5421,
+    "lon": -78.7868,
+    "osm": ["way-1412637789"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "church-of-the-transfiguration-conemaugh",
+    "name": "Church of the Transfiguration",
+    "town": "Conemaugh",
+    "region": "Johnstown and Somerset",
+    "address": "220 Oak St, Conemaugh, PA 15909",
+    "lat": 40.3498,
+    "lon": -78.8841,
+    "osm": ["way-614601626"],
+    "website": "https://www.sjvcc.com/",
+    "source": "https://www.sjvcc.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-aloysius-cresson",
+    "name": "St. Aloysius",
+    "town": "Cresson",
+    "region": "Johnstown and Somerset",
+    "address": "7911 Admiral Peary Hwy, Cresson, PA 16630",
+    "lat": 40.4573,
+    "lon": -78.5759,
+    "osm": ["way-1412638759"],
+    "website": "https://www.saintaloysiuscresson.org/",
+    "source": "https://www.saintaloysiuscresson.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "20:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-cresson",
+    "name": "St. Francis Xavier",
+    "town": "Cresson",
+    "region": "Johnstown and Somerset",
+    "address": "211 Powell Ave, Cresson, PA 16630",
+    "lat": 40.465,
+    "lon": -78.5867,
+    "osm": ["way-398742247"],
+    "website": "https://www.saintfrancisxaviercressonpa.org/",
+    "source": "https://www.saintfrancisxaviercressonpa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-anne-davidsville",
+    "name": "St. Anne",
+    "town": "Davidsville",
+    "region": "Johnstown and Somerset",
+    "address": "205 Woodstown Hwy, Davidsville, PA 15928",
+    "lat": 40.2156,
+    "lon": -78.9388,
+    "osm": ["way-941876034"],
+    "website": "https://www.stannedavidsvillepa.org/",
+    "source": "https://www.stannedavidsvillepa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:30"
+      }
+    ],
+    "note": "the parish lists its Masses week by week; most weekdays have one at 8:00 AM"
+  },
+  {
+    "id": "st-augustine-dysart",
+    "name": "St. Augustine",
+    "town": "Dysart",
+    "region": "Johnstown and Somerset",
+    "address": "803 Saint Augustine Rd, Dysart, PA 16636",
+    "lat": 40.6128,
+    "lon": -78.5776,
+    "osm": ["way-970700357"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-name-ebensburg",
+    "name": "Holy Name",
+    "town": "Ebensburg",
+    "region": "Johnstown and Somerset",
+    "address": "500 N Julian St, Ebensburg, PA 15931",
+    "lat": 40.4888,
+    "lon": -78.7266,
+    "osm": ["way-514927908"],
+    "website": "https://www.holynameebg.org/",
+    "source": "https://www.holynameebg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:15",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joan-of-arc-fallentimber",
+    "name": "St. Joan of Arc",
+    "town": "Fallentimber",
+    "region": "Johnstown and Somerset",
+    "address": "692 Glendale Valley Blvd, Fallentimber, PA 16639",
+    "lat": 40.6564,
+    "lon": -78.496,
+    "osm": ["way-1412780890"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-demetrius-gallitzin",
+    "name": "St. Demetrius",
+    "town": "Gallitzin",
+    "region": "Johnstown and Somerset",
+    "address": "811 Church St, Gallitzin, PA 16641",
+    "lat": 40.4807,
+    "lon": -78.5448,
+    "osm": ["way-1281161011"],
+    "website": "https://www.webparish.com/aj/Demetrius/",
+    "source": "https://www.webparish.com/aj/Demetrius/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "before all weekend Masses"
+  },
+  {
+    "id": "st-bernard-hastings-pa",
+    "name": "St. Bernard",
+    "town": "Hastings, PA",
+    "region": "Johnstown and Somerset",
+    "address": "147 7th Ave, Hastings, PA 16646",
+    "lat": 40.668,
+    "lon": -78.71,
+    "osm": ["way-1412930888"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-family-hooversville",
+    "name": "Holy Family",
+    "town": "Hooversville",
+    "region": "Johnstown and Somerset",
+    "address": "321 Sugar St, Hooversville, PA 15936",
+    "lat": 40.1465,
+    "lon": -78.9115,
+    "osm": ["way-1412945732"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-mother-of-sorrows-johnstown-pa",
+    "name": "Our Mother of Sorrows",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "412 Tioga St, Johnstown, PA 15905",
+    "lat": 40.3209,
+    "lon": -78.9329,
+    "osm": ["way-1413056406"],
+    "website": "https://omostoday.com/",
+    "source": "https://omostoday.com/our-mother-of-sorrows/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer, when school is out"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "resurrection-johnstown-pa",
+    "name": "Resurrection",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "324 Chestnut St, Johnstown, PA 15906",
+    "lat": 40.3402,
+    "lon": -78.9271,
+    "osm": ["way-560408585"],
+    "website": "https://www.resurrectionparishjohnstown.com/",
+    "source": "https://www.resurrectionparishjohnstown.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-johnstown-pa",
+    "name": "St. Andrew",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "1621 Ferndale Ave, Johnstown, PA 15905",
+    "lat": 40.2858,
+    "lon": -78.9294,
+    "osm": ["way-750933507"],
+    "website": "https://standrewjohnstown.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anne-johnstown-pa",
+    "name": "St. Anne",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "533 Woodland Ave, Johnstown, PA 15902",
+    "lat": 40.2951,
+    "lon": -78.9033,
+    "website": "http://sttheresejohnstown.com/",
+    "source": "http://sttheresejohnstown.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-barnabas-johnstown-pa",
+    "name": "St. Barnabas",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "408 Luzon Ave, Johnstown, PA 15902",
+    "lat": 40.3398,
+    "lon": -78.8669,
+    "osm": ["way-614578467"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-benedict-johnstown-pa",
+    "name": "St. Benedict",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "2310 Bedford St, Johnstown, PA 15904",
+    "lat": 40.2963,
+    "lon": -78.8761,
+    "osm": ["way-1413101117"],
+    "website": "https://stbenedictchurch.org/",
+    "source": "https://stbenedictchurch.org/about-us/liturgical-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "June–August"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "also after Mass on Monday and Tuesday"
+  },
+  {
+    "id": "st-clare-of-assisi-johnstown-pa",
+    "name": "St. Clare of Assisi",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "124 Maple Ave, Johnstown, PA 15901",
+    "lat": 40.3312,
+    "lon": -78.9061,
+    "osm": ["way-615386114"],
+    "website": "https://www.resurrectionparishjohnstown.com/",
+    "source": "https://www.resurrectionparishjohnstown.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-clement-johnstown-pa",
+    "name": "St. Clement",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "114 Lindberg Ave, Johnstown, PA 15905",
+    "lat": 40.2991,
+    "lon": -78.9423,
+    "osm": ["way-1413116823"],
+    "website": "https://www.stclementjohnstown.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-johnstown-pa",
+    "name": "St. Francis of Assisi",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "120 Barron Ave, Johnstown, PA 15906",
+    "lat": 40.3441,
+    "lon": -78.9431,
+    "osm": ["way-1413118261"],
+    "website": "https://www.stfrancisofassisijohnstown.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-gregory-johnstown-pa",
+    "name": "St. Gregory",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "120 Boltz St, Johnstown, PA 15902",
+    "lat": 40.3201,
+    "lon": -78.901,
+    "osm": ["way-970669099"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-gualbert-cathedral-johnstown-pa",
+    "name": "St. John Gualbert Cathedral",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "117 Clinton St, Johnstown, PA 15901",
+    "lat": 40.3252,
+    "lon": -78.9152,
+    "osm": ["way-560370567"],
+    "website": "https://www.stjohngualbert.org/",
+    "source": "https://www.stjohngualbert.org/worship",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "15:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "15:00",
+        "note": "before first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-vianney-johnstown-pa",
+    "name": "St. John Vianney",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "3513 William Penn Ave, Johnstown, PA 15909",
+    "lat": 40.437,
+    "lon": -78.8505,
+    "osm": ["way-374048105"],
+    "website": "https://www.sjvcc.com/",
+    "source": "https://www.sjvcc.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-johnstown-pa",
+    "name": "St. Michael",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "180 Gilbert St, Johnstown, PA 15905",
+    "lat": 40.3323,
+    "lon": -78.9367,
+    "osm": ["way-598699588"],
+    "website": "https://omostoday.com/st-michaels/",
+    "source": "https://omostoday.com/st-michaels/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Sunday, except June–August"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "2nd, 3rd and 4th Saturday"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "at Our Mother of Sorrows"
+  },
+  {
+    "id": "st-patrick-johnstown-pa",
+    "name": "St. Patrick",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "609 Park Ave, Johnstown, PA 15902",
+    "lat": 40.2967,
+    "lon": -78.9115,
+    "osm": ["way-1413317310"],
+    "website": "https://www.stjohngualbert.org/",
+    "source": "https://www.stjohngualbert.org/worship",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-therese-of-the-child-jesus-johnstown-pa",
+    "name": "St. Therese of the Child Jesus",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "534 Decker Ave, Johnstown, PA 15906",
+    "lat": 40.3549,
+    "lon": -78.9537,
+    "osm": ["way-494268924"],
+    "website": "http://sttheresejohnstown.com/",
+    "source": "http://sttheresejohnstown.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:50",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:50",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:50",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:50",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:50",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "visitation-of-the-blessed-virgin-mary-johnstown-pa",
+    "name": "Visitation of the Blessed Virgin Mary",
+    "town": "Johnstown, PA",
+    "region": "Johnstown and Somerset",
+    "address": "1137 McKinley Ave, Johnstown, PA 15905",
+    "lat": 40.3027,
+    "lon": -78.9198,
+    "osm": ["way-1413322301"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-the-alleghenies-lilly",
+    "name": "Our Lady of the Alleghenies",
+    "town": "Lilly",
+    "region": "Johnstown and Somerset",
+    "address": "608 Main St, Lilly, PA 15938",
+    "lat": 40.4268,
+    "lon": -78.6194,
+    "osm": ["way-550286908"],
+    "website": "https://www.oloalilly.org/",
+    "source": "https://www.oloalilly.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "08:50",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "basilica-of-st-michael-the-archangel-loretto",
+    "name": "Basilica of St. Michael the Archangel",
+    "town": "Loretto",
+    "region": "Johnstown and Somerset",
+    "address": "319 Saint Mary St, Loretto, PA 15940",
+    "lat": 40.5025,
+    "lon": -78.6303,
+    "osm": ["way-1023136672"],
+    "website": "https://www.basilicasm-loretto.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-philip-and-james-meyersdale",
+    "name": "SS. Philip and James",
+    "town": "Meyersdale",
+    "region": "Johnstown and Somerset",
+    "address": "247 High St, Meyersdale, PA 15552",
+    "lat": 39.8181,
+    "lon": -79.0273,
+    "osm": ["way-1413583135"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-meyersdale",
+    "name": "St. Mary",
+    "town": "Meyersdale",
+    "region": "Johnstown and Somerset",
+    "address": "215 Warrens Mill Rd, Meyersdale, PA 15552",
+    "lat": 39.7452,
+    "lon": -78.9587,
+    "osm": ["way-751434402"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-nanty-glo",
+    "name": "St. Mary",
+    "town": "Nanty Glo",
+    "region": "Johnstown and Somerset",
+    "address": "1020 Caroline St, Nanty Glo, PA 15943",
+    "lat": 40.4709,
+    "lon": -78.8387,
+    "osm": ["way-1413593253"],
+    "website": "https://stmarysnantyglo.org/",
+    "source": "https://stmarysnantyglo.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-new-baltimore-pa",
+    "name": "St. John the Baptist",
+    "town": "New Baltimore, PA",
+    "region": "Johnstown and Somerset",
+    "address": "101 Findley St, New Baltimore, PA 15553",
+    "lat": 39.9835,
+    "lon": -78.7755,
+    "osm": ["way-718500560"],
+    "website": "https://newbaltimorecatholic.com/",
+    "source": "https://newbaltimorecatholic.com/schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-new-germany",
+    "name": "Immaculate Conception",
+    "town": "New Germany",
+    "region": "Johnstown and Somerset",
+    "address": "1640 New Germany Rd, Summerhill, PA 15958",
+    "lat": 40.4123,
+    "lon": -78.7551,
+    "osm": ["way-604751800"],
+    "website": "https://www.stjic.org/",
+    "source": "https://www.stjic.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "15 minutes before weekend Masses"
+  },
+  {
+    "id": "st-nicholas-nicktown",
+    "name": "St. Nicholas",
+    "town": "Nicktown",
+    "region": "Johnstown and Somerset",
+    "address": "3288 Blue Goose Rd, Nicktown, PA 15762",
+    "lat": 40.6139,
+    "lon": -78.8054,
+    "osm": ["way-352420241"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "prince-of-peace-northern-cambria",
+    "name": "Prince of Peace",
+    "town": "Northern Cambria",
+    "region": "Johnstown and Somerset",
+    "address": "811 Chestnut Ave, Northern Cambria, PA 15714",
+    "lat": 40.6629,
+    "lon": -78.7779,
+    "osm": ["way-1413961499"],
+    "website": "https://www.popnc.net/",
+    "source": "https://www.popnc.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the chapel at 2410 Campbell Avenue"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2410 Campbell Avenue"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2410 Campbell Avenue"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2410 Campbell Avenue"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2410 Campbell Avenue"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2410 Campbell Avenue"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "in the chapel at 2410 Campbell Avenue"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "note": "in the chapel"
+      }
+    ],
+    "confessionSource": "https://www.popnc.net/mass-schedules.html",
+    "note": "while the church is being restored, all Masses are in the chapel, 2410 Campbell Avenue"
+  },
+  {
+    "id": "queen-of-peace-patton",
+    "name": "Queen of Peace",
+    "town": "Patton",
+    "region": "Johnstown and Somerset",
+    "address": "905 6th Ave, Patton, PA 16668",
+    "lat": 40.6356,
+    "lon": -78.6529,
+    "osm": ["way-1414007987"],
+    "website": "https://www.queenofpeacepatton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-portage-pa",
+    "name": "Holy Family",
+    "town": "Portage, PA",
+    "region": "Johnstown and Somerset",
+    "address": "509 Caldwell Ave, Portage, PA 15946",
+    "lat": 40.3868,
+    "lon": -78.6699,
+    "osm": ["way-560395290"],
+    "website": "https://www.holyfamilyportage.org/",
+    "source": "https://www.holyfamilyportage.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:40"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-salisbury",
+    "name": "St. Michael",
+    "town": "Salisbury",
+    "region": "Johnstown and Somerset",
+    "address": "1316 Saint Paul Rd, Salisbury, PA 15558",
+    "lat": 39.7608,
+    "lon": -79.0916,
+    "osm": ["way-632498915"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-peter-somerset-pa",
+    "name": "St. Peter",
+    "town": "Somerset, PA",
+    "region": "Johnstown and Somerset",
+    "address": "433 W Church St, Somerset, PA 15501",
+    "lat": 40.0063,
+    "lon": -79.087,
+    "osm": ["way-562349997"],
+    "website": "https://www.stpetersparish.com/",
+    "source": "https://www.stpetersparish.com/sacramental.php",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:45"
+      }
+    ],
+    "note": "weekday Mass times are in the bulletin"
+  },
+  {
+    "id": "most-holy-trinity-south-fork",
+    "name": "Most Holy Trinity",
+    "town": "South Fork",
+    "region": "Johnstown and Somerset",
+    "address": "550 Main St, South Fork, PA 15956",
+    "lat": 40.3622,
+    "lon": -78.7893,
+    "osm": ["way-1318010387"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-michael",
+    "name": "St. Michael",
+    "town": "St. Michael",
+    "region": "Johnstown and Somerset",
+    "address": "753 Locust St, Saint Michael, PA 15951",
+    "lat": 40.3322,
+    "lon": -78.7637,
+    "osm": ["way-350483848"],
+    "website": "https://saintmichaelchurch.weebly.com/",
+    "source": "https://saintmichaelchurch.weebly.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-summerhill",
+    "name": "St. John the Baptist",
+    "town": "Summerhill",
+    "region": "Johnstown and Somerset",
+    "address": "540 Main St, Summerhill, PA 15958",
+    "lat": 40.3768,
+    "lon": -78.7612,
+    "osm": ["way-1414142315"],
+    "website": "https://www.stjic.org/",
+    "source": "https://www.stjic.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "15 minutes before weekend Masses"
+  },
+  {
+    "id": "st-bartholomew-wilmore",
+    "name": "St. Bartholomew",
+    "town": "Wilmore",
+    "region": "Johnstown and Somerset",
+    "address": "191 Church Hill Rd, Wilmore, PA 15962",
+    "lat": 40.3912,
+    "lon": -78.7144,
+    "osm": ["way-1414148962"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthony-of-padua-windber",
+    "name": "St. Anthony of Padua",
+    "town": "Windber",
+    "region": "Johnstown and Somerset",
+    "address": "2201 Graham Ave, Windber, PA 15963",
+    "lat": 40.231,
+    "lon": -78.8245,
+    "osm": ["way-1414150521"],
+    "website": "https://www.webparish.com/aj/stanthonyswindber/",
+    "source": "https://www.webparish.com/aj/stanthonyswindber/index.php?PG=masstimeschedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:15",
+        "end": "12:00"
+      }
+    ],
+    "note": "the parish page has no date, so check the bulletin"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-windber",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Windber",
+    "region": "Johnstown and Somerset",
+    "address": "605 Graham Ave, Windber, PA 15963",
+    "lat": 40.2411,
+    "lon": -78.8378,
+    "osm": ["way-1414151997"],
+    "website": "https://www.seasparish.org/",
+    "source": "https://www.seasparish.org/mass-and-confession-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "ss-cyril-and-methodius-windber",
+    "name": "SS. Cyril and Methodius",
+    "town": "Windber",
+    "region": "Johnstown and Somerset",
+    "address": "604 Graham Ave, Windber, PA 15963",
+    "lat": 40.2411,
+    "lon": -78.8389,
+    "osm": ["way-1414151319"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-evangelist-bellefonte",
+    "name": "St. John the Evangelist",
+    "town": "Bellefonte",
+    "region": "State College and Lock Haven",
+    "address": "134 Bishop St, Bellefonte, PA 16823",
+    "lat": 40.9107,
+    "lon": -77.7762,
+    "osm": ["way-398716528"],
+    "website": "https://bellefontecatholicchurch.org/",
+    "source": "https://bellefontecatholicchurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "note": "weekday Mass times are in the bulletin"
+  },
+  {
+    "id": "queen-of-archangels-clarence",
+    "name": "Queen of Archangels",
+    "town": "Clarence",
+    "region": "State College and Lock Haven",
+    "address": "102 Church St, Clarence, PA 16829",
+    "lat": 41.0538,
+    "lon": -77.9447,
+    "osm": ["way-895104532"],
+    "website": "https://sites.google.com/view/queenofarchangelsparish/home",
+    "source": "https://sites.google.com/view/queenofarchangelsparish/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:20"
+      }
+    ],
+    "confessionNote": "also on Tuesday after 6:00 PM, during adoration"
+  },
+  {
+    "id": "immaculate-conception-lock-haven",
+    "name": "Immaculate Conception",
+    "town": "Lock Haven",
+    "region": "State College and Lock Haven",
+    "address": "310 W Water St, Lock Haven, PA 17745",
+    "lat": 41.1397,
+    "lon": -77.4516,
+    "osm": ["way-638321578"],
+    "website": "https://holyspiritlockhaven.org/",
+    "source": "https://holyspiritlockhaven.org/mass-schedule/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-agnes-lock-haven",
+    "name": "St. Agnes",
+    "town": "Lock Haven",
+    "region": "State College and Lock Haven",
+    "address": "3 E Walnut St, Lock Haven, PA 17745",
+    "lat": 41.1337,
+    "lon": -77.448,
+    "osm": ["way-637219938"],
+    "website": "https://holyspiritlockhaven.org/",
+    "source": "https://holyspiritlockhaven.org/mass-schedule/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "note": "in the parish office"
+      }
+    ]
+  },
+  {
+    "id": "ss-peter-and-paul-philipsburg",
+    "name": "SS. Peter and Paul",
+    "town": "Philipsburg",
+    "region": "State College and Lock Haven",
+    "address": "400 S 4th St, Philipsburg, PA 16866",
+    "lat": 40.8933,
+    "lon": -78.2155,
+    "osm": ["way-779681485"],
+    "website": "https://www.dioceseaj.org/parish-finder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-renovo",
+    "name": "St. Joseph",
+    "town": "Renovo",
+    "region": "State College and Lock Haven",
+    "address": "925 Huron Ave, Renovo, PA 17764",
+    "lat": 41.327,
+    "lon": -77.7496,
+    "osm": ["way-864705060"],
+    "website": "https://holyspiritlockhaven.org/",
+    "source": "https://holyspiritlockhaven.org/mass-schedule/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "queen-of-archangels-snow-shoe",
+    "name": "Queen of Archangels",
+    "town": "Snow Shoe",
+    "region": "State College and Lock Haven",
+    "address": "204 S 4th St, Snow Shoe, PA 16874",
+    "lat": 41.0322,
+    "lon": -77.9478,
+    "website": "https://sites.google.com/view/queenofarchangelsparish/home",
+    "source": "https://sites.google.com/view/queenofarchangelsparish/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-kateri-tekakwitha-spring-mills",
+    "name": "St. Kateri Tekakwitha",
+    "town": "Spring Mills",
+    "region": "State College and Lock Haven",
+    "address": "3503 Penns Valley Rd, Spring Mills, PA 16875",
+    "lat": 40.8477,
+    "lon": -77.6179,
+    "osm": ["way-772446411"],
+    "website": "https://saintkateriparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "good-shepherd-state-college",
+    "name": "Good Shepherd",
+    "town": "State College",
+    "region": "State College and Lock Haven",
+    "address": "867 Grays Woods Blvd, Port Matilda, PA 16870",
+    "lat": 40.8117,
+    "lon": -77.9461,
+    "osm": ["way-537824920"],
+    "website": "https://www.goodshepherd-sc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-victory-state-college",
+    "name": "Our Lady of Victory",
+    "town": "State College",
+    "region": "State College and Lock Haven",
+    "address": "820 Westerly Pkwy, State College, PA 16801",
+    "lat": 40.7812,
+    "lon": -77.8667,
+    "osm": ["way-249727861"],
+    "website": "https://ourladyofvictory.com/",
+    "source": "https://ourladyofvictory.com/mass-confession-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:30"
+      }
+    ],
+    "note": "the evening Mass and confessions move from Thursday to Wednesday on January 6, 2027"
+  },
+  {
+    "id": "penn-state-catholic-campus-ministry-university-park",
+    "name": "Penn State Catholic Campus Ministry",
+    "town": "University Park",
+    "region": "State College and Lock Haven",
+    "address": "Pasquerilla Spiritual Center, University Park, PA 16802",
+    "lat": 40.799,
+    "lon": -77.8667,
+    "website": "https://nittanycatholic.org/",
+    "source": "https://nittanycatholic.org/masses/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Monday",
+        "time": "17:05",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Monday",
+        "time": "21:15",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:05",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Tuesday",
+        "time": "21:15",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:05",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Wednesday",
+        "time": "21:15",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:05",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Friday",
+        "time": "17:05",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "during the semester"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "19:00",
+        "note": "during the semester"
+      },
+      {
+        "day": "Monday",
+        "start": "16:00",
+        "note": "during the semester"
+      },
+      {
+        "day": "Monday",
+        "start": "20:15",
+        "note": "during the semester"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "note": "during the semester"
+      },
+      {
+        "day": "Tuesday",
+        "start": "20:15",
+        "note": "during the semester"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "note": "during the semester"
+      },
+      {
+        "day": "Wednesday",
+        "start": "20:15",
+        "note": "during the semester"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:15",
+        "note": "during the semester"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "note": "during the semester"
+      },
+      {
+        "day": "Friday",
+        "start": "11:15",
+        "note": "during the semester"
+      },
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "note": "during the semester"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "note": "during the semester"
+      }
+    ],
+    "note": "fewer Masses during breaks; the 9:15 PM and 12:15 PM Masses are at the Paterno Catholic Student Faith Center"
+  }
+]

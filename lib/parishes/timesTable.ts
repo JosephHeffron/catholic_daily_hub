@@ -20,6 +20,7 @@ export const STATES = [
   { slug: 'kentucky', name: 'Kentucky' },
   { slug: 'west-virginia', name: 'West Virginia' },
   { slug: 'michigan', name: 'Michigan' },
+  { slug: 'pennsylvania', name: 'Pennsylvania' },
 ] as const
 export type State = (typeof STATES)[number]
 export type StateSlug = State['slug']
@@ -239,6 +240,35 @@ export const DIOCESES = [
       'Escanaba and Iron Mountain',
       'Houghton and Ironwood',
     ],
+  },
+  {
+    name: 'Diocese of Pittsburgh',
+    slug: 'pittsburgh',
+    state: 'pennsylvania',
+    regions: ['Pittsburgh'],
+  },
+  {
+    name: 'Diocese of Greensburg',
+    slug: 'greensburg',
+    state: 'pennsylvania',
+    regions: [
+      'Greensburg and Latrobe',
+      'New Kensington and Murrysville',
+      'Indiana County and Kittanning',
+      'Uniontown and Connellsville',
+    ],
+  },
+  {
+    name: 'Diocese of Erie',
+    slug: 'erie',
+    state: 'pennsylvania',
+    regions: ['Erie', 'Meadville and Sharon', 'Warren and Bradford', 'Oil City and DuBois'],
+  },
+  {
+    name: 'Diocese of Altoona-Johnstown',
+    slug: 'altoona-johnstown',
+    state: 'pennsylvania',
+    regions: ['Altoona and Bedford', 'Johnstown and Somerset', 'State College and Lock Haven'],
   },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]

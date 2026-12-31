@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "ascension-st-philip-parish-pittsburgh",
+    "name": "Ascension (St. Philip Parish)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "114 Berry St, Pittsburgh, PA 15205",
+    "lat": 40.4491,
+    "lon": -80.0684,
+    "osm": ["node-357374826"],
+    "website": "https://saintphilipparishpgh.com/",
+    "source": "https://saintphilipparishpgh.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "12:00",
+        "end": "13:00"
+      }
+    ],
+    "confessionSource": "https://saintphilipparishpgh.com/sacraments/reconciliation/"
+  },
+  {
+    "id": "st-philip-pittsburgh",
+    "name": "St. Philip",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "50 W Crafton Ave, Pittsburgh, PA 15205",
+    "lat": 40.4369,
+    "lon": -80.0685,
+    "osm": ["way-534098940"],
+    "website": "https://saintphilipparishpgh.com/",
+    "source": "https://saintphilipparishpgh.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Saturdays from noon to 1:00 PM at Ascension Church"
+  },
+  {
+    "id": "most-precious-blood-of-jesus-pittsburgh",
+    "name": "Most Precious Blood of Jesus",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "3250 California Ave, Pittsburgh, PA 15212",
+    "lat": 40.4757,
+    "lon": -80.0392,
+    "osm": ["way-360679767"],
+    "website": "https://www.institute-christ-king.org/pittsburgh-home",
+    "source": "https://www.institute-christ-king.org/pittsburgh-home",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass, first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Monday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:15",
+        "end": "18:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Friday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-kim-korean-catholic-community-sharpsburg-pa",
+    "name": "St. Andrew Kim Korean Catholic Community",
+    "town": "Sharpsburg, PA",
+    "region": "Pittsburgh",
+    "address": "623 High St, Sharpsburg, PA 15215",
+    "lat": 40.4966,
+    "lon": -79.9352,
+    "osm": ["way-507056580"],
+    "website": "https://tkccp.net/",
+    "source": "https://tkccp.net/mass-time/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Korean",
+        "note": "in the chapel of the education building"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Korean",
+        "note": "second Friday"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "pittsburgh-oratory-and-catholic-newman-center-pittsburgh",
+    "name": "Pittsburgh Oratory and Catholic Newman Center",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "4450 Bayard St, Pittsburgh, PA 15213",
+    "lat": 40.4486,
+    "lon": -79.952,
+    "osm": ["way-104205388"],
+    "website": "https://pittsburghoratory.org/",
+    "source": "https://pittsburghoratory.org/liturgy",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "21:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "21:00",
+        "vigil": false,
+        "note": "during the academic year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "21:00",
+        "vigil": false,
+        "note": "during the academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "21:00",
+        "vigil": false,
+        "note": "during the academic year"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "21:00",
+        "vigil": false,
+        "note": "during the academic year"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "15:00",
+        "end": "16:00"
+      },
+      {
+        "day": "Monday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Monday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "note": "Mass times from the weekly bulletin on this page; during the academic year the 11:00 AM Sunday Mass is at Heinz Chapel, on the Pitt campus"
+  },
+  {
+    "id": "cathedral-of-st-paul-pittsburgh",
+    "name": "Cathedral of St. Paul",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "108 N Dithridge St, Pittsburgh, PA 15213",
+    "lat": 40.4474,
+    "lon": -79.9498,
+    "osm": ["way-104431158"],
+    "website": "https://saintpaulcathedral.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "blessed-trinity-st-sylvester-church-pittsburgh",
+    "name": "Blessed Trinity (St. Sylvester Church)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "3754 Brownsville Rd, Pittsburgh, PA 15227",
+    "lat": 40.371,
+    "lon": -79.9759,
+    "osm": ["way-315087469"],
+    "website": "https://blessedtrinitypgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-our-savior-st-cyril-of-alexandria-church-pittsburgh",
+    "name": "Christ Our Savior (St. Cyril of Alexandria Church)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "3854 Brighton Rd, Pittsburgh, PA 15212",
+    "lat": 40.4858,
+    "lon": -80.0364,
+    "website": "https://christoursaviorpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "divine-mercy-st-mary-of-mercy-church-pittsburgh",
+    "name": "Divine Mercy (St. Mary of Mercy Church)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "202 Stanwix St, Pittsburgh, PA 15222",
+    "lat": 40.4398,
+    "lon": -80.0046,
+    "osm": ["way-121045631"],
+    "website": "https://divinemercypgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "mary-queen-of-peace-st-mary-of-the-mount-church-pittsburgh",
+    "name": "Mary, Queen of Peace (St. Mary of the Mount Church)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "403 Grandview Ave, Pittsburgh, PA 15211",
+    "lat": 40.4343,
+    "lon": -80.0113,
+    "website": "https://maryqueenofpeacepgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "shrines-of-pittsburgh-st-stanislaus-kostka-church-pittsburgh",
+    "name": "Shrines of Pittsburgh (St. Stanislaus Kostka Church)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "57 21st St, Pittsburgh, PA 15222",
+    "lat": 40.4524,
+    "lon": -79.9835,
+    "osm": ["way-374038611"],
+    "website": "https://pghshrines.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-benedict-the-moor-pittsburgh",
+    "name": "St. Benedict the Moor",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "1500 Centre Ave, Pittsburgh, PA 15219",
+    "lat": 40.4415,
+    "lon": -79.986,
+    "osm": ["way-442839182"],
+    "website": "https://sbtmparishpgh.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jude-sacred-heart-church-pittsburgh",
+    "name": "St. Jude (Sacred Heart Church)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "310 Shady Ave, Pittsburgh, PA 15206",
+    "lat": 40.4562,
+    "lon": -79.9232,
+    "osm": ["way-247904059"],
+    "website": "https://saintjudepgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-pio-of-pietrelcina-our-lady-of-the-angels-church-pittsburgh",
+    "name": "St. Pio of Pietrelcina (Our Lady of the Angels Church)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "225 37th St, Pittsburgh, PA 15201",
+    "lat": 40.4652,
+    "lon": -79.964,
+    "osm": ["way-380902370"],
+    "website": "https://padrepioparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-teresa-of-kolkata-resurrection-church-pittsburgh",
+    "name": "St. Teresa of Kolkata (Resurrection Church)",
+    "town": "Pittsburgh",
+    "region": "Pittsburgh",
+    "address": "1100 Creedmoor Ave, Pittsburgh, PA 15226",
+    "lat": 40.3907,
+    "lon": -80.015,
+    "osm": ["node-576780811"],
+    "website": "https://stteresakolkatapgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "archangel-gabriel-holy-trinity-church-robinson-township",
+    "name": "Archangel Gabriel (Holy Trinity Church)",
+    "town": "Robinson Township",
+    "region": "Pittsburgh",
+    "address": "5718 Steubenville Pike, McKees Rocks, PA 15136",
+    "lat": 40.4524,
+    "lon": -80.135,
+    "osm": ["way-543017362"],
+    "website": "https://archangelgabrielpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-divine-shepherd-st-bernadette-church-monroeville-pa",
+    "name": "Christ the Divine Shepherd (St. Bernadette Church)",
+    "town": "Monroeville, PA",
+    "region": "Pittsburgh",
+    "address": "245 Azalea Dr, Monroeville, PA 15146",
+    "lat": 40.4412,
+    "lon": -79.7721,
+    "osm": ["node-367965937"],
+    "website": "https://christthedivineshepherd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-divine-shepherd-st-susanna-church-penn-hills",
+    "name": "Christ the Divine Shepherd (St. Susanna Church)",
+    "town": "Penn Hills",
+    "region": "Pittsburgh",
+    "address": "200 Stotler Rd, Pittsburgh, PA 15235",
+    "lat": 40.4669,
+    "lon": -79.8082,
+    "website": "https://christthedivineshepherd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-st-joseph-church-ohara-township",
+    "name": "Christ the King (St. Joseph Church)",
+    "town": "O’Hara Township",
+    "region": "Pittsburgh",
+    "address": "342 Dorseyville Rd, Pittsburgh, PA 15215",
+    "lat": 40.5188,
+    "lon": -79.9243,
+    "osm": ["way-556447547"],
+    "website": "https://christthekingpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "corpus-christi-st-barbara-church-bridgeville",
+    "name": "Corpus Christi (St. Barbara Church)",
+    "town": "Bridgeville",
+    "region": "Pittsburgh",
+    "address": "45 Prestley Rd, Bridgeville, PA 15017",
+    "lat": 40.3714,
+    "lon": -80.1145,
+    "osm": ["way-543348805"],
+    "website": "https://corpuschristipgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "divine-redeemer-st-james-church-sewickley",
+    "name": "Divine Redeemer (St. James Church)",
+    "town": "Sewickley",
+    "region": "Pittsburgh",
+    "address": "200 Walnut St, Sewickley, PA 15143",
+    "lat": 40.5378,
+    "lon": -80.1849,
+    "osm": ["way-547307319"],
+    "website": "https://divine-redeemer.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "guardian-angels-most-blessed-sacrament-church-natrona-heights",
+    "name": "Guardian Angels (Most Blessed Sacrament Church)",
+    "town": "Natrona Heights",
+    "region": "Pittsburgh",
+    "address": "800 Montana Ave, Natrona Heights, PA 15065",
+    "lat": 40.6201,
+    "lon": -79.727,
+    "website": "https://guardianangelspgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "guardian-angels-our-lady-of-victory-church-harwick",
+    "name": "Guardian Angels (Our Lady of Victory Church)",
+    "town": "Harwick",
+    "region": "Pittsburgh",
+    "address": "1319 Low Grade Rd, Harwick, PA 15049",
+    "lat": 40.5527,
+    "lon": -79.8075,
+    "website": "https://guardianangelspgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-our-lady-of-joy-church-plum",
+    "name": "Holy Family (Our Lady of Joy Church)",
+    "town": "Plum",
+    "region": "Pittsburgh",
+    "address": "2000 O’Block Rd, Pittsburgh, PA 15239",
+    "lat": 40.4801,
+    "lon": -79.7196,
+    "osm": ["way-373434551"],
+    "website": "https://holyfamilypgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-st-irenaeus-church-oakmont",
+    "name": "Holy Family (St. Irenaeus Church)",
+    "town": "Oakmont",
+    "region": "Pittsburgh",
+    "address": "387 Maryland Ave, Oakmont, PA 15139",
+    "lat": 40.5189,
+    "lon": -79.8432,
+    "website": "https://holyfamilypgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-st-joseph-church-verona",
+    "name": "Holy Family (St. Joseph Church)",
+    "town": "Verona",
+    "region": "Pittsburgh",
+    "address": "825 2nd St, Verona, PA 15147",
+    "lat": 40.5067,
+    "lon": -79.8359,
+    "website": "https://holyfamilypgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "mary-mother-of-god-corpus-christi-church-mckeesport",
+    "name": "Mary, Mother of God (Corpus Christi Church)",
+    "town": "McKeesport",
+    "region": "Pittsburgh",
+    "address": "2515 Versailles Ave, McKeesport, PA 15132",
+    "lat": 40.3459,
+    "lon": -79.8474,
+    "osm": ["way-121318079"],
+    "website": "https://marymotherofgod1.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "most-sacred-heart-of-jesus-st-margaret-mary-church-moon-township",
+    "name": "Most Sacred Heart of Jesus (St. Margaret Mary Church)",
+    "town": "Moon Township",
+    "region": "Pittsburgh",
+    "address": "1 Parish Pl, Coraopolis, PA 15108",
+    "lat": 40.5144,
+    "lon": -80.2173,
+    "website": "https://mshj.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-hope-st-valentine-church-bethel-park",
+    "name": "Our Lady of Hope (St. Valentine Church)",
+    "town": "Bethel Park",
+    "region": "Pittsburgh",
+    "address": "2710 Ohio St, Bethel Park, PA 15102",
+    "lat": 40.3299,
+    "lon": -80.0314,
+    "website": "https://ourladyofhopeparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-mount-carmel-st-teresa-of-avila-church-perrysville",
+    "name": "Our Lady of Mount Carmel (St. Teresa of Avila Church)",
+    "town": "Perrysville",
+    "region": "Pittsburgh",
+    "address": "1000 Avila Ct, Pittsburgh, PA 15237",
+    "lat": 40.5391,
+    "lon": -80.0399,
+    "osm": ["way-358554932"],
+    "website": "https://mountcarmelpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-lakes-st-victor-church-bairdford",
+    "name": "Our Lady of the Lakes (St. Victor Church)",
+    "town": "Bairdford",
+    "region": "Pittsburgh",
+    "address": "531 Bairdford Rd, Bairdford, PA 15006",
+    "lat": 40.6343,
+    "lon": -79.8739,
+    "osm": ["way-556338927"],
+    "website": "https://ollakes.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-lakes-transfiguration-church-russellton",
+    "name": "Our Lady of the Lakes (Transfiguration Church)",
+    "town": "Russellton",
+    "region": "Pittsburgh",
+    "address": "100 McKrell Rd, Russellton, PA 15076",
+    "lat": 40.623,
+    "lon": -79.8387,
+    "website": "https://ollakes.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "regina-coeli-assumption-church-bellevue-pa",
+    "name": "Regina Coeli (Assumption Church)",
+    "town": "Bellevue, PA",
+    "region": "Pittsburgh",
+    "address": "45 N Sprague Ave, Pittsburgh, PA 15202",
+    "lat": 40.4975,
+    "lon": -80.0575,
+    "osm": ["way-339460308"],
+    "website": "https://reginacoeliparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "regina-coeli-st-john-neumann-church-franklin-park",
+    "name": "Regina Coeli (St. John Neumann Church)",
+    "town": "Franklin Park",
+    "region": "Pittsburgh",
+    "address": "2230 Rochester Rd, Pittsburgh, PA 15237",
+    "lat": 40.5714,
+    "lon": -80.0706,
+    "osm": ["way-369584923"],
+    "website": "https://reginacoeliparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "resurrection-st-thomas-more-church-bethel-park",
+    "name": "Resurrection (St. Thomas More Church)",
+    "town": "Bethel Park",
+    "region": "Pittsburgh",
+    "address": "126 Fort Couch Rd, Pittsburgh, PA 15241",
+    "lat": 40.3422,
+    "lon": -80.0528,
+    "website": "https://resurrectionpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-joachim-and-anne-st-michael-church-elizabeth-pa",
+    "name": "SS. Joachim and Anne (St. Michael Church)",
+    "town": "Elizabeth, PA",
+    "region": "Pittsburgh",
+    "address": "101 McLay Dr, Elizabeth, PA 15037",
+    "lat": 40.2713,
+    "lon": -79.838,
+    "website": "https://joachimandannediopitt.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-martha-and-mary-st-catherine-of-sweden-church-allison-park",
+    "name": "SS. Martha and Mary (St. Catherine of Sweden Church)",
+    "town": "Allison Park",
+    "region": "Pittsburgh",
+    "address": "2554 Wildwood Rd, Allison Park, PA 15101",
+    "lat": 40.5936,
+    "lon": -79.966,
+    "website": "https://smmpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-aidan-st-alphonsus-church-wexford",
+    "name": "St. Aidan (St. Alphonsus Church)",
+    "town": "Wexford",
+    "region": "Pittsburgh",
+    "address": "201 Church Rd, Wexford, PA 15090",
+    "lat": 40.6276,
+    "lon": -80.0569,
+    "osm": ["way-229926541"],
+    "website": "https://saintaidanparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-catherine-laboure-st-louise-de-marillac-church-upper-st-clair",
+    "name": "St. Catherine Labouré (St. Louise de Marillac Church)",
+    "town": "Upper St. Clair",
+    "region": "Pittsburgh",
+    "address": "320 McMurray Rd, Pittsburgh, PA 15241",
+    "lat": 40.3174,
+    "lon": -80.072,
+    "website": "https://sclpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-isidore-the-farmer-st-columbkille-church-imperial",
+    "name": "St. Isidore the Farmer (St. Columbkille Church)",
+    "town": "Imperial",
+    "region": "Pittsburgh",
+    "address": "103 Church Rd, Imperial, PA 15126",
+    "lat": 40.4479,
+    "lon": -80.244,
+    "osm": ["way-534043924"],
+    "website": "https://stisidorethefarmer.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-the-worker-st-maurice-church-forest-hills",
+    "name": "St. Joseph the Worker (St. Maurice Church)",
+    "town": "Forest Hills",
+    "region": "Pittsburgh",
+    "address": "2001 Ardmore Blvd, Pittsburgh, PA 15221",
+    "lat": 40.4222,
+    "lon": -79.8543,
+    "website": "https://sjwpitt.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-assumption-glenshaw",
+    "name": "St. Mary of the Assumption",
+    "town": "Glenshaw",
+    "region": "Pittsburgh",
+    "address": "2510 Middle Rd, Glenshaw, PA 15116",
+    "lat": 40.5571,
+    "lon": -79.9359,
+    "website": "https://stmaryglenshaw.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthew-st-bonaventure-church-glenshaw",
+    "name": "St. Matthew (St. Bonaventure Church)",
+    "town": "Glenshaw",
+    "region": "Pittsburgh",
+    "address": "2001 Mount Royal Blvd, Glenshaw, PA 15116",
+    "lat": 40.5325,
+    "lon": -79.9681,
+    "website": "https://saintmatthewpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-the-archangel-st-bernard-church-mt-lebanon",
+    "name": "St. Michael the Archangel (St. Bernard Church)",
+    "town": "Mt. Lebanon",
+    "region": "Pittsburgh",
+    "address": "311 Washington Rd, Pittsburgh, PA 15216",
+    "lat": 40.3864,
+    "lon": -80.0433,
+    "osm": ["way-452157640"],
+    "website": "https://smapgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-of-the-cross-st-winifred-church-mt-lebanon",
+    "name": "St. Paul of the Cross (St. Winifred Church)",
+    "town": "Mt. Lebanon",
+    "region": "Pittsburgh",
+    "address": "550 Sleepy Hollow Rd, Pittsburgh, PA 15228",
+    "lat": 40.3753,
+    "lon": -80.0243,
+    "osm": ["way-564063917"],
+    "website": "https://spocpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-raphael-the-archangel-st-elizabeth-ann-seton-church-carnegie",
+    "name": "St. Raphael the Archangel (St. Elizabeth Ann Seton Church)",
+    "town": "Carnegie",
+    "region": "Pittsburgh",
+    "address": "330 3rd Ave, Carnegie, PA 15106",
+    "lat": 40.4038,
+    "lon": -80.0909,
+    "website": "https://straphaelcgs.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-the-apostle-st-therese-of-lisieux-church-munhall",
+    "name": "St. Thomas the Apostle (St. Therese of Lisieux Church)",
+    "town": "Munhall",
+    "region": "Pittsburgh",
+    "address": "1 Saint Therese Ct, Munhall, PA 15120",
+    "lat": 40.3879,
+    "lon": -79.9018,
+    "website": "https://thomastheapostle.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "triumph-of-the-holy-cross-st-elizabeth-of-hungary-church-pleasant-hills",
+    "name": "Triumph of the Holy Cross (St. Elizabeth of Hungary Church)",
+    "town": "Pleasant Hills",
+    "region": "Pittsburgh",
+    "address": "1 Grove Pl, Pittsburgh, PA 15236",
+    "lat": 40.3452,
+    "lon": -79.9704,
+    "osm": ["way-317784558"],
+    "website": "https://triumphoftheholycrosspgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "all-saints-st-paul-church-butler",
+    "name": "All Saints (St. Paul Church)",
+    "town": "Butler",
+    "region": "Pittsburgh",
+    "address": "128 N McKean St, Butler, PA 16001",
+    "lat": 40.8618,
+    "lon": -79.8937,
+    "website": "https://allsaintsbutler.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "divine-grace-holy-redeemer-church-ellwood-city",
+    "name": "Divine Grace (Holy Redeemer Church)",
+    "town": "Ellwood City",
+    "region": "Pittsburgh",
+    "address": "415 4th St, Ellwood City, PA 16117",
+    "lat": 40.8573,
+    "lon": -80.2855,
+    "website": "https://divinegracepgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "divine-grace-st-ferdinand-church-cranberry-township",
+    "name": "Divine Grace (St. Ferdinand Church)",
+    "town": "Cranberry Township",
+    "region": "Pittsburgh",
+    "address": "2535 Rochester Rd, Cranberry Township, PA 16066",
+    "lat": 40.6981,
+    "lon": -80.1104,
+    "osm": ["node-2325586411"],
+    "website": "https://divinegracepgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "divine-grace-st-gregory-church-zelienople",
+    "name": "Divine Grace (St. Gregory Church)",
+    "town": "Zelienople",
+    "region": "Pittsburgh",
+    "address": "2 W Beaver St, Zelienople, PA 16063",
+    "lat": 40.7898,
+    "lon": -80.142,
+    "website": "https://divinegracepgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-sepulcher-glade-mills",
+    "name": "Holy Sepulcher",
+    "town": "Glade Mills",
+    "region": "Pittsburgh",
+    "address": "1304 E Cruikshank Rd, Butler, PA 16002",
+    "lat": 40.7294,
+    "lon": -79.9228,
+    "osm": ["way-481103211", "node-357377366"],
+    "website": "https://holysepulcher.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-spirit-st-mary-church-new-castle-pa",
+    "name": "Holy Spirit (St. Mary Church)",
+    "town": "New Castle, PA",
+    "region": "Pittsburgh",
+    "address": "124 N Beaver St, New Castle, PA 16101",
+    "lat": 41.0015,
+    "lon": -80.3486,
+    "website": "https://hsplc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-spirit-st-vitus-church-new-castle-pa",
+    "name": "Holy Spirit (St. Vitus Church)",
+    "town": "New Castle, PA",
+    "region": "Pittsburgh",
+    "address": "910 S Mercer St, New Castle, PA 16101",
+    "lat": 40.99,
+    "lon": -80.3457,
+    "osm": ["way-1420007095"],
+    "website": "https://hsplc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "mary-queen-of-saints-st-frances-cabrini-church-aliquippa",
+    "name": "Mary, Queen of Saints (St. Frances Cabrini Church)",
+    "town": "Aliquippa",
+    "region": "Pittsburgh",
+    "address": "115 Trinity Dr, Aliquippa, PA 15001",
+    "lat": 40.6468,
+    "lon": -80.2945,
+    "osm": ["way-627229970"],
+    "website": "https://maryqueenofsaints.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-valley-ss-peter-and-paul-church-beaver",
+    "name": "Our Lady of the Valley (SS. Peter and Paul Church)",
+    "town": "Beaver",
+    "region": "Pittsburgh",
+    "address": "200 3rd St, Beaver, PA 15009",
+    "lat": 40.6982,
+    "lon": -80.2977,
+    "website": "https://olotv.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clare-of-assisi-st-wendelin-church-butler",
+    "name": "St. Clare of Assisi (St. Wendelin Church)",
+    "town": "Butler",
+    "region": "Pittsburgh",
+    "address": "210 Saint Wendelin Rd, Butler, PA 16002",
+    "lat": 40.8867,
+    "lon": -79.8055,
+    "website": "https://www.saintclareparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-faustina-st-peter-church-slippery-rock",
+    "name": "St. Faustina (St. Peter Church)",
+    "town": "Slippery Rock",
+    "region": "Pittsburgh",
+    "address": "670 S Main St, Slippery Rock, PA 16057",
+    "lat": 41.057,
+    "lon": -80.0507,
+    "website": "https://stfaustinaparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-st-joseph-church-cabot",
+    "name": "St. Francis of Assisi (St. Joseph Church)",
+    "town": "Cabot",
+    "region": "Pittsburgh",
+    "address": "315 Stoney Hollow Rd, Cabot, PA 16023",
+    "lat": 40.7641,
+    "lon": -79.7624,
+    "osm": ["way-479568000"],
+    "website": "https://www.saintfrancisparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-kilian-cranberry-township",
+    "name": "St. Kilian",
+    "town": "Cranberry Township",
+    "region": "Pittsburgh",
+    "address": "7076 Franklin Rd, Cranberry Township, PA 16066",
+    "lat": 40.6842,
+    "lon": -80.0704,
+    "osm": ["way-573296442"],
+    "website": "https://saintkilian.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-luke-the-evangelist-good-samaritan-church-ambridge",
+    "name": "St. Luke the Evangelist (Good Samaritan Church)",
+    "town": "Ambridge",
+    "region": "Pittsburgh",
+    "address": "725 Glenwood Ave, Ambridge, PA 15003",
+    "lat": 40.5888,
+    "lon": -80.2269,
+    "website": "https://saintluke.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-the-apostle-st-damien-of-molokai-church-monongahela",
+    "name": "St. Andrew the Apostle (St. Damien of Molokai Church)",
+    "town": "Monongahela",
+    "region": "Pittsburgh",
+    "address": "722 W Main St, Monongahela, PA 15063",
+    "lat": 40.2053,
+    "lon": -79.9321,
+    "website": "https://saintandrewmidmon.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-immaculate-conception-church-washington-pa",
+    "name": "St. James (Immaculate Conception Church)",
+    "town": "Washington, PA",
+    "region": "Pittsburgh",
+    "address": "119 W Chestnut St, Washington, PA 15301",
+    "lat": 40.1724,
+    "lon": -80.2492,
+    "osm": ["way-518624434"],
+    "website": "https://stjameswashpa.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-xxiii-st-benedict-the-abbot-church-mcmurray",
+    "name": "St. John XXIII (St. Benedict the Abbot Church)",
+    "town": "McMurray",
+    "region": "Pittsburgh",
+    "address": "120 Abington Dr, McMurray, PA 15317",
+    "lat": 40.2821,
+    "lon": -80.0845,
+    "osm": ["way-887706495"],
+    "website": "https://john23.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-katharine-drexel-ave-maria-church-bentleyville",
+    "name": "St. Katharine Drexel (Ave Maria Church)",
+    "town": "Bentleyville",
+    "region": "Pittsburgh",
+    "address": "126 Church St, Bentleyville, PA 15314",
+    "lat": 40.1125,
+    "lon": -80.0139,
+    "osm": ["way-583955197"],
+    "website": "https://katharinedrexelpgh.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthias-st-ann-church-waynesburg-pa",
+    "name": "St. Matthias (St. Ann Church)",
+    "town": "Waynesburg, PA",
+    "region": "Pittsburgh",
+    "address": "232 E High St, Waynesburg, PA 15370",
+    "lat": 39.8963,
+    "lon": -80.1835,
+    "website": "https://stmatthiasgreene.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-oscar-romero-st-patrick-church-canonsburg",
+    "name": "St. Oscar Romero (St. Patrick Church)",
+    "town": "Canonsburg",
+    "region": "Pittsburgh",
+    "address": "317 W Pike St, Canonsburg, PA 15317",
+    "lat": 40.258,
+    "lon": -80.1947,
+    "website": "https://romeroparish.org/",
+    "noTimes": "blocked"
+  }
+]

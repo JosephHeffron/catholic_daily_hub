@@ -168,4 +168,27 @@ export const COVERS: Record<Region, string> = {
     'Escanaba, Gladstone and Manistique, and Menominee, Iron Mountain, Kingsford, Norway, Iron River and nearby in Central Time',
   'Houghton and Ironwood':
     'Houghton, Hancock, Calumet, Baraga, L’Anse and Ontonagon, and Ironwood, Bessemer, Wakefield and Watersmeet in Central Time',
+  Pittsburgh:
+    'Pittsburgh and all of Allegheny, Beaver, Butler, Greene, Lawrence and Washington Counties; most parish websites here refuse automated visits, so most churches are links only',
+  'Greensburg and Latrobe':
+    'Greensburg, Latrobe, Jeannette, Ligonier, Mount Pleasant, Scottdale, Monessen, Belle Vernon and nearby',
+  'New Kensington and Murrysville':
+    'New Kensington, Lower Burrell, Vandergrift, Murrysville, Export, Irwin, North Huntingdon, Trafford and nearby',
+  'Indiana County and Kittanning':
+    'Indiana, Blairsville, Saltsburg, Clymer, Kittanning, Ford City, Leechburg, Freeport and nearby',
+  'Uniontown and Connellsville':
+    'Uniontown, Connellsville, Brownsville, Masontown, Perryopolis, Point Marion and nearby',
+  Erie: 'the city of Erie, Fairview, Girard, Edinboro, North East, Corry, Union City and nearby',
+  'Meadville and Sharon':
+    'Meadville, Cambridge Springs, Linesville, Greenville, Sharon, Hermitage, Mercer, Grove City and nearby',
+  'Warren and Bradford':
+    'Warren, Bradford, Kane, Ridgway, St. Marys, Emporium, Smethport, Coudersport and nearby',
+  'Oil City and DuBois':
+    'Oil City, Franklin, Titusville, Clarion, Brookville, Punxsutawney, DuBois, Clearfield and nearby',
+  'Altoona and Bedford':
+    'Altoona, Hollidaysburg, Tyrone, Bedford, Everett, McConnellsburg, Huntingdon, Mount Union and nearby',
+  'Johnstown and Somerset':
+    'Johnstown, Ebensburg, Cresson, Northern Cambria, Portage, Windber, Somerset, Meyersdale and nearby',
+  'State College and Lock Haven':
+    'State College, Bellefonte, Philipsburg, Snow Shoe, Spring Mills, Lock Haven, Renovo and nearby',
 }

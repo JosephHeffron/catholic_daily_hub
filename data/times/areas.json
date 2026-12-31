@@ -1,4 +1,9 @@
 {
+  "altoona-johnstown": {
+    "box": [39.7452, -79.0916, 41.327, -77.448],
+    "churches": 92,
+    "withTimes": 57
+  },
   "cincinnati": {
     "box": [38.7469, -84.7896, 40.6554, -83.3807],
     "churches": 202,
@@ -8,6 +13,7 @@
   "columbus": { "box": [38.726, -83.82, 40.7724, -81.3363], "churches": 94, "withTimes": 54 },
   "covington": { "box": [38.3909, -85.1793, 39.1149, -83.3274], "churches": 55, "withTimes": 55 },
   "detroit": { "box": [41.7674, -83.655, 43.2278, -82.4381], "churches": 213, "withTimes": 117 },
+  "erie": { "box": [40.7556, -80.4942, 42.2126, -77.8691], "churches": 100, "withTimes": 99 },
   "evansville": { "box": [37.8844, -87.8934, 39.1611, -86.7544], "churches": 60, "withTimes": 60 },
   "fort-wayne-south-bend": {
     "box": [40.5864, -86.4793, 41.7469, -84.825],
@@ -21,6 +27,7 @@
     "churches": 90,
     "withTimes": 89
   },
+  "greensburg": { "box": [39.7396, -79.9014, 40.9928, -78.8273], "churches": 84, "withTimes": 77 },
   "indianapolis": {
     "box": [37.913, -87.4703, 39.9317, -84.8531],
     "churches": 132,
@@ -37,6 +44,7 @@
   "louisville": { "box": [36.6918, -86.4401, 38.4123, -85.0667], "churches": 107, "withTimes": 57 },
   "marquette": { "box": [45.1081, -90.1645, 47.4665, -83.7384], "churches": 86, "withTimes": 22 },
   "owensboro": { "box": [36.5079, -89.1917, 37.9344, -86.1165], "churches": 78, "withTimes": 46 },
+  "pittsburgh": { "box": [39.8963, -80.3486, 41.057, -79.7196], "churches": 68, "withTimes": 5 },
   "saginaw": { "box": [43.1327, -84.9087, 44.1271, -82.5317], "churches": 78, "withTimes": 78 },
   "steubenville": {
     "box": [38.4285, -82.6824, 40.7287, -80.6007],
