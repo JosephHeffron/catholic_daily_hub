@@ -330,6 +330,8 @@ Requested by the owner on 2026-12-24 (`docs/owner-requests/2026-12-24-accounts.m
   - `/contribute`: Mass and confession times for a church in the table or a missing one, and corrections to any page. Times go live once the owner approves them, marked as sent in by a visitor; the owner can take them down again. At each re-reading they move into the main data file. Corrections reach the owner as a note.
 - [x] **Unit 125 — The question board.** (L)
   - `/questions`: questions, longer posts and replies, in plain text. Everyone can read them; members write, delete their own and report others'. What a new member writes waits until the owner approves their first one. The owner can hide anything, and blocking a member hides everything they wrote. Someone who deletes their account leaves what others can see, marked "Deleted member".
+- [x] **Unit 140 — Site statistics for the owner.** (M) Requested on 2026-12-31 (`docs/owner-requests/2026-12-31.md`).
+  - `/owner/analytics`, for the account named in `OWNER_USERNAME` only: visits and pages opened, by day or week; the most opened pages, where visits came from and screen sizes; accounts, new accounts, sign-ins and saved quizzes; parish searches and where they were, the most opened churches, and how many churches have times in each state and diocese. Counted on our own server as daily totals, kept for about six months, with no cookie and nothing about who was counted. Free, with no outside service.
 
 ## Phase 14 — Times across the country
 

@@ -1,17 +1,17 @@
 ---
 paths:
-  - 'lib/{accounts,board,contribute}/**'
+  - 'lib/{accounts,analytics,board,contribute}/**'
   - 'lib/store.ts'
   - 'lib/quiz/{meta,stats}.ts'
   - 'app/{account,contribute,owner,privacy,questions}/**'
-  - 'app/api/{account,owner,questions}/**'
+  - 'app/api/{account,count,owner,questions}/**'
   - 'app/api/parishes/times/**'
   - 'components/{Account,Contribute,Correction,Owner}*.tsx'
-  - 'components/{QuestionBoard,QuizStats,SavedToStats}.tsx'
+  - 'components/{CountVisit,QuestionBoard,QuizStats,SavedToStats}.tsx'
   - 'components/useSentTimes.ts'
   - 'sw/sw.ts'
-  - 'tests/unit/{account,board,contribute,quizStats,store}*.test.ts'
-  - 'tests/e2e/{account,contribute,questions,stats}.spec.ts'
+  - 'tests/unit/{account,analytics,board,contribute,quizStats,store}*.test.ts'
+  - 'tests/e2e/{account,analytics,contribute,questions,stats}.spec.ts'
   - 'tests/e2e/member.ts'
 ---
 
@@ -28,4 +28,5 @@ paths:
 - **Quiz stats.** `lib/quiz/stats.ts` (pure) keeps, for each subject, level and book, the newest `RECENT` (40) answers as a string of `1`s and `0`s and a total, and the Daily Quiz's scores for 30 days; `statsView` turns them into what the account page shows (`components/QuizStats.tsx`). A subject counts as a strength from `STRONG` (75%) and as one to practice below it, once it has `ENOUGH` (10) answers; the numbers are in `lib/quiz/meta.ts`. `lib/accounts/stats.ts` keeps one record a member (`stats:<id>`, deleted with the account). `useSaveQuiz` (`lib/accounts/saveQuiz.ts`) sends a finished quiz once to `POST /api/account/stats`, only when someone is signed in on that browser; the server marks the answers itself and counts a day's Daily Quiz once. A quiz left unfinished isn't counted. `/learn?category=<id>` preselects one subject.
 - **Contributions (`/contribute`).** A member sends in Mass and confession times for a church in the times table or a new one, or a correction to any page (`components/ContributePanel.tsx`; `?state=<state>&church=<id>` and `?page=<path>` fill it in, from the table and the footer's "Suggest a correction"). `lib/contribute/rules.ts` (pure) tidies and checks what is sent, on both sides: links must be `http(s)` (`webLink`), a page must be ours (`pagePath`), and links to directories such as MassTimes.org are refused. `POST /api/account/contributions` keeps it (`lib/contribute/sent.ts`: `sent:<id>`, deleted with the account or when it is blocked, and 90 days after the owner decides). On `/owner` (`components/OwnerSent.tsx`) the owner sees the times shown now beside those sent in, and approves or declines. Approved times are kept apart, one record a church, without the sender's name (`lib/contribute/times.ts`), and served by `GET /api/parishes/times` (cached five minutes by the CDN), and `useSentTimes` adds them to the table with `applySentTimes`, marked "sent in by a visitor". Our own entry wins once its `checked` date is newer, so **at each re-reading, check the times from that route against the parish's page and move them into `data/parishTimes.json`** (keep a new church's id). A correction changes nothing by itself.
 - **The question board (`/questions`).** One static page (`components/QuestionBoard.tsx`) shows the list, a question with its replies (`?id=`), the form (`?write=1`) or what the member wrote (`?mine=1`). Everyone reads through `GET /api/questions` (cached a minute by the CDN; any other parameter is refused before Redis is asked), so signed-out readers make no account request. Members write, reply, delete and report through `POST /api/account/board`, and the owner decides on `/owner` (`components/OwnerBoard.tsx`) or hides something on the board itself, both through `/api/owner`. `lib/board/rules.ts` is pure and shared with the form; `posts.ts` (what is kept) and `view.ts` (what each reader sees) are **server only**. What a member writes waits until the owner approves one thing of theirs, which sets `mayPost` on the account. It is plain text everywhere: never render it as HTML or turn its links into links. Never send an account id to the browser: `view.ts` gives usernames, "Deleted member" for an account that is gone, and nothing at all by someone who is blocked. The reply count is kept apart from the question, so that a reply arriving at the same moment can't undo the owner's hiding it.
+- **Site statistics (`/owner/analytics`).** `components/CountVisit.tsx`, in the layout, sends each page opened to `POST /api/count`, and with the first of a visit a rough source and screen size (`lib/analytics/client.ts`); opening a church's times sends its id. `lib/analytics/counts.ts` (**server only**) adds them to daily totals, one Redis hash a day kept for `KEPT_DAYS`: never store anything about who was counted, and count a page only under its section (`pages.ts`, where a new section needs a name; a unit test checks). A parish search is counted under its diocese, never its place. Sign-ins and saved quizzes are counted by their own routes. The owner isn't counted, nor is anyone who sends Do Not Track or Global Privacy Control. Counting never throws, and stops at `MOST_A_DAY` a server a day, to spare the free database. `view.ts` (pure) works out what the page shows, and `GET /api/owner/analytics` answers the owner alone. When what is counted changes, update the Privacy page.
 - What is kept about a member is listed on the Privacy page; update it when that changes.

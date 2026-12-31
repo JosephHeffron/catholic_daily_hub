@@ -1,7 +1,9 @@
 import { z } from 'zod'
+import { isOwner } from '@/lib/accounts/accounts'
 import { guarded, readBody, refuse, reply, signedIn, tooMany } from '@/lib/accounts/http'
 import { allowQuiz } from '@/lib/accounts/limit'
 import { quizStats, recordQuiz } from '@/lib/accounts/stats'
+import { count } from '@/lib/analytics/counts'
 import { LEARN_LENGTHS } from '@/lib/quiz/meta'
 import { SCORE_MARKS } from '@/lib/quiz/share'
 
@@ -38,7 +40,7 @@ export const POST = (req: Request) =>
     const me = await signedIn(req)
     if (!me || me.mustChange) return refuse('Please sign in again.', 401)
     if (!(await allowQuiz(me.account.id))) return tooMany()
-    return (await recordQuiz(me.account.id, read.body))
-      ? reply({ ok: true })
-      : refuse('This quiz can’t be counted.')
+    if (!(await recordQuiz(me.account.id, read.body))) return refuse('This quiz can’t be counted.')
+    if (!isOwner(me.account)) await count('do|quiz')
+    return reply({ ok: true })
   })

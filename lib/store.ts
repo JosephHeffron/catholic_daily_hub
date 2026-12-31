@@ -115,6 +115,43 @@ export async function storeDelete(...keys: string[]): Promise<void> {
   )
 }
 
+// Counts kept together under one key (Redis hashes), such as a day's visits (lib/analytics).
+
+/** Adds one to each of these counts. The whole key is forgotten `ttl` seconds after its first. */
+export async function countUp(key: string, fields: string[], ttl: number): Promise<void> {
+  if (!fields.length) return
+  const k = full(key)
+  await run<unknown>(
+    async (r) => {
+      const pipeline = r.pipeline()
+      for (const field of fields) pipeline.hincrby(k, field, 1)
+      const now = await pipeline.exec<number[]>()
+      // Only a count's first time can be the key's, so the rest cost one command each.
+      if (now.includes(1)) await r.expire(k, ttl, 'NX')
+    },
+    () => {
+      const counts = memory().sets.get(k) ?? new Map<string, number>()
+      for (const field of fields) counts.set(field, (counts.get(field) ?? 0) + 1)
+      memory().sets.set(k, counts)
+    },
+  )
+}
+
+/** The counts under each key, in order; none for a key that isn't there. */
+export async function countsOf(keys: string[]): Promise<Record<string, number>[]> {
+  if (!keys.length) return []
+  const ks = keys.map(full)
+  const found = await run<(Record<string, number> | null)[]>(
+    (r) => {
+      const pipeline = r.pipeline()
+      for (const k of ks) pipeline.hgetall(k)
+      return pipeline.exec()
+    },
+    () => ks.map((k) => Object.fromEntries(memory().sets.get(k) ?? [])),
+  )
+  return found.map((counts) => counts ?? {})
+}
+
 // Lists kept in order (Redis sorted sets): members are ids that start with a letter, since the
 // client turns a member that looks like a number into one.
 
@@ -154,6 +191,19 @@ function listed(key: string, count: number, newestFirst: boolean): Promise<strin
 export const listNewest = (key: string, count: number) => listed(key, count, true)
 /** Up to `count` members, lowest score (the oldest) first. */
 export const listOldest = (key: string, count: number) => listed(key, count, false)
+
+/** The scores of up to `count` members, highest first. */
+export function listScores(key: string, count: number): Promise<number[]> {
+  const k = full(key)
+  return run(
+    async (r) =>
+      // Members and their scores, one after the other.
+      (await r.zrange<(string | number)[]>(k, 0, count - 1, { rev: true, withScores: true }))
+        .filter((_, i) => i % 2)
+        .map(Number),
+    () => [...(memory().sets.get(k)?.values() ?? [])].sort((a, b) => b - a).slice(0, count),
+  )
+}
 
 export function listSize(key: string): Promise<number> {
   const k = full(key)

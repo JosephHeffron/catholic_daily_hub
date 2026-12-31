@@ -7,15 +7,40 @@ export default function PrivacyPage() {
       <PageHeader eyebrow="About" title="Privacy Policy" />
       <div className="longform">
         <p>
-          We do not sell your personal data. Limited analytics (Vercel Analytics) may be used to
-          understand usage patterns in aggregate. Any preferences are stored locally in your browser
-          when possible. Our server keeps details about you only if you make an account.
+          We do not sell your personal data, and we use no advertising or outside analytics service.
+          Any preferences are stored locally in your browser when possible. Our server keeps details
+          about you only if you make an account.
         </p>
         <p>
           If you install the PWA and enable reminders (e.g., Angelus), notifications are scheduled
           on your device when supported. No personal data is transmitted to third parties for this
           feature.
         </p>
+        <h2>Visit counts</h2>
+        <p>
+          To see which parts of the site are useful, we keep daily totals: how often each section
+          was opened, how many visits began, roughly where they came from (such as Google or another
+          site), and whether the screen was a phone&apos;s or larger. We also count how often each
+          church&apos;s times are opened, how many parish searches are made and in which diocese,
+          and how many sign-ins and saved quizzes there were.
+        </p>
+        <ul>
+          <li>
+            These are only totals. They hold no name, IP address or anything else about you, and
+            can&apos;t show what any one person did. No cookie is used.
+          </li>
+          <li>
+            Your browser remembers when you last opened a page, until you close the tab, so that one
+            visit is counted once.
+          </li>
+          <li>
+            Only the person who runs this site can see them. They are deleted after six months.
+          </li>
+          <li>
+            If your browser sends &ldquo;Do Not Track&rdquo; or &ldquo;Global Privacy
+            Control&rdquo;, the pages and churches you open aren&apos;t counted.
+          </li>
+        </ul>
         <h2>Accounts</h2>
         <p>
           You don&apos;t need an account: every page works without one. If you make one, we keep
@@ -70,9 +95,9 @@ export default function PrivacyPage() {
         <p>
           If you choose &ldquo;Use my location&rdquo;, your browser asks first. The location is
           rounded to about a kilometre and sent once to our server to find nearby churches; it is
-          not stored or logged, and it is sent in the request body, not the address. ZIP code and
-          city searches are looked up with OpenStreetMap&apos;s Nominatim service from our server,
-          without your IP address.
+          not stored or logged, and it is sent in the request body, not the address. Only the
+          diocese it is in is added to the daily totals above. ZIP code and city searches are looked
+          up with OpenStreetMap&apos;s Nominatim service from our server, without your IP address.
         </p>
         <p>
           On the Mass and confession times pages, &ldquo;Near me&rdquo; keeps the location in your

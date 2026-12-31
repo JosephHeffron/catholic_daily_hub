@@ -1,5 +1,6 @@
 import OwnerPanel from '@/components/OwnerPanel'
 import PageHeader from '@/components/PageHeader'
+import Link from 'next/link'
 
 export const metadata = {
   title: 'Owner — Catholic Daily Hub',
@@ -10,7 +11,15 @@ export const metadata = {
 export default function OwnerPage() {
   return (
     <div className="mx-auto max-w-3xl">
-      <PageHeader eyebrow="For the owner" title="Owner Page">
+      <PageHeader
+        eyebrow="For the owner"
+        title="Owner Page"
+        aside={
+          <Link href="/owner/analytics" className="btn-ghost">
+            Site statistics
+          </Link>
+        }
+      >
         <p>Answer forgotten passwords, and check what members write and send in.</p>
       </PageHeader>
       <OwnerPanel />
