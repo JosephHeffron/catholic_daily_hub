@@ -8,7 +8,7 @@
 // why it has no pages: blocked (refuses automated visits), robots (asks not to be read) or down.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { htmlToText } from '@/lib/parishes/html'
-import { each, get, refuses, rulesOf, sleep } from './web'
+import { each, get, type Page, refuses, rulesOf, sleep } from './web'
 
 type Site = { key: string; url: string; extra?: string[] }
 type Visit = {
@@ -28,6 +28,8 @@ const WANTED: [RegExp, number][] = [
   [/confess|reconcil|penance/i, 8],
   [/\bmass(es)?\b|schedule|times/i, 6],
   [/liturg|worship|weekly|sacraments?\b/i, 3],
+  // A first page that only asks: the church, or its school?
+  [/enter site|\/(church|parish)\/?\s/i, 2],
   [/contact|about|visit|new-?here|welcome/i, 1],
 ]
 const UNWANTED =
@@ -35,9 +37,8 @@ const UNWANTED =
 const FILE = /\.(pdf|jpe?g|png|docx?|ics|mp[34])$/i
 const host = (url: URL) => url.hostname.replace(/^www\./, '')
 
-/** The site's own links that may lead to its times, likeliest first. */
-function linksOf(html: string, base: string): string[] {
-  const found = new Map<string, number>()
+/** Adds the site's own links that may lead to its times to `found`, with how likely each is. */
+function linksOf(html: string, base: string, found: Map<string, number>) {
   for (const [, href, inside] of html.matchAll(
     /<a\b[^>]*href\s*=\s*["']([^"'#]+)[^>]*>([\s\S]*?)<\/a>/gi,
   )) {
@@ -51,7 +52,6 @@ function linksOf(html: string, base: string): string[] {
     const score = best - (UNWANTED.test(words) ? 3 : 0)
     if (score > 0) found.set(url.href, Math.max(score, found.get(url.href) ?? 0))
   }
-  return [...found].sort((a, b) => b[1] - a[1]).map(([url]) => url)
 }
 
 async function visit({ key, url, extra = [] }: Site): Promise<Visit> {
@@ -66,16 +66,24 @@ async function visit({ key, url, extra = [] }: Site): Promise<Visit> {
   const { origin } = new URL(home.url)
   const rules = origin === new URL(url).origin ? asked : await rulesOf(origin)
   if (!rules.allows(home.url)) return { ...seen, why: 'robots' }
-  seen.pages.push({ url: home.url, text: htmlToText(home.html) })
-  seen.links = linksOf(home.html, home.url)
-  const next = seen.links.filter((l) => l !== home.url).slice(0, PAGES)
-  for (const link of new Set([...extra, ...next])) {
+  const found = new Map(extra.map((link) => [link, 10]))
+  const opened = new Set([url, home.url])
+  const keep = ({ url: at, html }: Page) => {
+    seen.pages.push({ url: at, text: htmlToText(html) })
+    linksOf(html, at, found)
+  }
+  keep(home)
+  // The likeliest link each time, among all the pages opened so far.
+  while (seen.pages.length <= PAGES + extra.length && opened.size < 12) {
+    const [link] = [...found].filter(([l]) => !opened.has(l)).sort((a, b) => b[1] - a[1])[0] ?? []
+    if (!link) break
+    opened.add(link)
     if (!rules.allows(link)) continue
     await sleep(rules.delayMs)
     const page = await get(link)
-    if (page.status === 200 && !refuses(page))
-      seen.pages.push({ url: page.url, text: htmlToText(page.html) })
+    if (page.status === 200 && page.html && !refuses(page)) keep(page)
   }
+  seen.links = [...found].sort((a, b) => b[1] - a[1]).map(([link]) => link)
   return seen
 }
 
