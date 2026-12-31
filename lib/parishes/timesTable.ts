@@ -96,6 +96,17 @@ export const DIOCESES = [
       'Paducah and Hopkinsville',
     ],
   },
+  {
+    name: 'Diocese of Wheeling-Charleston',
+    regions: [
+      'Wheeling and Weirton',
+      'Clarksburg and Morgantown',
+      'Martinsburg and Keyser',
+      'Parkersburg and New Martinsville',
+      'Charleston and Huntington',
+      'Beckley and Bluefield',
+    ],
+  },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)
