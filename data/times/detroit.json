@@ -1,0 +1,7340 @@
+[
+  {
+    "id": "assumption-grotto-detroit",
+    "name": "Assumption Grotto",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "13770 Gratiot Ave, Detroit, MI 48205",
+    "lat": 42.4279,
+    "lon": -82.9814,
+    "osm": ["way-314048191"],
+    "website": "http://www.assumptiongrotto.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "cathedral-of-the-most-blessed-sacrament-detroit",
+    "name": "Cathedral of the Most Blessed Sacrament",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "9844 Woodward Ave, Detroit, MI 48202",
+    "lat": 42.3886,
+    "lon": -83.0848,
+    "osm": ["way-1011595455"],
+    "website": "http://cathedral.aod.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-detroit",
+    "name": "Christ the King",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "16805 Pierson St, Detroit, MI 48219",
+    "lat": 42.4132,
+    "lon": -83.2471,
+    "website": "http://www.christthekingcatholicdetroit.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "corpus-christi-detroit",
+    "name": "Corpus Christi",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "19800 Pembroke Ave, Detroit, MI 48219",
+    "lat": 42.4371,
+    "lon": -83.2383,
+    "osm": ["way-324117920"],
+    "website": "http://www.corpuschristi-detroit.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "gesu-detroit",
+    "name": "Gesu",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "17180 Oak Dr, Detroit, MI 48221",
+    "lat": 42.4187,
+    "lon": -83.1384,
+    "osm": ["node-3382790350"],
+    "website": "https://gesudetroit.org/",
+    "source": "https://gesudetroit.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-detroit",
+    "name": "Holy Cross",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "8423 South St, Detroit, MI 48209",
+    "lat": 42.2937,
+    "lon": -83.1193,
+    "osm": ["way-434811967"],
+    "website": "http://holycrosshungarian.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-detroit",
+    "name": "Holy Family",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "641 Chrysler Dr, Detroit, MI 48226",
+    "lat": 42.3344,
+    "lon": -83.038,
+    "osm": ["way-381076631"],
+    "website": "https://www.hfdet.org/",
+    "source": "https://www.hfdet.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00"
+      },
+      {
+        "day": "Monday",
+        "start": "11:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-redeemer-detroit",
+    "name": "Holy Redeemer",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "1721 Junction St, Detroit, MI 48209",
+    "lat": 42.3171,
+    "lon": -83.102,
+    "osm": ["relation-5613241"],
+    "website": "https://www.soltdetroit.org/",
+    "source": "https://www.soltdetroit.org/confession",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "09:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "most-holy-trinity-detroit",
+    "name": "Most Holy Trinity",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "1050 Porter St, Detroit, MI 48226",
+    "lat": 42.3298,
+    "lon": -83.0605,
+    "osm": ["way-71187630"],
+    "website": "https://mhtdetroit.org/",
+    "source": "https://mhtdetroit.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Thursdays at 6:00 PM in the chapel of Ste. Anne"
+  },
+  {
+    "id": "nativity-of-our-lord-detroit",
+    "name": "Nativity of Our Lord",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "5900 McClellan St, Detroit, MI 48213",
+    "lat": 42.3884,
+    "lon": -83.005,
+    "osm": ["way-415878702"],
+    "website": "https://www.nativitydetroit.org/",
+    "source": "https://www.nativitydetroit.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-guadalupe-detroit",
+    "name": "Our Lady of Guadalupe",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "4329 Central St, Detroit, MI 48210",
+    "lat": 42.3273,
+    "lon": -83.1345,
+    "osm": ["way-1065600793"],
+    "website": "http://olgdetroit.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-queen-of-apostles-hamtramck",
+    "name": "Our Lady Queen of Apostles",
+    "town": "Hamtramck",
+    "region": "Detroit",
+    "address": "3851 Prescott St, Hamtramck, MI 48212",
+    "lat": 42.4038,
+    "lon": -83.0529,
+    "website": "https://www.aodfinder.org/places/our-lady-queen-of-apostles-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-queen-of-heaven-good-shepherd-detroit",
+    "name": "Our Lady Queen of Heaven–Good Shepherd",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "8200 Rolyat St, Detroit, MI 48234",
+    "lat": 42.4395,
+    "lon": -83.0209,
+    "website": "http://ourladyofgoodshepherd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-detroit",
+    "name": "Sacred Heart",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "1000 Eliot St, Detroit, MI 48207",
+    "lat": 42.3509,
+    "lon": -83.0457,
+    "osm": ["way-69304775"],
+    "website": "https://sacredheartdetroit.com/",
+    "source": "https://sacredheartdetroit.com/livestream-masses/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ss-peter-and-paul-westside-detroit",
+    "name": "SS. Peter and Paul (Westside)",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "7685 Grandville Ave, Detroit, MI 48228",
+    "lat": 42.3473,
+    "lon": -83.2299,
+    "osm": ["way-540107650"],
+    "website": "https://ssppdetroit.net/",
+    "source": "https://ssppdetroit.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "not on the first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "ss-peter-and-paul-jesuit-detroit",
+    "name": "SS. Peter and Paul (Jesuit)",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "438 St. Antoine St, Detroit, MI 48226",
+    "lat": 42.332,
+    "lon": -83.0383,
+    "osm": ["way-114187991"],
+    "website": "http://www.ssppjesuit.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-aloysius-detroit",
+    "name": "St. Aloysius",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "1234 Washington Blvd, Detroit, MI 48226",
+    "lat": 42.3328,
+    "lon": -83.0504,
+    "osm": ["way-114015737"],
+    "website": "https://www.staloysiusdetroit.com/",
+    "source": "https://www.staloysiusdetroit.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "09:45"
+      },
+      {
+        "day": "Monday",
+        "start": "11:45",
+        "end": "12:05"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:45",
+        "end": "12:05"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:45",
+        "end": "12:05"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:45",
+        "end": "12:05"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-and-st-monica-detroit",
+    "name": "St. Augustine and St. Monica",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "4151 Seminole St, Detroit, MI 48214",
+    "lat": 42.3712,
+    "lon": -83.0058,
+    "website": "http://www.saintamparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bonaventure-chapel-solanus-casey-center-detroit",
+    "name": "St. Bonaventure Chapel (Solanus Casey Center)",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "1780 Mount Elliott St, Detroit, MI 48207",
+    "lat": 42.3518,
+    "lon": -83.0148,
+    "osm": ["way-1413302913"],
+    "website": "https://www.solanuscasey.org/",
+    "source": "https://www.solanuscasey.org/hours/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "09:30",
+        "end": "16:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "09:30",
+        "end": "16:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "09:30",
+        "end": "16:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:30",
+        "end": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-charles-borromeo-detroit",
+    "name": "St. Charles Borromeo",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "1491 Baldwin St, Detroit, MI 48214",
+    "lat": 42.3551,
+    "lon": -83.002,
+    "osm": ["way-396813095"],
+    "website": "http://stcharlesdetroit.org/",
+    "source": "http://stcharlesdetroit.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-cunegunda-detroit",
+    "name": "St. Cunegunda",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "5900 St. Lawrence St, Detroit, MI 48210",
+    "lat": 42.337,
+    "lon": -83.1472,
+    "osm": ["way-1177112127"],
+    "website": "https://www.soltdetroit.org/",
+    "source": "https://www.soltdetroit.org/confession",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "English and Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-detroit",
+    "name": "St. Elizabeth",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "3138 E Canfield St, Detroit, MI 48207",
+    "lat": 42.3632,
+    "lon": -83.0322,
+    "website": "https://www.stelizabethdetroit.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-florian-hamtramck",
+    "name": "St. Florian",
+    "town": "Hamtramck",
+    "region": "Detroit",
+    "address": "2626 Poland St, Hamtramck, MI 48212",
+    "lat": 42.394,
+    "lon": -83.0587,
+    "osm": ["way-320407156"],
+    "website": "https://www.stflorianparish.org/",
+    "source": "https://www.stflorianparish.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "at the convent"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Polish",
+        "note": "at the convent"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "at the convent"
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also 30 minutes before each Mass"
+  },
+  {
+    "id": "st-francis-dassisi-detroit",
+    "name": "St. Francis D’Assisi",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "4500 Wesson St, Detroit, MI 48210",
+    "lat": 42.3343,
+    "lon": -83.1176,
+    "website": "https://www.stfrancis-sthedwig.com/",
+    "source": "https://www.stfrancis-sthedwig.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-hedwig-detroit",
+    "name": "St. Hedwig",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "3245 Junction St, Detroit, MI 48210",
+    "lat": 42.3277,
+    "lon": -83.1097,
+    "osm": ["way-1238352579"],
+    "website": "https://www.stfrancis-sthedwig.com/",
+    "source": "https://www.stfrancis-sthedwig.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-gabriel-detroit",
+    "name": "St. Gabriel",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "8118 W Vernor Hwy, Detroit, MI 48209",
+    "lat": 42.3111,
+    "lon": -83.1289,
+    "osm": ["way-442364924"],
+    "website": "https://www.soltdetroit.org/",
+    "source": "https://www.soltdetroit.org/confession",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "English and Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:40"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-hyacinth-detroit",
+    "name": "St. Hyacinth",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "3151 Farnsworth St, Detroit, MI 48211",
+    "lat": 42.3694,
+    "lon": -83.0364,
+    "osm": ["way-380141478"],
+    "website": "https://www.sainthyacinth.com/",
+    "source": "https://www.sainthyacinth.com/masstimes",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-paul-ii-detroit",
+    "name": "St. John Paul II",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "5830 Simon K, Detroit, MI 48212",
+    "lat": 42.4144,
+    "lon": -83.0443,
+    "osm": ["way-1118108111"],
+    "website": "https://www.aodfinder.org/places/st-john-paul-ii-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-shrine-detroit",
+    "name": "St. Joseph Shrine",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "1828 Jay St, Detroit, MI 48207",
+    "lat": 42.3456,
+    "lon": -83.0358,
+    "website": "https://institute-christ-king.org/detroit/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-juan-diego-detroit",
+    "name": "St. Juan Diego",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "7800 Woodmont Ave, Detroit, MI 48228",
+    "lat": 42.3487,
+    "lon": -83.2064,
+    "osm": ["way-727432518"],
+    "website": "https://www.aodfinder.org/places/st-juan-diego-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-greektown-detroit",
+    "name": "St. Mary (Greektown)",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "646 Monroe St, Detroit, MI 48226",
+    "lat": 42.3356,
+    "lon": -83.0405,
+    "osm": ["way-114189063"],
+    "website": "http://oldstmarysdetroit.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-redford-detroit",
+    "name": "St. Mary of Redford",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "14601 Mansfield St, Detroit, MI 48227",
+    "lat": 42.3965,
+    "lon": -83.2057,
+    "osm": ["relation-9056948"],
+    "website": "https://saintmaryofredford.church/",
+    "source": "https://saintmaryofredford.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-matthew-detroit",
+    "name": "St. Matthew",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "6021 Whittier St, Detroit, MI 48224",
+    "lat": 42.4118,
+    "lon": -82.9426,
+    "osm": ["way-1161576091"],
+    "website": "http://www.stmatthewdetroit.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-moses-the-black-detroit",
+    "name": "St. Moses the Black",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "1125 Oakman Blvd, Detroit, MI 48238",
+    "lat": 42.4009,
+    "lon": -83.1171,
+    "website": "https://www.stmosestheblack.org/",
+    "source": "https://www.stmosestheblack.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-claver-sacred-heart-chapel-marygrove-detroit",
+    "name": "St. Peter Claver (Sacred Heart Chapel, Marygrove)",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "8425 W McNichols Rd, Detroit, MI 48221",
+    "lat": 42.4154,
+    "lon": -83.1546,
+    "website": "https://spcccdetroit.org/",
+    "source": "https://spcccdetroit.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "st-raymond-our-lady-of-good-counsel-detroit",
+    "name": "St. Raymond–Our Lady of Good Counsel",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "20103 Joann St, Detroit, MI 48205",
+    "lat": 42.4453,
+    "lon": -82.991,
+    "osm": ["way-1161605061"],
+    "website": "http://straymondolgc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-scholastica-with-presentation-our-lady-of-victory-detroit",
+    "name": "St. Scholastica (with Presentation/Our Lady of Victory)",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "8201 W Outer Dr, Detroit, MI 48219",
+    "lat": 42.4186,
+    "lon": -83.2212,
+    "osm": ["node-3353855619"],
+    "website": "https://www.presentationourladyofvictory.org/",
+    "source": "https://www.presentationourladyofvictory.org/schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:15"
+      }
+    ],
+    "note": "These times are from the website of Presentation/Our Lady of Victory, which shares the church. St. Scholastica’s own website, scholastica.church, can’t be checked automatically and may list more"
+  },
+  {
+    "id": "st-suzanne-our-lady-gate-of-heaven-detroit",
+    "name": "St. Suzanne–Our Lady Gate of Heaven",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "19321 W Chicago St, Detroit, MI 48228",
+    "lat": 42.3643,
+    "lon": -83.2308,
+    "osm": ["way-729202410"],
+    "website": "https://stsuzanneourladygateofheaven.wordpress.com/",
+    "source": "https://stsuzanneourladygateofheaven.wordpress.com/about/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ste-anne-detroit",
+    "name": "Ste. Anne",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "2630 W Lafayette Blvd, Detroit, MI 48216",
+    "lat": 42.3203,
+    "lon": -83.0757,
+    "osm": ["way-369284006"],
+    "website": "https://ste-anne.org/",
+    "source": "https://ste-anne.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      }
+    ],
+    "note": "The basilica is closed for restoration: weekday Masses are in this chapel, and weekend Masses are at Most Holy Trinity. The schedule changes often"
+  },
+  {
+    "id": "sweetest-heart-of-mary-detroit",
+    "name": "Sweetest Heart of Mary",
+    "town": "Detroit",
+    "region": "Detroit",
+    "address": "4440 Russell St, Detroit, MI 48207",
+    "lat": 42.3583,
+    "lon": -83.0478,
+    "osm": ["way-330298873"],
+    "website": "https://www.motherofdivinemercy.org/",
+    "source": "https://www.motherofdivinemercy.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "not in Lent, when it is at 6:30 PM"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "About 30 minutes before Mass"
+  },
+  {
+    "id": "our-lady-of-hope-st-clair-shores",
+    "name": "Our Lady of Hope",
+    "town": "St. Clair Shores",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "28301 Little Mack Ave, St. Clair Shores, MI 48081",
+    "lat": 42.502,
+    "lon": -82.909,
+    "website": "https://olohscs.org/",
+    "source": "https://olohscs.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-star-of-the-sea-grosse-pointe-woods",
+    "name": "Our Lady Star of the Sea",
+    "town": "Grosse Pointe Woods",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "467 Fairford Rd, Grosse Pointe Woods, MI 48236",
+    "lat": 42.4238,
+    "lon": -82.8892,
+    "website": "https://www.olsos.org/",
+    "source": "https://www.olsos.org/about/services",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "7:30 from Memorial Day to Labor Day"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-ambrose-grosse-pointe-park",
+    "name": "St. Ambrose",
+    "town": "Grosse Pointe Park",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "15020 Hampton St, Grosse Pointe Park, MI 48230",
+    "lat": 42.3764,
+    "lon": -82.939,
+    "osm": ["way-1024269177"],
+    "website": "http://www.stambrosechurch.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clare-of-montefalco-grosse-pointe-park",
+    "name": "St. Clare of Montefalco",
+    "town": "Grosse Pointe Park",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "1401 Whittier Rd, Grosse Pointe Park, MI 48230",
+    "lat": 42.3914,
+    "lon": -82.929,
+    "osm": ["way-1018292300"],
+    "website": "http://www.stclarem.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-isaac-jogues-st-clair-shores",
+    "name": "St. Isaac Jogues",
+    "town": "St. Clair Shores",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "21100 Madison St, St. Clair Shores, MI 48081",
+    "lat": 42.4847,
+    "lon": -82.9031,
+    "osm": ["node-2637470495"],
+    "website": "http://www.saintisaacjogues.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joan-of-arc-st-clair-shores",
+    "name": "St. Joan of Arc",
+    "town": "St. Clair Shores",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "22412 Overlake St, St. Clair Shores, MI 48080",
+    "lat": 42.453,
+    "lon": -82.903,
+    "osm": ["way-1014923499"],
+    "website": "http://www.sjascs.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lucy-st-clair-shores",
+    "name": "St. Lucy",
+    "town": "St. Clair Shores",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "23401 Jefferson Ave, St. Clair Shores, MI 48080",
+    "lat": 42.4622,
+    "lon": -82.8841,
+    "osm": ["node-353968178"],
+    "website": "http://www.stlucychurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-margaret-of-scotland-st-clair-shores",
+    "name": "St. Margaret of Scotland",
+    "town": "St. Clair Shores",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "21201 E 13 Mile Rd, St. Clair Shores, MI 48082",
+    "lat": 42.5265,
+    "lon": -82.902,
+    "website": "http://www.stmargaret-scsmi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-on-the-lake-grosse-pointe-farms",
+    "name": "St. Paul on the Lake",
+    "town": "Grosse Pointe Farms",
+    "region": "Grosse Pointe and St. Clair Shores",
+    "address": "157 Lake Shore Rd, Grosse Pointe Farms, MI 48236",
+    "lat": 42.3945,
+    "lon": -82.8919,
+    "osm": ["way-1017372139"],
+    "website": "http://www.stpaulonthelake.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "divine-child-dearborn",
+    "name": "Divine Child",
+    "town": "Dearborn",
+    "region": "Dearborn and Downriver",
+    "address": "1055 N Silvery Ln, Dearborn, MI 48128",
+    "lat": 42.3199,
+    "lon": -83.2828,
+    "website": "https://www.churchofthedivinechild.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-dearborn",
+    "name": "Sacred Heart",
+    "town": "Dearborn",
+    "region": "Dearborn and Downriver",
+    "address": "912 S Military St, Dearborn, MI 48124",
+    "lat": 42.3048,
+    "lon": -83.2516,
+    "osm": ["way-330354918"],
+    "website": "http://shparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-alphonsus-st-clement-dearborn",
+    "name": "St. Alphonsus–St. Clement",
+    "town": "Dearborn",
+    "region": "Dearborn and Downriver",
+    "address": "7469 Calhoun St, Dearborn, MI 48126",
+    "lat": 42.3464,
+    "lon": -83.1762,
+    "osm": ["way-313983817"],
+    "website": "https://www.stals-stclem.org/",
+    "source": "https://www.stals-stclem.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "note": "first and third Sundays, in Igbo"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30",
+        "note": "not on the first Saturday"
+      }
+    ],
+    "confessionSource": "https://www.stals-stclem.org/reconciliation-confession"
+  },
+  {
+    "id": "st-barbara-dearborn",
+    "name": "St. Barbara",
+    "town": "Dearborn",
+    "region": "Dearborn and Downriver",
+    "address": "13534 Colson St, Dearborn, MI 48126",
+    "lat": 42.3262,
+    "lon": -83.1756,
+    "osm": ["way-538579269"],
+    "website": "https://www.saintbarbaradearborn.org/",
+    "source": "https://www.saintbarbaradearborn.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "There is also a Saturday evening Mass, but the parish website gives two different times for it",
+    "confessionNote": "Before and after the 6:00 PM Masses on Tuesday, Friday and Sunday"
+  },
+  {
+    "id": "st-kateri-tekakwitha-dearborn",
+    "name": "St. Kateri Tekakwitha",
+    "town": "Dearborn",
+    "region": "Dearborn and Downriver",
+    "address": "16101 Rotunda Dr, Dearborn, MI 48120",
+    "lat": 42.3026,
+    "lon": -83.1937,
+    "osm": ["way-330079973"],
+    "website": "https://stkateridearborn.org/",
+    "source": "https://stkateridearborn.org/index.php/pray/liturgical-schedule-2/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-anselm-dearborn-heights",
+    "name": "St. Anselm",
+    "town": "Dearborn Heights",
+    "region": "Dearborn and Downriver",
+    "address": "17650 W Outer Dr, Dearborn Heights, MI 48127",
+    "lat": 42.3299,
+    "lon": -83.2635,
+    "website": "http://www.saintanselmparish.org/",
+    "source": "http://www.saintanselmparish.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-linus-dearborn-heights",
+    "name": "St. Linus",
+    "town": "Dearborn Heights",
+    "region": "Dearborn and Downriver",
+    "address": "6466 N Evangeline St, Dearborn Heights, MI 48127",
+    "lat": 42.3346,
+    "lon": -83.2894,
+    "website": "https://stlinuscatholicchurch.org/",
+    "source": "https://stlinuscatholicchurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-maria-goretti-dearborn-heights",
+    "name": "St. Maria Goretti",
+    "town": "Dearborn Heights",
+    "region": "Dearborn and Downriver",
+    "address": "20710 Colgate St, Dearborn Heights, MI 48125",
+    "lat": 42.2808,
+    "lon": -83.2399,
+    "website": "http://stmariagorettiparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-sabina-dearborn-heights",
+    "name": "St. Sabina",
+    "town": "Dearborn Heights",
+    "region": "Dearborn and Downriver",
+    "address": "25605 Ann Arbor Trl, Dearborn Heights, MI 48127",
+    "lat": 42.3499,
+    "lon": -83.2886,
+    "website": "https://www.saintsabinaparish.org/",
+    "source": "https://www.saintsabinaparish.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-frances-cabrini-allen-park",
+    "name": "St. Frances Cabrini",
+    "town": "Allen Park",
+    "region": "Dearborn and Downriver",
+    "address": "9000 Laurence Ave, Allen Park, MI 48101",
+    "lat": 42.2442,
+    "lon": -83.2098,
+    "osm": ["node-7518742992"],
+    "website": "https://cabriniparish.org/",
+    "source": "https://cabriniparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionSource": "https://cabriniparish.org/contact-us/"
+  },
+  {
+    "id": "st-andre-bessette-ecorse",
+    "name": "St. André Bessette",
+    "town": "Ecorse",
+    "region": "Dearborn and Downriver",
+    "address": "4250 W Jefferson Ave, Ecorse, MI 48229",
+    "lat": 42.2469,
+    "lon": -83.1433,
+    "website": "https://standreparish.org/",
+    "source": "https://standreparish.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "bilingual"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "christ-the-good-shepherd-lincoln-park",
+    "name": "Christ the Good Shepherd",
+    "town": "Lincoln Park",
+    "region": "Dearborn and Downriver",
+    "address": "1540 Riverbank St, Lincoln Park, MI 48146",
+    "lat": 42.2295,
+    "lon": -83.1853,
+    "osm": ["node-354014532"],
+    "website": "http://christgoodshepherd.org/",
+    "source": "http://christgoodshepherd.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-magdalen-melvindale",
+    "name": "St. Mary Magdalen",
+    "town": "Melvindale",
+    "region": "Dearborn and Downriver",
+    "address": "19624 Wood St, Melvindale, MI 48122",
+    "lat": 42.2754,
+    "lon": -83.1966,
+    "website": "https://www.aodfinder.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-the-angels-taylor",
+    "name": "Our Lady of the Angels",
+    "town": "Taylor",
+    "region": "Dearborn and Downriver",
+    "address": "6442 Pelham Rd, Taylor, MI 48180",
+    "lat": 42.2623,
+    "lon": -83.2332,
+    "website": "https://www.loacc.org/",
+    "source": "https://www.loacc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-alfred-taylor",
+    "name": "St. Alfred",
+    "town": "Taylor",
+    "region": "Dearborn and Downriver",
+    "address": "24175 Baske St, Taylor, MI 48180",
+    "lat": 42.2388,
+    "lon": -83.2715,
+    "osm": ["node-6779797763"],
+    "website": "https://stalfredtaylor.org/",
+    "source": "https://stalfredtaylor.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At St. Frances Cabrini, Allen Park"
+  },
+  {
+    "id": "st-constance-taylor",
+    "name": "St. Constance",
+    "town": "Taylor",
+    "region": "Dearborn and Downriver",
+    "address": "21333 Kinyon St, Taylor, MI 48180",
+    "lat": 42.2344,
+    "lon": -83.2449,
+    "website": "https://stconstance.com/",
+    "source": "https://stconstance.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At St. Frances Cabrini, Allen Park"
+  },
+  {
+    "id": "st-pius-x-southgate-mi",
+    "name": "St. Pius X",
+    "town": "Southgate, MI",
+    "region": "Dearborn and Downriver",
+    "address": "14101 Superior St, Southgate, MI 48195",
+    "lat": 42.2061,
+    "lon": -83.196,
+    "website": "http://www.saintpiusschool.org/welcome-to-our-parish",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-scapular-wyandotte",
+    "name": "Our Lady of the Scapular",
+    "town": "Wyandotte",
+    "region": "Dearborn and Downriver",
+    "address": "976 Pope John Paul II Ave, Wyandotte, MI 48192",
+    "lat": 42.2062,
+    "lon": -83.1647,
+    "osm": ["way-678432403"],
+    "website": "https://www.ourladyofthescapular.org/",
+    "source": "https://www.ourladyofthescapular.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "in Polish and English"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-wyandotte",
+    "name": "St. Joseph",
+    "town": "Wyandotte",
+    "region": "Dearborn and Downriver",
+    "address": "334 Elm St, Wyandotte, MI 48192",
+    "lat": 42.2034,
+    "lon": -83.154,
+    "osm": ["way-679256328"],
+    "website": "https://stvpp.org/",
+    "source": "https://stvpp.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-wyandotte",
+    "name": "St. Patrick",
+    "town": "Wyandotte",
+    "region": "Dearborn and Downriver",
+    "address": "135 Superior Blvd, Wyandotte, MI 48192",
+    "lat": 42.2063,
+    "lon": -83.1507,
+    "website": "https://stvpp.org/",
+    "source": "https://stvpp.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-cyprian-riverview",
+    "name": "St. Cyprian",
+    "town": "Riverview",
+    "region": "Dearborn and Downriver",
+    "address": "13249 Pennsylvania Rd, Riverview, MI 48193",
+    "lat": 42.1844,
+    "lon": -83.1853,
+    "website": "http://www.stcyprian.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-trenton-mi",
+    "name": "St. Joseph",
+    "town": "Trenton, MI",
+    "region": "Dearborn and Downriver",
+    "address": "2565 Third St, Trenton, MI 48183",
+    "lat": 42.143,
+    "lon": -83.1784,
+    "osm": ["way-148379769"],
+    "website": "http://www.stjosephtrenton.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-grosse-ile",
+    "name": "Sacred Heart",
+    "town": "Grosse Ile",
+    "region": "Dearborn and Downriver",
+    "address": "21599 Parke Ln, Grosse Ile, MI 48138",
+    "lat": 42.1508,
+    "lon": -83.1392,
+    "osm": ["way-490578867"],
+    "website": "http://www.sacredheartgi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-woods-woodhaven",
+    "name": "Our Lady of the Woods",
+    "town": "Woodhaven",
+    "region": "Dearborn and Downriver",
+    "address": "21892 Gudith Rd, Woodhaven, MI 48183",
+    "lat": 42.1477,
+    "lon": -83.2517,
+    "website": "https://www.olow.org/",
+    "source": "https://www.olow.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-roch-flat-rock",
+    "name": "St. Roch",
+    "town": "Flat Rock",
+    "region": "Dearborn and Downriver",
+    "address": "25022 Gibraltar Rd, Flat Rock, MI 48134",
+    "lat": 42.0959,
+    "lon": -83.2755,
+    "osm": ["node-353970269"],
+    "website": "https://www.stroch.org/",
+    "source": "https://www.stroch.org/mass-and-confession-time",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-our-lady-of-the-annunciation-rockwood",
+    "name": "St. Mary, Our Lady of the Annunciation",
+    "town": "Rockwood",
+    "region": "Dearborn and Downriver",
+    "address": "32477 Church St, Rockwood, MI 48173",
+    "lat": 42.0705,
+    "lon": -83.2467,
+    "website": "https://www.stmaryannunciation.org/",
+    "source": "https://www.stmaryannunciation.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-aidan-livonia",
+    "name": "St. Aidan",
+    "town": "Livonia",
+    "region": "Livonia and Canton",
+    "address": "17500 Farmington Rd, Livonia, MI 48152",
+    "lat": 42.4159,
+    "lon": -83.3737,
+    "osm": ["way-315133398"],
+    "website": "https://www.saintaidanlivonia.org/",
+    "source": "https://www.saintaidanlivonia.org/schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-colette-livonia",
+    "name": "St. Colette",
+    "town": "Livonia",
+    "region": "Livonia and Canton",
+    "address": "17600 Newburgh Rd, Livonia, MI 48152",
+    "lat": 42.4152,
+    "lon": -83.4111,
+    "website": "https://www.stcolette.net/",
+    "source": "https://www.stcolette.net/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "14:45"
+      }
+    ]
+  },
+  {
+    "id": "st-edith-livonia",
+    "name": "St. Edith",
+    "town": "Livonia",
+    "region": "Livonia and Canton",
+    "address": "15089 Newburgh Rd, Livonia, MI 48154",
+    "lat": 42.3943,
+    "lon": -83.4147,
+    "website": "https://www.stedith.org/",
+    "source": "https://www.stedith.org/our-parish/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "first Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.stedith.org/"
+  },
+  {
+    "id": "st-genevieve-st-maurice-livonia",
+    "name": "St. Genevieve–St. Maurice",
+    "town": "Livonia",
+    "region": "Livonia and Canton",
+    "address": "29015 Jamison St, Livonia, MI 48154",
+    "lat": 42.3942,
+    "lon": -83.3315,
+    "osm": ["way-411181137"],
+    "website": "https://stgenevieve-stmaurice.org/parish/",
+    "source": "https://stgenevieve-stmaurice.org/parish/liturgy-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-the-archangel-livonia",
+    "name": "St. Michael the Archangel",
+    "town": "Livonia",
+    "region": "Livonia and Canton",
+    "address": "11441 Hubbard St, Livonia, MI 48150",
+    "lat": 42.3681,
+    "lon": -83.363,
+    "osm": ["way-448891246"],
+    "website": "https://church.livoniastmichael.org/",
+    "source": "https://church.livoniastmichael.org/apps/pages/index.jsp?uREC_ID=1750923&type=d&pREC_ID=1931850",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-priscilla-livonia",
+    "name": "St. Priscilla",
+    "town": "Livonia",
+    "region": "Livonia and Canton",
+    "address": "19120 Purlingbrook Rd, Livonia, MI 48152",
+    "lat": 42.4287,
+    "lon": -83.3429,
+    "osm": ["way-317186847"],
+    "website": "http://www.saintpriscilla.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-loretto-redford",
+    "name": "Our Lady of Loretto",
+    "town": "Redford",
+    "region": "Livonia and Canton",
+    "address": "17116 Olympia, Redford, MI 48240",
+    "lat": 42.4146,
+    "lon": -83.2947,
+    "osm": ["way-337708674"],
+    "website": "https://www.ourladyoflorettoparish.org/",
+    "source": "https://www.ourladyoflorettoparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-xxiii-redford",
+    "name": "St. John XXIII",
+    "town": "Redford",
+    "region": "Livonia and Canton",
+    "address": "12100 Beech Daly Rd, Redford, MI 48239",
+    "lat": 42.375,
+    "lon": -83.2944,
+    "website": "http://stjohnxxiiiredford.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-valentine-redford",
+    "name": "St. Valentine",
+    "town": "Redford",
+    "region": "Livonia and Canton",
+    "address": "25881 Dow, Redford, MI 48239",
+    "lat": 42.3957,
+    "lon": -83.2969,
+    "osm": ["way-337708684"],
+    "website": "https://stvalentineparish.us/",
+    "source": "https://stvalentineparish.us/contact-us/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-cause-of-our-joy-westland",
+    "name": "St. Mary, Cause of Our Joy",
+    "town": "Westland",
+    "region": "Livonia and Canton",
+    "address": "8200 N Wayne Rd, Westland, MI 48185",
+    "lat": 42.3476,
+    "lon": -83.3847,
+    "website": "https://stmarycooj.org/",
+    "source": "https://stmarycooj.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-richard-westland",
+    "name": "St. Richard",
+    "town": "Westland",
+    "region": "Livonia and Canton",
+    "address": "35851 Cherry Hill Rd, Westland, MI 48186",
+    "lat": 42.3091,
+    "lon": -83.3939,
+    "osm": ["way-529186842"],
+    "website": "https://strichard.aod.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-the-apostle-garden-city",
+    "name": "St. Thomas the Apostle",
+    "town": "Garden City",
+    "region": "Livonia and Canton",
+    "address": "31530 Beechwood St, Garden City, MI 48135",
+    "lat": 42.3267,
+    "lon": -83.3515,
+    "osm": ["way-369092805"],
+    "website": "https://thomastheapostle.org/",
+    "source": "https://thomastheapostle.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-wayne",
+    "name": "St. Mary",
+    "town": "Wayne",
+    "region": "Livonia and Canton",
+    "address": "34530 W Michigan Ave, Wayne, MI 48184",
+    "lat": 42.2817,
+    "lon": -83.3795,
+    "website": "http://www.stmarywayne.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "resurrection-canton-mi",
+    "name": "Resurrection",
+    "town": "Canton, MI",
+    "region": "Livonia and Canton",
+    "address": "48755 Warren Rd, Canton, MI 48187",
+    "lat": 42.3342,
+    "lon": -83.5215,
+    "osm": ["way-331076648"],
+    "website": "https://www.resurrectionparish.net/",
+    "source": "https://www.resurrectionparish.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:15",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-neumann-canton-mi",
+    "name": "St. John Neumann",
+    "town": "Canton, MI",
+    "region": "Livonia and Canton",
+    "address": "44800 Warren Rd, Canton, MI 48187",
+    "lat": 42.3375,
+    "lon": -83.4833,
+    "osm": ["way-1072414968"],
+    "website": "http://www.sjncanton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-a-becket-canton-mi",
+    "name": "St. Thomas à Becket",
+    "town": "Canton, MI",
+    "region": "Livonia and Canton",
+    "address": "555 S Lilley Rd, Canton, MI 48188",
+    "lat": 42.3063,
+    "lon": -83.4569,
+    "website": "http://www.abecket.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-good-counsel-plymouth-mi",
+    "name": "Our Lady of Good Counsel",
+    "town": "Plymouth, MI",
+    "region": "Livonia and Canton",
+    "address": "47650 N Territorial Rd, Plymouth, MI 48170",
+    "lat": 42.3791,
+    "lon": -83.5125,
+    "osm": ["way-330056921"],
+    "website": "http://www.olgcparish.net/",
+    "source": "http://www.olgcparish.net/the-mass",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ],
+    "confessionSource": "http://www.olgcparish.net/"
+  },
+  {
+    "id": "st-kenneth-plymouth-mi",
+    "name": "St. Kenneth",
+    "town": "Plymouth, MI",
+    "region": "Livonia and Canton",
+    "address": "14951 N Haggerty Rd, Plymouth, MI 48170",
+    "lat": 42.3927,
+    "lon": -83.4413,
+    "osm": ["way-670724759"],
+    "website": "http://www.stkenneth.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-victory-northville",
+    "name": "Our Lady of Victory",
+    "town": "Northville",
+    "region": "Livonia and Canton",
+    "address": "133 Orchard Dr, Northville, MI 48167",
+    "lat": 42.4293,
+    "lon": -83.4934,
+    "osm": ["way-373775496"],
+    "website": "http://www.olvnorthville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-kim-northville",
+    "name": "St. Andrew Kim",
+    "town": "Northville",
+    "region": "Livonia and Canton",
+    "address": "21177 Halsted Rd, Northville, MI 48167",
+    "lat": 42.4462,
+    "lon": -83.4153,
+    "website": "https://standrewkimdetroit.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-anthony-belleville",
+    "name": "St. Anthony",
+    "town": "Belleville",
+    "region": "Livonia and Canton",
+    "address": "409 W Columbia Ave, Belleville, MI 48111",
+    "lat": 42.2037,
+    "lon": -83.4913,
+    "osm": ["way-547375417"],
+    "website": "http://stanthonybelleville.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-aloysius-romulus",
+    "name": "St. Aloysius",
+    "town": "Romulus",
+    "region": "Livonia and Canton",
+    "address": "37200 Neville Rd, Romulus, MI 48174",
+    "lat": 42.2196,
+    "lon": -83.4056,
+    "website": "https://www.aodfinder.org/places/st-aloysius-parish-1",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-stephen-new-boston",
+    "name": "St. Stephen",
+    "town": "New Boston",
+    "region": "Livonia and Canton",
+    "address": "18858 Huron River Dr, New Boston, MI 48164",
+    "lat": 42.1661,
+    "lon": -83.4034,
+    "osm": ["way-460527822"],
+    "website": "http://www.ststephennewboston.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-la-salette-berkley",
+    "name": "Our Lady of La Salette",
+    "town": "Berkley",
+    "region": "Southfield and Royal Oak",
+    "address": "2600 Harvard Rd, Berkley, MI 48072",
+    "lat": 42.4923,
+    "lon": -83.1843,
+    "website": "https://www.lasalette-church.org/",
+    "source": "https://www.lasalette-church.org/mass-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "in the activities building chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false,
+        "note": "in the activities building chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-queen-of-martyrs-beverly-hills",
+    "name": "Our Lady Queen of Martyrs",
+    "town": "Beverly Hills",
+    "region": "Southfield and Royal Oak",
+    "address": "32340 Pierce St, Beverly Hills, MI 48025",
+    "lat": 42.5272,
+    "lon": -83.2131,
+    "website": "http://www.olqm-parish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-name-birmingham",
+    "name": "Holy Name",
+    "town": "Birmingham",
+    "region": "Southfield and Royal Oak",
+    "address": "630 Harmon St, Birmingham, MI 48009",
+    "lat": 42.5507,
+    "lon": -83.2214,
+    "osm": ["way-1054383667"],
+    "website": "http://www.hnchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "guardian-angels-clawson",
+    "name": "Guardian Angels",
+    "town": "Clawson",
+    "region": "Southfield and Royal Oak",
+    "address": "581 E 14 Mile Rd, Clawson, MI 48017",
+    "lat": 42.5342,
+    "lon": -83.1387,
+    "osm": ["way-51800874"],
+    "website": "https://guardiana.com/",
+    "source": "https://guardiana.com/mass-times-2/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionSource": "https://guardiana.com/parish-life/worship/"
+  },
+  {
+    "id": "st-justin-st-mary-magdalen-hazel-park",
+    "name": "St. Justin–St. Mary Magdalen",
+    "town": "Hazel Park",
+    "region": "Southfield and Royal Oak",
+    "address": "50 E Annabelle Ave, Hazel Park, MI 48030",
+    "lat": 42.4691,
+    "lon": -83.1035,
+    "osm": ["way-1030744281"],
+    "website": "https://www.aodfinder.org/places/st-justin-st-mary-magdalen-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-vincent-ferrer-madison-heights",
+    "name": "St. Vincent Ferrer",
+    "town": "Madison Heights",
+    "region": "Southfield and Royal Oak",
+    "address": "28353 Herbert St, Madison Heights, MI 48071",
+    "lat": 42.4993,
+    "lon": -83.0961,
+    "osm": ["way-355409766"],
+    "website": "https://stvincentferrer.net/",
+    "source": "https://stvincentferrer.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-mother-of-perpetual-help-oak-park",
+    "name": "Our Mother of Perpetual Help",
+    "town": "Oak Park",
+    "region": "Southfield and Royal Oak",
+    "address": "13500 Oak Park Blvd, Oak Park, MI 48237",
+    "lat": 42.4664,
+    "lon": -83.1813,
+    "osm": ["way-989976715"],
+    "website": "https://www.omoph.org/",
+    "source": "https://www.omoph.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Thursday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "national-shrine-of-the-little-flower-basilica-royal-oak",
+    "name": "National Shrine of the Little Flower Basilica",
+    "town": "Royal Oak",
+    "region": "Southfield and Royal Oak",
+    "address": "2100 W 12 Mile Rd, Royal Oak, MI 48073",
+    "lat": 42.5041,
+    "lon": -83.1708,
+    "osm": ["relation-17370785"],
+    "website": "http://www.shrinechurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-royal-oak",
+    "name": "St. Mary",
+    "town": "Royal Oak",
+    "region": "Southfield and Royal Oak",
+    "address": "730 S Lafayette Ave, Royal Oak, MI 48067",
+    "lat": 42.4836,
+    "lon": -83.1493,
+    "website": "https://www.stmaryroyaloak.com/",
+    "source": "https://www.stmaryroyaloak.com/copy-of-s-c-h-o-o-l",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:30",
+        "end": "20:30"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "07:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.stmaryroyaloak.com/reconciliation"
+  },
+  {
+    "id": "divine-providence-southfield",
+    "name": "Divine Providence",
+    "town": "Southfield",
+    "region": "Southfield and Royal Oak",
+    "address": "25335 W 9 Mile Rd, Southfield, MI 48033",
+    "lat": 42.4564,
+    "lon": -83.2944,
+    "website": "https://divineprovidencechurch.com/",
+    "source": "https://divineprovidencechurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Lithuanian"
+      },
+      {
+        "day": "Friday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Lithuanian"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-albanians-southfield",
+    "name": "Our Lady of Albanians",
+    "town": "Southfield",
+    "region": "Southfield and Royal Oak",
+    "address": "29350 Lahser Rd, Southfield, MI 48034",
+    "lat": 42.5046,
+    "lon": -83.2614,
+    "osm": ["way-1260397543"],
+    "website": "https://www.aodfinder.org/places/our-lady-of-albanians-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "transfiguration-southfield",
+    "name": "Transfiguration",
+    "town": "Southfield",
+    "region": "Southfield and Royal Oak",
+    "address": "25225 Code Rd, Southfield, MI 48033",
+    "lat": 42.4734,
+    "lon": -83.2658,
+    "osm": ["node-14144552564"],
+    "website": "https://www.transfigsfld.org/",
+    "source": "https://www.transfigsfld.org/mass-reconciliation-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "10:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "christ-our-light-troy-mi",
+    "name": "Christ Our Light",
+    "town": "Troy, MI",
+    "region": "Southfield and Royal Oak",
+    "address": "3077 Glouchester Dr, Troy, MI 48084",
+    "lat": 42.5556,
+    "lon": -83.1887,
+    "osm": ["way-421395080"],
+    "website": "https://christourlight.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anastasia-troy-mi",
+    "name": "St. Anastasia",
+    "town": "Troy, MI",
+    "region": "Southfield and Royal Oak",
+    "address": "4571 John R Rd, Troy, MI 48085",
+    "lat": 42.5862,
+    "lon": -83.1119,
+    "osm": ["way-305614515"],
+    "website": "https://www.stanastasia.org/",
+    "source": "https://www.stanastasia.org/worship/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish",
+        "note": "second and fourth Saturdays"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-ann-seton-troy-mi",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Troy, MI",
+    "region": "Southfield and Royal Oak",
+    "address": "280 E Square Lake Rd, Troy, MI 48085",
+    "lat": 42.6058,
+    "lon": -83.1454,
+    "osm": ["way-1056393691"],
+    "website": "http://www.saintliz.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lucy-croatian-troy-mi",
+    "name": "St. Lucy (Croatian)",
+    "town": "Troy, MI",
+    "region": "Southfield and Royal Oak",
+    "address": "200 E Wattles Rd, Troy, MI 48085",
+    "lat": 42.5765,
+    "lon": -83.1447,
+    "osm": ["way-762664705"],
+    "website": "https://www.aodfinder.org/places/st-lucy-parish-croatian-american",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-thomas-more-troy-mi",
+    "name": "St. Thomas More",
+    "town": "Troy, MI",
+    "region": "Southfield and Royal Oak",
+    "address": "4580 Adams Rd, Troy, MI 48098",
+    "lat": 42.583,
+    "lon": -83.2052,
+    "osm": ["way-630968201"],
+    "website": "http://stthomasmoretroy.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-sorrows-farmington-mi",
+    "name": "Our Lady of Sorrows",
+    "town": "Farmington, MI",
+    "region": "Farmington and Novi",
+    "address": "23815 Power Rd, Farmington, MI 48336",
+    "lat": 42.4661,
+    "lon": -83.3682,
+    "osm": ["relation-3211352"],
+    "website": "https://church.olsorrows.com/",
+    "source": "https://church.olsorrows.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-gerald-farmington-mi",
+    "name": "St. Gerald",
+    "town": "Farmington, MI",
+    "region": "Farmington and Novi",
+    "address": "21300 Farmington Rd, Farmington, MI 48336",
+    "lat": 42.4473,
+    "lon": -83.3756,
+    "website": "https://stgeraldparish.org/",
+    "source": "https://stgeraldparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:15",
+        "vigil": false,
+        "note": "first Saturday, September to May"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-fabian-farmington-hills",
+    "name": "St. Fabian",
+    "town": "Farmington Hills",
+    "region": "Farmington and Novi",
+    "address": "32200 W 12 Mile Rd, Farmington Hills, MI 48334",
+    "lat": 42.4996,
+    "lon": -83.366,
+    "osm": ["way-262798270"],
+    "website": "http://www.stfabian.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-novi",
+    "name": "Holy Family",
+    "town": "Novi",
+    "region": "Farmington and Novi",
+    "address": "24505 Meadowbrook Rd, Novi, MI 48375",
+    "lat": 42.4704,
+    "lon": -83.4567,
+    "osm": ["node-538774797"],
+    "website": "http://www.holyfamilynovi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-novi",
+    "name": "St. James",
+    "town": "Novi",
+    "region": "Farmington and Novi",
+    "address": "46325 W 10 Mile Rd, Novi, MI 48374",
+    "lat": 42.4647,
+    "lon": -83.5034,
+    "osm": ["way-569428937"],
+    "website": "https://stjamesnovi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-south-lyon",
+    "name": "St. Joseph",
+    "town": "South Lyon",
+    "region": "Farmington and Novi",
+    "address": "830 S Lafayette St, South Lyon, MI 48178",
+    "lat": 42.4521,
+    "lon": -83.6519,
+    "osm": ["way-1036894777"],
+    "website": "http://www.stjcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-william-walled-lake",
+    "name": "St. William",
+    "town": "Walled Lake",
+    "region": "Farmington and Novi",
+    "address": "531 Common St, Walled Lake, MI 48390",
+    "lat": 42.5353,
+    "lon": -83.4845,
+    "osm": ["way-544926648"],
+    "website": "https://www.stwilliam.com/",
+    "source": "https://www.stwilliam.com/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "prince-of-peace-west-bloomfield",
+    "name": "Prince of Peace",
+    "town": "West Bloomfield",
+    "region": "Farmington and Novi",
+    "address": "4300 Walnut Lake Rd, West Bloomfield, MI 48323",
+    "lat": 42.5589,
+    "lon": -83.3674,
+    "osm": ["way-155533100"],
+    "website": "http://www.princeofpeacecatholic.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-refuge-orchard-lake",
+    "name": "Our Lady of Refuge",
+    "town": "Orchard Lake",
+    "region": "Farmington and Novi",
+    "address": "3725 Erie Dr, Orchard Lake, MI 48324",
+    "lat": 42.5976,
+    "lon": -83.357,
+    "website": "http://www.olorcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-our-lady-of-the-snows-milford-mi",
+    "name": "St. Mary, Our Lady of the Snows",
+    "town": "Milford, MI",
+    "region": "Farmington and Novi",
+    "address": "1955 E Commerce Rd, Milford, MI 48381",
+    "lat": 42.5963,
+    "lon": -83.5787,
+    "website": "https://www.stmarymilfordmi.org/",
+    "source": "https://www.stmarymilfordmi.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "church-of-the-holy-spirit-highland-mi",
+    "name": "Church of the Holy Spirit",
+    "town": "Highland, MI",
+    "region": "Farmington and Novi",
+    "address": "3700 Harvey Lake Rd, Highland, MI 48356",
+    "lat": 42.6735,
+    "lon": -83.6042,
+    "website": "https://www.holyspirithighland.com/",
+    "source": "https://www.holyspirithighland.com/mass-times-popup",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-white-lake",
+    "name": "St. Patrick",
+    "town": "White Lake",
+    "region": "Farmington and Novi",
+    "address": "9086 Hutchins St, White Lake, MI 48386",
+    "lat": 42.6293,
+    "lon": -83.4631,
+    "osm": ["way-1019693399"],
+    "website": "http://www.stpatrickwhitelake.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-chapel-and-shrine-pontiac",
+    "name": "St. Joseph Chapel and Shrine",
+    "town": "Pontiac",
+    "region": "Pontiac and Rochester",
+    "address": "400 South Blvd W, Pontiac, MI 48341",
+    "lat": 42.6195,
+    "lon": -83.294,
+    "website": "https://terrasanctaministries.net/",
+    "source": "https://terrasanctaministries.net/schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "third Monday"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "11:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-auburn-hills",
+    "name": "Sacred Heart",
+    "town": "Auburn Hills",
+    "region": "Pontiac and Rochester",
+    "address": "3400 S Adams Rd, Auburn Hills, MI 48326",
+    "lat": 42.6286,
+    "lon": -83.2102,
+    "osm": ["way-1335102646"],
+    "website": "http://www.esacredheart.org/",
+    "source": "http://www.esacredheart.org/mass-schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionSource": "http://www.esacredheart.org/",
+    "note": "On Wednesday and Thursday the 9:00 AM Mass is at St. Thomas More, Troy"
+  },
+  {
+    "id": "st-john-fisher-auburn-hills",
+    "name": "St. John Fisher",
+    "town": "Auburn Hills",
+    "region": "Pontiac and Rochester",
+    "address": "3665 Walton Blvd, Auburn Hills, MI 48326",
+    "lat": 42.6798,
+    "lon": -83.2189,
+    "website": "https://www.grizzlycatholic.org/",
+    "source": "https://www.grizzlycatholic.org/worship-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30"
+      }
+    ],
+    "confessionSource": "https://www.grizzlycatholic.org/"
+  },
+  {
+    "id": "st-hugo-of-the-hills-bloomfield-hills",
+    "name": "St. Hugo of the Hills",
+    "town": "Bloomfield Hills",
+    "region": "Pontiac and Rochester",
+    "address": "2215 Opdyke Rd, Bloomfield Hills, MI 48304",
+    "lat": 42.5938,
+    "lon": -83.2486,
+    "osm": ["way-512989220"],
+    "website": "https://www.sthugo.org/",
+    "source": "https://www.sthugo.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:10",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:45",
+        "end": "18:45",
+        "note": "first Tuesday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also on weekdays around the 6:10 AM Mass"
+  },
+  {
+    "id": "st-owen-bloomfield-hills",
+    "name": "St. Owen",
+    "town": "Bloomfield Hills",
+    "region": "Pontiac and Rochester",
+    "address": "6869 Franklin Rd, Bloomfield Hills, MI 48301",
+    "lat": 42.5391,
+    "lon": -83.3016,
+    "website": "http://www.stowen.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-regis-bloomfield-hills",
+    "name": "St. Regis",
+    "town": "Bloomfield Hills",
+    "region": "Pontiac and Rochester",
+    "address": "3695 Lincoln Rd, Bloomfield Hills, MI 48301",
+    "lat": 42.5366,
+    "lon": -83.2633,
+    "website": "https://stregis.org/",
+    "source": "https://stregis.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-daniel-clarkston",
+    "name": "St. Daniel",
+    "town": "Clarkston",
+    "region": "Pontiac and Rochester",
+    "address": "7010 Valley Park Dr, Clarkston, MI 48346",
+    "lat": 42.7402,
+    "lon": -83.4247,
+    "osm": ["way-638332526"],
+    "website": "http://www.stdanielclarkston.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rita-holly",
+    "name": "St. Rita",
+    "town": "Holly",
+    "region": "Pontiac and Rochester",
+    "address": "309 E Maple St, Holly, MI 48442",
+    "lat": 42.7917,
+    "lon": -83.6249,
+    "osm": ["way-1029614002"],
+    "website": "https://www.stritaholly.org/",
+    "source": "https://www.stritaholly.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass"
+  },
+  {
+    "id": "christ-the-redeemer-lake-orion",
+    "name": "Christ the Redeemer",
+    "town": "Lake Orion",
+    "region": "Pontiac and Rochester",
+    "address": "2700 Waldon Rd, Lake Orion, MI 48360",
+    "lat": 42.7371,
+    "lon": -83.2969,
+    "osm": ["way-1013061235"],
+    "website": "https://www.ctredeemer.org/",
+    "source": "https://www.ctredeemer.org/mass-schedulec5adba80",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-lake-orion",
+    "name": "St. Joseph",
+    "town": "Lake Orion",
+    "region": "Pontiac and Rochester",
+    "address": "715 N Lapeer Rd, Lake Orion, MI 48362",
+    "lat": 42.7926,
+    "lon": -83.2488,
+    "osm": ["way-1013724067"],
+    "website": "http://www.stjoelo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anne-ortonville",
+    "name": "St. Anne",
+    "town": "Ortonville",
+    "region": "Pontiac and Rochester",
+    "address": "825 S Ortonville Rd, Ortonville, MI 48462",
+    "lat": 42.8391,
+    "lon": -83.4468,
+    "website": "http://www.churchofstanne.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-rochester-mi",
+    "name": "St. Andrew",
+    "town": "Rochester, MI",
+    "region": "Pontiac and Rochester",
+    "address": "1400 Inglewood Ave, Rochester, MI 48307",
+    "lat": 42.6921,
+    "lon": -83.1269,
+    "website": "https://standrewchurch.org/",
+    "source": "https://standrewchurch.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-irenaeus-rochester-hills",
+    "name": "St. Irenaeus",
+    "town": "Rochester Hills",
+    "region": "Pontiac and Rochester",
+    "address": "771 Old Perch Rd, Rochester Hills, MI 48309",
+    "lat": 42.6691,
+    "lon": -83.1713,
+    "osm": ["way-706256393"],
+    "website": "https://stirenaeus.org/",
+    "source": "https://stirenaeus.org/worship/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://stirenaeus.org/sacraments/"
+  },
+  {
+    "id": "st-mary-of-the-hills-rochester-hills",
+    "name": "St. Mary of the Hills",
+    "town": "Rochester Hills",
+    "region": "Pontiac and Rochester",
+    "address": "2675 John R Rd, Rochester Hills, MI 48307",
+    "lat": 42.6425,
+    "lon": -83.1105,
+    "osm": ["node-5521787354"],
+    "website": "http://www.smoth.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-albanian-rochester-hills",
+    "name": "St. Paul (Albanian)",
+    "town": "Rochester Hills",
+    "region": "Pontiac and Rochester",
+    "address": "525 W Auburn Rd, Rochester Hills, MI 48307",
+    "lat": 42.6348,
+    "lon": -83.1431,
+    "osm": ["way-1252137738"],
+    "website": "https://stpaulalbaniancatholicchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-lakes-waterford",
+    "name": "Our Lady of the Lakes",
+    "town": "Waterford",
+    "region": "Pontiac and Rochester",
+    "address": "5481 Dixie Hwy, Waterford, MI 48329",
+    "lat": 42.6987,
+    "lon": -83.399,
+    "osm": ["way-889786733"],
+    "website": "http://ollwaterford.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-benedict-waterford",
+    "name": "St. Benedict",
+    "town": "Waterford",
+    "region": "Pontiac and Rochester",
+    "address": "80 S Lynn St, Waterford, MI 48328",
+    "lat": 42.6341,
+    "lon": -83.3362,
+    "osm": ["way-1004695047"],
+    "website": "https://www.stbencc.org/",
+    "source": "https://www.stbencc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-perpetua-waterford",
+    "name": "St. Perpetua",
+    "town": "Waterford",
+    "region": "Pontiac and Rochester",
+    "address": "134 Airport Rd, Waterford, MI 48327",
+    "lat": 42.6478,
+    "lon": -83.4044,
+    "osm": ["node-353970091"],
+    "website": "http://www.stperpetuaparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-our-lady-queen-of-families-center-line",
+    "name": "St. Mary, Our Lady Queen of Families",
+    "town": "Center Line",
+    "region": "Warren and Sterling Heights",
+    "address": "8075 Ritter St, Center Line, MI 48015",
+    "lat": 42.4803,
+    "lon": -83.0266,
+    "osm": ["way-740027808"],
+    "website": "https://www.ourladyqueenoffamilies.net/",
+    "source": "https://www.ourladyqueenoffamilies.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-louis-clinton-township",
+    "name": "St. Louis",
+    "town": "Clinton Township",
+    "region": "Warren and Sterling Heights",
+    "address": "24415 Crocker Blvd, Clinton Township, MI 48036",
+    "lat": 42.5853,
+    "lon": -82.8646,
+    "website": "https://www.stlouisclintontownship.com/",
+    "source": "https://www.stlouisclintontownship.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "san-francesco-clinton-township",
+    "name": "San Francesco",
+    "town": "Clinton Township",
+    "region": "Warren and Sterling Heights",
+    "address": "22870 S Nunneley Rd, Clinton Township, MI 48035",
+    "lat": 42.5692,
+    "lon": -82.8861,
+    "website": "https://www.aodfinder.org/places/san-francesco-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-of-tarsus-clinton-township",
+    "name": "St. Paul of Tarsus",
+    "town": "Clinton Township",
+    "region": "Warren and Sterling Heights",
+    "address": "41300 Romeo Plank Rd, Clinton Township, MI 48038",
+    "lat": 42.6012,
+    "lon": -82.9313,
+    "website": "https://spotcatholic.org/",
+    "source": "https://spotcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ronald-clinton-township",
+    "name": "St. Ronald",
+    "town": "Clinton Township",
+    "region": "Warren and Sterling Heights",
+    "address": "17701 15 Mile Rd, Clinton Township, MI 48035",
+    "lat": 42.5547,
+    "lon": -82.9396,
+    "website": "https://www.stronald.com/",
+    "source": "https://www.stronald.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-thecla-clinton-township",
+    "name": "St. Thecla",
+    "town": "Clinton Township",
+    "region": "Warren and Sterling Heights",
+    "address": "20740 S Nunneley Rd, Clinton Township, MI 48035",
+    "lat": 42.568,
+    "lon": -82.9102,
+    "website": "https://stthecla.com/",
+    "source": "https://stthecla.com/mass-times-adoration/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-basil-the-great-eastpointe",
+    "name": "St. Basil the Great",
+    "town": "Eastpointe",
+    "region": "Warren and Sterling Heights",
+    "address": "22851 Lexington Ave, Eastpointe, MI 48021",
+    "lat": 42.4673,
+    "lon": -82.9353,
+    "website": "https://www.stbasileastpointe.com/",
+    "source": "https://www.stbasileastpointe.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Monday",
+        "start": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-veronica-eastpointe",
+    "name": "St. Veronica",
+    "town": "Eastpointe",
+    "region": "Warren and Sterling Heights",
+    "address": "21440 Universal Ave, Eastpointe, MI 48021",
+    "lat": 42.4565,
+    "lon": -82.9586,
+    "osm": ["way-391970469"],
+    "website": "https://stveronica.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-hubert-harrison-township",
+    "name": "St. Hubert",
+    "town": "Harrison Township",
+    "region": "Warren and Sterling Heights",
+    "address": "38775 Prentiss St, Harrison Township, MI 48045",
+    "lat": 42.5818,
+    "lon": -82.816,
+    "osm": ["way-1277856733"],
+    "website": "http://www.sthubertchurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-mount-clemens",
+    "name": "St. Peter",
+    "town": "Mount Clemens",
+    "region": "Warren and Sterling Heights",
+    "address": "110 New St, Mount Clemens, MI 48043",
+    "lat": 42.601,
+    "lon": -82.8794,
+    "website": "http://www.stpetermtclemens.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-innocents-st-barnabas-roseville",
+    "name": "Holy Innocents–St. Barnabas",
+    "town": "Roseville",
+    "region": "Warren and Sterling Heights",
+    "address": "26100 Ridgemont St, Roseville, MI 48066",
+    "lat": 42.4885,
+    "lon": -82.9531,
+    "website": "https://www.hisbparish.us/",
+    "source": "https://www.hisbparish.us/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-pio-of-pietrelcina-roseville",
+    "name": "St. Pio of Pietrelcina",
+    "town": "Roseville",
+    "region": "Warren and Sterling Heights",
+    "address": "18720 E 13 Mile Rd, Roseville, MI 48066",
+    "lat": 42.5228,
+    "lon": -82.9299,
+    "osm": ["node-353965285"],
+    "website": "http://stpioparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-czestochowa-sterling-heights",
+    "name": "Our Lady of Czestochowa",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "3100 18 Mile Rd, Sterling Heights, MI 48314",
+    "lat": 42.5922,
+    "lon": -83.0792,
+    "website": "https://www.parisholc.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "ss-cyril-and-methodius-sterling-heights",
+    "name": "SS. Cyril and Methodius",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "41233 Ryan Rd, Sterling Heights, MI 48314",
+    "lat": 42.5953,
+    "lon": -83.0721,
+    "osm": ["way-487228646"],
+    "website": "https://saintcyrils.church/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-blase-sterling-heights",
+    "name": "St. Blase",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "12151 15 Mile Rd, Sterling Heights, MI 48312",
+    "lat": 42.5525,
+    "lon": -83.0051,
+    "osm": ["way-1252046366"],
+    "website": "https://stblase.org/",
+    "source": "https://stblase.org/mass-liturgy-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-ephrem-sterling-heights",
+    "name": "St. Ephrem",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "38900 Dodge Park Rd, Sterling Heights, MI 48312",
+    "lat": 42.5805,
+    "lon": -83.0099,
+    "osm": ["way-1273399225"],
+    "website": "http://www.saintephremchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jane-frances-de-chantal-sterling-heights",
+    "name": "St. Jane Frances de Chantal",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "38750 Ryan Rd, Sterling Heights, MI 48310",
+    "lat": 42.5772,
+    "lon": -83.0693,
+    "osm": ["way-575356041"],
+    "website": "https://www.sjfparish.org/",
+    "source": "https://www.sjfparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-malachy-sterling-heights",
+    "name": "St. Malachy",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "14115 14 Mile Rd, Sterling Heights, MI 48312",
+    "lat": 42.5388,
+    "lon": -82.9825,
+    "osm": ["way-771767405"],
+    "website": "https://saintmalachychurch.org/",
+    "source": "https://saintmalachychurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-matthias-sterling-heights",
+    "name": "St. Matthias",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "12311 19 Mile Rd, Sterling Heights, MI 48313",
+    "lat": 42.6107,
+    "lon": -83.0051,
+    "osm": ["way-1347819968"],
+    "website": "https://stmatthiascatholicchurch.com/",
+    "source": "https://stmatthiascatholicchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-sterling-heights",
+    "name": "St. Michael",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "40501 Hayes Rd, Sterling Heights, MI 48313",
+    "lat": 42.5941,
+    "lon": -82.9729,
+    "website": "https://stmichaelcc.org/",
+    "source": "https://stmichaelcc.org/about-us/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-rene-goupil-sterling-heights",
+    "name": "St. Rene Goupil",
+    "town": "Sterling Heights",
+    "region": "Warren and Sterling Heights",
+    "address": "35955 Ryan Rd, Sterling Heights, MI 48310",
+    "lat": 42.5567,
+    "lon": -83.0704,
+    "osm": ["way-371413404"],
+    "website": "https://strene.org/",
+    "source": "https://strene.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-lawrence-utica",
+    "name": "St. Lawrence",
+    "town": "Utica",
+    "region": "Warren and Sterling Heights",
+    "address": "44633 Utica Rd, Utica, MI 48317",
+    "lat": 42.6216,
+    "lon": -83.0396,
+    "osm": ["way-1338663657"],
+    "website": "http://www.stlawrenceparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-grace-vietnamese-warren-mi",
+    "name": "Our Lady of Grace (Vietnamese)",
+    "town": "Warren, MI",
+    "region": "Warren and Sterling Heights",
+    "address": "26256 Ryan Rd, Warren, MI 48091",
+    "lat": 42.4861,
+    "lon": -83.0661,
+    "osm": ["way-740572306"],
+    "website": "https://www.aodfinder.org/places/our-lady-of-grace-vietnamese-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anne-warren-mi",
+    "name": "St. Anne",
+    "town": "Warren, MI",
+    "region": "Warren and Sterling Heights",
+    "address": "32000 Mound Rd, Warren, MI 48092",
+    "lat": 42.5303,
+    "lon": -83.0469,
+    "osm": ["way-822791090"],
+    "website": "http://www.st-anne.net/parish/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-faustina-warren-mi",
+    "name": "St. Faustina",
+    "town": "Warren, MI",
+    "region": "Warren and Sterling Heights",
+    "address": "14025 E 12 Mile Rd, Warren, MI 48088",
+    "lat": 42.5091,
+    "lon": -82.9814,
+    "website": "http://stfaustinawarren.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-louise-de-marillac-warren-mi",
+    "name": "St. Louise de Marillac",
+    "town": "Warren, MI",
+    "region": "Warren and Sterling Heights",
+    "address": "2500 E 12 Mile Rd, Warren, MI 48092",
+    "lat": 42.5049,
+    "lon": -83.0791,
+    "osm": ["way-767749888"],
+    "website": "https://www.stldm.org/",
+    "source": "https://www.stldm.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:45",
+        "end": "10:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mark-warren-mi",
+    "name": "St. Mark",
+    "town": "Warren, MI",
+    "region": "Warren and Sterling Heights",
+    "address": "4401 Bart Ave, Warren, MI 48091",
+    "lat": 42.4664,
+    "lon": -83.0614,
+    "osm": ["way-981318435"],
+    "website": "http://stmarkparishwarren.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martin-de-porres-warren-mi",
+    "name": "St. Martin de Porres",
+    "town": "Warren, MI",
+    "region": "Warren and Sterling Heights",
+    "address": "31555 Hoover Rd, Warren, MI 48093",
+    "lat": 42.5259,
+    "lon": -83.0088,
+    "website": "https://smdeporres.com/",
+    "source": "https://smdeporres.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-mystical-rose-armada",
+    "name": "St. Mary Mystical Rose",
+    "town": "Armada",
+    "region": "Shelby Township and Romeo",
+    "address": "24040 Armada Ridge Rd, Armada, MI 48005",
+    "lat": 42.8443,
+    "lon": -82.8741,
+    "website": "http://www.stmarymysticalrose.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-isidore-macomb-township",
+    "name": "St. Isidore",
+    "town": "Macomb Township",
+    "region": "Shelby Township and Romeo",
+    "address": "18201 23 Mile Rd, Macomb, MI 48042",
+    "lat": 42.6727,
+    "lon": -82.9426,
+    "website": "https://stisidore.church/",
+    "source": "https://stisidore.church/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-memphis",
+    "name": "Holy Family",
+    "town": "Memphis",
+    "region": "Shelby Township and Romeo",
+    "address": "79780 Main St, Memphis, MI 48041",
+    "lat": 42.8879,
+    "lon": -82.7678,
+    "website": "http://holyfamily-online.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-queen-of-creation-new-baltimore",
+    "name": "St. Mary Queen of Creation",
+    "town": "New Baltimore",
+    "region": "Shelby Township and Romeo",
+    "address": "50931 Maria St, New Baltimore, MI 48047",
+    "lat": 42.6791,
+    "lon": -82.7367,
+    "website": "https://www.smqoc.com/",
+    "source": "https://www.smqoc.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-st-maximilian-kolbe-ray-township",
+    "name": "St. Francis of Assisi–St. Maximilian Kolbe",
+    "town": "Ray Township",
+    "region": "Shelby Township and Romeo",
+    "address": "62811 New Haven Rd, Ray, MI 48096",
+    "lat": 42.76,
+    "lon": -82.878,
+    "website": "https://sfsm.church/",
+    "source": "https://sfsm.church/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "note": "first and third Tuesdays"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "Also after the Tuesday morning Mass"
+  },
+  {
+    "id": "st-augustine-richmond-mi",
+    "name": "St. Augustine",
+    "town": "Richmond, MI",
+    "region": "Shelby Township and Romeo",
+    "address": "68035 S Main St, Richmond, MI 48062",
+    "lat": 42.802,
+    "lon": -82.7489,
+    "website": "http://www.staugustinecatholicparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clement-of-rome-romeo",
+    "name": "St. Clement of Rome",
+    "town": "Romeo",
+    "region": "Shelby Township and Romeo",
+    "address": "343 S Main St, Romeo, MI 48065",
+    "lat": 42.7958,
+    "lon": -83.0121,
+    "website": "https://www.stclementromeo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-vianney-shelby-township",
+    "name": "St. John Vianney",
+    "town": "Shelby Township",
+    "region": "Shelby Township and Romeo",
+    "address": "54045 Schoenherr Rd, Shelby Township, MI 48315",
+    "lat": 42.6926,
+    "lon": -82.9965,
+    "website": "https://sjvshelby.org/",
+    "source": "https://sjvshelby.org/times-and-location/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-kieran-shelby-township",
+    "name": "St. Kieran",
+    "town": "Shelby Township",
+    "region": "Shelby Township and Romeo",
+    "address": "53600 Mound Rd, Shelby Township, MI 48316",
+    "lat": 42.6881,
+    "lon": -83.0525,
+    "website": "http://www.stkieran.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-therese-of-lisieux-shelby-township",
+    "name": "St. Therese of Lisieux",
+    "town": "Shelby Township",
+    "region": "Shelby Township and Romeo",
+    "address": "48115 Schoenherr Rd, Shelby Township, MI 48315",
+    "lat": 42.6492,
+    "lon": -82.9948,
+    "website": "https://stol.church/",
+    "source": "https://stol.church/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "ss-john-and-paul-washington-township",
+    "name": "SS. John and Paul",
+    "town": "Washington Township",
+    "region": "Shelby Township and Romeo",
+    "address": "7777 28 Mile Rd, Washington, MI 48094",
+    "lat": 42.7438,
+    "lon": -83.0394,
+    "osm": ["node-5035817518"],
+    "website": "https://ssjohnandpaul.org/",
+    "source": "https://ssjohnandpaul.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-port-huron",
+    "name": "St. Mary",
+    "town": "Port Huron",
+    "region": "Port Huron and Lapeer",
+    "address": "1505 Ballentine St, Port Huron, MI 48060",
+    "lat": 43.009,
+    "lon": -82.4381,
+    "website": "https://www.stmaryporthuron.com/",
+    "source": "https://www.stmaryporthuron.com/sacraments",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:45",
+        "end": "09:30"
+      },
+      {
+        "day": "Friday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "first Friday, except in Lent"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "note": "There are no weekday Masses until January 22, 2027"
+  },
+  {
+    "id": "holy-trinity-port-huron",
+    "name": "Holy Trinity",
+    "town": "Port Huron",
+    "region": "Port Huron and Lapeer",
+    "address": "325 32nd St, Port Huron, MI 48060",
+    "lat": 42.9803,
+    "lon": -82.4617,
+    "website": "https://holytrinityph.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-christopher-marysville-mi",
+    "name": "St. Christopher",
+    "town": "Marysville, MI",
+    "region": "Port Huron and Lapeer",
+    "address": "1000 Michigan Ave, Marysville, MI 48040",
+    "lat": 42.9157,
+    "lon": -82.4807,
+    "website": "https://www.stchrismi.org/",
+    "source": "https://www.stchrismi.org/welcome/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-edward-on-the-lake-lakeport",
+    "name": "St. Edward on the Lake",
+    "town": "Lakeport",
+    "region": "Port Huron and Lapeer",
+    "address": "6945 Lakeshore Rd, Lakeport, MI 48059",
+    "lat": 43.1109,
+    "lon": -82.4911,
+    "website": "https://www.stedwardonthelake.org/",
+    "source": "https://www.stedwardonthelake.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:30"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "18:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-st-clair",
+    "name": "St. Mary",
+    "town": "St. Clair",
+    "region": "Port Huron and Lapeer",
+    "address": "415 N 6th St, St. Clair, MI 48079",
+    "lat": 42.8273,
+    "lon": -82.4929,
+    "website": "https://www.stmarystclair.com/",
+    "source": "https://www.stmarystclair.com/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "not on the first Tuesday"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:45"
+      }
+    ],
+    "confessionSource": "https://www.stmarystclair.com/"
+  },
+  {
+    "id": "holy-cross-marine-city",
+    "name": "Holy Cross",
+    "town": "Marine City",
+    "region": "Port Huron and Lapeer",
+    "address": "610 S Water St, Marine City, MI 48039",
+    "lat": 42.7133,
+    "lon": -82.4946,
+    "osm": ["way-863108915"],
+    "website": "http://ourladyontheriver.net/",
+    "source": "http://ourladyontheriver.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Fridays after the 9:00 AM Mass"
+  },
+  {
+    "id": "st-catherine-of-alexandria-algonac",
+    "name": "St. Catherine of Alexandria",
+    "town": "Algonac",
+    "region": "Port Huron and Lapeer",
+    "address": "1103 Washington St, Algonac, MI 48001",
+    "lat": 42.6191,
+    "lon": -82.5332,
+    "website": "http://ourladyontheriver.net/",
+    "source": "http://ourladyontheriver.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mark-chapel-harsens-island",
+    "name": "St. Mark Chapel",
+    "town": "Harsens Island",
+    "region": "Port Huron and Lapeer",
+    "address": "4200 Green Dr, Harsens Island, MI 48028",
+    "lat": 42.5738,
+    "lon": -82.5767,
+    "website": "http://ourladyontheriver.net/",
+    "source": "http://ourladyontheriver.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-ira-township",
+    "name": "Immaculate Conception",
+    "town": "Ira Township",
+    "region": "Port Huron and Lapeer",
+    "address": "9764 Dixie Hwy, Ira, MI 48023",
+    "lat": 42.6917,
+    "lon": -82.6884,
+    "website": "https://www.iccatholic.org/",
+    "source": "https://www.iccatholic.org/hours-and-information",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "third Monday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "a Liturgy of the Word in summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mount-carmel-emmett",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Emmett",
+    "region": "Port Huron and Lapeer",
+    "address": "10828 Brandon Rd, Emmett, MI 48022",
+    "lat": 42.9931,
+    "lon": -82.7647,
+    "website": "https://stjohnallenton.com/",
+    "source": "https://stjohnallenton.com/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-allenton",
+    "name": "St. John the Evangelist",
+    "town": "Allenton",
+    "region": "Port Huron and Lapeer",
+    "address": "872 Capac Rd, Allenton, MI 48002",
+    "lat": 42.9204,
+    "lon": -82.9471,
+    "osm": ["way-543612917"],
+    "website": "https://stjohnallenton.com/",
+    "source": "https://stjohnallenton.com/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-yale",
+    "name": "Sacred Heart",
+    "town": "Yale",
+    "region": "Port Huron and Lapeer",
+    "address": "310 N Main St, Yale, MI 48097",
+    "lat": 43.134,
+    "lon": -82.798,
+    "website": "https://stjohnallenton.com/",
+    "source": "https://stjohnallenton.com/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-mission-brown-city",
+    "name": "Sacred Heart Mission",
+    "town": "Brown City",
+    "region": "Port Huron and Lapeer",
+    "address": "7090 Cade Rd, Brown City, MI 48416",
+    "lat": 43.2105,
+    "lon": -83.0004,
+    "website": "http://www.sspeterpaulnb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-cornelius-dryden",
+    "name": "St. Cornelius",
+    "town": "Dryden",
+    "region": "Port Huron and Lapeer",
+    "address": "3834 N Mill Rd, Dryden, MI 48428",
+    "lat": 42.9491,
+    "lon": -83.1263,
+    "osm": ["node-1616332117"],
+    "website": "https://www.aodfinder.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-imlay-city",
+    "name": "Sacred Heart",
+    "town": "Imlay City",
+    "region": "Port Huron and Lapeer",
+    "address": "700 Maple Vista St, Imlay City, MI 48444",
+    "lat": 43.0166,
+    "lon": -83.08,
+    "osm": ["way-755351069"],
+    "website": "https://www.imlaysacredheart.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-lapeer",
+    "name": "Immaculate Conception",
+    "town": "Lapeer",
+    "region": "Port Huron and Lapeer",
+    "address": "814 W Nepessing St, Lapeer, MI 48446",
+    "lat": 43.052,
+    "lon": -83.3173,
+    "osm": ["way-473424531"],
+    "website": "https://www.lapeercatholic.org/",
+    "source": "https://www.lapeercatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "20:00",
+        "note": "first Wednesday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:15",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also after the 9:00 AM Mass on Tuesday and Wednesday"
+  },
+  {
+    "id": "ss-peter-and-paul-north-branch",
+    "name": "SS. Peter and Paul",
+    "town": "North Branch",
+    "region": "Port Huron and Lapeer",
+    "address": "6645 Washington St, North Branch, MI 48461",
+    "lat": 43.2278,
+    "lon": -83.1909,
+    "website": "http://www.sspeterpaulnb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-burnside-north-branch",
+    "name": "St. Mary Burnside",
+    "town": "North Branch",
+    "region": "Port Huron and Lapeer",
+    "address": "5622 Summers Rd, North Branch, MI 48461",
+    "lat": 43.1988,
+    "lon": -83.116,
+    "website": "http://www.sspeterpaulnb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-monroe-mi",
+    "name": "St. John the Baptist",
+    "town": "Monroe, MI",
+    "region": "Monroe County",
+    "address": "511 S Monroe St, Monroe, MI 48161",
+    "lat": 41.912,
+    "lon": -83.401,
+    "osm": ["node-354043597"],
+    "website": "http://www.stjohnmonroe.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-monroe-mi",
+    "name": "St. Mary",
+    "town": "Monroe, MI",
+    "region": "Monroe County",
+    "address": "127 N Monroe St, Monroe, MI 48162",
+    "lat": 41.9188,
+    "lon": -83.3967,
+    "osm": ["way-225195216"],
+    "website": "https://stmarymonroe.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-the-archangel-monroe-mi",
+    "name": "St. Michael the Archangel",
+    "town": "Monroe, MI",
+    "region": "Monroe County",
+    "address": "502 W Front St, Monroe, MI 48161",
+    "lat": 41.918,
+    "lon": -83.4048,
+    "osm": ["way-833019780"],
+    "website": "https://www.stmichaelmonroe.com/",
+    "source": "https://www.stmichaelmonroe.com/contact-us.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:20"
+      }
+    ]
+  },
+  {
+    "id": "st-anne-monroe-mi",
+    "name": "St. Anne",
+    "town": "Monroe, MI",
+    "region": "Monroe County",
+    "address": "2420 N Dixie Hwy, Monroe, MI 48162",
+    "lat": 41.9339,
+    "lon": -83.3341,
+    "osm": ["way-341946958"],
+    "website": "http://stcharlesnewport.org/",
+    "source": "http://stcharlesnewport.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "not on the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-charles-borromeo-newport-mi",
+    "name": "St. Charles Borromeo",
+    "town": "Newport, MI",
+    "region": "Monroe County",
+    "address": "8033 N Dixie Hwy, Newport, MI 48166",
+    "lat": 41.9947,
+    "lon": -83.2874,
+    "osm": ["way-854937627"],
+    "website": "http://stcharlesnewport.org/",
+    "source": "http://stcharlesnewport.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "divine-grace-carleton",
+    "name": "Divine Grace",
+    "town": "Carleton",
+    "region": "Monroe County",
+    "address": "2996 W Labo Rd, Carleton, MI 48117",
+    "lat": 42.0251,
+    "lon": -83.4186,
+    "osm": ["way-395182276"],
+    "website": "https://www.divinegraceparish.com/",
+    "source": "https://www.divinegraceparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "divine-grace-st-joseph-church-maybee",
+    "name": "Divine Grace (St. Joseph Church)",
+    "town": "Maybee",
+    "region": "Monroe County",
+    "address": "9207 Joseph St, Maybee, MI 48159",
+    "lat": 42.0065,
+    "lon": -83.5175,
+    "osm": ["way-351533669"],
+    "website": "https://www.divinegraceparish.com/",
+    "source": "https://www.divinegraceparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-erie",
+    "name": "St. Joseph",
+    "town": "Erie",
+    "region": "Monroe County",
+    "address": "2214 Manhattan St, Erie, MI 48133",
+    "lat": 41.7925,
+    "lon": -83.4947,
+    "osm": ["way-209836848"],
+    "website": "https://www.stjosepherie.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-gabriel-ida",
+    "name": "St. Gabriel",
+    "town": "Ida",
+    "region": "Monroe County",
+    "address": "8295 Van Aiken St, Ida, MI 48140",
+    "lat": 41.9094,
+    "lon": -83.5749,
+    "website": "https://www.aodfinder.org/places/st-gabriel-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-mount-carmel-temperance",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Temperance",
+    "region": "Monroe County",
+    "address": "8330 Lewis Ave, Temperance, MI 48182",
+    "lat": 41.7674,
+    "lon": -83.5663,
+    "osm": ["way-758674415"],
+    "website": "https://www.mountcarmeltemperance.org/",
+    "source": "https://www.mountcarmeltemperance.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "13:00",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-temperance",
+    "name": "St. Anthony",
+    "town": "Temperance",
+    "region": "Monroe County",
+    "address": "4605 St. Anthony Rd, Temperance, MI 48182",
+    "lat": 41.7989,
+    "lon": -83.655,
+    "osm": ["node-354036858"],
+    "website": "https://www.stanthonytemperance.org/",
+    "source": "https://www.stanthonytemperance.org/liturgical-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00",
+        "end": "11:00",
+        "note": "first Saturday"
+      }
+    ]
+  }
+]
