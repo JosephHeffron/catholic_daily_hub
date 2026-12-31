@@ -71,6 +71,14 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Gaylord': { lat: 44.98, lon: -84.81, miles: 95 },
     // Near Munising; it is the whole Upper Peninsula, from Ironwood to Drummond Island.
     'Diocese of Marquette': { lat: 46.29, lon: -86.95, miles: 160 },
+    // Pittsburgh
+    'Diocese of Pittsburgh': { lat: 40.44, lon: -80, miles: 60 },
+    // Near New Alexandria; it runs from Point Marion by West Virginia to Rossiter and Glen Campbell.
+    'Diocese of Greensburg': { lat: 40.35, lon: -79.4, miles: 60 },
+    // Near Tionesta; it runs from Hermitage by Ohio to Genesee and Coudersport.
+    'Diocese of Erie': { lat: 41.5, lon: -79.3, miles: 90 },
+    // Near Altoona; it runs from McConnellsburg by Maryland to Renovo.
+    'Diocese of Altoona-Johnstown': { lat: 40.55, lon: -78.35, miles: 75 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -83,6 +91,7 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Diocese of Owensboro': 'owensborodiocese.org',
   'Diocese of Grand Rapids': 'grdiocese.org',
   'Diocese of Saginaw': 'saginaw.org',
+  'Diocese of Erie': 'eriercd.org',
 }
 
 describe('data/times', () => {

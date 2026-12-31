@@ -30,6 +30,7 @@ test('lists the states, and opens one', async ({ page }) => {
     'Kentucky',
     'West Virginia',
     'Michigan',
+    'Pennsylvania',
   ])
   await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
     '300 churches, 218 with Mass times',
@@ -714,6 +715,32 @@ test('shows Michigan, with its western counties in Central Time', async ({ page 
     .click()
   await expect(page.getByRole('dialog', { name: 'St. Cecilia' })).toContainText('Central Time')
   await page.keyboard.press('Escape')
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows western Pennsylvania', async ({ page }) => {
+  await openState(page, 'pennsylvania')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(4)
+  for (const [name, count] of [
+    ['Pittsburgh', 5],
+    ['Greensburg and Latrobe', 29],
+    ['New Kensington and Murrysville', 16],
+    ['Indiana County and Kittanning', 19],
+    ['Uniontown and Connellsville', 13],
+    ['Erie', 33],
+    ['Meadville and Sharon', 18],
+    ['Warren and Bradford', 25],
+    ['Oil City and DuBois', 23],
+    ['Altoona and Bedford', 19],
+    ['Johnstown and Somerset', 30],
+    ['State College and Lock Haven', 8],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
   const { violations } = await new AxeBuilder({ page }).analyze()
   expect(violations.map((v) => v.id)).toEqual([])
 })

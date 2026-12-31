@@ -1,0 +1,4519 @@
+[
+  {
+    "id": "cathedral-of-st-peter-erie-pa",
+    "name": "Cathedral of St. Peter",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "230 W 10th St, Erie, PA 16501",
+    "lat": 42.1243,
+    "lon": -80.0871,
+    "osm": ["node-8312864190"],
+    "website": "https://stpetercathedral.com/",
+    "source": "https://stpetercathedral.com/sacraments/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "also after the 8:00 AM and 4:00 PM Masses on Saturday and after every Sunday Mass"
+  },
+  {
+    "id": "blessed-sacrament-erie-pa",
+    "name": "Blessed Sacrament",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "1626 W 26th St, Erie, PA 16508",
+    "lat": 42.0991,
+    "lon": -80.1093,
+    "osm": ["node-8112321251"],
+    "website": "https://www.bsparisherie.org/",
+    "source": "https://www.bsparisherie.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2420 Greengarden"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2420 Greengarden"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2420 Greengarden"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2420 Greengarden"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel at 2420 Greengarden"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://www.bsparisherie.org/reconcilitiation"
+  },
+  {
+    "id": "holy-rosary-erie-pa",
+    "name": "Holy Rosary",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "1002 E 28th St, Erie, PA 16504",
+    "lat": 42.119,
+    "lon": -80.0502,
+    "osm": ["node-14158024771"],
+    "website": "https://stjohn-holyrosary-erie.org/",
+    "source": "https://stjohn-holyrosary-erie.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-trinity-erie-pa",
+    "name": "Holy Trinity",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "2220 Reed St, Erie, PA 16503",
+    "lat": 42.1204,
+    "lon": -80.0604,
+    "osm": ["node-13043134809"],
+    "website": "https://www.holytrinityrc.org/",
+    "source": "https://www.holytrinityrc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mount-carmel-erie-pa",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "1531 E Grandview Blvd, Erie, PA 16510",
+    "lat": 42.1078,
+    "lon": -80.0294,
+    "website": "https://www.stlukeolmc.org/",
+    "source": "https://www.stlukeolmc.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-peace-erie-pa",
+    "name": "Our Lady of Peace",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "2401 W 38th St, Erie, PA 16506",
+    "lat": 42.0814,
+    "lon": -80.1212,
+    "osm": ["node-7674088944"],
+    "website": "https://www.olp.org/",
+    "source": "https://www.olp.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-erie-pa",
+    "name": "Sacred Heart",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "816 W 26th St, Erie, PA 16508",
+    "lat": 42.1059,
+    "lon": -80.0913,
+    "osm": ["node-8525102587"],
+    "website": "https://stjoseph-sacredheart.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-erie-pa",
+    "name": "St. Andrew",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "1116 W 7th St, Erie, PA 16502",
+    "lat": 42.1202,
+    "lon": -80.1083,
+    "osm": ["node-9934304635"],
+    "website": "https://www.saintjude.church/",
+    "source": "https://www.saintjude.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ann-erie-pa",
+    "name": "St. Ann",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "931 East Ave, Erie, PA 16503",
+    "lat": 42.1341,
+    "lon": -80.06,
+    "osm": ["node-9296606815"],
+    "website": "https://www.motherofsorrowerie.org/",
+    "source": "https://www.motherofsorrowerie.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "before Mass"
+  },
+  {
+    "id": "st-boniface-erie-pa",
+    "name": "St. Boniface",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "9367 Wattsburg Rd, Erie, PA 16509",
+    "lat": 42.0666,
+    "lon": -79.9708,
+    "osm": ["node-8403374088"],
+    "website": "https://www.stbonifaceparisherie.org/",
+    "source": "https://www.stbonifaceparisherie.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-george-erie-pa",
+    "name": "St. George",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "5145 Peach St, Erie, PA 16509",
+    "lat": 42.0785,
+    "lon": -80.0911,
+    "osm": ["node-7573458934"],
+    "website": "https://stgeorgeerie.org/",
+    "source": "https://stgeorgeerie.org/about/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://stgeorgeerie.org/sacraments/reconciliation/",
+    "confessionNote": "also after the 8:00 AM Mass on Saturday"
+  },
+  {
+    "id": "st-hedwig-erie-pa",
+    "name": "St. Hedwig",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "521 E 3rd St, Erie, PA 16507",
+    "lat": 42.1364,
+    "lon": -80.0758,
+    "osm": ["node-9864166434"],
+    "website": "https://www.latinmasserie.org/",
+    "source": "https://www.latinmasserie.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-james-erie-pa",
+    "name": "St. James",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "2635 Buffalo Rd, Erie, PA 16510",
+    "lat": 42.1379,
+    "lon": -80.0196,
+    "osm": ["way-808911403"],
+    "website": "https://www.saintjamesrcc.org/",
+    "source": "https://www.saintjamesrcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:15",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "06:40",
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "start": "16:50",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-erie-pa",
+    "name": "St. John the Baptist",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "509 E 26th St, Erie, PA 16504",
+    "lat": 42.116,
+    "lon": -80.0624,
+    "website": "https://stjohn-holyrosary-erie.org/",
+    "source": "https://stjohn-holyrosary-erie.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Saturdays from 3:00 to 3:30 PM at Holy Trinity"
+  },
+  {
+    "id": "st-joseph-bread-of-life-community-erie-pa",
+    "name": "St. Joseph/Bread of Life Community",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "147 W 24th St, Erie, PA 16502",
+    "lat": 42.1122,
+    "lon": -80.0779,
+    "osm": ["node-9440817008"],
+    "website": "https://stjoseph-sacredheart.org/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:45",
+        "end": "17:45"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-jude-the-apostle-erie-pa",
+    "name": "St. Jude the Apostle",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "2801 W 6th St, Erie, PA 16505",
+    "lat": 42.106,
+    "lon": -80.147,
+    "osm": ["node-7887848511"],
+    "website": "https://www.saintjude.church/",
+    "source": "https://www.saintjude.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:15",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00",
+        "note": "in the chapel"
+      }
+    ],
+    "confessionSource": "https://www.saintjude.church/new/"
+  },
+  {
+    "id": "st-julia-erie-pa",
+    "name": "St. Julia",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "638 Roslyn Ave, Erie, PA 16505",
+    "lat": 42.0972,
+    "lon": -80.17,
+    "osm": ["way-863563693"],
+    "website": "https://www.stjuliaerie.com/",
+    "source": "https://www.stjuliaerie.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-erie-pa",
+    "name": "St. Luke",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "421 E 38th St, Erie, PA 16504",
+    "lat": 42.1052,
+    "lon": -80.0571,
+    "osm": ["node-8503902139"],
+    "website": "https://www.stlukeolmc.org/",
+    "source": "https://www.stlukeolmc.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mark-the-evangelist-erie-pa",
+    "name": "St. Mark the Evangelist",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "695 Smithson Ave, Erie, PA 16511",
+    "lat": 42.154,
+    "lon": -80.0142,
+    "osm": ["node-7727514004"],
+    "website": "https://www.saintjamesrcc.org/",
+    "source": "https://www.saintjamesrcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-erie-pa",
+    "name": "St. Patrick",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "130 E 4th St, Erie, PA 16507",
+    "lat": 42.1329,
+    "lon": -80.0838,
+    "osm": ["way-841384662"],
+    "website": "http://www.saintpatrickparisherie.org/",
+    "source": "http://www.saintpatrickparisherie.org/about.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-paul-erie-pa",
+    "name": "St. Paul",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "1617 Walnut St, Erie, PA 16502",
+    "lat": 42.1159,
+    "lon": -80.0895,
+    "osm": ["way-998805526"],
+    "website": "https://stjoseph-sacredheart.org/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-stanislaus-erie-pa",
+    "name": "St. Stanislaus",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "516 E 13th St, Erie, PA 16503",
+    "lat": 42.1271,
+    "lon": -80.0695,
+    "osm": ["node-8210169567"],
+    "website": "https://www.ststanserie.org/",
+    "source": "https://www.ststanserie.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-stephen-of-hungary-erie-pa",
+    "name": "St. Stephen of Hungary",
+    "town": "Erie, PA",
+    "region": "Erie",
+    "address": "1237 W 21st St, Erie, PA 16502",
+    "lat": 42.1063,
+    "lon": -80.1026,
+    "website": "https://www.hispanicapostolateerie.org/",
+    "source": "https://www.hispanicapostolateerie.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-lawrence-the-martyr-albion-pa",
+    "name": "St. Lawrence the Martyr",
+    "town": "Albion, PA",
+    "region": "Erie",
+    "address": "180 E State St, Albion, PA 16401",
+    "lat": 41.891,
+    "lon": -80.3598,
+    "website": "https://www.stlawrencealbion.org/",
+    "source": "https://www.stlawrencealbion.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-the-apostle-corry",
+    "name": "St. Thomas the Apostle",
+    "town": "Corry",
+    "region": "Erie",
+    "address": "203 W Washington St, Corry, PA 16407",
+    "lat": 41.9216,
+    "lon": -79.6441,
+    "website": "https://www.stthomastheapostle.church/",
+    "source": "https://www.stthomastheapostle.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "odd months; at St. Teresa, Union City, in even months"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00",
+        "note": "odd months; at St. Teresa, Union City, in even months"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-lake-edinboro",
+    "name": "Our Lady of the Lake",
+    "town": "Edinboro",
+    "region": "Erie",
+    "address": "128 Sunset Dr, Edinboro, PA 16412",
+    "lat": 41.8732,
+    "lon": -80.1359,
+    "website": "https://ololake.com/",
+    "source": "https://ololake.com/masses-and-confessions",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after the Sunday Masses, and after the 8:00 AM Mass on the first Friday and the next morning"
+  },
+  {
+    "id": "st-philip-crossingville",
+    "name": "St. Philip",
+    "town": "Crossingville",
+    "region": "Erie",
+    "address": "25797 State Highway 98, Edinboro, PA 16412",
+    "lat": 41.8315,
+    "lon": -80.2358,
+    "website": "https://www.stlawrencealbion.org/",
+    "source": "https://www.stlawrencealbion.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-fairview",
+    "name": "Holy Cross",
+    "town": "Fairview",
+    "region": "Erie",
+    "address": "7100 W Ridge Rd, Fairview, PA 16415",
+    "lat": 42.0395,
+    "lon": -80.2452,
+    "osm": ["node-8264400349"],
+    "website": "https://www.hcsjchurches.org/",
+    "source": "https://www.hcsjchurches.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "December–May; at St. John the Evangelist, Girard, the rest of the year"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00",
+        "note": "December–May"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-girard-pa",
+    "name": "St. John the Evangelist",
+    "town": "Girard, PA",
+    "region": "Erie",
+    "address": "1001 Main St E, Girard, PA 16417",
+    "lat": 42.0014,
+    "lon": -80.316,
+    "website": "https://www.hcsjchurches.org/",
+    "source": "https://www.hcsjchurches.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "June–November; at Holy Cross, Fairview, the rest of the year"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00",
+        "note": "June–November"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mercy-harborcreek",
+    "name": "Our Lady of Mercy",
+    "town": "Harborcreek",
+    "region": "Erie",
+    "address": "837 Bartlett Rd, Harborcreek, PA 16421",
+    "lat": 42.1787,
+    "lon": -79.9532,
+    "osm": ["node-8537770079"],
+    "website": "https://www.ourladyofmercychurch.org/",
+    "source": "https://www.ourladyofmercychurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-xavier-mckean",
+    "name": "St. Francis Xavier",
+    "town": "McKean",
+    "region": "Erie",
+    "address": "8880 W Main St, McKean, PA 16426",
+    "lat": 42.0002,
+    "lon": -80.143,
+    "osm": ["node-8174664836"],
+    "website": "https://www.stfrancisxaviermckean.org/",
+    "source": "https://www.stfrancisxaviermckean.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-gregory-thaumaturgus-north-east",
+    "name": "St. Gregory Thaumaturgus",
+    "town": "North East",
+    "region": "Erie",
+    "address": "48 S Pearl St, North East, PA 16428",
+    "lat": 42.2126,
+    "lon": -79.8369,
+    "osm": ["node-8184928447"],
+    "website": "https://www.stgregoryparish.info/",
+    "source": "https://www.stgregoryparish.info/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-teresa-of-avila-union-city-pa",
+    "name": "St. Teresa of Avila",
+    "town": "Union City, PA",
+    "region": "Erie",
+    "address": "9 3rd Ave, Union City, PA 16438",
+    "lat": 41.8998,
+    "lon": -79.8508,
+    "website": "https://www.stthomastheapostle.church/",
+    "source": "https://www.stthomastheapostle.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "even months; at St. Thomas, Corry, in odd months"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00",
+        "note": "even months; at St. Thomas, Corry, in odd months"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-waterford-pa",
+    "name": "All Saints",
+    "town": "Waterford, PA",
+    "region": "Erie",
+    "address": "11264 Route 97 N, Waterford, PA 16441",
+    "lat": 41.977,
+    "lon": -79.9924,
+    "website": "https://www.allsaintsrcc.org/",
+    "source": "https://www.allsaintsrcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-of-padua-cambridge-springs",
+    "name": "St. Anthony of Padua",
+    "town": "Cambridge Springs",
+    "region": "Meadville and Sharon",
+    "address": "415 S Main St, Cambridge Springs, PA 16403",
+    "lat": 41.8008,
+    "lon": -80.0605,
+    "website": "https://ololake.com/",
+    "source": "https://ololake.com/masses-and-confessions",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-queen-of-the-americas-conneaut-lake",
+    "name": "Our Lady, Queen of the Americas",
+    "town": "Conneaut Lake",
+    "region": "Meadville and Sharon",
+    "address": "155 S 9th St, Conneaut Lake, PA 16316",
+    "lat": 41.6031,
+    "lon": -80.3134,
+    "website": "https://www.olqachurch.org/",
+    "source": "https://www.olqachurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "also after the weekday Masses"
+  },
+  {
+    "id": "st-peter-conneautville",
+    "name": "St. Peter",
+    "town": "Conneautville",
+    "region": "Meadville and Sharon",
+    "address": "501 Washington St, Conneautville, PA 16406",
+    "lat": 41.7618,
+    "lon": -80.3731,
+    "website": "https://stspeterphilip.com/",
+    "source": "https://stspeterphilip.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-greenville-pa",
+    "name": "St. Michael",
+    "town": "Greenville, PA",
+    "region": "Meadville and Sharon",
+    "address": "85 N High St, Greenville, PA 16125",
+    "lat": 41.4064,
+    "lon": -80.3965,
+    "osm": ["way-773893000"],
+    "website": "https://www.stmichaelgreenville.com/",
+    "source": "https://www.stmichaelgreenville.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "beloved-disciple-grove-city-pa",
+    "name": "Beloved Disciple",
+    "town": "Grove City, PA",
+    "region": "Meadville and Sharon",
+    "address": "1310 S Center St Ext, Grove City, PA 16127",
+    "lat": 41.1547,
+    "lon": -80.1101,
+    "website": "https://www.beloveddiscipleparish.org/",
+    "source": "https://www.beloveddiscipleparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-hippolyte-guys-mills",
+    "name": "St. Hippolyte",
+    "town": "Guys Mills",
+    "region": "Meadville and Sharon",
+    "address": "26012 N Frenchtown Rd, Guys Mills, PA 16327",
+    "lat": 41.6121,
+    "lon": -80.0219,
+    "website": "https://sainthippolytechurch.com/",
+    "source": "https://sainthippolytechurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after Mass on the first Sunday of the month"
+  },
+  {
+    "id": "notre-dame-hermitage",
+    "name": "Notre Dame",
+    "town": "Hermitage",
+    "region": "Meadville and Sharon",
+    "address": "2325 Highland Rd, Hermitage, PA 16148",
+    "lat": 41.2393,
+    "lon": -80.468,
+    "website": "https://notredame-pa.org/",
+    "source": "https://notredame-pa.org/About/Schedules",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionSource": "https://notredame-pa.org/Sacraments/Penance-and-Reconciliation",
+    "note": "weekday Mass times are in the bulletin"
+  },
+  {
+    "id": "st-margaret-jamestown-pa",
+    "name": "St. Margaret",
+    "town": "Jamestown, PA",
+    "region": "Meadville and Sharon",
+    "address": "701 Denver St, Jamestown, PA 16134",
+    "lat": 41.491,
+    "lon": -80.4422,
+    "osm": ["way-1052361147"],
+    "website": "https://www.stmichaelgreenville.com/",
+    "source": "https://www.stmichaelgreenville.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-philip-linesville",
+    "name": "St. Philip",
+    "town": "Linesville",
+    "region": "Meadville and Sharon",
+    "address": "401 S Mercer St, Linesville, PA 16424",
+    "lat": 41.652,
+    "lon": -80.4254,
+    "website": "https://stspeterphilip.com/",
+    "source": "https://stspeterphilip.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-agatha-meadville",
+    "name": "St. Agatha",
+    "town": "Meadville",
+    "region": "Meadville and Sharon",
+    "address": "353 Pine St, Meadville, PA 16335",
+    "lat": 41.6352,
+    "lon": -80.1507,
+    "osm": ["node-5528933307"],
+    "website": "https://www.epiphanymeadville.org/",
+    "source": "https://www.epiphanymeadville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.epiphanymeadville.org/confessions"
+  },
+  {
+    "id": "st-mary-of-grace-meadville",
+    "name": "St. Mary of Grace",
+    "town": "Meadville",
+    "region": "Meadville and Sharon",
+    "address": "1085 Water St, Meadville, PA 16335",
+    "lat": 41.6341,
+    "lon": -80.1564,
+    "osm": ["way-640949193"],
+    "website": "https://www.epiphanymeadville.org/",
+    "source": "https://www.epiphanymeadville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-heart-of-mary-mercer",
+    "name": "Immaculate Heart of Mary",
+    "town": "Mercer",
+    "region": "Meadville and Sharon",
+    "address": "100 Penn Ave, Mercer, PA 16137",
+    "lat": 41.2322,
+    "lon": -80.2408,
+    "website": "https://ihmercer.org/",
+    "source": "https://ihmercer.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "May–August"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "September–April"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://ihmercer.org/sacraments/"
+  },
+  {
+    "id": "st-bernadette-saegertown",
+    "name": "St. Bernadette",
+    "town": "Saegertown",
+    "region": "Meadville and Sharon",
+    "address": "222 Renner Aly, Saegertown, PA 16433",
+    "lat": 41.7196,
+    "lon": -80.1499,
+    "website": "https://ololake.com/",
+    "source": "https://ololake.com/masses-and-confessions",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anthony-of-padua-sharon",
+    "name": "St. Anthony of Padua",
+    "town": "Sharon",
+    "region": "Meadville and Sharon",
+    "address": "804 Idaho St, Sharon, PA 16146",
+    "lat": 41.2165,
+    "lon": -80.4942,
+    "website": "https://www.sharoncatholic.org/",
+    "source": "https://www.sharoncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-sharon",
+    "name": "St. Joseph",
+    "town": "Sharon",
+    "region": "Meadville and Sharon",
+    "address": "79 Case Ave, Sharon, PA 16146",
+    "lat": 41.2343,
+    "lon": -80.4908,
+    "website": "https://www.sharoncatholic.org/",
+    "source": "https://www.sharoncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-bartholomew-sharpsville",
+    "name": "St. Bartholomew",
+    "town": "Sharpsville",
+    "region": "Meadville and Sharon",
+    "address": "311 W Ridge Ave, Sharpsville, PA 16150",
+    "lat": 41.2613,
+    "lon": -80.4789,
+    "website": "https://www.saintbartholomews.com/",
+    "source": "https://www.saintbartholomews.com/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:45",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-columbkille-stoneboro",
+    "name": "St. Columbkille",
+    "town": "Stoneboro",
+    "region": "Meadville and Sharon",
+    "address": "70 Franklin St, Stoneboro, PA 16153",
+    "lat": 41.3368,
+    "lon": -80.105,
+    "website": "https://ihmercer.org/",
+    "source": "https://ihmercer.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "good-shepherd-west-middlesex",
+    "name": "Good Shepherd",
+    "town": "West Middlesex",
+    "region": "Meadville and Sharon",
+    "address": "3613 Sharon Rd, West Middlesex, PA 16159",
+    "lat": 41.1714,
+    "lon": -80.4504,
+    "website": "https://www.goodshepherdwm.org/",
+    "source": "https://www.goodshepherdwm.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:15",
+        "end": "17:45"
+      }
+    ]
+  },
+  {
+    "id": "st-bernard-of-clairvaux-bradford-pa",
+    "name": "St. Bernard of Clairvaux",
+    "town": "Bradford, PA",
+    "region": "Warren and Bradford",
+    "address": "95 E Corydon St, Bradford, PA 16701",
+    "lat": 41.9545,
+    "lon": -78.6471,
+    "osm": ["way-717599858"],
+    "website": "https://stbernardcatholic.org/",
+    "source": "https://stbernardcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the Divine Mercy Chapel"
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Divine Mercy Chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the Divine Mercy Chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Divine Mercy Chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the Divine Mercy Chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Divine Mercy Chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Divine Mercy Chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the Divine Mercy Chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-eulalia-coudersport",
+    "name": "St. Eulalia",
+    "town": "Coudersport",
+    "region": "Warren and Bradford",
+    "address": "6 E Maple St, Coudersport, PA 16915",
+    "lat": 41.7705,
+    "lon": -78.0212,
+    "website": "https://www.steulaliacoudersport.org/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026",
+    "note": "weekday Mass times are in the bulletin"
+  },
+  {
+    "id": "st-mary-eldred",
+    "name": "St. Mary",
+    "town": "Eldred",
+    "region": "Warren and Bradford",
+    "address": "630 Newell Creek Rd, Eldred, PA 16731",
+    "lat": 41.9048,
+    "lon": -78.3387,
+    "website": "https://www.straphaeleldred.org/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-raphael-eldred",
+    "name": "St. Raphael",
+    "town": "Eldred",
+    "region": "Warren and Bradford",
+    "address": "16 1st St, Eldred, PA 16731",
+    "lat": 41.9592,
+    "lon": -78.3844,
+    "website": "https://www.straphaeleldred.org/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-mark-emporium",
+    "name": "St. Mark",
+    "town": "Emporium",
+    "region": "Warren and Bradford",
+    "address": "235 E 4th St, Emporium, PA 15834",
+    "lat": 41.5114,
+    "lon": -78.2324,
+    "osm": ["way-433533283"],
+    "website": "https://www.stmarkemporium.org/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026",
+    "note": "weekday Masses are at 8:15 AM; the directory doesn’t say on which days"
+  },
+  {
+    "id": "st-joseph-force",
+    "name": "St. Joseph",
+    "town": "Force",
+    "region": "Warren and Bradford",
+    "address": "17764 Bennetts Valley Hwy, Force, PA 15841",
+    "lat": 41.2598,
+    "lon": -78.5012,
+    "website": "https://www.stjosephforce.org/",
+    "source": "https://www.stjosephforce.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:45",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-genesee",
+    "name": "Sacred Heart",
+    "town": "Genesee",
+    "region": "Warren and Bradford",
+    "address": "263 Main St, Genesee, PA 16923",
+    "lat": 41.9895,
+    "lon": -77.8691,
+    "website": "https://www.steulaliacoudersport.org/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:20",
+        "end": "17:50"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026",
+    "confessionNote": "also after the Sunday Mass"
+  },
+  {
+    "id": "holy-rosary-johnsonburg",
+    "name": "Holy Rosary",
+    "town": "Johnsonburg",
+    "region": "Warren and Bradford",
+    "address": "210 Bridge St, Johnsonburg, PA 15845",
+    "lat": 41.4886,
+    "lon": -78.6737,
+    "website": "https://dioceseoferie.org/HolyRosary/",
+    "source": "https://dioceseoferie.org/HolyRosary/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-callistus-kane",
+    "name": "St. Callistus",
+    "town": "Kane",
+    "region": "Warren and Bradford",
+    "address": "342 Chase St, Kane, PA 16735",
+    "lat": 41.6618,
+    "lon": -78.8096,
+    "website": "https://www.stcallistuskane.org/",
+    "source": "https://www.stcallistuskane.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionNote": "another page of the parish site says 4:00 PM"
+  },
+  {
+    "id": "st-boniface-kersey",
+    "name": "St. Boniface",
+    "town": "Kersey",
+    "region": "Warren and Bradford",
+    "address": "355 Main St, Kersey, PA 15846",
+    "lat": 41.362,
+    "lon": -78.6013,
+    "website": "https://st-boniface.org/",
+    "source": "https://st-boniface.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false,
+        "note": "summer, when school is out"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ],
+    "confessionNote": "another page of the parish site says 3:30 to 4:00 PM"
+  },
+  {
+    "id": "st-ann-marienville",
+    "name": "St. Ann",
+    "town": "Marienville",
+    "region": "Warren and Bradford",
+    "address": "101 Hemlock St, Marienville, PA 16239",
+    "lat": 41.4692,
+    "lon": -79.1267,
+    "website": "https://www.watch4deercatholic.church/",
+    "source": "https://www.watch4deercatholic.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-gabriel-the-archangel-port-allegany",
+    "name": "St. Gabriel the Archangel",
+    "town": "Port Allegany",
+    "region": "Warren and Bradford",
+    "address": "203 E Arnold Ave, Port Allegany, PA 16743",
+    "lat": 41.8138,
+    "lon": -78.2783,
+    "website": "https://www.stelizabethsmethport.org/",
+    "source": "https://www.stelizabethsmethport.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-leo-magnus-ridgway",
+    "name": "St. Leo Magnus",
+    "town": "Ridgway",
+    "region": "Warren and Bradford",
+    "address": "111 Depot St, Ridgway, PA 15853",
+    "lat": 41.4238,
+    "lon": -78.7276,
+    "osm": ["way-740407926"],
+    "website": "https://www.stleomagnus.org/",
+    "source": "https://www.stleomagnus.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-of-padua-sheffield",
+    "name": "St. Anthony of Padua",
+    "town": "Sheffield",
+    "region": "Warren and Bradford",
+    "address": "7226 Route 6, Sheffield, PA 16347",
+    "lat": 41.7209,
+    "lon": -79.0502,
+    "website": "https://www.holyredeemerwarren.com/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-theresa-shinglehouse",
+    "name": "St. Theresa",
+    "town": "Shinglehouse",
+    "region": "Warren and Bradford",
+    "address": "111 S Puritan St, Shinglehouse, PA 16748",
+    "lat": 41.9636,
+    "lon": -78.1919,
+    "website": "https://www.straphaeleldred.org/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-elizabeth-of-hungary-smethport",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Smethport",
+    "region": "Warren and Bradford",
+    "address": "210 W Main St, Smethport, PA 16749",
+    "lat": 41.8098,
+    "lon": -78.4438,
+    "osm": ["way-470097396"],
+    "website": "https://www.stelizabethsmethport.org/",
+    "source": "https://www.stelizabethsmethport.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "note": "another list on the same page adds Tuesday at 6:00 PM and Thursday at 9:00 AM"
+  },
+  {
+    "id": "queen-of-the-world-st-marys-pa",
+    "name": "Queen of the World",
+    "town": "St. Marys, PA",
+    "region": "Warren and Bradford",
+    "address": "134 Queens Rd, St. Marys, PA 15857",
+    "lat": 41.4195,
+    "lon": -78.5492,
+    "website": "https://www.qwchurch.com/",
+    "source": "https://www.qwchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "note": "first Thursday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-st-marys-pa",
+    "name": "Sacred Heart",
+    "town": "St. Marys, PA",
+    "region": "Warren and Bradford",
+    "address": "337 Center St, St. Marys, PA 15857",
+    "lat": 41.427,
+    "lon": -78.5651,
+    "website": "https://thesmchurch.com/",
+    "source": "https://thesmchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "note": "before first Friday"
+      }
+    ],
+    "note": "its own site refuses automated visits, so these times are from its partner parish, St. Mary"
+  },
+  {
+    "id": "st-mary-st-marys-pa",
+    "name": "St. Mary",
+    "town": "St. Marys, PA",
+    "region": "Warren and Bradford",
+    "address": "315 Church St, St. Marys, PA 15857",
+    "lat": 41.4289,
+    "lon": -78.5692,
+    "osm": ["node-2615889780"],
+    "website": "https://thesmchurch.com/",
+    "source": "https://thesmchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "note": "before first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-john-tidioute",
+    "name": "St. John",
+    "town": "Tidioute",
+    "region": "Warren and Bradford",
+    "address": "25 1st St, Tidioute, PA 16351",
+    "lat": 41.6845,
+    "lon": -79.4063,
+    "website": "https://www.eriercd.org/Parish10404-St-John.html",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Erie’s directory of December 2026",
+    "confessionNote": "half an hour before Mass"
+  },
+  {
+    "id": "st-anthony-tionesta",
+    "name": "St. Anthony",
+    "town": "Tionesta",
+    "region": "Warren and Bradford",
+    "address": "112 Bridge St, Tionesta, PA 16353",
+    "lat": 41.4934,
+    "lon": -79.4573,
+    "osm": ["node-357370338"],
+    "website": "https://www.eriercd.org/Mission10423-St-Anthony.html",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Erie’s directory of December 2026",
+    "confessionNote": "half an hour before Mass"
+  },
+  {
+    "id": "holy-redeemer-warren-pa",
+    "name": "Holy Redeemer",
+    "town": "Warren, PA",
+    "region": "Warren and Bradford",
+    "address": "11 Russell St, Warren, PA 16365",
+    "lat": 41.8394,
+    "lon": -79.1325,
+    "osm": ["node-2095729690"],
+    "website": "https://www.holyredeemerwarren.com/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "06:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-joseph-warren-pa",
+    "name": "St. Joseph",
+    "town": "Warren, PA",
+    "region": "Warren and Bradford",
+    "address": "600 Pennsylvania Ave W, Warren, PA 16365",
+    "lat": 41.8458,
+    "lon": -79.154,
+    "osm": ["node-9857029258"],
+    "website": "https://www.stjosephwarrenpa.org/",
+    "source": "https://www.stjosephwarrenpa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "May–August"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false,
+        "note": "September–April"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "note": "the 10:00 AM Sunday Mass lasts through Labor Day"
+  },
+  {
+    "id": "st-anne-wilcox",
+    "name": "St. Anne",
+    "town": "Wilcox",
+    "region": "Warren and Bradford",
+    "address": "75 Buchanan St, Wilcox, PA 15870",
+    "lat": 41.5747,
+    "lon": -78.689,
+    "website": "https://dioceseoferie.org/HolyRosary/",
+    "source": "https://dioceseoferie.org/HolyRosary/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-luke-youngsville",
+    "name": "St. Luke",
+    "town": "Youngsville",
+    "region": "Warren and Bradford",
+    "address": "420 N Main St, Youngsville, PA 16371",
+    "lat": 41.855,
+    "lon": -79.3207,
+    "website": "https://www.stjosephwarrenpa.org/",
+    "source": "https://www.stjosephwarrenpa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-tobias-brockway",
+    "name": "St. Tobias",
+    "town": "Brockway",
+    "region": "Oil City and DuBois",
+    "address": "1135 Hewitt St, Brockway, PA 15824",
+    "lat": 41.2479,
+    "lon": -78.7828,
+    "osm": ["node-7232736634"],
+    "website": "https://www.sttobias.com/",
+    "source": "https://www.sttobias.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-brookville-pa",
+    "name": "Immaculate Conception",
+    "town": "Brookville, PA",
+    "region": "Oil City and DuBois",
+    "address": "129 Graham Ave, Brookville, PA 15825",
+    "lat": 41.1564,
+    "lon": -79.083,
+    "website": "https://www.icbrookville.com/",
+    "source": "https://www.icbrookville.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-clarion",
+    "name": "Immaculate Conception",
+    "town": "Clarion",
+    "region": "Oil City and DuBois",
+    "address": "715 E Main St, Clarion, PA 16214",
+    "lat": 41.2134,
+    "lon": -79.3812,
+    "osm": ["way-410408689"],
+    "website": "https://www.icclarion.org/",
+    "source": "https://www.icclarion.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "weekday Mass and confession times are in the bulletin"
+  },
+  {
+    "id": "st-francis-of-assisi-clearfield",
+    "name": "St. Francis of Assisi",
+    "town": "Clearfield",
+    "region": "Oil City and DuBois",
+    "address": "211 S 2nd St, Clearfield, PA 16830",
+    "lat": 41.0191,
+    "lon": -78.4389,
+    "osm": ["way-463549508"],
+    "website": "https://www.eriercd.org/Parish20708-St-Francis-of-Assisi.html",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "09:15",
+        "note": "before first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026",
+    "note": "weekday Mass times are in the bulletin"
+  },
+  {
+    "id": "st-basil-the-great-coalport",
+    "name": "St. Basil the Great",
+    "town": "Coalport",
+    "region": "Oil City and DuBois",
+    "address": "183 Locust St, Coalport, PA 16627",
+    "lat": 40.7556,
+    "lon": -78.5315,
+    "website": "https://cpoecc.org/",
+    "source": "https://cpoecc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "note": "weekday Masses change from week to week"
+  },
+  {
+    "id": "st-timothy-curwensville",
+    "name": "St. Timothy",
+    "town": "Curwensville",
+    "region": "Oil City and DuBois",
+    "address": "306 Walnut St, Curwensville, PA 16833",
+    "lat": 40.9756,
+    "lon": -78.5291,
+    "website": "https://www.sttimbon.org/",
+    "source": "https://www.sttimbon.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-dubois",
+    "name": "Holy Spirit",
+    "town": "DuBois",
+    "region": "Oil City and DuBois",
+    "address": "123 S State St, DuBois, PA 15801",
+    "lat": 41.1202,
+    "lon": -78.7696,
+    "osm": ["way-642330110"],
+    "website": "https://www.weareholyspirit.com/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-eusebius-east-brady",
+    "name": "St. Eusebius",
+    "town": "East Brady",
+    "region": "Oil City and DuBois",
+    "address": "301 E 2nd St, East Brady, PA 16028",
+    "lat": 40.9876,
+    "lon": -79.6103,
+    "osm": ["way-156920519"],
+    "website": "https://dioceseoferie.org/stcharlesbethlehem/",
+    "source": "https://dioceseoferie.org/stcharlesbethlehem/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-the-archangel-emlenton",
+    "name": "St. Michael the Archangel",
+    "town": "Emlenton",
+    "region": "Oil City and DuBois",
+    "address": "807 Chestnut St, Emlenton, PA 16373",
+    "lat": 41.1788,
+    "lon": -79.7128,
+    "website": "https://www.beloveddiscipleparish.org/",
+    "source": "https://www.beloveddiscipleparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:40"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-franklin-pa",
+    "name": "St. Patrick",
+    "town": "Franklin, PA",
+    "region": "Oil City and DuBois",
+    "address": "949 Liberty St, Franklin, PA 16323",
+    "lat": 41.3921,
+    "lon": -79.8249,
+    "website": "https://www.stpatrickfranklin.org/",
+    "source": "https://www.stpatrickfranklin.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "at 952 Buffalo Street"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "at 952 Buffalo Street"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "at 952 Buffalo Street"
+      }
+    ],
+    "confessions": [],
+    "note": "during the church’s renovation, Masses are in Cenedella Hall, 952 Buffalo Street, behind the church"
+  },
+  {
+    "id": "st-michael-fryburg-pa",
+    "name": "St. Michael",
+    "town": "Fryburg, PA",
+    "region": "Oil City and DuBois",
+    "address": "18765 Route 208, Fryburg, PA 16326",
+    "lat": 41.3457,
+    "lon": -79.4383,
+    "website": "https://www.watch4deercatholic.church/",
+    "source": "https://www.watch4deercatholic.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "odd months; at St. Joseph, Lucinda, in even months"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "note": "odd months"
+      }
+    ]
+  },
+  {
+    "id": "st-bonaventure-grampian",
+    "name": "St. Bonaventure",
+    "town": "Grampian",
+    "region": "Oil City and DuBois",
+    "address": "461 Main St, Grampian, PA 16838",
+    "lat": 40.9665,
+    "lon": -78.6158,
+    "website": "https://www.sttimbon.org/",
+    "source": "https://www.sttimbon.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "christ-the-king-houtzdale",
+    "name": "Christ the King",
+    "town": "Houtzdale",
+    "region": "Oil City and DuBois",
+    "address": "123 Good St, Houtzdale, PA 16651",
+    "lat": 40.8311,
+    "lon": -78.3513,
+    "osm": ["way-404412248"],
+    "website": "https://cpoecc.org/",
+    "source": "https://cpoecc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "note": "weekday Masses change from week to week"
+  },
+  {
+    "id": "st-mary-crown",
+    "name": "St. Mary",
+    "town": "Crown",
+    "region": "Oil City and DuBois",
+    "address": "117 Lencer Dr, Leeper, PA 16233",
+    "lat": 41.3898,
+    "lon": -79.2568,
+    "website": "https://www.watch4deercatholic.church/",
+    "source": "https://www.watch4deercatholic.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-lucinda",
+    "name": "St. Joseph",
+    "town": "Lucinda",
+    "region": "Oil City and DuBois",
+    "address": "112 Rectory Ln, Lucinda, PA 16235",
+    "lat": 41.3107,
+    "lon": -79.3666,
+    "website": "https://www.watch4deercatholic.church/",
+    "source": "https://www.watch4deercatholic.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "even months; at St. Michael, Fryburg, in odd months"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "note": "even months"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-morrisdale",
+    "name": "St. Agnes",
+    "town": "Morrisdale",
+    "region": "Oil City and DuBois",
+    "address": "65 Deer Creek Rd, Morrisdale, PA 16858",
+    "lat": 40.9496,
+    "lon": -78.226,
+    "osm": ["way-1472780189"],
+    "website": "https://cpoecc.org/",
+    "source": "https://cpoecc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after the Sunday Mass",
+    "note": "weekday Masses change from week to week"
+  },
+  {
+    "id": "st-charles-new-bethlehem",
+    "name": "St. Charles",
+    "town": "New Bethlehem",
+    "region": "Oil City and DuBois",
+    "address": "201 Washington St, New Bethlehem, PA 16242",
+    "lat": 41.0048,
+    "lon": -79.3351,
+    "website": "https://dioceseoferie.org/stcharlesbethlehem/",
+    "source": "https://dioceseoferie.org/stcharlesbethlehem/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-oil-city",
+    "name": "St. Joseph",
+    "town": "Oil City",
+    "region": "Oil City and DuBois",
+    "address": "35 Pearl Ave, Oil City, PA 16301",
+    "lat": 41.4348,
+    "lon": -79.7043,
+    "website": "https://www.oilcitycatholic.com/",
+    "source": "https://www.oilcitycatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "end": "17:00",
+        "note": "before first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "ss-cosmas-and-damian-punxsutawney",
+    "name": "SS. Cosmas and Damian",
+    "town": "Punxsutawney",
+    "region": "Oil City and DuBois",
+    "address": "616 W Mahoning St, Punxsutawney, PA 15767",
+    "lat": 40.9427,
+    "lon": -78.9843,
+    "osm": ["way-1147360682"],
+    "website": "https://www.sscdchurch.com/",
+    "source": "https://www.sscdchurch.com/sacramental-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "May–August"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "September–April"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "note": "before first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30",
+        "note": "after Mass"
+      }
+    ]
+  },
+  {
+    "id": "st-richard-rimersburg",
+    "name": "St. Richard",
+    "town": "Rimersburg",
+    "region": "Oil City and DuBois",
+    "address": "Purity Ave, Rimersburg, PA 16248",
+    "lat": 41.0371,
+    "lon": -79.5033,
+    "website": "https://dioceseoferie.org/stcharlesbethlehem/",
+    "source": "https://dioceseoferie.org/stcharlesbethlehem/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-dominic-sigel",
+    "name": "St. Dominic",
+    "town": "Sigel",
+    "region": "Oil City and DuBois",
+    "address": "7017 Route 949, Sigel, PA 15860",
+    "lat": 41.2582,
+    "lon": -79.129,
+    "website": "https://www.icbrookville.com/",
+    "source": "https://www.icbrookville.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-sykesville",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Sykesville",
+    "region": "Oil City and DuBois",
+    "address": "20 Shaffer St, Sykesville, PA 15865",
+    "lat": 41.0516,
+    "lon": -78.8227,
+    "website": "https://www.weareholyspirit.com/",
+    "source": "https://www.eriercd.org/images/directoryparishchurch.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ],
+    "directory": "Diocese of Erie’s directory of December 2026"
+  },
+  {
+    "id": "st-titus-titusville",
+    "name": "St. Titus",
+    "town": "Titusville",
+    "region": "Oil City and DuBois",
+    "address": "513 W Main St, Titusville, PA 16354",
+    "lat": 41.6278,
+    "lon": -79.6814,
+    "osm": ["node-4727135736"],
+    "website": "https://www.sainttitus.com/",
+    "source": "https://www.sainttitus.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  }
+]
