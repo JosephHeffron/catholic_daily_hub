@@ -51,6 +51,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Lexington': { lat: 37.6, lon: -83.65, miles: 85 },
     // Near Greenville; it runs from Hickman on the Mississippi River to Irvington.
     'Diocese of Owensboro': { lat: 37.15, lon: -87.7, miles: 95 },
+    // Near Buckhannon; it runs from Williamson to Harpers Ferry, and from Chester to Bluefield.
+    'Diocese of Wheeling-Charleston': { lat: 38.75, lon: -80.15, miles: 140 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */

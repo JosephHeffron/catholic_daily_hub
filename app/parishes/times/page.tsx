@@ -97,19 +97,30 @@ const COVERS: Record<Region, string> = {
     'Bowling Green, Russellville, Franklin, Leitchfield, Hardinsburg and nearby, in Central Time',
   'Paducah and Hopkinsville':
     'Paducah, Mayfield, Murray, Calvert City, Hopkinsville, Oak Grove and nearby, in Central Time',
+  'Wheeling and Weirton': 'Wheeling, Weirton, Follansbee, Wellsburg, Moundsville and nearby',
+  'Clarksburg and Morgantown':
+    'Clarksburg, Fairmont, Morgantown, Kingwood, Grafton, Buckhannon, Weston, Elkins and nearby',
+  'Martinsburg and Keyser':
+    'Martinsburg, Charles Town, Shepherdstown, Berkeley Springs, Keyser, Romney, Petersburg and nearby',
+  'Parkersburg and New Martinsville':
+    'Parkersburg, Vienna, Ravenswood, Point Pleasant, Spencer, St. Marys, New Martinsville and nearby',
+  'Charleston and Huntington':
+    'Charleston, Huntington, Hurricane, St. Albans, Madison, Logan, Williamson, Gassaway and nearby',
+  'Beckley and Bluefield':
+    'Beckley, Oak Hill, Bluefield, Princeton, Welch, White Sulphur Springs, Summersville, Marlinton and nearby',
 }
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, Indiana, Kentucky and nearby: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, Indiana, Kentucky, West Virginia and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {
   return (
     <section className="space-y-6">
       <PageHeader
-        eyebrow="Ohio, Indiana and Kentucky"
+        eyebrow="Ohio, Indiana, Kentucky and West Virginia"
         title="Mass and Confession Times"
         aside={
           <Link className="btn-ghost" href="/parishes">

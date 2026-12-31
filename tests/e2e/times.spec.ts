@@ -94,12 +94,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('1004 churches')
+  await expect(status).toContainText('1103 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(15)
+  await expect(region.locator('optgroup')).toHaveCount(16)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -489,6 +489,36 @@ test('shows Kentucky, and a church in Tennessee that belongs to a Kentucky dioce
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows West Virginia, and a Mass that keeps to part of the year', async ({ page }) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(
+    region.locator('optgroup[label="Diocese of Wheeling-Charleston"] option'),
+  ).toHaveCount(6)
+  for (const [name, count] of [
+    ['Wheeling and Weirton', 18],
+    ['Clarksburg and Morgantown', 22],
+    ['Martinsburg and Keyser', 12],
+    ['Parkersburg and New Martinsville', 14],
+    ['Charleston and Huntington', 19],
+    ['Beckley and Bluefield', 14],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`${count} churches`)
+  }
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Saturday')
+  await page
+    .getByRole('button', { name: /St\. Bernard Chapel.*Snowshoe/ })
+    .first()
+    .click()
+  const dialog = page.getByRole('dialog', { name: 'St. Bernard Chapel' })
+  await expect(dialog).toContainText('November–April')
+  await expect(dialog).toContainText('May–October')
+  await page.keyboard.press('Escape')
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -511,7 +541,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('1004 churches')
+    await expect(status).toContainText('1103 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {
