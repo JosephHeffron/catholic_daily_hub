@@ -1,0 +1,5112 @@
+[
+  {
+    "id": "cathedral-of-st-joseph-wheeling",
+    "name": "Cathedral of St. Joseph",
+    "town": "Wheeling",
+    "region": "Wheeling and Weirton",
+    "address": "1300 Eoff St, Wheeling, WV 26003",
+    "lat": 40.0666,
+    "lon": -80.7199,
+    "osm": ["way-1023783903"],
+    "website": "https://saintjosephcathedral.com/",
+    "source": "https://saintjosephcathedral.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ],
+    "confessionNote": "The parish’s Mass and Confession page also lists Saturday, 5:00 to 5:45 PM"
+  },
+  {
+    "id": "corpus-christi-wheeling",
+    "name": "Corpus Christi",
+    "town": "Wheeling",
+    "region": "Wheeling and Weirton",
+    "address": "1518 Warwood Ave, Wheeling, WV 26003",
+    "lat": 40.116,
+    "lon": -80.6984,
+    "osm": ["way-1024001321"],
+    "website": "https://corpuschristiwheeling.org/",
+    "source": "https://corpuschristiwheeling.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "with the school"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-peace-wheeling",
+    "name": "Our Lady of Peace",
+    "town": "Wheeling",
+    "region": "Wheeling and Weirton",
+    "address": "690 Mount Olivet Rd, Wheeling, WV 26003",
+    "lat": 40.0212,
+    "lon": -80.6965,
+    "osm": ["node-356533449"],
+    "website": "https://olpwv.org/",
+    "source": "https://olpwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school Mass; see the bulletin"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-alphonsus-wheeling",
+    "name": "St. Alphonsus",
+    "town": "Wheeling",
+    "region": "Wheeling and Weirton",
+    "address": "2111 Market St, Wheeling, WV 26003",
+    "lat": 40.0613,
+    "lon": -80.7233,
+    "osm": ["way-828911652"],
+    "website": "https://stalswheeling.org/",
+    "source": "https://stalswheeling.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "except the last Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "last Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-wheeling",
+    "name": "St. Michael",
+    "town": "Wheeling",
+    "region": "Wheeling and Weirton",
+    "address": "1225 National Rd, Wheeling, WV 26003",
+    "lat": 40.0729,
+    "lon": -80.6828,
+    "osm": ["way-1026582481"],
+    "website": "https://stmikesparish.org/",
+    "source": "https://stmikesparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-wheeling",
+    "name": "St. Vincent de Paul",
+    "town": "Wheeling",
+    "region": "Wheeling and Weirton",
+    "address": "2244 Marshall Ave, Wheeling, WV 26003",
+    "lat": 40.0402,
+    "lon": -80.6558,
+    "osm": ["way-1026906661"],
+    "website": "https://saintvincentparish.org/",
+    "source": "https://saintvincentparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "when school is out"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also after morning Mass on the first Saturday"
+  },
+  {
+    "id": "our-lady-of-seven-dolors-triadelphia",
+    "name": "Our Lady of Seven Dolors",
+    "town": "Triadelphia",
+    "region": "Wheeling and Weirton",
+    "address": "Chapel Hill Rd, Triadelphia, WV 26059",
+    "lat": 40.054,
+    "lon": -80.6279,
+    "osm": ["node-6296895987"],
+    "website": "https://saintvincentparish.org/",
+    "source": "https://saintvincentparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false,
+        "note": "first Sunday"
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. Vincent de Paul, Wheeling"
+  },
+  {
+    "id": "sacred-heart-of-mary-weirton",
+    "name": "Sacred Heart of Mary",
+    "town": "Weirton",
+    "region": "Wheeling and Weirton",
+    "address": "200 Preston Ave, Weirton, WV 26062",
+    "lat": 40.4065,
+    "lon": -80.5331,
+    "osm": ["way-1024402785"],
+    "website": "https://sacredheartweirton.org/",
+    "source": "https://sacredheartweirton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "12:00",
+        "end": "13:00"
+      }
+    ],
+    "confessionNote": "Also after Mass on Thursday"
+  },
+  {
+    "id": "st-joseph-the-worker-weirton",
+    "name": "St. Joseph the Worker",
+    "town": "Weirton",
+    "region": "Wheeling and Weirton",
+    "address": "229 California Ave, Weirton, WV 26062",
+    "lat": 40.4106,
+    "lon": -80.5499,
+    "osm": ["way-1026222420"],
+    "website": "https://stjoeweirton.org/",
+    "source": "https://stjoeweirton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "second Sunday"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "08:00"
+      }
+    ],
+    "confessionNote": "On Saturday from noon to 1:00 PM, confessions are at Sacred Heart of Mary"
+  },
+  {
+    "id": "st-paul-weirton",
+    "name": "St. Paul",
+    "town": "Weirton",
+    "region": "Wheeling and Weirton",
+    "address": "140 Walnut St, Weirton, WV 26062",
+    "lat": 40.4001,
+    "lon": -80.5891,
+    "osm": ["way-918671351"],
+    "website": "https://stpaulcommunity.net/",
+    "source": "https://stpaulcommunity.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "with the school"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-follansbee",
+    "name": "St. Anthony",
+    "town": "Follansbee",
+    "region": "Wheeling and Weirton",
+    "address": "1017 Jefferson St, Follansbee, WV 26037",
+    "lat": 40.3296,
+    "lon": -80.5944,
+    "osm": ["way-1025053096"],
+    "website": "https://st-anthonyfwv.org/",
+    "source": "https://st-anthonyfwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-wellsburg",
+    "name": "St. John the Evangelist",
+    "town": "Wellsburg",
+    "region": "Wheeling and Weirton",
+    "address": "1300 Charles St, Wellsburg, WV 26070",
+    "lat": 40.2753,
+    "lon": -80.6104,
+    "osm": ["way-1026214150"],
+    "website": "https://stjohnwellsburg.com/",
+    "source": "https://stjohnwellsburg.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "10:00"
+      },
+      {
+        "day": "Monday",
+        "start": "08:00",
+        "end": "08:25"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:00",
+        "end": "08:25"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00",
+        "end": "08:25"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-new-cumberland",
+    "name": "Immaculate Conception",
+    "town": "New Cumberland",
+    "region": "Wheeling and Weirton",
+    "address": "1016 Ridge Ave, New Cumberland, WV 26047",
+    "lat": 40.4908,
+    "lon": -80.6012,
+    "osm": ["way-829833703"],
+    "website": "https://immaculateconceptionnc.org/",
+    "source": "https://immaculateconceptionnc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:15"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-chester",
+    "name": "Sacred Heart",
+    "town": "Chester",
+    "region": "Wheeling and Weirton",
+    "address": "424 4th St, Chester, WV 26034",
+    "lat": 40.6117,
+    "lon": -80.5637,
+    "osm": ["way-1024405880"],
+    "website": "https://sacredheartchester.org/",
+    "source": "https://sacredheartchester.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-moundsville",
+    "name": "St. Francis Xavier",
+    "town": "Moundsville",
+    "region": "Wheeling and Weirton",
+    "address": "912 7th St, Moundsville, WV 26041",
+    "lat": 39.9186,
+    "lon": -80.743,
+    "osm": ["way-839715867"],
+    "website": "https://sfxmoundsville.org/",
+    "source": "https://sfxmoundsville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-jude-glen-dale",
+    "name": "St. Jude",
+    "town": "Glen Dale",
+    "region": "Wheeling and Weirton",
+    "address": "710 Jefferson Ave, Glen Dale, WV 26038",
+    "lat": 39.9474,
+    "lon": -80.7512,
+    "osm": ["way-1026227491"],
+    "website": "https://stjudewv.com/",
+    "source": "https://stjudewv.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-john-benwood",
+    "name": "St. John",
+    "town": "Benwood",
+    "region": "Wheeling and Weirton",
+    "address": "622 Main St, Benwood, WV 26031",
+    "lat": 40.0168,
+    "lon": -80.7348,
+    "osm": ["way-1252172899"],
+    "website": "https://stjohnbenwood.org/",
+    "source": "https://stjohnbenwood.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-james-mcmechen",
+    "name": "St. James",
+    "town": "McMechen",
+    "region": "Wheeling and Weirton",
+    "address": "326 Logan St, McMechen, WV 26040",
+    "lat": 39.9931,
+    "lon": -80.7304,
+    "osm": ["way-1025938277"],
+    "website": "https://saintjameswv.org/",
+    "source": "https://saintjameswv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-martinsburg",
+    "name": "St. Joseph",
+    "town": "Martinsburg",
+    "region": "Martinsburg and Keyser",
+    "address": "225 S Queen St, Martinsburg, WV 25401",
+    "lat": 39.4559,
+    "lon": -77.9641,
+    "osm": ["way-547174878"],
+    "website": "http://www.stjosephwv.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-charles-town",
+    "name": "St. James",
+    "town": "Charles Town",
+    "region": "Martinsburg and Keyser",
+    "address": "49 Crosswinds Dr, Charles Town, WV 25414",
+    "lat": 39.267,
+    "lon": -77.839,
+    "osm": ["way-1025937199"],
+    "website": "https://www.stjameswv.org/",
+    "source": "https://www.stjameswv.org/mass-schedule-popup",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "06:30",
+        "end": "07:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:30",
+        "end": "07:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "06:30",
+        "end": "07:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:30",
+        "end": "07:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "07:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-chapel-harpers-ferry",
+    "name": "St. Peter Chapel",
+    "town": "Harpers Ferry",
+    "region": "Martinsburg and Keyser",
+    "address": "110 Church St, Harpers Ferry, WV 25425",
+    "lat": 39.3232,
+    "lon": -77.7319,
+    "osm": ["way-136439816"],
+    "website": "https://www.stjameswv.org/",
+    "source": "https://www.stjameswv.org/mass-schedule-popup",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:30"
+      }
+    ],
+    "note": "Served by St. James, Charles Town"
+  },
+  {
+    "id": "st-agnes-shepherdstown",
+    "name": "St. Agnes",
+    "town": "Shepherdstown",
+    "region": "Martinsburg and Keyser",
+    "address": "200 S Duke St, Shepherdstown, WV 25443",
+    "lat": 39.4319,
+    "lon": -77.8119,
+    "osm": ["way-1025048248"],
+    "website": "https://stagnesshepherdstown.org/",
+    "source": "https://stagnesshepherdstown.org/mass-times-and-reconciliation/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-bernadette-hedgesville",
+    "name": "St. Bernadette",
+    "town": "Hedgesville",
+    "region": "Martinsburg and Keyser",
+    "address": "113 W Main St, Hedgesville, WV 25427",
+    "lat": 39.5542,
+    "lon": -77.9955,
+    "osm": ["way-1025054990"],
+    "website": "https://stbernadettewv.org/",
+    "source": "https://stbernadettewv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:40"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-leo-inwood",
+    "name": "St. Leo",
+    "town": "Inwood",
+    "region": "Martinsburg and Keyser",
+    "address": "2109 Sulphur Springs Rd, Inwood, WV 25428",
+    "lat": 39.3515,
+    "lon": -77.9899,
+    "osm": ["way-1026230147"],
+    "website": "https://www.stleo.com/",
+    "source": "https://www.stleo.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:50"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-berkeley-springs",
+    "name": "St. Vincent de Paul",
+    "town": "Berkeley Springs",
+    "region": "Martinsburg and Keyser",
+    "address": "67 Liberty St, Berkeley Springs, WV 25411",
+    "lat": 39.626,
+    "lon": -78.228,
+    "osm": ["way-236941715"],
+    "website": "https://www.stvincentdepaulcatholicchurchbs.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "annunciation-of-our-lord-fort-ashby",
+    "name": "Annunciation of Our Lord",
+    "town": "Fort Ashby",
+    "region": "Martinsburg and Keyser",
+    "address": "8819 Frankfort Hwy, Fort Ashby, WV 26719",
+    "lat": 39.5195,
+    "lon": -78.7703,
+    "osm": ["way-1023994671"],
+    "website": "https://aoolsa.org/",
+    "source": "https://aoolsa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-ridgeley",
+    "name": "St. Anthony",
+    "town": "Ridgeley",
+    "region": "Martinsburg and Keyser",
+    "address": "176 Main St, Ridgeley, WV 26753",
+    "lat": 39.6439,
+    "lon": -78.771,
+    "osm": ["way-1025053861"],
+    "website": "https://aoolsa.org/",
+    "source": "https://aoolsa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "18:15"
+      }
+    ]
+  },
+  {
+    "id": "assumption-keyser",
+    "name": "Assumption",
+    "town": "Keyser",
+    "region": "Martinsburg and Keyser",
+    "address": "34 James St, Keyser, WV 26726",
+    "lat": 39.4411,
+    "lon": -78.9808,
+    "osm": ["way-1023996344"],
+    "website": "http://www.assumptionkeyserwv.org/",
+    "source": "http://www.assumptionkeyserwv.org/mass-intentions.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-grace-romney",
+    "name": "Our Lady of Grace",
+    "town": "Romney",
+    "region": "Martinsburg and Keyser",
+    "address": "299 School St, Romney, WV 26757",
+    "lat": 39.346,
+    "lon": -78.7625,
+    "osm": ["way-376533811"],
+    "website": "https://ourladyofgraceromneywv.org/",
+    "source": "https://ourladyofgraceromneywv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass on Sunday and Tuesday, or by appointment"
+  },
+  {
+    "id": "epiphany-of-the-lord-moorefield",
+    "name": "Epiphany of the Lord",
+    "town": "Moorefield",
+    "region": "Martinsburg and Keyser",
+    "address": "2029 State Road 55, Moorefield, WV 26836",
+    "lat": 39.069,
+    "lon": -78.9391,
+    "osm": ["way-1024004291"],
+    "website": "https://epiphanychurchmoorefield.org/",
+    "source": "https://epiphanychurchmoorefield.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-petersburg-wv",
+    "name": "St. Mary",
+    "town": "Petersburg, WV",
+    "region": "Martinsburg and Keyser",
+    "address": "4 Grant St, Petersburg, WV 26847",
+    "lat": 38.9939,
+    "lon": -79.118,
+    "osm": ["way-769912043"],
+    "website": "https://potomachighlandwvcatholic.org/",
+    "source": "https://potomachighlandwvcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "12:00",
+        "vigil": true,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:15"
+      }
+    ],
+    "confessionNote": "Also after Mass on Wednesday"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-franklin-wv",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Franklin, WV",
+    "region": "Martinsburg and Keyser",
+    "address": "167 Walnut St, Franklin, WV 26807",
+    "lat": 38.6422,
+    "lon": -79.3333,
+    "website": "https://potomachighlandwvcatholic.org/",
+    "source": "https://potomachighlandwvcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "1st/3rd of the month"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the weekday Mass, or by appointment"
+  },
+  {
+    "id": "all-saints-bridgeport-wv",
+    "name": "All Saints",
+    "town": "Bridgeport, WV",
+    "region": "Clarksburg and Morgantown",
+    "address": "317 E Main St, Bridgeport, WV 26330",
+    "lat": 39.2872,
+    "lon": -80.2467,
+    "osm": ["way-327704440"],
+    "website": "https://dwc.org/directory-listing/all-saints-bridgeport/2063",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-clarksburg",
+    "name": "Immaculate Conception",
+    "town": "Clarksburg",
+    "region": "Clarksburg and Morgantown",
+    "address": "126 E Pike St, Clarksburg, WV 26301",
+    "lat": 39.2797,
+    "lon": -80.3336,
+    "osm": ["way-373437238"],
+    "website": "https://www.icclarksburg.com/",
+    "source": "https://www.icclarksburg.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionNote": "Also during adoration on the first Friday"
+  },
+  {
+    "id": "st-james-the-apostle-clarksburg",
+    "name": "St. James the Apostle",
+    "town": "Clarksburg",
+    "region": "Clarksburg and Morgantown",
+    "address": "2107 Pride Ave, Clarksburg, WV 26301",
+    "lat": 39.2958,
+    "lon": -80.3504,
+    "osm": ["way-863540234"],
+    "website": "https://stjamesparishclarksburg.org/",
+    "source": "https://stjamesparishclarksburg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-salem-wv",
+    "name": "Sacred Heart",
+    "town": "Salem, WV",
+    "region": "Clarksburg and Morgantown",
+    "address": "53 Sacred Heart Ln, Salem, WV 26426",
+    "lat": 39.2829,
+    "lon": -80.559,
+    "website": "https://stjamesparishclarksburg.org/",
+    "source": "https://stjamesparishclarksburg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. James the Apostle, Clarksburg"
+  },
+  {
+    "id": "our-lady-of-perpetual-help-stonewood",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Stonewood",
+    "region": "Clarksburg and Morgantown",
+    "address": "8092 3rd St, Stonewood, WV 26301",
+    "lat": 39.2498,
+    "lon": -80.3152,
+    "osm": ["way-863540228"],
+    "website": "http://www.olphwv.com/",
+    "source": "http://www.olphwv.com/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-shinnston",
+    "name": "St. Ann",
+    "town": "Shinnston",
+    "region": "Clarksburg and Morgantown",
+    "address": "610 Pike St, Shinnston, WV 26431",
+    "lat": 39.397,
+    "lon": -80.2983,
+    "osm": ["way-1025050420"],
+    "website": "https://stannshinnston.com/",
+    "source": "https://stannshinnston.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:40"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-fairmont",
+    "name": "Immaculate Conception",
+    "town": "Fairmont",
+    "region": "Clarksburg and Morgantown",
+    "address": "329 Maryland Ave, Fairmont, WV 26554",
+    "lat": 39.4823,
+    "lon": -80.133,
+    "osm": ["way-1024114240"],
+    "website": "https://icfairmont.org/",
+    "source": "https://icfairmont.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "confessionSource": "https://icfairmont.org/sacraments/"
+  },
+  {
+    "id": "st-anthony-fairmont",
+    "name": "St. Anthony",
+    "town": "Fairmont",
+    "region": "Clarksburg and Morgantown",
+    "address": "1660 Mary Lou Retton Dr, Fairmont, WV 26554",
+    "lat": 39.4547,
+    "lon": -80.1761,
+    "osm": ["way-1025052105"],
+    "website": "https://stanthonyfairmont.org/",
+    "source": "https://stanthonyfairmont.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ],
+    "note": "The parish’s Sacraments page gives different weekday times"
+  },
+  {
+    "id": "st-peter-the-fisherman-fairmont",
+    "name": "St. Peter the Fisherman",
+    "town": "Fairmont",
+    "region": "Clarksburg and Morgantown",
+    "address": "Jackson and Madison Streets, Fairmont, WV 26554",
+    "lat": 39.4864,
+    "lon": -80.1421,
+    "osm": ["way-1026870935"],
+    "website": "https://thefisherman.org/",
+    "source": "https://thefisherman.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-monongah",
+    "name": "Holy Spirit",
+    "town": "Monongah",
+    "region": "Clarksburg and Morgantown",
+    "address": "687 Maple Terrace, Monongah, WV 26554",
+    "lat": 39.4613,
+    "lon": -80.2184,
+    "osm": ["way-1024112019"],
+    "website": "https://stanthonyfairmont.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-patrick-mannington",
+    "name": "St. Patrick",
+    "town": "Mannington",
+    "region": "Clarksburg and Morgantown",
+    "address": "204 Furbee Ave, Mannington, WV 26582",
+    "lat": 39.5289,
+    "lon": -80.3448,
+    "osm": ["way-1026583705"],
+    "website": "https://dwc.org/directory-listing/st-patrick-mannington/2161",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-peter-farmington",
+    "name": "St. Peter",
+    "town": "Farmington",
+    "region": "Clarksburg and Morgantown",
+    "address": "1304 Mill St, Farmington, WV 26571",
+    "lat": 39.5123,
+    "lon": -80.252,
+    "osm": ["way-1026871494"],
+    "website": "https://dwc.org/directory-listing/st-peter-farmington/2163",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-university-parish-morgantown-wv",
+    "name": "St. John University Parish",
+    "town": "Morgantown, WV",
+    "region": "Clarksburg and Morgantown",
+    "address": "1481 University Ave, Morgantown, WV 26505",
+    "lat": 39.6334,
+    "lon": -79.9554,
+    "osm": ["way-117996108"],
+    "website": "https://mountaineercatholic.com/",
+    "source": "https://mountaineercatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:15",
+        "end": "17:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:15",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:15",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "16:15",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also after the 9:00 AM Mass on the first Saturday"
+  },
+  {
+    "id": "st-francis-de-sales-morgantown-wv",
+    "name": "St. Francis de Sales",
+    "town": "Morgantown, WV",
+    "region": "Clarksburg and Morgantown",
+    "address": "1 Guthrie Ln, Morgantown, WV 26508",
+    "lat": 39.5815,
+    "lon": -79.951,
+    "osm": ["way-1003701875"],
+    "website": "https://stfrancisdesalesparish.com/",
+    "source": "https://stfrancisdesalesparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-the-evangelist-cheat-lake",
+    "name": "St. Luke the Evangelist",
+    "town": "Cheat Lake",
+    "region": "Clarksburg and Morgantown",
+    "address": "19 Jo Glen Dr, Morgantown, WV 26508",
+    "lat": 39.6739,
+    "lon": -79.8487,
+    "osm": ["relation-19033671"],
+    "website": "https://stlukemorgantown.com/",
+    "source": "https://stlukemorgantown.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-star-city",
+    "name": "St. Mary",
+    "town": "Star City",
+    "region": "Clarksburg and Morgantown",
+    "address": "3346 University Ave, Morgantown, WV 26505",
+    "lat": 39.6571,
+    "lon": -79.9806,
+    "osm": ["way-598237394"],
+    "website": "https://stmarystarcity.com/",
+    "source": "https://stmarystarcity.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:45",
+        "end": "18:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:10"
+      }
+    ],
+    "confessionSource": "https://stmarystarcity.com/sacraments/"
+  },
+  {
+    "id": "st-sebastian-kingwood",
+    "name": "St. Sebastian",
+    "town": "Kingwood",
+    "region": "Clarksburg and Morgantown",
+    "address": "322 E Main St, Kingwood, WV 26537",
+    "lat": 39.4708,
+    "lon": -79.6762,
+    "osm": ["way-1026872431"],
+    "website": "https://prestoncountycatholic.org/",
+    "source": "https://prestoncountycatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-edward-the-confessor-terra-alta",
+    "name": "St. Edward the Confessor",
+    "town": "Terra Alta",
+    "region": "Clarksburg and Morgantown",
+    "address": "1204 E State Ave, Terra Alta, WV 26764",
+    "lat": 39.4408,
+    "lon": -79.5316,
+    "website": "https://prestoncountycatholic.org/",
+    "source": "https://prestoncountycatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "15:00",
+        "note": "first Tuesday"
+      }
+    ],
+    "note": "On the last Tuesday, Mass is at Majestic Care of Hopemont"
+  },
+  {
+    "id": "st-zita-masontown",
+    "name": "St. Zita",
+    "town": "Masontown",
+    "region": "Clarksburg and Morgantown",
+    "address": "33 Maple St, Masontown, WV 26542",
+    "lat": 39.5485,
+    "lon": -79.8005,
+    "website": "https://prestoncountycatholic.org/",
+    "source": "https://prestoncountycatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "note": "first Wednesday"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-grafton-wv",
+    "name": "St. Augustine",
+    "town": "Grafton, WV",
+    "region": "Clarksburg and Morgantown",
+    "address": "17 W Washington St, Grafton, WV 26354",
+    "lat": 39.3418,
+    "lon": -80.0194,
+    "osm": ["way-1025054366"],
+    "website": "https://staugustinewv.org/",
+    "source": "https://staugustinewv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:20"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-philippi",
+    "name": "St. Elizabeth",
+    "town": "Philippi",
+    "region": "Clarksburg and Morgantown",
+    "address": "College Hill, Philippi, WV 26416",
+    "lat": 39.1632,
+    "lon": -80.0502,
+    "osm": ["way-1025396317"],
+    "website": "https://saintelizabethphilippi.org/",
+    "source": "https://saintelizabethphilippi.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Advent and Lent penance services, or by appointment"
+  },
+  {
+    "id": "holy-rosary-buckhannon",
+    "name": "Holy Rosary",
+    "town": "Buckhannon",
+    "region": "Clarksburg and Morgantown",
+    "address": "35 Franklin St, Buckhannon, WV 26201",
+    "lat": 38.9919,
+    "lon": -80.2342,
+    "osm": ["way-390953877"],
+    "website": "https://holyrosarywv.org/",
+    "source": "https://holyrosarywv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "in the chapel of St. Joseph Hospital"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "in the chapel of St. Joseph Hospital"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-chapel-pickens",
+    "name": "Sacred Heart Chapel",
+    "town": "Pickens",
+    "region": "Clarksburg and Morgantown",
+    "address": "Pickens, WV 26230",
+    "lat": 38.6551,
+    "lon": -80.2117,
+    "website": "https://holyrosarywv.org/",
+    "source": "https://holyrosarywv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "1st/3rd of the month"
+      }
+    ],
+    "confessions": [],
+    "note": "Served by Holy Rosary, Buckhannon"
+  },
+  {
+    "id": "st-patrick-weston",
+    "name": "St. Patrick",
+    "town": "Weston",
+    "region": "Clarksburg and Morgantown",
+    "address": "210 Center Ave, Weston, WV 26452",
+    "lat": 39.0379,
+    "lon": -80.4658,
+    "osm": ["way-374384500"],
+    "website": "https://spchurchweston.org/",
+    "source": "https://spchurchweston.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:50",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:50",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00"
+      }
+    ],
+    "confessionNote": "Also after Mass on Friday"
+  },
+  {
+    "id": "st-boniface-camden-wv",
+    "name": "St. Boniface",
+    "town": "Camden, WV",
+    "region": "Clarksburg and Morgantown",
+    "address": "9140 US Highway 33 W, Camden, WV 26338",
+    "lat": 39.0337,
+    "lon": -80.6289,
+    "osm": ["way-1025055529"],
+    "website": "https://dwc.org/directory-listing/st-boniface-camden/2079",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "good-shepherd-glenville",
+    "name": "Good Shepherd",
+    "town": "Glenville",
+    "region": "Clarksburg and Morgantown",
+    "address": "701 Mineral Rd, Glenville, WV 26351",
+    "lat": 38.9406,
+    "lon": -80.827,
+    "osm": ["way-843361189"],
+    "website": "https://dwc.org/directory-listing/good-shepherd-mission-glenville/2102",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-brendan-elkins",
+    "name": "St. Brendan",
+    "town": "Elkins",
+    "region": "Clarksburg and Morgantown",
+    "address": "181 St. Brendan Way, Elkins, WV 26241",
+    "lat": 38.9259,
+    "lon": -79.8467,
+    "osm": ["node-356535186"],
+    "website": "https://stbrendanwv.weebly.com/",
+    "source": "https://stbrendanwv.weebly.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-coalton",
+    "name": "St. Patrick",
+    "town": "Coalton",
+    "region": "Clarksburg and Morgantown",
+    "address": "200 Church St, Coalton, WV 26257",
+    "lat": 38.895,
+    "lon": -79.9656,
+    "website": "https://stbrendanwv.weebly.com/",
+    "source": "https://stbrendanwv.weebly.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. Brendan, Elkins"
+  },
+  {
+    "id": "st-thomas-aquinas-thomas",
+    "name": "St. Thomas Aquinas",
+    "town": "Thomas",
+    "region": "Clarksburg and Morgantown",
+    "address": "316 Brown St, Thomas, WV 26292",
+    "lat": 39.1508,
+    "lon": -79.4958,
+    "osm": ["way-400524929"],
+    "website": "http://www.sttsite.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-mercy-parsons",
+    "name": "Our Lady of Mercy",
+    "town": "Parsons",
+    "region": "Clarksburg and Morgantown",
+    "address": "221 Water St, Parsons, WV 26287",
+    "lat": 39.0982,
+    "lon": -79.6793,
+    "website": "https://dwc.org/directory-listing/our-lady-of-mercy-mission-parsons/2151",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-francis-xavier-parkersburg",
+    "name": "St. Francis Xavier",
+    "town": "Parkersburg",
+    "region": "Parkersburg and New Martinsville",
+    "address": "532 Market St, Parkersburg, WV 26101",
+    "lat": 39.266,
+    "lon": -81.5599,
+    "osm": ["way-398562156"],
+    "website": "https://www.stx-pburg.org/",
+    "source": "https://www.stx-pburg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://www.stx-pburg.org/sacraments"
+  },
+  {
+    "id": "st-margaret-mary-parkersburg",
+    "name": "St. Margaret Mary",
+    "town": "Parkersburg",
+    "region": "Parkersburg and New Martinsville",
+    "address": "2500 Dudley Ave, Parkersburg, WV 26101",
+    "lat": 39.2804,
+    "lon": -81.5409,
+    "osm": ["way-919716202"],
+    "website": "https://www.stmmdwc.org/",
+    "source": "https://www.stmmdwc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-monica-lubeck",
+    "name": "St. Monica",
+    "town": "Lubeck",
+    "region": "Parkersburg and New Martinsville",
+    "address": "1942 Harris Hwy, Lubeck, WV 26181",
+    "lat": 39.2309,
+    "lon": -81.6347,
+    "website": "https://www.stx-pburg.org/",
+    "source": "https://www.stx-pburg.org/st-monica-parish",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. Francis Xavier, Parkersburg"
+  },
+  {
+    "id": "st-michael-vienna-wv",
+    "name": "St. Michael",
+    "town": "Vienna, WV",
+    "region": "Parkersburg and New Martinsville",
+    "address": "213 55th St, Vienna, WV 26105",
+    "lat": 39.3438,
+    "lon": -81.5385,
+    "osm": ["way-919683741"],
+    "website": "https://stmichaelvienna.com/",
+    "source": "https://stmichaelvienna.com/about/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-of-hungary-elizabeth",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Elizabeth",
+    "region": "Parkersburg and New Martinsville",
+    "address": "24 Butternut St, Elizabeth, WV 26143",
+    "lat": 39.0517,
+    "lon": -81.3956,
+    "website": "https://stelizabethhungarywv.org/",
+    "source": "https://stelizabethhungarywv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Mass, or by appointment"
+  },
+  {
+    "id": "holy-redeemer-spencer-wv",
+    "name": "Holy Redeemer",
+    "town": "Spencer, WV",
+    "region": "Parkersburg and New Martinsville",
+    "address": "602 Parkersburg Rd, Spencer, WV 25276",
+    "lat": 38.8156,
+    "lon": -81.3658,
+    "website": "https://holyredeemerwv.org/",
+    "source": "https://holyredeemerwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Friday, at the shrine"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "except the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-matthew-ravenswood",
+    "name": "St. Matthew",
+    "town": "Ravenswood",
+    "region": "Parkersburg and New Martinsville",
+    "address": "400 Kaiser Ave, Ravenswood, WV 26164",
+    "lat": 38.9543,
+    "lon": -81.7588,
+    "osm": ["way-1026581701"],
+    "website": "https://stmatthewswv.org/",
+    "source": "https://stmatthewswv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:15"
+      }
+    ],
+    "confessionNote": "Also 15 minutes before each Mass"
+  },
+  {
+    "id": "sacred-heart-point-pleasant",
+    "name": "Sacred Heart",
+    "town": "Point Pleasant",
+    "region": "Parkersburg and New Martinsville",
+    "address": "2222 Jackson Ave, Point Pleasant, WV 25550",
+    "lat": 38.8643,
+    "lon": -82.1266,
+    "website": "https://stmatthewswv.org/",
+    "source": "https://stmatthewswv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:15"
+      }
+    ],
+    "note": "On the first Wednesday, adoration is at 6:30 PM and Mass follows it. Served by St. Matthew, Ravenswood"
+  },
+  {
+    "id": "st-john-st-marys-wv",
+    "name": "St. John",
+    "town": "St. Marys, WV",
+    "region": "Parkersburg and New Martinsville",
+    "address": "310 Washington St, St. Marys, WV 26170",
+    "lat": 39.3897,
+    "lon": -81.2039,
+    "osm": ["way-1026221146"],
+    "website": "https://stjohncatholic.org/",
+    "source": "https://stjohncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-chapel-pennsboro",
+    "name": "St. Joseph Chapel",
+    "town": "Pennsboro",
+    "region": "Parkersburg and New Martinsville",
+    "address": "Pennsboro, WV 26415",
+    "lat": 39.2851,
+    "lon": -80.9684,
+    "website": "https://stjohncatholic.org/",
+    "source": "https://stjohncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Christ Our Hope Mission, Harrisville, has met here since its church burned in 2021"
+  },
+  {
+    "id": "st-vincent-de-paul-new-martinsville",
+    "name": "St. Vincent de Paul",
+    "town": "New Martinsville",
+    "region": "Parkersburg and New Martinsville",
+    "address": "21 Rosary Rd, New Martinsville, WV 26155",
+    "lat": 39.6719,
+    "lon": -80.8583,
+    "osm": ["way-1026904497"],
+    "website": "http://svdpnm.org/",
+    "source": "http://svdpnm.org/MassSchedule.htm",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The parish’s page gives a time that its weekly schedule places at another church, so ask the parish"
+  },
+  {
+    "id": "st-joseph-proctor",
+    "name": "St. Joseph",
+    "town": "Proctor",
+    "region": "Parkersburg and New Martinsville",
+    "address": "64 Frohnapfel Ln, Proctor, WV 26055",
+    "lat": 39.7316,
+    "lon": -80.7172,
+    "osm": ["way-1472954351"],
+    "website": "http://svdpnm.org/",
+    "source": "http://svdpnm.org/MassSchedule.htm",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ],
+    "note": "Served by St. Vincent de Paul, New Martinsville"
+  },
+  {
+    "id": "mater-dolorosa-paden-city",
+    "name": "Mater Dolorosa",
+    "town": "Paden City",
+    "region": "Parkersburg and New Martinsville",
+    "address": "302 E Main St, Paden City, WV 26159",
+    "lat": 39.6025,
+    "lon": -80.9331,
+    "osm": ["way-1024116533"],
+    "website": "https://mdhrcatholic.org/",
+    "source": "https://mdhrcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-sistersville",
+    "name": "Holy Rosary",
+    "town": "Sistersville",
+    "region": "Parkersburg and New Martinsville",
+    "address": "519 Main St, Sistersville, WV 26175",
+    "lat": 39.5657,
+    "lon": -80.9946,
+    "osm": ["node-356530808"],
+    "website": "https://mdhrcatholic.org/",
+    "source": "https://mdhrcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "basilica-of-the-co-cathedral-of-the-sacred-heart-charleston",
+    "name": "Basilica of the Co-Cathedral of the Sacred Heart",
+    "town": "Charleston",
+    "region": "Charleston and Huntington",
+    "address": "1032 Virginia St E, Charleston, WV 25301",
+    "lat": 38.3478,
+    "lon": -81.6341,
+    "osm": ["way-334631419"],
+    "website": "https://sacredheartcocathedral.com/",
+    "source": "https://sacredheartcocathedral.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "note": "The parish’s Mass Times page also lists Friday at 8:15 AM"
+  },
+  {
+    "id": "st-agnes-charleston",
+    "name": "St. Agnes",
+    "town": "Charleston",
+    "region": "Charleston and Huntington",
+    "address": "49th St and Staunton Ave SE, Charleston, WV 25304",
+    "lat": 38.3218,
+    "lon": -81.5774,
+    "osm": ["way-1020404910"],
+    "website": "https://stagnescharlestonwv.org/",
+    "source": "https://stagnescharlestonwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "note": "For Monday, see the parish’s calendar"
+  },
+  {
+    "id": "st-anthony-charleston",
+    "name": "St. Anthony",
+    "town": "Charleston",
+    "region": "Charleston and Huntington",
+    "address": "1000 6th St, Charleston, WV 25302",
+    "lat": 38.3662,
+    "lon": -81.6556,
+    "osm": ["way-377421704"],
+    "website": "https://stanthonywv.com/",
+    "source": "https://stanthonywv.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-hills-elkview",
+    "name": "Our Lady of the Hills",
+    "town": "Elkview",
+    "region": "Charleston and Huntington",
+    "address": "100 Jackson Dr, Elkview, WV 25071",
+    "lat": 38.3996,
+    "lon": -81.4852,
+    "osm": ["way-1024118986"],
+    "website": "https://ourladyofthehills.com/",
+    "source": "https://ourladyofthehills.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "blessed-sacrament-south-charleston-wv",
+    "name": "Blessed Sacrament",
+    "town": "South Charleston, WV",
+    "region": "Charleston and Huntington",
+    "address": "305 E St, South Charleston, WV 25303",
+    "lat": 38.3648,
+    "lon": -81.6965,
+    "osm": ["way-379036625"],
+    "website": "https://blessedsacramentwv.org/",
+    "source": "https://blessedsacramentwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-dunbar",
+    "name": "Christ the King",
+    "town": "Dunbar",
+    "region": "Charleston and Huntington",
+    "address": "1504 Grosscup Ave, Dunbar, WV 25064",
+    "lat": 38.3584,
+    "lon": -81.7455,
+    "osm": ["way-381686017"],
+    "website": "https://triparishwv.org/",
+    "source": "https://triparishwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-trinity-nitro",
+    "name": "Holy Trinity",
+    "town": "Nitro",
+    "region": "Charleston and Huntington",
+    "address": "2219 22nd St, Nitro, WV 25143",
+    "lat": 38.4231,
+    "lon": -81.8409,
+    "osm": ["way-570810571"],
+    "website": "https://triparishwv.org/",
+    "source": "https://triparishwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-bancroft",
+    "name": "St. Patrick",
+    "town": "Bancroft",
+    "region": "Charleston and Huntington",
+    "address": "207 Jefferson St, Bancroft, WV 25011",
+    "lat": 38.5095,
+    "lon": -81.8416,
+    "website": "https://triparishwv.org/",
+    "source": "https://triparishwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-of-assisi-st-albans",
+    "name": "St. Francis of Assisi",
+    "town": "St. Albans",
+    "region": "Charleston and Huntington",
+    "address": "524 Holley St, St. Albans, WV 25177",
+    "lat": 38.3843,
+    "lon": -81.8244,
+    "osm": ["relation-18766217"],
+    "website": "https://stfranciswv.org/",
+    "source": "https://stfranciswv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "ascension-hurricane",
+    "name": "Ascension",
+    "town": "Hurricane",
+    "region": "Charleston and Huntington",
+    "address": "905 Hickory Mill Rd, Hurricane, WV 25526",
+    "lat": 38.44,
+    "lon": -81.9963,
+    "osm": ["way-349903644"],
+    "website": "https://ascensionhurricane.org/",
+    "source": "https://ascensionhurricane.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "Also after the 9:00 AM Mass on the first Saturday"
+  },
+  {
+    "id": "st-stephen-ona",
+    "name": "St. Stephen",
+    "town": "Ona",
+    "region": "Charleston and Huntington",
+    "address": "651 Hollow Rd, Ona, WV 25545",
+    "lat": 38.4255,
+    "lon": -82.2116,
+    "website": "https://ststephens1.com/",
+    "source": "https://ststephens1.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass, or by appointment"
+  },
+  {
+    "id": "st-joseph-huntington-wv",
+    "name": "St. Joseph",
+    "town": "Huntington, WV",
+    "region": "Charleston and Huntington",
+    "address": "1304 6th Ave, Huntington, WV 25701",
+    "lat": 38.4193,
+    "lon": -82.4361,
+    "osm": ["way-621838407"],
+    "website": "https://stjoeshuntington.org/",
+    "source": "https://stjoeshuntington.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-fatima-huntington-wv",
+    "name": "Our Lady of Fatima",
+    "town": "Huntington, WV",
+    "region": "Charleston and Huntington",
+    "address": "545 Norway Ave, Huntington, WV 25705",
+    "lat": 38.4042,
+    "lon": -82.4002,
+    "osm": ["way-737067202"],
+    "website": "https://ourfatimafamily.com/",
+    "source": "https://ourfatimafamily.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-huntington-wv",
+    "name": "Sacred Heart",
+    "town": "Huntington, WV",
+    "region": "Charleston and Huntington",
+    "address": "2015 Adams Ave, Huntington, WV 25704",
+    "lat": 38.4094,
+    "lon": -82.4889,
+    "osm": ["node-11488294356"],
+    "website": "https://shcchwv.com/",
+    "source": "https://shcchwv.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-claver-huntington-wv",
+    "name": "St. Peter Claver",
+    "town": "Huntington, WV",
+    "region": "Charleston and Huntington",
+    "address": "828 15th St, Huntington, WV 25701",
+    "lat": 38.4159,
+    "lon": -82.4322,
+    "osm": ["way-584963925"],
+    "website": "https://spcwv.com/",
+    "source": "https://spcwv.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After each Mass, or by appointment"
+  },
+  {
+    "id": "st-mary-queen-of-heaven-madison-wv",
+    "name": "St. Mary Queen of Heaven",
+    "town": "Madison, WV",
+    "region": "Charleston and Huntington",
+    "address": "51 Madison Ave, Madison, WV 25130",
+    "lat": 38.0619,
+    "lon": -81.8214,
+    "osm": ["way-1026580779"],
+    "website": "https://stmarymadisonwv.org/",
+    "source": "https://stmarymadisonwv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment"
+  },
+  {
+    "id": "st-barbara-chapmanville",
+    "name": "St. Barbara",
+    "town": "Chapmanville",
+    "region": "Charleston and Huntington",
+    "address": "33 Sawmill Rd, Chapmanville, WV 25508",
+    "lat": 37.9967,
+    "lon": -82.0428,
+    "website": "https://stmarymadisonwv.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-francis-of-assisi-logan-wv",
+    "name": "St. Francis of Assisi",
+    "town": "Logan, WV",
+    "region": "Charleston and Huntington",
+    "address": "561 Main St, Logan, WV 25601",
+    "lat": 37.845,
+    "lon": -81.9868,
+    "osm": ["way-1025929804"],
+    "website": "https://stfrancislogan.org/",
+    "source": "https://stfrancislogan.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-williamson",
+    "name": "Sacred Heart",
+    "town": "Williamson",
+    "region": "Charleston and Huntington",
+    "address": "160 W 4th Ave, Williamson, WV 25661",
+    "lat": 37.6763,
+    "lon": -82.2785,
+    "osm": ["way-392190059"],
+    "website": "https://dwc.org/directory-listing/sacred-heart-williamson/2179",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-montgomery-wv",
+    "name": "Immaculate Conception",
+    "town": "Montgomery, WV",
+    "region": "Charleston and Huntington",
+    "address": "708 1st Ave, Montgomery, WV 25136",
+    "lat": 38.1796,
+    "lon": -81.3302,
+    "osm": ["way-1024115277"],
+    "website": "https://dwc.org/directory-listing/immaculate-conception-montgomery/2086",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthonys-shrine-boomer",
+    "name": "St. Anthony’s Shrine",
+    "town": "Boomer",
+    "region": "Charleston and Huntington",
+    "address": "2764 Midland Trail, Boomer, WV 25031",
+    "lat": 38.1525,
+    "lon": -81.2892,
+    "website": "https://dwc.org/directory-listing/st-anthonys-shrine-mission-boomer/2072",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-thomas-gassaway",
+    "name": "St. Thomas",
+    "town": "Gassaway",
+    "region": "Charleston and Huntington",
+    "address": "624 Kanawha St, Gassaway, WV 26624",
+    "lat": 38.6718,
+    "lon": -80.7728,
+    "osm": ["way-435971921"],
+    "website": "https://stthomasgassaway.org/",
+    "source": "https://stthomasgassaway.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before or after Mass, or by appointment",
+    "note": "The parish’s older Liturgy page gives different times"
+  },
+  {
+    "id": "risen-lord-maysel",
+    "name": "Risen Lord",
+    "town": "Maysel",
+    "region": "Charleston and Huntington",
+    "address": "67 Wallback Rd, Maysel, WV 25133",
+    "lat": 38.4888,
+    "lon": -81.1235,
+    "website": "https://stthomasgassaway.org/",
+    "source": "https://stthomasgassaway.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Serves Clay. Served by St. Thomas, Gassaway"
+  },
+  {
+    "id": "st-francis-de-sales-beckley",
+    "name": "St. Francis de Sales",
+    "town": "Beckley",
+    "region": "Beckley and Bluefield",
+    "address": "614 S Oakwood Ave, Beckley, WV 25801",
+    "lat": 37.7701,
+    "lon": -81.1968,
+    "osm": ["way-1025397134"],
+    "website": "https://stfrancis-wv.org/",
+    "source": "https://stfrancis-wv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "except the first Sunday"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "ss-peter-and-paul-oak-hill",
+    "name": "Ss. Peter and Paul",
+    "town": "Oak Hill",
+    "region": "Beckley and Bluefield",
+    "address": "129 Elmore St, Oak Hill, WV 25901",
+    "lat": 37.9848,
+    "lon": -81.1432,
+    "osm": ["way-1024411871"],
+    "website": "https://stsppcatholic.org/",
+    "source": "https://stsppcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-hinton",
+    "name": "St. Patrick",
+    "town": "Hinton",
+    "region": "Beckley and Bluefield",
+    "address": "309 2nd Ave, Hinton, WV 25951",
+    "lat": 37.6738,
+    "lon": -80.8911,
+    "osm": ["way-1026582828"],
+    "website": "http://saintpatrick.bravesites.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-bluefield",
+    "name": "Sacred Heart",
+    "town": "Bluefield",
+    "region": "Beckley and Bluefield",
+    "address": "1003 Wyoming St, Bluefield, WV 24701",
+    "lat": 37.2708,
+    "lon": -81.2168,
+    "osm": ["way-1024404236"],
+    "website": "https://sacredheartbluefield.org/",
+    "source": "https://sacredheartbluefield.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-princeton-wv",
+    "name": "Sacred Heart",
+    "town": "Princeton, WV",
+    "region": "Beckley and Bluefield",
+    "address": "507 Harrison St, Princeton, WV 24740",
+    "lat": 37.3691,
+    "lon": -81.0902,
+    "osm": ["way-551538073"],
+    "website": "https://sacredheartprinceton.org/",
+    "source": "https://sacredheartprinceton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-welch",
+    "name": "St. Peter",
+    "town": "Welch",
+    "region": "Beckley and Bluefield",
+    "address": "111 Virginia Ave, Welch, WV 24801",
+    "lat": 37.432,
+    "lon": -81.5828,
+    "osm": ["way-401148137"],
+    "website": "https://stpeterwelch.org/",
+    "source": "https://stpeterwelch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-powhatan",
+    "name": "Sacred Heart",
+    "town": "Powhatan",
+    "region": "Beckley and Bluefield",
+    "address": "35508 Coal Heritage Rd, Powhatan, WV 24868",
+    "lat": 37.4008,
+    "lon": -81.4201,
+    "website": "https://stpeterwelch.org/",
+    "source": "https://stpeterwelch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. Peter, Welch"
+  },
+  {
+    "id": "holy-cross-chapel-pineville-wv",
+    "name": "Holy Cross Chapel",
+    "town": "Pineville, WV",
+    "region": "Beckley and Bluefield",
+    "address": "595 Appalachian Hwy, Pineville, WV 24874",
+    "lat": 37.5889,
+    "lon": -81.5349,
+    "osm": ["way-828872842"],
+    "website": "https://stpeterwelch.org/",
+    "source": "https://stpeterwelch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "note": "1st/3rd of the month"
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. Peter, Welch"
+  },
+  {
+    "id": "st-charles-borromeo-white-sulphur-springs",
+    "name": "St. Charles Borromeo",
+    "town": "White Sulphur Springs",
+    "region": "Beckley and Bluefield",
+    "address": "40798 Midland Trail E, White Sulphur Springs, WV 24986",
+    "lat": 37.7842,
+    "lon": -80.3078,
+    "osm": ["way-353052705"],
+    "website": "https://stcharlesborromeowv.org/",
+    "source": "https://stcharlesborromeowv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "except the first Saturday, May–October"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "chapel-of-the-immaculate-conception-williamsburg-wv",
+    "name": "Chapel of the Immaculate Conception",
+    "town": "Williamsburg, WV",
+    "region": "Beckley and Bluefield",
+    "address": "Williamsburg, WV 24991",
+    "lat": 37.9701,
+    "lon": -80.4923,
+    "website": "https://stcharlesborromeowv.org/",
+    "source": "https://stcharlesborromeowv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "first Saturday, May–October"
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. Charles Borromeo, White Sulphur Springs"
+  },
+  {
+    "id": "st-catherine-of-siena-ronceverte",
+    "name": "St. Catherine of Siena",
+    "town": "Ronceverte",
+    "region": "Beckley and Bluefield",
+    "address": "163 Walnut St, Ronceverte, WV 24970",
+    "lat": 37.748,
+    "lon": -80.4704,
+    "osm": ["way-1025056635"],
+    "website": "https://stcatherinewv.org/",
+    "source": "https://stcatherinewv.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-rainelle",
+    "name": "Sacred Heart",
+    "town": "Rainelle",
+    "region": "Beckley and Bluefield",
+    "address": "109 13th St, Rainelle, WV 25962",
+    "lat": 37.972,
+    "lon": -80.7574,
+    "website": "https://dwc.org/directory-listing/sacred-heart-mission-rainelle/2177",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-evangelist-summersville",
+    "name": "St. John the Evangelist",
+    "town": "Summersville",
+    "region": "Beckley and Bluefield",
+    "address": "1704 Webster Rd, Summersville, WV 26651",
+    "lat": 38.2855,
+    "lon": -80.8413,
+    "osm": ["way-829775651"],
+    "website": "https://stjohnsummersville.org/",
+    "source": "https://stjohnsummersville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-richwood",
+    "name": "Holy Family",
+    "town": "Richwood",
+    "region": "Beckley and Bluefield",
+    "address": "4 Maple St, Richwood, WV 26261",
+    "lat": 38.2217,
+    "lon": -80.5324,
+    "osm": ["way-1024004900"],
+    "website": "https://dwc.org/directory-listing/holy-family-richwood/2106",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anne-webster-springs",
+    "name": "St. Anne",
+    "town": "Webster Springs",
+    "region": "Beckley and Bluefield",
+    "address": "160 McGraw Ave, Webster Springs, WV 26288",
+    "lat": 38.4764,
+    "lon": -80.412,
+    "osm": ["way-762706396"],
+    "website": "https://dwc.org/directory-listing/st-anne-webster-springs/2066",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-neumann-marlinton",
+    "name": "St. John Neumann",
+    "town": "Marlinton",
+    "region": "Beckley and Bluefield",
+    "address": "714 10th Ave, Marlinton, WV 24954",
+    "lat": 38.2198,
+    "lon": -80.0869,
+    "osm": ["way-1025939127"],
+    "website": "https://pocahontascatholic.org/",
+    "source": "https://pocahontascatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekday Masses are announced in the bulletin"
+  },
+  {
+    "id": "st-bernard-chapel-snowshoe",
+    "name": "St. Bernard Chapel",
+    "town": "Snowshoe",
+    "region": "Beckley and Bluefield",
+    "address": "6332 Snowshoe Dr, Snowshoe, WV 26209",
+    "lat": 38.4086,
+    "lon": -79.9956,
+    "osm": ["way-321600403"],
+    "website": "https://pocahontascatholic.org/",
+    "source": "https://pocahontascatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true,
+        "note": "November–April"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "note": "May–October"
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. John Neumann, Marlinton"
+  },
+  {
+    "id": "st-mark-the-evangelist-bartow",
+    "name": "St. Mark the Evangelist",
+    "town": "Bartow",
+    "region": "Beckley and Bluefield",
+    "address": "92 Catholic Church Rd, Bartow, WV 24920",
+    "lat": 38.543,
+    "lon": -79.7841,
+    "osm": ["way-289967604"],
+    "website": "https://pocahontascatholic.org/",
+    "source": "https://pocahontascatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Served by St. John Neumann, Marlinton. Weekday Masses are announced in the bulletin"
+  }
+]

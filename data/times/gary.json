@@ -1,0 +1,2407 @@
+[
+  {
+    "id": "cathedral-of-the-holy-angels-gary",
+    "name": "Cathedral of the Holy Angels",
+    "town": "Gary",
+    "region": "Gary and Hammond",
+    "address": "640 Tyler St, Gary, IN 46402",
+    "lat": 41.5994,
+    "lon": -87.3485,
+    "osm": ["relation-15479656"],
+    "website": "https://garycathedral.org/",
+    "source": "https://garycathedral.org/mass/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-of-the-lake-gary",
+    "name": "St. Mary of the Lake",
+    "town": "Gary",
+    "region": "Gary and Hammond",
+    "address": "6060 Miller Ave, Gary, IN 46403",
+    "lat": 41.6,
+    "lon": -87.265,
+    "osm": ["node-358676914"],
+    "website": "http://stmaryofthelakegary.org/",
+    "source": "http://stmaryofthelakegary.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ss-monica-and-luke-gary",
+    "name": "Ss. Monica and Luke",
+    "town": "Gary",
+    "region": "Gary and Hammond",
+    "address": "645 Rhode Island St, Gary, IN 46402",
+    "lat": 41.5994,
+    "lon": -87.3257,
+    "website": "https://stsmonicaluke.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-hobart",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Hobart",
+    "region": "Gary and Hammond",
+    "address": "3530 Illinois St, Hobart, IN 46342",
+    "lat": 41.5536,
+    "lon": -87.2766,
+    "website": "https://www.abvmparish.org/",
+    "source": "https://www.abvmparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-bridget-hobart",
+    "name": "St. Bridget",
+    "town": "Hobart",
+    "region": "Gary and Hammond",
+    "address": "107 Main St, Hobart, IN 46342",
+    "lat": 41.5339,
+    "lon": -87.256,
+    "osm": ["node-358681927"],
+    "website": "https://stbridgethobart.org/",
+    "source": "https://stbridgethobart.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ],
+    "confessionSource": "https://stbridgethobart.org/sacraments/"
+  },
+  {
+    "id": "holy-name-of-jesus-cedar-lake",
+    "name": "Holy Name of Jesus",
+    "town": "Cedar Lake",
+    "region": "Gary and Hammond",
+    "address": "11000 W 133rd Ave, Cedar Lake, IN 46303",
+    "lat": 41.3774,
+    "lon": -87.4679,
+    "osm": ["way-1025056325"],
+    "website": "https://holynamecl.org/",
+    "source": "https://holynamecl.org/mass/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-winfield",
+    "name": "Holy Spirit",
+    "town": "Winfield",
+    "region": "Gary and Hammond",
+    "address": "7667 E 109th Ave, Winfield, IN 46307",
+    "lat": 41.4202,
+    "lon": -87.2425,
+    "osm": ["way-722885250"],
+    "website": "https://catholicfamilyhs.org/",
+    "source": "https://catholicfamilyhs.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:15",
+        "end": "18:45",
+        "note": "2nd/4th of the month"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45",
+        "end": "08:15"
+      }
+    ]
+  },
+  {
+    "id": "st-helen-hebron",
+    "name": "St. Helen",
+    "town": "Hebron",
+    "region": "Valparaiso and Michigan City",
+    "address": "302 N Madison St, Hebron, IN 46341",
+    "lat": 41.3209,
+    "lon": -87.2051,
+    "website": "https://catholicfamilyhs.org/",
+    "source": "https://catholicfamilyhs.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-grace-highland",
+    "name": "Our Lady of Grace",
+    "town": "Highland",
+    "region": "Gary and Hammond",
+    "address": "3025 Highway Ave, Highland, IN 46322",
+    "lat": 41.5556,
+    "lon": -87.4562,
+    "website": "https://olgcatholicchurchhighland.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-james-the-less-highland",
+    "name": "St. James the Less",
+    "town": "Highland",
+    "region": "Gary and Hammond",
+    "address": "9640 Kennedy Ave, Highland, IN 46322",
+    "lat": 41.5385,
+    "lon": -87.4617,
+    "website": "https://stjameshighland.org/",
+    "source": "https://stjameshighland.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-queen-of-martyrs-north-campus-merrillville",
+    "name": "Our Lady Queen of Martyrs, North Campus",
+    "town": "Merrillville",
+    "region": "Gary and Hammond",
+    "address": "801 W 73rd Ave, Merrillville, IN 46410",
+    "lat": 41.4856,
+    "lon": -87.3462,
+    "website": "https://www.qofm.org/",
+    "source": "https://www.qofm.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "school Mass, on school days: check the bulletin"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At the South Campus."
+  },
+  {
+    "id": "our-lady-queen-of-martyrs-south-campus-merrillville",
+    "name": "Our Lady Queen of Martyrs, South Campus",
+    "town": "Merrillville",
+    "region": "Gary and Hammond",
+    "address": "8303 Taft St, Merrillville, IN 46410",
+    "lat": 41.4668,
+    "lon": -87.3649,
+    "website": "https://www.qofm.org/",
+    "source": "https://www.qofm.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-whiting",
+    "name": "Sacred Heart",
+    "town": "Whiting",
+    "region": "Gary and Hammond",
+    "address": "1731 LaPorte Ave, Whiting, IN 46394",
+    "lat": 41.6824,
+    "lon": -87.4966,
+    "website": "https://www.sacredheartwhiting.com/",
+    "source": "https://www.sacredheartwhiting.com/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "English and Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "English and Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-whiting",
+    "name": "St. John the Baptist",
+    "town": "Whiting",
+    "region": "Gary and Hammond",
+    "address": "1849 Lincoln Ave, Whiting, IN 46394",
+    "lat": 41.6796,
+    "lon": -87.5017,
+    "osm": ["way-177388615"],
+    "website": "https://www.stjohnbap.org/",
+    "source": "https://www.stjohnbap.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "8:30 AM on school days"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionNote": "Also after the 7:00 AM weekday Mass."
+  },
+  {
+    "id": "st-adalbert-whiting",
+    "name": "St. Adalbert",
+    "town": "Whiting",
+    "region": "Gary and Hammond",
+    "address": "1340 121st St, Whiting, IN 46394",
+    "lat": 41.6757,
+    "lon": -87.4963,
+    "website": "https://www.stjohnbap.org/",
+    "source": "https://www.stjohnbap.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At St. John the Baptist, Whiting."
+  },
+  {
+    "id": "st-casimir-hammond",
+    "name": "St. Casimir",
+    "town": "Hammond",
+    "region": "Gary and Hammond",
+    "address": "4340 Johnson Ave, Hammond, IN 46327",
+    "lat": 41.6349,
+    "lon": -87.5137,
+    "website": "https://www.stcashammond.org/",
+    "source": "https://www.stcashammond.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-bosco-hammond",
+    "name": "St. John Bosco",
+    "town": "Hammond",
+    "region": "Gary and Hammond",
+    "address": "7113 Columbia Ave, Hammond, IN 46324",
+    "lat": 41.5843,
+    "lon": -87.5001,
+    "osm": ["node-358681130"],
+    "website": "https://sjbhammond.org/",
+    "source": "https://sjbhammond.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "end": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-hammond",
+    "name": "St. Joseph",
+    "town": "Hammond",
+    "region": "Gary and Hammond",
+    "address": "5310 Hohman Ave, Hammond, IN 46320",
+    "lat": 41.6167,
+    "lon": -87.5221,
+    "osm": ["way-1231458374"],
+    "website": "https://www.stjoehmd.com/",
+    "source": "https://www.stjoehmd.com/contact-us",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "In the chapel in the Religious Education building."
+  },
+  {
+    "id": "our-lady-of-perpetual-help-hammond",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Hammond",
+    "region": "Gary and Hammond",
+    "address": "7132 Arizona Ave, Hammond, IN 46323",
+    "lat": 41.584,
+    "lon": -87.4593,
+    "website": "https://dcgary.org/parish/our-lady-perpetual-help-hammond",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-evangelist-st-john",
+    "name": "St. John the Evangelist",
+    "town": "St. John",
+    "region": "Gary and Hammond",
+    "address": "11301 W 93rd Ave, St. John, IN 46373",
+    "lat": 41.4499,
+    "lon": -87.4716,
+    "osm": ["way-1498446968"],
+    "website": "https://www.stjohnparish.org/",
+    "source": "https://www.stjohnparish.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-dyer",
+    "name": "St. Joseph",
+    "town": "Dyer",
+    "region": "Gary and Hammond",
+    "address": "440 Joliet St, Dyer, IN 46311",
+    "lat": 41.4935,
+    "lon": -87.5176,
+    "website": "https://dyercatholic.org/",
+    "source": "https://dyercatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "st-maria-goretti-dyer",
+    "name": "St. Maria Goretti",
+    "town": "Dyer",
+    "region": "Gary and Hammond",
+    "address": "500 Northgate Dr, Dyer, IN 46311",
+    "lat": 41.5187,
+    "lon": -87.5151,
+    "osm": ["way-1443227727"],
+    "website": "https://dyercatholic.org/",
+    "source": "https://dyercatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-griffith",
+    "name": "St. Mary",
+    "town": "Griffith",
+    "region": "Gary and Hammond",
+    "address": "525 N Broad St, Griffith, IN 46319",
+    "lat": 41.5305,
+    "lon": -87.4276,
+    "website": "http://smgriffith.org/",
+    "source": "http://smgriffith.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-the-archangel-schererville",
+    "name": "St. Michael the Archangel",
+    "town": "Schererville",
+    "region": "Gary and Hammond",
+    "address": "1 E Wilhelm St, Schererville, IN 46375",
+    "lat": 41.491,
+    "lon": -87.4514,
+    "osm": ["way-473468410"],
+    "website": "https://stmichaelparish.life/",
+    "source": "https://stmichaelparish.life/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-more-munster",
+    "name": "St. Thomas More",
+    "town": "Munster",
+    "region": "Gary and Hammond",
+    "address": "8501 Calumet Ave, Munster, IN 46321",
+    "lat": 41.5584,
+    "lon": -87.5089,
+    "osm": ["node-358681515"],
+    "website": "https://www.stm-church.com/",
+    "source": "https://www.stm-church.com/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "06:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.stm-church.com/sacraments"
+  },
+  {
+    "id": "st-francis-xavier-lake-station",
+    "name": "St. Francis Xavier",
+    "town": "Lake Station",
+    "region": "Gary and Hammond",
+    "address": "2447 Putnam St, Lake Station, IN 46405",
+    "lat": 41.5732,
+    "lon": -87.2418,
+    "osm": ["way-1462612900"],
+    "website": "http://www.francis-xavier-ls.net/",
+    "source": "http://www.francis-xavier-ls.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-crown-point",
+    "name": "St. Mary",
+    "town": "Crown Point",
+    "region": "Gary and Hammond",
+    "address": "321 E Joliet St, Crown Point, IN 46307",
+    "lat": 41.4162,
+    "lon": -87.3613,
+    "osm": ["way-1028827379"],
+    "website": "https://stmarycp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthias-crown-point",
+    "name": "St. Matthias",
+    "town": "Crown Point",
+    "region": "Gary and Hammond",
+    "address": "101 W Burnell Dr, Crown Point, IN 46307",
+    "lat": 41.3911,
+    "lon": -87.3669,
+    "osm": ["node-358677329"],
+    "website": "https://www.stmatthiasparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-east-chicago",
+    "name": "St. Mary",
+    "town": "East Chicago",
+    "region": "Gary and Hammond",
+    "address": "802 W 144th St, East Chicago, IN 46312",
+    "lat": 41.634,
+    "lon": -87.4809,
+    "osm": ["node-358680998"],
+    "website": "https://www.stmaryec.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-edward-lowell-in",
+    "name": "St. Edward",
+    "town": "Lowell, IN",
+    "region": "Gary and Hammond",
+    "address": "216 S Nichols St, Lowell, IN 46356",
+    "lat": 41.2885,
+    "lon": -87.43,
+    "osm": ["node-358682000"],
+    "website": "http://stedlowell.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-chesterton",
+    "name": "St. Patrick",
+    "town": "Chesterton",
+    "region": "Valparaiso and Michigan City",
+    "address": "638 N Calumet Rd, Chesterton, IN 46304",
+    "lat": 41.6154,
+    "lon": -87.0511,
+    "osm": ["way-1028823835"],
+    "website": "https://www.stpatsparish.org/",
+    "source": "https://www.stpatsparish.org/mass-reconciliation-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "9:00 AM in the school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-of-the-dunes-beverly-shores",
+    "name": "St. Ann of the Dunes",
+    "town": "Beverly Shores",
+    "region": "Valparaiso and Michigan City",
+    "address": "433 E Golfwood Rd, Beverly Shores, IN 46301",
+    "lat": 41.6724,
+    "lon": -86.9821,
+    "osm": ["way-1028822394"],
+    "website": "https://www.st-ann-of-the-dunes.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "nativity-of-our-savior-portage",
+    "name": "Nativity of Our Savior",
+    "town": "Portage",
+    "region": "Valparaiso and Michigan City",
+    "address": "2949 Willowcreek Rd, Portage, IN 46368",
+    "lat": 41.5667,
+    "lon": -87.1828,
+    "osm": ["way-220148050"],
+    "website": "https://www.nativityofoursaviorparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-sorrows-valparaiso",
+    "name": "Our Lady of Sorrows",
+    "town": "Valparaiso",
+    "region": "Valparaiso and Michigan City",
+    "address": "356 W 700 N, Valparaiso, IN 46385",
+    "lat": 41.5358,
+    "lon": -87.1361,
+    "osm": ["way-1157077429"],
+    "website": "https://www.ols-parish.org/",
+    "source": "https://www.ols-parish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:20"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-ann-seton-valparaiso",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Valparaiso",
+    "region": "Valparaiso and Michigan City",
+    "address": "509 W Division Rd, Valparaiso, IN 46385",
+    "lat": 41.4347,
+    "lon": -87.1673,
+    "osm": ["node-358677255"],
+    "website": "https://seseton.com/",
+    "source": "https://seseton.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Another page of the parish’s website says from 3:00 PM."
+  },
+  {
+    "id": "st-paul-valparaiso",
+    "name": "St. Paul",
+    "town": "Valparaiso",
+    "region": "Valparaiso and Michigan City",
+    "address": "1855 W Harrison Rd, Valparaiso, IN 46385",
+    "lat": 41.4846,
+    "lon": -87.0834,
+    "osm": ["way-1044598448"],
+    "website": "https://saintpaulvalpo.org/",
+    "source": "https://saintpaulvalpo.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-teresa-of-avila-student-center-valparaiso",
+    "name": "St. Teresa of Avila Student Center",
+    "town": "Valparaiso",
+    "region": "Valparaiso and Michigan City",
+    "address": "1511 LaPorte Ave, Valparaiso, IN 46383",
+    "lat": 41.4666,
+    "lon": -87.0415,
+    "website": "http://saintt.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "mary-mother-of-mercy-notre-dame-michigan-city",
+    "name": "Mary Mother of Mercy, Notre Dame",
+    "town": "Michigan City",
+    "region": "Valparaiso and Michigan City",
+    "address": "1000 Moore Rd, Michigan City, IN 46360",
+    "lat": 41.7445,
+    "lon": -86.8341,
+    "osm": ["node-3679004806"],
+    "website": "https://www.mccatholic.org/",
+    "source": "https://www.mccatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also on Sunday after the 8:00 AM Mass."
+  },
+  {
+    "id": "mary-mother-of-mercy-st-mary-michigan-city",
+    "name": "Mary Mother of Mercy, St. Mary",
+    "town": "Michigan City",
+    "region": "Valparaiso and Michigan City",
+    "address": "400 W 10th St, Michigan City, IN 46360",
+    "lat": 41.7109,
+    "lon": -86.9035,
+    "website": "https://www.mccatholic.org/",
+    "source": "https://www.mccatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "07:45",
+        "end": "08:15"
+      }
+    ]
+  },
+  {
+    "id": "mary-mother-of-mercy-queen-of-all-saints-michigan-city",
+    "name": "Mary Mother of Mercy, Queen of All Saints",
+    "town": "Michigan City",
+    "region": "Valparaiso and Michigan City",
+    "address": "1719 E Barker Ave, Michigan City, IN 46360",
+    "lat": 41.7057,
+    "lon": -86.8744,
+    "website": "https://www.mccatholic.org/",
+    "source": "https://www.mccatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "in the school gym"
+      }
+    ],
+    "confessions": [],
+    "note": "Closed for construction. Sunday Masses and confessions are at the parish’s other churches for now."
+  },
+  {
+    "id": "st-stanislaus-kostka-michigan-city",
+    "name": "St. Stanislaus Kostka",
+    "town": "Michigan City",
+    "region": "Valparaiso and Michigan City",
+    "address": "1506 Washington St, Michigan City, IN 46360",
+    "lat": 41.708,
+    "lon": -86.8988,
+    "osm": ["way-1450712794"],
+    "website": "https://ststanschurch.com/",
+    "source": "https://ststanschurch.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-sacred-heart-la-porte",
+    "name": "Holy Family, Sacred Heart",
+    "town": "La Porte",
+    "region": "Valparaiso and Michigan City",
+    "address": "201 Bach St, La Porte, IN 46350",
+    "lat": 41.6209,
+    "lon": -86.7148,
+    "website": "https://www.holyfamilylaporte.org/",
+    "source": "https://www.holyfamilylaporte.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:15"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-st-joseph-la-porte",
+    "name": "Holy Family, St. Joseph",
+    "town": "La Porte",
+    "region": "Valparaiso and Michigan City",
+    "address": "109 C St, La Porte, IN 46350",
+    "lat": 41.6064,
+    "lon": -86.7216,
+    "osm": ["way-1066418408"],
+    "website": "https://www.holyfamilylaporte.org/",
+    "source": "https://www.holyfamilylaporte.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-st-peter-la-porte",
+    "name": "Holy Family, St. Peter",
+    "town": "La Porte",
+    "region": "Valparaiso and Michigan City",
+    "address": "1101 Michigan Ave, La Porte, IN 46350",
+    "lat": 41.6083,
+    "lon": -86.7186,
+    "osm": ["way-1066439711"],
+    "website": "https://www.holyfamilylaporte.org/",
+    "source": "https://www.holyfamilylaporte.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-wanatah",
+    "name": "Sacred Heart",
+    "town": "Wanatah",
+    "region": "Valparaiso and Michigan City",
+    "address": "202 N Ohio St, Wanatah, IN 46390",
+    "lat": 41.4278,
+    "lon": -86.896,
+    "website": "https://www.thecatholiccommunities.org/",
+    "source": "https://www.thecatholiccommunities.org/mass-schedules",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-martin-of-tours-la-crosse",
+    "name": "St. Martin of Tours",
+    "town": "La Crosse",
+    "region": "Valparaiso and Michigan City",
+    "address": "118 Lowell St, La Crosse, IN 46348",
+    "lat": 41.3184,
+    "lon": -86.8936,
+    "website": "https://www.thecatholiccommunities.org/",
+    "source": "https://www.thecatholiccommunities.org/mass-schedules",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-otis",
+    "name": "St. Mary",
+    "town": "Otis",
+    "region": "Valparaiso and Michigan City",
+    "address": "101 N Church St, Otis, IN 46391",
+    "lat": 41.6,
+    "lon": -86.9044,
+    "website": "https://www.thecatholiccommunities.org/",
+    "source": "https://www.thecatholiccommunities.org/mass-schedules",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-kanty-rolling-prairie",
+    "name": "St. John Kanty",
+    "town": "Rolling Prairie",
+    "region": "Valparaiso and Michigan City",
+    "address": "7012 N 600 E, Rolling Prairie, IN 46371",
+    "lat": 41.7095,
+    "lon": -86.5837,
+    "website": "https://stjohnkanty.com/",
+    "source": "https://stjohnkanty.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-of-padua-fish-lake",
+    "name": "St. Anthony of Padua",
+    "town": "Fish Lake",
+    "region": "Valparaiso and Michigan City",
+    "address": "7732 E State Road 4, Walkerton, IN 46574",
+    "lat": 41.5665,
+    "lon": -86.5502,
+    "website": "https://stjohnkanty.com/",
+    "source": "https://stjohnkanty.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "ss-cyril-and-methodius-north-judson",
+    "name": "Ss. Cyril and Methodius",
+    "town": "North Judson",
+    "region": "Valparaiso and Michigan City",
+    "address": "303 Keller Ave, North Judson, IN 46366",
+    "lat": 41.2168,
+    "lon": -86.776,
+    "website": "https://www.scmccnj.org/",
+    "source": "https://www.scmccnj.org/mass-schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-san-pierre",
+    "name": "All Saints",
+    "town": "San Pierre",
+    "region": "Valparaiso and Michigan City",
+    "address": "201 W Eliza St, San Pierre, IN 46374",
+    "lat": 41.1986,
+    "lon": -86.8933,
+    "website": "https://www.scmccnj.org/",
+    "source": "https://www.scmccnj.org/all-saints.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "all-saints-hammond",
+    "name": "All Saints",
+    "town": "Hammond",
+    "region": "Gary and Hammond",
+    "address": "570 Sibley St, Hammond, IN 46320",
+    "lat": 41.6168,
+    "lon": -87.5149,
+    "osm": ["node-358681239"],
+    "website": "https://dcgary.org/parish/all-saints-hammond",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-margaret-mary-hammond",
+    "name": "St. Margaret Mary",
+    "town": "Hammond",
+    "region": "Gary and Hammond",
+    "address": "1445 Hoffman St, Hammond, IN 46327",
+    "lat": 41.6268,
+    "lon": -87.4938,
+    "osm": ["way-306519330"],
+    "website": "https://dcgary.org/parish/st-margaret-mary-hammond",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-guadalupe-east-chicago",
+    "name": "Our Lady of Guadalupe",
+    "town": "East Chicago",
+    "region": "Gary and Hammond",
+    "address": "3510 Deodar St, East Chicago, IN 46312",
+    "lat": 41.649,
+    "lon": -87.4463,
+    "osm": ["way-1220623950"],
+    "website": "https://dcgary.org/parish/our-lady-guadalupe-east-chicago",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-east-chicago",
+    "name": "St. Patrick",
+    "town": "East Chicago",
+    "region": "Gary and Hammond",
+    "address": "3802 Grand Blvd, East Chicago, IN 46312",
+    "lat": 41.6444,
+    "lon": -87.4499,
+    "osm": ["node-358681005"],
+    "website": "https://dcgary.org/parish/st-patrick-east-chicago",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-ann-gary",
+    "name": "St. Ann",
+    "town": "Gary",
+    "region": "Gary and Hammond",
+    "address": "6025 W 25th Ave, Gary, IN 46406",
+    "lat": 41.5735,
+    "lon": -87.411,
+    "website": "https://dcgary.org/parish/st-ann-gary",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-the-worker-gary",
+    "name": "St. Joseph the Worker",
+    "town": "Gary",
+    "region": "Gary and Hammond",
+    "address": "330 E 45th Ave, Gary, IN 46409",
+    "lat": 41.5368,
+    "lon": -87.3322,
+    "website": "https://dcgary.org/parish/st-joseph-worker-gary",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-kouts",
+    "name": "St. Mary",
+    "town": "Kouts",
+    "region": "Valparaiso and Michigan City",
+    "address": "402 E Indiana Ave, Kouts, IN 46347",
+    "lat": 41.3182,
+    "lon": -87.0216,
+    "osm": ["way-1053483300"],
+    "website": "https://catholicfamilyhs.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "holy-cross-hamlet",
+    "name": "Holy Cross",
+    "town": "Hamlet",
+    "region": "Valparaiso and Michigan City",
+    "address": "6 W Pearl St, Hamlet, IN 46532",
+    "lat": 41.3798,
+    "lon": -86.5832,
+    "website": "https://dcgary.org/parish/holy-cross-hamlet",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-dominic-walkerton",
+    "name": "St. Dominic",
+    "town": "Walkerton",
+    "region": "Valparaiso and Michigan City",
+    "address": "10440 E State Road 23, Walkerton, IN 46574",
+    "lat": 41.4112,
+    "lon": -86.5002,
+    "website": "https://dcgary.org/parish/st-dominic-mission-walkerton",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-thomas-aquinas-knox",
+    "name": "St. Thomas Aquinas",
+    "town": "Knox",
+    "region": "Valparaiso and Michigan City",
+    "address": "406 E Washington St, Knox, IN 46534",
+    "lat": 41.2983,
+    "lon": -86.6175,
+    "website": "https://dcgary.org/parish/st-thomas-aquinas-knox",
+    "noTimes": "nosite"
+  }
+]

@@ -1,8 +1,6 @@
 import { Suspense } from 'react'
 import ContributePanel from '@/components/ContributePanel'
 import PageHeader from '@/components/PageHeader'
-import data from '@/data/parishTimes.json'
-import type { TimesChurch } from '@/lib/parishes/timesTable'
 
 export const metadata = {
   title: 'Contribute — Catholic Daily Hub',
@@ -21,7 +19,7 @@ export default function ContributePage() {
       </PageHeader>
       {/* useSearchParams needs a Suspense boundary on a page built ahead of time. */}
       <Suspense fallback={<div className="card min-h-[24rem]" aria-busy="true" />}>
-        <ContributePanel churches={data as TimesChurch[]} />
+        <ContributePanel />
       </Suspense>
     </div>
   )

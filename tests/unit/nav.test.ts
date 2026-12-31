@@ -61,6 +61,7 @@ describe('site navigation', () => {
       )
     // In the Prayer menu, but under Find a Parish.
     expect(marked('/parishes/times')).toEqual(['Find a Parish'])
+    expect(marked('/parishes/times/ohio')).toEqual(['Find a Parish'])
     expect(marked('/rosary/joyful')).toEqual(['Prayer'])
     for (const { href } of groups.flatMap((g) => g.items))
       expect(marked(href), href).toHaveLength(1)

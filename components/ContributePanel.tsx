@@ -20,11 +20,16 @@ import {
 } from '@/lib/contribute/rules'
 import { DAYS } from '@/lib/parishes/days'
 import { matchesName } from '@/lib/parishes/listView'
+import { fetchDiocese } from '@/lib/parishes/timesLists'
 import {
   DIOCESES,
+  diocesesOf,
   hasOwnSite,
-  REGIONS,
+  stateOf,
+  STATES,
   type Day,
+  type Diocese,
+  type StateSlug,
   type TimesChurch,
 } from '@/lib/parishes/timesTable'
 
@@ -33,14 +38,13 @@ const FOUND = 8
 const link = 'text-link underline hover:no-underline'
 
 /** /contribute: sign in first, then send in times or a correction (Unit 124). */
-export default function ContributePanel({ churches }: { churches: TimesChurch[] }) {
-  return <AccountPanel signedIn={<Contribute churches={churches} />} />
+export default function ContributePanel() {
+  return <AccountPanel signedIn={<Contribute />} />
 }
 
-function Contribute({ churches: ours }: { churches: TimesChurch[] }) {
+function Contribute() {
   const params = useSearchParams()
   const page = params.get('page')
-  const { churches, ready } = useSentTimes(ours)
   const [kind, setKind] = useState<Contribution['kind']>(page ? 'correction' : 'times')
   const [thanks, setThanks] = useState(false)
   const [mine, setMine] = useState<Answer<{ sent: SentItem[] }> | null>(null)
@@ -96,10 +100,12 @@ function Contribute({ churches: ours }: { churches: TimesChurch[] }) {
           </div>
           {kind === 'correction' ? (
             <CorrectionForm page={page ?? ''} onSent={onSent} />
-          ) : ready ? (
-            <Times churches={churches} first={params.get('church')} onSent={onSent} />
           ) : (
-            <div className="min-h-[16rem]" aria-busy="true" />
+            <Times
+              from={STATES.find((s) => s.slug === params.get('state'))?.slug ?? null}
+              first={params.get('church')}
+              onSent={onSent}
+            />
           )}
         </section>
       )}
@@ -175,19 +181,122 @@ function SendButton({ busy }: { busy: boolean }) {
   )
 }
 
-/** Choose the church, then its times. */
+/** These dioceses' churches, once they have all arrived. */
+function useChurches(dioceses: readonly Diocese[]) {
+  const [got, setGot] = useState<{ of: readonly Diocese[]; churches: TimesChurch[] | null }>()
+  const [tries, setTries] = useState(0)
+  useEffect(() => {
+    let shown = true
+    Promise.all(dioceses.map((d) => fetchDiocese(d.slug)))
+      .then((lists) => lists.flat())
+      .catch(() => null)
+      .then((churches) => shown && setGot({ of: dioceses, churches }))
+    return () => {
+      shown = false
+    }
+  }, [dioceses, tries])
+  const mine = got?.of === dioceses ? got : null
+  return {
+    churches: mine?.churches ?? null,
+    failed: mine?.churches === null,
+    retry: () => {
+      setGot(undefined)
+      setTries((n) => n + 1)
+    },
+  }
+}
+
+const NONE: TimesChurch[] = []
+
+/** Choose the state, then the church, then its times. A link from the table has the first two. */
 function Times({
-  churches,
+  from,
   first,
   onSent,
 }: {
+  from: StateSlug | null
+  first: string | null
+  onSent: () => void
+}) {
+  const [state, setState] = useState(from)
+  // A link made before the table had states names only the church, so look for it in all of them.
+  const dioceses = useMemo(
+    () => (state ? diocesesOf(state) : first ? DIOCESES : []),
+    [state, first],
+  )
+  const { churches: ours, failed, retry } = useChurches(dioceses)
+  const { churches: all, ready } = useSentTimes(ours ?? NONE)
+  const churches = useMemo(
+    () => (state ? all.filter((c) => stateOf(c.region) === state) : all),
+    [all, state],
+  )
+  const id = useId()
+  const [chosen, setChosen] = useState(false)
+  return (
+    <div className="space-y-4">
+      {!chosen && (
+        <div>
+          <label htmlFor={id} className="block font-medium">
+            Which state?
+          </label>
+          <select
+            id={id}
+            value={state ?? ''}
+            onChange={(e) => setState((e.target.value || null) as StateSlug | null)}
+            className="field mt-1 w-full max-w-sm"
+          >
+            <option value="">Choose a state</option>
+            {STATES.map((s) => (
+              <option key={s.slug} value={s.slug}>
+                {s.name}
+              </option>
+            ))}
+          </select>
+          <p className="mt-1 text-sm text-soft">The tables cover only these states for now.</p>
+        </div>
+      )}
+      {!dioceses.length ? null : failed ? (
+        <div className="space-y-3">
+          <p role="alert">We couldn’t load the churches. Please check your connection.</p>
+          <button type="button" className="btn-ghost" onClick={retry}>
+            Try again
+          </button>
+        </div>
+      ) : ours && ready ? (
+        <ChurchTimes
+          key={state}
+          dioceses={dioceses}
+          churches={churches}
+          first={first}
+          onChosen={setChosen}
+          onSent={onSent}
+        />
+      ) : (
+        <div className="min-h-[16rem]" aria-busy="true" />
+      )}
+    </div>
+  )
+}
+
+/** Choose the church, then its times. `onChosen` hides the choice of state meanwhile. */
+function ChurchTimes({
+  dioceses,
+  churches,
+  first,
+  onChosen,
+  onSent,
+}: {
+  dioceses: readonly Diocese[]
   churches: TimesChurch[]
   first: string | null
+  onChosen: (chosen: boolean) => void
   onSent: () => void
 }) {
   const [chosen, setChosen] = useState<TimesChurch | 'new' | null>(
     () => churches.find((c) => c.id === first) ?? null,
   )
+  const isChosen = chosen !== null
+  useEffect(() => onChosen(isChosen), [onChosen, isChosen])
   const [query, setQuery] = useState('')
   const found = useMemo(
     () =>
@@ -201,6 +310,7 @@ function Times({
       <TimesForm
         key={chosen === 'new' ? 'new' : chosen.id}
         church={chosen === 'new' ? null : chosen}
+        dioceses={dioceses}
         typed={query}
         onBack={() => setChosen(null)}
         onSent={onSent}
@@ -262,11 +372,13 @@ const bare = <T extends object>(list: Row<T>[]) =>
 
 function TimesForm({
   church,
+  dioceses,
   typed,
   onBack,
   onSent,
 }: {
   church: TimesChurch | null
+  dioceses: readonly Diocese[]
   typed: string
   onBack: () => void
   onSent: () => void
@@ -277,7 +389,7 @@ function TimesForm({
   const [details, setDetails] = useState<NewChurch>({
     name: typed,
     town: '',
-    region: REGIONS[0],
+    region: dioceses[0].regions[0],
     address: '',
     website: '',
   })
@@ -364,6 +476,7 @@ function TimesForm({
             maxLength={MAX.address}
           />
           <RegionField
+            dioceses={dioceses}
             value={details.region}
             onValue={(region) => setDetails((d) => ({ ...d, region }))}
           />
@@ -453,9 +566,11 @@ function TimesForm({
 }
 
 function RegionField({
+  dioceses,
   value,
   onValue,
 }: {
+  dioceses: readonly Diocese[]
   value: NewChurch['region']
   onValue: (region: NewChurch['region']) => void
 }) {
@@ -471,7 +586,7 @@ function RegionField({
         onChange={(e) => onValue(e.target.value as NewChurch['region'])}
         className="field mt-1 w-full max-w-sm"
       >
-        {DIOCESES.map((d) => (
+        {dioceses.map((d) => (
           <optgroup key={d.name} label={d.name}>
             {d.regions.map((r) => (
               <option key={r}>{r}</option>
@@ -479,7 +594,6 @@ function RegionField({
           </optgroup>
         ))}
       </select>
-      <p className="mt-1 text-sm text-soft">The table covers only these areas for now.</p>
     </div>
   )
 }

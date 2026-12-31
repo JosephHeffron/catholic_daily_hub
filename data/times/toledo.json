@@ -1,0 +1,5627 @@
+[
+  {
+    "id": "christ-the-king-toledo",
+    "name": "Christ the King",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "4100 Harvest Ln, Toledo, OH 43623",
+    "lat": 41.6925,
+    "lon": -83.6319,
+    "osm": ["way-266684907"],
+    "website": "https://cktoledo.org/",
+    "source": "https://cktoledo.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "note": "fourth Sunday, sensory friendly"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:15",
+        "end": "12:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "corpus-christi-university-parish-toledo",
+    "name": "Corpus Christi University Parish",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "2955 Dorr St, Toledo, OH 43607",
+    "lat": 41.6528,
+    "lon": -83.6148,
+    "osm": ["way-635376091"],
+    "website": "https://ccup.org/",
+    "source": "https://ccup.org/about/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "20:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:30",
+        "note": "academic year"
+      },
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:30",
+        "note": "academic year"
+      },
+      {
+        "day": "Friday",
+        "start": "16:30",
+        "end": "17:30",
+        "note": "academic year"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "epiphany-of-the-lord-st-stephen-toledo",
+    "name": "Epiphany of the Lord, St. Stephen",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "1880 Genesee St, Toledo, OH 43605",
+    "lat": 41.6589,
+    "lon": -83.5014,
+    "osm": ["way-188365342"],
+    "website": "https://epiphanyofthelord.org/",
+    "source": "https://epiphanyofthelord.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:15"
+      },
+      {
+        "day": "Monday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "epiphany-of-the-lord-st-thomas-aquinas-toledo",
+    "name": "Epiphany of the Lord, St. Thomas Aquinas",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "729 White St, Toledo, OH 43605",
+    "lat": 41.6376,
+    "lon": -83.5108,
+    "osm": ["way-188694275"],
+    "website": "https://epiphanyofthelord.org/",
+    "source": "https://epiphanyofthelord.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "11:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "gesu-toledo",
+    "name": "Gesu",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "2049 Parkside Blvd, Toledo, OH 43607",
+    "lat": 41.6611,
+    "lon": -83.5952,
+    "osm": ["way-593944458"],
+    "website": "https://gesutoledo.org/",
+    "source": "https://gesutoledo.org/sacraments/reconciliation",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "06:40",
+        "end": "06:55"
+      },
+      {
+        "day": "Friday",
+        "start": "06:40",
+        "end": "06:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-pius-x-toledo",
+    "name": "St. Pius X",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "2950 Ilger Ave, Toledo, OH 43606",
+    "lat": 41.6824,
+    "lon": -83.6153,
+    "osm": ["way-438340275"],
+    "website": "https://www.spxtoledo.org/",
+    "source": "https://www.spxtoledo.org/masstime",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      }
+    ],
+    "confessionSource": "https://www.spxtoledo.org/sacraments"
+  },
+  {
+    "id": "immaculate-conception-toledo",
+    "name": "Immaculate Conception",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "434 Western Ave, Toledo, OH 43609",
+    "lat": 41.6345,
+    "lon": -83.549,
+    "osm": ["way-431088934"],
+    "website": "https://iccatdarby.org/",
+    "source": "https://iccatdarby.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "note": "first Sunday"
+      }
+    ],
+    "confessionSource": "https://iccatdarby.org/sacraments/"
+  },
+  {
+    "id": "little-flower-toledo",
+    "name": "Little Flower",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "5522 Dorr St, Toledo, OH 43615",
+    "lat": 41.6536,
+    "lon": -83.6721,
+    "osm": ["node-357459860"],
+    "website": "https://littleflowertoledo.org/",
+    "source": "https://littleflowertoledo.org/mass-liturgy-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "15:45",
+        "end": "16:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "most-blessed-sacrament-toledo",
+    "name": "Most Blessed Sacrament",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "2240 Castlewood Dr, Toledo, OH 43613",
+    "lat": 41.6948,
+    "lon": -83.5969,
+    "osm": ["way-186845514"],
+    "website": "https://blessedsacramenttoledo.com/",
+    "source": "https://blessedsacramenttoledo.com/church/mass-times-confession/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-toledo",
+    "name": "Our Lady of Lourdes",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "6149 Hill Ave, Toledo, OH 43615",
+    "lat": 41.6386,
+    "lon": -83.6879,
+    "osm": ["way-760480501"],
+    "website": "https://www.olltoledo.com/",
+    "source": "https://www.olltoledo.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-perpetual-help-toledo",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "2255 Central Grove Ave, Toledo, OH 43614",
+    "lat": 41.6028,
+    "lon": -83.5982,
+    "osm": ["way-758495107"],
+    "website": "https://www.olphtoledo.org/",
+    "source": "https://www.olphtoledo.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-queen-of-the-most-holy-rosary-cathedral-toledo",
+    "name": "Our Lady, Queen of the Most Holy Rosary Cathedral",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "2535 Collingwood Blvd, Toledo, OH 43610",
+    "lat": 41.6724,
+    "lon": -83.5553,
+    "osm": ["way-299678331"],
+    "website": "https://rosarycathedral.org/",
+    "source": "https://rosarycathedral.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://rosarycathedral.org/mass-confession-times/"
+  },
+  {
+    "id": "regina-coeli-toledo",
+    "name": "Regina Coeli",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "530 Regina Pkwy, Toledo, OH 43612",
+    "lat": 41.7158,
+    "lon": -83.5575,
+    "osm": ["way-186560408"],
+    "website": "https://reginacoelitoledo.org/",
+    "source": "https://reginacoelitoledo.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "11:45"
+      }
+    ]
+  },
+  {
+    "id": "st-catherine-of-siena-toledo",
+    "name": "St. Catherine of Siena",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "4555 North Haven Ave, Toledo, OH 43612",
+    "lat": 41.7012,
+    "lon": -83.569,
+    "osm": ["way-186777306"],
+    "website": "https://www.stcatherinetoledo.com/",
+    "source": "https://www.stcatherinetoledo.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.stcatherinetoledo.com/sacraments/reconciliation"
+  },
+  {
+    "id": "st-charles-borromeo-toledo",
+    "name": "St. Charles Borromeo",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "1842 Airport Hwy, Toledo, OH 43609",
+    "lat": 41.6343,
+    "lon": -83.5883,
+    "osm": ["way-501437619"],
+    "website": "https://www.stcsth.org/",
+    "source": "https://www.stcsth.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "2nd/4th of the month"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the Sunday Mass."
+  },
+  {
+    "id": "st-hyacinth-toledo",
+    "name": "St. Hyacinth",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "719 Evesham Ave, Toledo, OH 43607",
+    "lat": 41.6475,
+    "lon": -83.5938,
+    "osm": ["way-589542983"],
+    "website": "https://www.stcsth.org/",
+    "source": "https://www.stcsth.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-clement-toledo",
+    "name": "St. Clement",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "3030 Tremainsville Rd, Toledo, OH 43613",
+    "lat": 41.7168,
+    "lon": -83.6163,
+    "osm": ["way-757256510"],
+    "website": "https://stclementtoledo.com/",
+    "source": "https://stclementtoledo.com/parish-news",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joan-of-arc-toledo",
+    "name": "St. Joan of Arc",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "5856 Heatherdowns Blvd, Toledo, OH 43614",
+    "lat": 41.5947,
+    "lon": -83.681,
+    "osm": ["way-428929283"],
+    "website": "https://www.joanofarc.org/",
+    "source": "https://www.joanofarc.org/service---mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-toledo",
+    "name": "St. Joseph",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "628 Locust St, Toledo, OH 43604",
+    "lat": 41.6588,
+    "lon": -83.5293,
+    "osm": ["way-321750480"],
+    "website": "https://www.stjosephstoledo.com/",
+    "source": "https://www.stjosephstoledo.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:15",
+        "note": "first Saturday"
+      }
+    ],
+    "note": "All Masses are in the traditional Latin rite."
+  },
+  {
+    "id": "st-martin-de-porres-toledo",
+    "name": "St. Martin de Porres",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "1119 W Bancroft St, Toledo, OH 43606",
+    "lat": 41.6636,
+    "lon": -83.5704,
+    "website": "https://www.saintmartindeporres.com/",
+    "source": "https://www.saintmartindeporres.com/contact",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "historic-st-patrick-toledo",
+    "name": "Historic St. Patrick",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "130 Avondale Ave, Toledo, OH 43604",
+    "lat": 41.6486,
+    "lon": -83.5452,
+    "osm": ["way-429966351"],
+    "website": "https://stpatshistoric.org/",
+    "source": "https://stpatshistoric.org/index.php/sacraments/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "note": "first Sunday"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-of-heatherdowns-toledo",
+    "name": "St. Patrick of Heatherdowns",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "4201 Heatherdowns Blvd, Toledo, OH 43614",
+    "lat": 41.5949,
+    "lon": -83.6416,
+    "osm": ["node-357457199"],
+    "website": "https://www.toledostpats.org/",
+    "source": "https://www.toledostpats.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "sts-adalbert-and-hedwig-toledo",
+    "name": "Sts. Adalbert and Hedwig",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "3233 Lagrange St, Toledo, OH 43608",
+    "lat": 41.6814,
+    "lon": -83.5417,
+    "osm": ["way-186580249"],
+    "website": "https://stadalbertsthedwig.org/",
+    "source": "https://stadalbertsthedwig.org/mass_devotions.aspx",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ],
+    "note": "The website lists no Sunday or weekday Mass.",
+    "confessionSource": "https://stadalbertsthedwig.org/confession_times.aspx"
+  },
+  {
+    "id": "all-saints-rossford",
+    "name": "All Saints",
+    "town": "Rossford",
+    "region": "Toledo",
+    "address": "628 Lime City Rd, Rossford, OH 43460",
+    "lat": 41.5957,
+    "lon": -83.5676,
+    "osm": ["node-357516932"],
+    "website": "https://www.sjascatholic.org/",
+    "source": "https://www.sjascatholic.org/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The website it shares with St. Jerome, Walbridge, gives different confession times on different pages: Tuesday from 5:00 to 5:45 PM, without saying at which church, and on an older page Saturday at 3:30 PM. Please check with the parish.",
+    "note": "On Mondays there is a Communion service, not a Mass."
+  },
+  {
+    "id": "st-jerome-walbridge",
+    "name": "St. Jerome",
+    "town": "Walbridge",
+    "region": "Toledo",
+    "address": "300 Warner St, Walbridge, OH 43465",
+    "lat": 41.5928,
+    "lon": -83.4899,
+    "osm": ["way-206855644"],
+    "website": "https://www.sjascatholic.org/",
+    "source": "https://www.sjascatholic.org/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The website it shares with All Saints, Rossford, gives different confession times on different pages: Tuesday from 5:00 to 5:45 PM, without saying at which church, and on an older page Saturday at 3:30 PM. Please check with the parish."
+  },
+  {
+    "id": "st-ignatius-oregon",
+    "name": "St. Ignatius",
+    "town": "Oregon",
+    "region": "Toledo",
+    "address": "212 N Stadium Rd, Oregon, OH 43616",
+    "lat": 41.6562,
+    "lon": -83.4095,
+    "osm": ["way-783201993"],
+    "website": "https://stiggys.org/",
+    "source": "https://stiggys.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "note": "The home page gives Friday as the only weekday Mass, so check first for the others."
+  },
+  {
+    "id": "our-lady-of-mount-carmel-bono",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Bono",
+    "region": "Toledo",
+    "address": "1105 Elliston Rd, Bono, OH 43445",
+    "lat": 41.6337,
+    "lon": -83.2786,
+    "osm": ["way-699304281"],
+    "website": "https://olmcbono.org/",
+    "source": "https://olmcbono.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-maumee",
+    "name": "St. Joseph",
+    "town": "Maumee",
+    "region": "Toledo",
+    "address": "104 W Broadway, Maumee, OH 43537",
+    "lat": 41.5609,
+    "lon": -83.653,
+    "osm": ["way-788683755"],
+    "website": "https://www.stjosephmaumee.org/",
+    "source": "https://www.stjosephmaumee.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "Also after the 8:00 AM Mass on Fridays."
+  },
+  {
+    "id": "st-joseph-sylvania",
+    "name": "St. Joseph",
+    "town": "Sylvania",
+    "region": "Toledo",
+    "address": "5373 Main St, Sylvania, OH 43560",
+    "lat": 41.7115,
+    "lon": -83.7026,
+    "osm": ["way-190049194"],
+    "website": "https://www.stjoesylvania.org/",
+    "source": "https://www.stjoesylvania.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-xxiii-perrysburg",
+    "name": "St. John XXIII",
+    "town": "Perrysburg",
+    "region": "Toledo",
+    "address": "24250 Dixie Hwy, Perrysburg, OH 43551",
+    "lat": 41.5034,
+    "lon": -83.6393,
+    "website": "https://www.stjohn23.org/",
+    "source": "https://www.stjohn23.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "09:30",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-rose-of-lima-perrysburg",
+    "name": "St. Rose of Lima",
+    "town": "Perrysburg",
+    "region": "Toledo",
+    "address": "215 E Front St, Perrysburg, OH 43551",
+    "lat": 41.5614,
+    "lon": -83.6275,
+    "osm": ["way-440968899"],
+    "website": "https://www.saintroseonline.org/",
+    "source": "https://www.saintroseonline.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:45",
+        "end": "09:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "end": "07:45",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-aloysius-bowling-green",
+    "name": "St. Aloysius",
+    "town": "Bowling Green",
+    "region": "Toledo",
+    "address": "150 S Enterprise St, Bowling Green, OH 43402",
+    "lat": 41.3735,
+    "lon": -83.6462,
+    "osm": ["way-182432848"],
+    "website": "https://stalbg.org/",
+    "source": "https://stalbg.org/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "confessionNote": "On the first Wednesday of the month, also every hour on the hour from 8:00 AM to 8:00 PM.",
+    "note": "For the Saturday 9:00 AM Mass the parish asks visitors to check its calendar."
+  },
+  {
+    "id": "holy-trinity-assumption",
+    "name": "Holy Trinity",
+    "town": "Assumption",
+    "region": "Toledo",
+    "address": "2649 US Hwy 20, Swanton, OH 43558",
+    "lat": 41.672,
+    "lon": -83.9141,
+    "osm": ["way-855697727"],
+    "website": "https://www.htassumption.org/",
+    "source": "https://www.htassumption.org/calendar",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-richard-swanton",
+    "name": "St. Richard",
+    "town": "Swanton",
+    "region": "Toledo",
+    "address": "333 Brookside Dr, Swanton, OH 43558",
+    "lat": 41.5961,
+    "lon": -83.8894,
+    "osm": ["way-666385845"],
+    "website": "https://www.saintrichard.org/",
+    "source": "https://www.saintrichard.org/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:15",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-louis-custar",
+    "name": "St. Louis",
+    "town": "Custar",
+    "region": "Toledo",
+    "address": "22792 Defiance Pike, Custar, OH 43511",
+    "lat": 41.2847,
+    "lon": -83.8391,
+    "website": "https://www.stlouisparishcustar.com/",
+    "source": "https://www.stlouisparishcustar.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:15",
+        "vigil": false,
+        "note": "school Mass"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "On request."
+  },
+  {
+    "id": "st-patrick-providence",
+    "name": "St. Patrick",
+    "town": "Providence",
+    "region": "Toledo",
+    "address": "14010 S River Rd, Grand Rapids, OH 43522",
+    "lat": 41.4179,
+    "lon": -83.8757,
+    "osm": ["way-746285369"],
+    "website": "https://stpatrickprovidence.com/",
+    "source": "https://stpatrickprovidence.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-genoa",
+    "name": "Our Lady of Lourdes",
+    "town": "Genoa",
+    "region": "Toledo",
+    "address": "204 Main St, Genoa, OH 43430",
+    "lat": 41.5129,
+    "lon": -83.3587,
+    "osm": ["way-766605560"],
+    "website": "https://www.sb-oh.org/",
+    "source": "https://www.sb-oh.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-north-baltimore",
+    "name": "Holy Family",
+    "town": "North Baltimore",
+    "region": "Toledo",
+    "address": "115 E Cherry St, North Baltimore, OH 45872",
+    "lat": 41.1869,
+    "lon": -83.6783,
+    "website": "https://hfccnb.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-toledo",
+    "name": "St. John the Baptist",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "5153 Summit St, Toledo, OH 43611",
+    "lat": 41.7161,
+    "lon": -83.4792,
+    "osm": ["way-1022441108"],
+    "website": "http://stjohnptplace.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-more-university-parish-bowling-green",
+    "name": "St. Thomas More University Parish",
+    "town": "Bowling Green",
+    "region": "Toledo",
+    "address": "425 Thurstin Ave, Bowling Green, OH 43402",
+    "lat": 41.3786,
+    "lon": -83.643,
+    "osm": ["way-382744502"],
+    "website": "https://sttomsbg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sts-peter-and-paul-toledo",
+    "name": "Sts. Peter and Paul",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "736 S St Clair St, Toledo, OH 43609",
+    "lat": 41.6391,
+    "lon": -83.5489,
+    "website": "https://sspeterandpaultoledo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-de-sales-chapel-toledo",
+    "name": "St. Francis de Sales Chapel",
+    "town": "Toledo",
+    "region": "Toledo",
+    "address": "501 Cherry St, Toledo, OH 43604",
+    "lat": 41.6559,
+    "lon": -83.5312,
+    "osm": ["way-189307204"],
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-evangelist-defiance",
+    "name": "St. John the Evangelist",
+    "town": "Defiance",
+    "region": "West of Toledo",
+    "address": "510 Jackson Ave, Defiance, OH 43512",
+    "lat": 41.2857,
+    "lon": -84.3658,
+    "osm": ["way-758678011"],
+    "website": "https://stjohndefiance.org/",
+    "source": "https://stjohndefiance.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "09:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:45",
+        "end": "18:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:45",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "08:15",
+        "end": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-defiance",
+    "name": "St. Mary",
+    "town": "Defiance",
+    "region": "West of Toledo",
+    "address": "715 Jefferson Ave, Defiance, OH 43512",
+    "lat": 41.2803,
+    "lon": -84.363,
+    "osm": ["node-357466821"],
+    "website": "https://www.stmarydefiance.com/",
+    "source": "https://www.stmarydefiance.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "at Holy Cross Catholic School"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "at Holy Cross Catholic School"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "at St. John the Evangelist"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "at St. John the Evangelist"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "at St. John the Evangelist"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "at Holy Cross Catholic School"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Monday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "The home page says that from April 11, until further notice, its weekday Masses are at St. John the Evangelist, Defiance, and its weekend Masses in the chapel of Holy Cross Catholic School. Ask the parish where confessions are."
+  },
+  {
+    "id": "st-michael-st-michaels-ridge",
+    "name": "St. Michael",
+    "town": "St. Michael’s Ridge",
+    "region": "West of Toledo",
+    "address": "05480 Moser Rd, Defiance, OH 43512",
+    "lat": 41.3626,
+    "lon": -84.3047,
+    "osm": ["way-892920889"],
+    "website": "https://www.saintmichaelridge.org/",
+    "source": "https://www.saintmichaelridge.org/home/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      }
+    ],
+    "note": "Its weekday Masses and confessions are from its bulletins of December 2026."
+  },
+  {
+    "id": "st-isidore-delaware-bend",
+    "name": "St. Isidore",
+    "town": "Delaware Bend",
+    "region": "West of Toledo",
+    "address": "16428 Speaker Rd, Defiance, OH 43512",
+    "lat": 41.2819,
+    "lon": -84.5145,
+    "website": "https://www.saintisidoreparish.org/",
+    "source": "https://www.saintisidoreparish.org/liturgy/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "note": "Its weekday Masses are from the bulletin it shares with St. Michael’s Ridge, December 2026."
+  },
+  {
+    "id": "st-isidore-marysdale",
+    "name": "St. Isidore",
+    "town": "Marysdale",
+    "region": "West of Toledo",
+    "address": "State Route 15 at Glenburg Rd, Defiance, OH 43512",
+    "lat": 41.3514,
+    "lon": -84.4583,
+    "website": "https://www.saintisidoreparish.org/",
+    "source": "https://www.saintisidoreparish.org/liturgy/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      }
+    ],
+    "note": "Its weekday Masses are from the bulletin it shares with St. Michael’s Ridge, December 2026."
+  },
+  {
+    "id": "st-michael-hicksville",
+    "name": "St. Michael",
+    "town": "Hicksville",
+    "region": "West of Toledo",
+    "address": "100 Antwerp Dr, Hicksville, OH 43526",
+    "lat": 41.29,
+    "lon": -84.7668,
+    "osm": ["way-904295524"],
+    "website": "https://sites.google.com/view/saint-michael-hicksville",
+    "source": "https://sites.google.com/view/saint-michael-hicksville/bulletin",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "odd months"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      }
+    ],
+    "note": "From its bulletin of December 27, 2026. In even months, such as February, the Saturday Mass is at St. Mary, Edgerton."
+  },
+  {
+    "id": "st-mary-edgerton",
+    "name": "St. Mary",
+    "town": "Edgerton",
+    "region": "West of Toledo",
+    "address": "300 S Michigan Ave, Edgerton, OH 43517",
+    "lat": 41.4465,
+    "lon": -84.7482,
+    "osm": ["way-768982471"],
+    "website": "https://sites.google.com/view/saint-michael-hicksville",
+    "source": "https://sites.google.com/view/saint-michael-hicksville/bulletin",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "even months"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00"
+      }
+    ],
+    "note": "From the bulletin it shares with St. Michael, Hicksville, of December 27, 2026. In odd months, such as January, the Saturday Mass is at Hicksville."
+  },
+  {
+    "id": "st-joseph-chapel-blakeslee",
+    "name": "St. Joseph Chapel",
+    "town": "Blakeslee",
+    "region": "West of Toledo",
+    "address": "625 Washington St, Blakeslee, OH 43505",
+    "lat": 41.5268,
+    "lon": -84.7303,
+    "osm": ["way-375030620"],
+    "website": "https://sites.google.com/view/saint-michael-hicksville",
+    "source": "https://sites.google.com/view/saint-michael-hicksville/bulletin",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30"
+      }
+    ],
+    "note": "From the bulletin it shares with St. Michael, Hicksville, of December 27, 2026."
+  },
+  {
+    "id": "st-patrick-bryan",
+    "name": "St. Patrick",
+    "town": "Bryan",
+    "region": "West of Toledo",
+    "address": "610 S Portland St, Bryan, OH 43506",
+    "lat": 41.4687,
+    "lon": -84.5559,
+    "osm": ["way-755563831"],
+    "website": "https://www.stpatbryan.org/",
+    "source": "https://www.stpatbryan.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "The parish gives its weekday Masses in its bulletin."
+  },
+  {
+    "id": "sacred-heart-montpelier",
+    "name": "Sacred Heart",
+    "town": "Montpelier",
+    "region": "West of Toledo",
+    "address": "220 S East Ave, Montpelier, OH 43543",
+    "lat": 41.5853,
+    "lon": -84.6035,
+    "osm": ["way-919319363"],
+    "website": "https://www.stpatbryan.org/",
+    "source": "https://www.stpatbryan.org/sacred-heart",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The parish asks visitors to check its bulletin before coming."
+  },
+  {
+    "id": "divine-mercy-paulding",
+    "name": "Divine Mercy",
+    "town": "Paulding",
+    "region": "West of Toledo",
+    "address": "417 N Main St, Paulding, OH 45879",
+    "lat": 41.1403,
+    "lon": -84.5794,
+    "website": "https://divinemercycatholic.com/",
+    "source": "https://divinemercycatholic.com/calendar/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "end": "07:50",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionNote": "The Mass times page starts Sunday’s at 7:45 and 10:00 AM.",
+    "note": "Weekday times are from the parish calendar for December 2026. It shows no Mass at the parish’s Antwerp church.",
+    "confessionSource": "https://divinemercycatholic.com/sacraments/reconciliation/"
+  },
+  {
+    "id": "divine-mercy-payne",
+    "name": "Divine Mercy",
+    "town": "Payne",
+    "region": "West of Toledo",
+    "address": "203 W Townline St, Payne, OH 45880",
+    "lat": 41.0774,
+    "lon": -84.728,
+    "osm": ["way-918355302"],
+    "website": "https://divinemercycatholic.com/",
+    "source": "https://divinemercycatholic.com/calendar/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "The Mass times page starts Saturday’s at 3:15 PM.",
+    "note": "Weekday times are from the parish calendar for December 2026.",
+    "confessionSource": "https://divinemercycatholic.com/sacraments/reconciliation/"
+  },
+  {
+    "id": "st-augustine-napoleon",
+    "name": "St. Augustine",
+    "town": "Napoleon",
+    "region": "West of Toledo",
+    "address": "210 E Clinton St, Napoleon, OH 43545",
+    "lat": 41.3928,
+    "lon": -84.1239,
+    "osm": ["way-396662681"],
+    "website": "https://www.staugie.net/",
+    "source": "https://www.staugie.net/home/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.staugie.net/"
+  },
+  {
+    "id": "sacred-heart-of-jesus-new-bavaria",
+    "name": "Sacred Heart of Jesus",
+    "town": "New Bavaria",
+    "region": "West of Toledo",
+    "address": "13779 Rd Y, New Bavaria, OH 43548",
+    "lat": 41.1916,
+    "lon": -84.1283,
+    "osm": ["way-925358647"],
+    "website": "https://www.sacredheart1847.org/",
+    "source": "https://www.sacredheart1847.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-caspar-wauseon",
+    "name": "St. Caspar",
+    "town": "Wauseon",
+    "region": "West of Toledo",
+    "address": "1205 N Shoop Ave, Wauseon, OH 43567",
+    "lat": 41.564,
+    "lon": -84.1345,
+    "osm": ["way-260229834"],
+    "website": "https://www.stcaspar.org/",
+    "source": "https://www.stcaspar.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "Another page of the website ends them at 4:30 PM."
+  },
+  {
+    "id": "st-peter-archbold",
+    "name": "St. Peter",
+    "town": "Archbold",
+    "region": "West of Toledo",
+    "address": "614 N Defiance St, Archbold, OH 43502",
+    "lat": 41.5256,
+    "lon": -84.3063,
+    "osm": ["way-761425360"],
+    "website": "https://stpeterarchbold.com/",
+    "source": "https://stpeterarchbold.com/about-us/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mercy-fayette",
+    "name": "Our Lady of Mercy",
+    "town": "Fayette",
+    "region": "West of Toledo",
+    "address": "409 E Main St, Fayette, OH 43521",
+    "lat": 41.6737,
+    "lon": -84.3226,
+    "osm": ["way-769106743"],
+    "website": "https://stpeterarchbold.com/",
+    "source": "https://stpeterarchbold.com/our-lady-of-mercy/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-deshler",
+    "name": "Immaculate Conception",
+    "town": "Deshler",
+    "region": "West of Toledo",
+    "address": "230 Allendale Ave, Deshler, OH 43516",
+    "lat": 41.2143,
+    "lon": -83.8992,
+    "osm": ["way-670943705"],
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-holgate",
+    "name": "St. Mary",
+    "town": "Holgate",
+    "region": "West of Toledo",
+    "address": "316 Chicago Ave, Holgate, OH 43527",
+    "lat": 41.2505,
+    "lon": -84.1298,
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-chapel-hamler",
+    "name": "St. Paul Chapel",
+    "town": "Hamler",
+    "region": "West of Toledo",
+    "address": "State Route 109 at Cowen St, Hamler, OH 43524",
+    "lat": 41.2288,
+    "lon": -84.036,
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-charles-borromeo-lima",
+    "name": "St. Charles Borromeo",
+    "town": "Lima",
+    "region": "Lima and Findlay",
+    "address": "2200 W Elm St, Lima, OH 45805",
+    "lat": 40.7365,
+    "lon": -84.1462,
+    "osm": ["way-186912029"],
+    "website": "https://stcharleslima.org/",
+    "source": "https://stcharleslima.org/about-us/locations-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionSource": "https://stcharleslima.org/"
+  },
+  {
+    "id": "st-john-the-evangelist-lima",
+    "name": "St. John the Evangelist",
+    "town": "Lima",
+    "region": "Lima and Findlay",
+    "address": "777 S Main St, Lima, OH 45801",
+    "lat": 40.7278,
+    "lon": -84.105,
+    "osm": ["way-186923418"],
+    "website": "https://www.stjohnlima.com/",
+    "source": "https://www.stjohnlima.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "note": "1st/3rd of the month"
+      }
+    ],
+    "confessionSource": "https://www.stjohnlima.com/sacraments.html"
+  },
+  {
+    "id": "st-rose-lima",
+    "name": "St. Rose",
+    "town": "Lima",
+    "region": "Lima and Findlay",
+    "address": "523 N West St, Lima, OH 45801",
+    "lat": 40.7469,
+    "lon": -84.1086,
+    "osm": ["way-186913940"],
+    "website": "https://www.stroselimaohio.org/",
+    "source": "https://www.stroselimaohio.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ],
+    "confessionSource": "https://www.stroselimaohio.org/sacraments.html"
+  },
+  {
+    "id": "st-michael-the-archangel-findlay",
+    "name": "St. Michael the Archangel",
+    "town": "Findlay",
+    "region": "Lima and Findlay",
+    "address": "750 Bright Rd, Findlay, OH 45840",
+    "lat": 41.0495,
+    "lon": -83.6063,
+    "osm": ["way-229332864"],
+    "website": "https://www.findlaystmichael.org/",
+    "source": "https://www.findlaystmichael.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michaels-downtown-chapel-findlay",
+    "name": "St. Michael’s Downtown Chapel",
+    "town": "Findlay",
+    "region": "Lima and Findlay",
+    "address": "617 W Main Cross St, Findlay, OH 45840",
+    "lat": 41.0397,
+    "lon": -83.6587,
+    "osm": ["way-231182190"],
+    "website": "https://www.findlaystmichael.org/",
+    "source": "https://www.findlaystmichael.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "11:15",
+        "end": "12:00"
+      }
+    ],
+    "note": "There are Latin Masses too, on the dates the website lists."
+  },
+  {
+    "id": "st-mary-leipsic",
+    "name": "St. Mary",
+    "town": "Leipsic",
+    "region": "Lima and Findlay",
+    "address": "320 State St, Leipsic, OH 45856",
+    "lat": 41.0979,
+    "lon": -83.9893,
+    "osm": ["way-549939704"],
+    "website": "https://www.leipsicstmaryparish.org/",
+    "source": "https://www.leipsicstmaryparish.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "bilingual on the first and third Sundays"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-glandorf",
+    "name": "St. John the Baptist",
+    "town": "Glandorf",
+    "region": "Lima and Findlay",
+    "address": "109 N Main St, Glandorf, OH 45848",
+    "lat": 41.0301,
+    "lon": -84.0799,
+    "website": "http://www.stjohnglandorf.org/",
+    "source": "http://www.stjohnglandorf.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "note": "The website gives no weekday Mass times; see the bulletin."
+  },
+  {
+    "id": "st-michael-kalida",
+    "name": "St. Michael",
+    "town": "Kalida",
+    "region": "Lima and Findlay",
+    "address": "312 N Broad St, Kalida, OH 45853",
+    "lat": 40.9839,
+    "lon": -84.1979,
+    "osm": ["way-296602044"],
+    "website": "https://www.stmichaelskalida.org/",
+    "source": "https://www.stmichaelskalida.org/mass-confession-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-continental",
+    "name": "St. John the Baptist",
+    "town": "Continental",
+    "region": "Lima and Findlay",
+    "address": "4893 State Route 634 N, Continental, OH 45831",
+    "lat": 41.108,
+    "lon": -84.2661,
+    "website": "https://www.stmichaelskalida.org/",
+    "source": "https://www.stmichaelskalida.org/mass-confession-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "October–April"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "note": "October–April"
+      }
+    ]
+  },
+  {
+    "id": "st-nicholas-miller-city",
+    "name": "St. Nicholas",
+    "town": "Miller City",
+    "region": "Lima and Findlay",
+    "address": "201 E Main Cross St, Miller City, OH 45864",
+    "lat": 41.1033,
+    "lon": -84.1293,
+    "osm": ["way-891213899"],
+    "website": "https://stnicholasholyfamily.org/",
+    "source": "https://stnicholasholyfamily.org/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://stnicholasholyfamily.org/reconciliation-times/"
+  },
+  {
+    "id": "holy-family-new-cleveland",
+    "name": "Holy Family",
+    "town": "New Cleveland",
+    "region": "Lima and Findlay",
+    "address": "7359 State Route 109, Ottawa, OH 45875",
+    "lat": 41.0746,
+    "lon": -84.0384,
+    "website": "https://stnicholasholyfamily.org/",
+    "source": "https://stnicholasholyfamily.org/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:45",
+        "end": "18:15"
+      }
+    ],
+    "confessionSource": "https://stnicholasholyfamily.org/reconciliation-times/"
+  },
+  {
+    "id": "immaculate-conception-ottoville",
+    "name": "Immaculate Conception",
+    "town": "Ottoville",
+    "region": "Lima and Findlay",
+    "address": "189 Church St, Ottoville, OH 45876",
+    "lat": 40.9314,
+    "lon": -84.3405,
+    "osm": ["way-766615395"],
+    "website": "https://www.icchurchottoville.org/",
+    "source": "https://www.icchurchottoville.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:50",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-fort-jennings",
+    "name": "St. Joseph",
+    "town": "Fort Jennings",
+    "region": "Lima and Findlay",
+    "address": "135 N Water St, Fort Jennings, OH 45844",
+    "lat": 40.9039,
+    "lon": -84.2981,
+    "osm": ["way-766614763"],
+    "website": "https://www.stjosephfortjennings.org/",
+    "source": "https://www.stjosephfortjennings.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:55",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      }
+    ],
+    "confessionNote": "An older page gives Saturday at 4:30 PM and Tuesday at 6:30 PM instead."
+  },
+  {
+    "id": "st-mary-of-the-assumption-van-wert",
+    "name": "St. Mary of the Assumption",
+    "town": "Van Wert",
+    "region": "Lima and Findlay",
+    "address": "601 Jennings Rd, Van Wert, OH 45891",
+    "lat": 40.8622,
+    "lon": -84.566,
+    "osm": ["way-756785269"],
+    "website": "https://stmarysvanwert.com/",
+    "source": "https://stmarysvanwert.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "end": "07:45",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:40"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-spencerville",
+    "name": "St. Patrick",
+    "town": "Spencerville",
+    "region": "Lima and Findlay",
+    "address": "500 S Canal St, Spencerville, OH 45887",
+    "lat": 40.7034,
+    "lon": -84.3572,
+    "osm": ["way-892962292"],
+    "website": "https://www.stpatrickspencerville.org/",
+    "source": "https://www.stpatrickspencerville.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "school year"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:10",
+        "end": "20:00",
+        "note": "school year"
+      }
+    ]
+  },
+  {
+    "id": "st-gerard-lima",
+    "name": "St. Gerard",
+    "town": "Lima",
+    "region": "Lima and Findlay",
+    "address": "240 W Robb Ave, Lima, OH 45801",
+    "lat": 40.7591,
+    "lon": -84.1081,
+    "osm": ["node-12213972886"],
+    "website": "https://www.stgerardchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-bluffton",
+    "name": "St. Mary",
+    "town": "Bluffton",
+    "region": "Lima and Findlay",
+    "address": "160 N Spring St, Bluffton, OH 45817",
+    "lat": 40.8964,
+    "lon": -83.8932,
+    "osm": ["way-170959957"],
+    "website": "https://stmarysbluffton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-evangelist-delphos",
+    "name": "St. John the Evangelist",
+    "town": "Delphos",
+    "region": "Lima and Findlay",
+    "address": "201 N Pierce St, Delphos, OH 45833",
+    "lat": 40.8417,
+    "lon": -84.3358,
+    "osm": ["way-756785940"],
+    "website": "http://www.delphosstjohnparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sts-peter-and-paul-ottawa",
+    "name": "Sts. Peter and Paul",
+    "town": "Ottawa",
+    "region": "Lima and Findlay",
+    "address": "307 N Locust St, Ottawa, OH 45875",
+    "lat": 41.0217,
+    "lon": -84.0443,
+    "osm": ["way-497486482"],
+    "website": "https://sppottawa.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-of-padua-columbus-grove",
+    "name": "St. Anthony of Padua",
+    "town": "Columbus Grove",
+    "region": "Lima and Findlay",
+    "address": "512 W Sycamore St, Columbus Grove, OH 45830",
+    "lat": 40.9221,
+    "lon": -84.0634,
+    "website": "http://www.cgstanthony.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-barbara-cloverdale",
+    "name": "St. Barbara",
+    "town": "Cloverdale",
+    "region": "Lima and Findlay",
+    "address": "160 Main St, Cloverdale, OH 45827",
+    "lat": 41.0193,
+    "lon": -84.3057,
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-landeck",
+    "name": "St. John the Baptist",
+    "town": "Landeck",
+    "region": "Lima and Findlay",
+    "address": "14755 Landeck Rd, Delphos, OH 45833",
+    "lat": 40.8011,
+    "lon": -84.3869,
+    "osm": ["way-233394813"],
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "all-saints-new-riegel",
+    "name": "All Saints",
+    "town": "New Riegel",
+    "region": "Sandusky and Mansfield",
+    "address": "43 N Perry St, New Riegel, OH 44853",
+    "lat": 41.0529,
+    "lon": -83.3196,
+    "osm": ["node-357443358"],
+    "website": "https://allsaints-parish.com/",
+    "source": "https://allsaints-parish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "note": "1st/3rd of the month"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00",
+        "note": "1st/3rd of the month"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "note": "1st/3rd of the month"
+      }
+    ]
+  },
+  {
+    "id": "basilica-and-national-shrine-of-our-lady-of-consolation-carey",
+    "name": "Basilica and National Shrine of Our Lady of Consolation",
+    "town": "Carey",
+    "region": "Sandusky and Mansfield",
+    "address": "315 Clay St, Carey, OH 43316",
+    "lat": 40.9508,
+    "lon": -83.387,
+    "osm": ["way-287620401"],
+    "website": "https://olcshrine.com/",
+    "source": "https://olcshrine.com/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-wendelin-fostoria",
+    "name": "St. Wendelin",
+    "town": "Fostoria",
+    "region": "Sandusky and Mansfield",
+    "address": "323 N Wood St, Fostoria, OH 44830",
+    "lat": 41.1598,
+    "lon": -83.4164,
+    "website": "https://www.stwendelin.org/",
+    "source": "https://www.stwendelin.org/masses---reconciliation",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "fourth Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:40",
+        "end": "17:10"
+      },
+      {
+        "day": "Friday",
+        "start": "08:20",
+        "end": "08:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:15",
+        "end": "08:50",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:20"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-tiffin",
+    "name": "St. Joseph",
+    "town": "Tiffin",
+    "region": "Sandusky and Mansfield",
+    "address": "36 Melmore St, Tiffin, OH 44883",
+    "lat": 41.1085,
+    "lon": -83.1747,
+    "osm": ["way-438082273"],
+    "website": "https://www.tiffinstjoseph.org/",
+    "source": "https://www.tiffinstjoseph.org/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "12:00",
+        "end": "12:25"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:25"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-tiffin",
+    "name": "St. Mary",
+    "town": "Tiffin",
+    "region": "Sandusky and Mansfield",
+    "address": "85 S Sandusky St, Tiffin, OH 44883",
+    "lat": 41.1175,
+    "lon": -83.1841,
+    "osm": ["way-438079943"],
+    "website": "https://www.stmarychurch.com/",
+    "source": "https://www.stmarychurch.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "The website says Monday to Friday before Mass; these are the days with an 8:30 AM Mass.",
+    "confessionSource": "https://www.stmarychurch.com/reconciliation"
+  },
+  {
+    "id": "st-pius-x-sycamore",
+    "name": "St. Pius X",
+    "town": "Sycamore",
+    "region": "Sandusky and Mansfield",
+    "address": "W Saffel St, Sycamore, OH 44882",
+    "lat": 40.95,
+    "lon": -83.1752,
+    "osm": ["way-1463876342"],
+    "website": "https://www.stmarychurch.com/",
+    "source": "https://www.stmarychurch.com/st-pius-x",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:15"
+      }
+    ]
+  },
+  {
+    "id": "transfiguration-of-the-lord-st-peter-upper-sandusky",
+    "name": "Transfiguration of the Lord, St. Peter",
+    "town": "Upper Sandusky",
+    "region": "Sandusky and Mansfield",
+    "address": "225 N 8th St, Upper Sandusky, OH 43351",
+    "lat": 40.8293,
+    "lon": -83.2844,
+    "osm": ["way-758944560"],
+    "website": "https://transfigurationofthelordparish.com/",
+    "source": "https://transfigurationofthelordparish.com/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ],
+    "note": "There is a Wednesday Mass too, but the website gives both 8:15 and 11:00 AM for it, so ask the parish.",
+    "confessionSource": "https://transfigurationofthelordparish.com/"
+  },
+  {
+    "id": "transfiguration-of-the-lord-st-mary-chapel-kirby",
+    "name": "Transfiguration of the Lord, St. Mary Chapel",
+    "town": "Kirby",
+    "region": "Sandusky and Mansfield",
+    "address": "159 N Main St, Kirby, OH 43330",
+    "lat": 40.8136,
+    "lon": -83.4192,
+    "osm": ["way-468564629"],
+    "website": "https://transfigurationofthelordparish.com/",
+    "source": "https://transfigurationofthelordparish.com/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      }
+    ],
+    "confessionSource": "https://transfigurationofthelordparish.com/"
+  },
+  {
+    "id": "holy-trinity-bucyrus",
+    "name": "Holy Trinity",
+    "town": "Bucyrus",
+    "region": "Sandusky and Mansfield",
+    "address": "760 Tiffin St, Bucyrus, OH 44820",
+    "lat": 40.8167,
+    "lon": -82.9805,
+    "osm": ["node-357464656"],
+    "website": "https://holytrinitybucyrus.org/",
+    "source": "https://holytrinitybucyrus.org/about-us/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the Monday and Friday Masses, and before the Saturday Mass."
+  },
+  {
+    "id": "st-joseph-galion",
+    "name": "St. Joseph",
+    "town": "Galion",
+    "region": "Sandusky and Mansfield",
+    "address": "135 N Liberty St, Galion, OH 44833",
+    "lat": 40.7347,
+    "lon": -82.7859,
+    "osm": ["way-637398069"],
+    "website": "https://saintjosephgalion.org/",
+    "source": "https://saintjosephgalion.org/about-us/mass-confession-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "11:30"
+      }
+    ],
+    "confessionNote": "Also after the Thursday Mass."
+  },
+  {
+    "id": "st-joseph-crestline",
+    "name": "St. Joseph",
+    "town": "Crestline",
+    "region": "Sandusky and Mansfield",
+    "address": "331 N Thoman St, Crestline, OH 44827",
+    "lat": 40.7873,
+    "lon": -82.7379,
+    "osm": ["node-357516357"],
+    "website": "https://stjosephcrestline.org/",
+    "source": "https://stjosephcrestline.org/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-of-jesus-bethlehem",
+    "name": "Sacred Heart of Jesus",
+    "town": "Bethlehem",
+    "region": "Sandusky and Mansfield",
+    "address": "5741 State Route 61, Shelby, OH 44875",
+    "lat": 40.8363,
+    "lon": -82.7222,
+    "website": "https://sacredheartbethlehem.org/",
+    "source": "https://sacredheartbethlehem.org/mass-schedule",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "most-pure-heart-of-mary-shelby",
+    "name": "Most Pure Heart of Mary",
+    "town": "Shelby",
+    "region": "Sandusky and Mansfield",
+    "address": "29 West St, Shelby, OH 44875",
+    "lat": 40.8835,
+    "lon": -82.6675,
+    "osm": ["way-510285298"],
+    "website": "https://www.mphmshelby.org/",
+    "source": "https://www.mphmshelby.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-plymouth",
+    "name": "St. Joseph",
+    "town": "Plymouth",
+    "region": "Sandusky and Mansfield",
+    "address": "117 Sandusky St, Plymouth, OH 44865",
+    "lat": 40.9984,
+    "lon": -82.667,
+    "website": "https://www.mphmshelby.org/",
+    "source": "https://www.mphmshelby.org/st-joseph",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bernard-new-washington",
+    "name": "St. Bernard",
+    "town": "New Washington",
+    "region": "Sandusky and Mansfield",
+    "address": "412 W Mansfield St, New Washington, OH 44854",
+    "lat": 40.9623,
+    "lon": -82.8573,
+    "website": "https://www.stbernardnwo.com/",
+    "source": "https://www.stbernardnwo.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "October–March"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "note": "October–March"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-willard",
+    "name": "St. Francis Xavier",
+    "town": "Willard",
+    "region": "Sandusky and Mansfield",
+    "address": "21 W Perry St, Willard, OH 44890",
+    "lat": 41.0469,
+    "lon": -82.7274,
+    "osm": ["node-1080113606"],
+    "website": "https://www.willardsfx.org/",
+    "source": "https://www.willardsfx.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "April–September"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "note": "April–September"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-hope-attica",
+    "name": "Our Lady of Hope",
+    "town": "Attica",
+    "region": "Sandusky and Mansfield",
+    "address": "320 Stump Pike Rd, Attica, OH 44807",
+    "lat": 41.0663,
+    "lon": -82.8962,
+    "osm": ["way-686697968"],
+    "website": "https://www.ourladyofhopeattica.com/",
+    "source": "https://www.ourladyofhopeattica.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "May–October"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-gaspar-del-bufalo-bellevue",
+    "name": "St. Gaspar del Bufalo",
+    "town": "Bellevue",
+    "region": "Sandusky and Mansfield",
+    "address": "16209 E County Rd 46, Bellevue, OH 44811",
+    "lat": 41.1898,
+    "lon": -82.8566,
+    "website": "https://www.ourladyofhopeattica.com/",
+    "source": "https://www.ourladyofhopeattica.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "November–April"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-bellevue",
+    "name": "Immaculate Conception",
+    "town": "Bellevue",
+    "region": "Sandusky and Mansfield",
+    "address": "231 E Center St, Bellevue, OH 44811",
+    "lat": 41.2723,
+    "lon": -82.8386,
+    "osm": ["way-474523340"],
+    "website": "https://www.icbellevue.org/",
+    "source": "https://www.icbellevue.org/_files/ugd/c73a1b_cce6f2e806dd4153a6643a1e1090edfa.pdf",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "From its ministry schedule for January to March 2027. Its weekday Masses and confessions are in its bulletin."
+  },
+  {
+    "id": "sorrowful-mother-shrine-bellevue",
+    "name": "Sorrowful Mother Shrine",
+    "town": "Bellevue",
+    "region": "Sandusky and Mansfield",
+    "address": "4106 State Route 269, Bellevue, OH 44811",
+    "lat": 41.2638,
+    "lon": -82.8403,
+    "website": "https://sorrowfulmothershrine.org/",
+    "source": "https://sorrowfulmothershrine.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Monday",
+        "start": "10:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "10:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "10:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "10:00"
+      },
+      {
+        "day": "Friday",
+        "start": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-fremont",
+    "name": "Sacred Heart",
+    "town": "Fremont",
+    "region": "Sandusky and Mansfield",
+    "address": "550 Smith Rd, Fremont, OH 43420",
+    "lat": 41.3379,
+    "lon": -83.0903,
+    "osm": ["node-357469177"],
+    "website": "https://www.sacredheart-fremont.org/",
+    "source": "https://www.sacredheart-fremont.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-clyde",
+    "name": "St. Mary",
+    "town": "Clyde",
+    "region": "Sandusky and Mansfield",
+    "address": "609 Vine St, Clyde, OH 43410",
+    "lat": 41.3051,
+    "lon": -82.98,
+    "osm": ["node-357469323"],
+    "website": "https://www.clydestmary.org/",
+    "source": "https://www.clydestmary.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-alphonsus-liguori-peru",
+    "name": "St. Alphonsus Liguori",
+    "town": "Peru",
+    "region": "Sandusky and Mansfield",
+    "address": "1322 Settlement Rd, Norwalk, OH 44857",
+    "lat": 41.2024,
+    "lon": -82.6372,
+    "osm": ["node-6499961249"],
+    "website": "https://stalphonsus-stjoseph.org/",
+    "source": "https://stalphonsus-stjoseph.org/liturgy/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "June–August"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "An hour before most weekday Masses; see the bulletin. The parish also gives Saturday from 4:00 to 4:30 PM, without saying at which of its two churches."
+  },
+  {
+    "id": "st-joseph-monroeville",
+    "name": "St. Joseph",
+    "town": "Monroeville",
+    "region": "Sandusky and Mansfield",
+    "address": "66 Chapel St, Monroeville, OH 44847",
+    "lat": 41.2456,
+    "lon": -82.6976,
+    "osm": ["node-357516791"],
+    "website": "https://stalphonsus-stjoseph.org/",
+    "source": "https://stalphonsus-stjoseph.org/liturgy/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "September–May"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30",
+        "note": "September–May"
+      }
+    ],
+    "confessionNote": "The website doesn’t say at which church Saturday’s are; in these months the Saturday Mass is here. Also an hour before most weekday Masses; see the bulletin.",
+    "confessionSource": "https://stalphonsus-stjoseph.org/sacraments/reconciliation/"
+  },
+  {
+    "id": "st-boniface-oak-harbor",
+    "name": "St. Boniface",
+    "town": "Oak Harbor",
+    "region": "Sandusky and Mansfield",
+    "address": "215 N Church St, Oak Harbor, OH 43449",
+    "lat": 41.5106,
+    "lon": -83.1475,
+    "osm": ["way-478888314"],
+    "website": "https://www.sb-oh.org/",
+    "source": "https://www.sb-oh.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-marblehead",
+    "name": "St. Joseph",
+    "town": "Marblehead",
+    "region": "Sandusky and Mansfield",
+    "address": "822 Barclay St, Marblehead, OH 43440",
+    "lat": 41.5412,
+    "lon": -82.7347,
+    "osm": ["way-487480482"],
+    "website": "https://www.stjosephmarblehead.org/",
+    "source": "https://www.stjosephmarblehead.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:45",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-huron",
+    "name": "St. Peter",
+    "town": "Huron",
+    "region": "Sandusky and Mansfield",
+    "address": "430 Main St, Huron, OH 44839",
+    "lat": 41.3915,
+    "lon": -82.5571,
+    "osm": ["node-357515917"],
+    "website": "https://www.stpetershuron.org/",
+    "source": "https://www.stpetershuron.org/parish-calendar",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.stpetershuron.org/reconciliation"
+  },
+  {
+    "id": "st-mary-vermilion",
+    "name": "St. Mary",
+    "town": "Vermilion",
+    "region": "Sandusky and Mansfield",
+    "address": "731 Exchange St, Vermilion, OH 44089",
+    "lat": 41.4198,
+    "lon": -82.3635,
+    "osm": ["node-357461027"],
+    "website": "https://www.stmaryvermilion.org/",
+    "source": "https://www.stmaryvermilion.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-new-london",
+    "name": "Our Lady of Lourdes",
+    "town": "New London",
+    "region": "Sandusky and Mansfield",
+    "address": "18 Park Ave, New London, OH 44851",
+    "lat": 41.0843,
+    "lon": -82.3976,
+    "website": "https://ourladyoflourdesnewlondon.weebly.com/",
+    "source": "https://ourladyoflourdesnewlondon.weebly.com/olol--st-marys-sister-parish-weekly-schedule.html",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-wakeman",
+    "name": "St. Mary",
+    "town": "Wakeman",
+    "region": "Sandusky and Mansfield",
+    "address": "46 E Main St, Wakeman, OH 44889",
+    "lat": 41.2543,
+    "lon": -82.3933,
+    "osm": ["way-1560867756"],
+    "website": "https://ourladyoflourdesnewlondon.weebly.com/",
+    "source": "https://ourladyoflourdesnewlondon.weebly.com/olol--st-marys-sister-parish-weekly-schedule.html",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "note": "From the schedule on the website of its sister parish, Our Lady of Lourdes, New London."
+  },
+  {
+    "id": "holy-angels-sandusky",
+    "name": "Holy Angels",
+    "town": "Sandusky",
+    "region": "Sandusky and Mansfield",
+    "address": "428 Tiffin Ave, Sandusky, OH 44870",
+    "lat": 41.4501,
+    "lon": -82.7226,
+    "osm": ["way-487823325"],
+    "website": "https://sanduskycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-sandusky",
+    "name": "St. Mary",
+    "town": "Sandusky",
+    "region": "Sandusky and Mansfield",
+    "address": "429 Central Ave, Sandusky, OH 44870",
+    "lat": 41.4518,
+    "lon": -82.7133,
+    "osm": ["way-759960820"],
+    "website": "https://sanduskycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sts-peter-and-paul-sandusky",
+    "name": "Sts. Peter and Paul",
+    "town": "Sandusky",
+    "region": "Sandusky and Mansfield",
+    "address": "510 Columbus Ave, Sandusky, OH 44870",
+    "lat": 41.4524,
+    "lon": -82.7094,
+    "osm": ["way-759960824"],
+    "website": "https://sanduskycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "resurrection-lexington",
+    "name": "Resurrection",
+    "town": "Lexington",
+    "region": "Sandusky and Mansfield",
+    "address": "2600 Lexington Ave, Lexington, OH 44904",
+    "lat": 40.6903,
+    "lon": -82.5645,
+    "website": "http://www.resurrectionlexington.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-fremont",
+    "name": "St. Ann",
+    "town": "Fremont",
+    "region": "Sandusky and Mansfield",
+    "address": "1021 W State St, Fremont, OH 43420",
+    "lat": 41.3507,
+    "lon": -83.1218,
+    "osm": ["way-727913806"],
+    "website": "http://www.growinholiness.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-fremont",
+    "name": "St. Joseph",
+    "town": "Fremont",
+    "region": "Sandusky and Mansfield",
+    "address": "709 Croghan St, Fremont, OH 43420",
+    "lat": 41.3464,
+    "lon": -83.1187,
+    "osm": ["way-615349549"],
+    "website": "http://www.growinholiness.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-millersville",
+    "name": "St. Mary",
+    "town": "Millersville",
+    "region": "Sandusky and Mansfield",
+    "address": "865 State Route 635, Helena, OH 43435",
+    "lat": 41.3178,
+    "lon": -83.2729,
+    "osm": ["node-357469142"],
+    "website": "http://stmaryandstmichael.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-gibsonburg",
+    "name": "St. Michael",
+    "town": "Gibsonburg",
+    "region": "Sandusky and Mansfield",
+    "address": "317 E Madison St, Gibsonburg, OH 43431",
+    "lat": 41.3845,
+    "lon": -83.317,
+    "osm": ["way-759959916"],
+    "website": "http://stmaryandstmichael.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-mother-of-the-redeemer-norwalk",
+    "name": "St. Mary, Mother of the Redeemer",
+    "town": "Norwalk",
+    "region": "Sandusky and Mansfield",
+    "address": "38 W League St, Norwalk, OH 44857",
+    "lat": 41.2458,
+    "lon": -82.623,
+    "osm": ["node-357507893"],
+    "website": "https://firelandscatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-of-padua-milan",
+    "name": "St. Anthony of Padua",
+    "town": "Milan",
+    "region": "Sandusky and Mansfield",
+    "address": "145 Center St, Milan, OH 44846",
+    "lat": 41.2941,
+    "lon": -82.6013,
+    "osm": ["way-557473085"],
+    "website": "https://firelandscatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-the-apostle-norwalk",
+    "name": "St. Paul the Apostle",
+    "town": "Norwalk",
+    "region": "Sandusky and Mansfield",
+    "address": "91 E Main St, Norwalk, OH 44857",
+    "lat": 41.2446,
+    "lon": -82.611,
+    "osm": ["node-357507903"],
+    "website": "http://www.stpaulchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-snows-mansfield",
+    "name": "St. Mary of the Snows",
+    "town": "Mansfield",
+    "region": "Sandusky and Mansfield",
+    "address": "1630 Ashland Rd, Mansfield, OH 44905",
+    "lat": 40.7884,
+    "lon": -82.4543,
+    "website": "https://mansfieldareacatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-mansfield",
+    "name": "St. Peter",
+    "town": "Mansfield",
+    "region": "Sandusky and Mansfield",
+    "address": "60 S Mulberry St, Mansfield, OH 44902",
+    "lat": 40.7562,
+    "lon": -82.5182,
+    "osm": ["way-510271327"],
+    "website": "https://mansfieldareacatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-port-clinton",
+    "name": "Immaculate Conception",
+    "town": "Port Clinton",
+    "region": "Sandusky and Mansfield",
+    "address": "414 Madison St, Port Clinton, OH 43452",
+    "lat": 41.5089,
+    "lon": -82.9412,
+    "website": "https://immaculateconceptionpc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "mother-of-sorrows-put-in-bay",
+    "name": "Mother of Sorrows",
+    "town": "Put-in-Bay",
+    "region": "Sandusky and Mansfield",
+    "address": "632 Catawba Ave, Put-in-Bay, OH 43456",
+    "lat": 41.6504,
+    "lon": -82.822,
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-michael-the-archangel-kelleys-island",
+    "name": "St. Michael the Archangel",
+    "town": "Kelleys Island",
+    "region": "Sandusky and Mansfield",
+    "address": "Chapel St at Addison Rd, Kelleys Island, OH 43438",
+    "lat": 41.5963,
+    "lon": -82.7047,
+    "osm": ["way-344845799"],
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-stephen-chapel-attica",
+    "name": "St. Stephen Chapel",
+    "town": "Attica",
+    "region": "Sandusky and Mansfield",
+    "address": "11130 E County Rd 6, Attica, OH 44807",
+    "lat": 41.0228,
+    "lon": -82.9557,
+    "website": "https://toledodiocese.org/find-a-parish",
+    "noTimes": "nosite"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "cincinnati": {
+    "box": [38.7469, -84.7896, 40.6554, -83.3807],
+    "churches": 202,
+    "withTimes": 139
+  },
+  "cleveland": { "box": [40.6367, -82.3182, 41.7985, -81.0486], "churches": 186, "withTimes": 131 },
+  "columbus": { "box": [38.726, -83.82, 40.7724, -81.3363], "churches": 94, "withTimes": 54 },
+  "covington": { "box": [38.3909, -85.1793, 39.1149, -83.3274], "churches": 55, "withTimes": 55 },
+  "evansville": { "box": [37.8844, -87.8934, 39.1611, -86.7544], "churches": 60, "withTimes": 60 },
+  "fort-wayne-south-bend": {
+    "box": [40.5864, -86.4793, 41.7469, -84.825],
+    "churches": 82,
+    "withTimes": 58
+  },
+  "gary": { "box": [41.1986, -87.5221, 41.7445, -86.5002], "churches": 61, "withTimes": 41 },
+  "indianapolis": {
+    "box": [37.913, -87.4703, 39.9317, -84.8531],
+    "churches": 132,
+    "withTimes": 90
+  },
+  "lafayette-in-indiana": {
+    "box": [39.9358, -87.4505, 41.1912, -84.8114],
+    "churches": 58,
+    "withTimes": 1
+  },
+  "lexington": { "box": [36.5878, -84.9519, 38.5758, -82.5339], "churches": 60, "withTimes": 60 },
+  "louisville": { "box": [36.6918, -86.4401, 38.4123, -85.0667], "churches": 107, "withTimes": 57 },
+  "owensboro": { "box": [36.5079, -89.1917, 37.9344, -86.1165], "churches": 78, "withTimes": 46 },
+  "steubenville": {
+    "box": [38.4285, -82.6824, 40.7287, -80.6007],
+    "churches": 54,
+    "withTimes": 31
+  },
+  "toledo": { "box": [40.6903, -84.7668, 41.7168, -82.3635], "churches": 131, "withTimes": 99 },
+  "wheeling-charleston": {
+    "box": [37.2708, -82.4889, 40.6117, -77.7319],
+    "churches": 117,
+    "withTimes": 99
+  },
+  "youngstown": { "box": [40.6203, -81.5991, 41.9564, -80.5346], "churches": 83, "withTimes": 82 }
+}

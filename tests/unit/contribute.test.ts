@@ -4,7 +4,7 @@ import * as account from '@/app/api/account/route'
 import * as contributions from '@/app/api/account/contributions/route'
 import * as owner from '@/app/api/owner/route'
 import * as published from '@/app/api/parishes/times/route'
-import data from '@/data/parishTimes.json'
+import { allChurches } from '@/lib/parishes/timesData'
 import { findAccount } from '@/lib/accounts/accounts'
 import { LIMITS } from '@/lib/accounts/limit'
 import {
@@ -30,7 +30,7 @@ import {
 import { clearMemoryStore, listSize } from '@/lib/store'
 import { toISODate, todayInZone } from '@/lib/utils/date'
 
-const CHURCHES = data as TimesChurch[]
+const CHURCHES = await allChurches()
 const LISTED = CHURCHES.find((c) => c.masses?.length && c.confessions?.length)!
 const BLOCKED = CHURCHES.find((c) => c.noTimes === 'blocked')!
 const HOSTS = ['hub.example']

@@ -1,0 +1,4852 @@
+[
+  {
+    "id": "cathedral-of-the-immaculate-conception-fort-wayne",
+    "name": "Cathedral of the Immaculate Conception",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "1105 S Calhoun St, Fort Wayne, IN 46802",
+    "lat": 41.0761,
+    "lon": -85.1387,
+    "osm": ["way-81992117"],
+    "website": "https://www.cathedralfortwayne.org/",
+    "source": "https://www.cathedralfortwayne.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:55",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Monday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:00",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:55",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:55",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:55",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:55",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "16:30",
+        "end": "17:00",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "07:55",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:00",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30",
+        "note": "in the chapel"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-fort-wayne",
+    "name": "Sacred Heart",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "4643 Gaywood Dr, Fort Wayne, IN 46806",
+    "lat": 41.0417,
+    "lon": -85.1225,
+    "osm": ["way-1323978694"],
+    "website": "https://sacredheartfw.org/",
+    "source": "https://sacredheartfw.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ],
+    "note": "The weekday Masses can change: check the bulletin."
+  },
+  {
+    "id": "st-charles-borromeo-fort-wayne",
+    "name": "St. Charles Borromeo",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "4916 Trier Rd, Fort Wayne, IN 46815",
+    "lat": 41.1125,
+    "lon": -85.0796,
+    "osm": ["way-81395564"],
+    "website": "https://www.stcharlesfortwayne.org/",
+    "source": "https://www.stcharlesfortwayne.org/mass-and-confession-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-mother-of-god-fort-wayne",
+    "name": "St. Mary, Mother of God",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "1101 S Lafayette St, Fort Wayne, IN 46802",
+    "lat": 41.0769,
+    "lon": -85.1339,
+    "osm": ["way-442865742"],
+    "website": "https://stmarysfw.org/",
+    "source": "https://stmarysfw.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-fort-wayne",
+    "name": "St. Patrick",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "2120 S Harrison St, Fort Wayne, IN 46802",
+    "lat": 41.0661,
+    "lon": -85.1395,
+    "osm": ["way-585555420"],
+    "website": "https://saintpatrickfw.com/",
+    "source": "https://saintpatrickfw.com/mass/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "20:00",
+        "vigil": false,
+        "language": "Vietnamese",
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "20:00",
+        "vigil": false,
+        "language": "Vietnamese",
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "20:00",
+        "vigil": false,
+        "language": "Vietnamese",
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:20"
+      }
+    ],
+    "confessionSource": "https://saintpatrickfw.com/confessions/"
+  },
+  {
+    "id": "st-peter-fort-wayne",
+    "name": "St. Peter",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "518 E DeWald St, Fort Wayne, IN 46803",
+    "lat": 41.0653,
+    "lon": -85.1305,
+    "osm": ["way-477407195"],
+    "website": "https://saintpetersfortwayne.org/",
+    "source": "https://saintpetersfortwayne.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "09:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:20"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://saintpetersfortwayne.org/sacraments/"
+  },
+  {
+    "id": "st-therese-fort-wayne",
+    "name": "St. Therese",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "2304 Lower Huntington Rd, Fort Wayne, IN 46819",
+    "lat": 41.0203,
+    "lon": -85.1674,
+    "osm": ["way-689527730"],
+    "website": "https://www.sttheresefw.org/",
+    "source": "https://www.sttheresefw.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "11:50",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-aloysius-yoder",
+    "name": "St. Aloysius",
+    "town": "Yoder",
+    "region": "Fort Wayne",
+    "address": "14623 Bluffton Rd, Yoder, IN 46798",
+    "lat": 40.948,
+    "lon": -85.1677,
+    "osm": ["way-674335778"],
+    "website": "https://www.stalyoder.org/",
+    "source": "https://www.stalyoder.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-louis-besancon-new-haven",
+    "name": "St. Louis, Besancon",
+    "town": "New Haven",
+    "region": "Fort Wayne",
+    "address": "15535 Lincoln Hwy E, New Haven, IN 46774",
+    "lat": 41.0505,
+    "lon": -84.9369,
+    "osm": ["node-10131520971"],
+    "website": "https://www.stlouisb.org/",
+    "source": "https://www.stlouisb.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school days"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-arcola",
+    "name": "St. Patrick",
+    "town": "Arcola",
+    "region": "Fort Wayne",
+    "address": "12305 Arcola Rd, Arcola, IN 46818",
+    "lat": 41.1038,
+    "lon": -85.3028,
+    "osm": ["way-876330944"],
+    "website": "https://stpatrickarcola.org/",
+    "source": "https://stpatrickarcola.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-rose-of-lima-monroeville-in",
+    "name": "St. Rose of Lima",
+    "town": "Monroeville, IN",
+    "region": "Fort Wayne",
+    "address": "207 Mulberry St, Monroeville, IN 46773",
+    "lat": 40.9727,
+    "lon": -84.8681,
+    "osm": ["way-682188863"],
+    "website": "https://www.strosedelima.org/",
+    "source": "https://www.strosedelima.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "in the school chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-fort-wayne",
+    "name": "St. Joseph",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "2213 Brooklyn Ave, Fort Wayne, IN 46802",
+    "lat": 41.0654,
+    "lon": -85.1652,
+    "osm": ["way-524517400"],
+    "website": "https://saintjosephfw.com",
+    "source": "https://diocesefwsb.org/parishes/st-joseph-fort-wayne/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "end": "21:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory",
+    "confessionNote": "Also on Saturday after the 8:00 AM Mass.",
+    "note": "The weekday times are the directory’s summer ones."
+  },
+  {
+    "id": "st-joseph-hessen-cassel-fort-wayne",
+    "name": "St. Joseph, Hessen Cassel",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "11337 Old US Highway 27 S, Fort Wayne, IN 46816",
+    "lat": 40.981,
+    "lon": -85.0849,
+    "osm": ["way-953067501"],
+    "website": "https://stjoehc.org/",
+    "source": "https://diocesefwsb.org/parishes/st-joseph-hessen-cassel/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "st-henry-fort-wayne",
+    "name": "St. Henry",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "5711 St Henrys Ln, Fort Wayne, IN 46806",
+    "lat": 41.0339,
+    "lon": -85.098,
+    "website": "https://diocesefwsb.org/parishes/st-henry/",
+    "source": "https://diocesefwsb.org/parishes/st-henry/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "end": "18:45"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "most-precious-blood-fort-wayne",
+    "name": "Most Precious Blood",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "1515 Barthold St, Fort Wayne, IN 46808",
+    "lat": 41.0881,
+    "lon": -85.1508,
+    "osm": ["way-524754405"],
+    "website": "https://preciousblood.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-good-hope-fort-wayne",
+    "name": "Our Lady of Good Hope",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "7215 Saint Joe Rd, Fort Wayne, IN 46835",
+    "lat": 41.1495,
+    "lon": -85.0848,
+    "osm": ["way-109352609"],
+    "website": "https://olghfw.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "queen-of-angels-fort-wayne",
+    "name": "Queen of Angels",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "1500 W State Blvd, Fort Wayne, IN 46808",
+    "lat": 41.096,
+    "lon": -85.1618,
+    "osm": ["way-524528237"],
+    "website": "https://queenofangelsfw.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-fort-wayne",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "10700 Aboite Center Rd, Fort Wayne, IN 46804",
+    "lat": 41.0451,
+    "lon": -85.2815,
+    "website": "https://seasfw.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-fort-wayne",
+    "name": "St. John the Baptist",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "4500 Fairfield Ave, Fort Wayne, IN 46807",
+    "lat": 41.0431,
+    "lon": -85.1444,
+    "osm": ["way-524529596"],
+    "website": "https://www.saintjohnfortwayne.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-new-haven",
+    "name": "St. John the Baptist",
+    "town": "New Haven",
+    "region": "Fort Wayne",
+    "address": "943 Powers St, New Haven, IN 46774",
+    "lat": 41.0755,
+    "lon": -85.017,
+    "osm": ["way-606904252"],
+    "website": "https://sjnewhaven.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jude-fort-wayne",
+    "name": "St. Jude",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "2155 Randallia Dr, Fort Wayne, IN 46805",
+    "lat": 41.0956,
+    "lon": -85.1116,
+    "osm": ["node-12682129204", "way-143927913"],
+    "website": "https://stjudefw.org",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-vincent-de-paul-fort-wayne",
+    "name": "St. Vincent de Paul",
+    "town": "Fort Wayne",
+    "region": "Fort Wayne",
+    "address": "1502 E Wallen Rd, Fort Wayne, IN 46825",
+    "lat": 41.1623,
+    "lon": -85.1225,
+    "website": "https://saintv.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "blessed-sacrament-albion",
+    "name": "Blessed Sacrament",
+    "town": "Albion",
+    "region": "Auburn and Huntington",
+    "address": "2290 N State Road 9, Albion, IN 46701",
+    "lat": 41.3859,
+    "lon": -85.424,
+    "website": "https://www.blessedsacramentalbion.org/",
+    "source": "https://www.blessedsacramentalbion.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-auburn",
+    "name": "Immaculate Conception",
+    "town": "Auburn",
+    "region": "Auburn and Huntington",
+    "address": "500 E Seventh St, Auburn, IN 46706",
+    "lat": 41.3673,
+    "lon": -85.0499,
+    "osm": ["node-14338561956"],
+    "website": "https://www.iccauburn.com/",
+    "source": "https://www.iccauburn.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:25"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-ege-laotto",
+    "name": "Immaculate Conception, Ege",
+    "town": "LaOtto",
+    "region": "Auburn and Huntington",
+    "address": "7046 E 400 S, LaOtto, IN 46763",
+    "lat": 41.2927,
+    "lon": -85.2867,
+    "website": "https://icccege.org/",
+    "source": "https://icccege.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:45"
+      }
+    ]
+  },
+  {
+    "id": "ss-peter-and-paul-huntington",
+    "name": "Ss. Peter and Paul",
+    "town": "Huntington",
+    "region": "Auburn and Huntington",
+    "address": "860 Cherry St, Huntington, IN 46750",
+    "lat": 40.8844,
+    "lon": -85.499,
+    "osm": ["way-1525467205"],
+    "website": "https://www.sspeterpaulparish.org/",
+    "source": "https://www.sspeterpaulparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "except the first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "09:15",
+        "end": "10:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:15",
+        "end": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-huntington",
+    "name": "St. Mary",
+    "town": "Huntington",
+    "region": "Auburn and Huntington",
+    "address": "903 N Jefferson St, Huntington, IN 46750",
+    "lat": 40.8853,
+    "lon": -85.4982,
+    "website": "https://stmaryhuntington.org/",
+    "source": "https://stmaryhuntington.org/home/schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-of-padua-angola",
+    "name": "St. Anthony of Padua",
+    "town": "Angola",
+    "region": "Auburn and Huntington",
+    "address": "700 W Maumee St, Angola, IN 46703",
+    "lat": 41.6351,
+    "lon": -85.0073,
+    "osm": ["node-358678819"],
+    "website": "https://www.stanthonyangola.com/",
+    "source": "https://www.stanthonyangola.com/mass-schedule-events",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:45",
+        "end": "12:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "09:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "09:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "note": "The schedule from Labor Day to Memorial Day."
+  },
+  {
+    "id": "st-paul-chapel-clear-lake-fremont-in",
+    "name": "St. Paul Chapel, Clear Lake",
+    "town": "Fremont, IN",
+    "region": "Auburn and Huntington",
+    "address": "8780 E 700 N, Fremont, IN 46737",
+    "lat": 41.7469,
+    "lon": -84.825,
+    "osm": ["way-909662019"],
+    "website": "https://www.stpaulcatholicchapel.org/",
+    "source": "https://www.stpaulcatholicchapel.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass on Sunday, and on Wednesday during adoration after Mass. Another page of its website says 8:30 AM on Sunday.",
+    "note": "The winter schedule."
+  },
+  {
+    "id": "st-bernard-wabash",
+    "name": "St. Bernard",
+    "town": "Wabash",
+    "region": "Auburn and Huntington",
+    "address": "207 N Cass St, Wabash, IN 46992",
+    "lat": 40.8006,
+    "lon": -85.8246,
+    "website": "https://www.stbwabash.org/",
+    "source": "https://www.stbwabash.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "sensory friendly"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:45",
+        "end": "17:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:45",
+        "end": "17:15"
+      },
+      {
+        "day": "Friday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://www.stbwabash.org/confession"
+  },
+  {
+    "id": "st-francis-xavier-pierceton",
+    "name": "St. Francis Xavier",
+    "town": "Pierceton",
+    "region": "Auburn and Huntington",
+    "address": "408 W Catholic St, Pierceton, IN 46562",
+    "lat": 41.199,
+    "lon": -85.708,
+    "website": "https://www.sfxpierceton.org/",
+    "source": "https://www.sfxpierceton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "From Memorial Day to Labor Day there is also a 7:30 AM Mass on Sunday."
+  },
+  {
+    "id": "st-gaspar-del-bufalo-rome-city",
+    "name": "St. Gaspar del Bufalo",
+    "town": "Rome City",
+    "region": "Auburn and Huntington",
+    "address": "10871 N State Road 9, Rome City, IN 46784",
+    "lat": 41.5109,
+    "lon": -85.3691,
+    "osm": ["node-358665609"],
+    "website": "https://www.stgasparrc.org/",
+    "source": "https://www.stgasparrc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00",
+        "note": "except the first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-lagrange",
+    "name": "St. Joseph",
+    "town": "LaGrange",
+    "region": "Auburn and Huntington",
+    "address": "50 N 100 E, LaGrange, IN 46761",
+    "lat": 41.6422,
+    "lon": -85.407,
+    "website": "https://www.saintjosephlagrange.org/",
+    "source": "https://www.saintjosephlagrange.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:45",
+        "end": "12:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "09:00",
+        "end": "09:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "09:00",
+        "end": "09:20"
+      },
+      {
+        "day": "Thursday",
+        "start": "10:15",
+        "end": "10:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:15"
+      }
+    ]
+  },
+  {
+    "id": "st-martin-de-porres-syracuse",
+    "name": "St. Martin de Porres",
+    "town": "Syracuse",
+    "region": "Auburn and Huntington",
+    "address": "6941 E Waco Dr, Syracuse, IN 46567",
+    "lat": 41.3963,
+    "lon": -85.7128,
+    "website": "https://www.stmartinchurchsyracuse.org/",
+    "source": "https://www.stmartinchurchsyracuse.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:30"
+      }
+    ],
+    "note": "From Memorial Day to Labor Day the only Sunday Mass is at 9:30 AM."
+  },
+  {
+    "id": "st-mary-of-the-assumption-decatur",
+    "name": "St. Mary of the Assumption",
+    "town": "Decatur",
+    "region": "Auburn and Huntington",
+    "address": "414 W Madison St, Decatur, IN 46733",
+    "lat": 40.8297,
+    "lon": -84.9267,
+    "website": "https://www.stmarysdecatur.org/",
+    "source": "https://www.stmarysdecatur.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "13:30",
+        "vigil": false,
+        "note": "at Woodcrest"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-the-presentation-geneva-in",
+    "name": "St. Mary of the Presentation",
+    "town": "Geneva, IN",
+    "region": "Auburn and Huntington",
+    "address": "5790 E 1100 S, Geneva, IN 46740",
+    "lat": 40.5864,
+    "lon": -84.8256,
+    "website": "https://www.stmarysgeneva.org/",
+    "source": "https://www.stmarysgeneva.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Its website’s pages disagree on the weekday Masses: ask the parish."
+  },
+  {
+    "id": "st-michael-the-archangel-waterloo",
+    "name": "St. Michael the Archangel",
+    "town": "Waterloo",
+    "region": "Auburn and Huntington",
+    "address": "1098 County Road 39, Waterloo, IN 46793",
+    "lat": 41.4915,
+    "lon": -85.0109,
+    "website": "https://www.stmichaelwaterloo.com/",
+    "source": "https://www.stmichaelwaterloo.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-ligonier",
+    "name": "St. Patrick",
+    "town": "Ligonier",
+    "region": "Auburn and Huntington",
+    "address": "300 Ravine Park Dr, Ligonier, IN 46767",
+    "lat": 41.4629,
+    "lon": -85.592,
+    "website": "https://www.stpatrickligonier.org/",
+    "source": "https://www.stpatrickligonier.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:20",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:50",
+        "end": "10:20"
+      },
+      {
+        "day": "Sunday",
+        "start": "12:35",
+        "end": "12:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:20",
+        "end": "17:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:20",
+        "end": "17:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:20",
+        "end": "17:50"
+      },
+      {
+        "day": "Friday",
+        "start": "17:20",
+        "end": "17:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:50",
+        "end": "18:20"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-of-the-cross-columbia-city",
+    "name": "St. Paul of the Cross",
+    "town": "Columbia City",
+    "region": "Auburn and Huntington",
+    "address": "315 S Line St, Columbia City, IN 46725",
+    "lat": 41.1546,
+    "lon": -85.4912,
+    "osm": ["way-279671953"],
+    "website": "https://saintpaulcc.org/",
+    "source": "https://saintpaulcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-robert-bellarmine-north-manchester",
+    "name": "St. Robert Bellarmine",
+    "town": "North Manchester",
+    "region": "Auburn and Huntington",
+    "address": "1203 State Road 114 E, North Manchester, IN 46962",
+    "lat": 41.0003,
+    "lon": -85.7534,
+    "osm": ["way-395698337"],
+    "website": "https://www.strobertsnmanchester.org/",
+    "source": "https://www.strobertsnmanchester.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-warsaw-in",
+    "name": "Sacred Heart",
+    "town": "Warsaw, IN",
+    "region": "Auburn and Huntington",
+    "address": "125 N Harrison St, Warsaw, IN 46580",
+    "lat": 41.2383,
+    "lon": -85.8291,
+    "osm": ["way-1157287288"],
+    "website": "https://sacredheartwarsaw.org/",
+    "source": "https://diocesefwsb.org/parishes/sacred-heart-warsaw/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "09:15"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "st-joseph-garrett",
+    "name": "St. Joseph",
+    "town": "Garrett",
+    "region": "Auburn and Huntington",
+    "address": "300 W Houston St, Garrett, IN 46738",
+    "lat": 41.3485,
+    "lon": -85.1331,
+    "osm": ["node-729791575"],
+    "website": "https://stjosephgarrett.org/",
+    "source": "https://diocesefwsb.org/parishes/st-joseph-garrett/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "st-joseph-roanoke",
+    "name": "St. Joseph",
+    "town": "Roanoke",
+    "region": "Auburn and Huntington",
+    "address": "641 N Main St, Roanoke, IN 46783",
+    "lat": 40.9663,
+    "lon": -85.3729,
+    "website": "https://diocesefwsb.org/parishes/st-joseph-roanoke/",
+    "source": "https://diocesefwsb.org/parishes/st-joseph-roanoke/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory",
+    "note": "Every other Thursday there is a 6:00 PM Mass, here or at St. Catherine of Alexandria: check the bulletin."
+  },
+  {
+    "id": "st-catherine-of-alexandria-nix-settlement-columbia-city",
+    "name": "St. Catherine of Alexandria, Nix Settlement",
+    "town": "Columbia City",
+    "region": "Auburn and Huntington",
+    "address": "9989 S State Road 9, Columbia City, IN 46725",
+    "lat": 41.0193,
+    "lon": -85.4706,
+    "website": "https://diocesefwsb.org/parishes/st-catherine-of-alexandria/",
+    "source": "https://diocesefwsb.org/parishes/st-catherine-of-alexandria/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory",
+    "confessionNote": "Before Mass, or by appointment.",
+    "note": "Every other Thursday there is a 6:00 PM Mass, here or at St. Joseph, Roanoke: check the bulletin."
+  },
+  {
+    "id": "immaculate-conception-kendallville",
+    "name": "Immaculate Conception",
+    "town": "Kendallville",
+    "region": "Auburn and Huntington",
+    "address": "301 E Diamond St, Kendallville, IN 46755",
+    "lat": 41.4403,
+    "lon": -85.2618,
+    "website": "https://diocesefwsb.org/parishes/immaculate-conception-kendallville/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-guadalupe-warsaw-in",
+    "name": "Our Lady of Guadalupe",
+    "town": "Warsaw, IN",
+    "region": "Auburn and Huntington",
+    "address": "225 Gilliam Dr, Warsaw, IN 46580",
+    "lat": 41.2542,
+    "lon": -85.8554,
+    "osm": ["way-807921976"],
+    "website": "https://diocesefwsb.org/parishes/our-lady-of-guadalupe/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-bosco-churubusco",
+    "name": "St. John Bosco",
+    "town": "Churubusco",
+    "region": "Auburn and Huntington",
+    "address": "220 N Main St, Churubusco, IN 46723",
+    "lat": 41.2316,
+    "lon": -85.32,
+    "osm": ["node-343629193"],
+    "website": "https://stjohnboscochurubusco.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-bluffton-in",
+    "name": "St. Joseph",
+    "town": "Bluffton, IN",
+    "region": "Auburn and Huntington",
+    "address": "1300 N Main St, Bluffton, IN 46714",
+    "lat": 40.7611,
+    "lon": -85.1658,
+    "website": "https://www.stjosephchurchbluffton.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-mary-of-the-assumption-avilla",
+    "name": "St. Mary of the Assumption",
+    "town": "Avilla",
+    "region": "Auburn and Huntington",
+    "address": "228 N Main St, Avilla, IN 46710",
+    "lat": 41.3684,
+    "lon": -85.2396,
+    "website": "https://stmaryavillachurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "corpus-christi-south-bend",
+    "name": "Corpus Christi",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "2822 Corpus Christi Dr, South Bend, IN 46628",
+    "lat": 41.7156,
+    "lon": -86.2854,
+    "website": "https://www.corpuschristisb.org/",
+    "source": "https://www.corpuschristisb.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-south-bend",
+    "name": "Holy Cross",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "920 Wilber St, South Bend, IN 46628",
+    "lat": 41.6872,
+    "lon": -86.2739,
+    "website": "https://hcpsb.org/",
+    "source": "https://hcpsb.org/parish-information/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "Weekday Masses are in the Mary Chapel of the Smith Center. The 10:30 AM Mass on the third Sunday is in English and Spanish.",
+    "confessionSource": "https://hcpsb.org/parish-information/adoration-reconciliation-schedule/"
+  },
+  {
+    "id": "our-lady-of-hungary-south-bend",
+    "name": "Our Lady of Hungary",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "829 W Calvert St, South Bend, IN 46613",
+    "lat": 41.6542,
+    "lon": -86.2619,
+    "website": "https://ourladyofhungary.org/",
+    "source": "https://ourladyofhungary.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:15",
+        "end": "19:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-notre-dame",
+    "name": "Sacred Heart",
+    "town": "Notre Dame",
+    "region": "South Bend and Elkhart",
+    "address": "104 Sacred Heart Parish Center, Notre Dame, IN 46556",
+    "lat": 41.7026,
+    "lon": -86.2397,
+    "osm": ["relation-16131678"],
+    "website": "https://sacredheartparish.nd.edu/",
+    "source": "https://sacredheartparish.nd.edu/liturgical-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false,
+        "note": "in the Crypt"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "in the Crypt"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "in the Parish Center chapel"
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "in the Crypt"
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "in the Crypt"
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "in the Crypt"
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "in the Crypt"
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "in the Crypt"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "in the Crypt"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Monday",
+        "start": "16:45",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Monday",
+        "start": "19:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:45",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:45",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:45",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Friday",
+        "start": "16:45",
+        "note": "in the Basilica"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00",
+        "note": "in the Crypt"
+      }
+    ],
+    "note": "On football weekends the Saturday Mass can be later. In summer it is in the Parish Center chapel."
+  },
+  {
+    "id": "sacred-heart-of-jesus-lakeville",
+    "name": "Sacred Heart of Jesus",
+    "town": "Lakeville",
+    "region": "South Bend and Elkhart",
+    "address": "63568 Old US 31 S, Lakeville, IN 46614",
+    "lat": 41.5707,
+    "lon": -86.2642,
+    "website": "https://www.sacredheartlakeville.org/",
+    "source": "https://www.sacredheartlakeville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bavo-mishawaka",
+    "name": "St. Bavo",
+    "town": "Mishawaka",
+    "region": "South Bend and Elkhart",
+    "address": "502 W 7th St, Mishawaka, IN 46544",
+    "lat": 41.6562,
+    "lon": -86.1861,
+    "osm": ["way-752150396"],
+    "website": "https://www.stbavochurch.com/",
+    "source": "https://www.stbavochurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "in the chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-mishawaka",
+    "name": "St. Joseph",
+    "town": "Mishawaka",
+    "region": "South Bend and Elkhart",
+    "address": "220 W 4th St, Mishawaka, IN 46544",
+    "lat": 41.6592,
+    "lon": -86.1823,
+    "osm": ["way-609768272"],
+    "website": "https://stjoemish.com/",
+    "source": "https://stjoemish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Its website gives only the weekend Masses."
+  },
+  {
+    "id": "st-jude-south-bend",
+    "name": "St. Jude",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "19704 Johnson Rd, South Bend, IN 46614",
+    "lat": 41.6166,
+    "lon": -86.2476,
+    "website": "https://www.stjudeparish.net/",
+    "source": "https://www.stjudeparish.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-monica-mishawaka",
+    "name": "St. Monica",
+    "town": "Mishawaka",
+    "region": "South Bend and Elkhart",
+    "address": "222 W Mishawaka Ave, Mishawaka, IN 46545",
+    "lat": 41.6663,
+    "lon": -86.1835,
+    "osm": ["way-752124351"],
+    "website": "https://www.stmonicamish.org/",
+    "source": "https://www.stmonicamish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-south-bend",
+    "name": "St. Patrick",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "309 S Taylor St, South Bend, IN 46601",
+    "lat": 41.6735,
+    "lon": -86.2572,
+    "osm": ["way-403566215"],
+    "website": "https://www.saintpatricksainthedwig.church/",
+    "source": "https://www.saintpatricksainthedwig.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:45",
+        "end": "12:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:45",
+        "end": "12:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:45",
+        "end": "12:15"
+      },
+      {
+        "day": "Friday",
+        "start": "11:45",
+        "end": "12:15"
+      }
+    ],
+    "confessionNote": "Also on Sunday after the 10:30 AM Mass."
+  },
+  {
+    "id": "st-hedwig-south-bend",
+    "name": "St. Hedwig",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "331 S Scott St, South Bend, IN 46601",
+    "lat": 41.6719,
+    "lon": -86.2591,
+    "osm": ["way-403573350"],
+    "website": "https://www.saintpatricksainthedwig.church/",
+    "source": "https://www.saintpatricksainthedwig.church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-stanislaus-bishop-and-martyr-south-bend",
+    "name": "St. Stanislaus, Bishop and Martyr",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "415 N Brookfield St, South Bend, IN 46628",
+    "lat": 41.6804,
+    "lon": -86.2776,
+    "osm": ["way-403566209"],
+    "website": "https://ststanparish.com/",
+    "source": "https://ststanparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:45"
+      },
+      {
+        "day": "Monday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "09:45"
+      }
+    ]
+  },
+  {
+    "id": "st-stanislaus-kostka-new-carlisle-in",
+    "name": "St. Stanislaus Kostka",
+    "town": "New Carlisle, IN",
+    "region": "South Bend and Elkhart",
+    "address": "55756 Tulip Rd, New Carlisle, IN 46552",
+    "lat": 41.6823,
+    "lon": -86.4333,
+    "website": "https://www.ststansnewcarlisle.org/",
+    "source": "https://www.ststansnewcarlisle.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "19:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "On the first Monday and third Wednesday, Mass is at 10:00 AM at a care home instead."
+  },
+  {
+    "id": "st-thomas-the-apostle-elkhart",
+    "name": "St. Thomas the Apostle",
+    "town": "Elkhart",
+    "region": "South Bend and Elkhart",
+    "address": "1405 N Main St, Elkhart, IN 46514",
+    "lat": 41.7018,
+    "lon": -85.9766,
+    "osm": ["way-610260536"],
+    "website": "https://www.stthomaselkhart.com/",
+    "source": "https://www.stthomaselkhart.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-elkhart",
+    "name": "St. Vincent de Paul",
+    "town": "Elkhart",
+    "region": "South Bend and Elkhart",
+    "address": "1108 S Main St, Elkhart, IN 46516",
+    "lat": 41.6775,
+    "lon": -85.9651,
+    "website": "https://www.stvincentelkhart.org/",
+    "source": "https://www.stvincentelkhart.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also after the evening Mass on Wednesday, Thursday and Friday."
+  },
+  {
+    "id": "st-john-the-evangelist-goshen",
+    "name": "St. John the Evangelist",
+    "town": "Goshen",
+    "region": "South Bend and Elkhart",
+    "address": "109 W Monroe St, Goshen, IN 46526",
+    "lat": 41.5813,
+    "lon": -85.8346,
+    "osm": ["way-343702286"],
+    "website": "https://www.stjohncatholic.com/",
+    "source": "https://www.stjohncatholic.com/mass",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "14:45",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "school year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "09:30"
+      }
+    ],
+    "confessionNote": "Another page of the parish’s website says 8:45 to 9:45 AM on Saturday.",
+    "confessionSource": "https://www.stjohncatholic.com/"
+  },
+  {
+    "id": "st-michael-plymouth-in",
+    "name": "St. Michael",
+    "town": "Plymouth, IN",
+    "region": "South Bend and Elkhart",
+    "address": "612 N Walnut St, Plymouth, IN 46563",
+    "lat": 41.3444,
+    "lon": -86.312,
+    "website": "https://www.stmichaelplymouth.org/",
+    "source": "https://www.stmichaelplymouth.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionNote": "Also on Thursday after the 6:00 PM Mass."
+  },
+  {
+    "id": "st-augustine-south-bend",
+    "name": "St. Augustine",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "1501 W Washington St, South Bend, IN 46628",
+    "lat": 41.6762,
+    "lon": -86.2732,
+    "osm": ["way-1161791064"],
+    "website": "https://saintaugustineparish.org/",
+    "source": "https://diocesefwsb.org/parishes/st-augustine/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "st-john-the-baptist-south-bend",
+    "name": "St. John the Baptist",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "3526 St Johns Way, South Bend, IN 46628",
+    "lat": 41.6915,
+    "lon": -86.2984,
+    "website": "https://stjohnspartans.com/",
+    "source": "https://diocesefwsb.org/parishes/st-john-the-baptist-south-bend/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "st-joseph-south-bend",
+    "name": "St. Joseph",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "226 N Hill St, South Bend, IN 46617",
+    "lat": 41.6782,
+    "lon": -86.2428,
+    "osm": ["way-476964051"],
+    "website": "https://stjoeparish.com",
+    "source": "https://diocesefwsb.org/parishes/st-joseph-south-bend/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "st-mary-of-the-annunciation-bristol",
+    "name": "St. Mary of the Annunciation",
+    "town": "Bristol",
+    "region": "South Bend and Elkhart",
+    "address": "411 W Vistula St, Bristol, IN 46507",
+    "lat": 41.721,
+    "lon": -85.8213,
+    "website": "https://stmarysbristol.com/",
+    "source": "https://diocesefwsb.org/parishes/st-mary-of-the-annunciation/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "st-pius-x-granger",
+    "name": "St. Pius X",
+    "town": "Granger",
+    "region": "South Bend and Elkhart",
+    "address": "52553 Fir Rd, Granger, IN 46530",
+    "lat": 41.7305,
+    "lon": -86.1588,
+    "osm": ["relation-10659966"],
+    "website": "https://stpius.net/",
+    "source": "https://diocesefwsb.org/parishes/st-pius-x/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "08:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "08:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Fort Wayne-South Bend’s parish directory"
+  },
+  {
+    "id": "christ-the-king-south-bend",
+    "name": "Christ the King",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "52473 State Road 933, South Bend, IN 46637",
+    "lat": 41.7309,
+    "lon": -86.2507,
+    "website": "https://diocesefwsb.org/parishes/christ-the-king/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-family-south-bend",
+    "name": "Holy Family",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "56405 Mayflower Rd, South Bend, IN 46619",
+    "lat": 41.6739,
+    "lon": -86.3241,
+    "osm": ["way-42680263"],
+    "website": "https://holyfamilysouthbend.org",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-de-padua-south-bend",
+    "name": "St. Anthony de Padua",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "2310 E Jefferson Blvd, South Bend, IN 46615",
+    "lat": 41.6729,
+    "lon": -86.2146,
+    "osm": ["way-491364434"],
+    "website": "https://stasb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthew-cathedral-south-bend",
+    "name": "St. Matthew Cathedral",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "1701 Miami St, South Bend, IN 46613",
+    "lat": 41.6568,
+    "lon": -86.235,
+    "osm": ["way-718038836"],
+    "website": "https://stmatthewcathedral.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-th-r-se-little-flower-south-bend",
+    "name": "St. Thérèse, Little Flower",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "54191 Ironwood Rd, South Bend, IN 46635",
+    "lat": 41.706,
+    "lon": -86.2167,
+    "osm": ["way-473387690"],
+    "website": "https://littleflowerchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-adalbert-south-bend",
+    "name": "St. Adalbert",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "2505 W Grace St, South Bend, IN 46619",
+    "lat": 41.6694,
+    "lon": -86.2843,
+    "osm": ["way-1138406911"],
+    "website": "https://diocesefwsb.org/parishes/ss-casimir-and-adalbert/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-casimir-south-bend",
+    "name": "St. Casimir",
+    "town": "South Bend",
+    "region": "South Bend and Elkhart",
+    "address": "1308 W Dunham St, South Bend, IN 46619",
+    "lat": 41.6667,
+    "lon": -86.2692,
+    "osm": ["way-1144488422"],
+    "website": "https://diocesefwsb.org/parishes/ss-casimir-and-adalbert/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "queen-of-peace-mishawaka",
+    "name": "Queen of Peace",
+    "town": "Mishawaka",
+    "region": "South Bend and Elkhart",
+    "address": "4508 Vistula Rd, Mishawaka, IN 46544",
+    "lat": 41.6676,
+    "lon": -86.1102,
+    "osm": ["way-752150397"],
+    "website": "https://queenofpeace.cc/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-dominic-bremen",
+    "name": "St. Dominic",
+    "town": "Bremen",
+    "region": "South Bend and Elkhart",
+    "address": "803 W Bike St, Bremen, IN 46506",
+    "lat": 41.4484,
+    "lon": -86.155,
+    "website": "https://stdominicbremen.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-lake-culver",
+    "name": "St. Mary of the Lake",
+    "town": "Culver",
+    "region": "South Bend and Elkhart",
+    "address": "124 College Ave, Culver, IN 46511",
+    "lat": 41.2212,
+    "lon": -86.4238,
+    "website": "https://stmaryculver.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-walkerton",
+    "name": "St. Patrick",
+    "town": "Walkerton",
+    "region": "South Bend and Elkhart",
+    "address": "807 Tyler St, Walkerton, IN 46574",
+    "lat": 41.467,
+    "lon": -86.4793,
+    "osm": ["way-1236624205"],
+    "website": "https://saintpatricks.church",
+    "noTimes": "blocked"
+  }
+]

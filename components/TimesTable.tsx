@@ -3,25 +3,26 @@
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react'
 import Link from 'next/link'
 import { formatDate, formatTime } from '@/components/parishText'
+import { MILES, type Nearby } from '@/components/useNearby'
 import { useSentTimes } from '@/components/useSentTimes'
 import { DAYS } from '@/lib/parishes/days'
 import {
   buildTable,
-  DIOCESES,
+  diocesesOf,
   filterChurches,
   hasTimesFor,
   hasOwnSite,
   isStale,
-  REGIONS,
   specialTimes,
+  stateOf,
   type Day,
   type Region,
+  type StateSlug,
   type TableEntry,
   type TimesChurch,
   type TimesKind,
 } from '@/lib/parishes/timesTable'
 
-const MILES = [5, 10, 25] as const
 const PHONE = '(max-width: 767px)'
 
 /** "2026-12-24|Thursday|phone" on the visitor's own clock and screen; "" on the server. */
@@ -42,19 +43,38 @@ function snapshot(): string {
   return `${iso}|${DAYS[now.getDay()]}|${window.matchMedia(PHONE).matches ? 'phone' : 'wide'}`
 }
 
-const sendHref = (c: TimesChurch) => `/contribute?church=${encodeURIComponent(c.id)}`
+const sendHref = (c: TimesChurch) =>
+  `/contribute?state=${stateOf(c.region)}&church=${encodeURIComponent(c.id)}`
 
-export default function TimesTable({ churches: ours }: { churches: TimesChurch[] }) {
-  const { churches } = useSentTimes(ours)
+/**
+ * The table for one state, or for the visitor's surroundings when `state` is null
+ * (StateTimes.tsx and TimesNearMe.tsx). `nearby` holds what “Near me” found.
+ */
+export default function TimesTable({
+  state,
+  churches: ours,
+  nearby,
+}: {
+  state: StateSlug | null
+  churches: TimesChurch[]
+  nearby: Nearby
+}) {
+  const { near } = nearby
+  const loaded = useMemo(() => [...ours, ...nearby.churches], [ours, nearby.churches])
+  const { churches: all } = useSentTimes(loaded)
+  // Members send in churches from every state, so keep to this one unless looking nearby.
+  const churches = useMemo(
+    () => (near ? all : all.filter((c) => stateOf(c.region) === state)),
+    [all, near, state],
+  )
+  const dioceses = state ? diocesesOf(state) : []
   const [today, weekday, screen] = useSyncExternalStore(subscribe, snapshot, () => '').split('|')
   const [kind, setKind] = useState<TimesKind>('mass')
-  const regions = REGIONS.filter((r) => churches.some((c) => c.region === r))
+  const regions = dioceses.flatMap((d): readonly Region[] => d.regions)
   const [region, setRegion] = useState<Region | 'all'>(regions[0] ?? 'all')
   const [chosenDay, setChosenDay] = useState<Day | 'all' | null>(null)
   const [query, setQuery] = useState('')
-  const [near, setNear] = useState<{ lat: number; lon: number } | null>(null)
   const [miles, setMiles] = useState<number>(10)
-  const [locating, setLocating] = useState('')
   const [open, setOpen] = useState<TimesChurch | null>(null)
   const dialog = useRef<HTMLDialogElement>(null)
 
@@ -75,21 +95,8 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
     dialog.current?.showModal()
   }
 
-  function useLocation() {
-    if (!('geolocation' in navigator)) {
-      setLocating('Your browser cannot share its location.')
-      return
-    }
-    setLocating('Asking your browser for your location…')
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        setNear({ lat: pos.coords.latitude, lon: pos.coords.longitude })
-        setRegion('all')
-        setLocating('')
-      },
-      () => setLocating('Location was not shared. Choose a region or type a town instead.'),
-      { enableHighAccuracy: false, timeout: 15_000, maximumAge: 600_000 },
-    )
+  function locate() {
+    nearby.locate(() => setRegion('all'))
   }
 
   return (
@@ -141,15 +148,13 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
                 className="field mt-1"
               >
                 <option value="all">All regions</option>
-                {DIOCESES.map((d) => (
+                {dioceses.map((d) => (
                   <optgroup key={d.name} label={d.name}>
-                    {regions
-                      .filter((r) => (d.regions as readonly Region[]).includes(r))
-                      .map((r) => (
-                        <option key={r} value={r}>
-                          {r}
-                        </option>
-                      ))}
+                    {d.regions.map((r) => (
+                      <option key={r} value={r}>
+                        {r}
+                      </option>
+                    ))}
                   </optgroup>
                 ))}
               </select>
@@ -182,25 +187,32 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
                   ))}
                 </select>
               </label>
-              <button type="button" onClick={() => setNear(null)} className="btn-ghost">
-                Any distance
+              <button type="button" onClick={nearby.clear} className="btn-ghost">
+                {state ? 'Any distance' : 'Choose a state'}
               </button>
             </>
           ) : (
-            <button type="button" onClick={useLocation} className="btn-ghost">
+            <button type="button" onClick={locate} className="btn-ghost">
               Near me
             </button>
           )}
         </div>
         <p className="text-xs text-muted">
-          “Near me” is worked out in your browser. Your location is not sent to us or stored.
+          “Near me” looks across state lines too. It is worked out in your browser, which asks us
+          only for the churches of the dioceses close by. Your location is not sent to us or stored.
         </p>
         <p role="status" className="text-sm text-soft">
-          {locating ||
+          {nearby.message ||
             `${what} times at ${listed.length} ${listed.length === 1 ? 'church' : 'churches'}${
               day === 'all' ? '' : `, ${day} shown`
             }.`}
         </p>
+        {nearby.missed.length > 0 && (
+          <p className="text-sm text-soft">
+            We couldn’t load the churches of the {nearby.missed.join(' or the ')}, so some near you
+            may be missing. Please try “Near me” again.
+          </p>
+        )}
       </section>
 
       <SpecialTimesNotice today={today} />
@@ -268,7 +280,14 @@ export default function TimesTable({ churches: ours }: { churches: TimesChurch[]
       ) : (
         <p className="card p-5 text-soft">
           No {kind === 'mass' ? 'Mass' : 'confession'} times to show for these choices. Try another
-          day or a wider area.
+          day or a wider area, or{' '}
+          <Link
+            href={near ? '/parishes' : '/parishes/times'}
+            className="text-link underline hover:no-underline"
+          >
+            {near ? 'Find a Parish' : 'another state'}
+          </Link>
+          .
         </p>
       )}
 

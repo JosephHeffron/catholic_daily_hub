@@ -99,7 +99,7 @@ test.describe('accounts', () => {
     page.on('request', (r) => {
       if (/^\/api\/(account|owner)/.test(new URL(r.url()).pathname)) asked.push(r.url())
     })
-    for (const path of ['/', '/quiz', '/parishes/times']) {
+    for (const path of ['/', '/quiz', '/parishes/times', '/parishes/times/ohio']) {
       await page.goto(path)
       await expect((await openMainNav(page)).getByRole('link', { name: 'Sign in' })).toBeVisible()
     }

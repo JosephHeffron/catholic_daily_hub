@@ -1,0 +1,3696 @@
+[
+  {
+    "id": "cathedral-of-the-assumption-louisville-ky",
+    "name": "Cathedral of the Assumption",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "433 S 5th St, Louisville, KY 40202",
+    "lat": 38.2524,
+    "lon": -85.7589,
+    "osm": ["way-331282523"],
+    "website": "https://www.cathedraloftheassumption.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ascension-louisville-ky",
+    "name": "Ascension",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "4600 Lynnbrook Dr, Louisville, KY 40220",
+    "lat": 38.2332,
+    "lon": -85.6176,
+    "osm": ["way-337699768"],
+    "website": "https://ascension-parish.com/",
+    "source": "https://ascension-parish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "church-of-the-epiphany-louisville-ky",
+    "name": "Church of the Epiphany",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "914 Old Harrods Creek Rd, Louisville, KY 40223",
+    "lat": 38.2578,
+    "lon": -85.5489,
+    "osm": ["node-3442297293"],
+    "website": "https://epiphanycatholicchurch.org/",
+    "source": "https://epiphanycatholicchurch.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-louisville-ky",
+    "name": "Holy Spirit",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "3345 Lexington Rd, Louisville, KY 40206",
+    "lat": 38.2493,
+    "lon": -85.669,
+    "osm": ["way-1093621661"],
+    "website": "https://www.hspirit.org/",
+    "source": "https://www.hspirit.org/worship",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-trinity-louisville-ky",
+    "name": "Holy Trinity",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "501 Cherrywood Rd, Louisville, KY 40207",
+    "lat": 38.2637,
+    "lon": -85.6535,
+    "osm": ["way-544895741"],
+    "website": "https://htparish.org/",
+    "source": "https://htparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-louisville-ky",
+    "name": "Our Lady of Lourdes",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "508 Breckenridge Ln, Louisville, KY 40207",
+    "lat": 38.2447,
+    "lon": -85.6488,
+    "osm": ["way-1095277302"],
+    "website": "https://ourlourdes.org/",
+    "source": "https://ourlourdes.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-louisville-ky",
+    "name": "St. Agnes",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "1920 Newburg Rd, Louisville, KY 40205",
+    "lat": 38.221,
+    "lon": -85.7102,
+    "osm": ["way-1091664987"],
+    "website": "http://www.stagneslouisville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-albert-the-great-louisville-ky",
+    "name": "St. Albert the Great",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "1395 Girard Dr, Louisville, KY 40222",
+    "lat": 38.2712,
+    "lon": -85.6216,
+    "osm": ["way-336615014"],
+    "website": "https://www.stalbert.org/",
+    "source": "https://www.stalbert.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "12:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:30"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-bartholomew-louisville-ky",
+    "name": "St. Bartholomew",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "2040 Buechel Bank Rd, Louisville, KY 40218",
+    "lat": 38.1854,
+    "lon": -85.648,
+    "osm": ["way-329532559"],
+    "website": "https://www.saintbarths.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernadette-prospect",
+    "name": "St. Bernadette",
+    "town": "Prospect",
+    "region": "Louisville",
+    "address": "6500 St Bernadette Ave, Prospect, KY 40059",
+    "lat": 38.3347,
+    "lon": -85.5627,
+    "osm": ["way-520288494"],
+    "website": "https://www.stb2008.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard-louisville-ky",
+    "name": "St. Bernard",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "7500 Tangelo Dr, Louisville, KY 40228",
+    "lat": 38.147,
+    "lon": -85.6228,
+    "website": "https://stbernardlou.com/",
+    "source": "https://stbernardlou.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface-louisville-ky",
+    "name": "St. Boniface",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "531 E Liberty St, Louisville, KY 40202",
+    "lat": 38.2511,
+    "lon": -85.7437,
+    "osm": ["way-329524076"],
+    "website": "https://www.stbonifaceparish.com/",
+    "source": "https://www.stbonifaceparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:30"
+      }
+    ]
+  },
+  {
+    "id": "st-brigid-louisville-ky",
+    "name": "St. Brigid",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "1000 Baxter Ave, Louisville, KY 40204",
+    "lat": 38.239,
+    "lon": -85.7234,
+    "osm": ["way-329491390"],
+    "website": "https://www.sbsjlou.org/",
+    "source": "https://www.sbsjlou.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-james-louisville-ky",
+    "name": "St. James",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "1430 Bardstown Rd, Louisville, KY 40204",
+    "lat": 38.2328,
+    "lon": -85.7109,
+    "osm": ["way-329235631"],
+    "website": "https://www.sbsjlou.org/",
+    "source": "https://www.sbsjlou.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "18:00",
+        "end": "18:55"
+      }
+    ]
+  },
+  {
+    "id": "st-edward-louisville-ky",
+    "name": "St. Edward",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "9608 Sue Helen Dr, Louisville, KY 40299",
+    "lat": 38.1948,
+    "lon": -85.5811,
+    "osm": ["way-1092160177"],
+    "website": "https://stedwardchurch.com/",
+    "source": "https://stedwardchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:30",
+        "note": "another page of the website says 7:00 PM"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-frances-of-rome-louisville-ky",
+    "name": "St. Frances of Rome",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "2119 Payne St, Louisville, KY 40206",
+    "lat": 38.2525,
+    "lon": -85.707,
+    "osm": ["way-329538203"],
+    "website": "https://saintfrancesofrome.org/",
+    "source": "https://saintfrancesofrome.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-of-assisi-louisville-ky",
+    "name": "St. Francis of Assisi",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "1960 Bardstown Rd, Louisville, KY 40205",
+    "lat": 38.2263,
+    "lon": -85.6978,
+    "osm": ["way-330560671"],
+    "website": "https://www.ccsfachurch.org/",
+    "source": "https://www.ccsfachurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:15"
+      },
+      {
+        "day": "Friday",
+        "start": "16:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-gabriel-the-archangel-louisville-ky",
+    "name": "St. Gabriel the Archangel",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "5505 Bardstown Rd, Louisville, KY 40291",
+    "lat": 38.1657,
+    "lon": -85.6,
+    "osm": ["way-1092234649"],
+    "website": "https://www.stgabriel.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-paul-ii-louisville-ky",
+    "name": "St. John Paul II",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "3521 Goldsmith Ln, Louisville, KY 40220",
+    "lat": 38.2087,
+    "lon": -85.6528,
+    "osm": ["way-1094010814"],
+    "website": "https://stjpiiparish.com/",
+    "source": "https://stjpiiparish.com/liturgy-sacraments/mass-and-confession/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-louisville-ky",
+    "name": "St. Joseph",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "1406 E Washington St, Louisville, KY 40206",
+    "lat": 38.2576,
+    "lon": -85.7269,
+    "osm": ["way-1094372533"],
+    "website": "https://sjosephcatholic.org/",
+    "source": "https://sjosephcatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-leonard-louisville-ky",
+    "name": "St. Leonard",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "440 Zorn Ave, Louisville, KY 40206",
+    "lat": 38.2646,
+    "lon": -85.6891,
+    "osm": ["way-1094658495"],
+    "website": "https://www.stleonardlouisville.org/",
+    "source": "https://www.stleonardlouisville.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-margaret-mary-louisville-ky",
+    "name": "St. Margaret Mary",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "7813 Shelbyville Rd, Louisville, KY 40222",
+    "lat": 38.2491,
+    "lon": -85.6097,
+    "osm": ["node-14424624213"],
+    "website": "https://www.stmm.org/",
+    "source": "https://www.stmm.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-martha-louisville-ky",
+    "name": "St. Martha",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "2825 Klondike Ln, Louisville, KY 40218",
+    "lat": 38.2018,
+    "lon": -85.6414,
+    "osm": ["node-3447872549"],
+    "website": "https://stmarthalouisville.org/",
+    "source": "https://stmarthalouisville.org/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-martin-of-tours-louisville-ky",
+    "name": "St. Martin of Tours",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "639 S Shelby St, Louisville, KY 40202",
+    "lat": 38.2457,
+    "lon": -85.7393,
+    "osm": ["way-333475410"],
+    "website": "https://www.stmartinoftourslouisville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-louisville-ky",
+    "name": "St. Michael",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "3705 Stone Lakes Dr, Louisville, KY 40299",
+    "lat": 38.1912,
+    "lon": -85.516,
+    "osm": ["way-1095273813"],
+    "website": "https://stmichaelchurch.org/",
+    "source": "https://stmichaelchurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-louisville-ky",
+    "name": "St. Patrick",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "1000 N Beckley Station Rd, Louisville, KY 40245",
+    "lat": 38.252,
+    "lon": -85.4788,
+    "website": "https://stpatlou.org/",
+    "source": "https://stpatlou.org/mass-and-reconciliation-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-raphael-the-archangel-louisville-ky",
+    "name": "St. Raphael the Archangel",
+    "town": "Louisville, KY",
+    "region": "Louisville",
+    "address": "2141 Lancashire Ave, Louisville, KY 40205",
+    "lat": 38.2153,
+    "lon": -85.6771,
+    "osm": ["way-333623952"],
+    "website": "https://www.sraparish.org/",
+    "source": "https://www.sraparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-louisville-ky",
+    "name": "Christ the King",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "718 S 44th St, Louisville, KY 40211",
+    "lat": 38.2494,
+    "lon": -85.8251,
+    "osm": ["way-332183304"],
+    "website": "https://archlou.org/?p=32858",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "good-shepherd-louisville-ky",
+    "name": "Good Shepherd",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "3511 Rudd Ave, Louisville, KY 40212",
+    "lat": 38.2762,
+    "lon": -85.8052,
+    "osm": ["way-330984302"],
+    "website": "https://www.goodshepherdchurch.us/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "guardian-angels-louisville-ky",
+    "name": "Guardian Angels",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "6000 Preston Hwy, Louisville, KY 40219",
+    "lat": 38.1635,
+    "lon": -85.7012,
+    "osm": ["way-338207090"],
+    "website": "https://guardianangelslouisville.org/",
+    "source": "https://guardianangelslouisville.org/schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "17:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "17:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:40"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-louisville-ky",
+    "name": "Holy Family",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "3938 Poplar Level Rd, Louisville, KY 40213",
+    "lat": 38.202,
+    "lon": -85.7102,
+    "osm": ["way-337107706"],
+    "website": "https://www.holyfamilyky.org/",
+    "source": "https://www.holyfamilyky.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-name-louisville-ky",
+    "name": "Holy Name",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "2914 S 3rd St, Louisville, KY 40208",
+    "lat": 38.2073,
+    "lon": -85.7636,
+    "osm": ["way-337087390"],
+    "website": "http://www.holynamelouisville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "incarnation-louisville-ky",
+    "name": "Incarnation",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "2229 Lower Hunters Trace, Louisville, KY 40216",
+    "lat": 38.1588,
+    "lon": -85.8496,
+    "osm": ["way-339660192"],
+    "website": "https://www.icclou.org/",
+    "source": "https://www.icclou.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "mary-queen-of-peace-louisville-ky",
+    "name": "Mary Queen of Peace",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "4005 Dixie Hwy, Louisville, KY 40216",
+    "lat": 38.1919,
+    "lon": -85.8081,
+    "osm": ["way-339280992"],
+    "website": "https://www.maryqueenofpeace.net/",
+    "source": "https://www.maryqueenofpeace.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "check the bulletin: weekday Masses can change"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "check the bulletin: weekday Masses can change"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "check the bulletin: weekday Masses can change"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "most-blessed-sacrament-louisville-ky",
+    "name": "Most Blessed Sacrament",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "3509 Taylor Blvd, Louisville, KY 40215",
+    "lat": 38.1959,
+    "lon": -85.7829,
+    "osm": ["way-333996904"],
+    "website": "https://www.archlou.org/parishes/most-blessed-sacrament",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-mount-carmel-louisville-ky",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "5505 New Cut Rd, Louisville, KY 40214",
+    "lat": 38.1456,
+    "lon": -85.7751,
+    "osm": ["way-1095278516"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-mother-of-sorrows-louisville-ky",
+    "name": "Our Mother of Sorrows",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "760 Eastern Pkwy, Louisville, KY 40217",
+    "lat": 38.2142,
+    "lon": -85.7438,
+    "osm": ["way-337080698"],
+    "website": "https://www.paxchristilou.org/",
+    "source": "https://www.paxchristilou.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-elizabeth-of-hungary-louisville-ky",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "1020 E Burnett Ave, Louisville, KY 40217",
+    "lat": 38.2234,
+    "lon": -85.7402,
+    "osm": ["way-337073278"],
+    "website": "https://www.paxchristilou.org/",
+    "source": "https://www.paxchristilou.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "18:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-athanasius-louisville-ky",
+    "name": "St. Athanasius",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "5915 Outer Loop, Louisville, KY 40219",
+    "lat": 38.1386,
+    "lon": -85.6523,
+    "osm": ["way-338224944"],
+    "website": "http://www.stathanasiuslouisville.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-augustine-louisville-ky",
+    "name": "St. Augustine",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "1310 W Broadway, Louisville, KY 40203",
+    "lat": 38.2478,
+    "lon": -85.7735,
+    "osm": ["way-337274709", "way-337274710"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-louisville-ky",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "11501 Maple Way, Louisville, KY 40229",
+    "lat": 38.0982,
+    "lon": -85.6605,
+    "osm": ["way-337869271"],
+    "website": "https://www.easeton.com/",
+    "source": "https://www.easeton.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-ignatius-martyr-louisville-ky",
+    "name": "St. Ignatius Martyr",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "1816 Rangeland Rd, Louisville, KY 40219",
+    "lat": 38.1646,
+    "lon": -85.6651,
+    "osm": ["way-336416655"],
+    "website": "https://www.stignatiusmartyrlou.org/",
+    "source": "https://www.stignatiusmartyrlou.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "first Saturday; other Saturdays at St. Bartholomew"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-vianney-louisville-ky",
+    "name": "St. John Vianney",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "4839 Southside Dr, Louisville, KY 40214",
+    "lat": 38.1782,
+    "lon": -85.7646,
+    "osm": ["way-339042499"],
+    "website": "https://www.archlou.org/parishes/saint-john-vianney-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-lawrence-louisville-ky",
+    "name": "St. Lawrence",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "1925 Lewiston Dr, Louisville, KY 40216",
+    "lat": 38.173,
+    "lon": -85.832,
+    "osm": ["way-1094656875"],
+    "website": "https://stl-lawrence.org/",
+    "source": "https://stl-lawrence.org/liturgy/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:50"
+      }
+    ]
+  },
+  {
+    "id": "st-louis-bertrand-louisville-ky",
+    "name": "St. Louis Bertrand",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "1104 S 6th St, Louisville, KY 40203",
+    "lat": 38.2369,
+    "lon": -85.7634,
+    "osm": ["way-337283292"],
+    "website": "https://www.stlb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-luke-louisville-ky",
+    "name": "St. Luke",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "4211 Jim Hawkins Dr, Louisville, KY 40229",
+    "lat": 38.1048,
+    "lon": -85.6865,
+    "osm": ["way-338412341"],
+    "website": "http://www.stlukelouisville.org/",
+    "source": "http://www.stlukelouisville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-martin-de-porres-louisville-ky",
+    "name": "St. Martin de Porres",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "3112 W Broadway, Louisville, KY 40211",
+    "lat": 38.2497,
+    "lon": -85.8047,
+    "osm": ["way-336508499"],
+    "website": "https://www.stmartindeporrescatholic.org/",
+    "source": "https://www.stmartindeporrescatholic.org/liturgy-and-sacraments",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the 11:00 AM Mass on Sunday, or by appointment."
+  },
+  {
+    "id": "st-paul-louisville-ky",
+    "name": "St. Paul",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "6901 Dixie Hwy, Louisville, KY 40258",
+    "lat": 38.1497,
+    "lon": -85.8363,
+    "osm": ["way-339259013"],
+    "website": "https://www.stpaulparishlouisvilleky.org/",
+    "source": "https://www.stpaulparishlouisvilleky.org/about-st-paul/mass-confession-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-the-apostle-louisville-ky",
+    "name": "St. Peter the Apostle",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "5431 Johnsontown Rd, Louisville, KY 40272",
+    "lat": 38.1216,
+    "lon": -85.868,
+    "osm": ["way-1095510689"],
+    "website": "https://www.saintpeterapostle.org/",
+    "source": "https://www.saintpeterapostle.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "when school is out"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.saintpeterapostle.org/sacraments"
+  },
+  {
+    "id": "st-rita-louisville-ky",
+    "name": "St. Rita",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "8709 Preston Hwy, Louisville, KY 40219",
+    "lat": 38.1262,
+    "lon": -85.68,
+    "osm": ["way-337859527"],
+    "website": "https://www.saintrita.net/",
+    "source": "https://www.saintrita.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-stephen-martyr-louisville-ky",
+    "name": "St. Stephen Martyr",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "2931 Pindell Ave, Louisville, KY 40217",
+    "lat": 38.2099,
+    "lon": -85.7307,
+    "osm": ["way-308291953"],
+    "website": "https://ssmartyr.org/",
+    "source": "https://ssmartyr.org/worship/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-teresa-of-calcutta-fairdale",
+    "name": "St. Teresa of Calcutta",
+    "town": "Fairdale",
+    "region": "South and west Louisville",
+    "address": "903 Fairdale Rd, Fairdale, KY 40118",
+    "lat": 38.1099,
+    "lon": -85.7519,
+    "osm": ["way-341242555"],
+    "website": "https://www.archlou.org/parishes/blessed-teresa-of-calcutta-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-thomas-more-louisville-ky",
+    "name": "St. Thomas More",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "6105 S 3rd St, Louisville, KY 40214",
+    "lat": 38.1673,
+    "lon": -85.7687,
+    "osm": ["way-339057499"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-william-louisville-ky",
+    "name": "St. William",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "1226 W Oak St, Louisville, KY 40210",
+    "lat": 38.2362,
+    "lon": -85.7741,
+    "osm": ["way-337274700"],
+    "website": "https://www.stwilliamchurch.org/",
+    "source": "https://www.stwilliamchurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "except the fourth Sunday, when it is online only"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ss-simon-and-jude-louisville-ky",
+    "name": "Ss. Simon and Jude",
+    "town": "Louisville, KY",
+    "region": "South and west Louisville",
+    "address": "4335 Hazelwood Ave, Louisville, KY 40215",
+    "lat": 38.1788,
+    "lon": -85.7888,
+    "osm": ["way-331586172"],
+    "website": "https://stssimonandjudechurch.com/",
+    "source": "https://stssimonandjudechurch.com/ssj-news/mass-confession-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "note": "first weekend of the month"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "note": "first weekend of the month"
+      }
+    ],
+    "note": "Its weekday Masses are at Most Blessed Sacrament: Tuesday to Friday at 8:30 AM."
+  },
+  {
+    "id": "annunciation-shelbyville-ky",
+    "name": "Annunciation",
+    "town": "Shelbyville, KY",
+    "region": "Shelbyville and La Grange",
+    "address": "105 Main St, Shelbyville, KY 40065",
+    "lat": 38.2107,
+    "lon": -85.2102,
+    "osm": ["way-383655218"],
+    "website": "https://www.annunciationky.org/",
+    "source": "https://www.annunciationky.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-chrysostom-eminence",
+    "name": "St. John Chrysostom",
+    "town": "Eminence",
+    "region": "Shelbyville and La Grange",
+    "address": "221 S Penn Ave, Eminence, KY 40019",
+    "lat": 38.37,
+    "lon": -85.1782,
+    "osm": ["way-1095738625"],
+    "website": "https://www.stjohn-eminence.org/",
+    "source": "https://www.stjohn-eminence.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "note": "first, third and fourth Sundays"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-la-grange",
+    "name": "Immaculate Conception",
+    "town": "La Grange",
+    "region": "Shelbyville and La Grange",
+    "address": "502 N 5th Ave, La Grange, KY 40031",
+    "lat": 38.4123,
+    "lon": -85.3867,
+    "osm": ["way-1095777959"],
+    "website": "https://www.iclagrange.org/",
+    "source": "https://www.iclagrange.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:05",
+        "end": "19:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:40"
+      }
+    ]
+  },
+  {
+    "id": "st-aloysius-pewee-valley",
+    "name": "St. Aloysius",
+    "town": "Pewee Valley",
+    "region": "Shelbyville and La Grange",
+    "address": "212 Mount Mercy Dr, Pewee Valley, KY 40056",
+    "lat": 38.3092,
+    "lon": -85.4897,
+    "osm": ["way-1096865215"],
+    "website": "https://staloysiuspwv.org/",
+    "source": "https://staloysiuspwv.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the 8:15 AM Mass on Saturday."
+  },
+  {
+    "id": "all-saints-taylorsville",
+    "name": "All Saints",
+    "town": "Taylorsville",
+    "region": "Shelbyville and La Grange",
+    "address": "410 Main Cross St, Taylorsville, KY 40071",
+    "lat": 38.0325,
+    "lon": -85.3451,
+    "website": "https://www.allsaintstville.org/",
+    "source": "https://www.allsaintstville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-xavier-mount-washington",
+    "name": "St. Francis Xavier",
+    "town": "Mount Washington",
+    "region": "Shelbyville and La Grange",
+    "address": "155 Stringer Ln, Mount Washington, KY 40047",
+    "lat": 38.0419,
+    "lon": -85.5474,
+    "osm": ["way-492862077"],
+    "website": "https://sfxmw.com/",
+    "source": "https://sfxmw.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "09:00",
+        "note": "first Tuesday"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:30",
+        "end": "19:30",
+        "note": "first Wednesday"
+      }
+    ]
+  },
+  {
+    "id": "st-aloysius-shepherdsville",
+    "name": "St. Aloysius",
+    "town": "Shepherdsville",
+    "region": "Shelbyville and La Grange",
+    "address": "187 S Plum St, Shepherdsville, KY 40165",
+    "lat": 37.9899,
+    "lon": -85.718,
+    "osm": ["way-1097570425"],
+    "website": "https://sta-stb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-benedict-lebanon-junction",
+    "name": "St. Benedict",
+    "town": "Lebanon Junction",
+    "region": "Shelbyville and La Grange",
+    "address": "211 Oak St, Lebanon Junction, KY 40150",
+    "lat": 37.8356,
+    "lon": -85.7305,
+    "osm": ["way-1095779106"],
+    "website": "https://sta-stb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "basilica-of-st-joseph-bardstown",
+    "name": "Basilica of St. Joseph",
+    "town": "Bardstown",
+    "region": "Bardstown and Lebanon",
+    "address": "310 W Stephen Foster Ave, Bardstown, KY 40004",
+    "lat": 37.8101,
+    "lon": -85.4712,
+    "osm": ["way-62045235"],
+    "website": "https://stjosephbasilica.org/",
+    "source": "https://stjosephbasilica.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-monica-bardstown",
+    "name": "St. Monica",
+    "town": "Bardstown",
+    "region": "Bardstown and Lebanon",
+    "address": "407 S 3rd St, Bardstown, KY 40004",
+    "lat": 37.8026,
+    "lon": -85.4689,
+    "osm": ["way-1091135106"],
+    "website": "https://stmonicabardstown.org/",
+    "source": "https://stmonicabardstown.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-bardstown",
+    "name": "St. Thomas",
+    "town": "Bardstown",
+    "region": "Bardstown and Lebanon",
+    "address": "870 St Thomas Ln, Bardstown, KY 40004",
+    "lat": 37.7681,
+    "lon": -85.4843,
+    "osm": ["way-1091135783"],
+    "website": "https://saintthomasbardstown.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-gregory-the-great-coxs-creek",
+    "name": "St. Gregory the Great",
+    "town": "Coxs Creek",
+    "region": "Bardstown and Lebanon",
+    "address": "330 Samuels Loop, Coxs Creek, KY 40013",
+    "lat": 37.8795,
+    "lon": -85.534,
+    "osm": ["way-1097565314"],
+    "website": "https://www.stgregoryparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-fairfield-ky",
+    "name": "St. Michael",
+    "town": "Fairfield, KY",
+    "region": "Bardstown and Lebanon",
+    "address": "111 Church St, Fairfield, KY 40020",
+    "lat": 37.933,
+    "lon": -85.3846,
+    "osm": ["way-456422984"],
+    "website": "https://stmichaelfairfield.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-catherine-of-alexandria-new-haven-ky",
+    "name": "St. Catherine of Alexandria",
+    "town": "New Haven, KY",
+    "region": "Bardstown and Lebanon",
+    "address": "413 N Main St, New Haven, KY 40051",
+    "lat": 37.661,
+    "lon": -85.5921,
+    "osm": ["way-1096861598"],
+    "website": "https://www.stcatherinenewhaven.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-culvertown",
+    "name": "Immaculate Conception",
+    "town": "Culvertown",
+    "region": "Bardstown and Lebanon",
+    "address": "8191 New Haven Rd, New Haven, KY 40051",
+    "lat": 37.7126,
+    "lon": -85.5329,
+    "osm": ["way-1095695867"],
+    "website": "https://www.archlou.org/?p=33193",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-vincent-de-paul-new-hope",
+    "name": "St. Vincent de Paul",
+    "town": "New Hope",
+    "region": "Bardstown and Lebanon",
+    "address": "104 Church St, New Hope, KY 40052",
+    "lat": 37.6308,
+    "lon": -85.5085,
+    "osm": ["way-1096862370"],
+    "website": "https://www.stvincentdepaulnewhope.org/",
+    "source": "https://www.stvincentdepaulnewhope.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionNote": "Also before Mass on Sunday and before the daily Mass."
+  },
+  {
+    "id": "st-ann-howardstown",
+    "name": "St. Ann",
+    "town": "Howardstown",
+    "region": "Bardstown and Lebanon",
+    "address": "7490 Howardstown Rd, Howardstown, KY 40051",
+    "lat": 37.5726,
+    "lon": -85.5917,
+    "osm": ["way-1095775881"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-dominic-springfield-ky",
+    "name": "St. Dominic",
+    "town": "Springfield, KY",
+    "region": "Bardstown and Lebanon",
+    "address": "303 W Main St, Springfield, KY 40069",
+    "lat": 37.6864,
+    "lon": -85.2248,
+    "osm": ["way-1097567756"],
+    "website": "https://stdominiccommunity.org/",
+    "source": "https://stdominiccommunity.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:30"
+      }
+    ],
+    "confessionSource": "https://stdominiccommunity.org/sacraments/"
+  },
+  {
+    "id": "holy-rosary-springfield-ky",
+    "name": "Holy Rosary",
+    "town": "Springfield, KY",
+    "region": "Bardstown and Lebanon",
+    "address": "378 Rosary Heights, Springfield, KY 40069",
+    "lat": 37.6936,
+    "lon": -85.2396,
+    "osm": ["way-1097573300"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-rose-priory-springfield-ky",
+    "name": "St. Rose Priory",
+    "town": "Springfield, KY",
+    "region": "Bardstown and Lebanon",
+    "address": "868 Loretto Rd, Springfield, KY 40069",
+    "lat": 37.6923,
+    "lon": -85.263,
+    "osm": ["way-1097575955"],
+    "website": "https://strosespringfield.org/",
+    "source": "https://strosespringfield.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "18:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-trinity-fredericktown",
+    "name": "Holy Trinity",
+    "town": "Fredericktown",
+    "region": "Bardstown and Lebanon",
+    "address": "306 Fredericktown Rd, Springfield, KY 40069",
+    "lat": 37.7594,
+    "lon": -85.3408,
+    "osm": ["way-1095748273"],
+    "website": "https://www.holytrinityburg.org/",
+    "source": "https://www.holytrinityburg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also after the 8:30 AM Mass on Wednesday."
+  },
+  {
+    "id": "holy-rosary-manton",
+    "name": "Holy Rosary",
+    "town": "Manton",
+    "region": "Bardstown and Lebanon",
+    "address": "6964 Cissellville Rd, Manton, KY 40069",
+    "lat": 37.7142,
+    "lon": -85.3868,
+    "osm": ["way-1096460200"],
+    "website": "https://www.holyrosarymanton.org/",
+    "source": "https://www.holyrosarymanton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Anytime by request."
+  },
+  {
+    "id": "st-augustine-lebanon-ky",
+    "name": "St. Augustine",
+    "town": "Lebanon, KY",
+    "region": "Bardstown and Lebanon",
+    "address": "235 S Spalding Ave, Lebanon, KY 40033",
+    "lat": 37.5684,
+    "lon": -85.2517,
+    "osm": ["way-1095778280"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-name-of-mary-calvary",
+    "name": "Holy Name of Mary",
+    "town": "Calvary",
+    "region": "Bardstown and Lebanon",
+    "address": "3295 Highway 208, Lebanon, KY 40033",
+    "lat": 37.5166,
+    "lon": -85.2674,
+    "osm": ["way-1095677280"],
+    "website": "https://www.archlou.org/parishes/holy-name-of-mary-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-charles-st-mary",
+    "name": "St. Charles",
+    "town": "St. Mary",
+    "region": "Bardstown and Lebanon",
+    "address": "675 Highway 327, Lebanon, KY 40033",
+    "lat": 37.5939,
+    "lon": -85.3438,
+    "osm": ["way-1097563473"],
+    "website": "https://www.archlou.org/parishes/saint-charles",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-francis-xavier-raywick",
+    "name": "St. Francis Xavier",
+    "town": "Raywick",
+    "region": "Bardstown and Lebanon",
+    "address": "108 Main St, Raywick, KY 40060",
+    "lat": 37.5612,
+    "lon": -85.4297,
+    "osm": ["way-1097156686"],
+    "website": "https://www.archlou.org/?p=32937",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-francis-of-assisi-st-francis",
+    "name": "St. Francis of Assisi",
+    "town": "St. Francis",
+    "region": "Bardstown and Lebanon",
+    "address": "6785 Highway 52, Loretto, KY 40037",
+    "lat": 37.6259,
+    "lon": -85.4306,
+    "osm": ["way-1097158377"],
+    "website": "http://www.sfahc.com/",
+    "source": "http://www.sfahc.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross",
+    "name": "Holy Cross",
+    "town": "Holy Cross",
+    "region": "Bardstown and Lebanon",
+    "address": "59 New Haven Rd, Loretto, KY 40037",
+    "lat": 37.673,
+    "lon": -85.448,
+    "osm": ["way-396988473"],
+    "website": "http://www.sfahc.com/",
+    "source": "http://www.sfahc.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:50"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-perpetual-help-campbellsville",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Campbellsville",
+    "region": "Bardstown and Lebanon",
+    "address": "425 N Central Ave, Campbellsville, KY 42718",
+    "lat": 37.3436,
+    "lon": -85.345,
+    "osm": ["way-417855993"],
+    "website": "https://www.onfirecatholic.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "our-lady-of-the-hills-finley",
+    "name": "Our Lady of the Hills",
+    "town": "Finley",
+    "region": "Bardstown and Lebanon",
+    "address": "9259 Old Lebanon Rd, Campbellsville, KY 42718",
+    "lat": 37.4602,
+    "lon": -85.341,
+    "osm": ["way-1095741280"],
+    "website": "https://www.onfirecatholic.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "our-lady-of-fatima-phillipsburg",
+    "name": "Our Lady of Fatima",
+    "town": "Phillipsburg",
+    "region": "Bardstown and Lebanon",
+    "address": "7066 Calvary Rd, Campbellsville, KY 42718",
+    "lat": 37.451,
+    "lon": -85.2612,
+    "osm": ["way-1097144823"],
+    "website": "https://www.onfirecatholic.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-bernard-clementsville",
+    "name": "St. Bernard",
+    "town": "Clementsville",
+    "region": "Bardstown and Lebanon",
+    "address": "5075 Highway 551, Liberty, KY 42539",
+    "lat": 37.2898,
+    "lon": -85.0963,
+    "osm": ["way-1095689124"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-james-elizabethtown",
+    "name": "St. James",
+    "town": "Elizabethtown",
+    "region": "Elizabethtown and Glasgow",
+    "address": "307 W Dixie Ave, Elizabethtown, KY 42701",
+    "lat": 37.6963,
+    "lon": -85.8635,
+    "osm": ["way-555982704"],
+    "website": "https://stjames-etown.org/",
+    "source": "https://stjames-etown.org/mass-times-2/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "at St. James School when school is in session"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "14:15",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Monday",
+        "start": "18:45",
+        "end": "20:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-rineyville",
+    "name": "St. John the Baptist",
+    "town": "Rineyville",
+    "region": "Elizabethtown and Glasgow",
+    "address": "657 St John Church Rd, Elizabethtown, KY 42701",
+    "lat": 37.7074,
+    "lon": -85.9742,
+    "osm": ["way-1095736652"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-ambrose-cecilia",
+    "name": "St. Ambrose",
+    "town": "Cecilia",
+    "region": "Elizabethtown and Glasgow",
+    "address": "611 E Main St, Cecilia, KY 42724",
+    "lat": 37.6632,
+    "lon": -85.9538,
+    "osm": ["way-1075463888"],
+    "website": "https://www.archlou.org/index.php/parishes/saint-ambrose/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-ignatius-white-mills",
+    "name": "St. Ignatius",
+    "town": "White Mills",
+    "region": "Elizabethtown and Glasgow",
+    "address": "7786 Sonora Hardin Springs Rd, White Mills, KY 42788",
+    "lat": 37.5512,
+    "lon": -85.9993,
+    "osm": ["way-1097603970"],
+    "website": "https://www.archlou.org/parishes/saint-ignatius-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-christopher-radcliff",
+    "name": "St. Christopher",
+    "town": "Radcliff",
+    "region": "Elizabethtown and Glasgow",
+    "address": "1225 S Wilson Rd, Radcliff, KY 40160",
+    "lat": 37.8257,
+    "lon": -85.9313,
+    "osm": ["way-1041522419"],
+    "website": "https://www.stchristopherparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-brigid-vine-grove",
+    "name": "St. Brigid",
+    "town": "Vine Grove",
+    "region": "Elizabethtown and Glasgow",
+    "address": "314 E Main St, Vine Grove, KY 40175",
+    "lat": 37.8094,
+    "lon": -85.9773,
+    "osm": ["way-1097603410"],
+    "website": "http://www.stbrigidvg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martin-of-tours-flaherty",
+    "name": "St. Martin of Tours",
+    "town": "Flaherty",
+    "region": "Elizabethtown and Glasgow",
+    "address": "440 St Martins Rd, Vine Grove, KY 40175",
+    "lat": 37.833,
+    "lon": -86.0727,
+    "osm": ["way-60289181"],
+    "website": "https://www.stmartinfl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-apostle-brandenburg",
+    "name": "St. John the Apostle",
+    "town": "Brandenburg",
+    "region": "Elizabethtown and Glasgow",
+    "address": "515 Broadway, Brandenburg, KY 40108",
+    "lat": 37.9938,
+    "lon": -86.1643,
+    "osm": ["way-1095673904"],
+    "website": "https://www.stjohnonline.org/",
+    "source": "https://www.stjohnonline.org/latest-information/mass-confession-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-magdalen-of-pazzi-payneville",
+    "name": "St. Mary Magdalen of Pazzi",
+    "town": "Payneville",
+    "region": "Elizabethtown and Glasgow",
+    "address": "110 Highway 376, Payneville, KY 40157",
+    "lat": 37.9882,
+    "lon": -86.3134,
+    "osm": ["way-1096863619"],
+    "website": "https://stmarypayneville.org/",
+    "source": "https://stmarypayneville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "January to June"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-theresa-of-avila-rhodelia",
+    "name": "St. Theresa of Avila",
+    "town": "Rhodelia",
+    "region": "Elizabethtown and Glasgow",
+    "address": "9245 Rhodelia Rd, Payneville, KY 40157",
+    "lat": 38.0296,
+    "lon": -86.4401,
+    "osm": ["way-1097157434"],
+    "website": "https://stmarypayneville.org/",
+    "source": "https://stmarypayneville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "July to December"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-mercy-hodgenville",
+    "name": "Our Lady of Mercy",
+    "town": "Hodgenville",
+    "region": "Elizabethtown and Glasgow",
+    "address": "208 S Walters Ave, Hodgenville, KY 42748",
+    "lat": 37.5725,
+    "lon": -85.7414,
+    "osm": ["way-1095774736"],
+    "website": "https://www.archlou.org/parishes/our-lady-of-mercy-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-helen-glasgow",
+    "name": "St. Helen",
+    "town": "Glasgow",
+    "region": "Elizabethtown and Glasgow",
+    "address": "103 W Brown St, Glasgow, KY 42141",
+    "lat": 36.9926,
+    "lon": -85.9141,
+    "osm": ["way-676620654"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-the-caves-horse-cave",
+    "name": "Our Lady of the Caves",
+    "town": "Horse Cave",
+    "region": "Elizabethtown and Glasgow",
+    "address": "1010 S Dixie St, Horse Cave, KY 42749",
+    "lat": 37.1684,
+    "lon": -85.9149,
+    "osm": ["way-1095775365"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "christ-the-healer-edmonton",
+    "name": "Christ the Healer",
+    "town": "Edmonton",
+    "region": "Elizabethtown and Glasgow",
+    "address": "1610 W Stockton St, Edmonton, KY 42129",
+    "lat": 36.9886,
+    "lon": -85.6485,
+    "osm": ["way-1016686229"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "christ-the-king-tompkinsville",
+    "name": "Christ the King",
+    "town": "Tompkinsville",
+    "region": "Elizabethtown and Glasgow",
+    "address": "907 N Jackson St, Tompkinsville, KY 42167",
+    "lat": 36.6918,
+    "lon": -85.6801,
+    "osm": ["way-1097602960"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-redeemer-greensburg-ky",
+    "name": "Holy Redeemer",
+    "town": "Greensburg, KY",
+    "region": "Elizabethtown and Glasgow",
+    "address": "110 Industrial Park Rd, Greensburg, KY 42743",
+    "lat": 37.2453,
+    "lon": -85.4981,
+    "osm": ["way-955449026"],
+    "website": "https://www.archlou.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "good-shepherd-columbia",
+    "name": "Good Shepherd",
+    "town": "Columbia",
+    "region": "Elizabethtown and Glasgow",
+    "address": "1221 Greensburg St, Columbia, KY 42728",
+    "lat": 37.1028,
+    "lon": -85.3251,
+    "osm": ["way-1095691922"],
+    "website": "https://www.archlou.org/parishes/good-shepherd-columbia/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-spirit-jamestown-ky",
+    "name": "Holy Spirit",
+    "town": "Jamestown, KY",
+    "region": "Elizabethtown and Glasgow",
+    "address": "406 N Main St, Jamestown, KY 42629",
+    "lat": 36.9892,
+    "lon": -85.0667,
+    "osm": ["way-524791489"],
+    "website": "https://www.archlou.org/parishes/holy-spirit-jamestown",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "emmanuel-albany",
+    "name": "Emmanuel",
+    "town": "Albany",
+    "region": "Elizabethtown and Glasgow",
+    "address": "2546 N Highway 127, Albany, KY 42602",
+    "lat": 36.7214,
+    "lon": -85.1353,
+    "osm": ["way-1095671738"],
+    "website": "https://www.archlou.org/parishes/emmanuel-parish",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-cross-burkesville",
+    "name": "Holy Cross",
+    "town": "Burkesville",
+    "region": "Elizabethtown and Glasgow",
+    "address": "254 Glasgow Rd, Burkesville, KY 42717",
+    "lat": 36.796,
+    "lon": -85.3711,
+    "osm": ["way-1017442725"],
+    "website": "https://www.archlou.org/parishes/holy-cross-burkesville",
+    "noTimes": "nosite"
+  }
+]

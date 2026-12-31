@@ -75,6 +75,10 @@ export default function PrivacyPage() {
           without your IP address.
         </p>
         <p>
+          On the Mass and confession times pages, &ldquo;Near me&rdquo; keeps the location in your
+          browser. It works out which dioceses are close by and asks us only for their churches.
+        </p>
+        <p>
           To prevent overuse, our server counts parish searches and lookups by IP address. Each
           count expires within an hour.
         </p>

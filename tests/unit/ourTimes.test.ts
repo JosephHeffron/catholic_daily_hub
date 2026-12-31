@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import type { TimesChurch } from '@/lib/parishes/timesTable'
 import type { ParishDetails } from '@/lib/parishes/types'
 
-vi.mock('@/data/parishTimes.json', () => {
+vi.mock('@/data/times/cincinnati.json', () => {
   const church = (id: string, extra: Partial<TimesChurch>): TimesChurch => ({
     id,
     name: `St. ${id}`,
