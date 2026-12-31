@@ -73,6 +73,29 @@ export const DIOCESES = [
   },
   { name: 'Diocese of Gary', regions: ['Gary and Hammond', 'Valparaiso and Michigan City'] },
   { name: 'Diocese of Lafayette in Indiana', regions: ['Lafayette and Muncie'] },
+  {
+    name: 'Archdiocese of Louisville',
+    regions: [
+      'Louisville',
+      'South and west Louisville',
+      'Shelbyville and La Grange',
+      'Bardstown and Lebanon',
+      'Elizabethtown and Glasgow',
+    ],
+  },
+  {
+    name: 'Diocese of Lexington',
+    regions: ['Lexington and Frankfort', 'Richmond and Somerset', 'Ashland and Pikeville'],
+  },
+  {
+    name: 'Diocese of Owensboro',
+    regions: [
+      'Owensboro',
+      'Henderson and Madisonville',
+      'Bowling Green and Leitchfield',
+      'Paducah and Hopkinsville',
+    ],
+  },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)

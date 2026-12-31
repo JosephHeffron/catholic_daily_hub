@@ -45,6 +45,12 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Gary': { lat: 41.47, lon: -87.05, miles: 32 },
     // Near Kokomo; it runs from Lake Village by Illinois to Union City by Ohio.
     'Diocese of Lafayette in Indiana': { lat: 40.45, lon: -86.2, miles: 85 },
+    // Near Lebanon; it runs from La Grange to Tompkinsville by Tennessee.
+    'Archdiocese of Louisville': { lat: 37.55, lon: -85.5, miles: 65 },
+    // Near Beattyville; it runs from Frankfort to Jenkins by Virginia.
+    'Diocese of Lexington': { lat: 37.6, lon: -83.65, miles: 85 },
+    // Near Greenville; it runs from Hickman on the Mississippi River to Irvington.
+    'Diocese of Owensboro': { lat: 37.15, lon: -87.7, miles: 95 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -53,6 +59,8 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Diocese of Youngstown': 'doy.org',
   'Diocese of Evansville': 'evdiomessage-archive.org',
   'Diocese of Fort Wayne-South Bend': 'diocesefwsb.org',
+  'Diocese of Lexington': 'cdlex.org',
+  'Diocese of Owensboro': 'owensborodiocese.org',
 }
 
 describe('data/parishTimes.json', () => {

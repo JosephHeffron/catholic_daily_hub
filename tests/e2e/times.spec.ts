@@ -94,12 +94,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('841 churches')
+  await expect(status).toContainText('1004 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(12)
+  await expect(region.locator('optgroup')).toHaveCount(15)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -453,6 +453,42 @@ test('shows Indiana, the time zone where it is not Eastern, and a yearbook’s t
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows Kentucky, and a church in Tennessee that belongs to a Kentucky diocese', async ({
+  page,
+}) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup[label="Diocese of Lexington"] option')).toHaveText([
+    'Lexington and Frankfort',
+    'Richmond and Somerset',
+    'Ashland and Pikeville',
+  ])
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Paducah and Hopkinsville: .* in Central Time$/)).toBeVisible()
+  for (const [name, count] of [
+    ['Louisville', 21],
+    ['South and west Louisville', 17],
+    ['Bardstown and Lebanon', 9],
+    ['Owensboro', 18],
+    ['Richmond and Somerset', 20],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`${count} churches`)
+  }
+  // Its times come from the diocese's directory, and the dialog says so.
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Saturday')
+  await page
+    .getByRole('button', { name: /St\. Boniface.*Jellico, TN/ })
+    .first()
+    .click()
+  await expect(page.getByRole('dialog', { name: 'St. Boniface' })).toContainText(
+    'Diocese of Lexington’s directory of December 2026',
+  )
+  await page.keyboard.press('Escape')
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -475,7 +511,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('841 churches')
+    await expect(status).toContainText('1004 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {
