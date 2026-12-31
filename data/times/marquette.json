@@ -1,0 +1,1663 @@
+[
+  {
+    "id": "st-peter-cathedral-marquette",
+    "name": "St. Peter Cathedral",
+    "town": "Marquette",
+    "region": "Marquette and Munising",
+    "address": "311 W Baraga Ave, Marquette, MI 49855",
+    "lat": 46.5411,
+    "lon": -87.3989,
+    "osm": ["way-497083090"],
+    "website": "https://stpetercathedral.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-christopher-marquette",
+    "name": "St. Christopher",
+    "town": "Marquette",
+    "region": "Marquette and Munising",
+    "address": "2372 Badger St, Marquette, MI 49855",
+    "lat": 46.5537,
+    "lon": -87.4382,
+    "osm": ["way-585971101"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-louis-the-king-harvey",
+    "name": "St. Louis the King",
+    "town": "Harvey",
+    "region": "Marquette and Munising",
+    "address": "264 Silver Creek Rd, Marquette, MI 49855",
+    "lat": 46.4911,
+    "lon": -87.3614,
+    "osm": ["node-354015180"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-michael-marquette",
+    "name": "St. Michael",
+    "town": "Marquette",
+    "region": "Marquette and Munising",
+    "address": "401 W Kaye Ave, Marquette, MI 49855",
+    "lat": 46.5552,
+    "lon": -87.3971,
+    "osm": ["node-354006829"],
+    "website": "https://www.stmichaelmqt.com/",
+    "source": "https://www.stmichaelmqt.com/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:45",
+        "end": "17:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:25"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-big-bay",
+    "name": "St. Mary",
+    "town": "Big Bay",
+    "region": "Marquette and Munising",
+    "address": "305 Bensinger St, Big Bay, MI 49808",
+    "lat": 46.8173,
+    "lon": -87.7281,
+    "osm": ["way-344624815"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-evangelist-ishpeming",
+    "name": "St. John the Evangelist",
+    "town": "Ishpeming",
+    "region": "Marquette and Munising",
+    "address": "325 S Pine St, Ishpeming, MI 49849",
+    "lat": 46.4881,
+    "lon": -87.6693,
+    "osm": ["way-1580341303"],
+    "website": "https://www.ishpemingcatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-ishpeming",
+    "name": "St. Joseph",
+    "town": "Ishpeming",
+    "region": "Marquette and Munising",
+    "address": "1889 Prairie Ave, Ishpeming, MI 49849",
+    "lat": 46.51,
+    "lon": -87.6665,
+    "website": "https://www.ishpemingcatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-negaunee",
+    "name": "St. Paul",
+    "town": "Negaunee",
+    "region": "Marquette and Munising",
+    "address": "202 W Case St, Negaunee, MI 49866",
+    "lat": 46.5004,
+    "lon": -87.6106,
+    "osm": ["node-354016820", "way-745134796"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-perpetual-help-palmer",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Palmer",
+    "region": "Marquette and Munising",
+    "address": "201 Nicholas Ave, Palmer, MI 49871",
+    "lat": 46.4407,
+    "lon": -87.5918,
+    "osm": ["node-354016831"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthony-gwinn",
+    "name": "St. Anthony",
+    "town": "Gwinn",
+    "region": "Marquette and Munising",
+    "address": "310 W Iron St, Gwinn, MI 49841",
+    "lat": 46.2853,
+    "lon": -87.4456,
+    "osm": ["way-342414761"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-champion-mi",
+    "name": "Sacred Heart",
+    "town": "Champion, MI",
+    "region": "Marquette and Munising",
+    "address": "1725 Main St, Champion, MI 49814",
+    "lat": 46.5124,
+    "lon": -87.9716,
+    "osm": ["node-354014692", "way-379949488"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-augustine-republic",
+    "name": "St. Augustine",
+    "town": "Republic",
+    "region": "Marquette and Munising",
+    "address": "574 Kloman Ave, Republic, MI 49879",
+    "lat": 46.4072,
+    "lon": -87.9733,
+    "osm": ["node-354014763"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-of-jesus-munising",
+    "name": "Sacred Heart of Jesus",
+    "town": "Munising",
+    "region": "Marquette and Munising",
+    "address": "110 W Jewell St, Munising, MI 49862",
+    "lat": 46.4083,
+    "lon": -86.6581,
+    "osm": ["node-354018798"],
+    "website": "https://munisingcatholic.weebly.com/",
+    "source": "https://munisingcatholic.weebly.com/mass-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://munisingcatholic.weebly.com/reconciliation.html"
+  },
+  {
+    "id": "st-therese-au-train",
+    "name": "St. Therese",
+    "town": "Au Train",
+    "region": "Marquette and Munising",
+    "address": "E5420 Woodland Ave, Au Train, MI 49806",
+    "lat": 46.4306,
+    "lon": -86.8394,
+    "osm": ["node-354018977"],
+    "website": "https://munisingcatholic.weebly.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "holy-name-of-mary-proto-cathedral-sault-ste-marie",
+    "name": "Holy Name of Mary Proto-Cathedral",
+    "town": "Sault Ste. Marie",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "320 E Portage Ave, Sault Ste. Marie, MI 49783",
+    "lat": 46.4982,
+    "lon": -84.3413,
+    "osm": ["way-95373363"],
+    "website": "http://holymarywebsite.org/",
+    "source": "http://holymarywebsite.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "The parish’s website lists Masses and confessions week by week. See it for weekdays."
+  },
+  {
+    "id": "st-joseph-sault-ste-marie",
+    "name": "St. Joseph",
+    "town": "Sault Ste. Marie",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "1101 Minneapolis St, Sault Ste. Marie, MI 49783",
+    "lat": 46.4879,
+    "lon": -84.3459,
+    "website": "https://stjosephssm.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-isaac-jogues-sault-ste-marie",
+    "name": "St. Isaac Jogues",
+    "town": "Sault Ste. Marie",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "1529 Marquette Ave, Sault Ste. Marie, MI 49783",
+    "lat": 46.4811,
+    "lon": -84.325,
+    "osm": ["node-354017817"],
+    "website": "https://stjosephssm.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-xavier-brimley",
+    "name": "St. Francis Xavier",
+    "town": "Brimley",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "6769 S Bay St, Brimley, MI 49715",
+    "lat": 46.4072,
+    "lon": -84.5719,
+    "osm": ["node-354018778"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-kateri-tekakwitha-bay-mills",
+    "name": "St. Kateri Tekakwitha",
+    "town": "Bay Mills",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "12014 W Lakeshore Dr, Brimley, MI 49715",
+    "lat": 46.4473,
+    "lon": -84.5967,
+    "osm": ["way-600335515"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-rudyard",
+    "name": "St. Joseph",
+    "town": "Rudyard",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "11497 W Hwy 40, Rudyard, MI 49780",
+    "lat": 46.2306,
+    "lon": -84.6094,
+    "osm": ["node-354018461"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-detour-village",
+    "name": "Sacred Heart",
+    "town": "DeTour Village",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "245 N Ontario St, DeTour Village, MI 49725",
+    "lat": 45.9939,
+    "lon": -83.9019,
+    "website": "https://www.huroncatholic.org/",
+    "source": "https://www.huroncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "One of the Huron Catholic Parishes. See their website for weekday Masses."
+  },
+  {
+    "id": "st-florence-drummond-island",
+    "name": "St. Florence",
+    "town": "Drummond Island",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "34115 S Townline Rd, Drummond Island, MI 49726",
+    "lat": 46.0095,
+    "lon": -83.7384,
+    "website": "https://www.huroncatholic.org/",
+    "source": "https://www.huroncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "note": "One of the Huron Catholic Parishes. See their website for weekday Masses."
+  },
+  {
+    "id": "st-stanislaus-kostka-goetzville",
+    "name": "St. Stanislaus Kostka",
+    "town": "Goetzville",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "12841 E Traynor Rd, Goetzville, MI 49736",
+    "lat": 46.0581,
+    "lon": -84.0956,
+    "website": "https://www.huroncatholic.org/",
+    "source": "https://www.huroncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "13:30",
+        "note": "first Saturday"
+      }
+    ],
+    "note": "One of the Huron Catholic Parishes. See their website for weekday Masses."
+  },
+  {
+    "id": "our-lady-of-the-snows-hessel",
+    "name": "Our Lady of the Snows",
+    "town": "Hessel",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "261 S Islandview Rd, Hessel, MI 49745",
+    "lat": 46.0025,
+    "lon": -84.4217,
+    "osm": ["node-354034006"],
+    "website": "https://www.huroncatholic.org/",
+    "source": "https://www.huroncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15"
+      }
+    ],
+    "note": "One of the Huron Catholic Parishes. See their website for weekday Masses."
+  },
+  {
+    "id": "ste-anne-mackinac-island",
+    "name": "Ste. Anne",
+    "town": "Mackinac Island",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "6837 Huron St, Mackinac Island, MI 49757",
+    "lat": 45.8503,
+    "lon": -84.6114,
+    "osm": ["way-364048545"],
+    "website": "https://steannechurch.org/",
+    "source": "https://steannechurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "May to fall"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true,
+        "note": "May to fall"
+      }
+    ],
+    "confessions": [],
+    "note": "Call the parish to check weekday Masses in winter."
+  },
+  {
+    "id": "st-ignatius-loyola-st-ignace",
+    "name": "St. Ignatius Loyola",
+    "town": "St. Ignace",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "120 Church St, St. Ignace, MI 49781",
+    "lat": 45.8656,
+    "lon": -84.7224,
+    "osm": ["way-763521649"],
+    "website": "https://stigchurch.org/",
+    "source": "https://stigchurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-moran",
+    "name": "Immaculate Conception",
+    "town": "Moran",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "W1934 Church St, Moran, MI 49760",
+    "lat": 45.9936,
+    "lon": -84.8312,
+    "osm": ["way-978179163"],
+    "website": "https://stigchurch.org/",
+    "source": "https://stigchurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "15:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "14:00",
+        "end": "14:50"
+      }
+    ]
+  },
+  {
+    "id": "st-gregory-newberry",
+    "name": "St. Gregory",
+    "town": "Newberry",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "212 W Harrie St, Newberry, MI 49868",
+    "lat": 46.3531,
+    "lon": -85.5133,
+    "osm": ["node-354035363"],
+    "website": "https://stgregorysmissions.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stephen-naubinway",
+    "name": "St. Stephen",
+    "town": "Naubinway",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "W11675 US 2, Naubinway, MI 49762",
+    "lat": 46.0937,
+    "lon": -85.4508,
+    "osm": ["way-433774115"],
+    "website": "https://stgregorysmissions.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-timothy-curtis",
+    "name": "St. Timothy",
+    "town": "Curtis",
+    "region": "Sault Ste. Marie and St. Ignace",
+    "address": "N9153 County Rd H-33, Curtis, MI 49820",
+    "lat": 46.202,
+    "lon": -85.7328,
+    "website": "https://www.sttimothycurtis.org/",
+    "source": "https://www.sttimothycurtis.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "July and August"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-baraga",
+    "name": "St. Ann",
+    "town": "Baraga",
+    "region": "Houghton and Ironwood",
+    "address": "318 Lyons St, Baraga, MI 49908",
+    "lat": 46.7784,
+    "lon": -88.4933,
+    "website": "https://www.baragacatholic.org/",
+    "source": "https://www.baragacatholic.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.baragacatholic.org/reconciliation",
+    "note": "See the parish bulletin for weekday Masses."
+  },
+  {
+    "id": "sacred-heart-of-jesus-lanse",
+    "name": "Sacred Heart of Jesus",
+    "town": "L’Anse",
+    "region": "Houghton and Ironwood",
+    "address": "16 6th St, L’Anse, MI 49946",
+    "lat": 46.7544,
+    "lon": -88.4499,
+    "website": "https://www.baragacatholic.org/",
+    "source": "https://www.baragacatholic.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00",
+        "note": "except the first Saturday"
+      }
+    ],
+    "confessionSource": "https://www.baragacatholic.org/reconciliation",
+    "confessionNote": "On the first Saturday, after Mass.",
+    "note": "See the parish bulletin for weekday Masses."
+  },
+  {
+    "id": "most-holy-name-of-jesus-assinins",
+    "name": "Most Holy Name of Jesus",
+    "town": "Assinins",
+    "region": "Houghton and Ironwood",
+    "address": "14808 Assinins Rd, Baraga, MI 49908",
+    "lat": 46.8109,
+    "lon": -88.4752,
+    "website": "https://www.baragacatholic.org/",
+    "source": "https://www.baragacatholic.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "13:00"
+      }
+    ],
+    "confessionSource": "https://www.baragacatholic.org/reconciliation",
+    "note": "See the parish bulletin for weekday Masses."
+  },
+  {
+    "id": "st-ignatius-loyola-houghton",
+    "name": "St. Ignatius Loyola",
+    "town": "Houghton",
+    "region": "Houghton and Ironwood",
+    "address": "305 Portage St, Houghton, MI 49931",
+    "lat": 47.1201,
+    "lon": -88.565,
+    "osm": ["way-224160220"],
+    "website": "https://stignatius-houghton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-albert-the-great-houghton",
+    "name": "St. Albert the Great",
+    "town": "Houghton",
+    "region": "Houghton and Ironwood",
+    "address": "411 MacInnes Dr, Houghton, MI 49931",
+    "lat": 47.1147,
+    "lon": -88.5461,
+    "osm": ["node-354017652"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "resurrection-hancock",
+    "name": "Resurrection",
+    "town": "Hancock",
+    "region": "Houghton and Ironwood",
+    "address": "900 Quincy St, Hancock, MI 49930",
+    "lat": 47.1266,
+    "lon": -88.5959,
+    "website": "https://resurrectionhancock.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anne-chassell",
+    "name": "St. Anne",
+    "town": "Chassell",
+    "region": "Houghton and Ironwood",
+    "address": "41903 US 41, Chassell, MI 49916",
+    "lat": 47.0239,
+    "lon": -88.5274,
+    "osm": ["node-354012164"],
+    "website": "https://stannechassell.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-south-range",
+    "name": "Holy Family",
+    "town": "South Range",
+    "region": "Houghton and Ironwood",
+    "address": "107 Atlantic Ave, South Range, MI 49963",
+    "lat": 47.0697,
+    "lon": -88.638,
+    "website": "https://stignatius-houghton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-lake-linden",
+    "name": "St. Joseph",
+    "town": "Lake Linden",
+    "region": "Houghton and Ironwood",
+    "address": "701 Calumet St, Lake Linden, MI 49945",
+    "lat": 47.1945,
+    "lon": -88.4076,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-the-apostle-calumet",
+    "name": "St. Paul the Apostle",
+    "town": "Calumet",
+    "region": "Houghton and Ironwood",
+    "address": "301 8th St, Calumet, MI 49913",
+    "lat": 47.2466,
+    "lon": -88.4568,
+    "osm": ["way-421997083"],
+    "website": "https://www.keweenawcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-calumet",
+    "name": "Sacred Heart",
+    "town": "Calumet",
+    "region": "Houghton and Ironwood",
+    "address": "56512 Rockland St, Calumet, MI 49913",
+    "lat": 47.2351,
+    "lon": -88.4503,
+    "osm": ["way-325383585"],
+    "website": "https://www.keweenawcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-peace-ahmeek",
+    "name": "Our Lady of Peace",
+    "town": "Ahmeek",
+    "region": "Houghton and Ironwood",
+    "address": "2854 US 41, Ahmeek, MI 49901",
+    "lat": 47.2958,
+    "lon": -88.3949,
+    "osm": ["way-225366685"],
+    "website": "https://www.keweenawcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-redeemer-eagle-harbor",
+    "name": "Holy Redeemer",
+    "town": "Eagle Harbor",
+    "region": "Houghton and Ironwood",
+    "address": "507 South St, Eagle Harbor, MI 49950",
+    "lat": 47.4565,
+    "lon": -88.1654,
+    "osm": ["way-421787642"],
+    "website": "https://www.keweenawcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-pines-copper-harbor",
+    "name": "Our Lady of the Pines",
+    "town": "Copper Harbor",
+    "region": "Houghton and Ironwood",
+    "address": "443 1st St, Copper Harbor, MI 49918",
+    "lat": 47.4665,
+    "lon": -87.8867,
+    "osm": ["way-567200586"],
+    "website": "https://www.keweenawcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-ontonagon",
+    "name": "Holy Family",
+    "town": "Ontonagon",
+    "region": "Houghton and Ironwood",
+    "address": "515 Pine St, Ontonagon, MI 49953",
+    "lat": 46.8735,
+    "lon": -89.3077,
+    "osm": ["way-361016557"],
+    "website": "https://ontonagoncountycatholics.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-rockland",
+    "name": "St. Mary",
+    "town": "Rockland",
+    "region": "Houghton and Ironwood",
+    "address": "11 Elm St, Rockland, MI 49960",
+    "lat": 46.7352,
+    "lon": -89.1774,
+    "website": "https://ontonagoncountycatholics.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jude-white-pine",
+    "name": "St. Jude",
+    "town": "White Pine",
+    "region": "Houghton and Ironwood",
+    "address": "8 Cedar St, White Pine, MI 49971",
+    "lat": 46.7526,
+    "lon": -89.5812,
+    "osm": ["way-417417073"],
+    "website": "https://ontonagoncountycatholics.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-ewen",
+    "name": "Sacred Heart",
+    "town": "Ewen",
+    "region": "Houghton and Ironwood",
+    "address": "201 S Birch St, Ewen, MI 49925",
+    "lat": 46.536,
+    "lon": -89.2823,
+    "website": "https://ontonagoncountycatholics.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-bergland",
+    "name": "St. Ann",
+    "town": "Bergland",
+    "region": "Houghton and Ironwood",
+    "address": "480 Forest Ave, Bergland, MI 49910",
+    "lat": 46.5936,
+    "lon": -89.5707,
+    "website": "https://ontonagoncountycatholics.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-peace-ironwood",
+    "name": "Our Lady of Peace",
+    "town": "Ironwood",
+    "region": "Houghton and Ironwood",
+    "address": "108 S Marquette St, Ironwood, MI 49938",
+    "lat": 46.4567,
+    "lon": -90.1645,
+    "osm": ["way-526613534"],
+    "website": "https://olopmi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-sebastian-bessemer",
+    "name": "St. Sebastian",
+    "town": "Bessemer",
+    "region": "Houghton and Ironwood",
+    "address": "210 E Iron St, Bessemer, MI 49911",
+    "lat": 46.482,
+    "lon": -90.0501,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-wakefield",
+    "name": "Immaculate Conception",
+    "town": "Wakefield",
+    "region": "Houghton and Ironwood",
+    "address": "407 Ascherman St, Wakefield, MI 49968",
+    "lat": 46.4746,
+    "lon": -89.9426,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-catherine-marenisco",
+    "name": "St. Catherine",
+    "town": "Marenisco",
+    "region": "Houghton and Ironwood",
+    "address": "407 Main St, Marenisco, MI 49947",
+    "lat": 46.3828,
+    "lon": -89.6956,
+    "osm": ["node-354012755"],
+    "website": "https://sites.google.com/view/st-catherines-catholic-church/home",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "immaculate-conception-watersmeet",
+    "name": "Immaculate Conception",
+    "town": "Watersmeet",
+    "region": "Houghton and Ironwood",
+    "address": "E23933 D Ave, Watersmeet, MI 49969",
+    "lat": 46.2681,
+    "lon": -89.1763,
+    "website": "https://catholicyooperfaithful.org/",
+    "source": "https://catholicyooperfaithful.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "Central Time."
+  },
+  {
+    "id": "st-joseph-and-st-patrick-escanaba",
+    "name": "St. Joseph and St. Patrick",
+    "town": "Escanaba",
+    "region": "Escanaba and Iron Mountain",
+    "address": "709 1st Ave S, Escanaba, MI 49829",
+    "lat": 45.7446,
+    "lon": -87.0569,
+    "website": "https://sjspescanaba.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anne-escanaba",
+    "name": "St. Anne",
+    "town": "Escanaba",
+    "region": "Escanaba and Iron Mountain",
+    "address": "817 S Lincoln Rd, Escanaba, MI 49829",
+    "lat": 45.7361,
+    "lon": -87.0787,
+    "osm": ["way-255743215"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-thomas-the-apostle-escanaba",
+    "name": "St. Thomas the Apostle",
+    "town": "Escanaba",
+    "region": "Escanaba and Iron Mountain",
+    "address": "1820 9th Ave N, Escanaba, MI 49829",
+    "lat": 45.7572,
+    "lon": -87.0732,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthony-of-padua-wells",
+    "name": "St. Anthony of Padua",
+    "town": "Wells",
+    "region": "Escanaba and Iron Mountain",
+    "address": "6596 N 3rd St, Wells, MI 49894",
+    "lat": 45.7856,
+    "lon": -87.0771,
+    "osm": ["way-269743871"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "all-saints-gladstone",
+    "name": "All Saints",
+    "town": "Gladstone",
+    "region": "Escanaba and Iron Mountain",
+    "address": "715 Wisconsin Ave, Gladstone, MI 49837",
+    "lat": 45.8456,
+    "lon": -87.0178,
+    "osm": ["node-354018926"],
+    "website": "https://allsaintsgladstone.org/",
+    "source": "https://allsaintsgladstone.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Friday",
+        "start": "15:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-ann-seton-bark-river",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Bark River",
+    "region": "Escanaba and Iron Mountain",
+    "address": "1216 12th Rd, Bark River, MI 49807",
+    "lat": 45.7104,
+    "lon": -87.3093,
+    "osm": ["way-337421931"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-perkins",
+    "name": "St. Joseph",
+    "town": "Perkins",
+    "region": "Escanaba and Iron Mountain",
+    "address": "5803 M-35, Perkins, MI 49872",
+    "lat": 45.9779,
+    "lon": -87.0738,
+    "osm": ["node-353999572"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-francis-de-sales-manistique",
+    "name": "St. Francis de Sales",
+    "town": "Manistique",
+    "region": "Escanaba and Iron Mountain",
+    "address": "330 Oak St, Manistique, MI 49854",
+    "lat": 45.9553,
+    "lon": -86.2431,
+    "osm": ["way-430752076"],
+    "website": "https://stfrancisofmanistique.weconnect.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-john-the-baptist-garden",
+    "name": "St. John the Baptist",
+    "town": "Garden",
+    "region": "Escanaba and Iron Mountain",
+    "address": "6410 State St, Garden, MI 49835",
+    "lat": 45.7769,
+    "lon": -86.5525,
+    "osm": ["node-354019199"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-spirit-menominee",
+    "name": "Holy Spirit",
+    "town": "Menominee",
+    "region": "Escanaba and Iron Mountain",
+    "address": "1016 10th Ave, Menominee, MI 49858",
+    "lat": 45.1081,
+    "lon": -87.615,
+    "osm": ["way-846249331"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "resurrection-menominee",
+    "name": "Resurrection",
+    "town": "Menominee",
+    "region": "Escanaba and Iron Mountain",
+    "address": "2607 18th St, Menominee, MI 49858",
+    "lat": 45.1233,
+    "lon": -87.6247,
+    "osm": ["way-848216381"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-redeemer-birch-creek",
+    "name": "Holy Redeemer",
+    "town": "Birch Creek",
+    "region": "Escanaba and Iron Mountain",
+    "address": "W5541 Birch Creek Rd, Menominee, MI 49858",
+    "lat": 45.2024,
+    "lon": -87.603,
+    "osm": ["way-842716574"],
+    "website": "https://holyredeemermenominee.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "precious-blood-stephenson",
+    "name": "Precious Blood",
+    "town": "Stephenson",
+    "region": "Escanaba and Iron Mountain",
+    "address": "S304 Bluff St, Stephenson, MI 49887",
+    "lat": 45.415,
+    "lon": -87.606,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-bruno-nadeau",
+    "name": "St. Bruno",
+    "town": "Nadeau",
+    "region": "Escanaba and Iron Mountain",
+    "address": "N13770 Old US 41, Nadeau, MI 49863",
+    "lat": 45.6112,
+    "lon": -87.5526,
+    "osm": ["way-843984265"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-neumann-spalding",
+    "name": "St. John Neumann",
+    "town": "Spalding",
+    "region": "Escanaba and Iron Mountain",
+    "address": "N16150 Maple St, Spalding, MI 49886",
+    "lat": 45.6983,
+    "lon": -87.5155,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-foster-city",
+    "name": "St. Joseph",
+    "town": "Foster City",
+    "region": "Escanaba and Iron Mountain",
+    "address": "W2332 Cemetery Rd, Foster City, MI 49834",
+    "lat": 45.9647,
+    "lon": -87.7337,
+    "osm": ["node-354015843"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-iron-mountain",
+    "name": "Immaculate Conception",
+    "town": "Iron Mountain",
+    "region": "Escanaba and Iron Mountain",
+    "address": "500 E Blaine St, Iron Mountain, MI 49801",
+    "lat": 45.8326,
+    "lon": -88.0558,
+    "website": "https://icparish.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-and-st-joseph-iron-mountain",
+    "name": "St. Mary and St. Joseph",
+    "town": "Iron Mountain",
+    "region": "Escanaba and Iron Mountain",
+    "address": "411 W B St, Iron Mountain, MI 49801",
+    "lat": 45.8188,
+    "lon": -88.0703,
+    "osm": ["node-354015941"],
+    "website": "https://stmarystjosephchurch.org/",
+    "source": "https://stmarystjosephchurch.org/mass--confession-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "note": "Central Time.",
+    "confessionNote": "Also half an hour before Sunday Masses and Masses from Tuesday to Friday."
+  },
+  {
+    "id": "american-martyrs-kingsford",
+    "name": "American Martyrs",
+    "town": "Kingsford",
+    "region": "Escanaba and Iron Mountain",
+    "address": "908 W Sagola Ave, Kingsford, MI 49802",
+    "lat": 45.7952,
+    "lon": -88.0797,
+    "website": "https://americanmartyrskg.org/",
+    "source": "https://americanmartyrskg.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "note": "Central Time. See the parish bulletin for weekday Masses.",
+    "confessionNote": "Also before all weekday Masses."
+  },
+  {
+    "id": "st-mary-queen-of-peace-kingsford",
+    "name": "St. Mary Queen of Peace",
+    "town": "Kingsford",
+    "region": "Escanaba and Iron Mountain",
+    "address": "600 Marquette Blvd, Kingsford, MI 49802",
+    "lat": 45.8128,
+    "lon": -88.0931,
+    "website": "https://stmaryqueenofpeace.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-norway",
+    "name": "St. Mary",
+    "town": "Norway",
+    "region": "Escanaba and Iron Mountain",
+    "address": "401 Main St, Norway, MI 49870",
+    "lat": 45.7839,
+    "lon": -87.9077,
+    "osm": ["node-354015809"],
+    "website": "https://www.stmarybarbara.org/",
+    "source": "https://www.stmarybarbara.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      }
+    ],
+    "note": "Central Time."
+  },
+  {
+    "id": "st-barbara-vulcan",
+    "name": "St. Barbara",
+    "town": "Vulcan",
+    "region": "Escanaba and Iron Mountain",
+    "address": "W5058 Main St, Vulcan, MI 49892",
+    "lat": 45.7844,
+    "lon": -87.8739,
+    "osm": ["node-354015805"],
+    "website": "https://www.stmarybarbara.org/",
+    "source": "https://www.stmarybarbara.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Central Time. Part of St. Mary, Norway."
+  },
+  {
+    "id": "st-rose-channing",
+    "name": "St. Rose",
+    "town": "Channing",
+    "region": "Escanaba and Iron Mountain",
+    "address": "703 Bell Ave, Channing, MI 49815",
+    "lat": 46.1396,
+    "lon": -88.0919,
+    "osm": ["node-354016062"],
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "guardian-angels-crystal-falls",
+    "name": "Guardian Angels",
+    "town": "Crystal Falls",
+    "region": "Escanaba and Iron Mountain",
+    "address": "412 Crystal Ave, Crystal Falls, MI 49920",
+    "lat": 46.0979,
+    "lon": -88.3329,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-agnes-iron-river",
+    "name": "St. Agnes",
+    "town": "Iron River",
+    "region": "Escanaba and Iron Mountain",
+    "address": "702 N 4th Ave, Iron River, MI 49935",
+    "lat": 46.0942,
+    "lon": -88.6417,
+    "osm": ["node-354006966"],
+    "website": "https://catholicyooperfaithful.org/",
+    "source": "https://catholicyooperfaithful.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Central Time."
+  },
+  {
+    "id": "st-cecilia-caspian",
+    "name": "St. Cecilia",
+    "town": "Caspian",
+    "region": "Escanaba and Iron Mountain",
+    "address": "510 Brady Ave, Caspian, MI 49915",
+    "lat": 46.061,
+    "lon": -88.6273,
+    "website": "https://catholicyooperfaithful.org/",
+    "source": "https://catholicyooperfaithful.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ],
+    "note": "Central Time."
+  },
+  {
+    "id": "st-mary-magdalene-cooks",
+    "name": "St. Mary Magdalene",
+    "town": "Cooks",
+    "region": "Escanaba and Iron Mountain",
+    "address": "1130S County Rd 442, Cooks, MI 49817",
+    "lat": 45.9149,
+    "lon": -86.4781,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-andrew-nahma",
+    "name": "St. Andrew",
+    "town": "Nahma",
+    "region": "Escanaba and Iron Mountain",
+    "address": "8236 River St, Nahma, MI 49864",
+    "lat": 45.8436,
+    "lon": -86.6646,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-charles-borromeo-rapid-river",
+    "name": "St. Charles Borromeo",
+    "town": "Rapid River",
+    "region": "Escanaba and Iron Mountain",
+    "address": "7860 River St, Rapid River, MI 49878",
+    "lat": 45.9257,
+    "lon": -86.9681,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "divine-infant-of-prague-gulliver",
+    "name": "Divine Infant of Prague",
+    "town": "Gulliver",
+    "region": "Escanaba and Iron Mountain",
+    "address": "1985W US 2, Gulliver, MI 49840",
+    "lat": 46.0448,
+    "lon": -85.9698,
+    "website": "https://stfrancisofmanistique.weconnect.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "holy-family-gladstone",
+    "name": "Holy Family",
+    "town": "Gladstone",
+    "region": "Escanaba and Iron Mountain",
+    "address": "4011 County 416 20th Rd, Gladstone, MI 49837",
+    "lat": 45.826,
+    "lon": -87.1674,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-rita-trenary",
+    "name": "St. Rita",
+    "town": "Trenary",
+    "region": "Marquette and Munising",
+    "address": "N1048 1st Ave E, Trenary, MI 49891",
+    "lat": 46.1939,
+    "lon": -86.9685,
+    "website": "https://www.dioceseofmarquette.org/parishfinder",
+    "noTimes": "nosite"
+  }
+]

@@ -27,6 +27,12 @@ const FILES: Record<DioceseSlug, () => Promise<{ default: unknown }>> = {
   lexington: () => import('@/data/times/lexington.json'),
   owensboro: () => import('@/data/times/owensboro.json'),
   'wheeling-charleston': () => import('@/data/times/wheeling-charleston.json'),
+  'grand-rapids': () => import('@/data/times/grand-rapids.json'),
+  lansing: () => import('@/data/times/lansing.json'),
+  kalamazoo: () => import('@/data/times/kalamazoo.json'),
+  saginaw: () => import('@/data/times/saginaw.json'),
+  gaylord: () => import('@/data/times/gaylord.json'),
+  marquette: () => import('@/data/times/marquette.json'),
 }
 
 export const churchesOf = async (diocese: DioceseSlug): Promise<TimesChurch[]> =>

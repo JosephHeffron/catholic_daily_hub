@@ -105,4 +105,47 @@ export const COVERS: Record<Region, string> = {
     'Charleston, Huntington, Hurricane, St. Albans, Madison, Logan, Williamson, Gassaway and nearby',
   'Beckley and Bluefield':
     'Beckley, Oak Hill, Bluefield, Princeton, Welch, White Sulphur Springs, Summersville, Marlinton and nearby',
+  'Grand Rapids':
+    'Grand Rapids, Wyoming, Kentwood, Grandville, Rockford, Lowell, Sparta, Cedar Springs and nearby',
+  'Holland and Grand Haven':
+    'Holland, Jenison, Allendale, Coopersville, Spring Lake, Grand Haven and nearby',
+  'Muskegon and Ludington':
+    'Muskegon, Montague, Shelby, Hart, Pentwater, Ludington, Fremont, Newaygo, Baldwin and nearby',
+  'Big Rapids and Ionia':
+    'Big Rapids, Reed City, Howard City, Greenville, Belding, Ionia, Portland and nearby',
+  'Greater Lansing':
+    'Lansing, East Lansing, Okemos, DeWitt, St. Johns, Owosso, Mason, Charlotte and nearby',
+  'Flint and Genesee County':
+    'Flint, Burton, Grand Blanc, Davison, Flushing, Swartz Creek, Clio, Fenton and nearby',
+  'Ann Arbor and Livingston County':
+    'Ann Arbor, Ypsilanti, Saline, Dexter, Chelsea, Brighton, Howell, Fowlerville and nearby',
+  'Jackson, Adrian and Hillsdale':
+    'Jackson, Concord, Brooklyn, Tecumseh, Adrian, Blissfield, Hudson, Hillsdale and nearby',
+  'Kalamazoo and Battle Creek':
+    'Kalamazoo, Portage, Battle Creek, Marshall, Allegan, Hastings, Coldwater, Sturgis, Three Rivers and nearby',
+  'St. Joseph and South Haven':
+    'St. Joseph, Benton Harbor, Bridgman, New Buffalo, Niles, Dowagiac, Paw Paw, South Haven and nearby',
+  Saginaw: 'Saginaw, Bridgeport, Frankenmuth, Birch Run, Freeland, Chesaning, Hemlock and nearby',
+  'Bay City and Midland':
+    'Bay City, Essexville, Midland, Auburn, Pinconning, Standish, Au Gres and nearby',
+  'Michigan’s Thumb':
+    'Bad Axe, Harbor Beach, Caseville, Port Austin, Sandusky, Marlette, Caro, Vassar and nearby',
+  'Mount Pleasant and Alma':
+    'Mount Pleasant, Shepherd, Clare, Harrison, Gladwin, Alma, St. Louis, Ithaca and nearby',
+  'Traverse City and Manistee':
+    'Traverse City, Suttons Bay, Elk Rapids, Kalkaska, Frankfort, Manistee, Onekama and nearby',
+  'Gaylord and Petoskey':
+    'Gaylord, Petoskey, Harbor Springs, Charlevoix, Boyne City, Cheboygan, Mackinaw City, Beaver Island and nearby',
+  'Alpena and Oscoda':
+    'Alpena, Rogers City, Onaway, Hillman, Harrisville, Oscoda, East Tawas, Mio and nearby',
+  'Cadillac and West Branch':
+    'Cadillac, Lake City, Houghton Lake, Roscommon, Grayling, West Branch and nearby',
+  'Marquette and Munising':
+    'Marquette, Ishpeming, Negaunee, Gwinn, Republic, Munising, Au Train and nearby',
+  'Sault Ste. Marie and St. Ignace':
+    'Sault Ste. Marie, DeTour Village, Drummond Island, St. Ignace, Mackinac Island, Newberry and nearby',
+  'Escanaba and Iron Mountain':
+    'Escanaba, Gladstone and Manistique, and Menominee, Iron Mountain, Kingsford, Norway, Iron River and nearby in Central Time',
+  'Houghton and Ironwood':
+    'Houghton, Hancock, Calumet, Baraga, L’Anse and Ontonagon, and Ironwood, Bessemer, Wakefield and Watersmeet in Central Time',
 }

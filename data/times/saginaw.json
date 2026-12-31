@@ -1,0 +1,3232 @@
+[
+  {
+    "id": "cathedral-of-mary-of-the-assumption-saginaw",
+    "name": "Cathedral of Mary of the Assumption",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "615 Hoyt Ave, Saginaw, MI 48607",
+    "lat": 43.4259,
+    "lon": -83.9366,
+    "osm": ["way-405941035"],
+    "website": "https://cathedralsaginaw.org/",
+    "source": "https://cathedralsaginaw.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "in St. Dominic Chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-good-shepherd-st-helen-church-saginaw",
+    "name": "Christ the Good Shepherd (St. Helen Church)",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "2445 N Charles St, Saginaw, MI 48602",
+    "lat": 43.442,
+    "lon": -83.9686,
+    "osm": ["node-671910864"],
+    "website": "http://www.saginawctgs.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:30"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:45",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "holy-family-saginaw",
+    "name": "Holy Family",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "1525 S Washington Ave, Saginaw, MI 48601",
+    "lat": 43.4166,
+    "lon": -83.9498,
+    "osm": ["node-672061091"],
+    "website": "https://holyfamilysaginaw.org/",
+    "source": "https://holyfamilysaginaw.org/about/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "15:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "14:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://holyfamilysaginaw.org/"
+  },
+  {
+    "id": "holy-spirit-saginaw",
+    "name": "Holy Spirit",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "1035 N River Rd, Saginaw, MI 48609",
+    "lat": 43.4239,
+    "lon": -84.0533,
+    "osm": ["node-353940133"],
+    "website": "https://saginawhsp.org/",
+    "source": "https://saginawhsp.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-dominic-st-stephen-church-saginaw",
+    "name": "St. Dominic (St. Stephen Church)",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "1310 Malzahn St, Saginaw, MI 48602",
+    "lat": 43.4265,
+    "lon": -83.9882,
+    "osm": ["node-669194243"],
+    "website": "https://www.stdominicsaginaw.org/",
+    "source": "https://www.stdominicsaginaw.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-st-anthony-of-padua-church-saginaw",
+    "name": "St. Francis of Assisi (St. Anthony of Padua Church)",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "3680 S Washington Rd, Saginaw, MI 48601",
+    "lat": 43.3877,
+    "lon": -83.9498,
+    "website": "https://stfrancissaginaw.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "09:30"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "st-francis-de-sales-st-christopher-church-bridgeport-mi",
+    "name": "St. Francis de Sales (St. Christopher Church)",
+    "town": "Bridgeport, MI",
+    "region": "Saginaw",
+    "address": "3945 Williamson Rd, Saginaw, MI 48601",
+    "lat": 43.3646,
+    "lon": -83.8931,
+    "website": "https://www.stfrancisdesales-saginaw.org/",
+    "source": "https://www.stfrancisdesales-saginaw.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-paul-ii-st-josaphat-church-carrollton-mi",
+    "name": "St. John Paul II (St. Josaphat Church)",
+    "town": "Carrollton, MI",
+    "region": "Saginaw",
+    "address": "469 Shattuck Rd, Saginaw, MI 48604",
+    "lat": 43.4508,
+    "lon": -83.9454,
+    "website": "http://www.stjohnpauliicc.org/",
+    "source": "http://www.stjohnpauliicc.org/liturgies",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-vianney-saginaw",
+    "name": "St. John Vianney",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "6400 McCarty Rd, Saginaw, MI 48603",
+    "lat": 43.4659,
+    "lon": -84.0411,
+    "website": "https://www.sjvsaginaw.org/",
+    "source": "https://www.sjvsaginaw.org/mass/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-saginaw",
+    "name": "St. Joseph",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "936 N 6th Ave, Saginaw, MI 48601",
+    "lat": 43.4415,
+    "lon": -83.9267,
+    "website": "https://www.stjosephsaginaw.org/",
+    "source": "https://www.stjosephsaginaw.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://www.stjosephsaginaw.org/pray/confession/"
+  },
+  {
+    "id": "st-thomas-aquinas-saginaw",
+    "name": "St. Thomas Aquinas",
+    "town": "Saginaw",
+    "region": "Saginaw",
+    "address": "5376 State St, Saginaw, MI 48603",
+    "lat": 43.4374,
+    "lon": -84.0206,
+    "osm": ["way-100396179"],
+    "website": "http://www.stasaginaw.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "Memorial Day–Labor Day"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00",
+        "note": "second and fourth Saturdays"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "sts-francis-and-clare-sacred-heart-church-birch-run",
+    "name": "Sts. Francis and Clare (Sacred Heart Church)",
+    "town": "Birch Run",
+    "region": "Saginaw",
+    "address": "12157 Church St, Birch Run, MI 48415",
+    "lat": 43.2416,
+    "lon": -83.7943,
+    "website": "https://www.ssfandc.com/",
+    "source": "https://www.ssfandc.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:45"
+      },
+      {
+        "day": "Monday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "An hour before each Mass, for 45 minutes."
+  },
+  {
+    "id": "st-peter-our-lady-of-perpetual-help-church-chesaning",
+    "name": "St. Peter (Our Lady of Perpetual Help Church)",
+    "town": "Chesaning",
+    "region": "Saginaw",
+    "address": "404 S Wood St, Chesaning, MI 48616",
+    "lat": 43.1826,
+    "lon": -84.1219,
+    "website": "http://www.stpeterchesaning.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "blessed-trinity-frankenmuth",
+    "name": "Blessed Trinity",
+    "town": "Frankenmuth",
+    "region": "Saginaw",
+    "address": "958 E Tuscola St, Frankenmuth, MI 48734",
+    "lat": 43.3308,
+    "lon": -83.726,
+    "osm": ["way-309266884"],
+    "website": "https://www.btmuth.org/",
+    "source": "https://www.btmuth.org/mass-schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-freeland",
+    "name": "St. Agnes",
+    "town": "Freeland",
+    "region": "Saginaw",
+    "address": "300 Johnson St, Freeland, MI 48623",
+    "lat": 43.5279,
+    "lon": -84.121,
+    "osm": ["node-4790213878"],
+    "website": "https://www.stagnesfreeland.org/",
+    "source": "https://www.stagnesfreeland.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-hemlock",
+    "name": "St. Mary",
+    "town": "Hemlock",
+    "region": "Saginaw",
+    "address": "151 St Marys Dr, Hemlock, MI 48626",
+    "lat": 43.4146,
+    "lon": -84.2396,
+    "website": "https://stjohn23.net/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:50"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of St. John XXIII Parish."
+  },
+  {
+    "id": "sacred-heart-merrill",
+    "name": "Sacred Heart",
+    "town": "Merrill",
+    "region": "Saginaw",
+    "address": "445 S Midland St, Merrill, MI 48637",
+    "lat": 43.4069,
+    "lon": -84.3302,
+    "website": "https://stjohn23.net/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "09:30"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of St. John XXIII Parish, Hemlock."
+  },
+  {
+    "id": "st-patrick-ryan",
+    "name": "St. Patrick",
+    "town": "Ryan",
+    "region": "Saginaw",
+    "address": "4708 S Meridian Rd, Merrill, MI 48637",
+    "lat": 43.4739,
+    "lon": -84.3703,
+    "osm": ["node-14331642123"],
+    "website": "https://stjohn23.net/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of St. John XXIII Parish, Hemlock."
+  },
+  {
+    "id": "mary-of-the-immaculate-conception-st-charles",
+    "name": "Mary of the Immaculate Conception",
+    "town": "St. Charles",
+    "region": "Saginaw",
+    "address": "708 Sanderson St, St. Charles, MI 48655",
+    "lat": 43.292,
+    "lon": -84.1396,
+    "osm": ["node-1907467824"],
+    "website": "https://maryimmaculateconception.org/",
+    "source": "https://maryimmaculateconception.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-maple-grove",
+    "name": "St. Michael",
+    "town": "Maple Grove",
+    "region": "Saginaw",
+    "address": "17994 Lincoln Rd, New Lothrop, MI 48460",
+    "lat": 43.1614,
+    "lon": -83.9895,
+    "osm": ["node-11649723304"],
+    "website": "https://www.stmichaelmaplegrove.org/",
+    "source": "https://www.stmichaelmaplegrove.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-james-bay-city",
+    "name": "St. James",
+    "town": "Bay City",
+    "region": "Bay City and Midland",
+    "address": "710 Columbus Ave, Bay City, MI 48708",
+    "lat": 43.5892,
+    "lon": -83.8843,
+    "osm": ["node-574280859"],
+    "website": "http://www.allsaintsparishbaycity.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of All Saints Parish."
+  },
+  {
+    "id": "st-boniface-bay-city",
+    "name": "St. Boniface",
+    "town": "Bay City",
+    "region": "Bay City and Midland",
+    "address": "500 N Lincoln Ave, Bay City, MI 48708",
+    "lat": 43.5942,
+    "lon": -83.8764,
+    "website": "http://www.allsaintsparishbaycity.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "English and Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of All Saints Parish."
+  },
+  {
+    "id": "corpus-christi-holy-trinity-church-bay-city",
+    "name": "Corpus Christi (Holy Trinity Church)",
+    "town": "Bay City",
+    "region": "Bay City and Midland",
+    "address": "1008 S Wenona St, Bay City, MI 48706",
+    "lat": 43.5903,
+    "lon": -83.9056,
+    "website": "https://www.corpus-christi-parish.com/index.cfm",
+    "source": "https://www.corpus-christi-parish.com/index.cfm",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-czestochowa-st-stanislaus-kostka-church-bay-city",
+    "name": "Our Lady of Czestochowa (St. Stanislaus Kostka Church)",
+    "town": "Bay City",
+    "region": "Bay City and Midland",
+    "address": "1503 Kosciuszko Ave, Bay City, MI 48708",
+    "lat": 43.5804,
+    "lon": -83.881,
+    "osm": ["way-1454581431"],
+    "website": "http://www.baycityolc.com/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Some Sundays there is also a Mass in Polish at 1:30 PM."
+  },
+  {
+    "id": "our-lady-of-peace-st-mary-of-the-assumption-church-bay-city",
+    "name": "Our Lady of Peace (St. Mary of the Assumption Church)",
+    "town": "Bay City",
+    "region": "Bay City and Midland",
+    "address": "607 E South Union St, Bay City, MI 48706",
+    "lat": 43.6066,
+    "lon": -83.8984,
+    "osm": ["node-11191629864"],
+    "website": "https://baycityourladyofpeace.com/",
+    "source": "https://baycityourladyofpeace.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionNote": "Also after the 9:00 AM Mass on Wednesday and Friday."
+  },
+  {
+    "id": "st-catherine-of-siena-st-vincent-de-paul-church-bay-city",
+    "name": "St. Catherine of Siena (St. Vincent de Paul Church)",
+    "town": "Bay City",
+    "region": "Bay City and Midland",
+    "address": "2956 E North Union Rd, Bay City, MI 48706",
+    "lat": 43.6094,
+    "lon": -83.9339,
+    "website": "https://www.scsparish.com/",
+    "source": "https://www.scsparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-jude-thaddeus-st-john-the-evangelist-church-essexville",
+    "name": "St. Jude Thaddeus (St. John the Evangelist Church)",
+    "town": "Essexville",
+    "region": "Bay City and Midland",
+    "address": "614 Pine St, Essexville, MI 48732",
+    "lat": 43.6101,
+    "lon": -83.8373,
+    "website": "https://www.stjudethaddeus.org/",
+    "source": "https://www.stjudethaddeus.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-gabriel-st-joseph-church-auburn-mi",
+    "name": "St. Gabriel (St. Joseph Church)",
+    "town": "Auburn, MI",
+    "region": "Bay City and Midland",
+    "address": "84 W Midland Rd, Auburn, MI 48611",
+    "lat": 43.6034,
+    "lon": -84.0592,
+    "website": "http://www.auburnac.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "See the parish bulletin for weekday Masses."
+  },
+  {
+    "id": "st-anne-linwood",
+    "name": "St. Anne",
+    "town": "Linwood",
+    "region": "Bay City and Midland",
+    "address": "315 W Center St, Linwood, MI 48634",
+    "lat": 43.7387,
+    "lon": -83.9633,
+    "website": "https://princeofpeaceparish.net/",
+    "source": "https://princeofpeaceparish.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ],
+    "note": "Part of Prince of Peace Parish."
+  },
+  {
+    "id": "sacred-heart-kawkawlin",
+    "name": "Sacred Heart",
+    "town": "Kawkawlin",
+    "region": "Bay City and Midland",
+    "address": "1000 E Beaver Rd, Kawkawlin, MI 48631",
+    "lat": 43.6667,
+    "lon": -84.0089,
+    "osm": ["node-7961537173"],
+    "website": "https://princeofpeaceparish.net/",
+    "source": "https://princeofpeaceparish.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Prince of Peace Parish, Linwood."
+  },
+  {
+    "id": "holy-trinity-st-michael-church-pinconning",
+    "name": "Holy Trinity (St. Michael Church)",
+    "town": "Pinconning",
+    "region": "Bay City and Midland",
+    "address": "225 S Jennings St, Pinconning, MI 48650",
+    "lat": 43.8559,
+    "lon": -83.958,
+    "osm": ["node-9067200637"],
+    "website": "https://holytrinitypinconning.weebly.com/",
+    "source": "https://holytrinitypinconning.weebly.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-midland",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Midland",
+    "region": "Bay City and Midland",
+    "address": "3516 E Monroe Rd, Midland, MI 48642",
+    "lat": 43.6846,
+    "lon": -84.2263,
+    "osm": ["way-552890529"],
+    "website": "https://assumptionmary.org/",
+    "source": "https://assumptionmary.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "second Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:15",
+        "end": "20:15"
+      }
+    ]
+  },
+  {
+    "id": "blessed-sacrament-midland",
+    "name": "Blessed Sacrament",
+    "town": "Midland",
+    "region": "Bay City and Midland",
+    "address": "3109 Swede Ave, Midland, MI 48642",
+    "lat": 43.6276,
+    "lon": -84.2078,
+    "osm": ["way-326850026", "way-326850024"],
+    "website": "https://www.blessed-midland.org/",
+    "source": "https://www.blessed-midland.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:00",
+        "note": "first Saturday"
+      }
+    ],
+    "note": "See the parish’s calendar for weekday Masses."
+  },
+  {
+    "id": "st-brigid-of-kildare-midland",
+    "name": "St. Brigid of Kildare",
+    "town": "Midland",
+    "region": "Bay City and Midland",
+    "address": "207 Ashman St, Midland, MI 48640",
+    "lat": 43.6145,
+    "lon": -84.2445,
+    "osm": ["relation-4308031"],
+    "website": "https://stbrigid-midland.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:15",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:00"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "st-agnes-sanford",
+    "name": "St. Agnes",
+    "town": "Sanford",
+    "region": "Bay City and Midland",
+    "address": "2500 N West River Rd, Sanford, MI 48657",
+    "lat": 43.6801,
+    "lon": -84.3932,
+    "website": "https://www.ourladyofgracemi.org/",
+    "source": "https://www.ourladyofgracemi.org/liturgy/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:15",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ],
+    "note": "Part of Our Lady of Grace Parish."
+  },
+  {
+    "id": "st-anne-edenville",
+    "name": "St. Anne",
+    "town": "Edenville",
+    "region": "Bay City and Midland",
+    "address": "5738 S M-30, Edenville, MI 48620",
+    "lat": 43.8263,
+    "lon": -84.3828,
+    "osm": ["node-353964740"],
+    "website": "https://www.ourladyofgracemi.org/",
+    "source": "https://www.ourladyofgracemi.org/liturgy/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "note": "Part of Our Lady of Grace Parish, Sanford."
+  },
+  {
+    "id": "resurrection-of-the-lord-standish",
+    "name": "Resurrection of the Lord",
+    "town": "Standish",
+    "region": "Bay City and Midland",
+    "address": "423 W Cedar St, Standish, MI 48658",
+    "lat": 43.9825,
+    "lon": -83.9661,
+    "osm": ["node-354048105"],
+    "website": "http://www.arenaccatholic.com/",
+    "source": "http://www.arenaccatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "The parish’s website gives each week’s schedule. See it for weekday Masses."
+  },
+  {
+    "id": "st-joseph-alger",
+    "name": "St. Joseph",
+    "town": "Alger",
+    "region": "Bay City and Midland",
+    "address": "7842 Newberry Rd, Alger, MI 48610",
+    "lat": 44.1271,
+    "lon": -84.1211,
+    "osm": ["way-357283611"],
+    "website": "http://www.arenaccatholic.com/",
+    "source": "http://www.arenaccatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Resurrection of the Lord, Standish."
+  },
+  {
+    "id": "st-mark-au-gres",
+    "name": "St. Mark",
+    "town": "Au Gres",
+    "region": "Bay City and Midland",
+    "address": "415 S Court St, Au Gres, MI 48703",
+    "lat": 44.0447,
+    "lon": -83.6956,
+    "osm": ["node-354048046"],
+    "website": "https://stmarkparishofaugres.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "9:00 AM in summer"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "note": "first and third Saturdays"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "st-michael-port-austin",
+    "name": "St. Michael",
+    "town": "Port Austin",
+    "region": "Michigan’s Thumb",
+    "address": "8661 Independence St, Port Austin, MI 48467",
+    "lat": 44.0457,
+    "lon": -82.9854,
+    "osm": ["way-991220098"],
+    "website": "https://www.annunciationofthelordparish.org/",
+    "source": "https://www.annunciationofthelordparish.org/mass-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Annunciation of the Lord Parish."
+  },
+  {
+    "id": "st-mary-of-czestochowa-kinde",
+    "name": "St. Mary of Czestochowa",
+    "town": "Kinde",
+    "region": "Michigan’s Thumb",
+    "address": "1709 Moeller Rd, Kinde, MI 48445",
+    "lat": 43.9549,
+    "lon": -82.9596,
+    "website": "https://www.annunciationofthelordparish.org/",
+    "source": "https://www.annunciationofthelordparish.org/mass-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Annunciation of the Lord Parish, Port Austin."
+  },
+  {
+    "id": "st-edward-the-confessor-kinde",
+    "name": "St. Edward the Confessor",
+    "town": "Kinde",
+    "region": "Michigan’s Thumb",
+    "address": "5088 Clinton St, Kinde, MI 48445",
+    "lat": 43.9408,
+    "lon": -82.9937,
+    "website": "https://www.annunciationofthelordparish.org/",
+    "source": "https://www.annunciationofthelordparish.org/mass-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Annunciation of the Lord Parish, Port Austin."
+  },
+  {
+    "id": "st-roch-caseville",
+    "name": "St. Roch",
+    "town": "Caseville",
+    "region": "Michigan’s Thumb",
+    "address": "6253 Main St, Caseville, MI 48725",
+    "lat": 43.9523,
+    "lon": -83.2665,
+    "osm": ["node-353970324"],
+    "website": "https://www.ourladyofperpetualhelpparish.com/",
+    "source": "https://www.ourladyofperpetualhelpparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:30",
+        "end": "10:30",
+        "note": "first Friday"
+      }
+    ],
+    "confessionSource": "https://www.ourladyofperpetualhelpparish.com/reconciliation.html",
+    "note": "Part of Our Lady of Perpetual Help Parish. The diocese’s website has Saturday’s Mass at 5:00 PM in summer."
+  },
+  {
+    "id": "st-francis-borgia-pigeon",
+    "name": "St. Francis Borgia",
+    "town": "Pigeon",
+    "region": "Michigan’s Thumb",
+    "address": "15 Moeller St, Pigeon, MI 48755",
+    "lat": 43.8303,
+    "lon": -83.2774,
+    "osm": ["way-957366223"],
+    "website": "https://www.ourladyofperpetualhelpparish.com/",
+    "source": "https://www.ourladyofperpetualhelpparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionSource": "https://www.ourladyofperpetualhelpparish.com/reconciliation.html",
+    "note": "Part of Our Lady of Perpetual Help Parish, Caseville."
+  },
+  {
+    "id": "our-lady-of-lake-huron-harbor-beach",
+    "name": "Our Lady of Lake Huron",
+    "town": "Harbor Beach",
+    "region": "Michigan’s Thumb",
+    "address": "413 S First St, Harbor Beach, MI 48441",
+    "lat": 43.84,
+    "lon": -82.6528,
+    "osm": ["way-1086985045"],
+    "website": "http://www.holynameofmaryparish.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Holy Name of Mary Parish."
+  },
+  {
+    "id": "st-anthony-of-padua-helena",
+    "name": "St. Anthony of Padua",
+    "town": "Helena",
+    "region": "Michigan’s Thumb",
+    "address": "8239 Helena Rd, Harbor Beach, MI 48441",
+    "lat": 43.7749,
+    "lon": -82.6906,
+    "website": "http://www.holynameofmaryparish.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Holy Name of Mary Parish, Harbor Beach."
+  },
+  {
+    "id": "sacred-heart-bad-axe",
+    "name": "Sacred Heart",
+    "town": "Bad Axe",
+    "region": "Michigan’s Thumb",
+    "address": "311 Whitelam St, Bad Axe, MI 48413",
+    "lat": 43.8047,
+    "lon": -82.9951,
+    "osm": ["way-746470726"],
+    "website": "https://www.sthubertbadaxe.org/",
+    "source": "https://www.sthubertbadaxe.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Part of St. Hubert Parish. Weekday Masses are listed week by week, so check the parish’s website."
+  },
+  {
+    "id": "st-joseph-rapson",
+    "name": "St. Joseph",
+    "town": "Rapson",
+    "region": "Michigan’s Thumb",
+    "address": "3455 Rapson Rd, Bad Axe, MI 48413",
+    "lat": 43.8558,
+    "lon": -82.8844,
+    "website": "https://www.sthubertbadaxe.org/",
+    "source": "https://www.sthubertbadaxe.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of St. Hubert Parish, Bad Axe."
+  },
+  {
+    "id": "st-john-the-evangelist-ubly",
+    "name": "St. John the Evangelist",
+    "town": "Ubly",
+    "region": "Michigan’s Thumb",
+    "address": "4470 N Washington St, Ubly, MI 48475",
+    "lat": 43.7107,
+    "lon": -82.9389,
+    "website": "https://goodshepherdubly.com/",
+    "source": "https://goodshepherdubly.com/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "June–August"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Good Shepherd Parish. See the parish bulletin for weekday Masses."
+  },
+  {
+    "id": "st-ignatius-freiburg",
+    "name": "St. Ignatius",
+    "town": "Freiburg",
+    "region": "Michigan’s Thumb",
+    "address": "1826 Cumber Rd, Ubly, MI 48475",
+    "lat": 43.6237,
+    "lon": -82.9093,
+    "website": "https://goodshepherdubly.com/",
+    "source": "https://goodshepherdubly.com/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Good Shepherd Parish, Ubly."
+  },
+  {
+    "id": "st-columbkille-sheridan-corners",
+    "name": "St. Columbkille",
+    "town": "Sheridan Corners",
+    "region": "Michigan’s Thumb",
+    "address": "3031 McAlpin Rd, Ubly, MI 48475",
+    "lat": 43.7052,
+    "lon": -83.0997,
+    "website": "https://goodshepherdubly.com/",
+    "source": "https://goodshepherdubly.com/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of Good Shepherd Parish, Ubly."
+  },
+  {
+    "id": "holy-apostles-sts-peter-and-paul-church-ruth",
+    "name": "Holy Apostles (Sts. Peter and Paul Church)",
+    "town": "Ruth",
+    "region": "Michigan’s Thumb",
+    "address": "7121 E Atwater Rd, Ruth, MI 48470",
+    "lat": 43.7159,
+    "lon": -82.7354,
+    "osm": ["node-7946124412"],
+    "website": "https://ssppruth.weebly.com/",
+    "source": "https://ssppruth.weebly.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:50"
+      }
+    ],
+    "note": "The diocese’s website has Saturday’s 4:00 PM Mass at St. Mary, Parisville, so check with the parish."
+  },
+  {
+    "id": "st-mary-parisville",
+    "name": "St. Mary",
+    "town": "Parisville",
+    "region": "Michigan’s Thumb",
+    "address": "4190 S Parisville Rd, Ruth, MI 48470",
+    "lat": 43.722,
+    "lon": -82.7991,
+    "website": "https://www.stisidoreparish-mi-thumb.com/",
+    "source": "https://www.stisidoreparish-mi-thumb.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:20"
+      }
+    ],
+    "confessionSource": "https://www.stisidoreparish-mi-thumb.com/special-times.html",
+    "note": "Part of St. Isidore Parish. The diocese’s website has Saturday’s Mass at 4:00 PM from November to April, so check with the parish."
+  },
+  {
+    "id": "st-patrick-palms",
+    "name": "St. Patrick",
+    "town": "Palms",
+    "region": "Michigan’s Thumb",
+    "address": "1801 Palms Rd, Palms, MI 48465",
+    "lat": 43.6137,
+    "lon": -82.7681,
+    "website": "https://www.stisidoreparish-mi-thumb.com/",
+    "source": "https://www.stisidoreparish-mi-thumb.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:20"
+      }
+    ],
+    "confessionSource": "https://www.stisidoreparish-mi-thumb.com/special-times.html",
+    "note": "Part of St. Isidore Parish, Parisville."
+  },
+  {
+    "id": "st-denis-lexington-mi",
+    "name": "St. Denis",
+    "town": "Lexington, MI",
+    "region": "Michigan’s Thumb",
+    "address": "5366 Main St, Lexington, MI 48450",
+    "lat": 43.2712,
+    "lon": -82.5317,
+    "osm": ["way-1017415978"],
+    "website": "https://avemariaparishmi.org/",
+    "source": "https://avemariaparishmi.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:30",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "note": "Part of Ave Maria Parish."
+  },
+  {
+    "id": "st-mary-our-lady-of-sorrows-port-sanilac",
+    "name": "St. Mary Our Lady of Sorrows",
+    "town": "Port Sanilac",
+    "region": "Michigan’s Thumb",
+    "address": "7066 W Main St, Port Sanilac, MI 48469",
+    "lat": 43.43,
+    "lon": -82.5492,
+    "osm": ["way-1163104136"],
+    "website": "https://avemariaparishmi.org/",
+    "source": "https://avemariaparishmi.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "09:30",
+        "end": "10:00"
+      }
+    ],
+    "note": "Part of Ave Maria Parish, Lexington."
+  },
+  {
+    "id": "st-joseph-sandusky-mi",
+    "name": "St. Joseph",
+    "town": "Sandusky, MI",
+    "region": "Michigan’s Thumb",
+    "address": "59 N Moore St, Sandusky, MI 48471",
+    "lat": 43.4226,
+    "lon": -82.8278,
+    "osm": ["relation-22868131"],
+    "website": "https://www.holyfamilyparishsanilaccounty.com/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Holy Family Parish."
+  },
+  {
+    "id": "st-elizabeth-marlette",
+    "name": "St. Elizabeth",
+    "town": "Marlette",
+    "region": "Michigan’s Thumb",
+    "address": "6817 W Marlette St, Marlette, MI 48453",
+    "lat": 43.3269,
+    "lon": -83.0917,
+    "osm": ["node-7951630506"],
+    "website": "https://www.holyfamilyparishsanilaccounty.com/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:15"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Holy Family Parish, Sandusky."
+  },
+  {
+    "id": "st-john-the-evangelist-peck",
+    "name": "St. John the Evangelist",
+    "town": "Peck",
+    "region": "Michigan’s Thumb",
+    "address": "5335 S Sandusky Rd, Peck, MI 48466",
+    "lat": 43.2615,
+    "lon": -82.8173,
+    "website": "https://www.holyfamilyparishsanilaccounty.com/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Holy Family Parish, Sandusky."
+  },
+  {
+    "id": "st-pancratius-cass-city",
+    "name": "St. Pancratius",
+    "town": "Cass City",
+    "region": "Michigan’s Thumb",
+    "address": "4306 Seeger St, Cass City, MI 48726",
+    "lat": 43.597,
+    "lon": -83.1741,
+    "osm": ["node-13436671396"],
+    "website": "https://www.olccasscity.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Our Lady Consolata Parish."
+  },
+  {
+    "id": "holy-family-sebewaing",
+    "name": "Holy Family",
+    "town": "Sebewaing",
+    "region": "Michigan’s Thumb",
+    "address": "8370 Unionville Rd, Sebewaing, MI 48759",
+    "lat": 43.7088,
+    "lon": -83.454,
+    "website": "https://www.olccasscity.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Our Lady Consolata Parish, Cass City."
+  },
+  {
+    "id": "sacred-heart-caro",
+    "name": "Sacred Heart",
+    "town": "Caro",
+    "region": "Michigan’s Thumb",
+    "address": "910 W Frank St, Caro, MI 48723",
+    "lat": 43.4883,
+    "lon": -83.4061,
+    "osm": ["way-1278927757"],
+    "website": "https://www.cmstchristopher.org/",
+    "source": "https://www.cmstchristopher.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "note": "Part of St. Christopher Parish.",
+    "confessionNote": "Another parish page has it from 3:15 to 3:45 PM."
+  },
+  {
+    "id": "st-joseph-mayville",
+    "name": "St. Joseph",
+    "town": "Mayville",
+    "region": "Michigan’s Thumb",
+    "address": "315 W Ohmer Rd, Mayville, MI 48744",
+    "lat": 43.3371,
+    "lon": -83.345,
+    "website": "https://www.cmstchristopher.org/",
+    "source": "https://www.cmstchristopher.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of St. Christopher Parish, Caro."
+  },
+  {
+    "id": "st-elizabeth-of-hungary-reese",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Reese",
+    "region": "Michigan’s Thumb",
+    "address": "12835 E Washington Rd, Reese, MI 48757",
+    "lat": 43.4505,
+    "lon": -83.702,
+    "website": "http://www.stelizabethreese.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "st-frances-xavier-cabrini-vassar",
+    "name": "St. Frances Xavier Cabrini",
+    "town": "Vassar",
+    "region": "Michigan’s Thumb",
+    "address": "334 Division St, Vassar, MI 48768",
+    "lat": 43.3776,
+    "lon": -83.5841,
+    "website": "https://stfrancescabrinivassar.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30",
+        "end": "19:30"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "sacred-heart-mount-pleasant",
+    "name": "Sacred Heart",
+    "town": "Mount Pleasant",
+    "region": "Mount Pleasant and Alma",
+    "address": "302 S Kinney Ave, Mount Pleasant, MI 48858",
+    "lat": 43.6026,
+    "lon": -84.7715,
+    "osm": ["node-2411609481"],
+    "website": "https://parish.sha.net/",
+    "source": "https://parish.sha.net/about-us/daily-mass.cfm",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://parish.sha.net/sacraments/reconciliation.cfm"
+  },
+  {
+    "id": "st-mary-university-parish-mount-pleasant",
+    "name": "St. Mary University Parish",
+    "town": "Mount Pleasant",
+    "region": "Mount Pleasant and Alma",
+    "address": "1405 S Washington St, Mount Pleasant, MI 48858",
+    "lat": 43.5885,
+    "lon": -84.7774,
+    "website": "http://www.stmarycmu.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "when class is in session"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "academic year"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:00",
+        "end": "16:45"
+      },
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "17:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:55"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "17:55"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "st-joseph-the-worker-beal-city",
+    "name": "St. Joseph the Worker",
+    "town": "Beal City",
+    "region": "Mount Pleasant and Alma",
+    "address": "2163 N Winn Rd, Mount Pleasant, MI 48858",
+    "lat": 43.6715,
+    "lon": -84.9087,
+    "website": "http://www.bealcityparish.org/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "second Tuesday"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "09:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  },
+  {
+    "id": "st-vincent-de-paul-shepherd",
+    "name": "St. Vincent de Paul",
+    "town": "Shepherd",
+    "region": "Mount Pleasant and Alma",
+    "address": "168 E Wright Ave, Shepherd, MI 48883",
+    "lat": 43.5242,
+    "lon": -84.6895,
+    "website": "https://stvincentdp.com/",
+    "source": "https://stvincentdp.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "first, third and fifth Wednesdays"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-irishtown",
+    "name": "St. Patrick",
+    "town": "Irishtown",
+    "region": "Mount Pleasant and Alma",
+    "address": "7631 W North County Line Rd, Shepherd, MI 48883",
+    "lat": 43.466,
+    "lon": -84.7614,
+    "website": "https://stvincentdp.com/",
+    "source": "https://stvincentdp.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "second and fourth Wednesdays"
+      }
+    ],
+    "confessions": [],
+    "note": "Part of St. Vincent de Paul, Shepherd."
+  },
+  {
+    "id": "our-lady-of-hope-st-cecilia-church-clare",
+    "name": "Our Lady of Hope (St. Cecilia Church)",
+    "town": "Clare",
+    "region": "Mount Pleasant and Alma",
+    "address": "106 E Wheaton Ave, Clare, MI 48617",
+    "lat": 43.8233,
+    "lon": -84.7664,
+    "website": "https://olhclare.org/",
+    "source": "https://olhclare.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Half an hour before all Masses."
+  },
+  {
+    "id": "sacred-heart-gladwin",
+    "name": "Sacred Heart",
+    "town": "Gladwin",
+    "region": "Mount Pleasant and Alma",
+    "address": "330 N Silverleaf St, Gladwin, MI 48624",
+    "lat": 43.9828,
+    "lon": -84.4861,
+    "osm": ["node-354042523"],
+    "website": "https://www.gladwinharrisoncatholic.com/",
+    "source": "https://www.gladwinharrisoncatholic.com/liturgy-times1.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "standard time"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "daylight saving time"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:15"
+      },
+      {
+        "day": "Friday",
+        "start": "10:15",
+        "end": "10:45",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45",
+        "note": "standard time"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45",
+        "note": "daylight saving time"
+      }
+    ],
+    "note": "See the parish bulletin for weekday Masses."
+  },
+  {
+    "id": "st-athanasius-harrison-mi",
+    "name": "St. Athanasius",
+    "town": "Harrison, MI",
+    "region": "Mount Pleasant and Alma",
+    "address": "310 S Broad St, Harrison, MI 48625",
+    "lat": 44.0175,
+    "lon": -84.8037,
+    "osm": ["way-1288223710"],
+    "website": "https://www.gladwinharrisoncatholic.com/",
+    "source": "https://www.gladwinharrisoncatholic.com/liturgy-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:15",
+        "note": "second and fourth Sundays"
+      }
+    ],
+    "note": "See the parish bulletin for weekday Masses."
+  },
+  {
+    "id": "mount-st-joseph-st-louis",
+    "name": "Mount St. Joseph",
+    "town": "St. Louis",
+    "region": "Mount Pleasant and Alma",
+    "address": "605 S Franklin St, St. Louis, MI 48880",
+    "lat": 43.4016,
+    "lon": -84.6055,
+    "website": "http://www.nativityparish.net/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Nativity of the Lord Parish, Alma."
+  },
+  {
+    "id": "st-mary-alma",
+    "name": "St. Mary",
+    "town": "Alma",
+    "region": "Mount Pleasant and Alma",
+    "address": "510 Prospect Ave, Alma, MI 48801",
+    "lat": 43.3805,
+    "lon": -84.6639,
+    "osm": ["way-712319223"],
+    "website": "http://www.nativityparish.net/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "summer, in the parish center chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "school year, in the school gym"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Saginaw’s directory of August 2026",
+    "note": "Part of Nativity of the Lord Parish. Ask the parish about other weekday Masses."
+  },
+  {
+    "id": "st-paul-the-apostle-ithaca",
+    "name": "St. Paul the Apostle",
+    "town": "Ithaca",
+    "region": "Mount Pleasant and Alma",
+    "address": "121 N Union St, Ithaca, MI 48847",
+    "lat": 43.2919,
+    "lon": -84.5977,
+    "website": "https://stpaulparishmi.org/",
+    "source": "https://stpaulparishmi.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "14:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:30",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-martin-de-porres-perrinton",
+    "name": "St. Martin de Porres",
+    "town": "Perrinton",
+    "region": "Mount Pleasant and Alma",
+    "address": "4010 W Cleveland Rd, Perrinton, MI 48871",
+    "lat": 43.1762,
+    "lon": -84.6796,
+    "website": "https://stpaulparishmi.org/",
+    "source": "https://stpaulparishmi.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Part of St. Paul the Apostle, Ithaca."
+  },
+  {
+    "id": "st-cyril-bannister",
+    "name": "St. Cyril",
+    "town": "Bannister",
+    "region": "Mount Pleasant and Alma",
+    "address": "517 E Main St, Bannister, MI 48807",
+    "lat": 43.1327,
+    "lon": -84.417,
+    "osm": ["way-1193564283"],
+    "website": "http://www.stcyrilchurch.com/",
+    "source": "https://saginaw.org/sites/default/files/2026Directory8-19.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:00",
+        "vigil": false,
+        "note": "daylight saving time"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "standard time"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Saginaw’s directory of August 2026"
+  }
+]

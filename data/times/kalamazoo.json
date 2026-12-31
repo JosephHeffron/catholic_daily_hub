@@ -1,0 +1,850 @@
+[
+  {
+    "id": "cathedral-of-st-augustine-kalamazoo",
+    "name": "Cathedral of St. Augustine",
+    "town": "Kalamazoo",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "542 W Michigan Ave, Kalamazoo, MI 49007",
+    "lat": 42.2921,
+    "lon": -85.5914,
+    "osm": ["way-258138352"],
+    "website": "https://stakalamazoo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-kalamazoo",
+    "name": "St. Joseph",
+    "town": "Kalamazoo",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "936 Lake St, Kalamazoo, MI 49001",
+    "lat": 42.2804,
+    "lon": -85.5683,
+    "osm": ["way-1250616742"],
+    "website": "https://diokzoo.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-kalamazoo",
+    "name": "St. Mary",
+    "town": "Kalamazoo",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "939 Charlotte Ave, Kalamazoo, MI 49048",
+    "lat": 42.3015,
+    "lon": -85.5643,
+    "website": "https://diokzoo.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-monica-kalamazoo",
+    "name": "St. Monica",
+    "town": "Kalamazoo",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "4408 S Westnedge Ave, Kalamazoo, MI 49008",
+    "lat": 42.2457,
+    "lon": -85.5908,
+    "osm": ["way-266857858"],
+    "website": "https://stmonicachurchkzoo.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-more-kalamazoo",
+    "name": "St. Thomas More",
+    "town": "Kalamazoo",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "421 Monroe St, Kalamazoo, MI 49006",
+    "lat": 42.2881,
+    "lon": -85.6037,
+    "osm": ["way-258131444"],
+    "website": "https://www.sttomskazoo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ambrose-parchment",
+    "name": "St. Ambrose",
+    "town": "Parchment",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "1628 East G Ave, Parchment, MI 49004",
+    "lat": 42.3327,
+    "lon": -85.5598,
+    "website": "https://stambroseparchment.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-catherine-of-siena-portage-mi",
+    "name": "St. Catherine of Siena",
+    "town": "Portage, MI",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "1150 W Centre Ave, Portage, MI 49024",
+    "lat": 42.201,
+    "lon": -85.6029,
+    "website": "https://stcatherinesiena.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martin-of-tours-vicksburg",
+    "name": "St. Martin of Tours",
+    "town": "Vicksburg",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "5855 East W Ave, Vicksburg, MI 49097",
+    "lat": 42.1146,
+    "lon": -85.5136,
+    "website": "https://stmartinvicksburg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-augusta-mi",
+    "name": "St. Ann",
+    "town": "Augusta, MI",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "12648 East D Ave, Augusta, MI 49012",
+    "lat": 42.3717,
+    "lon": -85.3839,
+    "osm": ["node-1598158380"],
+    "website": "https://stannaugusta.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-battle-creek",
+    "name": "St. Joseph",
+    "town": "Battle Creek",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "61 N 23rd St, Battle Creek, MI 49015",
+    "lat": 42.3075,
+    "lon": -85.2228,
+    "website": "https://stjosephbc.org/",
+    "source": "https://stjosephbc.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "note": "first Sunday, in Burmese"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-jerome-battle-creek",
+    "name": "St. Jerome",
+    "town": "Battle Creek",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "229 Collier Ave, Battle Creek, MI 49037",
+    "lat": 42.3584,
+    "lon": -85.2596,
+    "website": "https://stjosephbc.org/",
+    "source": "https://stjosephbc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "Lent"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-philip-battle-creek",
+    "name": "St. Philip",
+    "town": "Battle Creek",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "112 Capital Ave NE, Battle Creek, MI 49017",
+    "lat": 42.3208,
+    "lon": -85.1793,
+    "osm": ["node-461052469", "way-530167646"],
+    "website": "https://stphilipbc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-marshall",
+    "name": "St. Mary",
+    "town": "Marshall",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "212 W Hanover St, Marshall, MI 49068",
+    "lat": 42.2707,
+    "lon": -84.9614,
+    "osm": ["node-2629484539"],
+    "website": "https://stmarymarshall.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-evangelist-albion-mi",
+    "name": "St. John the Evangelist",
+    "town": "Albion, MI",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "1020 Irwin Ave, Albion, MI 49224",
+    "lat": 42.237,
+    "lon": -84.7726,
+    "website": "http://www.stjohn-church.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "blessed-sacrament-allegan",
+    "name": "Blessed Sacrament",
+    "town": "Allegan",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "110 Cedar St, Allegan, MI 49010",
+    "lat": 42.5276,
+    "lon": -85.8544,
+    "website": "https://blessedsacrament-allegan.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-watson",
+    "name": "Sacred Heart",
+    "town": "Watson",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "2036 20th St, Allegan, MI 49010",
+    "lat": 42.5688,
+    "lon": -85.7415,
+    "website": "https://diokzoo.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-margaret-otsego",
+    "name": "St. Margaret",
+    "town": "Otsego",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "766 S Farmer St, Otsego, MI 49078",
+    "lat": 42.4523,
+    "lon": -85.6999,
+    "website": "https://stmargaret-otsego.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-therese-of-lisieux-wayland",
+    "name": "St. Therese of Lisieux",
+    "town": "Wayland",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "128 Cedar St, Wayland, MI 49348",
+    "lat": 42.67,
+    "lon": -85.6436,
+    "website": "https://diokzoo.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sts-cyril-and-methodius-gun-lake",
+    "name": "Sts. Cyril and Methodius",
+    "town": "Gun Lake",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "159 131st Ave, Wayland, MI 49348",
+    "lat": 42.6455,
+    "lon": -85.56,
+    "website": "https://www.sscmparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stanislaus-dorr",
+    "name": "St. Stanislaus",
+    "town": "Dorr",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "1871 136th Ave, Dorr, MI 49323",
+    "lat": 42.6817,
+    "lon": -85.728,
+    "osm": ["node-4418243030"],
+    "website": "https://www.st-stans.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-marys-visitation-new-salem",
+    "name": "St. Mary’s Visitation",
+    "town": "New Salem",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "2459 146th Ave, Byron Center, MI 49315",
+    "lat": 42.7542,
+    "lon": -85.7895,
+    "website": "https://smvchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-douglas",
+    "name": "St. Peter",
+    "town": "Douglas",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "100 St Peter Dr, Douglas, MI 49406",
+    "lat": 42.6455,
+    "lon": -86.2056,
+    "osm": ["node-4043586789"],
+    "website": "https://www.stpeter-douglas.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "san-felipe-de-jesus-fennville",
+    "name": "San Felipe de Jesús",
+    "town": "Fennville",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "5586 117th Ave, Fennville, MI 49408",
+    "lat": 42.5426,
+    "lon": -86.0911,
+    "website": "https://sanfelipe-fennville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-hastings",
+    "name": "St. Rose of Lima",
+    "town": "Hastings",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "805 S Jefferson St, Hastings, MI 49058",
+    "lat": 42.6423,
+    "lon": -85.2875,
+    "website": "https://strosehastings.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-cyril-nashville-mi",
+    "name": "St. Cyril",
+    "town": "Nashville, MI",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "203 N State St, Nashville, MI 49073",
+    "lat": 42.604,
+    "lon": -85.0923,
+    "website": "https://strosehastings.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ambrose-delton",
+    "name": "St. Ambrose",
+    "town": "Delton",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "11137 Floria Rd, Delton, MI 49046",
+    "lat": 42.4899,
+    "lon": -85.4091,
+    "website": "https://stambrosedelton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-st-joseph-mi",
+    "name": "St. Joseph",
+    "town": "St. Joseph, MI",
+    "region": "St. Joseph and South Haven",
+    "address": "220 Church St, St. Joseph, MI 49085",
+    "lat": 42.1083,
+    "lon": -86.4778,
+    "osm": ["node-354026105"],
+    "website": "https://stjoestjoe.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-south-stevensville",
+    "name": "St. Joseph South",
+    "town": "Stevensville",
+    "region": "St. Joseph and South Haven",
+    "address": "5353 Roosevelt Rd, Stevensville, MI 49127",
+    "lat": 42.0215,
+    "lon": -86.5033,
+    "osm": ["node-354026076"],
+    "website": "https://stjoestjoe.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard-of-clairvaux-benton-harbor",
+    "name": "St. Bernard of Clairvaux",
+    "town": "Benton Harbor",
+    "region": "St. Joseph and South Haven",
+    "address": "555 E Delaware Ave, Benton Harbor, MI 49022",
+    "lat": 42.0811,
+    "lon": -86.4454,
+    "osm": ["way-331014849"],
+    "website": "https://ssjohnandbernard.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-evangelist-benton-harbor",
+    "name": "St. John the Evangelist",
+    "town": "Benton Harbor",
+    "region": "St. Joseph and South Haven",
+    "address": "600 Columbus Ave, Benton Harbor, MI 49022",
+    "lat": 42.1069,
+    "lon": -86.4494,
+    "osm": ["node-354041635"],
+    "website": "https://ssjohnandbernard.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-queen-of-peace-bridgman",
+    "name": "Our Lady Queen of Peace",
+    "town": "Bridgman",
+    "region": "St. Joseph and South Haven",
+    "address": "3903 Lake St, Bridgman, MI 49106",
+    "lat": 41.9431,
+    "lon": -86.5486,
+    "osm": ["node-354025975"],
+    "website": "https://www.olqop.org/",
+    "source": "https://www.olqop.org/home.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-agnes-sawyer",
+    "name": "St. Agnes",
+    "town": "Sawyer",
+    "region": "St. Joseph and South Haven",
+    "address": "5760 Sawyer Rd, Sawyer, MI 49125",
+    "lat": 41.8854,
+    "lon": -86.5915,
+    "website": "https://stmarynewbuffalo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-lake-new-buffalo",
+    "name": "St. Mary of the Lake",
+    "town": "New Buffalo",
+    "region": "St. Joseph and South Haven",
+    "address": "718 W Buffalo St, New Buffalo, MI 49117",
+    "lat": 41.7908,
+    "lon": -86.7513,
+    "website": "https://stmarynewbuffalo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-assumption-three-oaks",
+    "name": "St. Mary of the Assumption",
+    "town": "Three Oaks",
+    "region": "St. Joseph and South Haven",
+    "address": "28 W Ash St, Three Oaks, MI 49128",
+    "lat": 41.7992,
+    "lon": -86.6119,
+    "osm": ["node-354023983"],
+    "website": "https://stmarynewbuffalo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-buchanan",
+    "name": "St. Anthony",
+    "town": "Buchanan",
+    "region": "St. Joseph and South Haven",
+    "address": "509 W 4th St, Buchanan, MI 49107",
+    "lat": 41.8319,
+    "lon": -86.3718,
+    "osm": ["way-1313052227"],
+    "website": "https://stanthonybuchanan.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-gabriel-berrien-springs",
+    "name": "St. Gabriel",
+    "town": "Berrien Springs",
+    "region": "St. Joseph and South Haven",
+    "address": "429 Rose Hill Rd, Berrien Springs, MI 49103",
+    "lat": 41.9429,
+    "lon": -86.3402,
+    "osm": ["way-1463729777"],
+    "website": "https://stanthonybuchanan.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mark-niles-mi",
+    "name": "St. Mark",
+    "town": "Niles, MI",
+    "region": "St. Joseph and South Haven",
+    "address": "3 N 19th St, Niles, MI 49120",
+    "lat": 41.8283,
+    "lon": -86.2292,
+    "osm": ["node-354041785"],
+    "website": "https://stmarkniles.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-immaculate-conception-niles-mi",
+    "name": "St. Mary of the Immaculate Conception",
+    "town": "Niles, MI",
+    "region": "St. Joseph and South Haven",
+    "address": "219 S State St, Niles, MI 49120",
+    "lat": 41.8253,
+    "lon": -86.2633,
+    "osm": ["node-354041771"],
+    "website": "https://diokzoo.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-watervliet",
+    "name": "St. Joseph",
+    "town": "Watervliet",
+    "region": "St. Joseph and South Haven",
+    "address": "157 Lucinda Ln, Watervliet, MI 49098",
+    "lat": 42.1831,
+    "lon": -86.2628,
+    "osm": ["node-354026200"],
+    "website": "http://www.stjcatholic.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-lake-edwardsburg",
+    "name": "Our Lady of the Lake",
+    "town": "Edwardsburg",
+    "region": "St. Joseph and South Haven",
+    "address": "24832 US 12 E, Edwardsburg, MI 49112",
+    "lat": 41.7969,
+    "lon": -86.0458,
+    "osm": ["node-354011867"],
+    "website": "https://ourladyedwardsburg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-cassopolis",
+    "name": "St. Ann",
+    "town": "Cassopolis",
+    "region": "St. Joseph and South Haven",
+    "address": "421 N Broadway St, Cassopolis, MI 49031",
+    "lat": 41.9178,
+    "lon": -86.0131,
+    "osm": ["node-354030761"],
+    "website": "https://stanncass.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-maternity-of-mary-dowagiac",
+    "name": "Holy Maternity of Mary",
+    "town": "Dowagiac",
+    "region": "St. Joseph and South Haven",
+    "address": "210 N Front St, Dowagiac, MI 49047",
+    "lat": 41.9861,
+    "lon": -86.1072,
+    "website": "https://holymaternityofmary.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-of-mary-silver-creek",
+    "name": "Sacred Heart of Mary",
+    "town": "Silver Creek",
+    "region": "St. Joseph and South Haven",
+    "address": "51841 Leach Rd, Dowagiac, MI 49047",
+    "lat": 42.0446,
+    "lon": -86.1462,
+    "website": "https://sacredheartsilvercreekmi.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-margaret-mary-marcellus",
+    "name": "St. Margaret Mary",
+    "town": "Marcellus",
+    "region": "St. Joseph and South Haven",
+    "address": "296 E Dibble St, Marcellus, MI 49067",
+    "lat": 42.0259,
+    "lon": -85.8105,
+    "website": "https://stjbparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-bosco-mattawan",
+    "name": "St. John Bosco",
+    "town": "Mattawan",
+    "region": "St. Joseph and South Haven",
+    "address": "23830 Front Ave, Mattawan, MI 49071",
+    "lat": 42.2107,
+    "lon": -85.7834,
+    "website": "https://stjbparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-decatur-mi",
+    "name": "Holy Family",
+    "town": "Decatur, MI",
+    "region": "St. Joseph and South Haven",
+    "address": "500 W St Mary St, Decatur, MI 49045",
+    "lat": 42.1054,
+    "lon": -85.9834,
+    "website": "https://holyfamilydecaturmi.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-paw-paw",
+    "name": "St. Mary",
+    "town": "Paw Paw",
+    "region": "St. Joseph and South Haven",
+    "address": "500 Paw Paw St, Paw Paw, MI 49079",
+    "lat": 42.2158,
+    "lon": -85.8854,
+    "osm": ["way-398997758"],
+    "website": "https://www.stmarypawpaw.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jude-gobles",
+    "name": "St. Jude",
+    "town": "Gobles",
+    "region": "St. Joseph and South Haven",
+    "address": "13809 M-40, Gobles, MI 49055",
+    "lat": 42.3609,
+    "lon": -85.8795,
+    "website": "https://diokzoo.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-hartford",
+    "name": "Immaculate Conception",
+    "town": "Hartford",
+    "region": "St. Joseph and South Haven",
+    "address": "63559 60th Ave, Hartford, MI 49057",
+    "lat": 42.2002,
+    "lon": -86.1643,
+    "website": "https://19272.sites.ecatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-bangor",
+    "name": "Sacred Heart",
+    "town": "Bangor",
+    "region": "St. Joseph and South Haven",
+    "address": "201 S Walnut St, Bangor, MI 49013",
+    "lat": 42.3056,
+    "lon": -86.1114,
+    "website": "https://19272.sites.ecatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-basil-south-haven",
+    "name": "St. Basil",
+    "town": "South Haven",
+    "region": "St. Joseph and South Haven",
+    "address": "513 Monroe Blvd, South Haven, MI 49090",
+    "lat": 42.399,
+    "lon": -86.2829,
+    "website": "https://saintbasilcatholicchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-charles-borromeo-coldwater-mi",
+    "name": "St. Charles Borromeo",
+    "town": "Coldwater, MI",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "150 Taylor St, Coldwater, MI 49036",
+    "lat": 41.9432,
+    "lon": -85.0068,
+    "osm": ["node-354031975"],
+    "website": "https://stcharlescoldwater.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-fatima-union-city-mi",
+    "name": "Our Lady of Fatima",
+    "town": "Union City, MI",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "8220 M-60, Union City, MI 49094",
+    "lat": 42.0778,
+    "lon": -85.1337,
+    "website": "https://stcharlescoldwater.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-marys-assumption-bronson",
+    "name": "St. Mary’s Assumption",
+    "town": "Bronson",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "602 W Chicago St, Bronson, MI 49028",
+    "lat": 41.8711,
+    "lon": -85.2029,
+    "website": "https://stmarysbronson.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-barbara-colon",
+    "name": "St. Barbara",
+    "town": "Colon",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "479 S Burr Oak Rd, Colon, MI 49040",
+    "lat": 41.9533,
+    "lon": -85.3129,
+    "website": "https://stmarysbronson.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-angels-sturgis-mi",
+    "name": "Holy Angels",
+    "town": "Sturgis, MI",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "402 S Nottawa St, Sturgis, MI 49091",
+    "lat": 41.7939,
+    "lon": -85.4181,
+    "osm": ["node-354030458"],
+    "website": "https://holyangelssturgis.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-white-pigeon",
+    "name": "St. Joseph",
+    "town": "White Pigeon",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "16603 US 12, White Pigeon, MI 49099",
+    "lat": 41.7983,
+    "lon": -85.6311,
+    "osm": ["node-354031578"],
+    "website": "https://diokzoo.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-three-rivers",
+    "name": "Immaculate Conception",
+    "town": "Three Rivers",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "645 S Douglas Ave, Three Rivers, MI 49093",
+    "lat": 41.9361,
+    "lon": -85.6424,
+    "website": "https://icthreerivers.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clare-centreville",
+    "name": "St. Clare",
+    "town": "Centreville",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "23226 M-86, Centreville, MI 49032",
+    "lat": 41.9195,
+    "lon": -85.5049,
+    "website": "https://icthreerivers.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-edward-mendon",
+    "name": "St. Edward",
+    "town": "Mendon",
+    "region": "Kalamazoo and Battle Creek",
+    "address": "332 W State St, Mendon, MI 49072",
+    "lat": 42.0083,
+    "lon": -85.4546,
+    "osm": ["way-218124663"],
+    "website": "https://diokzoo.org/parishfinder",
+    "noTimes": "nosite"
+  }
+]

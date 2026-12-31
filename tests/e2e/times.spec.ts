@@ -29,6 +29,7 @@ test('lists the states, and opens one', async ({ page }) => {
     'Indiana',
     'Kentucky',
     'West Virginia',
+    'Michigan',
   ])
   await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
     '300 churches, 218 with Mass times',
@@ -661,4 +662,47 @@ test('underlines only Find a Parish in the menu', async ({ page }) => {
     'page',
   )
   await expect(nav.getByRole('button', { name: 'Prayer' })).not.toHaveAttribute('aria-current')
+})
+
+test('shows Michigan, with its western counties in Central Time', async ({ page }) => {
+  await openState(page, 'michigan')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(6)
+  for (const [name, count] of [
+    ['Grand Rapids', 35],
+    ['Holland and Grand Haven', 10],
+    ['Muskegon and Ludington', 25],
+    ['Big Rapids and Ionia', 19],
+    ['Greater Lansing', 11],
+    ['Flint and Genesee County', 10],
+    ['Ann Arbor and Livingston County', 15],
+    ['Jackson, Adrian and Hillsdale', 8],
+    ['Kalamazoo and Battle Creek', 2],
+    ['St. Joseph and South Haven', 1],
+    ['Saginaw', 20],
+    ['Bay City and Midland', 19],
+    ['Michigan’s Thumb', 26],
+    ['Mount Pleasant and Alma', 13],
+    ['Traverse City and Manistee', 14],
+    ['Gaylord and Petoskey', 12],
+    ['Alpena and Oscoda', 10],
+    ['Cadillac and West Branch', 10],
+    ['Marquette and Munising', 2],
+    ['Sault Ste. Marie and St. Ignace', 9],
+    ['Houghton and Ironwood', 4],
+    ['Escanaba and Iron Mountain', 7],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await region.selectOption('Escanaba and Iron Mountain')
+  await page
+    .getByRole('button', { name: /St\. Cecilia.*Caspian/ })
+    .first()
+    .click()
+  await expect(page.getByRole('dialog', { name: 'St. Cecilia' })).toContainText('Central Time')
+  await page.keyboard.press('Escape')
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
 })

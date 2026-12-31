@@ -57,6 +57,18 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Owensboro': { lat: 37.15, lon: -87.7, miles: 95 },
     // Near Buckhannon; it runs from Williamson to Harpers Ferry, and from Chester to Bluefield.
     'Diocese of Wheeling-Charleston': { lat: 38.75, lon: -80.15, miles: 140 },
+    // Near Newaygo; it runs from Holland to Irons.
+    'Diocese of Grand Rapids': { lat: 43.46, lon: -85.64, miles: 60 },
+    // Near Howell; it runs from Hillsdale to Clio and Otisville.
+    'Diocese of Lansing': { lat: 42.51, lon: -84.17, miles: 60 },
+    // Between Kalamazoo and Paw Paw; it runs from New Buffalo to Hastings and Albion.
+    'Diocese of Kalamazoo': { lat: 42.27, lon: -85.76, miles: 65 },
+    // Near Bay City; it runs from Clare to Port Sanilac.
+    'Diocese of Saginaw': { lat: 43.63, lon: -83.72, miles: 70 },
+    // Near Gaylord; it runs from Manistee to Beaver Island and Oscoda.
+    'Diocese of Gaylord': { lat: 44.98, lon: -84.81, miles: 95 },
+    // Near Munising; it is the whole Upper Peninsula, from Ironwood to Drummond Island.
+    'Diocese of Marquette': { lat: 46.29, lon: -86.95, miles: 160 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -67,6 +79,8 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Diocese of Fort Wayne-South Bend': 'diocesefwsb.org',
   'Diocese of Lexington': 'cdlex.org',
   'Diocese of Owensboro': 'owensborodiocese.org',
+  'Diocese of Grand Rapids': 'grdiocese.org',
+  'Diocese of Saginaw': 'saginaw.org',
 }
 
 describe('data/times', () => {
