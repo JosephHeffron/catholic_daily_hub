@@ -76,19 +76,40 @@ const COVERS: Record<Region, string> = {
     'Valparaiso, Portage, Chesterton, Michigan City, La Porte, Knox and nearby, in Central Time',
   'Lafayette and Muncie':
     'Lafayette, Carmel, Fishers, Noblesville, Kokomo, Muncie, Anderson, Logansport and nearby',
+  Louisville: 'downtown Louisville, St. Matthews, Jeffersontown, Prospect and the east side',
+  'South and west Louisville':
+    'the south and west sides of Louisville, Shively, Okolona and Fairdale',
+  'Shelbyville and La Grange':
+    'Shelbyville, La Grange, Pewee Valley, Taylorsville, Mount Washington, Shepherdsville and nearby',
+  'Bardstown and Lebanon': 'Bardstown, New Haven, Springfield, Lebanon, Campbellsville and nearby',
+  'Elizabethtown and Glasgow':
+    'Elizabethtown, Radcliff, Brandenburg and Hodgenville, and Glasgow, Columbia, Jamestown and nearby in Central Time',
+  'Lexington and Frankfort':
+    'Lexington, Frankfort, Georgetown, Versailles, Nicholasville, Winchester, Harrodsburg and nearby',
+  'Richmond and Somerset':
+    'Richmond, Berea, Danville, Somerset, London, Corbin, Middlesboro and nearby',
+  'Ashland and Pikeville':
+    'Ashland, Morehead, Paintsville, Prestonsburg, Pikeville, Hazard, Harlan and nearby',
+  Owensboro: 'Owensboro, Whitesville, Hawesville, Calhoun, Beaver Dam and nearby, in Central Time',
+  'Henderson and Madisonville':
+    'Henderson, Morganfield, Madisonville, Marion, Central City and nearby, in Central Time',
+  'Bowling Green and Leitchfield':
+    'Bowling Green, Russellville, Franklin, Leitchfield, Hardinsburg and nearby, in Central Time',
+  'Paducah and Hopkinsville':
+    'Paducah, Mayfield, Murray, Calvert City, Hopkinsville, Oak Grove and nearby, in Central Time',
 }
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, Northern Kentucky, Indiana and nearby: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, Indiana, Kentucky and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {
   return (
     <section className="space-y-6">
       <PageHeader
-        eyebrow="Ohio, Indiana and Northern Kentucky"
+        eyebrow="Ohio, Indiana and Kentucky"
         title="Mass and Confession Times"
         aside={
           <Link className="btn-ghost" href="/parishes">
