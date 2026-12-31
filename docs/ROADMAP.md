@@ -352,14 +352,14 @@ Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`): Mass
 
 Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`). The plan, with every diocese and its number of parishes, is in [`us-parishes.md`](us-parishes.md).
 
-- [ ] **Phase 15 — Groundwork** (Units 132–135): the reading tools in the repo, a page for each state, “Near me” across state lines, and a way to check saved times again.
-- [ ] **Phase 16 — Ohio’s neighbors:** 2,158 parishes, about 24 pull requests.
-- [ ] **Phase 17 — The rest of the Midwest:** 2,940 parishes, about 33 pull requests.
-- [ ] **Phase 18 — The Northeast:** 3,113 parishes, about 36 pull requests.
-- [ ] **Phase 19 — The South:** 2,051 parishes, about 25 pull requests.
-- [ ] **Phase 20 — Texas and the Plains:** 2,295 parishes, about 26 pull requests.
-- [ ] **Phase 21 — The West:** 2,502 parishes, about 32 pull requests.
-- [ ] **Phase 22 — Eastern Catholic churches and the Ordinariate:** 698 parishes, about 7 pull requests.
+- [ ] **Phase 15 — Groundwork** (Units 132–135): the reading tools in the repo, a page for each state, “Near me” across state lines, and a way to check saved times again. After Indiana, Kentucky and West Virginia, and before Michigan.
+- [ ] **Phase 16 — Ohio’s neighbors:** 2,158 parishes, up to 8 pull requests.
+- [ ] **Phase 17 — The rest of the Midwest:** 2,940 parishes, up to 10 pull requests.
+- [ ] **Phase 18 — The Northeast:** 3,113 parishes, up to 15 pull requests.
+- [ ] **Phase 19 — The South:** 2,051 parishes, up to 12 pull requests.
+- [ ] **Phase 20 — Texas and the Plains:** 2,295 parishes, up to 8 pull requests.
+- [ ] **Phase 21 — The West:** 2,502 parishes, up to 16 pull requests.
+- [ ] **Phase 22 — Eastern Catholic churches and the Ordinariate:** 698 parishes, up to 2 pull requests.
 
 ## Not planned yet
 
