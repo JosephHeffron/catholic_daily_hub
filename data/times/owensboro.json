@@ -1,0 +1,2712 @@
+[
+  {
+    "id": "st-stephen-cathedral-owensboro",
+    "name": "St. Stephen Cathedral",
+    "town": "Owensboro",
+    "region": "Owensboro",
+    "address": "610 Locust St, Owensboro, KY 42301",
+    "lat": 37.7704,
+    "lon": -87.1156,
+    "osm": ["way-1104555714"],
+    "website": "https://ststephencathedral.org/",
+    "source": "https://ststephencathedral.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "blessed-sacrament-chapel-owensboro",
+    "name": "Blessed Sacrament Chapel",
+    "town": "Owensboro",
+    "region": "Owensboro",
+    "address": "602 Sycamore St, Owensboro, KY 42301",
+    "lat": 37.77,
+    "lon": -87.1213,
+    "osm": ["way-1104843112"],
+    "website": "https://ststephencathedral.org/blessed-sacrament-chapel/",
+    "source": "https://ststephencathedral.org/blessed-sacrament-chapel/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "blessed-mother-owensboro",
+    "name": "Blessed Mother",
+    "town": "Owensboro",
+    "region": "Owensboro",
+    "address": "601 E 23rd St, Owensboro, KY 42303",
+    "lat": 37.754,
+    "lon": -87.1035,
+    "osm": ["way-1104842973"],
+    "website": "https://www.blessedmotherchurch.com/",
+    "source": "https://www.blessedmotherchurch.com/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "12:30",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-owensboro",
+    "name": "Our Lady of Lourdes",
+    "town": "Owensboro",
+    "region": "Owensboro",
+    "address": "4029 Frederica St, Owensboro, KY 42301",
+    "lat": 37.7323,
+    "lon": -87.1209,
+    "osm": ["way-546409239"],
+    "website": "https://www.lourdescatholicchurch.com/",
+    "source": "https://www.lourdescatholicchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "parish-of-the-immaculate-owensboro",
+    "name": "Parish of the Immaculate",
+    "town": "Owensboro",
+    "region": "Owensboro",
+    "address": "2516 Christie Pl, Owensboro, KY 42301",
+    "lat": 37.7469,
+    "lon": -87.1336,
+    "osm": ["way-1104557493"],
+    "website": "https://www.immaculateparish.org/",
+    "source": "https://www.immaculateparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ],
+    "confessionNote": "Also after the 7:00 AM Mass on Saturday, until 9:00 AM."
+  },
+  {
+    "id": "precious-blood-owensboro",
+    "name": "Precious Blood",
+    "town": "Owensboro",
+    "region": "Owensboro",
+    "address": "3306 Fenmore St, Owensboro, KY 42301",
+    "lat": 37.7681,
+    "lon": -87.1512,
+    "osm": ["way-1104558085"],
+    "website": "http://precious-blood.net/",
+    "source": "http://precious-blood.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-pius-x-owensboro",
+    "name": "St. Pius X",
+    "town": "Owensboro",
+    "region": "Owensboro",
+    "address": "3418 Highway 144, Owensboro, KY 42303",
+    "lat": 37.7849,
+    "lon": -87.0695,
+    "osm": ["way-1104844329"],
+    "website": "https://stpiustenthparish.org/",
+    "source": "https://stpiustenthparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "08:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "ss-joseph-and-paul-owensboro",
+    "name": "Ss. Joseph and Paul",
+    "town": "Owensboro",
+    "region": "Owensboro",
+    "address": "609 E Fourth St, Owensboro, KY 42303",
+    "lat": 37.7731,
+    "lon": -87.1051,
+    "osm": ["way-1104841722"],
+    "website": "https://stjpc.org/",
+    "source": "https://stjpc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-alphonsus-st-joseph",
+    "name": "St. Alphonsus",
+    "town": "St. Joseph",
+    "region": "Owensboro",
+    "address": "7925 State Route 500, Owensboro, KY 42301",
+    "lat": 37.6953,
+    "lon": -87.3249,
+    "osm": ["way-1108392289"],
+    "website": "https://www.saintalphonsusparish.org/",
+    "source": "https://www.saintalphonsusparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-martin-rome",
+    "name": "St. Martin",
+    "town": "Rome",
+    "region": "Owensboro",
+    "address": "5856 State Route 81, Owensboro, KY 42301",
+    "lat": 37.7024,
+    "lon": -87.1876,
+    "osm": ["way-1108390903"],
+    "website": "https://www.stmartinowensboro.org/",
+    "source": "https://www.stmartinowensboro.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-magdalene-sorgho",
+    "name": "St. Mary Magdalene",
+    "town": "Sorgho",
+    "region": "Owensboro",
+    "address": "7232 State Route 56, Owensboro, KY 42301",
+    "lat": 37.7507,
+    "lon": -87.2514,
+    "osm": ["way-1110932457"],
+    "website": "http://www.stmarymagd.org/",
+    "source": "https://owensborodiocese.org/listing/saint-mary-magdalene-parish/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Owensboro’s parish directory"
+  },
+  {
+    "id": "st-elizabeth-curdsville",
+    "name": "St. Elizabeth",
+    "town": "Curdsville",
+    "region": "Owensboro",
+    "address": "6143 First St, Curdsville, KY 42334",
+    "lat": 37.7365,
+    "lon": -87.3308,
+    "osm": ["way-1108397472"],
+    "website": "https://owensborodiocese.org/listing/saint-elizabeth-parish/",
+    "source": "https://owensborodiocese.org/listing/saint-elizabeth-parish/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Owensboro’s parish directory"
+  },
+  {
+    "id": "st-peter-of-alcantara-stanley",
+    "name": "St. Peter of Alcantara",
+    "town": "Stanley",
+    "region": "Owensboro",
+    "address": "81 Church St, Owensboro, KY 42301",
+    "lat": 37.8185,
+    "lon": -87.2467,
+    "osm": ["way-1110936090"],
+    "website": "http://www.stpeterofalcantara.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-browns-valley",
+    "name": "St. Anthony",
+    "town": "Browns Valley",
+    "region": "Owensboro",
+    "address": "261 St Anthony Rd, Utica, KY 42376",
+    "lat": 37.6441,
+    "lon": -87.1168,
+    "osm": ["way-1107872353"],
+    "website": "https://owensborodiocese.org/listing/saint-anthony-parish-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-william-knottsville",
+    "name": "St. William",
+    "town": "Knottsville",
+    "region": "Owensboro",
+    "address": "9515 State Route 144, Philpot, KY 42366",
+    "lat": 37.7723,
+    "lon": -86.9043,
+    "osm": ["way-1110580636"],
+    "website": "https://www.swslparishes.org/",
+    "source": "https://www.swslparishes.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "while school is in session"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-lawrence-philpot",
+    "name": "St. Lawrence",
+    "town": "Philpot",
+    "region": "Owensboro",
+    "address": "6119 St Lawrence Rd, Philpot, KY 42366",
+    "lat": 37.765,
+    "lon": -86.8716,
+    "osm": ["way-1110932832"],
+    "website": "https://www.swslparishes.org/",
+    "source": "https://www.swslparishes.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-the-woods-whitesville",
+    "name": "St. Mary of the Woods",
+    "town": "Whitesville",
+    "region": "Owensboro",
+    "address": "10534 Main Cross St, Whitesville, KY 42378",
+    "lat": 37.6816,
+    "lon": -86.872,
+    "osm": ["way-909792963"],
+    "website": "https://stmaryofthewoodswhitesville.com/",
+    "source": "https://stmaryofthewoodswhitesville.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-fordsville",
+    "name": "St. John the Baptist",
+    "town": "Fordsville",
+    "region": "Owensboro",
+    "address": "66 Smith St, Fordsville, KY 42343",
+    "lat": 37.636,
+    "lon": -86.7149,
+    "osm": ["way-1110566476"],
+    "website": "https://owensborodiocese.org/listing/saint-john-the-baptist-parish/",
+    "source": "https://owensborodiocese.org/listing/saint-john-the-baptist-parish/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Owensboro’s parish directory"
+  },
+  {
+    "id": "immaculate-conception-hawesville",
+    "name": "Immaculate Conception",
+    "town": "Hawesville",
+    "region": "Owensboro",
+    "address": "115 Main St, Hawesville, KY 42348",
+    "lat": 37.9005,
+    "lon": -86.7486,
+    "osm": ["way-529543923"],
+    "website": "https://icscchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-columba-lewisport",
+    "name": "St. Columba",
+    "town": "Lewisport",
+    "region": "Owensboro",
+    "address": "815 Pell St, Lewisport, KY 42351",
+    "lat": 37.9344,
+    "lon": -86.9084,
+    "osm": ["way-1110766750"],
+    "website": "https://icscchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-sebastian-calhoun",
+    "name": "St. Sebastian",
+    "town": "Calhoun",
+    "region": "Owensboro",
+    "address": "180 Highway 136, Calhoun, KY 42327",
+    "lat": 37.5499,
+    "lon": -87.265,
+    "osm": ["way-1107873033"],
+    "website": "https://www.stsebastianandstcharles.com/",
+    "source": "https://www.stsebastianandstcharles.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-charles-borromeo-livermore",
+    "name": "St. Charles Borromeo",
+    "town": "Livermore",
+    "region": "Owensboro",
+    "address": "506 Hill St, Livermore, KY 42352",
+    "lat": 37.4898,
+    "lon": -87.1349,
+    "osm": ["way-1107873714"],
+    "website": "https://www.stsebastianandstcharles.com/",
+    "source": "https://www.stsebastianandstcharles.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-redeemer-beaver-dam",
+    "name": "Holy Redeemer",
+    "town": "Beaver Dam",
+    "region": "Owensboro",
+    "address": "107 13th St, Beaver Dam, KY 42320",
+    "lat": 37.4173,
+    "lon": -86.8813,
+    "osm": ["way-1105405452"],
+    "website": "https://owensborodiocese.org/listing/holy-redeemer-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-name-of-jesus-henderson",
+    "name": "Holy Name of Jesus",
+    "town": "Henderson",
+    "region": "Henderson and Madisonville",
+    "address": "511 Second St, Henderson, KY 42420",
+    "lat": 37.8389,
+    "lon": -87.5868,
+    "osm": ["way-1110575973"],
+    "website": "https://holynameparish.net/",
+    "source": "https://holynameparish.net/mass",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "10:00"
+      }
+    ],
+    "note": "While the church is being restored, Mass is in the Multi-Purpose Room. Afterward the Sunday Masses will be at 8:00 AM, 11:00 AM, 2:00 PM and 5:00 PM.",
+    "confessionSource": "https://holynameparish.net/sacraments"
+  },
+  {
+    "id": "st-augustine-reed",
+    "name": "St. Augustine",
+    "town": "Reed",
+    "region": "Henderson and Madisonville",
+    "address": "16777 State Route 811, Reed, KY 42451",
+    "lat": 37.8544,
+    "lon": -87.3511,
+    "osm": ["way-1110784256"],
+    "website": "https://www.staugustinereed.org/",
+    "source": "https://www.staugustinereed.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-sebree",
+    "name": "St. Michael",
+    "town": "Sebree",
+    "region": "Henderson and Madisonville",
+    "address": "57 Watkins Rd, Sebree, KY 42455",
+    "lat": 37.6077,
+    "lon": -87.5327,
+    "website": "https://smsebree.org/",
+    "source": "https://smsebree.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "Also on Sunday morning; ask the parish for the time.",
+    "confessionSource": "https://smsebree.org/sacraments/"
+  },
+  {
+    "id": "christ-the-king-madisonville-ky",
+    "name": "Christ the King",
+    "town": "Madisonville, KY",
+    "region": "Henderson and Madisonville",
+    "address": "1600 Kingsway Dr, Madisonville, KY 42431",
+    "lat": 37.3705,
+    "lon": -87.4914,
+    "osm": ["way-1105406549"],
+    "website": "https://www.ctkmadisonville.org/",
+    "source": "https://www.ctkmadisonville.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "13:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-earlington",
+    "name": "Immaculate Conception",
+    "town": "Earlington",
+    "region": "Henderson and Madisonville",
+    "address": "112 S Day St, Earlington, KY 42410",
+    "lat": 37.2751,
+    "lon": -87.5093,
+    "osm": ["way-1108418610"],
+    "website": "https://owensborodiocese.org/listing/immaculate-conception-parish-2/",
+    "source": "https://owensborodiocese.org/listing/immaculate-conception-parish-2/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Owensboro’s parish directory"
+  },
+  {
+    "id": "resurrection-dawson-springs",
+    "name": "Resurrection",
+    "town": "Dawson Springs",
+    "region": "Henderson and Madisonville",
+    "address": "530 Industrial Park Rd, Dawson Springs, KY 42408",
+    "lat": 37.181,
+    "lon": -87.6842,
+    "osm": ["way-1108417013"],
+    "website": "https://owensborodiocese.org/listing/resurrection-parish/",
+    "source": "https://owensborodiocese.org/listing/resurrection-parish/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Owensboro’s parish directory"
+  },
+  {
+    "id": "holy-cross-providence-ky",
+    "name": "Holy Cross",
+    "town": "Providence, KY",
+    "region": "Henderson and Madisonville",
+    "address": "731 N Highway 41A, Providence, KY 42431",
+    "lat": 37.4171,
+    "lon": -87.7265,
+    "osm": ["way-1110782398"],
+    "website": "https://owensborodiocese.org/listing/holy-cross-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-ann-morganfield",
+    "name": "St. Ann",
+    "town": "Morganfield",
+    "region": "Henderson and Madisonville",
+    "address": "304 S Church St, Morganfield, KY 42437",
+    "lat": 37.683,
+    "lon": -87.9213,
+    "osm": ["way-1110771925"],
+    "website": "https://owensborodiocese.org/listing/saint-ann-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-st-vincent",
+    "name": "Sacred Heart",
+    "town": "St. Vincent",
+    "region": "Henderson and Madisonville",
+    "address": "674 State Route 141 N, Morganfield, KY 42437",
+    "lat": 37.7082,
+    "lon": -87.8451,
+    "osm": ["way-1105929975"],
+    "website": "https://owensborodiocese.org/listing/sacred-heart-parish-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-peter-of-antioch-waverly-ky",
+    "name": "St. Peter of Antioch",
+    "town": "Waverly, KY",
+    "region": "Henderson and Madisonville",
+    "address": "201 E Market St, Waverly, KY 42462",
+    "lat": 37.7082,
+    "lon": -87.811,
+    "osm": ["way-1105929718"],
+    "website": "https://owensborodiocese.org/listing/saint-peter-of-antioch-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-agnes-uniontown-ky",
+    "name": "St. Agnes",
+    "town": "Uniontown, KY",
+    "region": "Henderson and Madisonville",
+    "address": "504 Mulberry St, Uniontown, KY 42461",
+    "lat": 37.7709,
+    "lon": -87.9328,
+    "osm": ["way-468589424"],
+    "website": "https://www.stagnesuniontown.com/",
+    "source": "https://www.stagnesuniontown.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "On Saturday afternoon; the website gives two different times, so ask the parish."
+  },
+  {
+    "id": "st-ambrose-henshaw",
+    "name": "St. Ambrose",
+    "town": "Henshaw",
+    "region": "Henderson and Madisonville",
+    "address": "5194 State Route 270 W, Morganfield, KY 42437",
+    "lat": 37.6082,
+    "lon": -88.0311,
+    "osm": ["way-1110577828"],
+    "website": "https://www.stambroseparish.org/",
+    "source": "https://www.stambroseparish.org/about/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass on Tuesday, and 30 minutes before or after Mass on Saturday."
+  },
+  {
+    "id": "st-francis-borgia-sturgis",
+    "name": "St. Francis Borgia",
+    "town": "Sturgis",
+    "region": "Henderson and Madisonville",
+    "address": "1306 N Adams St, Sturgis, KY 42459",
+    "lat": 37.5539,
+    "lon": -87.9833,
+    "osm": ["node-13432368872"],
+    "website": "https://www.stfrancisborgiasturgisky.org/",
+    "source": "https://www.stfrancisborgiasturgisky.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-william-marion-ky",
+    "name": "St. William",
+    "town": "Marion, KY",
+    "region": "Henderson and Madisonville",
+    "address": "860 S Main St, Marion, KY 42064",
+    "lat": 37.3191,
+    "lon": -88.0834,
+    "osm": ["way-1105407043"],
+    "website": "https://www.stambroseparish.org/",
+    "source": "https://www.stambroseparish.org/about/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-central-city",
+    "name": "St. Joseph",
+    "town": "Central City",
+    "region": "Henderson and Madisonville",
+    "address": "109 S Third St, Central City, KY 42330",
+    "lat": 37.2942,
+    "lon": -87.1223,
+    "osm": ["way-1105406152"],
+    "website": "https://owensborodiocese.org/listing/saint-joseph-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-bowling-green-ky",
+    "name": "St. Joseph",
+    "town": "Bowling Green, KY",
+    "region": "Bowling Green and Leitchfield",
+    "address": "502 Church Ave, Bowling Green, KY 42101",
+    "lat": 37.0022,
+    "lon": -86.4476,
+    "osm": ["way-1106487101"],
+    "website": "https://www.stjosephbg.org/",
+    "source": "https://www.stjosephbg.org/mass-times-popup",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:15",
+        "end": "17:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-bowling-green-ky",
+    "name": "Holy Spirit",
+    "town": "Bowling Green, KY",
+    "region": "Bowling Green and Leitchfield",
+    "address": "4754 Smallhouse Rd, Bowling Green, KY 42104",
+    "lat": 36.9222,
+    "lon": -86.4382,
+    "osm": ["way-266486757"],
+    "website": "http://holyspiritcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-franklin-ky",
+    "name": "St. Mary",
+    "town": "Franklin, KY",
+    "region": "Bowling Green and Leitchfield",
+    "address": "403 N Main St, Franklin, KY 42134",
+    "lat": 36.7268,
+    "lon": -86.5778,
+    "osm": ["way-1012089566"],
+    "website": "https://owensborodiocese.org/listing/saint-mary-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "christ-the-king-scottsville",
+    "name": "Christ the King",
+    "town": "Scottsville",
+    "region": "Bowling Green and Leitchfield",
+    "address": "298 Bluegrass Dr, Scottsville, KY 42164",
+    "lat": 36.7682,
+    "lon": -86.1761,
+    "osm": ["way-1013731827"],
+    "website": "https://owensborodiocese.org/listing/christ-the-king-parish-scottsville/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-trinity-morgantown",
+    "name": "Holy Trinity",
+    "town": "Morgantown",
+    "region": "Bowling Green and Leitchfield",
+    "address": "766 Logansport Rd, Morgantown, KY 42261",
+    "lat": 37.2329,
+    "lon": -86.6991,
+    "osm": ["way-1106487641"],
+    "website": "https://owensborodiocese.org/listing/holy-trinity-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-russellville",
+    "name": "Sacred Heart",
+    "town": "Russellville",
+    "region": "Bowling Green and Leitchfield",
+    "address": "296 W Sixth St, Russellville, KY 42276",
+    "lat": 36.8429,
+    "lon": -86.8895,
+    "osm": ["way-1106458873"],
+    "website": "https://sacredheartrussellville.org/",
+    "source": "https://sacredheartrussellville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "09:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-sunfish",
+    "name": "St. John the Evangelist",
+    "town": "Sunfish",
+    "region": "Bowling Green and Leitchfield",
+    "address": "430 St John Church Rd, Sunfish, KY 42210",
+    "lat": 37.2738,
+    "lon": -86.3731,
+    "website": "http://stjohnch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-leitchfield",
+    "name": "St. Joseph",
+    "town": "Leitchfield",
+    "region": "Bowling Green and Leitchfield",
+    "address": "204 N Main St, Leitchfield, KY 42754",
+    "lat": 37.4816,
+    "lon": -86.2937,
+    "osm": ["way-657397510"],
+    "website": "http://stjosephch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-leitchfield",
+    "name": "St. Paul",
+    "town": "Leitchfield",
+    "region": "Bowling Green and Leitchfield",
+    "address": "1821 St Paul Rd, Leitchfield, KY 42754",
+    "lat": 37.5505,
+    "lon": -86.1908,
+    "osm": ["way-1110935274"],
+    "website": "http://saintpaulchurchgrayson.com/",
+    "source": "http://saintpaulchurchgrayson.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-elizabeth-of-hungary-clarkson",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Clarkson",
+    "region": "Bowling Green and Leitchfield",
+    "address": "306 Clifty Ave, Clarkson, KY 42726",
+    "lat": 37.497,
+    "lon": -86.2205,
+    "osm": ["way-1106489330"],
+    "website": "http://saintpaulchurchgrayson.com/",
+    "source": "http://saintpaulchurchgrayson.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-augustine-grayson-springs",
+    "name": "St. Augustine",
+    "town": "Grayson Springs",
+    "region": "Bowling Green and Leitchfield",
+    "address": "30 St Augustine Church Rd, Clarkson, KY 42726",
+    "lat": 37.4508,
+    "lon": -86.2314,
+    "osm": ["way-1110570276"],
+    "website": "https://triparishky.org/",
+    "source": "https://triparishky.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-peonia",
+    "name": "St. Anthony",
+    "town": "Peonia",
+    "region": "Bowling Green and Leitchfield",
+    "address": "1256 St Anthony Rd, Clarkson, KY 42726",
+    "lat": 37.415,
+    "lon": -86.2198,
+    "osm": ["way-1110776133"],
+    "website": "https://triparishky.org/",
+    "source": "https://triparishky.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-benedict-wax",
+    "name": "St. Benedict",
+    "town": "Wax",
+    "region": "Bowling Green and Leitchfield",
+    "address": "6874 Wax Rd, Clarkson, KY 42726",
+    "lat": 37.3663,
+    "lon": -86.1165,
+    "osm": ["way-1110939121"],
+    "website": "https://triparishky.org/",
+    "source": "https://triparishky.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-romuald-hardinsburg",
+    "name": "St. Romuald",
+    "town": "Hardinsburg",
+    "region": "Bowling Green and Leitchfield",
+    "address": "394 N Highway 259, Hardinsburg, KY 40143",
+    "lat": 37.7869,
+    "lon": -86.4619,
+    "osm": ["way-1110574159"],
+    "website": "http://stromuald.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-axtel",
+    "name": "St. Anthony",
+    "town": "Axtel",
+    "region": "Bowling Green and Leitchfield",
+    "address": "1654 S Highway 79, Hardinsburg, KY 40143",
+    "lat": 37.6336,
+    "lon": -86.4623,
+    "osm": ["way-1107871436"],
+    "website": "https://stanthonystmary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-woods-mcquady",
+    "name": "St. Mary of the Woods",
+    "town": "McQuady",
+    "region": "Bowling Green and Leitchfield",
+    "address": "4711 S Highway 105, Hardinsburg, KY 40143",
+    "lat": 37.7114,
+    "lon": -86.5212,
+    "osm": ["way-1110768930"],
+    "website": "https://stanthonystmary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-cloverport",
+    "name": "St. Rose of Lima",
+    "town": "Cloverport",
+    "region": "Bowling Green and Leitchfield",
+    "address": "118 Chestnut St, Cloverport, KY 40111",
+    "lat": 37.8361,
+    "lon": -86.6378,
+    "osm": ["way-1107874476"],
+    "website": "https://owensborodiocese.org/listing/saint-rose-of-lima-parish/",
+    "source": "https://owensborodiocese.org/listing/saint-rose-of-lima-parish/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Owensboro’s parish directory"
+  },
+  {
+    "id": "holy-guardian-angels-irvington",
+    "name": "Holy Guardian Angels",
+    "town": "Irvington",
+    "region": "Bowling Green and Leitchfield",
+    "address": "301 W High St, Irvington, KY 40146",
+    "lat": 37.8778,
+    "lon": -86.2863,
+    "osm": ["way-1106489597"],
+    "website": "https://hgacc.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-de-sales-paducah",
+    "name": "St. Francis de Sales",
+    "town": "Paducah",
+    "region": "Paducah and Hopkinsville",
+    "address": "116 S Sixth St, Paducah, KY 42001",
+    "lat": 37.0855,
+    "lon": -88.6004,
+    "osm": ["way-264869329"],
+    "website": "http://www.parishsfds.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "rosary-chapel-paducah",
+    "name": "Rosary Chapel",
+    "town": "Paducah",
+    "region": "Paducah and Hopkinsville",
+    "address": "711 Ohio St, Paducah, KY 42003",
+    "lat": 37.0786,
+    "lon": -88.5984,
+    "osm": ["way-1105930950"],
+    "website": "https://rosarychapel.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-thomas-more-paducah",
+    "name": "St. Thomas More",
+    "town": "Paducah",
+    "region": "Paducah and Hopkinsville",
+    "address": "5645 Blandville Rd, Paducah, KY 42001",
+    "lat": 37.0509,
+    "lon": -88.6763,
+    "osm": ["way-1105935083"],
+    "website": "https://www.stmore.org/",
+    "source": "https://www.stmore.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:40"
+      }
+    ],
+    "note": "There is also Mass on Wednesday at 12:00 PM at Mercy Health Lourdes Hospital."
+  },
+  {
+    "id": "st-john-the-evangelist-paducah",
+    "name": "St. John the Evangelist",
+    "town": "Paducah",
+    "region": "Paducah and Hopkinsville",
+    "address": "6705 Old US Highway 45 S, Paducah, KY 42003",
+    "lat": 36.9662,
+    "lon": -88.6722,
+    "osm": ["way-356328475"],
+    "website": "http://stjohnspaducah.com/",
+    "source": "http://stjohnspaducah.com/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:50"
+      }
+    ]
+  },
+  {
+    "id": "st-pius-x-calvert-city",
+    "name": "St. Pius X",
+    "town": "Calvert City",
+    "region": "Paducah and Hopkinsville",
+    "address": "777 E Fifth Ave, Calvert City, KY 42029",
+    "lat": 37.0242,
+    "lon": -88.3406,
+    "osm": ["way-1108395469"],
+    "website": "http://www.stpiusx.us/",
+    "source": "http://www.stpiusx.us/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "http://www.stpiusx.us/about-us.html"
+  },
+  {
+    "id": "st-anthony-of-padua-grand-rivers",
+    "name": "St. Anthony of Padua",
+    "town": "Grand Rivers",
+    "region": "Paducah and Hopkinsville",
+    "address": "1518 J H O’Bryan Ave, Grand Rivers, KY 42045",
+    "lat": 37.0064,
+    "lon": -88.2375,
+    "osm": ["way-1110568767"],
+    "website": "http://www.stanthonygrandrivers.org/",
+    "source": "http://www.stanthonygrandrivers.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "Memorial Day to Labor Day"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-henry-hardin",
+    "name": "St. Henry",
+    "town": "Hardin",
+    "region": "Paducah and Hopkinsville",
+    "address": "16097 US Highway 68 E, Hardin, KY 42048",
+    "lat": 36.7778,
+    "lon": -88.1551,
+    "osm": ["way-1106454582"],
+    "website": "http://sainthenryparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-leo-murray",
+    "name": "St. Leo",
+    "town": "Murray",
+    "region": "Paducah and Hopkinsville",
+    "address": "401 N 12th St, Murray, KY 42071",
+    "lat": 36.6156,
+    "lon": -88.3152,
+    "osm": ["way-1106451999"],
+    "website": "https://stleoky.org/",
+    "source": "https://stleoky.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-mayfield",
+    "name": "St. Joseph",
+    "town": "Mayfield",
+    "region": "Paducah and Hopkinsville",
+    "address": "702 W Broadway St, Mayfield, KY 42066",
+    "lat": 36.7416,
+    "lon": -88.6434,
+    "osm": ["way-1106449257"],
+    "website": "https://www.stjosephmayfield.com/",
+    "source": "https://www.stjosephmayfield.com/ministries/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-jerome-fancy-farm",
+    "name": "St. Jerome",
+    "town": "Fancy Farm",
+    "region": "Paducah and Hopkinsville",
+    "address": "20 State Route 339 N, Fancy Farm, KY 42039",
+    "lat": 36.7997,
+    "lon": -88.7911,
+    "osm": ["way-1110564115"],
+    "website": "https://www.stjeromefancyfarm.com/",
+    "source": "https://www.stjeromefancyfarm.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "June and July"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "August to May"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-denis-fancy-farm",
+    "name": "St. Denis",
+    "town": "Fancy Farm",
+    "region": "Paducah and Hopkinsville",
+    "address": "2758 Highway 1748 W, Fancy Farm, KY 42039",
+    "lat": 36.7519,
+    "lon": -88.8361,
+    "osm": ["way-1110565157"],
+    "website": "https://owensborodiocese.org/listing/saint-denis-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-charles-bardwell",
+    "name": "St. Charles",
+    "town": "Bardwell",
+    "region": "Paducah and Hopkinsville",
+    "address": "6922 State Route 408, Bardwell, KY 42023",
+    "lat": 36.8555,
+    "lon": -88.868,
+    "osm": ["way-1105936012"],
+    "website": "https://stcharlescatholicchurch.weebly.com/",
+    "source": "https://stcharlescatholicchurch.weebly.com/mass-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-la-center",
+    "name": "St. Mary",
+    "town": "La Center",
+    "region": "Paducah and Hopkinsville",
+    "address": "624 Broadway, La Center, KY 42056",
+    "lat": 37.0799,
+    "lon": -88.9737,
+    "osm": ["way-1110582301"],
+    "website": "https://owensborodiocese.org/listing/saint-mary-parish-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-hickman",
+    "name": "Sacred Heart",
+    "town": "Hickman",
+    "region": "Paducah and Hopkinsville",
+    "address": "411 E Moulton St, Hickman, KY 42050",
+    "lat": 36.5716,
+    "lon": -89.1917,
+    "osm": ["way-1105936832"],
+    "website": "https://owensborodiocese.org/listing/sacred-heart-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-edward-fulton",
+    "name": "St. Edward",
+    "town": "Fulton",
+    "region": "Paducah and Hopkinsville",
+    "address": "504 Eddings St, Fulton, KY 42041",
+    "lat": 36.5079,
+    "lon": -88.8785,
+    "osm": ["way-1106447264"],
+    "website": "https://owensborodiocese.org/listing/saint-edward-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-jude-clinton-ky",
+    "name": "St. Jude",
+    "town": "Clinton, KY",
+    "region": "Paducah and Hopkinsville",
+    "address": "308 Mayfield Rd, Clinton, KY 42031",
+    "lat": 36.665,
+    "lon": -88.9916,
+    "osm": ["way-1108396267"],
+    "website": "https://owensborodiocese.org/listing/saint-jude-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mark-eddyville",
+    "name": "St. Mark",
+    "town": "Eddyville",
+    "region": "Paducah and Hopkinsville",
+    "address": "302 Peachtree Ln, Eddyville, KY 42038",
+    "lat": 37.0912,
+    "lon": -88.0895,
+    "osm": ["way-1108420613"],
+    "website": "https://stmarkeddyville.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-princeton-ky",
+    "name": "St. Paul",
+    "town": "Princeton, KY",
+    "region": "Paducah and Hopkinsville",
+    "address": "813 S Jefferson St, Princeton, KY 42445",
+    "lat": 37.0966,
+    "lon": -87.89,
+    "osm": ["way-1110780860"],
+    "website": "https://stmarkeddyville.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stephen-cadiz-ky",
+    "name": "St. Stephen",
+    "town": "Cadiz, KY",
+    "region": "Paducah and Hopkinsville",
+    "address": "1698 Canton Rd, Cadiz, KY 42211",
+    "lat": 36.8438,
+    "lon": -87.8569,
+    "osm": ["way-1106455531"],
+    "website": "http://ststephencc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-peter-and-paul-hopkinsville",
+    "name": "Ss. Peter and Paul",
+    "town": "Hopkinsville",
+    "region": "Paducah and Hopkinsville",
+    "address": "902 E Ninth St, Hopkinsville, KY 42240",
+    "lat": 36.8621,
+    "lon": -87.4809,
+    "osm": ["way-1106457821"],
+    "website": "https://www.stsppchurch.org/",
+    "source": "https://www.stsppchurch.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-guthrie",
+    "name": "St. Francis of Assisi",
+    "town": "Guthrie",
+    "region": "Paducah and Hopkinsville",
+    "address": "7600 Russellville Rd, Guthrie, KY 42234",
+    "lat": 36.6681,
+    "lon": -87.163,
+    "osm": ["way-1110938126"],
+    "website": "https://www.stfrancisky.org/",
+    "source": "https://www.stfrancisky.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass."
+  },
+  {
+    "id": "st-michael-the-archangel-oak-grove",
+    "name": "St. Michael the Archangel",
+    "town": "Oak Grove",
+    "region": "Paducah and Hopkinsville",
+    "address": "448 State Line Rd, Oak Grove, KY 42262",
+    "lat": 36.6415,
+    "lon": -87.4273,
+    "osm": ["way-1108038033"],
+    "website": "https://owensborodiocese.org/listing/saint-michael-the-archangel-parish/",
+    "noTimes": "nosite"
+  }
+]

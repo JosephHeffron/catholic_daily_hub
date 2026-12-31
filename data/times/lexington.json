@@ -1,0 +1,3078 @@
+[
+  {
+    "id": "cathedral-of-christ-the-king-lexington-ky",
+    "name": "Cathedral of Christ the King",
+    "town": "Lexington, KY",
+    "region": "Lexington and Frankfort",
+    "address": "299 Colony Blvd, Lexington, KY 40502",
+    "lat": 38.0223,
+    "lon": -84.4881,
+    "osm": ["way-401830842"],
+    "website": "http://www.cathedralctk.org/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "16:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:45",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "17:00"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "holy-spirit-parish-uk-newman-center-lexington-ky",
+    "name": "Holy Spirit Parish (UK Newman Center)",
+    "town": "Lexington, KY",
+    "region": "Lexington and Frankfort",
+    "address": "320 Rose Ln, Lexington, KY 40508",
+    "lat": 38.0361,
+    "lon": -84.5,
+    "osm": ["way-160705910"],
+    "website": "http://www.uknewman.com/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "12:10",
+        "vigil": true,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:00",
+        "end": "11:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:00",
+        "end": "11:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "11:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:00",
+        "end": "11:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:30",
+        "end": "19:15",
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "mary-queen-of-the-holy-rosary-lexington-ky",
+    "name": "Mary Queen of the Holy Rosary",
+    "town": "Lexington, KY",
+    "region": "Lexington and Frankfort",
+    "address": "601 Hill N Dale Rd, Lexington, KY 40503",
+    "lat": 38.0146,
+    "lon": -84.5372,
+    "osm": ["way-399003359"],
+    "website": "https://www.mqhr.org/",
+    "source": "https://www.mqhr.org/mass-times-at-mary-queen",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:20",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:00",
+        "end": "12:45"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.mqhr.org/"
+  },
+  {
+    "id": "pax-christi-lexington-ky",
+    "name": "Pax Christi",
+    "town": "Lexington, KY",
+    "region": "Lexington and Frankfort",
+    "address": "4001 Victoria Way, Lexington, KY 40515",
+    "lat": 37.9728,
+    "lon": -84.5241,
+    "osm": ["way-1102476842"],
+    "website": "https://paxchristilex.org/",
+    "source": "https://paxchristilex.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-ann-seton-lexington-ky",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Lexington, KY",
+    "region": "Lexington and Frankfort",
+    "address": "1730 Summerhill Dr, Lexington, KY 40515",
+    "lat": 37.9682,
+    "lon": -84.46,
+    "osm": ["way-403961905"],
+    "website": "http://www.setonchurch.com/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-paul-lexington-ky",
+    "name": "St. Paul",
+    "town": "Lexington, KY",
+    "region": "Lexington and Frankfort",
+    "address": "501 W Short St, Lexington, KY 40507",
+    "lat": 38.0504,
+    "lon": -84.5,
+    "osm": ["node-10091193993"],
+    "website": "http://saintpaul.cdlex.org/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:45",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-peter-lexington-ky",
+    "name": "St. Peter",
+    "town": "Lexington, KY",
+    "region": "Lexington and Frankfort",
+    "address": "145 Barr St, Lexington, KY 40507",
+    "lat": 38.0468,
+    "lon": -84.4948,
+    "osm": ["way-161592638"],
+    "website": "https://www.stpeterlex.org/",
+    "source": "https://www.stpeterlex.org/about-us/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "11:50"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:50"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-claver-lexington-ky",
+    "name": "St. Peter Claver",
+    "town": "Lexington, KY",
+    "region": "Lexington and Frankfort",
+    "address": "485 W Fourth St, Lexington, KY 40508",
+    "lat": 38.0562,
+    "lon": -84.4962,
+    "website": "https://spclex.org/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "note": "Congolese community"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15",
+        "note": "first, second and third Saturdays"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "good-shepherd-frankfort-ky",
+    "name": "Good Shepherd",
+    "town": "Frankfort, KY",
+    "region": "Lexington and Frankfort",
+    "address": "72 Shepherd Way, Frankfort, KY 40601",
+    "lat": 38.1891,
+    "lon": -84.8168,
+    "osm": ["way-1103340562"],
+    "website": "https://www.frankfortgoodshepherd.org/",
+    "source": "https://www.frankfortgoodshepherd.org/sacraments",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "ss-francis-and-john-georgetown-ky",
+    "name": "Ss. Francis and John",
+    "town": "Georgetown, KY",
+    "region": "Lexington and Frankfort",
+    "address": "800 Cincinnati Rd, Georgetown, KY 40324",
+    "lat": 38.209,
+    "lon": -84.5509,
+    "osm": ["way-1103706932"],
+    "website": "http://ssfrancisjohn.org/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-francis-de-sales-white-sulphur",
+    "name": "St. Francis de Sales",
+    "town": "White Sulphur",
+    "region": "Lexington and Frankfort",
+    "address": "4086 Frankfort Rd, Georgetown, KY 40324",
+    "lat": 38.2076,
+    "lon": -84.6971,
+    "osm": ["way-679901237"],
+    "website": "http://ssfrancisjohn.org/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026",
+    "note": "The Latin Masses are those of the Regina Pacis Community; call (859) 268-5159 for its daily Masses."
+  },
+  {
+    "id": "st-leo-versailles-ky",
+    "name": "St. Leo",
+    "town": "Versailles, KY",
+    "region": "Lexington and Frankfort",
+    "address": "295 Huntertown Rd, Versailles, KY 40383",
+    "lat": 38.0444,
+    "lon": -84.7174,
+    "osm": ["way-1102755645"],
+    "website": "http://saintleoparishky.org/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-luke-nicholasville",
+    "name": "St. Luke",
+    "town": "Nicholasville",
+    "region": "Lexington and Frankfort",
+    "address": "304 S Main St, Nicholasville, KY 40356",
+    "lat": 37.8771,
+    "lon": -84.5742,
+    "osm": ["way-1104208285"],
+    "website": "https://www.stlukenicholasville.org/",
+    "source": "https://www.stlukenicholasville.org/mass-times-readings",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "annunciation-paris",
+    "name": "Annunciation",
+    "town": "Paris",
+    "region": "Lexington and Frankfort",
+    "address": "1007 Main St, Paris, KY 40361",
+    "lat": 38.2081,
+    "lon": -84.2536,
+    "osm": ["way-1103972161"],
+    "website": "https://www.annunciationparisky.org/",
+    "source": "https://www.annunciationparisky.org/our-parish/weekly-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:45",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "09:15",
+        "end": "10:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-guadalupe-carlisle-ky",
+    "name": "Our Lady of Guadalupe",
+    "town": "Carlisle, KY",
+    "region": "Lexington and Frankfort",
+    "address": "617 E Main St, Carlisle, KY 40311",
+    "lat": 38.3129,
+    "lon": -84.022,
+    "osm": ["way-1103973266"],
+    "website": "https://www.annunciationparisky.org/",
+    "source": "https://www.annunciationparisky.org/our-parish/weekly-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-winchester-ky",
+    "name": "St. Joseph",
+    "town": "Winchester, KY",
+    "region": "Lexington and Frankfort",
+    "address": "248 S Main St, Winchester, KY 40391",
+    "lat": 37.9888,
+    "lon": -84.1794,
+    "osm": ["way-1104201438"],
+    "website": "https://stjosephwinchester.com/",
+    "source": "https://stjosephwinchester.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-mount-sterling",
+    "name": "St. Patrick",
+    "town": "Mount Sterling",
+    "region": "Lexington and Frankfort",
+    "address": "139 W Main St, Mount Sterling, KY 40353",
+    "lat": 38.056,
+    "lon": -83.944,
+    "osm": ["way-1104156410"],
+    "website": "https://www.stpatrickmtsterling.com/",
+    "source": "https://www.stpatrickmtsterling.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "at the church on the first Wednesday, otherwise at the St. Joseph hospital chapel"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:00",
+        "note": "most weeks"
+      }
+    ]
+  },
+  {
+    "id": "st-lawrence-lawrenceburg-ky",
+    "name": "St. Lawrence",
+    "town": "Lawrenceburg, KY",
+    "region": "Lexington and Frankfort",
+    "address": "120 N Gatewood Ave, Lawrenceburg, KY 40342",
+    "lat": 38.038,
+    "lon": -84.8915,
+    "osm": ["way-1102755964"],
+    "website": "https://www.saintlawrencecatholicchurch.org/",
+    "source": "https://www.saintlawrencecatholicchurch.org/masstimesandofficehours",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:45",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-harrodsburg",
+    "name": "St. Andrew",
+    "town": "Harrodsburg",
+    "region": "Lexington and Frankfort",
+    "address": "1125 Danville Rd, Harrodsburg, KY 40330",
+    "lat": 37.7352,
+    "lon": -84.8352,
+    "osm": ["way-1103341234"],
+    "website": "https://www.harrodsburgcatholic.com/",
+    "source": "https://www.harrodsburgcatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "The website also lists Monday at 4:00 PM; the diocese’s directory says that is a Communion service."
+  },
+  {
+    "id": "st-mary-perryville",
+    "name": "St. Mary",
+    "town": "Perryville",
+    "region": "Lexington and Frankfort",
+    "address": "307 S Buell St, Perryville, KY 40468",
+    "lat": 37.649,
+    "lon": -84.9519,
+    "osm": ["way-1103706345"],
+    "website": "https://www.harrodsburgcatholic.com/",
+    "source": "https://www.harrodsburgcatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ss-peter-and-paul-danville-ky",
+    "name": "Ss. Peter and Paul",
+    "town": "Danville, KY",
+    "region": "Richmond and Somerset",
+    "address": "117 W Main St, Danville, KY 40422",
+    "lat": 37.6458,
+    "lon": -84.771,
+    "osm": ["way-338924047"],
+    "website": "https://ssppdanville.org/",
+    "source": "https://ssppdanville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-william-lancaster-ky",
+    "name": "St. William",
+    "town": "Lancaster, KY",
+    "region": "Richmond and Somerset",
+    "address": "224 Lexington St, Lancaster, KY 40444",
+    "lat": 37.6233,
+    "lon": -84.578,
+    "osm": ["way-1103343678"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first and third Sundays"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-sylvester-ottenheim",
+    "name": "St. Sylvester",
+    "town": "Ottenheim",
+    "region": "Richmond and Somerset",
+    "address": "100 Highway 1948, Waynesburg, KY 40489",
+    "lat": 37.4214,
+    "lon": -84.5967,
+    "osm": ["way-1104209565"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-mark-richmond-ky",
+    "name": "St. Mark",
+    "town": "Richmond, KY",
+    "region": "Richmond and Somerset",
+    "address": "608 W Main St, Richmond, KY 40475",
+    "lat": 37.75,
+    "lon": -84.3006,
+    "osm": ["way-1104205360"],
+    "website": "http://www.saintmarkcatholicchurch.net/",
+    "source": "http://www.saintmarkcatholicchurch.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "at the EKU Newman Center, school year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "17:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-clare-berea-ky",
+    "name": "St. Clare",
+    "town": "Berea, KY",
+    "region": "Richmond and Somerset",
+    "address": "622 Chestnut St, Berea, KY 40403",
+    "lat": 37.5681,
+    "lon": -84.3036,
+    "osm": ["way-1104205523"],
+    "website": "https://stclareberea.com/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "first Friday, at Danforth Chapel, Berea College"
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:30",
+        "end": "18:55"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-paul-mckee",
+    "name": "St. Paul",
+    "town": "McKee",
+    "region": "Richmond and Somerset",
+    "address": "469 N Main St, McKee, KY 40447",
+    "lat": 37.4299,
+    "lon": -84.0028,
+    "osm": ["way-743095555"],
+    "website": "https://stpaulmckee.com/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "second and fourth Wednesdays"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "our-lady-of-mount-vernon-mount-vernon-ky",
+    "name": "Our Lady of Mount Vernon",
+    "town": "Mount Vernon, KY",
+    "region": "Richmond and Somerset",
+    "address": "55 Crawford Ln, Mount Vernon, KY 40456",
+    "lat": 37.3597,
+    "lon": -84.342,
+    "osm": ["way-1103344439"],
+    "website": "https://cdlex.org/our-lady-of-mount-vernon/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:30"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-elizabeth-of-hungary-ravenna-ky",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Ravenna, KY",
+    "region": "Richmond and Somerset",
+    "address": "322 Fifth St, Ravenna, KY 40472",
+    "lat": 37.686,
+    "lon": -83.9504,
+    "osm": ["way-1104206815"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "our-lady-of-the-mountains-stanton",
+    "name": "Our Lady of the Mountains",
+    "town": "Stanton",
+    "region": "Richmond and Somerset",
+    "address": "1093 E College Ave, Stanton, KY 40380",
+    "lat": 37.8441,
+    "lon": -83.8374,
+    "osm": ["way-1062760812"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "16:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-mildred-somerset-ky",
+    "name": "St. Mildred",
+    "town": "Somerset, KY",
+    "region": "Richmond and Somerset",
+    "address": "203 S Central Ave, Somerset, KY 42501",
+    "lat": 37.0885,
+    "lon": -84.5996,
+    "osm": ["way-1103704363"],
+    "website": "https://www.saintmildred.com/",
+    "source": "https://www.saintmildred.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:45",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "good-shepherd-whitley-city",
+    "name": "Good Shepherd",
+    "town": "Whitley City",
+    "region": "Richmond and Somerset",
+    "address": "130 N Main St, Whitley City, KY 42653",
+    "lat": 36.7281,
+    "lon": -84.4706,
+    "website": "http://www.good-shepherd.org/ministries/whitley-city-kentucky-mission",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:00",
+        "vigil": false,
+        "note": "first and third Wednesdays"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-peter-monticello-ky",
+    "name": "St. Peter",
+    "town": "Monticello, KY",
+    "region": "Richmond and Somerset",
+    "address": "1139 Highway 3106, Monticello, KY 42633",
+    "lat": 36.8655,
+    "lon": -84.8269,
+    "osm": ["way-1104208956"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:40"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-william-london-ky",
+    "name": "St. William",
+    "town": "London, KY",
+    "region": "Richmond and Somerset",
+    "address": "521 W Fifth St, London, KY 40741",
+    "lat": 37.1269,
+    "lon": -84.0871,
+    "osm": ["way-1103699129"],
+    "website": "https://stwilliamlondon.com/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "St. Joseph hospital chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-ann-manchester",
+    "name": "St. Ann",
+    "town": "Manchester",
+    "region": "Richmond and Somerset",
+    "address": "222 Town Branch Rd, Manchester, KY 40962",
+    "lat": 37.1507,
+    "lon": -83.7701,
+    "osm": ["way-1103700748"],
+    "website": "https://stwilliamlondon.com/saint-ann",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "07:55"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "sacred-heart-corbin",
+    "name": "Sacred Heart",
+    "town": "Corbin",
+    "region": "Richmond and Somerset",
+    "address": "703 Master St, Corbin, KY 40701",
+    "lat": 36.9526,
+    "lon": -84.0874,
+    "osm": ["way-1103700367"],
+    "website": "http://corbin.cdlex.org/",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "09:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-gregory-barbourville",
+    "name": "St. Gregory",
+    "town": "Barbourville",
+    "region": "Richmond and Somerset",
+    "address": "329 Sycamore Dr, Barbourville, KY 40906",
+    "lat": 36.8689,
+    "lon": -83.8939,
+    "osm": ["way-1104212173"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "our-lady-of-perpetual-help-williamsburg-ky",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Williamsburg, KY",
+    "region": "Richmond and Somerset",
+    "address": "76 W Sycamore St, Williamsburg, KY 40769",
+    "lat": 36.7401,
+    "lon": -84.1638,
+    "osm": ["way-1104205152"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-boniface-jellico-tn",
+    "name": "St. Boniface",
+    "town": "Jellico, TN",
+    "region": "Richmond and Somerset",
+    "address": "98 Catholic Ave, Jellico, TN 37762",
+    "lat": 36.5878,
+    "lon": -84.1269,
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:45",
+        "end": "17:00"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026",
+    "note": "Just over the state line; it belongs to the Diocese of Lexington."
+  },
+  {
+    "id": "st-julian-middlesboro",
+    "name": "St. Julian",
+    "town": "Middlesboro",
+    "region": "Richmond and Somerset",
+    "address": "118 E Chester Ave, Middlesboro, KY 40965",
+    "lat": 36.606,
+    "lon": -83.7125,
+    "osm": ["way-1103702454"],
+    "website": "https://www.stjuliancatholicchurch.com/",
+    "source": "https://www.stjuliancatholicchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:15",
+        "end": "17:45"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-pineville",
+    "name": "St. Anthony",
+    "town": "Pineville",
+    "region": "Richmond and Somerset",
+    "address": "209 Virginia Ave, Pineville, KY 40977",
+    "lat": 36.7631,
+    "lon": -83.6976,
+    "osm": ["way-1103701615"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "holy-family-ashland-ky",
+    "name": "Holy Family",
+    "town": "Ashland, KY",
+    "region": "Ashland and Pikeville",
+    "address": "900 Winchester Ave, Ashland, KY 41101",
+    "lat": 38.4826,
+    "lon": -82.6474,
+    "osm": ["way-1104135330"],
+    "website": "https://hfchurchashland.weebly.com/",
+    "source": "https://hfchurchashland.weebly.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-lawrence-greenup",
+    "name": "St. Lawrence",
+    "town": "Greenup",
+    "region": "Ashland and Pikeville",
+    "address": "500 Laurel St, Greenup, KY 41144",
+    "lat": 38.5758,
+    "lon": -82.8374,
+    "osm": ["way-1103976606"],
+    "website": "https://hfchurchashland.weebly.com/",
+    "source": "https://hfchurchashland.weebly.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ss-john-and-elizabeth-grayson",
+    "name": "Ss. John and Elizabeth",
+    "town": "Grayson",
+    "region": "Ashland and Pikeville",
+    "address": "799 State Highway 1947, Grayson, KY 41143",
+    "lat": 38.3439,
+    "lon": -82.9555,
+    "osm": ["way-763500499"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "language": "Spanish",
+        "note": "second and fourth Saturdays"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:10",
+        "end": "11:25"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-jude-louisa",
+    "name": "St. Jude",
+    "town": "Louisa",
+    "region": "Ashland and Pikeville",
+    "address": "1121 Meadowbrook Ln, Louisa, KY 41230",
+    "lat": 38.0939,
+    "lon": -82.6017,
+    "osm": ["way-438225925"],
+    "website": "https://cdlex.org/st-jude-catholic-parish/",
+    "source": "https://cdlex.org/st-jude-catholic-parish/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "10:45"
+      }
+    ]
+  },
+  {
+    "id": "prince-of-peace-west-liberty",
+    "name": "Prince of Peace",
+    "town": "West Liberty",
+    "region": "Ashland and Pikeville",
+    "address": "163 Pine Acres Dr, West Liberty, KY 41472",
+    "lat": 37.9205,
+    "lon": -83.2421,
+    "osm": ["way-1104147920"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:10",
+        "end": "08:35"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:20"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "jesus-our-savior-morehead",
+    "name": "Jesus Our Savior",
+    "town": "Morehead",
+    "region": "Ashland and Pikeville",
+    "address": "315 Battson Oates Dr, Morehead, KY 40351",
+    "lat": 38.1852,
+    "lon": -83.4364,
+    "osm": ["way-302930510"],
+    "website": "https://cdlex.org/jesus-our-savior-parish/",
+    "source": "https://cdlex.org/jesus-our-savior-parish/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "in English and Spanish on the third Sunday"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "except the third Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "St. Claire hospital chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:00",
+        "end": "12:05"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "note": "third Wednesday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:40"
+      }
+    ]
+  },
+  {
+    "id": "st-julie-owingsville",
+    "name": "St. Julie",
+    "town": "Owingsville",
+    "region": "Ashland and Pikeville",
+    "address": "77 E Main St, Owingsville, KY 40360",
+    "lat": 38.145,
+    "lon": -83.7626,
+    "osm": ["way-1103974865"],
+    "website": "https://cdlex.org/jesus-our-savior-parish/",
+    "source": "https://cdlex.org/jesus-our-savior-parish/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-paintsville",
+    "name": "St. Michael",
+    "town": "Paintsville",
+    "region": "Ashland and Pikeville",
+    "address": "720 Washington Ave, Paintsville, KY 41240",
+    "lat": 37.8116,
+    "lon": -82.8002,
+    "osm": ["way-1104145790"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:45",
+        "end": "17:15"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-martha-prestonsburg",
+    "name": "St. Martha",
+    "town": "Prestonsburg",
+    "region": "Ashland and Pikeville",
+    "address": "60 Martha Vineyard, Prestonsburg, KY 41653",
+    "lat": 37.663,
+    "lon": -82.7329,
+    "osm": ["way-1104143600"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-luke-salyersville",
+    "name": "St. Luke",
+    "town": "Salyersville",
+    "region": "Ashland and Pikeville",
+    "address": "1282 Parkway Dr, Salyersville, KY 41465",
+    "lat": 37.7422,
+    "lon": -83.0513,
+    "osm": ["way-1104207657"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-francis-of-assisi-pikeville",
+    "name": "St. Francis of Assisi",
+    "town": "Pikeville",
+    "region": "Ashland and Pikeville",
+    "address": "137 Bryan St, Pikeville, KY 41501",
+    "lat": 37.4991,
+    "lon": -82.5339,
+    "osm": ["way-1104141301"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-george-jenkins",
+    "name": "St. George",
+    "town": "Jenkins",
+    "region": "Ashland and Pikeville",
+    "address": "22 Dotty Ln, Jenkins, KY 41537",
+    "lat": 37.1733,
+    "lon": -82.633,
+    "osm": ["way-1104206993"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:10"
+      },
+      {
+        "day": "Monday",
+        "start": "17:40"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:40"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:40"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:40"
+      },
+      {
+        "day": "Friday",
+        "start": "17:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:40"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "mother-of-good-counsel-hazard",
+    "name": "Mother of Good Counsel",
+    "town": "Hazard",
+    "region": "Ashland and Pikeville",
+    "address": "329 Poplar St, Hazard, KY 41701",
+    "lat": 37.2521,
+    "lon": -83.1902,
+    "osm": ["way-1104150727"],
+    "website": "https://mgccc.org/",
+    "source": "https://mgccc.org/liturgy-sacraments/masstimes/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass or on request."
+  },
+  {
+    "id": "holy-cross-jackson-ky",
+    "name": "Holy Cross",
+    "town": "Jackson, KY",
+    "region": "Ashland and Pikeville",
+    "address": "51 Brewers Dr, Jackson, KY 41339",
+    "lat": 37.558,
+    "lon": -83.387,
+    "osm": ["way-287411932"],
+    "website": "https://www.holycrossjackson.org/",
+    "source": "https://www.holycrossjackson.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "good-shepherd-campton",
+    "name": "Good Shepherd",
+    "town": "Campton",
+    "region": "Ashland and Pikeville",
+    "address": "532 Main St, Campton, KY 41301",
+    "lat": 37.7349,
+    "lon": -83.5433,
+    "osm": ["way-1104204385"],
+    "website": "https://www.catholicchurchofthegoodshepherd.org/",
+    "source": "https://www.catholicchurchofthegoodshepherd.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before or after Mass, on request."
+  },
+  {
+    "id": "queen-of-all-saints-beattyville",
+    "name": "Queen of All Saints",
+    "town": "Beattyville",
+    "region": "Ashland and Pikeville",
+    "address": "90 Railroad St, Beattyville, KY 41311",
+    "lat": 37.574,
+    "lon": -83.7131,
+    "osm": ["way-477553482"],
+    "website": "https://qasbeattyville.org/",
+    "source": "https://qasbeattyville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-booneville",
+    "name": "Holy Family",
+    "town": "Booneville",
+    "region": "Ashland and Pikeville",
+    "address": "1439 Highway 11 S, Booneville, KY 41314",
+    "lat": 37.4588,
+    "lon": -83.6859,
+    "osm": ["way-1104206045"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "note": "first Saturday"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "holy-trinity-harlan",
+    "name": "Holy Trinity",
+    "town": "Harlan",
+    "region": "Ashland and Pikeville",
+    "address": "2536 S US Highway 421, Harlan, KY 40831",
+    "lat": 36.8254,
+    "lon": -83.3209,
+    "osm": ["way-1104153993"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:30"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "st-stephen-cumberland",
+    "name": "St. Stephen",
+    "town": "Cumberland",
+    "region": "Ashland and Pikeville",
+    "address": "304 Central St, Cumberland, KY 40823",
+    "lat": 36.976,
+    "lon": -82.9875,
+    "osm": ["way-1104152588"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "directory": "Diocese of Lexington’s directory of December 2026"
+  },
+  {
+    "id": "resurrection-lynch",
+    "name": "Resurrection",
+    "town": "Lynch",
+    "region": "Ashland and Pikeville",
+    "address": "200 Church St, Lynch, KY 40855",
+    "lat": 36.9656,
+    "lon": -82.9124,
+    "osm": ["way-1104206530"],
+    "website": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "source": "https://cdlex.org/wp-content/uploads/2026/12/Directory-2026.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Lexington’s directory of December 2026",
+    "confessionNote": "After Mass."
+  }
+]

@@ -5,6 +5,7 @@ const pages = [
   '/',
   '/parishes',
   '/parishes/times',
+  '/parishes/times/ohio',
   '/widgets',
   '/calendar/2026/12/25',
   '/calendar/2026/12/13',

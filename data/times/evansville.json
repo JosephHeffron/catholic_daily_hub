@@ -1,0 +1,3179 @@
+[
+  {
+    "id": "st-benedict-cathedral-evansville",
+    "name": "St. Benedict Cathedral",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "1328 Lincoln Ave, Evansville, IN 47714",
+    "lat": 37.97,
+    "lon": -87.5404,
+    "osm": ["way-45287723"],
+    "website": "https://www.saintbenedictcathedral.org/",
+    "source": "https://www.saintbenedictcathedral.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "17:40"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "08:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-st-anthony-evansville",
+    "name": "All Saints, St. Anthony",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "704 N 1st Ave, Evansville, IN 47710",
+    "lat": 37.9841,
+    "lon": -87.575,
+    "osm": ["way-1469314462"],
+    "website": "https://www.allsaintsevansville.org/",
+    "source": "https://www.allsaintsevansville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "in the Parish Center chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "in the Parish Center chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "in the Parish Center chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "in the Parish Center chapel"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-st-joseph-evansville",
+    "name": "All Saints, St. Joseph",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "600 E Virginia St, Evansville, IN 47711",
+    "lat": 37.9819,
+    "lon": -87.5566,
+    "osm": ["way-238501077"],
+    "website": "https://www.allsaintsevansville.org/",
+    "source": "https://www.allsaintsevansville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "annunciation-christ-the-king-evansville",
+    "name": "Annunciation, Christ the King",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "3010 E Chandler Ave, Evansville, IN 47714",
+    "lat": 37.9652,
+    "lon": -87.5134,
+    "website": "https://www.annunciationevv.org/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Thursday"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "annunciation-holy-spirit-evansville",
+    "name": "Annunciation, Holy Spirit",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "1800 Lodge Ave, Evansville, IN 47714",
+    "lat": 37.9526,
+    "lon": -87.5388,
+    "osm": ["way-45287696"],
+    "website": "https://www.annunciationevv.org/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Haitian Creole"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "corpus-christi-evansville",
+    "name": "Corpus Christi",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "5528 Hogue Rd, Evansville, IN 47712",
+    "lat": 37.9838,
+    "lon": -87.6422,
+    "osm": ["way-1469314472"],
+    "website": "https://corpuschristievansville.org/",
+    "source": "https://corpuschristievansville.org/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "good-shepherd-evansville",
+    "name": "Good Shepherd",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "2301 N Stockwell Rd, Evansville, IN 47715",
+    "lat": 37.9975,
+    "lon": -87.5016,
+    "website": "https://gsparish.org/",
+    "source": "https://gsparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:40",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:40",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:40",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "third Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:40"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:20"
+      }
+    ]
+  },
+  {
+    "id": "holy-redeemer-evansville",
+    "name": "Holy Redeemer",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "918 W Mill Rd, Evansville, IN 47710",
+    "lat": 38.0214,
+    "lon": -87.5763,
+    "osm": ["relation-18013451"],
+    "website": "https://www.holyredeemerchurch.org/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "8:00 AM in summer"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "holy-rosary-evansville",
+    "name": "Holy Rosary",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "1301 S Green River Rd, Evansville, IN 47715",
+    "lat": 37.9584,
+    "lon": -87.4928,
+    "osm": ["way-45287693"],
+    "website": "https://www.hrparish.org/",
+    "source": "https://www.hrparish.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "resurrection-evansville",
+    "name": "Resurrection",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "5301 New Harmony Rd, Evansville, IN 47720",
+    "lat": 38.0168,
+    "lon": -87.6385,
+    "website": "https://www.resurrectionevv.com/",
+    "source": "https://www.resurrectionevv.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface-evansville",
+    "name": "St. Boniface",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "418 N Wabash Ave, Evansville, IN 47712",
+    "lat": 37.9817,
+    "lon": -87.594,
+    "osm": ["way-1469314474"],
+    "website": "https://www.saintbonifaceparish.org/",
+    "source": "https://www.saintbonifaceparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the Grotto"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "note": "in the Grotto"
+      }
+    ],
+    "confessionSource": "https://www.saintbonifaceparish.org/sacraments"
+  },
+  {
+    "id": "st-agnes-evansville",
+    "name": "St. Agnes",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "1600 Glendale Ave, Evansville, IN 47712",
+    "lat": 37.9595,
+    "lon": -87.6163,
+    "osm": ["way-1469314473"],
+    "website": "https://www.saintbonifaceparish.org/",
+    "source": "https://www.saintbonifaceparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.saintbonifaceparish.org/sacraments"
+  },
+  {
+    "id": "sacred-heart-evansville",
+    "name": "Sacred Heart",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "2701 W Franklin St, Evansville, IN 47712",
+    "lat": 37.981,
+    "lon": -87.6049,
+    "osm": ["way-1378963469"],
+    "website": "https://www.saintbonifaceparish.org/",
+    "source": "https://www.saintbonifaceparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Monday",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00"
+      }
+    ],
+    "confessionSource": "https://www.saintbonifaceparish.org/sacraments"
+  },
+  {
+    "id": "sts-mary-and-john-st-mary-evansville",
+    "name": "Sts. Mary and John, St. Mary",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "613 Cherry St, Evansville, IN 47713",
+    "lat": 37.9694,
+    "lon": -87.566,
+    "osm": ["way-45290782"],
+    "website": "https://stsmaryandjohnparish.org/",
+    "source": "https://stsmaryandjohnparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "09:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "15:15",
+        "end": "15:45"
+      },
+      {
+        "day": "Monday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-evansville",
+    "name": "St. Joseph",
+    "town": "Evansville",
+    "region": "Evansville",
+    "address": "6202 W St Joseph Rd, Evansville, IN 47720",
+    "lat": 38.066,
+    "lon": -87.648,
+    "osm": ["way-1350025766"],
+    "website": "https://www.stjoeco.org/",
+    "source": "https://www.stjoeco.org/church-home",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "note": "In St. Joseph, northwest of the city."
+  },
+  {
+    "id": "st-wendel",
+    "name": "St. Wendel",
+    "town": "St. Wendel",
+    "region": "Evansville",
+    "address": "10542 W Boonville New Harmony Rd, Evansville, IN 47720",
+    "lat": 38.1065,
+    "lon": -87.6963,
+    "osm": ["way-350968947"],
+    "website": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "st-john-the-evangelist-daylight",
+    "name": "St. John the Evangelist",
+    "town": "Daylight",
+    "region": "Evansville",
+    "address": "5301 Daylight Dr, Evansville, IN 47725",
+    "lat": 38.0909,
+    "lon": -87.4852,
+    "website": "https://www.catholicdaylight.org/",
+    "source": "https://www.catholicdaylight.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "06:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:15"
+      },
+      {
+        "day": "Monday",
+        "start": "11:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:15"
+      },
+      {
+        "day": "Friday",
+        "start": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:15",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-newburgh",
+    "name": "St. John the Baptist",
+    "town": "Newburgh",
+    "region": "Evansville",
+    "address": "625 Frame Rd, Newburgh, IN 47630",
+    "lat": 37.9504,
+    "lon": -87.4131,
+    "website": "https://www.sjbnewburgh.org/",
+    "source": "https://www.sjbnewburgh.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "06:30",
+        "end": "06:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "06:30",
+        "end": "06:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "06:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:15",
+        "end": "08:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-clement-boonville",
+    "name": "St. Clement",
+    "town": "Boonville",
+    "region": "Evansville",
+    "address": "422 E Sycamore St, Boonville, IN 47601",
+    "lat": 38.051,
+    "lon": -87.2701,
+    "website": "http://www.stclementparish.weconnect.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "st-rupert-red-brush",
+    "name": "St. Rupert",
+    "town": "Red Brush",
+    "region": "Evansville",
+    "address": "1244 W Red Brush Rd, Newburgh, IN 47630",
+    "lat": 37.9389,
+    "lon": -87.2729,
+    "osm": ["way-1361201499"],
+    "website": "http://www.stclementparish.weconnect.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "st-matthew-mount-vernon-in",
+    "name": "St. Matthew",
+    "town": "Mount Vernon, IN",
+    "region": "Evansville",
+    "address": "421 Mulberry St, Mount Vernon, IN 47620",
+    "lat": 37.933,
+    "lon": -87.8934,
+    "osm": ["node-4643055337"],
+    "website": "https://www.stmatthewparish.us/",
+    "source": "https://www.stmatthewparish.us/mass-schedule.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Mass on Saturday and Tuesday."
+  },
+  {
+    "id": "st-philip",
+    "name": "St. Philip",
+    "town": "St. Philip",
+    "region": "Evansville",
+    "address": "3500 St Philip Rd S, Mount Vernon, IN 47620",
+    "lat": 37.9852,
+    "lon": -87.7171,
+    "osm": ["way-350968277"],
+    "website": "https://saintphilipchurch.net/",
+    "source": "https://saintphilipchurch.net/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:15",
+        "end": "09:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:45"
+      }
+    ],
+    "confessionSource": "https://saintphilipchurch.net/confession"
+  },
+  {
+    "id": "st-francis-xavier-poseyville",
+    "name": "St. Francis Xavier",
+    "town": "Poseyville",
+    "region": "Evansville",
+    "address": "10 N St Francis Ave, Poseyville, IN 47633",
+    "lat": 38.1699,
+    "lon": -87.7808,
+    "osm": ["way-352626738"],
+    "website": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "st-james-haubstadt",
+    "name": "St. James",
+    "town": "Haubstadt",
+    "region": "Evansville",
+    "address": "12300 S 50 W, Haubstadt, IN 47639",
+    "lat": 38.1766,
+    "lon": -87.5773,
+    "website": "https://www.stjameshaubstadt.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "sts-peter-and-paul-haubstadt",
+    "name": "Sts. Peter and Paul",
+    "town": "Haubstadt",
+    "region": "Evansville",
+    "address": "211 N Vine St, Haubstadt, IN 47639",
+    "lat": 38.2065,
+    "lon": -87.5767,
+    "website": "https://www.stsppchurch.com/",
+    "source": "https://www.stsppchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "06:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Monday",
+        "start": "18:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-fort-branch",
+    "name": "Holy Cross",
+    "town": "Fort Branch",
+    "region": "Evansville",
+    "address": "305 E Walnut St, Fort Branch, IN 47648",
+    "lat": 38.2464,
+    "lon": -87.5765,
+    "osm": ["node-2623038510"],
+    "website": "https://www.holycrossparish.info/",
+    "source": "https://www.holycrossparish.info/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-bernard-snake-run",
+    "name": "St. Bernard",
+    "town": "Snake Run",
+    "region": "Evansville",
+    "address": "5342 E State Road 168, Fort Branch, IN 47648",
+    "lat": 38.2525,
+    "lon": -87.4684,
+    "website": "https://www.stbernardsnakerun.org/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "blessed-sacrament-oakland-city",
+    "name": "Blessed Sacrament",
+    "town": "Oakland City",
+    "region": "Evansville",
+    "address": "11092 E Lincoln Heights Rd, Oakland City, IN 47660",
+    "lat": 38.3376,
+    "lon": -87.3606,
+    "website": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook"
+  },
+  {
+    "id": "st-joseph-princeton",
+    "name": "St. Joseph",
+    "town": "Princeton",
+    "region": "Evansville",
+    "address": "410 S Race St, Princeton, IN 47670",
+    "lat": 38.3517,
+    "lon": -87.5626,
+    "website": "https://www.stjosephprinceton.org/",
+    "source": "https://www.stjosephprinceton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "15:00",
+        "end": "15:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-bernard-rockport",
+    "name": "St. Bernard",
+    "town": "Rockport",
+    "region": "Evansville",
+    "address": "547 Elm St, Rockport, IN 47635",
+    "lat": 37.8844,
+    "lon": -87.0514,
+    "website": "https://stbernardrockport.org/",
+    "source": "https://stbernardrockport.org/mass/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "17:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-martin-i-chrisney",
+    "name": "St. Martin I",
+    "town": "Chrisney",
+    "region": "Evansville",
+    "address": "58 S Church St, Chrisney, IN 47611",
+    "lat": 38.0145,
+    "lon": -87.0334,
+    "website": "https://stbernardrockport.org/",
+    "source": "https://stbernardrockport.org/mass/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "17:50"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-st-joseph-dale",
+    "name": "St. Francis of Assisi, St. Joseph",
+    "town": "Dale",
+    "region": "Evansville",
+    "address": "8 E Maple St, Dale, IN 47523",
+    "lat": 38.1652,
+    "lon": -86.9888,
+    "website": "https://sfrancisofassisi.org/",
+    "source": "https://sfrancisofassisi.org/mass-times-and-locations/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00",
+        "note": "in Spanish"
+      }
+    ],
+    "note": "Central Time."
+  },
+  {
+    "id": "st-francis-of-assisi-mary-help-of-christians-mariah-hill",
+    "name": "St. Francis of Assisi, Mary, Help of Christians",
+    "town": "Mariah Hill",
+    "region": "Evansville",
+    "address": "6827 E County Road 1930 N, Dale, IN 47523",
+    "lat": 38.1663,
+    "lon": -86.9268,
+    "website": "https://sfrancisofassisi.org/",
+    "source": "https://sfrancisofassisi.org/mass-times-and-locations/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "08:00",
+        "note": "first Saturday"
+      }
+    ],
+    "note": "Central Time."
+  },
+  {
+    "id": "st-francis-of-assisi-st-nicholas-santa-claus",
+    "name": "St. Francis of Assisi, St. Nicholas",
+    "town": "Santa Claus",
+    "region": "Evansville",
+    "address": "180 N Holiday Blvd, Santa Claus, IN 47579",
+    "lat": 38.1226,
+    "lon": -86.9253,
+    "website": "https://sfrancisofassisi.org/",
+    "source": "https://sfrancisofassisi.org/mass-times-and-locations/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ],
+    "note": "Central Time."
+  },
+  {
+    "id": "holy-family-jasper",
+    "name": "Holy Family",
+    "town": "Jasper",
+    "region": "Jasper and Vincennes",
+    "address": "950 E Church Ave, Jasper, IN 47546",
+    "lat": 38.3758,
+    "lon": -86.9156,
+    "osm": ["node-4149148779"],
+    "website": "https://www.holyfamilyjasper.com/",
+    "source": "https://www.holyfamilyjasper.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "precious-blood-jasper",
+    "name": "Precious Blood",
+    "town": "Jasper",
+    "region": "Jasper and Vincennes",
+    "address": "1385 W 6th St, Jasper, IN 47546",
+    "lat": 38.3945,
+    "lon": -86.9558,
+    "osm": ["node-4781401263"],
+    "website": "https://preciousbloodjasperin.org/",
+    "source": "https://preciousbloodjasperin.org/liturgy-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "Eastern Time.",
+    "confessionSource": "https://preciousbloodjasperin.org/sacraments/"
+  },
+  {
+    "id": "st-joseph-jasper",
+    "name": "St. Joseph",
+    "town": "Jasper",
+    "region": "Jasper and Vincennes",
+    "address": "1029 Kundek St, Jasper, IN 47546",
+    "lat": 38.3957,
+    "lon": -86.9326,
+    "osm": ["way-666808739"],
+    "website": "https://saintjosephjasper.org/",
+    "source": "https://saintjosephjasper.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-mary-ireland",
+    "name": "St. Mary",
+    "town": "Ireland",
+    "region": "Jasper and Vincennes",
+    "address": "2831 N 500 W, Jasper, IN 47546",
+    "lat": 38.4201,
+    "lon": -86.9982,
+    "osm": ["way-1072849049"],
+    "website": "https://www.stmaryireland.com/",
+    "source": "https://www.stmaryireland.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "06:50",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-mary-huntingburg",
+    "name": "St. Mary",
+    "town": "Huntingburg",
+    "region": "Jasper and Vincennes",
+    "address": "317 N Washington St, Huntingburg, IN 47542",
+    "lat": 38.2957,
+    "lon": -86.9498,
+    "osm": ["way-1296147461"],
+    "website": "https://www.stmaryshuntingburg.org/",
+    "source": "https://www.stmaryshuntingburg.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "06:45",
+        "end": "07:45",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "christ-the-king-st-ferdinand",
+    "name": "Christ the King, St. Ferdinand",
+    "town": "Ferdinand",
+    "region": "Jasper and Vincennes",
+    "address": "341 E 10th St, Ferdinand, IN 47532",
+    "lat": 38.2242,
+    "lon": -86.8598,
+    "website": "https://www.christthekingdc.org/",
+    "source": "https://www.christthekingdc.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "note": "Eastern Time.",
+    "confessionSource": "https://www.christthekingdc.org/reconciliation"
+  },
+  {
+    "id": "christ-the-king-st-henry-st-henry-in",
+    "name": "Christ the King, St. Henry",
+    "town": "St. Henry, IN",
+    "region": "Jasper and Vincennes",
+    "address": "1311 W 1100 S, Ferdinand, IN 47532",
+    "lat": 38.2178,
+    "lon": -86.9287,
+    "website": "https://www.christthekingdc.org/",
+    "source": "https://www.christthekingdc.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:25"
+      }
+    ],
+    "note": "Eastern Time.",
+    "confessionSource": "https://www.christthekingdc.org/reconciliation"
+  },
+  {
+    "id": "divine-mercy-st-anthony-of-padua-st-anthony",
+    "name": "Divine Mercy, St. Anthony of Padua",
+    "town": "St. Anthony",
+    "region": "Jasper and Vincennes",
+    "address": "4444 S Ohio St, St. Anthony, IN 47575",
+    "lat": 38.3155,
+    "lon": -86.8265,
+    "osm": ["node-4781401271"],
+    "website": "https://www.divinemercyduco.org/",
+    "source": "https://www.divinemercyduco.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "October–March"
+      }
+    ],
+    "confessions": [],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "divine-mercy-sacred-heart-schnellville",
+    "name": "Divine Mercy, Sacred Heart",
+    "town": "Schnellville",
+    "region": "Jasper and Vincennes",
+    "address": "2504 Walnut St, Schnellville, IN 47580",
+    "lat": 38.3412,
+    "lon": -86.7544,
+    "website": "https://www.divinemercyduco.org/",
+    "source": "https://www.divinemercyduco.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "April–September"
+      }
+    ],
+    "confessions": [],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-isidore-st-peter-celestine",
+    "name": "St. Isidore, St. Peter Celestine",
+    "town": "Celestine",
+    "region": "Jasper and Vincennes",
+    "address": "6864 E State Road 164, Celestine, IN 47521",
+    "lat": 38.3847,
+    "lon": -86.7762,
+    "website": "https://www.saintisidoreparish.com/",
+    "source": "https://www.saintisidoreparish.com/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "April–September"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:25"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:25",
+        "note": "April–September"
+      }
+    ],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-isidore-st-raphael-dubois",
+    "name": "St. Isidore, St. Raphael",
+    "town": "Dubois",
+    "region": "Jasper and Vincennes",
+    "address": "5564 E St Raphael St, Dubois, IN 47527",
+    "lat": 38.4435,
+    "lon": -86.8017,
+    "website": "https://www.saintisidoreparish.com/",
+    "source": "https://www.saintisidoreparish.com/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "October–March"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "09:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:25",
+        "note": "October–March"
+      }
+    ],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-john-the-evangelist-loogootee",
+    "name": "St. John the Evangelist",
+    "town": "Loogootee",
+    "region": "Jasper and Vincennes",
+    "address": "408 Church St, Loogootee, IN 47553",
+    "lat": 38.6776,
+    "lon": -86.9104,
+    "website": "https://stjohnloogootee.com/",
+    "source": "https://stjohnloogootee.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "13:00",
+        "end": "14:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00",
+        "note": "except the first Saturday"
+      }
+    ],
+    "note": "Eastern Time. The Monday Mass at noon moves between churches: check the bulletin.",
+    "confessionSource": "https://stjohnloogootee.com/sacraments/"
+  },
+  {
+    "id": "our-lady-of-hope-washington",
+    "name": "Our Lady of Hope",
+    "town": "Washington",
+    "region": "Jasper and Vincennes",
+    "address": "315 NE 3rd St, Washington, IN 47501",
+    "lat": 38.6597,
+    "lon": -87.1724,
+    "website": "https://www.ccwash.org/",
+    "source": "https://www.ccwash.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "language": "Haitian Creole"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:45"
+      }
+    ],
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-peter-montgomery",
+    "name": "St. Peter",
+    "town": "Montgomery",
+    "region": "Jasper and Vincennes",
+    "address": "305 N 2nd St, Montgomery, IN 47558",
+    "lat": 38.6646,
+    "lon": -87.0465,
+    "osm": ["node-358666375"],
+    "website": "http://www.stpetermont.org/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:10"
+      }
+    ],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "all-saints-cannelburg",
+    "name": "All Saints",
+    "town": "Cannelburg",
+    "region": "Jasper and Vincennes",
+    "address": "100 W 3rd St, Cannelburg, IN 47519",
+    "lat": 38.6708,
+    "lon": -86.9983,
+    "osm": ["way-1517696293"],
+    "website": "http://www.stpetermont.org/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "17:50"
+      }
+    ],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "basilica-of-st-francis-xavier-vincennes",
+    "name": "Basilica of St. Francis Xavier",
+    "town": "Vincennes",
+    "region": "Jasper and Vincennes",
+    "address": "205 Church St, Vincennes, IN 47591",
+    "lat": 38.6789,
+    "lon": -87.5338,
+    "osm": ["way-967046418"],
+    "website": "https://www.stfrancisxaviervincennes.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "sacred-heart-vincennes",
+    "name": "Sacred Heart",
+    "town": "Vincennes",
+    "region": "Jasper and Vincennes",
+    "address": "2004 N 2nd St, Vincennes, IN 47591",
+    "lat": 38.689,
+    "lon": -87.5115,
+    "website": "https://www.stfrancisxaviervincennes.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:10",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-john-the-baptist-vincennes",
+    "name": "St. John the Baptist",
+    "town": "Vincennes",
+    "region": "Jasper and Vincennes",
+    "address": "803 Main St, Vincennes, IN 47591",
+    "lat": 38.6752,
+    "lon": -87.5278,
+    "website": "https://www.stfrancisxaviervincennes.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-thomas-the-apostle-st-thomas",
+    "name": "St. Thomas the Apostle",
+    "town": "St. Thomas",
+    "region": "Jasper and Vincennes",
+    "address": "6268 S St Thomas Rd, Vincennes, IN 47591",
+    "lat": 38.5839,
+    "lon": -87.5627,
+    "website": "https://www.stfrancisxaviervincennes.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-vincent-de-paul-vincennes",
+    "name": "St. Vincent de Paul",
+    "town": "Vincennes",
+    "region": "Jasper and Vincennes",
+    "address": "1837 S Hart Street Rd, Vincennes, IN 47591",
+    "lat": 38.6485,
+    "lon": -87.4926,
+    "website": "https://www.stfrancisxaviervincennes.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:10",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-philip-neri-bicknell",
+    "name": "St. Philip Neri",
+    "town": "Bicknell",
+    "region": "Jasper and Vincennes",
+    "address": "605 W 4th St, Bicknell, IN 47512",
+    "lat": 38.7738,
+    "lon": -87.3128,
+    "website": "http://www.stphilipneribicknell.org/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "holy-name-bloomfield",
+    "name": "Holy Name",
+    "town": "Bloomfield",
+    "region": "Jasper and Vincennes",
+    "address": "700 Lincoln Dr, Bloomfield, IN 47424",
+    "lat": 39.0317,
+    "lon": -86.9429,
+    "website": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-peter-linton",
+    "name": "St. Peter",
+    "town": "Linton",
+    "region": "Jasper and Vincennes",
+    "address": "489 E St NE, Linton, IN 47441",
+    "lat": 39.0385,
+    "lon": -87.1608,
+    "website": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-joan-of-arc-jasonville",
+    "name": "St. Joan of Arc",
+    "town": "Jasonville",
+    "region": "Jasper and Vincennes",
+    "address": "327 W McKinley St, Jasonville, IN 47438",
+    "lat": 39.1611,
+    "lon": -87.202,
+    "website": "http://www.stmarys-sullivan.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "st-mary-sullivan",
+    "name": "St. Mary",
+    "town": "Sullivan",
+    "region": "Jasper and Vincennes",
+    "address": "105 E Jackson St, Sullivan, IN 47882",
+    "lat": 39.0943,
+    "lon": -87.4058,
+    "website": "http://www.stmarys-sullivan.com/",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:35",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:35",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  },
+  {
+    "id": "sts-peter-and-paul-petersburg",
+    "name": "Sts. Peter and Paul",
+    "town": "Petersburg",
+    "region": "Jasper and Vincennes",
+    "address": "711 Walnut St, Petersburg, IN 47567",
+    "lat": 38.4905,
+    "lon": -87.2794,
+    "website": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "source": "http://evdiomessage-archive.org/messagepdf/directories/Yearbook_B_Parishes.pdf",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Evansville’s 2026 yearbook",
+    "note": "Eastern Time."
+  }
+]

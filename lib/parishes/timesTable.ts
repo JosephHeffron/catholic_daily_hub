@@ -6,30 +6,57 @@ import { haversineMiles } from './distance'
 import { matchesName } from './listView'
 import type { Confession, Mass } from './schema'
 
-// The Mass and confession times table (/parishes/times), built from data/parishTimes.json:
+// The Mass and confession times tables (/parishes/times/<state>), built from data/times/*.json:
 // times read from each parish's own website, or its diocese's directory where that gives none, and
 // saved with the page and the date checked.
 // Pure, and safe in client components (only types from schema.ts).
 
 export type Day = (typeof DAYS)[number]
 
-/** Each diocese's regions, in the order the filter lists them. Cincinnati's are the archdiocese's own. */
+/** The states that have a page, /parishes/times/<slug>. */
+export const STATES = [
+  { slug: 'ohio', name: 'Ohio' },
+  { slug: 'indiana', name: 'Indiana' },
+  { slug: 'kentucky', name: 'Kentucky' },
+  { slug: 'west-virginia', name: 'West Virginia' },
+] as const
+export type State = (typeof STATES)[number]
+export type StateSlug = State['slug']
+
+/**
+ * Each diocese, with the state of its cathedral, whose page lists it, and its regions in the order
+ * the filter lists them. `slug` names its file, data/times/<slug>.json. Cincinnati's regions are the
+ * archdiocese's own.
+ */
 export const DIOCESES = [
   {
     name: 'Archdiocese of Cincinnati',
+    slug: 'cincinnati',
+    state: 'ohio',
     regions: ['South', 'Central', 'Southeast', 'Southwest', 'Northeast', 'Northwest'],
   },
-  { name: 'Diocese of Covington', regions: ['Northern Kentucky'] },
+  {
+    name: 'Diocese of Covington',
+    slug: 'covington',
+    state: 'kentucky',
+    regions: ['Northern Kentucky'],
+  },
   {
     name: 'Diocese of Columbus',
+    slug: 'columbus',
+    state: 'ohio',
     regions: ['Columbus', 'North of Columbus', 'East of Columbus', 'South of Columbus'],
   },
   {
     name: 'Diocese of Toledo',
+    slug: 'toledo',
+    state: 'ohio',
     regions: ['Toledo', 'West of Toledo', 'Lima and Findlay', 'Sandusky and Mansfield'],
   },
   {
     name: 'Diocese of Cleveland',
+    slug: 'cleveland',
+    state: 'ohio',
     regions: [
       'Cleveland',
       'Cleveland’s eastern suburbs',
@@ -43,10 +70,14 @@ export const DIOCESES = [
   },
   {
     name: 'Diocese of Youngstown',
+    slug: 'youngstown',
+    state: 'ohio',
     regions: ['Youngstown and Salem', 'Warren and Ashtabula', 'Canton and Kent'],
   },
   {
     name: 'Diocese of Steubenville',
+    slug: 'steubenville',
+    state: 'ohio',
     regions: [
       'Steubenville and Carrollton',
       'St. Clairsville and Cambridge',
@@ -55,6 +86,8 @@ export const DIOCESES = [
   },
   {
     name: 'Archdiocese of Indianapolis',
+    slug: 'indianapolis',
+    state: 'indiana',
     regions: [
       'Southeast Indiana',
       'Indianapolis',
@@ -66,15 +99,34 @@ export const DIOCESES = [
       'Richmond and Connersville',
     ],
   },
-  { name: 'Diocese of Evansville', regions: ['Evansville', 'Jasper and Vincennes'] },
+  {
+    name: 'Diocese of Evansville',
+    slug: 'evansville',
+    state: 'indiana',
+    regions: ['Evansville', 'Jasper and Vincennes'],
+  },
   {
     name: 'Diocese of Fort Wayne-South Bend',
+    slug: 'fort-wayne-south-bend',
+    state: 'indiana',
     regions: ['Fort Wayne', 'Auburn and Huntington', 'South Bend and Elkhart'],
   },
-  { name: 'Diocese of Gary', regions: ['Gary and Hammond', 'Valparaiso and Michigan City'] },
-  { name: 'Diocese of Lafayette in Indiana', regions: ['Lafayette and Muncie'] },
+  {
+    name: 'Diocese of Gary',
+    slug: 'gary',
+    state: 'indiana',
+    regions: ['Gary and Hammond', 'Valparaiso and Michigan City'],
+  },
+  {
+    name: 'Diocese of Lafayette in Indiana',
+    slug: 'lafayette-in-indiana',
+    state: 'indiana',
+    regions: ['Lafayette and Muncie'],
+  },
   {
     name: 'Archdiocese of Louisville',
+    slug: 'louisville',
+    state: 'kentucky',
     regions: [
       'Louisville',
       'South and west Louisville',
@@ -85,10 +137,14 @@ export const DIOCESES = [
   },
   {
     name: 'Diocese of Lexington',
+    slug: 'lexington',
+    state: 'kentucky',
     regions: ['Lexington and Frankfort', 'Richmond and Somerset', 'Ashland and Pikeville'],
   },
   {
     name: 'Diocese of Owensboro',
+    slug: 'owensboro',
+    state: 'kentucky',
     regions: [
       'Owensboro',
       'Henderson and Madisonville',
@@ -98,6 +154,8 @@ export const DIOCESES = [
   },
   {
     name: 'Diocese of Wheeling-Charleston',
+    slug: 'wheeling-charleston',
+    state: 'west-virginia',
     regions: [
       'Wheeling and Weirton',
       'Clarksburg and Morgantown',
@@ -110,6 +168,18 @@ export const DIOCESES = [
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)
+export type Diocese = (typeof DIOCESES)[number]
+export type DioceseSlug = Diocese['slug']
+
+/** The dioceses on a state's page. */
+export const diocesesOf = (state: StateSlug): readonly Diocese[] =>
+  DIOCESES.filter((d) => d.state === state)
+
+const STATE_OF = new Map<Region, StateSlug>(
+  DIOCESES.flatMap((d) => d.regions.map((r): [Region, StateSlug] => [r, d.state])),
+)
+/** The state whose page has this region. */
+export const stateOf = (region: Region): StateSlug => STATE_OF.get(region)!
 
 export type TimesChurch = {
   id: string
@@ -158,7 +228,7 @@ export type SentTimes = {
   source: string
   /** The day the member read them, YYYY-MM-DD. */
   checked: string
-  /** For a church that isn't in data/parishTimes.json. */
+  /** For a church that isn't in data/times. */
   church?: Pick<TimesChurch, 'name' | 'town' | 'region' | 'address' | 'lat' | 'lon' | 'website'>
 }
 

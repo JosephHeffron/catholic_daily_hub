@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import data from '@/data/parishTimes.json'
+import data from '@/data/times/cincinnati.json'
 import type { TimesChurch } from '@/lib/parishes/timesTable'
 import {
   canBeOwner,
@@ -23,7 +23,7 @@ const churchFor = (project: string) => NO_TIMES[project === 'mobile' ? 0 : 1]
 
 /** Opens the table, once it knows the day: until then the page isn't ready for choices. */
 async function openTable(page: Page) {
-  await page.goto('/parishes/times')
+  await page.goto('/parishes/times/ohio')
   await expect(page.getByRole('columnheader', { name: /\(today\)/ })).toBeAttached()
   await page.getByRole('combobox', { name: 'Region' }).selectOption('all')
 }
@@ -35,7 +35,9 @@ for (const colorScheme of ['light', 'dark'] as const)
     page,
   }) => {
     await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' })
-    await page.goto(`/contribute?church=${LISTED.id}`)
+    // Links made before each state had its own page name only the church.
+    const state = colorScheme === 'light' ? 'state=ohio&' : ''
+    await page.goto(`/contribute?${state}church=${LISTED.id}`)
     await page.getByRole('button', { name: 'Create an account' }).click()
     const name = newName()
     await field(page, 'Username').fill(name)
@@ -131,6 +133,8 @@ test('approved times show in the table, and can be taken down', async ({ page, b
 test('a member adds a church that isn’t listed', async ({ page }) => {
   await signUp(page)
   await page.goto('/contribute')
+  await expect(page.getByLabel('Which church?')).toHaveCount(0)
+  await page.getByLabel('Which state?').selectOption('Ohio')
   await page.getByLabel('Which church?').fill('zzz')
   await expect(page.getByText('No church in our table matches.')).toBeVisible()
   await page.getByRole('button', { name: 'Add a church that isn’t listed' }).click()

@@ -1,0 +1,42 @@
+import {
+  diocesesOf,
+  DIOCESES,
+  type DioceseSlug,
+  type StateSlug,
+  type TimesChurch,
+} from './timesTable'
+
+// The churches of the times tables, one file per diocese (data/times/<slug>.json), each opened only
+// when it is asked for. SERVER ONLY: together they are far too big for a browser, which fetches the
+// dioceses it needs (lib/parishes/timesLists.ts).
+
+const FILES: Record<DioceseSlug, () => Promise<{ default: unknown }>> = {
+  cincinnati: () => import('@/data/times/cincinnati.json'),
+  covington: () => import('@/data/times/covington.json'),
+  columbus: () => import('@/data/times/columbus.json'),
+  toledo: () => import('@/data/times/toledo.json'),
+  cleveland: () => import('@/data/times/cleveland.json'),
+  youngstown: () => import('@/data/times/youngstown.json'),
+  steubenville: () => import('@/data/times/steubenville.json'),
+  indianapolis: () => import('@/data/times/indianapolis.json'),
+  evansville: () => import('@/data/times/evansville.json'),
+  'fort-wayne-south-bend': () => import('@/data/times/fort-wayne-south-bend.json'),
+  gary: () => import('@/data/times/gary.json'),
+  'lafayette-in-indiana': () => import('@/data/times/lafayette-in-indiana.json'),
+  louisville: () => import('@/data/times/louisville.json'),
+  lexington: () => import('@/data/times/lexington.json'),
+  owensboro: () => import('@/data/times/owensboro.json'),
+  'wheeling-charleston': () => import('@/data/times/wheeling-charleston.json'),
+}
+
+export const churchesOf = async (diocese: DioceseSlug): Promise<TimesChurch[]> =>
+  (await FILES[diocese]()).default as TimesChurch[]
+
+const together = async (dioceses: readonly { slug: DioceseSlug }[]): Promise<TimesChurch[]> =>
+  (await Promise.all(dioceses.map((d) => churchesOf(d.slug)))).flat()
+
+/** The churches on a state's page. */
+export const churchesIn = (state: StateSlug) => together(diocesesOf(state))
+
+/** Every church in every table. */
+export const allChurches = () => together(DIOCESES)

@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Browser, type Page } from '@playwright/test'
 
 // Everyone gets the same Daily Quiz on a given day (the site's day, Eastern time).
 
@@ -25,25 +25,36 @@ const comeBack = (page: Page) =>
 const isRefresh = (url: string, headers: Record<string, string>) =>
   new URL(url).pathname === '/quiz' && headers['rsc'] === '1' && !headers['next-router-prefetch']
 
+/** Takes the whole quiz as a new visitor: what they saw, and the day of each question's quiz. */
+async function takeQuiz(browser: Browser, timezoneId: string) {
+  const context = await browser.newContext({ timezoneId, serviceWorkers: 'block' })
+  const page = await context.newPage()
+  await page.goto('/quiz')
+  const seen = []
+  const days = new Set<string>()
+  for (let i = 1; i <= 5; i++) {
+    seen.push(await shown(page))
+    await page.locator('.card ul button').first().click()
+    await page.getByRole('button', { name: i < 5 ? 'Next question' : 'See my score' }).click()
+    days.add(await page.evaluate(() => JSON.parse(localStorage.dailyQuiz).date as string))
+  }
+  await context.close()
+  return { seen, days }
+}
+
 test('visitors in different time zones get the same questions, in the same order', async ({
   browser,
 }) => {
-  const quizzes = []
-  for (const timezoneId of ['Asia/Tokyo', 'America/Los_Angeles']) {
-    const context = await browser.newContext({ timezoneId, serviceWorkers: 'block' })
-    const page = await context.newPage()
-    await page.goto('/quiz')
-    const seen = []
-    for (let i = 1; i <= 5; i++) {
-      seen.push(await shown(page))
-      await page.locator('.card ul button').first().click()
-      await page.getByRole('button', { name: i < 5 ? 'Next question' : 'See my score' }).click()
-    }
-    quizzes.push(seen)
-    await context.close()
-  }
-  expect(new Set(quizzes[0].map((q) => q.question)).size).toBe(5)
-  expect(quizzes[1]).toEqual(quizzes[0])
+  const both = async () => [
+    await takeQuiz(browser, 'Asia/Tokyo'),
+    await takeQuiz(browser, 'America/Los_Angeles'),
+  ]
+  let [tokyo, losAngeles] = await both()
+  // The quiz changes at midnight Eastern. If that came partway through, both take the new day's.
+  if (new Set([...tokyo.days, ...losAngeles.days]).size > 1) [tokyo, losAngeles] = await both()
+  expect([...losAngeles.days]).toEqual([...tokyo.days])
+  expect(new Set(tokyo.seen.map((q) => q.question)).size).toBe(5)
+  expect(losAngeles.seen).toEqual(tokyo.seen)
 })
 
 test('a quiz left open overnight becomes the new day’s quiz when the visitor returns', async ({

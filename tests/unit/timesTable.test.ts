@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { isParishId } from '@/lib/parishes/directory'
 import { haversineMiles } from '@/lib/parishes/distance'
 import { cleanSchedule } from '@/lib/parishes/schema'
@@ -12,11 +12,15 @@ import {
   isStale,
   REGIONS,
   specialTimes,
+  stateOf,
+  STATES,
   type TimesChurch,
 } from '@/lib/parishes/timesTable'
-import data from '@/data/parishTimes.json'
+import areas from '@/data/times/areas.json'
+import { allChurches, churchesIn, churchesOf } from '@/lib/parishes/timesData'
+import { diocesesNear, fetchDiocese } from '@/lib/parishes/timesLists'
 
-const CHURCHES = data as TimesChurch[]
+const CHURCHES = await allChurches()
 
 /** Each diocese's churches here are all within so many miles of a central town. */
 const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number; miles: number }> =
@@ -65,7 +69,41 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Diocese of Owensboro': 'owensborodiocese.org',
 }
 
-describe('data/parishTimes.json', () => {
+describe('data/times', () => {
+  it('keeps each diocese in its own file, with every state on a page', async () => {
+    for (const { slug, regions, state } of DIOCESES) {
+      const churches = await churchesOf(slug)
+      for (const c of churches) expect(regions, c.id).toContain(c.region)
+      expect(
+        STATES.map((s) => s.slug),
+        slug,
+      ).toContain(state)
+    }
+    expect(new Set(DIOCESES.map((d) => d.slug)).size).toBe(DIOCESES.length)
+    let onPages = 0
+    for (const { slug } of STATES) {
+      const churches = await churchesIn(slug)
+      expect(churches.length, slug).toBeGreaterThan(0)
+      for (const c of churches) expect(stateOf(c.region), c.id).toBe(slug)
+      onPages += churches.length
+    }
+    expect(onPages).toBe(CHURCHES.length)
+  })
+
+  it('has areas.json up to date (node scripts/times/areas.mjs)', async () => {
+    expect(Object.keys(areas).sort()).toEqual(DIOCESES.map((d) => d.slug as string).sort())
+    for (const { slug } of DIOCESES) {
+      const churches = await churchesOf(slug)
+      const lats = churches.map((c) => c.lat)
+      const lons = churches.map((c) => c.lon)
+      expect(areas[slug], slug).toEqual({
+        box: [Math.min(...lats), Math.min(...lons), Math.max(...lats), Math.max(...lons)],
+        churches: churches.length,
+        withTimes: churches.filter((c) => c.masses?.length).length,
+      })
+    }
+  })
+
   it('gives every church an id, a place in the area and an http(s) website', () => {
     expect(new Set(CHURCHES.map((c) => c.id)).size).toBe(CHURCHES.length)
     for (const c of CHURCHES) {
@@ -285,5 +323,44 @@ describe('specialTimes', () => {
       '',
     ])
       expect(specialTimes(d), d).toBeNull()
+  })
+})
+
+describe('the dioceses near a place', () => {
+  const near = (lat: number, lon: number, miles = 25) =>
+    diocesesNear({ lat, lon }, miles).map((d) => d.slug)
+
+  it('reaches across state lines, and leaves out the ones far away', () => {
+    // Downtown Cincinnati
+    expect(near(39.1, -84.512)).toEqual(expect.arrayContaining(['cincinnati', 'covington']))
+    expect(near(39.1, -84.512)).toContain('indianapolis')
+    expect(near(39.1, -84.512)).not.toContain('cleveland')
+    // San Francisco
+    expect(near(37.77, -122.42)).toEqual([])
+  })
+
+  it('never misses a church within reach', () => {
+    for (const from of CHURCHES.filter((_, i) => i % 40 === 0)) {
+      const slugs = near(from.lat, from.lon)
+      for (const c of CHURCHES)
+        if (haversineMiles(from, c) <= 25) {
+          const diocese = DIOCESES.find((d) => (d.regions as readonly string[]).includes(c.region))!
+          expect(slugs, `${from.id} to ${c.id}`).toContain(diocese.slug)
+        }
+    }
+  })
+})
+
+describe('fetching a diocese’s list', () => {
+  it('asks once, and again after a failure', async () => {
+    const answer = vi
+      .fn()
+      .mockResolvedValueOnce(new Response('', { status: 500 }))
+      .mockImplementation(async () => Response.json({ churches: [CHURCHES[0]] }))
+    vi.stubGlobal('fetch', answer)
+    await expect(fetchDiocese('gary')).rejects.toThrow('gary')
+    expect(await fetchDiocese('gary')).toEqual([CHURCHES[0]])
+    expect(await fetchDiocese('gary')).toEqual([CHURCHES[0]])
+    expect(answer.mock.calls).toEqual([['/api/parishes/times/gary'], ['/api/parishes/times/gary']])
   })
 })

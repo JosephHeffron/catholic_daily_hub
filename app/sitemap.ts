@@ -4,6 +4,7 @@ import { todayInZone } from '@/lib/utils/date'
 import { monthPath, shiftMonth } from '@/lib/utils/month'
 import { ROSARY_SETS } from '@/lib/utils/rosary'
 import { LATIN_TEXTS } from '@/lib/utils/latin'
+import { STATES } from '@/lib/parishes/timesTable'
 import { BOOKS } from '@/lib/bible/books'
 
 // Rebuilt daily so the window of months moves.
@@ -39,6 +40,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     { url: `${base}/parishes/times`, changeFrequency: 'monthly', priority: 0.6 },
+    ...STATES.map(({ slug }) => ({
+      url: `${base}/parishes/times/${slug}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    })),
     { url: `${base}/widgets`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.5 },
     { url: `${base}/confession`, changeFrequency: 'yearly', priority: 0.5 },
     { url: `${base}/saints`, changeFrequency: 'monthly', priority: 0.5 },

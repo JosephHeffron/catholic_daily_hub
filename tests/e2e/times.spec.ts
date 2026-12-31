@@ -1,15 +1,47 @@
-import { test, expect } from '@playwright/test'
+import { test, expect, type Page } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { wideNav } from './nav'
+
+/** Opens a state's page, and waits until it knows the day: only then does it take choices. */
+async function openState(page: Page, state: string) {
+  await page.goto(`/parishes/times/${state}`)
+  await expect(page.getByRole('columnheader', { name: /\(today\)/ })).toBeAttached()
+}
+
+// The service worker's own requests can't be answered by a test.
+test.use({ serviceWorkers: 'block' })
 
 // A fixed Sunday, so "today" is known.
 test.beforeEach(async ({ page }) => {
   await page.clock.setFixedTime(new Date('2027-01-10T12:00:00-05:00'))
   // Our own times only: tests/e2e/contribute.spec.ts adds some at the same moment.
   await page.route('**/api/parishes/times', (r) => r.fulfill({ json: { churches: [] } }))
+  await openState(page, 'ohio')
+})
+
+test('lists the states, and opens one', async ({ page }) => {
   await page.goto('/parishes')
   await page.getByRole('link', { name: 'Mass & confession times table' }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Mass and Confession Times')
+  const title = page.getByRole('heading', { level: 1 })
+  await expect(title).toHaveText('Mass and Confession Times')
+  await expect(page.getByRole('heading', { level: 3 })).toHaveText([
+    'Ohio',
+    'Indiana',
+    'Kentucky',
+    'West Virginia',
+  ])
+  await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
+    '300 churches, 218 with Mass times',
+  )
+  // Everyone else is sent to the parish finder.
+  await expect(page.getByText('More states are on the way.')).toBeVisible()
+  await page.getByRole('link', { name: 'Kentucky', exact: true }).click()
+  await expect(title).toHaveText('Mass and Confession Times in Kentucky')
+  await expect(page.getByRole('combobox', { name: 'Region' }).locator('optgroup')).toHaveCount(4)
+  await page.getByRole('link', { name: 'Other states' }).click()
+  await expect(title).toHaveText('Mass and Confession Times')
+  expect((await page.request.get('/parishes/times/nowhere')).status()).toBe(404)
+  expect((await page.request.get('/api/parishes/times/nowhere')).status()).toBe(404)
 })
 
 test('shows a row for each time and a column for each day, or today on a phone', async ({
@@ -94,12 +126,13 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('1103 churches')
+  await expect(status).toContainText('536 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
+  await openState(page, 'kentucky')
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(16)
+  await expect(region.locator('optgroup')).toHaveCount(4)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -138,6 +171,7 @@ test('groups the regions by diocese, and shows Northern Kentucky', async ({ page
 test('shows Southeast Indiana, and where a parish meets while its church is restored', async ({
   page,
 }) => {
+  await openState(page, 'indiana')
   const region = page.getByRole('combobox', { name: 'Region' })
   await expect(
     region.locator('optgroup[label="Archdiocese of Indianapolis"] option', {
@@ -415,6 +449,7 @@ test('shows the Diocese of Steubenville, and a parish whose times are about to c
 test('shows Indiana, the time zone where it is not Eastern, and a yearbook’s times', async ({
   page,
 }) => {
+  await openState(page, 'indiana')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
   await expect(
@@ -456,6 +491,7 @@ test('shows Indiana, the time zone where it is not Eastern, and a yearbook’s t
 test('shows Kentucky, and a church in Tennessee that belongs to a Kentucky diocese', async ({
   page,
 }) => {
+  await openState(page, 'kentucky')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
   await expect(region.locator('optgroup[label="Diocese of Lexington"] option')).toHaveText([
@@ -490,6 +526,7 @@ test('shows Kentucky, and a church in Tennessee that belongs to a Kentucky dioce
 })
 
 test('shows West Virginia, and a Mass that keeps to part of the year', async ({ page }) => {
+  await openState(page, 'west-virginia')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
   await expect(
@@ -520,6 +557,8 @@ test('shows West Virginia, and a Mass that keeps to part of the year', async ({ 
 })
 
 test.describe('near me', () => {
+  /** Across the river from Cincinnati, which has a cathedral basilica of its own. */
+  const COVINGTON = /Cathedral Basilica[^]*Covington/
   test.use({
     permissions: ['geolocation'],
     // Newtown, near St. John Fisher.
@@ -541,7 +580,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('1103 churches')
+    await expect(status).toContainText('536 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {
@@ -550,9 +589,55 @@ test.describe('near me', () => {
     await page.getByRole('button', { name: 'Near me' }).click()
     await page.getByRole('combobox', { name: 'Within', exact: true }).selectOption('5')
     await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
-    await expect(page.getByRole('button', { name: /Cathedral Basilica/ }).first()).toBeVisible()
+    await expect(page.getByRole('button', { name: COVINGTON }).first()).toBeVisible()
     await expect(page.getByRole('button', { name: /Old St\. Mary’s/ }).first()).toBeVisible()
     await expect(page.getByRole('button', { name: /Cynthiana/ })).toHaveCount(0)
+    // Back to this state alone.
+    await page.getByRole('button', { name: 'Any distance' }).click()
+    await expect(page.getByRole('button', { name: COVINGTON })).toHaveCount(0)
+  })
+
+  test('says which churches it couldn’t load, and asks again', async ({ page, context }) => {
+    await context.setGeolocation({ latitude: 39.1, longitude: -84.512 })
+    await page.route('**/api/parishes/times/covington', (r) => r.abort())
+    await page.getByRole('button', { name: 'Near me' }).click()
+    await expect(
+      page.getByText('couldn’t load the churches of the Diocese of Covington'),
+    ).toBeVisible()
+    await expect(page.getByRole('button', { name: /Old St\. Mary’s/ }).first()).toBeVisible()
+    await page.unroute('**/api/parishes/times/covington')
+    await page.getByRole('button', { name: 'Any distance' }).click()
+    await page.getByRole('button', { name: 'Near me' }).click()
+    await expect(page.getByRole('button', { name: COVINGTON }).first()).toBeVisible()
+    await expect(page.getByText('couldn’t load')).toHaveCount(0)
+  })
+
+  test('works before choosing a state', async ({ page, context }) => {
+    await page.goto('/parishes/times')
+    await context.setGeolocation({ latitude: 39.1, longitude: -84.512 })
+    await page.getByRole('button', { name: 'Near me' }).click()
+    await expect(page.getByRole('button', { name: COVINGTON }).first()).toBeVisible()
+    await expect(page.getByRole('button', { name: /Old St\. Mary’s/ }).first()).toBeVisible()
+    await expect(page.getByRole('combobox', { name: 'Region' })).toHaveCount(0)
+    const { violations } = await new AxeBuilder({ page }).analyze()
+    expect(violations.map((v) => v.id)).toEqual([])
+    await page.getByRole('button', { name: 'Choose a state' }).click()
+    await expect(page.getByRole('link', { name: 'Ohio', exact: true })).toBeVisible()
+  })
+
+  test('sends someone in a state without a table to the parish finder', async ({
+    page,
+    context,
+  }) => {
+    await page.goto('/parishes/times')
+    // San Francisco
+    await context.setGeolocation({ latitude: 37.77, longitude: -122.42 })
+    await page.getByRole('button', { name: 'Near me' }).click()
+    await expect(page.getByRole('status')).toContainText('We don’t have a table for your area yet.')
+    await expect(page.getByRole('table')).toHaveCount(0)
+    await expect(
+      page.getByRole('status').getByRole('link', { name: 'Find a Parish' }),
+    ).toBeVisible()
   })
 })
 

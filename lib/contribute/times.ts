@@ -1,5 +1,5 @@
-import data from '@/data/parishTimes.json'
 import { geocode } from '@/lib/parishes/geocode'
+import { allChurches } from '@/lib/parishes/timesData'
 import { applySentTimes, type SentTimes, type TimesChurch } from '@/lib/parishes/timesTable'
 import {
   listAdd,
@@ -13,7 +13,7 @@ import {
 import { toTimes, type NewChurch, type Published, type TimesBody } from './rules'
 
 // Unit 124: the times the owner approved. They say nothing about who sent them. At the next
-// re-reading they move into data/parishTimes.json, whose newer `checked` date then wins.
+// re-reading they move into data/times, whose newer `checked` date then wins.
 // SERVER ONLY.
 //
 //   times:<church>   one church's approved times (SentTimes)
@@ -30,11 +30,13 @@ export const approvedTimes = async (): Promise<SentTimes[]> =>
 /** One church's approved times, by its id in our list. */
 export const approvedTimesFor = (id: string) => storeGet<SentTimes>(timesKey(id))
 
-/** The table as visitors see it. */
-export const shownChurches = async (): Promise<TimesChurch[]> =>
-  applySentTimes(data as TimesChurch[], await approvedTimes())
+/** Every state's table as visitors see it. */
+export const shownChurches = async (): Promise<TimesChurch[]> => {
+  const [churches, sent] = await Promise.all([allChurches(), approvedTimes()])
+  return applySentTimes(churches, sent)
+}
 
-/** An id like those in data/parishTimes.json, so the same church sent in twice is one church. */
+/** An id like those in data/times, so the same church sent in twice is one church. */
 export const churchId = ({ name, town }: { name: string; town: string }) =>
   `${name} ${town}`
     .normalize('NFKD')
@@ -60,7 +62,7 @@ export async function publishTimes(
   checked: string,
 ): Promise<'shown' | 'shown, not on the map' | 'gone'> {
   const id = idOf(body)
-  const listed = (data as TimesChurch[]).some((c) => c.id === id)
+  const listed = (await allChurches()).some((c) => c.id === id)
   const place = body.details && !listed ? await locate(body.details) : null
   // Without a place it is far from everyone, so "Near me" leaves it out.
   const church = body.details

@@ -27,17 +27,17 @@ Until an area is read, Find a Parish already covers it: it lists the churches on
 
 ## Phase 15 — Groundwork for the whole country
 
-Indiana, Kentucky and West Virginia come first: with their 687 churches, today’s page stays under 200 KB. This is needed before Michigan and Pennsylvania. It changes how the site works, so the owner gets one plan for all of it and approves it once.
+This came after Indiana, Kentucky and West Virginia, and before Michigan and Pennsylvania. The owner approved one plan for all of it on 2026-12-31.
 
-The times page sends every church to the visitor’s browser: 98 KB for 829 churches would become about 2 MB for the whole country.
+The times page used to send every church to the visitor’s browser: 163 KB for 1,560 churches would have become about 2 MB for the whole country.
 
 - [ ] **Unit 132 — The reading tools, in the repo.** (M)
   - The scripts used so far live in a temporary folder and are lost with it. Put them in `scripts/times/`: visit each parish’s site slowly and only where it allows, build the entries, place each church on the map, match it to OpenStreetMap, and look for every saved time again on its source page. A person or Claude still reads every time; no script picks one out.
-- [ ] **Unit 133 — A page for each state.** (L)
-  - `/parishes/times` becomes the place to choose a state, and today’s table moves to `/parishes/times/ohio` and the pages for Indiana, Kentucky and West Virginia. One data file per diocese replaces `data/parishTimes.json`, and the finder, My Parish and `/contribute` open only the files they need. Old links keep working.
+- [x] **Unit 133 — A page for each state.** (L)
+  - `/parishes/times` is the place to choose a state, and the table is on `/parishes/times/ohio` and the pages for Indiana, Kentucky and West Virginia. One data file per diocese replaced `data/parishTimes.json`, and the finder, My Parish and `/contribute` open only the files they need. Old links still work.
   - The page says which states are ready and sends everyone else to Find a Parish.
-  - **Done when:** no page is over 200 KB to download. The largest state, New York, should come to about 150 KB.
-- [ ] **Unit 134 — “Near me” across state lines.** (M)
+  - No page is over 200 KB to download. Ohio is 87 KB for 750 churches, so the largest states should stay under the limit too.
+- [x] **Unit 134 — “Near me” across state lines.** (M)
   - Someone in Cincinnati still sees Kentucky and Indiana. The browser works out which dioceses are close and loads only those. The location still never leaves the browser.
 - [ ] **Unit 135 — Checking times again.** (L)
   - A script visits each saved source page and lists only the churches whose times are no longer there, so only those are read again by hand. Reading everything again twice a year, as now, isn’t possible for 16,000 churches.
