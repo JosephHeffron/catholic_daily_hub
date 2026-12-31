@@ -719,11 +719,11 @@ test('shows Michigan, with its western counties in Central Time', async ({ page 
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
-test('shows western Pennsylvania', async ({ page }) => {
+test('shows Pennsylvania', async ({ page }) => {
   await openState(page, 'pennsylvania')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
-  await expect(region.locator('optgroup')).toHaveCount(4)
+  await expect(region.locator('optgroup')).toHaveCount(7)
   for (const [name, count] of [
     ['Pittsburgh', 5],
     ['Greensburg and Latrobe', 29],
@@ -737,6 +737,22 @@ test('shows western Pennsylvania', async ({ page }) => {
     ['Altoona and Bedford', 19],
     ['Johnstown and Somerset', 30],
     ['State College and Lock Haven', 8],
+    ['Harrisburg and Carlisle', 20],
+    ['York and Gettysburg', 15],
+    ['Lancaster and Lebanon', 15],
+    ['Chambersburg', 6],
+    ['Sunbury and Bloomsburg', 8],
+    ['Allentown', 14],
+    ['Bethlehem and Easton', 16],
+    ['Reading', 12],
+    ['Pottsville and Jim Thorpe', 22],
+    ['Scranton', 24],
+    ['Wilkes-Barre and Pittston', 25],
+    ['Hazleton', 10],
+    ['The Poconos', 10],
+    ['Honesdale and Montrose', 18],
+    ['Williamsport', 9],
+    ['Towanda and Wellsboro', 9],
   ] as const) {
     await region.selectOption(name)
     await expect(status).toContainText(`at ${count} church`)

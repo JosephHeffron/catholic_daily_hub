@@ -1,4 +1,5 @@
 {
+  "allentown": { "box": [40.2076, -76.5469, 41.0481, -75.188], "churches": 88, "withTimes": 64 },
   "altoona-johnstown": {
     "box": [39.7452, -79.0916, 41.327, -77.448],
     "churches": 92,
@@ -28,6 +29,7 @@
     "withTimes": 89
   },
   "greensburg": { "box": [39.7396, -79.9014, 40.9928, -78.8273], "churches": 84, "withTimes": 77 },
+  "harrisburg": { "box": [39.727, -77.9049, 41.2011, -76.1169], "churches": 99, "withTimes": 64 },
   "indianapolis": {
     "box": [37.913, -87.4703, 39.9317, -84.8531],
     "churches": 132,
@@ -46,6 +48,7 @@
   "owensboro": { "box": [36.5079, -89.1917, 37.9344, -86.1165], "churches": 78, "withTimes": 46 },
   "pittsburgh": { "box": [39.8963, -80.3486, 41.057, -79.7196], "churches": 68, "withTimes": 5 },
   "saginaw": { "box": [43.1327, -84.9087, 44.1271, -82.5317], "churches": 78, "withTimes": 78 },
+  "scranton": { "box": [40.9151, -77.5435, 41.9881, -74.7043], "churches": 132, "withTimes": 105 },
   "steubenville": {
     "box": [38.4285, -82.6824, 40.7287, -80.6007],
     "churches": 54,

@@ -191,4 +191,34 @@ export const COVERS: Record<Region, string> = {
     'Johnstown, Ebensburg, Cresson, Northern Cambria, Portage, Windber, Somerset, Meyersdale and nearby',
   'State College and Lock Haven':
     'State College, Bellefonte, Philipsburg, Snow Shoe, Spring Mills, Lock Haven, Renovo and nearby',
+  'Harrisburg and Carlisle':
+    'Harrisburg, Camp Hill, Mechanicsburg, Carlisle, Enola, Hershey, Middletown, Lykens, Millersburg and nearby',
+  'York and Gettysburg':
+    'York, Hanover, Dallastown, Spring Grove, New Freedom, Gettysburg, McSherrystown, New Oxford and nearby',
+  'Lancaster and Lebanon':
+    'Lancaster, Lititz, Ephrata, Elizabethtown, Mount Joy, Columbia, Quarryville, Lebanon, Annville and nearby',
+  Chambersburg: 'Chambersburg, Waynesboro, Greencastle, Mercersburg, Shippensburg and nearby',
+  'Sunbury and Bloomsburg':
+    'Sunbury, Lewisburg, Danville, Bloomsburg, Berwick, Mount Carmel, Shamokin, Selinsgrove, Lewistown and nearby',
+  Allentown:
+    'Allentown, Whitehall, Catasauqua, Coplay, Emmaus, Coopersburg, Orefield, Slatington and nearby',
+  'Bethlehem and Easton':
+    'Bethlehem, Easton, Nazareth, Northampton, Bath, Hellertown, Bangor, Pen Argyl and nearby',
+  Reading:
+    'Reading, Shillington, Mohnton, Robesonia, Kutztown, Hamburg, Boyertown, Douglassville and nearby',
+  'Pottsville and Jim Thorpe':
+    'Pottsville, Schuylkill Haven, Frackville, Shenandoah, Tamaqua, Jim Thorpe, Lehighton, Palmerton and nearby',
+  Scranton:
+    'Scranton, Dunmore, Dickson City, Olyphant, Archbald, Carbondale, Clarks Summit, Moscow and nearby',
+  'Wilkes-Barre and Pittston':
+    'Wilkes-Barre, Kingston, Pittston, Nanticoke, Plains, Dallas, Mountain Top, Bear Creek and nearby',
+  Hazleton: 'Hazleton, West Hazleton, Drums, Conyngham, Freeland, White Haven and nearby',
+  'The Poconos':
+    'Stroudsburg, East Stroudsburg, Tannersville, Brodheadsville, Cresco, Milford, Matamoras, Lords Valley and nearby',
+  'Honesdale and Montrose':
+    'Honesdale, Hawley, Lake Ariel, Waymart, Forest City, Susquehanna, Montrose, Tunkhannock and nearby',
+  Williamsport:
+    'Williamsport, South Williamsport, Montoursville, Muncy, Jersey Shore, Ralston and nearby',
+  'Towanda and Wellsboro':
+    'Towanda, Sayre, Wyalusing, Canton, Troy, Dushore, Mansfield, Wellsboro, Elkland and nearby',
 }

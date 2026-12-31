@@ -270,6 +270,38 @@ export const DIOCESES = [
     state: 'pennsylvania',
     regions: ['Altoona and Bedford', 'Johnstown and Somerset', 'State College and Lock Haven'],
   },
+  {
+    name: 'Diocese of Harrisburg',
+    slug: 'harrisburg',
+    state: 'pennsylvania',
+    regions: [
+      'Harrisburg and Carlisle',
+      'York and Gettysburg',
+      'Lancaster and Lebanon',
+      'Chambersburg',
+      'Sunbury and Bloomsburg',
+    ],
+  },
+  {
+    name: 'Diocese of Allentown',
+    slug: 'allentown',
+    state: 'pennsylvania',
+    regions: ['Allentown', 'Bethlehem and Easton', 'Reading', 'Pottsville and Jim Thorpe'],
+  },
+  {
+    name: 'Diocese of Scranton',
+    slug: 'scranton',
+    state: 'pennsylvania',
+    regions: [
+      'Scranton',
+      'Wilkes-Barre and Pittston',
+      'Hazleton',
+      'The Poconos',
+      'Honesdale and Montrose',
+      'Williamsport',
+      'Towanda and Wellsboro',
+    ],
+  },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)
