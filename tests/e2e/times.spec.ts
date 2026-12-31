@@ -94,12 +94,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('497 churches')
+  await expect(status).toContainText('579 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(6)
+  await expect(region.locator('optgroup')).toHaveCount(7)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -333,6 +333,48 @@ test('shows the rest of the Diocese of Cleveland, and whose website a time is fr
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows the Diocese of Youngstown, and which times are from its directory', async ({
+  page,
+}) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup[label="Diocese of Youngstown"] option')).toHaveText([
+    'Youngstown and Salem',
+    'Warren and Ashtabula',
+    'Canton and Kent',
+  ])
+  await region.selectOption('Warren and Ashtabula')
+  await expect(status).toContainText('23 churches')
+  await region.selectOption('Canton and Kent')
+  await expect(status).toContainText('32 churches')
+  await region.selectOption('Youngstown and Salem')
+  await expect(status).toContainText('27 churches')
+  // A church whose own website refuses automated visits, with times from the diocese's directory.
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  const dominic = page.getByRole('button', { name: /St\. Dominic/ })
+  await expect(dominic).toHaveCount(3)
+  await expect(dominic.filter({ hasText: 'Spanish' })).toHaveCount(1)
+  await expect(dominic.first()).toContainText('from the diocese’s directory')
+  await dominic.first().click()
+  const dialog = page.getByRole('dialog', { name: 'St. Dominic' })
+  await expect(dialog).toContainText('come from the Diocese of Youngstown’s online directory')
+  await expect(dialog.getByRole('link', { name: 'Where these times are from' })).toHaveAttribute(
+    'href',
+    'https://doy.org/saint-dominic-parish-youngstown/',
+  )
+  await expect(dialog.getByRole('link', { name: 'Parish website' })).toHaveAttribute(
+    'href',
+    'https://saintdominic.org/',
+  )
+  await page.keyboard.press('Escape')
+  // Most come from the parish's own website, and aren't marked.
+  await expect(
+    page.getByRole('button', { name: /St\. Columba Cathedral/ }).first(),
+  ).not.toContainText('directory')
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -355,7 +397,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('497 churches')
+    await expect(status).toContainText('579 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {

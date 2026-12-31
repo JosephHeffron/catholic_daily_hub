@@ -31350,5 +31350,3541 @@
       }
     ],
     "confessionNote": "Also after the Sunday 8:00 AM Mass, and after Mass on the first Friday and Saturday."
+  },
+  {
+    "id": "our-lady-of-mount-carmel-basilica-youngstown",
+    "name": "Our Lady of Mount Carmel Basilica",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "343 Via Mount Carmel Ave, Youngstown, OH 44505",
+    "lat": 41.1,
+    "lon": -80.6421,
+    "osm": ["way-706076785"],
+    "website": "https://olmcsta.com/",
+    "source": "https://olmcsta.com/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:45",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "11:45",
+        "note": "3rd/5th of the month"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-of-padua-youngstown",
+    "name": "St. Anthony of Padua",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "1125 Turin St, Youngstown, OH 44510",
+    "lat": 41.1228,
+    "lon": -80.6714,
+    "osm": ["node-357477924"],
+    "website": "https://olmcsta.com/",
+    "source": "https://olmcsta.com/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45",
+        "note": "2nd/4th of the month"
+      }
+    ]
+  },
+  {
+    "id": "st-columba-cathedral-youngstown",
+    "name": "St. Columba Cathedral",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "159 W Rayen Ave, Youngstown, OH 44503",
+    "lat": 41.1041,
+    "lon": -80.6499,
+    "osm": ["way-304468778"],
+    "website": "https://www.stcolumbacathedral.org/",
+    "source": "https://www.stcolumbacathedral.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "13:00",
+        "end": "13:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "13:00",
+        "end": "13:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:15",
+        "end": "09:45"
+      }
+    ]
+  },
+  {
+    "id": "st-edward-youngstown",
+    "name": "St. Edward",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "240 Tod Ln, Youngstown, OH 44504",
+    "lat": 41.1252,
+    "lon": -80.6487,
+    "website": "https://www.stcolumbacathedral.org/",
+    "source": "https://www.stcolumbacathedral.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:25"
+      }
+    ],
+    "confessionNote": "Another page of the parish’s website says Saturday from 3:00 to 3:30 PM."
+  },
+  {
+    "id": "st-angela-merici-youngstown",
+    "name": "St. Angela Merici",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "397 S Jackson St, Youngstown, OH 44506",
+    "lat": 41.0872,
+    "lon": -80.6219,
+    "osm": ["node-357477319"],
+    "website": "https://stangelayoungstown.org/",
+    "source": "https://stangelayoungstown.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At certain seasons, and by appointment."
+  },
+  {
+    "id": "st-dominic-youngstown",
+    "name": "St. Dominic",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "77 E Lucius Ave, Youngstown, OH 44507",
+    "lat": 41.0662,
+    "lon": -80.6577,
+    "website": "https://saintdominic.org/",
+    "source": "https://doy.org/saint-dominic-parish-youngstown/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "19:15",
+        "end": "19:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:15",
+        "end": "11:55"
+      },
+      {
+        "day": "Friday",
+        "start": "11:15",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:15",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:55"
+      }
+    ],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "st-mary-magdalene-youngstown",
+    "name": "St. Mary Magdalene",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "3165 S Schenley Ave, Youngstown, OH 44511",
+    "lat": 41.0666,
+    "lon": -80.6996,
+    "website": "https://www.stmarymagdaleneyoungstown.org/",
+    "source": "https://www.stmarymagdaleneyoungstown.org/liturgies/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-youngstown",
+    "name": "St. Patrick",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "1420 Oak Hill Ave, Youngstown, OH 44507",
+    "lat": 41.0866,
+    "lon": -80.6598,
+    "osm": ["way-853187330"],
+    "website": "https://www.stpatsyoungstown.com/",
+    "source": "https://www.stpatsyoungstown.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-henry-newman-center-youngstown",
+    "name": "St. John Henry Newman Center",
+    "town": "Youngstown",
+    "region": "Youngstown and Salem",
+    "address": "254 W Madison Ave, Youngstown, OH 44504",
+    "lat": 41.1114,
+    "lon": -80.6475,
+    "website": "https://www.catholicpenguins.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-blaise-immaculate-heart-of-mary-austintown",
+    "name": "St. Blaise, Immaculate Heart of Mary",
+    "town": "Austintown",
+    "region": "Youngstown and Salem",
+    "address": "4490 Norquest Blvd, Youngstown, OH 44515",
+    "lat": 41.1037,
+    "lon": -80.7361,
+    "osm": ["way-297470251"],
+    "website": "https://stblaiseaustintown.org/",
+    "source": "https://stblaiseaustintown.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At St. Joseph, the parish’s other church."
+  },
+  {
+    "id": "st-blaise-st-joseph-austintown",
+    "name": "St. Blaise, St. Joseph",
+    "town": "Austintown",
+    "region": "Youngstown and Salem",
+    "address": "4545 New Rd, Youngstown, OH 44515",
+    "lat": 41.0834,
+    "lon": -80.7373,
+    "osm": ["way-299385635"],
+    "website": "https://stblaiseaustintown.org/",
+    "source": "https://stblaiseaustintown.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionSource": "https://stblaiseaustintown.org/reconciliation/"
+  },
+  {
+    "id": "st-catherine-of-siena-st-charles-borromeo-boardman",
+    "name": "St. Catherine of Siena, St. Charles Borromeo",
+    "town": "Boardman",
+    "region": "Youngstown and Salem",
+    "address": "7345 Westview Dr, Boardman, OH 44512",
+    "lat": 41.023,
+    "lon": -80.6673,
+    "osm": ["way-1087490745"],
+    "website": "https://www.stcatherineparishboardman.org/",
+    "source": "https://www.stcatherineparishboardman.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Saturday from 2:00 to 3:00 PM; the parish’s page doesn’t say at which of its two churches.",
+    "confessionSource": "https://www.stcatherineparishboardman.org/sacraments-items/710967-reconciliation"
+  },
+  {
+    "id": "st-catherine-of-siena-st-luke-boardman",
+    "name": "St. Catherine of Siena, St. Luke",
+    "town": "Boardman",
+    "region": "Youngstown and Salem",
+    "address": "5235 South Ave, Boardman, OH 44512",
+    "lat": 41.0457,
+    "lon": -80.6348,
+    "osm": ["node-357477976"],
+    "website": "https://www.stcatherineparishboardman.org/",
+    "source": "https://www.stcatherineparishboardman.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Saturday from 2:00 to 3:00 PM; the parish’s page doesn’t say at which of its two churches.",
+    "confessionSource": "https://www.stcatherineparishboardman.org/sacraments-items/710967-reconciliation"
+  },
+  {
+    "id": "christ-the-good-shepherd-campbell",
+    "name": "Christ the Good Shepherd",
+    "town": "Campbell",
+    "region": "Youngstown and Salem",
+    "address": "159 Reed Ave, Campbell, OH 44405",
+    "lat": 41.0714,
+    "lon": -80.5911,
+    "osm": ["node-357428607"],
+    "website": "https://doy.org/christ-the-good-shepherd-parish-campbell/",
+    "source": "https://doy.org/christ-the-good-shepherd-parish-campbell/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Youngstown’s online directory",
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "st-michael-canfield",
+    "name": "St. Michael",
+    "town": "Canfield",
+    "region": "Youngstown and Salem",
+    "address": "300 N Broad St, Canfield, OH 44406",
+    "lat": 41.0339,
+    "lon": -80.7607,
+    "osm": ["way-1308323909"],
+    "website": "https://www.stmichaelcanfield.org/",
+    "source": "https://www.stmichaelcanfield.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "From the parish’s bulletin of December 27, 2026.",
+    "confessionSource": "https://www.stmichaelcanfield.org/bulletins"
+  },
+  {
+    "id": "our-lady-of-the-lakes-lake-milton",
+    "name": "Our Lady of the Lakes",
+    "town": "Lake Milton",
+    "region": "Youngstown and Salem",
+    "address": "1254 Grandview Rd, Lake Milton, OH 44429",
+    "lat": 41.1085,
+    "lon": -80.9917,
+    "osm": ["way-1295102739"],
+    "website": "https://www.mahoningriverpastorate.com/",
+    "source": "https://www.mahoningriverpastorate.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-holy-rosary-lowellville",
+    "name": "Our Lady of the Holy Rosary",
+    "town": "Lowellville",
+    "region": "Youngstown and Salem",
+    "address": "131 E Wood St, Lowellville, OH 44436",
+    "lat": 41.0378,
+    "lon": -80.5346,
+    "osm": ["way-1197559350"],
+    "website": "https://holyrosarychurch.net/",
+    "source": "https://holyrosarychurch.net/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-paul-the-apostle-new-middletown",
+    "name": "St. Paul the Apostle",
+    "town": "New Middletown",
+    "region": "Youngstown and Salem",
+    "address": "10143 Main St, New Middletown, OH 44442",
+    "lat": 40.9713,
+    "lon": -80.5648,
+    "osm": ["node-11522987709"],
+    "website": "https://www.stpaulnewmiddletown.org/",
+    "source": "https://www.stpaulnewmiddletown.org/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00",
+        "note": "2nd/4th of the month"
+      }
+    ],
+    "confessionNote": "The parish’s home page says every Sunday at 10:30 AM instead."
+  },
+  {
+    "id": "holy-family-poland",
+    "name": "Holy Family",
+    "town": "Poland",
+    "region": "Youngstown and Salem",
+    "address": "2729 Center Rd, Poland, OH 44514",
+    "lat": 41.0236,
+    "lon": -80.6005,
+    "osm": ["way-1058162985"],
+    "website": "https://www.holyfamilypoland.org/",
+    "source": "https://www.holyfamilypoland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school days only"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-sebring",
+    "name": "St. Ann",
+    "town": "Sebring",
+    "region": "Youngstown and Salem",
+    "address": "323 S 15th St, Sebring, OH 44672",
+    "lat": 40.917,
+    "lon": -81.0189,
+    "website": "https://www.stannchurchsebring.org/",
+    "source": "https://www.stannchurchsebring.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "christ-our-savior-holy-trinity-struthers",
+    "name": "Christ Our Savior, Holy Trinity",
+    "town": "Struthers",
+    "region": "Youngstown and Salem",
+    "address": "250 N Bridge St, Struthers, OH 44471",
+    "lat": 41.0648,
+    "lon": -80.5783,
+    "osm": ["node-357428565"],
+    "website": "https://cosparish.org/",
+    "source": "https://doy.org/christ-our-savior-parish-struthers/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "christ-our-savior-st-nicholas-struthers",
+    "name": "Christ Our Savior, St. Nicholas",
+    "town": "Struthers",
+    "region": "Youngstown and Salem",
+    "address": "764 5th St, Struthers, OH 44471",
+    "lat": 41.0507,
+    "lon": -80.6035,
+    "osm": ["way-1305076946"],
+    "website": "https://cosparish.org/",
+    "source": "https://doy.org/christ-our-savior-parish-struthers/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "st-carlo-acutis-columbiana",
+    "name": "St. Carlo Acutis",
+    "town": "Columbiana",
+    "region": "Youngstown and Salem",
+    "address": "180 7th St, Columbiana, OH 44408",
+    "lat": 40.8982,
+    "lon": -80.6911,
+    "website": "https://stcaparish.org/",
+    "source": "https://doy.org/saint-carlo-acutis-parish-columbiana/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:30"
+      }
+    ],
+    "directory": "Diocese of Youngstown’s online directory",
+    "note": "The directory gives no Masses at the parish’s churches in East Palestine and Leetonia."
+  },
+  {
+    "id": "holy-trinity-east-liverpool",
+    "name": "Holy Trinity",
+    "town": "East Liverpool",
+    "region": "Youngstown and Salem",
+    "address": "235 W 5th St, East Liverpool, OH 43920",
+    "lat": 40.6203,
+    "lon": -80.5828,
+    "osm": ["node-357469082"],
+    "website": "https://holytrinityelo.org/",
+    "source": "https://holytrinityelo.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-george-lisbon",
+    "name": "St. George",
+    "town": "Lisbon",
+    "region": "Youngstown and Salem",
+    "address": "271 W Chestnut St, Lisbon, OH 44432",
+    "lat": 40.7734,
+    "lon": -80.7724,
+    "osm": ["node-357494030"],
+    "website": "https://stpaulsalem.org/",
+    "source": "https://stpaulsalem.org/bulletins/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "13:00",
+        "note": "first Saturday"
+      }
+    ],
+    "note": "From the bulletin it shares with St. Paul, Salem."
+  },
+  {
+    "id": "st-paul-salem",
+    "name": "St. Paul",
+    "town": "Salem",
+    "region": "Youngstown and Salem",
+    "address": "935 E State St, Salem, OH 44460",
+    "lat": 40.9009,
+    "lon": -80.8482,
+    "osm": ["way-1061568452"],
+    "website": "https://stpaulsalem.org/",
+    "source": "https://stpaulsalem.org/bulletins/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "note": "In some weeks a Communion service takes the place of weekday Mass, so check the bulletin."
+  },
+  {
+    "id": "st-john-the-evangelist-summitville",
+    "name": "St. John the Evangelist",
+    "town": "Summitville",
+    "region": "Youngstown and Salem",
+    "address": "16017 Smith Rd, Summitville, OH 43962",
+    "lat": 40.6721,
+    "lon": -80.898,
+    "website": "https://holytrinityelo.org/",
+    "source": "https://holytrinityelo.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "From the website of Holy Trinity, East Liverpool, which shares its office."
+  },
+  {
+    "id": "st-agatha-mission-west-point",
+    "name": "St. Agatha Mission",
+    "town": "West Point",
+    "region": "Youngstown and Salem",
+    "address": "13523 Washington St, Lisbon, OH 44432",
+    "lat": 40.7066,
+    "lon": -80.705,
+    "website": "https://doy.org/mass-finder/",
+    "source": "https://doy.org/mass-finder/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "st-mary-and-st-joseph-newton-falls",
+    "name": "St. Mary and St. Joseph",
+    "town": "Newton Falls",
+    "region": "Warren and Ashtabula",
+    "address": "131 W Quarry St, Newton Falls, OH 44444",
+    "lat": 41.1859,
+    "lon": -80.9809,
+    "osm": ["node-357507841"],
+    "website": "https://www.mahoningriverpastorate.com/",
+    "source": "https://www.mahoningriverpastorate.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "queen-of-heaven-our-lady-of-perpetual-help-mcdonald",
+    "name": "Queen of Heaven, Our Lady of Perpetual Help",
+    "town": "McDonald",
+    "region": "Warren and Ashtabula",
+    "address": "618 Ohio Ave, McDonald, OH 44437",
+    "lat": 41.1614,
+    "lon": -80.7244,
+    "osm": ["way-1361717688"],
+    "website": "https://doy.org/queen-of-heaven-parish-mcdonald-mineral-ridge/",
+    "source": "https://doy.org/queen-of-heaven-parish-mcdonald-mineral-ridge/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "queen-of-heaven-st-mary-mineral-ridge",
+    "name": "Queen of Heaven, St. Mary",
+    "town": "Mineral Ridge",
+    "region": "Warren and Ashtabula",
+    "address": "3504 Main St, Mineral Ridge, OH 44440",
+    "lat": 41.1475,
+    "lon": -80.7689,
+    "website": "https://doy.org/queen-of-heaven-parish-mcdonald-mineral-ridge/",
+    "source": "https://doy.org/queen-of-heaven-parish-mcdonald-mineral-ridge/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "queen-of-the-holy-rosary-vienna",
+    "name": "Queen of the Holy Rosary",
+    "town": "Vienna",
+    "region": "Warren and Ashtabula",
+    "address": "291 Scoville Dr, Vienna, OH 44473",
+    "lat": 41.2361,
+    "lon": -80.708,
+    "osm": ["way-723137005"],
+    "website": "https://www.qhrparish.com/",
+    "source": "https://www.qhrparish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "10:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "15:30",
+        "end": "15:50"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:30",
+        "end": "06:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:30",
+        "end": "06:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "17:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "08:50"
+      }
+    ],
+    "note": "Served by the Priestly Fraternity of St. Peter, which celebrates the traditional Latin Mass."
+  },
+  {
+    "id": "st-thomas-the-apostle-vienna",
+    "name": "St. Thomas the Apostle",
+    "town": "Vienna",
+    "region": "Warren and Ashtabula",
+    "address": "4452 Warren Sharon Rd, Vienna, OH 44473",
+    "lat": 41.2377,
+    "lon": -80.6591,
+    "osm": ["node-357461005"],
+    "website": "https://theapostlethomas.com/",
+    "source": "https://doy.org/saint-thomas-the-apostle-parish-vienna/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "st-patrick-hubbard",
+    "name": "St. Patrick",
+    "town": "Hubbard",
+    "region": "Warren and Ashtabula",
+    "address": "357 N Main St, Hubbard, OH 44425",
+    "lat": 41.1604,
+    "lon": -80.5688,
+    "osm": ["way-1337238974"],
+    "website": "https://www.stpatshub.org/",
+    "source": "https://www.stpatshub.org/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "note": "1st/3rd of the month"
+      }
+    ],
+    "note": "The parish’s page also lists a Communion service at 8:30 AM on Tuesday, so check that day."
+  },
+  {
+    "id": "st-pope-john-xxiii-our-lady-of-mount-carmel-niles",
+    "name": "St. Pope John XXIII, Our Lady of Mount Carmel",
+    "town": "Niles",
+    "region": "Warren and Ashtabula",
+    "address": "381 Robbins Ave, Niles, OH 44446",
+    "lat": 41.1826,
+    "lon": -80.7569,
+    "osm": ["way-548433548"],
+    "website": "https://www.saintpopejohnxxiiiniles.com/",
+    "source": "https://www.saintpopejohnxxiiiniles.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:40"
+      }
+    ]
+  },
+  {
+    "id": "st-pope-john-xxiii-st-stephen-niles",
+    "name": "St. Pope John XXIII, St. Stephen",
+    "town": "Niles",
+    "region": "Warren and Ashtabula",
+    "address": "129 W Park Ave, Niles, OH 44446",
+    "lat": 41.1803,
+    "lon": -80.7673,
+    "osm": ["node-357507447"],
+    "website": "https://www.saintpopejohnxxiiiniles.com/",
+    "source": "https://www.saintpopejohnxxiiiniles.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:55"
+      }
+    ]
+  },
+  {
+    "id": "st-robert-bellarmine-cortland",
+    "name": "St. Robert Bellarmine",
+    "town": "Cortland",
+    "region": "Warren and Ashtabula",
+    "address": "4659 State Route 46, Cortland, OH 44410",
+    "lat": 41.3481,
+    "lon": -80.7323,
+    "website": "https://strobertcortland.org/",
+    "source": "https://strobertcortland.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-rose-girard",
+    "name": "St. Rose",
+    "town": "Girard",
+    "region": "Warren and Ashtabula",
+    "address": "48 E Main St, Girard, OH 44420",
+    "lat": 41.1551,
+    "lon": -80.6999,
+    "osm": ["node-357478023"],
+    "website": "https://strosegirard.com/",
+    "source": "https://strosegirard.com/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-teresa-of-calcutta-blessed-sacrament-warren",
+    "name": "St. Teresa of Calcutta, Blessed Sacrament",
+    "town": "Warren",
+    "region": "Warren and Ashtabula",
+    "address": "3020 Reeves Rd NE, Warren, OH 44483",
+    "lat": 41.2537,
+    "lon": -80.7755,
+    "website": "https://warrencatholic.org/",
+    "source": "https://warrencatholic.org/weekly-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:15",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-teresa-of-calcutta-st-james-warren",
+    "name": "St. Teresa of Calcutta, St. James",
+    "town": "Warren",
+    "region": "Warren and Ashtabula",
+    "address": "2532 Burton St SE, Warren, OH 44484",
+    "lat": 41.2197,
+    "lon": -80.789,
+    "osm": ["node-357460955"],
+    "website": "https://warrencatholic.org/",
+    "source": "https://warrencatholic.org/weekly-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:15",
+        "end": "11:45",
+        "note": "first Sunday"
+      }
+    ]
+  },
+  {
+    "id": "st-teresa-of-calcutta-st-mary-warren",
+    "name": "St. Teresa of Calcutta, St. Mary",
+    "town": "Warren",
+    "region": "Warren and Ashtabula",
+    "address": "232 Seneca Ave NE, Warren, OH 44481",
+    "lat": 41.238,
+    "lon": -80.8153,
+    "osm": ["way-546653028"],
+    "website": "https://warrencatholic.org/",
+    "source": "https://warrencatholic.org/weekly-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-william-champion",
+    "name": "St. William",
+    "town": "Champion",
+    "region": "Warren and Ashtabula",
+    "address": "5411 Mahoning Ave NW, Warren, OH 44483",
+    "lat": 41.3027,
+    "lon": -80.8486,
+    "website": "https://stwilliamchampion.org/",
+    "source": "https://stwilliamchampion.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "On Saturday afternoons; the parish’s pages give different times, 3:00 and 4:00 PM.",
+    "note": "An older page of the parish’s website gives other times; these are from its home page.",
+    "confessionSource": "https://stwilliamchampion.org/?page_id=570"
+  },
+  {
+    "id": "our-lady-of-hope-st-patrick-kinsman",
+    "name": "Our Lady of Hope, St. Patrick",
+    "town": "Kinsman",
+    "region": "Warren and Ashtabula",
+    "address": "6397 State Route 87, Kinsman, OH 44428",
+    "lat": 41.4541,
+    "lon": -80.5936,
+    "osm": ["node-357460830"],
+    "website": "https://www.andoverkinsmanparishes.org/",
+    "source": "https://www.andoverkinsmanparishes.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "3rd/4th/5th of the month"
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "1st/2nd of the month"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "18:00",
+        "note": "3rd/4th/5th of the month"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-hope-our-lady-of-victory-andover",
+    "name": "Our Lady of Hope, Our Lady of Victory",
+    "town": "Andover",
+    "region": "Warren and Ashtabula",
+    "address": "481 S Main St, Andover, OH 44003",
+    "lat": 41.6003,
+    "lon": -80.5708,
+    "website": "https://www.andoverkinsmanparishes.org/",
+    "source": "https://www.andoverkinsmanparishes.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "1st/2nd of the month"
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "3rd/4th/5th of the month"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "18:00",
+        "note": "1st/2nd of the month"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-peace-ashtabula",
+    "name": "Our Lady of Peace",
+    "town": "Ashtabula",
+    "region": "Warren and Ashtabula",
+    "address": "1200 E 21st St, Ashtabula, OH 44004",
+    "lat": 41.8881,
+    "lon": -80.7847,
+    "website": "https://www.olopash.org/",
+    "source": "https://www.olopash.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "at St. John School, during the school year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "corpus-christi-conneaut",
+    "name": "Corpus Christi",
+    "town": "Conneaut",
+    "region": "Warren and Ashtabula",
+    "address": "744 Mill St, Conneaut, OH 44030",
+    "lat": 41.9564,
+    "lon": -80.5577,
+    "osm": ["way-901837931"],
+    "website": "https://www.corpuschristiparishconneaut.org/",
+    "source": "https://www.corpuschristiparishconneaut.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-andrew-bobola-kingsville",
+    "name": "St. Andrew Bobola",
+    "town": "Kingsville",
+    "region": "Warren and Ashtabula",
+    "address": "3700 State Route 193, Kingsville, OH 44048",
+    "lat": 41.8264,
+    "lon": -80.6641,
+    "website": "https://www.corpuschristiparishconneaut.org/",
+    "source": "https://www.corpuschristiparishconneaut.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "From the website of Corpus Christi, Conneaut."
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-geneva",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Geneva",
+    "region": "Warren and Ashtabula",
+    "address": "30 Lockwood St, Geneva, OH 44041",
+    "lat": 41.8017,
+    "lon": -80.957,
+    "website": "https://www.assumptionchurchoh.org/",
+    "source": "https://www.assumptionchurchoh.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "19:00",
+        "note": "second Thursday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-calasanctius-jefferson",
+    "name": "St. Joseph Calasanctius",
+    "town": "Jefferson",
+    "region": "Warren and Ashtabula",
+    "address": "32 E Jefferson St, Jefferson, OH 44047",
+    "lat": 41.7383,
+    "lon": -80.7677,
+    "osm": ["way-637391558"],
+    "website": "https://www.jeffersoncatholic.com/",
+    "source": "https://www.jeffersoncatholic.com/mass",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:15"
+      }
+    ]
+  },
+  {
+    "id": "st-margaret-mary-alacoque-st-mary-orwell",
+    "name": "St. Margaret Mary Alacoque, St. Mary",
+    "town": "Orwell",
+    "region": "Warren and Ashtabula",
+    "address": "103 N Maple Ave, Orwell, OH 44076",
+    "lat": 41.538,
+    "lon": -80.8683,
+    "osm": ["way-585994310"],
+    "website": "https://www.stmargaretmaryalacoque.org/",
+    "source": "https://www.stmargaretmaryalacoque.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "November–April"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:00",
+        "end": "12:00",
+        "note": "November–May"
+      }
+    ],
+    "confessionSource": "https://www.stmargaretmaryalacoque.org/test-sacraments"
+  },
+  {
+    "id": "st-margaret-mary-alacoque-sacred-heart-rock-creek",
+    "name": "St. Margaret Mary Alacoque, Sacred Heart",
+    "town": "Rock Creek",
+    "region": "Warren and Ashtabula",
+    "address": "3049 State Route 45, Rock Creek, OH 44084",
+    "lat": 41.6662,
+    "lon": -80.8588,
+    "website": "https://www.stmargaretmaryalacoque.org/",
+    "source": "https://www.stmargaretmaryalacoque.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "May–October"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:00",
+        "end": "12:00",
+        "note": "June–October"
+      }
+    ],
+    "confessionSource": "https://www.stmargaretmaryalacoque.org/test-sacraments"
+  },
+  {
+    "id": "regina-coeli-alliance",
+    "name": "Regina Coeli",
+    "town": "Alliance",
+    "region": "Canton and Kent",
+    "address": "663 Fernwood Blvd, Alliance, OH 44601",
+    "lat": 40.9153,
+    "lon": -81.1234,
+    "osm": ["node-357447950"],
+    "website": "https://reginacoeliparish.com/",
+    "source": "https://reginacoeliparish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "On Wednesdays from 5:30 PM at St. Joseph, Alliance, and St. Louis, Louisville.",
+    "confessionSource": "https://reginacoeliparish.com/sacraments"
+  },
+  {
+    "id": "st-joseph-alliance",
+    "name": "St. Joseph",
+    "town": "Alliance",
+    "region": "Canton and Kent",
+    "address": "427 E Broadway St, Alliance, OH 44601",
+    "lat": 40.9191,
+    "lon": -81.0993,
+    "osm": ["way-632691919"],
+    "website": "https://www.stjoseph-alliance.org/",
+    "source": "https://www.stjoseph-alliance.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "except the first Wednesday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "note": "except the first Wednesday"
+      }
+    ],
+    "note": "On the first Wednesday of the month, Mass and confession are at St. Joseph, Maximo."
+  },
+  {
+    "id": "st-joseph-maximo",
+    "name": "St. Joseph",
+    "town": "Maximo",
+    "region": "Canton and Kent",
+    "address": "12055 Easton St NE, Maximo, OH 44650",
+    "lat": 40.8769,
+    "lon": -81.1716,
+    "osm": ["node-357448123"],
+    "website": "https://reginacoeliparish.com/",
+    "source": "https://reginacoeliparish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "first Wednesday"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:15",
+        "note": "first Wednesday"
+      }
+    ],
+    "note": "From the website of Regina Coeli, Alliance.",
+    "confessionSource": "https://reginacoeliparish.com/sacraments"
+  },
+  {
+    "id": "st-isidore-st-louis-louisville",
+    "name": "St. Isidore, St. Louis",
+    "town": "Louisville",
+    "region": "Canton and Kent",
+    "address": "300 N Chapel St, Louisville, OH 44641",
+    "lat": 40.8387,
+    "lon": -81.2595,
+    "osm": ["relation-8299411"],
+    "website": "https://www.saintlouiscc.org/",
+    "source": "https://www.saintlouiscc.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:15"
+      }
+    ],
+    "confessionSource": "https://www.saintlouiscc.org/sacraments"
+  },
+  {
+    "id": "st-isidore-sacred-heart-of-mary-harrisburg",
+    "name": "St. Isidore, Sacred Heart of Mary",
+    "town": "Harrisburg",
+    "region": "Canton and Kent",
+    "address": "8267 Nickel Plate Ave NE, Louisville, OH 44641",
+    "lat": 40.8921,
+    "lon": -81.228,
+    "osm": ["way-1307760044"],
+    "website": "https://www.saintlouiscc.org/",
+    "source": "https://www.saintlouiscc.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "basilica-of-st-john-the-baptist-canton",
+    "name": "Basilica of St. John the Baptist",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "627 McKinley Ave NW, Canton, OH 44703",
+    "lat": 40.8029,
+    "lon": -81.3771,
+    "osm": ["way-607998179"],
+    "website": "https://www.sjbspcanton.org/",
+    "source": "https://www.sjbspcanton.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "May–October"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "November–April"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "November–April"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30",
+        "note": "November–April"
+      }
+    ],
+    "note": "The parish’s two churches swap their weekend Masses in May and November."
+  },
+  {
+    "id": "st-peter-canton",
+    "name": "St. Peter",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "726 Cleveland Ave NW, Canton, OH 44702",
+    "lat": 40.8034,
+    "lon": -81.3748,
+    "website": "https://www.sjbspcanton.org/",
+    "source": "https://www.sjbspcanton.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "November–April"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "May–October"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "with the school"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "May–October"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "note": "May–October"
+      }
+    ],
+    "note": "The parish’s two churches swap their weekend Masses in May and November.",
+    "confessionSource": "https://www.sjbspcanton.org/sacraments"
+  },
+  {
+    "id": "christ-the-servant-canton",
+    "name": "Christ the Servant",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "833 39th St NW, Canton, OH 44709",
+    "lat": 40.8419,
+    "lon": -81.3797,
+    "osm": ["node-357448324"],
+    "website": "https://christtheservantparish.org/",
+    "source": "https://christtheservantparish.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "guardian-angels-st-joan-of-arc-canton",
+    "name": "Guardian Angels, St. Joan of Arc",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "4940 Tuscarawas St W, Canton, OH 44708",
+    "lat": 40.7936,
+    "lon": -81.4411,
+    "osm": ["way-469874468"],
+    "website": "https://gacanton.org/",
+    "source": "https://gacanton.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "with the school"
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "guardian-angels-st-joseph-canton",
+    "name": "Guardian Angels, St. Joseph",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "2427 Tuscarawas St W, Canton, OH 44708",
+    "lat": 40.7993,
+    "lon": -81.4018,
+    "osm": ["node-357448421"],
+    "website": "https://gacanton.org/",
+    "source": "https://gacanton.org/mass-times/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "On Saturdays at 10:00 AM at St. Joan of Arc, the parish’s other church."
+  },
+  {
+    "id": "little-flower-canton",
+    "name": "Little Flower",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "2040 Diamond St NE, Canton, OH 44721",
+    "lat": 40.8965,
+    "lon": -81.3428,
+    "osm": ["node-357448234"],
+    "website": "https://www.littleflowerparish.com/",
+    "source": "https://www.littleflowerparish.com/mass-times",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-st-anthony-canton",
+    "name": "St. Francis of Assisi, St. Anthony",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "1530 11th St SE, Canton, OH 44707",
+    "lat": 40.7881,
+    "lon": -81.3615,
+    "osm": ["node-357449223"],
+    "website": "https://www.stfrancisofassisiparish.com/",
+    "source": "https://www.stfrancisofassisiparish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "10:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-st-benedict-canton",
+    "name": "St. Francis of Assisi, St. Benedict",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "2207 3rd St SE, Canton, OH 44707",
+    "lat": 40.7917,
+    "lon": -81.3468,
+    "osm": ["node-357449220"],
+    "website": "https://www.stfrancisofassisiparish.com/",
+    "source": "https://www.stfrancisofassisiparish.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-the-archangel-canton",
+    "name": "St. Michael the Archangel",
+    "town": "Canton",
+    "region": "Canton and Kent",
+    "address": "3430 St Michaels Blvd NW, Canton, OH 44718",
+    "lat": 40.8358,
+    "lon": -81.4209,
+    "osm": ["node-357448467"],
+    "website": "https://www.stmichaelcanton.org/",
+    "source": "https://www.stmichaelcanton.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "note": "1st/3rd of the month"
+      }
+    ]
+  },
+  {
+    "id": "sts-philip-and-james-canal-fulton",
+    "name": "Sts. Philip and James",
+    "town": "Canal Fulton",
+    "region": "Canton and Kent",
+    "address": "412 High St NE, Canal Fulton, OH 44614",
+    "lat": 40.8926,
+    "lon": -81.5991,
+    "osm": ["way-1232815524"],
+    "website": "https://sspjcanalfulton.com/",
+    "source": "https://sspjcanalfulton.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "divine-mercy-st-barbara-massillon",
+    "name": "Divine Mercy, St. Barbara",
+    "town": "Massillon",
+    "region": "Canton and Kent",
+    "address": "2813 Lincoln Way NW, Massillon, OH 44647",
+    "lat": 40.7956,
+    "lon": -81.5604,
+    "osm": ["node-357447851"],
+    "website": "https://divinemercymassillon.org/",
+    "source": "https://divinemercymassillon.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At St. Mary and St. Joseph, the parish’s other churches."
+  },
+  {
+    "id": "divine-mercy-st-joseph-massillon",
+    "name": "Divine Mercy, St. Joseph",
+    "town": "Massillon",
+    "region": "Canton and Kent",
+    "address": "322 3rd St SE, Massillon, OH 44646",
+    "lat": 40.7945,
+    "lon": -81.5177,
+    "osm": ["node-357447721"],
+    "website": "https://divinemercymassillon.org/",
+    "source": "https://divinemercymassillon.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "15:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "divine-mercy-st-mary-massillon",
+    "name": "Divine Mercy, St. Mary",
+    "town": "Massillon",
+    "region": "Canton and Kent",
+    "address": "206 Cherry Rd NE, Massillon, OH 44646",
+    "lat": 40.8019,
+    "lon": -81.5224,
+    "osm": ["node-357447762"],
+    "website": "https://divinemercymassillon.org/",
+    "source": "https://divinemercymassillon.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-st-therese-brewster",
+    "name": "Holy Family, St. Therese",
+    "town": "Brewster",
+    "region": "Canton and Kent",
+    "address": "512 Wabash Ave S, Brewster, OH 44613",
+    "lat": 40.7079,
+    "lon": -81.598,
+    "website": "https://holyfamilyparishnavarre.org/",
+    "source": "https://holyfamilyparishnavarre.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionSource": "https://holyfamilyparishnavarre.org/sacraments"
+  },
+  {
+    "id": "holy-family-st-clement-navarre",
+    "name": "Holy Family, St. Clement",
+    "town": "Navarre",
+    "region": "Canton and Kent",
+    "address": "216 Wooster St NE, Navarre, OH 44662",
+    "lat": 40.7243,
+    "lon": -81.518,
+    "osm": ["node-357448596"],
+    "website": "https://holyfamilyparishnavarre.org/",
+    "source": "https://holyfamilyparishnavarre.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:45",
+        "note": "first Sunday"
+      }
+    ],
+    "confessionSource": "https://holyfamilyparishnavarre.org/sacraments"
+  },
+  {
+    "id": "st-paul-north-canton",
+    "name": "St. Paul",
+    "town": "North Canton",
+    "region": "Canton and Kent",
+    "address": "241 S Main St, North Canton, OH 44720",
+    "lat": 40.875,
+    "lon": -81.4019,
+    "osm": ["relation-9653263"],
+    "website": "https://www.stpaulncanton.org/",
+    "source": "https://www.stpaulncanton.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:45",
+        "end": "19:45",
+        "note": "first Tuesday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-uniontown",
+    "name": "Holy Spirit",
+    "town": "Uniontown",
+    "region": "Canton and Kent",
+    "address": "2952 Edison St NW, Uniontown, OH 44685",
+    "lat": 40.9765,
+    "lon": -81.3961,
+    "website": "https://www.holyspiritunoh.org/",
+    "source": "https://www.holyspiritunoh.org/blankae14bb34",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the 5:00 PM Saturday Mass on the 1st and 2nd weekends of the month, and after the 9:30 AM Sunday Mass on the 3rd and 4th."
+  },
+  {
+    "id": "st-james-waynesburg",
+    "name": "St. James",
+    "town": "Waynesburg",
+    "region": "Canton and Kent",
+    "address": "400 W Lisbon St, Waynesburg, OH 44688",
+    "lat": 40.6656,
+    "lon": -81.2671,
+    "osm": ["way-587768608"],
+    "website": "https://sites.google.com/youngstowndiocese.org/www-stjamescpwayne-org/home",
+    "source": "https://sites.google.com/youngstowndiocese.org/www-stjamescpwayne-org/home",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:15",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-perpetual-help-aurora",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Aurora",
+    "region": "Canton and Kent",
+    "address": "342 S Chillicothe Rd, Aurora, OH 44202",
+    "lat": 41.3079,
+    "lon": -81.3456,
+    "website": "https://www.olphaurora.org/",
+    "source": "https://www.olphaurora.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-ambrose-garrettsville",
+    "name": "St. Ambrose",
+    "town": "Garrettsville",
+    "region": "Canton and Kent",
+    "address": "10692 Freedom St, Garrettsville, OH 44231",
+    "lat": 41.2833,
+    "lon": -81.0973,
+    "osm": ["way-342271301"],
+    "website": "http://www.stambroseonline.com/",
+    "source": "https://doy.org/saint-ambrose-parish-garretsville/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "st-katharine-drexel-st-patrick-kent",
+    "name": "St. Katharine Drexel, St. Patrick",
+    "town": "Kent",
+    "region": "Canton and Kent",
+    "address": "313 N Depeyster St, Kent, OH 44240",
+    "lat": 41.1562,
+    "lon": -81.3563,
+    "osm": ["way-234697847"],
+    "website": "https://www.saintkatharinedrexelparish.org/",
+    "source": "https://www.saintkatharinedrexelparish.org/landing",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-katharine-drexel-newman-center-kent",
+    "name": "St. Katharine Drexel, Newman Center",
+    "town": "Kent",
+    "region": "Canton and Kent",
+    "address": "1424 Horning Rd, Kent, OH 44240",
+    "lat": 41.1521,
+    "lon": -81.3386,
+    "osm": ["way-201313457"],
+    "website": "https://www.saintkatharinedrexelparish.org/",
+    "source": "https://www.saintkatharinedrexelparish.org/landing",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-katharine-drexel-immaculate-conception-ravenna",
+    "name": "St. Katharine Drexel, Immaculate Conception",
+    "town": "Ravenna",
+    "region": "Canton and Kent",
+    "address": "409 W Main St, Ravenna, OH 44266",
+    "lat": 41.1578,
+    "lon": -81.2486,
+    "osm": ["way-753587227"],
+    "website": "https://www.saintkatharinedrexelparish.org/",
+    "source": "https://www.saintkatharinedrexelparish.org/landing",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-mantua",
+    "name": "St. Joseph",
+    "town": "Mantua",
+    "region": "Canton and Kent",
+    "address": "11045 St Joseph Blvd, Mantua, OH 44255",
+    "lat": 41.2936,
+    "lon": -81.2284,
+    "osm": ["way-342239061"],
+    "website": "https://stjosephmantua.com/",
+    "source": "https://doy.org/saint-joseph-parish-mantua/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      }
+    ],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "st-john-neumann-st-joseph-mogadore",
+    "name": "St. John Neumann, St. Joseph",
+    "town": "Mogadore",
+    "region": "Canton and Kent",
+    "address": "2643 Waterloo Rd, Mogadore, OH 44260",
+    "lat": 41.0282,
+    "lon": -81.2974,
+    "website": "https://neumann.church/",
+    "source": "https://doy.org/saint-john-neumann-parish-rootstown-mogadore/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "note": "6:00 PM in summer"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Youngstown’s online directory",
+    "confessionNote": "The directory says Saturday at 4:30 PM, which is also when it lists Mass, so ask the parish."
+  },
+  {
+    "id": "st-john-neumann-st-peter-of-the-fields-rootstown",
+    "name": "St. John Neumann, St. Peter of the Fields",
+    "town": "Rootstown",
+    "region": "Canton and Kent",
+    "address": "3487 Old Forge Rd, Rootstown, OH 44272",
+    "lat": 41.0706,
+    "lon": -81.2682,
+    "website": "https://neumann.church/",
+    "source": "https://doy.org/saint-john-neumann-parish-rootstown-mogadore/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      }
+    ],
+    "directory": "Diocese of Youngstown’s online directory"
+  },
+  {
+    "id": "st-joan-of-arc-streetsboro",
+    "name": "St. Joan of Arc",
+    "town": "Streetsboro",
+    "region": "Canton and Kent",
+    "address": "8894 State Route 14, Streetsboro, OH 44241",
+    "lat": 41.2315,
+    "lon": -81.3273,
+    "website": "https://www.sjoa-church.org/",
+    "source": "https://www.sjoa-church.org/mass-times9da770d5",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
   }
 ]
