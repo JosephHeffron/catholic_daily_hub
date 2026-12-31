@@ -34886,5 +34886,1840 @@
         "start": "16:00"
       }
     ]
+  },
+  {
+    "id": "triumph-of-the-cross-steubenville",
+    "name": "Triumph of the Cross",
+    "town": "Steubenville",
+    "region": "Steubenville and Carrollton",
+    "address": "200 Rosemont Ave, Steubenville, OH 43952",
+    "lat": 40.3747,
+    "lon": -80.6624,
+    "osm": ["node-357465039"],
+    "website": "https://www.triumphofthecross.org/",
+    "source": "https://www.triumphofthecross.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-steubenville",
+    "name": "St. Peter",
+    "town": "Steubenville",
+    "region": "Steubenville and Carrollton",
+    "address": "425 N 4th St, Steubenville, OH 43952",
+    "lat": 40.3648,
+    "lon": -80.6128,
+    "osm": ["way-725958745"],
+    "website": "https://www.stpetersteub.com/",
+    "source": "https://www.stpetersteub.com/mass-and-confession/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:30",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-chapel-franciscan-university-steubenville",
+    "name": "Christ the King Chapel, Franciscan University",
+    "town": "Steubenville",
+    "region": "Steubenville and Carrollton",
+    "address": "1235 University Blvd, Steubenville, OH 43952",
+    "lat": 40.3762,
+    "lon": -80.6205,
+    "website": "https://chapel.franciscan.edu/",
+    "source": "https://chapel.franciscan.edu/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "16:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "16:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "16:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "15:00",
+        "end": "16:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Friday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "note": "During the school year. Check the university’s website in summer and during breaks."
+  },
+  {
+    "id": "holy-family-steubenville",
+    "name": "Holy Family",
+    "town": "Steubenville",
+    "region": "Steubenville and Carrollton",
+    "address": "2655 Alexander Ave, Steubenville, OH 43952",
+    "lat": 40.3762,
+    "lon": -80.6465,
+    "website": "https://holyfamilysteubenville.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "blessed-sacrament-wintersville",
+    "name": "Blessed Sacrament",
+    "town": "Wintersville",
+    "region": "Steubenville and Carrollton",
+    "address": "852 Main St, Wintersville, OH 43953",
+    "lat": 40.3752,
+    "lon": -80.7025,
+    "website": "https://www.wintersvilleparishes.org/",
+    "source": "https://www.wintersvilleparishes.org/mass-confession-adoration",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "21:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-wintersville",
+    "name": "Our Lady of Lourdes",
+    "town": "Wintersville",
+    "region": "Steubenville and Carrollton",
+    "address": "1521 Bantam Ridge Rd, Steubenville, OH 43953",
+    "lat": 40.3549,
+    "lon": -80.7284,
+    "website": "https://www.wintersvilleparishes.org/",
+    "source": "https://www.wintersvilleparishes.org/mass-confession-adoration",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At Blessed Sacrament, Wintersville, and by appointment."
+  },
+  {
+    "id": "st-francis-of-assisi-toronto",
+    "name": "St. Francis of Assisi",
+    "town": "Toronto",
+    "region": "Steubenville and Carrollton",
+    "address": "601 Loretta Ave, Toronto, OH 43964",
+    "lat": 40.4621,
+    "lon": -80.6041,
+    "website": "https://www.sfsjtoronto.com/",
+    "source": "https://www.sfsjtoronto.com/mass-and-confession-times-2/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At St. Joseph, Toronto."
+  },
+  {
+    "id": "st-joseph-toronto",
+    "name": "St. Joseph",
+    "town": "Toronto",
+    "region": "Steubenville and Carrollton",
+    "address": "1225 N River Ave, Toronto, OH 43964",
+    "lat": 40.4778,
+    "lon": -80.6007,
+    "website": "https://www.sfsjtoronto.com/",
+    "source": "https://www.sfsjtoronto.com/mass-and-confession-times-2/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:30",
+        "end": "11:30"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-mingo-junction",
+    "name": "St. Agnes",
+    "town": "Mingo Junction",
+    "region": "Steubenville and Carrollton",
+    "address": "204 St Clair Ave, Mingo Junction, OH 43938",
+    "lat": 40.3195,
+    "lon": -80.6096,
+    "osm": ["node-357465065"],
+    "website": "https://www.stagnesmingo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-tiltonsville",
+    "name": "St. Joseph",
+    "town": "Tiltonsville",
+    "region": "Steubenville and Carrollton",
+    "address": "204 Mound St, Tiltonsville, OH 43963",
+    "lat": 40.1685,
+    "lon": -80.699,
+    "website": "https://stjosephtiltonsville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-adalbert-dillonvale",
+    "name": "St. Adalbert",
+    "town": "Dillonvale",
+    "region": "Steubenville and Carrollton",
+    "address": "39 Smithfield St, Dillonvale, OH 43917",
+    "lat": 40.2027,
+    "lon": -80.7722,
+    "website": "https://stjosephtiltonsville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-casimir-adena",
+    "name": "St. Casimir",
+    "town": "Adena",
+    "region": "Steubenville and Carrollton",
+    "address": "221 Hanna Ave, Adena, OH 43901",
+    "lat": 40.216,
+    "lon": -80.8764,
+    "website": "https://stjosephtiltonsville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-amsterdam",
+    "name": "St. Joseph",
+    "town": "Amsterdam",
+    "region": "Steubenville and Carrollton",
+    "address": "346 N Main St, Amsterdam, OH 43903",
+    "lat": 40.4758,
+    "lon": -80.9233,
+    "osm": ["way-1476194334"],
+    "website": "https://www.diosteub.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-fisher-richmond",
+    "name": "St. John Fisher",
+    "town": "Richmond",
+    "region": "Steubenville and Carrollton",
+    "address": "7457 State Route 152, Richmond, OH 43944",
+    "lat": 40.4277,
+    "lon": -80.778,
+    "website": "https://www.diosteub.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-mercy-carrollton",
+    "name": "Our Lady of Mercy",
+    "town": "Carrollton",
+    "region": "Steubenville and Carrollton",
+    "address": "748 Roswell Rd SW, Carrollton, OH 44615",
+    "lat": 40.5783,
+    "lon": -81.0993,
+    "website": "http://www.olmcarrollton.org/",
+    "source": "http://www.olmcarrollton.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:45",
+        "end": "21:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "15:00",
+        "end": "16:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-the-immaculate-conception-morges",
+    "name": "St. Mary of the Immaculate Conception",
+    "town": "Morges",
+    "region": "Steubenville and Carrollton",
+    "address": "8012 Bachelor Rd NW, Waynesburg, OH 44688",
+    "lat": 40.6352,
+    "lon": -81.2447,
+    "website": "http://www.olmcarrollton.org/",
+    "source": "http://www.olmcarrollton.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before the Sunday Mass by request, or by appointment."
+  },
+  {
+    "id": "st-francis-xavier-malvern",
+    "name": "St. Francis Xavier",
+    "town": "Malvern",
+    "region": "Steubenville and Carrollton",
+    "address": "125 S Carrollton St, Malvern, OH 44644",
+    "lat": 40.6885,
+    "lon": -81.1728,
+    "website": "https://www.stgabriel-stfrancis.org/",
+    "source": "https://www.stgabriel-stfrancis.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "16:55"
+      }
+    ]
+  },
+  {
+    "id": "st-gabriel-minerva",
+    "name": "St. Gabriel",
+    "town": "Minerva",
+    "region": "Steubenville and Carrollton",
+    "address": "400 W High St, Minerva, OH 44657",
+    "lat": 40.7287,
+    "lon": -81.1062,
+    "website": "https://www.stgabriel-stfrancis.org/",
+    "source": "https://www.stgabriel-stfrancis.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "14:45"
+      }
+    ]
+  },
+  {
+    "id": "st-teresa-of-avila-cadiz",
+    "name": "St. Teresa of Avila",
+    "town": "Cadiz",
+    "region": "Steubenville and Carrollton",
+    "address": "143 E South St, Cadiz, OH 43907",
+    "lat": 40.2705,
+    "lon": -80.9986,
+    "osm": ["node-357510465"],
+    "website": "https://harrisoncountycatholicchurches.org/",
+    "source": "https://harrisoncountycatholicchurches.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Tuesday after the 4:30 PM Mass, until 5:30 PM."
+  },
+  {
+    "id": "sacred-heart-hopedale",
+    "name": "Sacred Heart",
+    "town": "Hopedale",
+    "region": "Steubenville and Carrollton",
+    "address": "209 Cross St, Hopedale, OH 43976",
+    "lat": 40.3241,
+    "lon": -80.8964,
+    "osm": ["node-357521099"],
+    "website": "https://harrisoncountycatholicchurches.org/",
+    "source": "https://harrisoncountycatholicchurches.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Sunday after the 11:00 AM Mass, until noon."
+  },
+  {
+    "id": "st-matthias-freeport",
+    "name": "St. Matthias",
+    "town": "Freeport",
+    "region": "Steubenville and Carrollton",
+    "address": "Freeport, OH 43973",
+    "lat": 40.2106,
+    "lon": -81.2662,
+    "website": "https://harrisoncountycatholicchurches.org/",
+    "source": "https://harrisoncountycatholicchurches.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Saturday after the 7:00 PM Mass, until 8:00 PM."
+  },
+  {
+    "id": "st-mary-st-clairsville",
+    "name": "St. Mary",
+    "town": "St. Clairsville",
+    "region": "St. Clairsville and Cambridge",
+    "address": "212 W Main St, St. Clairsville, OH 43950",
+    "lat": 40.0792,
+    "lon": -80.9059,
+    "osm": ["node-357504785"],
+    "website": "https://stmaryschurchstc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-frances-cabrini-colerain",
+    "name": "St. Frances Cabrini",
+    "town": "Colerain",
+    "region": "St. Clairsville and Cambridge",
+    "address": "72581 US Route 250, Colerain, OH 43916",
+    "lat": 40.1259,
+    "lon": -80.8087,
+    "website": "https://stmaryschurchstc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-martins-ferry",
+    "name": "St. Mary",
+    "town": "Martins Ferry",
+    "region": "St. Clairsville and Cambridge",
+    "address": "20 N 4th St, Martins Ferry, OH 43935",
+    "lat": 40.0966,
+    "lon": -80.7231,
+    "website": "https://www.stmarysmf.com/",
+    "source": "https://www.stmarysmf.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00"
+      }
+    ],
+    "note": "Its weekday Masses are in the parish’s bulletin."
+  },
+  {
+    "id": "st-john-the-evangelist-bellaire",
+    "name": "St. John the Evangelist",
+    "town": "Bellaire",
+    "region": "St. Clairsville and Cambridge",
+    "address": "415 37th St, Bellaire, OH 43906",
+    "lat": 40.0195,
+    "lon": -80.7419,
+    "osm": ["node-357510399"],
+    "website": "https://bnspcatholic.org/",
+    "source": "https://bnspcatholic.org/?page_id=1007",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-shadyside",
+    "name": "St. Mary",
+    "town": "Shadyside",
+    "region": "St. Clairsville and Cambridge",
+    "address": "240 E 40th St, Shadyside, OH 43947",
+    "lat": 39.9701,
+    "lon": -80.7489,
+    "website": "https://bnspcatholic.org/",
+    "source": "https://bnspcatholic.org/?page_id=1007",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-bridgeport",
+    "name": "St. Joseph",
+    "town": "Bridgeport",
+    "region": "St. Clairsville and Cambridge",
+    "address": "68210 Neola Ave, Bridgeport, OH 43912",
+    "lat": 40.0701,
+    "lon": -80.7843,
+    "osm": ["way-1473390677"],
+    "website": "https://www.diosteub.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthony-of-padua-bridgeport",
+    "name": "St. Anthony of Padua",
+    "town": "Bridgeport",
+    "region": "St. Clairsville and Cambridge",
+    "address": "630 Main St, Bridgeport, OH 43912",
+    "lat": 40.0724,
+    "lon": -80.7493,
+    "osm": ["way-1461855426"],
+    "website": "https://www.diosteub.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-barnesville",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Barnesville",
+    "region": "St. Clairsville and Cambridge",
+    "address": "306 W Main St, Barnesville, OH 43713",
+    "lat": 39.9886,
+    "lon": -81.1807,
+    "osm": ["way-637614620"],
+    "website": "https://www.diosteub.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-temperanceville",
+    "name": "St. Mary",
+    "town": "Temperanceville",
+    "region": "St. Clairsville and Cambridge",
+    "address": "55699 Marietta St, Barnesville, OH 43713",
+    "lat": 39.9078,
+    "lon": -81.2296,
+    "website": "https://www.diosteub.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "christ-our-light-st-benedict-cambridge",
+    "name": "Christ Our Light, St. Benedict",
+    "town": "Cambridge",
+    "region": "St. Clairsville and Cambridge",
+    "address": "701 Gomber Ave, Cambridge, OH 43725",
+    "lat": 40.0276,
+    "lon": -81.5915,
+    "osm": ["way-631912145"],
+    "website": "https://www.colcatholic.org/",
+    "source": "https://www.colcatholic.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "christ-our-light-sts-peter-and-paul-oratory-lore-city",
+    "name": "Christ Our Light, Sts. Peter and Paul Oratory",
+    "town": "Lore City",
+    "region": "St. Clairsville and Cambridge",
+    "address": "136 High Ave, Lore City, OH 43755",
+    "lat": 39.9828,
+    "lon": -81.4564,
+    "website": "https://www.colcatholic.org/",
+    "source": "https://www.colcatholic.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:45",
+        "end": "12:15"
+      }
+    ]
+  },
+  {
+    "id": "st-sylvester-woodsfield",
+    "name": "St. Sylvester",
+    "town": "Woodsfield",
+    "region": "St. Clairsville and Cambridge",
+    "address": "330 S Main St, Woodsfield, OH 43793",
+    "lat": 39.7582,
+    "lon": -81.1183,
+    "osm": ["way-774691602"],
+    "website": "https://www.monroecountycatholic.org/",
+    "source": "https://www.monroecountycatholic.org/copy-of-2025",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "with the school"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "note": "From the parish’s bulletins. Its weekday Masses change some weeks."
+  },
+  {
+    "id": "st-john-the-baptist-miltonsburg",
+    "name": "St. John the Baptist",
+    "town": "Miltonsburg",
+    "region": "St. Clairsville and Cambridge",
+    "address": "35560 Miltonsburg-Calais Rd, Woodsfield, OH 43793",
+    "lat": 39.8376,
+    "lon": -81.1757,
+    "website": "https://www.monroecountycatholic.org/",
+    "source": "https://www.monroecountycatholic.org/copy-of-2025",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "12:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:00",
+        "end": "12:30"
+      }
+    ],
+    "note": "From the parish’s bulletins. Its weekday Masses change some weeks."
+  },
+  {
+    "id": "st-stephen-caldwell",
+    "name": "St. Stephen",
+    "town": "Caldwell",
+    "region": "St. Clairsville and Cambridge",
+    "address": "1036 Belford St, Caldwell, OH 43724",
+    "lat": 39.7497,
+    "lon": -81.5252,
+    "website": "http://nccchurches.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "corpus-christi-belle-valley",
+    "name": "Corpus Christi",
+    "town": "Belle Valley",
+    "region": "St. Clairsville and Cambridge",
+    "address": "221 Main St, Belle Valley, OH 43717",
+    "lat": 39.7913,
+    "lon": -81.5572,
+    "website": "http://nccchurches.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-carlisle",
+    "name": "St. Michael",
+    "town": "Carlisle",
+    "region": "St. Clairsville and Cambridge",
+    "address": "44935 Carlisle Rd, Caldwell, OH 43724",
+    "lat": 39.7456,
+    "lon": -81.3648,
+    "website": "http://nccchurches.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-immaculate-conception-fulda",
+    "name": "St. Mary of the Immaculate Conception",
+    "town": "Fulda",
+    "region": "St. Clairsville and Cambridge",
+    "address": "43700 Fulda Rd, Caldwell, OH 43724",
+    "lat": 39.7239,
+    "lon": -81.4155,
+    "website": "http://nccchurches.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-henry-harriettsville",
+    "name": "St. Henry",
+    "town": "Harriettsville",
+    "region": "St. Clairsville and Cambridge",
+    "address": "36573 County Road 47, Lower Salem, OH 45745",
+    "lat": 39.6295,
+    "lon": -81.3382,
+    "osm": ["way-1015023985"],
+    "website": "https://www.diosteub.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "basilica-of-st-mary-of-the-assumption-marietta",
+    "name": "Basilica of St. Mary of the Assumption",
+    "town": "Marietta",
+    "region": "Marietta and Athens",
+    "address": "506 4th St, Marietta, OH 45750",
+    "lat": 39.4211,
+    "lon": -81.4561,
+    "osm": ["way-772544866"],
+    "website": "https://stmarysmarietta.org/",
+    "source": "https://stmarysmarietta.org/mass-schedule/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-bernard-beverly",
+    "name": "St. Bernard",
+    "town": "Beverly",
+    "region": "Marietta and Athens",
+    "address": "309 7th St, Beverly, OH 45715",
+    "lat": 39.5494,
+    "lon": -81.6365,
+    "website": "https://stbernardbeverly.org/",
+    "source": "https://stbernardbeverly.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "16:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-churchtown",
+    "name": "St. John the Baptist",
+    "town": "Churchtown",
+    "region": "Marietta and Athens",
+    "address": "17784 State Route 676, Marietta, OH 45750",
+    "lat": 39.4664,
+    "lon": -81.545,
+    "website": "https://www.stjohnchurchtown.com/",
+    "source": "https://www.stjohnchurchtown.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "8:00 AM in summer"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "except the first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "06:45",
+        "end": "07:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mercy-lowell",
+    "name": "Our Lady of Mercy",
+    "town": "Lowell",
+    "region": "Marietta and Athens",
+    "address": "5001 Lowell Hill Rd, Lowell, OH 45744",
+    "lat": 39.5228,
+    "lon": -81.5282,
+    "website": "https://www.olmlowell.com/",
+    "source": "https://www.olmlowell.com/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-ambrose-little-hocking",
+    "name": "St. Ambrose",
+    "town": "Little Hocking",
+    "region": "Marietta and Athens",
+    "address": "5080 School House Rd, Little Hocking, OH 45742",
+    "lat": 39.2882,
+    "lon": -81.6654,
+    "website": "http://stambroseohio.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-mcconnelsville",
+    "name": "St. James",
+    "town": "McConnelsville",
+    "region": "Marietta and Athens",
+    "address": "257 E Bell Ave, McConnelsville, OH 43756",
+    "lat": 39.6468,
+    "lon": -81.8502,
+    "osm": ["node-357494215"],
+    "website": "http://stjamesmcconnelsville.org/",
+    "source": "http://stjamesmcconnelsville.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "st-paul-athens",
+    "name": "St. Paul",
+    "town": "Athens",
+    "region": "Marietta and Athens",
+    "address": "38 N College St, Athens, OH 45701",
+    "lat": 39.3304,
+    "lon": -82.0996,
+    "osm": ["node-357466720"],
+    "website": "https://athenscatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-university-parish-athens",
+    "name": "Christ the King University Parish",
+    "town": "Athens",
+    "region": "Marietta and Athens",
+    "address": "75 Stewart St, Athens, OH 45701",
+    "lat": 39.3258,
+    "lon": -82.0953,
+    "website": "https://athenscatholic.org/christ-the-king-university-parish",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-cross-glouster",
+    "name": "Holy Cross",
+    "town": "Glouster",
+    "region": "Marietta and Athens",
+    "address": "31 Republic Ave, Glouster, OH 45732",
+    "lat": 39.5009,
+    "lon": -82.0819,
+    "website": "https://athenscatholic.org/holy-cross-st-mary-of-the-hills",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-pomeroy",
+    "name": "Sacred Heart",
+    "town": "Pomeroy",
+    "region": "Marietta and Athens",
+    "address": "161 Mulberry Ave, Pomeroy, OH 45769",
+    "lat": 39.0295,
+    "lon": -82.0372,
+    "website": "https://athenscatholic.org/sacred-heart-1",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-louis-gallipolis",
+    "name": "St. Louis",
+    "town": "Gallipolis",
+    "region": "Marietta and Athens",
+    "address": "85 State St, Gallipolis, OH 45631",
+    "lat": 38.8093,
+    "lon": -82.2069,
+    "website": "https://www.stlouiscatholicchurchgallia.org/",
+    "source": "https://www.stlouiscatholicchurchgallia.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "confessionNote": "Also after the 8:00 AM Mass on the Thursday before the first Friday.",
+    "confessionSource": "https://www.stlouiscatholicchurchgallia.org/sacraments.html"
+  },
+  {
+    "id": "st-joseph-ironton",
+    "name": "St. Joseph",
+    "town": "Ironton",
+    "region": "Marietta and Athens",
+    "address": "501 Chestnut St, Ironton, OH 45638",
+    "lat": 38.5294,
+    "lon": -82.6776,
+    "osm": ["node-357463758"],
+    "website": "http://www.lawcocatholic.org/",
+    "source": "http://www.lawcocatholic.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ],
+    "note": "New times from January 5, 2027."
+  },
+  {
+    "id": "st-lawrence-otoole-ironton",
+    "name": "St. Lawrence O’Toole",
+    "town": "Ironton",
+    "region": "Marietta and Athens",
+    "address": "611 Center St, Ironton, OH 45638",
+    "lat": 38.5372,
+    "lon": -82.6824,
+    "osm": ["node-357463766"],
+    "website": "http://www.lawcocatholic.org/",
+    "source": "http://www.lawcocatholic.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:00"
+      }
+    ],
+    "note": "New times from January 5, 2027."
+  },
+  {
+    "id": "st-mary-pine-grove",
+    "name": "St. Mary",
+    "town": "Pine Grove",
+    "region": "Marietta and Athens",
+    "address": "1059 County Road 26, Ironton, OH 45638",
+    "lat": 38.6109,
+    "lon": -82.6824,
+    "website": "http://www.lawcocatholic.org/",
+    "source": "http://www.lawcocatholic.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:15"
+      }
+    ],
+    "note": "New times from January 5, 2027."
+  },
+  {
+    "id": "st-ann-chesapeake",
+    "name": "St. Ann",
+    "town": "Chesapeake",
+    "region": "Marietta and Athens",
+    "address": "310 3rd Ave, Chesapeake, OH 45619",
+    "lat": 38.4285,
+    "lon": -82.4544,
+    "osm": ["node-8418517751"],
+    "website": "http://www.lawcocatholic.org/",
+    "source": "http://www.lawcocatholic.org/",
+    "checked": "2026-12-30",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ],
+    "note": "New times from January 5, 2027."
   }
 ]

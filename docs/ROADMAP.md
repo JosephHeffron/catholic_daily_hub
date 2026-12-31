@@ -345,7 +345,21 @@ Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`): Mass
   - 88 more churches, in four regions: Akron, Lorain and Elyria, Mentor and Chardon, and Medina and Wooster. 58 have Mass times and 53 have confession times. Of the other 30, 28 have websites that refuse automated visits, and 2 have no working website; each is listed with a link. St. Anne in Rittman is left out: it has had no regular Masses since September 2025.
 - [x] **Unit 130 — Diocese of Youngstown.** (L)
   - 83 more churches, in three regions: Youngstown and Salem, Warren and Ashtabula, and Canton and Kent. 82 have Mass times and 57 have confession times: 69 from the parish’s own website or one it shares, and 13 from the diocese’s online directory, marked as such, where the parish has no website of its own or one that refuses automated visits. The other one, a campus chapel, is listed with a link. Six more are left out, because their parish or the diocese lists no regular Mass there.
-- [ ] **Unit 131 — Diocese of Steubenville.** (M)
+- [x] **Unit 131 — Diocese of Steubenville.** (M)
+  - 54 more churches, in three regions: Steubenville and Carrollton, St. Clairsville and Cambridge, and Marietta and Athens. 31 have Mass times and 24 have confession times, all from the parish’s own website or one it shares. Of the other 23, 16 have websites that refuse automated visits or don’t open, and 7 have no website that could be found; each is listed with a link.
+
+## Phases 15–22 — Every parish in the US
+
+Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`). The plan, with every diocese and its number of parishes, is in [`us-parishes.md`](us-parishes.md).
+
+- [ ] **Phase 15 — Groundwork** (Units 132–135): the reading tools in the repo, a page for each state, “Near me” across state lines, and a way to check saved times again. After Indiana, Kentucky and West Virginia, and before Michigan.
+- [ ] **Phase 16 — Ohio’s neighbors:** 2,158 parishes, up to 8 pull requests.
+- [ ] **Phase 17 — The rest of the Midwest:** 2,940 parishes, up to 10 pull requests.
+- [ ] **Phase 18 — The Northeast:** 3,113 parishes, up to 15 pull requests.
+- [ ] **Phase 19 — The South:** 2,051 parishes, up to 12 pull requests.
+- [ ] **Phase 20 — Texas and the Plains:** 2,295 parishes, up to 8 pull requests.
+- [ ] **Phase 21 — The West:** 2,502 parishes, up to 16 pull requests.
+- [ ] **Phase 22 — Eastern Catholic churches and the Ordinariate:** 698 parishes, up to 2 pull requests.
 
 ## Not planned yet
 
