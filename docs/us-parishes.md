@@ -31,17 +31,17 @@ This came after Indiana, Kentucky and West Virginia, and before Michigan and Pen
 
 The times page used to send every church to the visitor’s browser: 163 KB for 1,560 churches would have become about 2 MB for the whole country.
 
-- [ ] **Unit 132 — The reading tools, in the repo.** (M)
-  - The scripts used so far live in a temporary folder and are lost with it. Put them in `scripts/times/`: visit each parish’s site slowly and only where it allows, build the entries, place each church on the map, match it to OpenStreetMap, and look for every saved time again on its source page. A person or Claude still reads every time; no script picks one out.
+- [x] **Unit 132 — The reading tools, in the repo.** (M)
+  - `scripts/times/` holds them: visit each parish’s site slowly and only where it allows, build the entries, place each church on the map, match it to OpenStreetMap, and look for every saved time again on its source page. `.claude/rules/parish-times.md` says how to use them. A person or Claude still reads every time; no script picks one out.
 - [x] **Unit 133 — A page for each state.** (L)
   - `/parishes/times` is the place to choose a state, and the table is on `/parishes/times/ohio` and the pages for Indiana, Kentucky and West Virginia. One data file per diocese replaced `data/parishTimes.json`, and the finder, My Parish and `/contribute` open only the files they need. Old links still work.
   - The page says which states are ready and sends everyone else to Find a Parish.
   - No page is over 200 KB to download. Ohio is 87 KB for 750 churches, so the largest states should stay under the limit too.
 - [x] **Unit 134 — “Near me” across state lines.** (M)
   - Someone in Cincinnati still sees Kentucky and Indiana. The browser works out which dioceses are close and loads only those. The location still never leaves the browser.
-- [ ] **Unit 135 — Checking times again.** (L)
-  - A script visits each saved source page and lists only the churches whose times are no longer there, so only those are read again by hand. Reading everything again twice a year, as now, isn’t possible for 16,000 churches.
-  - **Done when:** it has been run on all of Ohio, and a sample of the churches it passes is confirmed by hand.
+- [x] **Unit 135 — Checking times again.** (L)
+  - `scripts/times/check.ts` visits each saved source page and lists only the churches whose times are no longer there, so only those are read again by hand. Reading everything again twice a year, as now, isn’t possible for 16,000 churches.
+  - **Run on all of Ohio** on 2026-12-31: of 536 churches with times, 495 were as saved, 32 were listed to read again and 9 had a page that didn’t open. Nine of the churches it passed were read again by hand, and all were right. None of the listed pages that could be read showed a changed time: they keep times in a picture, a PDF or a calendar, or word them another way.
 
 ## Phases 14 and 16–22 — Area by area
 

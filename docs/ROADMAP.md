@@ -352,7 +352,7 @@ Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`): Mass
 
 Requested by the owner on 2026-12-30 (`docs/owner-requests/2026-12-30.md`). The plan, with every diocese and its number of parishes, is in [`us-parishes.md`](us-parishes.md).
 
-- [ ] **Phase 15 — Groundwork** (Units 132–135): the reading tools in the repo, a page for each state, “Near me” across state lines, and a way to check saved times again. Before Michigan.
+- [x] **Phase 15 — Groundwork** (Units 132–135): the reading tools in the repo, a page for each state, “Near me” across state lines, and a way to check saved times again. Before Michigan.
   - [x] **Units 133 and 134 — A page for each state, and “Near me” across state lines.** (L) `/parishes/times` lists the states, and Ohio, Indiana, Kentucky and West Virginia each have a page. The churches are kept in one file per diocese; no church or time changed. “Near me” looks at the dioceses close by, whichever state they are in, and also works before choosing a state. Sending in times starts with the state.
 - [ ] **Phase 16 — Ohio’s neighbors:** 1,471 parishes left, up to 5 pull requests.
   - [x] **Unit 136 — Indiana.** (L) 369 more churches, in fifteen regions of its five dioceses. 231 have Mass times and 182 have confession times: 196 from the parish’s own website or one it shares, and 35 from the diocese’s own directory (Fort Wayne-South Bend’s online, Evansville’s 2026 yearbook), marked as such. Of the other 138, 110 have websites that refuse automated visits or don’t open (nearly every parish in the Diocese of Lafayette), 7 have websites with no clear weekly schedule, and 21 have no working website that could be found; each is listed with a link.
