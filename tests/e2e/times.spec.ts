@@ -94,12 +94,12 @@ test('starts on the South region, and shows another or all of them', async ({ pa
   await region.selectOption('Northwest')
   await expect(status).toContainText('36 churches')
   await region.selectOption('all')
-  await expect(status).toContainText('610 churches')
+  await expect(status).toContainText('841 churches')
 })
 
 test('groups the regions by diocese, and shows Northern Kentucky', async ({ page }) => {
   const region = page.getByRole('combobox', { name: 'Region' })
-  await expect(region.locator('optgroup')).toHaveCount(8)
+  await expect(region.locator('optgroup')).toHaveCount(12)
   await expect(
     region.locator('optgroup[label="Diocese of Covington"] option', {
       hasText: 'Northern Kentucky',
@@ -412,6 +412,47 @@ test('shows the Diocese of Steubenville, and a parish whose times are about to c
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
+test('shows Indiana, the time zone where it is not Eastern, and a yearbook’s times', async ({
+  page,
+}) => {
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(
+    region.locator('optgroup[label="Diocese of Fort Wayne-South Bend"] option'),
+  ).toHaveText(['Fort Wayne', 'Auburn and Huntington', 'South Bend and Elkhart'])
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Gary and Hammond: .* in Central Time$/)).toBeVisible()
+  for (const [name, count] of [
+    ['Indianapolis', 23],
+    ['Tell City', 4],
+    ['Fort Wayne', 14],
+    ['Gary and Hammond', 22],
+    ['Evansville', 34],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`${count} churches`)
+  }
+  // Read from the diocese's yearbook, and the dialog says so.
+  await page.getByRole('combobox', { name: 'Day', exact: true }).selectOption('Sunday')
+  await page
+    .getByRole('button', { name: /St\. Wendel/ })
+    .first()
+    .click()
+  await expect(page.getByRole('dialog', { name: 'St. Wendel' })).toContainText(
+    'Diocese of Evansville’s 2026 yearbook',
+  )
+  await page.keyboard.press('Escape')
+  // Nearly every website in this diocese refuses automated visits, so its churches are links.
+  await region.selectOption('Lafayette and Muncie')
+  await expect(status).toContainText('1 church')
+  await expect(page.getByRole('link', { name: 'St. Boniface', exact: true })).toHaveAttribute(
+    'href',
+    'https://www.stboniface.org/',
+  )
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
 test.describe('near me', () => {
   test.use({
     permissions: ['geolocation'],
@@ -434,7 +475,7 @@ test.describe('near me', () => {
     expect(sent.filter((s) => s.includes('39.12') || s.includes('84.36'))).toEqual([])
     // Looking near a place covers every region.
     await page.getByRole('button', { name: 'Any distance' }).click()
-    await expect(status).toContainText('610 churches')
+    await expect(status).toContainText('841 churches')
   })
 
   test('reaches across the river', async ({ page, context }) => {
