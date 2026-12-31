@@ -29,8 +29,9 @@ for (const [device, other, own, chosen] of [
     const errors: string[] = []
     page.on('pageerror', (e) => errors.push(e.message))
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
-    // The day page's painting, which Wikimedia refuses when asked too often.
-    await page.route('https://upload.wikimedia.org/**', (route) =>
+    // The day page's painting, which Wikimedia refuses when asked too often. On the context, as the
+    // service worker may be the one asking.
+    await page.context().route('https://upload.wikimedia.org/**', (route) =>
       route.fulfill({
         contentType: 'image/svg+xml',
         body: '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720"/>',
