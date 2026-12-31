@@ -50,19 +50,45 @@ const COVERS: Record<Region, string> = {
     'St. Clairsville, Martins Ferry, Bellaire, Barnesville, Cambridge, Caldwell, Woodsfield and nearby',
   'Marietta and Athens':
     'Marietta, Beverly, McConnelsville, Athens, Pomeroy, Gallipolis, Ironton, Chesapeake and nearby',
+  Indianapolis: 'the city of Indianapolis, Speedway and Beech Grove',
+  'Greenwood and Danville':
+    'Greenwood, Plainfield, Danville, Brownsburg, Mooresville, Greenfield and Fortville',
+  'Bloomington and Columbus':
+    'Bloomington, Columbus, Bedford, Seymour, North Vernon, Franklin, Martinsville, French Lick and nearby',
+  'New Albany and Madison':
+    'New Albany, Jeffersonville, Clarksville, Corydon, Madison, Scottsburg, Salem and nearby',
+  'Tell City': 'Tell City, Cannelton, Troy, St. Meinrad and nearby, in Central Time',
+  'Terre Haute': 'Terre Haute, Brazil, Greencastle, Clinton and Rockville',
+  'Richmond and Connersville':
+    'Richmond, Connersville, New Castle, Rushville, Liberty and Cambridge City',
+  Evansville:
+    'Evansville, Newburgh, Mount Vernon, Princeton, Boonville, Rockport, Santa Claus and nearby, in Central Time',
+  'Jasper and Vincennes':
+    'Jasper, Huntingburg, Ferdinand, Vincennes, Washington, Loogootee, Linton, Sullivan and nearby, in Eastern Time',
+  'Fort Wayne': 'Fort Wayne, New Haven, Monroeville and nearby',
+  'Auburn and Huntington':
+    'Auburn, Angola, Kendallville, Columbia City, Warsaw, Huntington, Wabash, Bluffton, Decatur and nearby',
+  'South Bend and Elkhart':
+    'South Bend, Notre Dame, Mishawaka, Granger, Elkhart, Goshen, Plymouth, Culver and nearby',
+  'Gary and Hammond':
+    'Gary, Hammond, East Chicago, Whiting, Merrillville, Crown Point, Schererville, Munster and nearby, in Central Time',
+  'Valparaiso and Michigan City':
+    'Valparaiso, Portage, Chesterton, Michigan City, La Porte, Knox and nearby, in Central Time',
+  'Lafayette and Muncie':
+    'Lafayette, Carmel, Fishers, Noblesville, Kokomo, Muncie, Anderson, Logansport and nearby',
 }
 
 export const metadata = {
   title: 'Mass and Confession Times — Catholic Daily Hub',
   description:
-    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, Northern Kentucky, Southeast Indiana and nearby: a row for each time and a column for each day.',
+    'Weekly Mass and confession times in Cincinnati, Dayton, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, Northern Kentucky, Indiana and nearby: a row for each time and a column for each day.',
 }
 
 export default function ParishTimesPage() {
   return (
     <section className="space-y-6">
       <PageHeader
-        eyebrow="Cincinnati, Columbus, Cleveland, Toledo and nearby"
+        eyebrow="Ohio, Indiana and Northern Kentucky"
         title="Mass and Confession Times"
         aside={
           <Link className="btn-ghost" href="/parishes">

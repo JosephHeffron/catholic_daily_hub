@@ -11,19 +11,19 @@ Until an area is read, Find a Parish already covers it: it lists the churches on
 | Phase | Area                                          | Parishes   | Left to read | Pull requests  |
 | ----- | --------------------------------------------- | ---------- | ------------ | -------------- |
 | 14    | Ohio                                          | 728        | 0            | 0              |
-| 16    | Ohio’s neighbors                              | 2,230      | 2,158        | 8              |
+| 16    | Ohio’s neighbors                              | 2,230      | 1,810        | 7              |
 | 17    | The rest of the Midwest                       | 2,940      | 2,940        | 10             |
 | 18    | The Northeast                                 | 3,113      | 3,113        | 15             |
 | 19    | The South                                     | 2,051      | 2,051        | 12             |
 | 20    | Texas and the Plains                          | 2,295      | 2,295        | 8              |
 | 21    | The West                                      | 2,502      | 2,502        | 16             |
 | 22    | Eastern Catholic churches and the Ordinariate | 698        | 698          | 2              |
-|       | **Total**                                     | **16,557** | **15,757**   | **71 at most** |
+|       | **Total**                                     | **16,557** | **15,409**   | **70 at most** |
 
 - **Where the numbers come from:** each diocese’s page on [Catholic-Hierarchy](https://www.catholic-hierarchy.org/country/dus.html), mostly for 2023, looked up on 2026-12-30. They are for planning only, and a few may be off (Dodge City’s 18 looks low). Parishes merge every year, so each diocese’s own list of churches is what counts when its turn comes.
-- **A pull request holds up to about 400 parishes**, usually a whole state. Larger states are split by diocese, and small neighbors can share one, so there may be fewer than 71.
-- **Pace so far:** 55 to 100 churches an hour, with the tests, over Units 113–131. The 16,300 or so churches left would take Claude about 160 to 300 hours of work, plus the waits for GitHub’s tests.
-- **What to expect:** 74% of the 829 churches listed so far have times. For most of the others, the parish’s website refuses automated visits or doesn’t open. Those stay listed with a link unless a member sends the times in.
+- **A pull request holds up to about 400 parishes**, usually a whole state. Larger states are split by diocese, and small neighbors can share one, so there may be fewer than 70.
+- **Pace so far:** 55 to 100 churches an hour, with the tests, over Units 113–131. The 15,900 or so churches left would take Claude about 160 to 300 hours of work, plus the waits for GitHub’s tests.
+- **What to expect:** 70% of the 1,198 churches listed so far have times. For most of the others, the parish’s website refuses automated visits or doesn’t open. Those stay listed with a link unless a member sends the times in.
 
 ## Phase 15 — Groundwork for the whole country
 
@@ -57,11 +57,11 @@ Done.
 
 ### Phase 16 — Ohio’s neighbors
 
-The Diocese of Covington and the Batesville Deanery (southeast Indiana) are already read. Detroit comes last: its parishes are being regrouped [from July 2027 to July 2028](https://www.cbsnews.com/amp/detroit/news/archdiocese-of-detroit-restructure-mass-priests-parishes).
+Indiana and the Diocese of Covington are already read. Detroit comes last: its parishes are being regrouped [from July 2027 to July 2028](https://www.cbsnews.com/amp/detroit/news/archdiocese-of-detroit-restructure-mass-priests-parishes).
 
 | State         | Dioceses and their parishes                                                                                               | Parishes | Left to read | Pull requests |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------- | -------- | ------------ | ------------- |
-| Indiana       | Indianapolis 126, Fort Wayne-South Bend 81, Lafayette 61, Gary 59, Evansville 45                                          | 372      | 348          | 1             |
+| Indiana       | Indianapolis 126, Fort Wayne-South Bend 81, Lafayette 61, Gary 59, Evansville 45                                          | 372      | 0            | 0             |
 | Kentucky      | Louisville 110, Owensboro 78, Lexington 59, Covington 48                                                                  | 295      | 247          | 1             |
 | West Virginia | Wheeling-Charleston 92                                                                                                    | 92       | 92           | 1             |
 | Michigan      | Detroit 214, Grand Rapids 80, Gaylord 75, Marquette 73, Lansing 72, Saginaw 56, Kalamazoo 46                              | 616      | 616          | 2             |

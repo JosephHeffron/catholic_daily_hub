@@ -25,8 +25,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Archdiocese of Cincinnati': { lat: 39.76, lon: -84.19, miles: 90 },
     // Falmouth
     'Diocese of Covington': { lat: 38.68, lon: -84.33, miles: 60 },
-    // Batesville
-    'Archdiocese of Indianapolis': { lat: 39.3, lon: -85.22, miles: 40 },
+    // Between Bloomington and Columbus; it runs from Fortville to Tell City on the Ohio River.
+    'Archdiocese of Indianapolis': { lat: 39.05, lon: -86.1, miles: 90 },
     // It runs from Ada and Bolivar in the north to Portsmouth on the Ohio River.
     'Diocese of Columbus': { lat: 39.96, lon: -83, miles: 100 },
     // Fostoria
@@ -37,12 +37,22 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Youngstown': { lat: 41.28, lon: -80.96, miles: 55 },
     // Between Marietta and Caldwell; it runs from Minerva to Ironton along the Ohio River.
     'Diocese of Steubenville': { lat: 39.55, lon: -81.55, miles: 95 },
+    // Near Petersburg
+    'Diocese of Evansville': { lat: 38.4, lon: -87.2, miles: 55 },
+    // Near Columbia City
+    'Diocese of Fort Wayne-South Bend': { lat: 41.3, lon: -85.6, miles: 65 },
+    // Valparaiso
+    'Diocese of Gary': { lat: 41.47, lon: -87.05, miles: 32 },
+    // Near Kokomo; it runs from Lake Village by Illinois to Union City by Ohio.
+    'Diocese of Lafayette in Indiana': { lat: 40.45, lon: -86.2, miles: 85 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
 const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>> = {
   'Diocese of Covington': 'covdio.org',
   'Diocese of Youngstown': 'doy.org',
+  'Diocese of Evansville': 'evdiomessage-archive.org',
+  'Diocese of Fort Wayne-South Bend': 'diocesefwsb.org',
 }
 
 describe('data/parishTimes.json', () => {
