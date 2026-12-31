@@ -5,6 +5,7 @@ import { SerwistProvider } from '@serwist/turbopack/react'
 import { Cormorant_Garamond, Inter } from 'next/font/google'
 import Link from 'next/link'
 import CorrectionLink from '@/components/CorrectionLink'
+import CountVisit from '@/components/CountVisit'
 import SiteNav from '@/components/SiteNav'
 import { liturgicalDayOffline } from '@/lib/utils/liturgicalDay'
 import { todayInZone } from '@/lib/utils/date'
@@ -80,6 +81,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body className="bg-page text-fg antialiased">
         {/* The service worker is production-only, so the dev server always serves fresh code. */}
         <SerwistProvider swUrl="/serwist/sw.js" disable={process.env.NODE_ENV !== 'production'}>
+          <CountVisit />
           <a
             href="#main"
             className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 rounded bg-surface px-3 py-2 text-fg shadow"

@@ -3,6 +3,7 @@ import {
   listAdd,
   listNewest,
   listRemove,
+  listScores,
   listSize,
   storeDelete,
   storeGet,
@@ -235,17 +236,19 @@ export async function askForReset(who: string): Promise<void> {
   if (account && !account.blocked) await listAdd('resets', Date.now(), account.id)
 }
 
-const waitingForOwner = async () => {
-  const [resets, sent, board] = await Promise.all([
+/** How much waits for the owner on /owner, of each kind. */
+export async function waitingForOwner() {
+  const [resets, sent, posts] = await Promise.all([
     listSize('resets'),
     waitingCount(),
     forOwnerCount(),
   ])
-  return resets + sent + board
+  return { resets, sent, posts }
 }
 
 export async function describe({ account, mustChange }: SignedIn): Promise<Me> {
   const owner = isOwner(account)
+  const waits = owner && !mustChange ? await waitingForOwner() : null
   return {
     username: account.username,
     email: account.email,
@@ -253,7 +256,7 @@ export async function describe({ account, mustChange }: SignedIn): Promise<Me> {
     owner,
     mustChange,
     mayPost: mayPost(account),
-    ...(owner && !mustChange ? { waiting: await waitingForOwner() } : {}),
+    ...(waits ? { waiting: waits.resets + waits.sent + waits.posts } : {}),
   }
 }
 
@@ -278,10 +281,16 @@ export async function resetRequests(): Promise<ResetRequest[]> {
   }))
 }
 
+export const memberCount = () => listSize('users')
+
 export async function members(): Promise<{ total: number; newest: Member[] }> {
-  const [total, ids] = await Promise.all([listSize('users'), listNewest('users', MEMBERS_SHOWN)])
+  const [total, ids] = await Promise.all([memberCount(), listNewest('users', MEMBERS_SHOWN)])
   return { total, newest: (await accountsOf(ids)).map(member) }
 }
+
+/** When the newest accounts were made, for the owner's statistics (lib/analytics). */
+export const joinTimes = async (): Promise<Date[]> =>
+  (await listScores('users', 1000)).map((ms) => new Date(ms))
 
 export const findMember = async (who: string): Promise<Member | null> => {
   const account = await findAccount(who)

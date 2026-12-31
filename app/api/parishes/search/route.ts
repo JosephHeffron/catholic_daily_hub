@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
+import { countSearch } from '@/lib/analytics/counts'
 import { findParishes } from '@/lib/parishes/directory'
 import { RADIUS_OPTIONS, roundCoord } from '@/lib/parishes/distance'
 import { geocode } from '@/lib/parishes/geocode'
@@ -51,6 +52,7 @@ export async function POST(req: Request) {
     try {
       const place = await geocode(body.q)
       if (!place) {
+        await countSearch(req, 'none')
         return NextResponse.json(
           { error: `We couldn't find "${body.q}". Try a 5-digit ZIP code or "City, State".` },
           { status: 404 },
@@ -73,6 +75,7 @@ export async function POST(req: Request) {
   // From here the answer is a stream of NDJSON events, so the page can show the first
   // churches while the rest are still being looked up.
   const radiusMiles = body.radius
+  const counted = countSearch(req, 'q' in body ? 'place' : 'near', center, radiusMiles)
   const encoder = new TextEncoder()
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
@@ -105,6 +108,7 @@ export async function POST(req: Request) {
         )
         send({ type: 'error', message: UNAVAILABLE_MESSAGE })
       }
+      await counted
       try {
         controller.close()
       } catch {}

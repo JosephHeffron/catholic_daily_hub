@@ -41,6 +41,7 @@ const pages = [
   '/offline',
   '/account',
   '/owner',
+  '/owner/analytics',
   '/contribute',
   '/questions',
   '/questions?write=1',

@@ -49,5 +49,5 @@ export function createStoredValue<T>(key: string, fallback: T, codec: Codec<T> =
   function useValue(): T {
     return useSyncExternalStore(subscribe, read, () => fallback)
   }
-  return { useValue, write }
+  return { useValue, read, write }
 }

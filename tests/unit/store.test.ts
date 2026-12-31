@@ -109,6 +109,33 @@ describe.each([
     expect(await s.listNewest('l', 10)).toEqual(['ua', 'ub'])
   })
 
+  it('gives a list’s scores, highest first', async () => {
+    const s = await open()
+    expect(await s.listScores('scores', 5)).toEqual([])
+    for (const [score, id] of [
+      [1767200000000, 'ua'],
+      [1767300000000, 'ub'],
+      [5, 'uc'],
+    ] as const)
+      await s.listAdd('scores', score, id)
+    expect(await s.listScores('scores', 5)).toEqual([1767300000000, 1767200000000, 5])
+    expect(await s.listScores('scores', 1)).toEqual([1767300000000])
+  })
+
+  it('adds up counts kept under one key', async () => {
+    const s = await open()
+    expect(await s.countsOf([])).toEqual([])
+    await s.countUp('day', [], 60)
+    await s.countUp('day', ['page|quiz', 'visit|app|phone'], 60)
+    await s.countUp('day', ['page|quiz'], 60)
+    expect(await s.countsOf(['day', 'another'])).toEqual([
+      { 'page|quiz': 2, 'visit|app|phone': 1 },
+      {},
+    ])
+    await s.storeDelete('day')
+    expect(await s.countsOf(['day'])).toEqual([{}])
+  })
+
   it('deletes a list as it does a value', async () => {
     const s = await open()
     await s.listAdd('l', 1, 'ua')
@@ -127,6 +154,17 @@ describe.each([
     expect(await s.storeGet('who')).toBeNull()
     expect(await s.listNewest('users', 5)).toEqual([])
   })
+})
+
+it('forgets counts in Redis after their time', async () => {
+  vi.stubGlobal('fetch', realFetch)
+  env(`http://127.0.0.1:${PORT}`)
+  const { countsOf, countUp } = await import('@/lib/store')
+  await countUp('brief', ['a'], 1)
+  await countUp('brief', ['a'], 1)
+  expect(await countsOf(['brief'])).toEqual([{ a: 2 }])
+  await new Promise((done) => setTimeout(done, 1100))
+  expect(await countsOf(['brief'])).toEqual([{}])
 })
 
 describe('the kept store when Redis is missing or failing', () => {

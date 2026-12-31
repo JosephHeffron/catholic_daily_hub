@@ -33,6 +33,14 @@ const commands = {
     rec.exp = Date.now() + Number(seconds) * 1000
     return 1
   },
+  // Hashes: a Map of each field's count.
+  hincrby(key, field, by) {
+    const rec = live(key) ?? { value: new Map(), exp: Infinity }
+    store.set(key, rec)
+    rec.value.set(String(field), (rec.value.get(String(field)) ?? 0) + Number(by))
+    return rec.value.get(String(field))
+  },
+  hgetall: (key) => [...(live(key)?.value ?? [])].flat().map(String),
   // Sorted sets: a Map of each member's score.
   zadd(key, score, member) {
     const set = live(key)?.value ?? new Map()
@@ -42,12 +50,14 @@ const commands = {
   },
   zrem: (key, member) => Number(live(key)?.value.delete(String(member)) ?? false),
   zcard: (key) => live(key)?.value.size ?? 0,
-  zrange(key, from, to, order) {
+  zrange(key, from, to, ...options) {
+    const names = options.map((o) => String(o).toLowerCase())
     const members = [...(live(key)?.value ?? [])].sort(
       (a, b) => a[1] - b[1] || (a[0] < b[0] ? -1 : 1),
     )
-    if (String(order).toLowerCase() === 'rev') members.reverse()
-    return members.slice(Number(from), Number(to) + 1).map(([member]) => member)
+    if (names.includes('rev')) members.reverse()
+    const found = members.slice(Number(from), Number(to) + 1)
+    return names.includes('withscores') ? found.flat().map(String) : found.map(([member]) => member)
   },
 }
 

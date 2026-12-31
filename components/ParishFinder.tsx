@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useId, useState, useSyncExternalStore, type FormEvent } from 'react'
 import { STATUS_TEXT, formatDate, formatMiles, formatTime } from '@/components/parishText'
+import { countChurch } from '@/lib/analytics/client'
 import { parseStored, readStored, setStored, subscribe, useDetails } from '@/lib/parishes/client'
 import { viewParishes, type ParishSort } from '@/lib/parishes/listView'
 import { osmPageUrl } from '@/lib/parishes/osmLink'
@@ -405,7 +406,10 @@ function ParishCard({
           type="button"
           aria-expanded={open}
           aria-controls={panelId}
-          onClick={() => setOpen((o) => !o)}
+          onClick={() => {
+            if (!open) countChurch(parish.id)
+            setOpen(!open)
+          }}
           className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-medium hover:bg-inset"
         >
           {open ? 'Hide times' : 'Mass & confession times'}

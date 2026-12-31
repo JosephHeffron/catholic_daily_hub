@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { formatDate, formatTime } from '@/components/parishText'
 import { MILES, type Nearby } from '@/components/useNearby'
 import { useSentTimes } from '@/components/useSentTimes'
+import { countChurch } from '@/lib/analytics/client'
 import { DAYS } from '@/lib/parishes/days'
 import {
   buildTable,
@@ -92,6 +93,7 @@ export default function TimesTable({
 
   function show(church: TimesChurch) {
     setOpen(church)
+    countChurch(church.id)
     dialog.current?.showModal()
   }
 

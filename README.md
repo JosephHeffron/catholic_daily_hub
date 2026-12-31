@@ -52,7 +52,7 @@ Set these in `.env.local` on your computer, or in Vercel under **Settings → En
 | `CRON_SECRET`                                        | Required                                  | Protects the daily refresh (see below)                                                              |
 | `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Required for accounts                     | The Redis database for accounts, posts and the shared cache                                         |
 | `KV_REST_API_URL`, `KV_REST_API_TOKEN`               | Instead of the two above                  | The names Vercel's own Upstash integration uses                                                     |
-| `OWNER_USERNAME`                                     | Needed to approve posts and sent-in times | The account that can open `/owner`. Create the account on the site first                            |
+| `OWNER_USERNAME`                                     | Needed to approve posts and sent-in times | The account that can open `/owner` and `/owner/analytics`. Create the account on the site first     |
 | `SITE_TIMEZONE`                                      | Optional                                  | The time zone that decides what "today" is, such as `America/Chicago`. Default: `America/New_York`  |
 | `SITE_URL`                                           | Only if the address changes               | The address used in links, the sitemap and the feed. Default: `https://catholicdailyhub.vercel.app` |
 | `RATE_LIMIT`                                         | Optional                                  | Limits how often one visitor can call `/api/*`, such as `100/m`                                     |
