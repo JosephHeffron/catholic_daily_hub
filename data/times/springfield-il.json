@@ -2548,6 +2548,59 @@
     "confessionSource": "https://www.eiunewman.org/sacraments"
   },
   {
+    "id": "st-charles-borromeo-charleston-il",
+    "name": "St. Charles Borromeo",
+    "town": "Charleston, IL",
+    "region": "Mattoon and Paris",
+    "address": "921 Madison Ave, Charleston, IL 61920",
+    "lat": 39.4964,
+    "lon": -88.1726,
+    "website": "https://www.eiunewman.org/",
+    "source": "https://www.eiunewman.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "at the Newman Catholic Center"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "at the Newman Catholic Center"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "at the Newman Catholic Center"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "at the Newman Catholic Center"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "at the Newman Catholic Center"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "at the Newman Catholic Center"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "at the Newman Catholic Center",
+    "note": "While the church is renovated, its Masses are at the Newman Catholic Center, 500 Roosevelt Ave."
+  },
+  {
     "id": "forty-martyrs-tuscola",
     "name": "Forty Martyrs",
     "town": "Tuscola",

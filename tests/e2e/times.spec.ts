@@ -815,7 +815,7 @@ test('shows Illinois, in Central Time', async ({ page }) => {
     ['Jacksonville and Petersburg', 8],
     ['Quincy and Pittsfield', 9],
     ['Decatur and Taylorville', 12],
-    ['Mattoon and Paris', 11],
+    ['Mattoon and Paris', 12],
     ['Effingham and Newton', 13],
     ['Litchfield and Carlinville', 11],
     ['Alton and Jerseyville', 13],
