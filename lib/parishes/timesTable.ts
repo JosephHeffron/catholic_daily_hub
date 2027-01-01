@@ -302,6 +302,20 @@ export const DIOCESES = [
       'Towanda and Wellsboro',
     ],
   },
+  {
+    name: 'Archdiocese of Philadelphia',
+    slug: 'philadelphia',
+    state: 'pennsylvania',
+    regions: [
+      'Center City and South Philadelphia',
+      'Northeast Philadelphia',
+      'North and West Philadelphia',
+      'Bucks County',
+      'Montgomery County',
+      'Chester County',
+      'Delaware County',
+    ],
+  },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)

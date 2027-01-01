@@ -11,17 +11,17 @@ Until an area is read, Find a Parish already covers it: it lists the churches on
 | Phase | Area                                          | Parishes   | Left to read | Pull requests  |
 | ----- | --------------------------------------------- | ---------- | ------------ | -------------- |
 | 14    | Ohio                                          | 728        | 0            | 0              |
-| 16    | Ohio’s neighbors                              | 2,230      | 214          | 1              |
+| 16    | Ohio’s neighbors                              | 2,230      | 0            | 0              |
 | 17    | The rest of the Midwest                       | 2,940      | 2,940        | 10             |
 | 18    | The Northeast                                 | 3,113      | 3,113        | 15             |
 | 19    | The South                                     | 2,051      | 2,051        | 12             |
 | 20    | Texas and the Plains                          | 2,295      | 2,295        | 8              |
 | 21    | The West                                      | 2,502      | 2,502        | 16             |
 | 22    | Eastern Catholic churches and the Ordinariate | 698        | 698          | 2              |
-|       | **Total**                                     | **16,557** | **13,813**   | **64 at most** |
+|       | **Total**                                     | **16,557** | **13,599**   | **63 at most** |
 
 - **Where the numbers come from:** each diocese’s page on [Catholic-Hierarchy](https://www.catholic-hierarchy.org/country/dus.html), mostly for 2023, looked up on 2026-12-30. They are for planning only, and a few may be off (Dodge City’s 18 looks low). Parishes merge every year, so each diocese’s own list of churches is what counts when its turn comes.
-- **A pull request holds up to about 400 parishes**, usually a whole state. Larger states are split by diocese, and small neighbors can share one, so there may be fewer than 64.
+- **A pull request holds up to about 400 parishes**, usually a whole state. Larger states are split by diocese, and small neighbors can share one, so there may be fewer than 63.
 - **Pace so far:** 55 to 100 churches an hour, with the tests, over Units 113–131. The 15,500 or so churches left would take Claude about 160 to 300 hours of work, plus the waits for GitHub’s tests.
 - **What to expect:** 71% of the 1,560 churches listed so far have times. For most of the others, the parish’s website refuses automated visits or doesn’t open. Those stay listed with a link unless a member sends the times in.
 
@@ -57,7 +57,7 @@ Done.
 
 ### Phase 16 — Ohio’s neighbors
 
-Indiana, Kentucky, West Virginia, Michigan and Pennsylvania apart from Philadelphia are already read. Read the Archdiocese of Detroit again after its changes: its parishes are being regrouped [from July 2027 to July 2028](https://www.cbsnews.com/amp/detroit/news/archdiocese-of-detroit-restructure-mass-priests-parishes).
+Indiana, Kentucky, West Virginia, Michigan and Pennsylvania are already read. Read the Archdiocese of Detroit again after its changes: its parishes are being regrouped [from July 2027 to July 2028](https://www.cbsnews.com/amp/detroit/news/archdiocese-of-detroit-restructure-mass-priests-parishes).
 
 | State         | Dioceses and their parishes                                                                                               | Parishes | Left to read | Pull requests |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------- | -------- | ------------ | ------------- |
@@ -65,7 +65,7 @@ Indiana, Kentucky, West Virginia, Michigan and Pennsylvania apart from Philadelp
 | Kentucky      | Louisville 110, Owensboro 78, Lexington 59, Covington 48                                                                  | 295      | 0            | 0             |
 | West Virginia | Wheeling-Charleston 92                                                                                                    | 92       | 0            | 0             |
 | Michigan      | Detroit 214, Grand Rapids 80, Gaylord 75, Marquette 73, Lansing 72, Saginaw 56, Kalamazoo 46                              | 616      | 0            | 0             |
-| Pennsylvania  | Philadelphia 214, Scranton 114, Pittsburgh 107, Erie 94, Harrisburg 93, Allentown 80, Greensburg 78, Altoona-Johnstown 75 | 855      | 214          | 1             |
+| Pennsylvania  | Philadelphia 214, Scranton 114, Pittsburgh 107, Erie 94, Harrisburg 93, Allentown 80, Greensburg 78, Altoona-Johnstown 75 | 855      | 0            | 0             |
 
 ### Phase 17 — The rest of the Midwest
 

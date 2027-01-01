@@ -723,7 +723,7 @@ test('shows Pennsylvania', async ({ page }) => {
   await openState(page, 'pennsylvania')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
-  await expect(region.locator('optgroup')).toHaveCount(7)
+  await expect(region.locator('optgroup')).toHaveCount(8)
   for (const [name, count] of [
     ['Pittsburgh', 5],
     ['Greensburg and Latrobe', 29],
@@ -753,6 +753,13 @@ test('shows Pennsylvania', async ({ page }) => {
     ['Honesdale and Montrose', 18],
     ['Williamsport', 9],
     ['Towanda and Wellsboro', 9],
+    ['Center City and South Philadelphia', 25],
+    ['Northeast Philadelphia', 25],
+    ['North and West Philadelphia', 26],
+    ['Bucks County', 29],
+    ['Montgomery County', 45],
+    ['Chester County', 25],
+    ['Delaware County', 34],
   ] as const) {
     await region.selectOption(name)
     await expect(status).toContainText(`at ${count} church`)

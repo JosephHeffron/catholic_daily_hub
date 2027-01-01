@@ -85,6 +85,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Allentown': { lat: 40.63, lon: -75.87, miles: 45 },
     // Near Dushore; it runs from Westfield to Matamoras by New York and New Jersey.
     'Diocese of Scranton': { lat: 41.45, lon: -76.12, miles: 85 },
+    // Near King of Prussia; it runs from Oxford by Maryland to Riegelsville and Morrisville.
+    'Archdiocese of Philadelphia': { lat: 40.1, lon: -75.4, miles: 45 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -98,6 +100,7 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Diocese of Grand Rapids': 'grdiocese.org',
   'Diocese of Saginaw': 'saginaw.org',
   'Diocese of Erie': 'eriercd.org',
+  'Archdiocese of Philadelphia': 'archphila.org',
 }
 
 describe('data/times', () => {
