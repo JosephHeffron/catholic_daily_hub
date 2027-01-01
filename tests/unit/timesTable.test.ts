@@ -79,6 +79,12 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Erie': { lat: 41.5, lon: -79.3, miles: 90 },
     // Near Altoona; it runs from McConnellsburg by Maryland to Renovo.
     'Diocese of Altoona-Johnstown': { lat: 40.55, lon: -78.35, miles: 75 },
+    // Near Halifax; it runs from Mercersburg and Quarryville by Maryland to Benton.
+    'Diocese of Harrisburg': { lat: 40.46, lon: -77.01, miles: 70 },
+    // Near Hamburg; it runs from Tower City to Martins Creek by New Jersey.
+    'Diocese of Allentown': { lat: 40.63, lon: -75.87, miles: 45 },
+    // Near Dushore; it runs from Westfield to Matamoras by New York and New Jersey.
+    'Diocese of Scranton': { lat: 41.45, lon: -76.12, miles: 85 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */

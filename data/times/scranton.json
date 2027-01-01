@@ -1,0 +1,5391 @@
+[
+  {
+    "id": "christ-the-king-st-thomas-aquinas-church-archbald",
+    "name": "Christ the King (St. Thomas Aquinas Church)",
+    "town": "Archbald",
+    "region": "Scranton",
+    "address": "429 Church St, Archbald, PA 18403",
+    "lat": 41.4981,
+    "lon": -75.5392,
+    "website": "https://christthekingpa.org/",
+    "source": "https://christthekingpa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-st-mary-of-czestochowa-church-eynon",
+    "name": "Christ the King (St. Mary of Czestochowa Church)",
+    "town": "Eynon",
+    "region": "Scranton",
+    "address": "417 Main St, Eynon, PA 18403",
+    "lat": 41.4957,
+    "lon": -75.5746,
+    "website": "https://christthekingpa.org/",
+    "source": "https://christthekingpa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-the-rosary-st-rose-of-lima-church-carbondale",
+    "name": "Our Lady of the Rosary (St. Rose of Lima Church)",
+    "town": "Carbondale",
+    "region": "Scranton",
+    "address": "6 N Church St, Carbondale, PA 18407",
+    "lat": 41.5722,
+    "lon": -75.5012,
+    "website": "https://www.olorcarbondale.org/",
+    "source": "https://www.olorcarbondale.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-rosary-our-lady-of-mount-carmel-church-carbondale",
+    "name": "Our Lady of the Rosary (Our Lady of Mount Carmel Church)",
+    "town": "Carbondale",
+    "region": "Scranton",
+    "address": "15 Fallbrook St, Carbondale, PA 18407",
+    "lat": 41.5787,
+    "lon": -75.5041,
+    "website": "https://www.olorcarbondale.org/",
+    "source": "https://www.olorcarbondale.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-the-snows-clarks-summit",
+    "name": "Our Lady of the Snows",
+    "town": "Clarks Summit",
+    "region": "Scranton",
+    "address": "301 S State St, Clarks Summit, PA 18411",
+    "lat": 41.4943,
+    "lon": -75.7031,
+    "website": "https://www.abingtoncatholic.org/",
+    "source": "https://www.abingtoncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-the-snows-st-benedict-church-clarks-summit",
+    "name": "Our Lady of the Snows (St. Benedict Church)",
+    "town": "Clarks Summit",
+    "region": "Scranton",
+    "address": "1849 Newton-Ransom Blvd, Clarks Summit, PA 18411",
+    "lat": 41.4515,
+    "lon": -75.7833,
+    "website": "https://www.abingtoncatholic.org/",
+    "source": "https://www.abingtoncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-gregory-clarks-green",
+    "name": "St. Gregory",
+    "town": "Clarks Green",
+    "region": "Scranton",
+    "address": "330 N Abington Rd, Clarks Green, PA 18411",
+    "lat": 41.5042,
+    "lon": -75.6976,
+    "website": "https://www.abingtoncatholic.org/",
+    "source": "https://www.abingtoncatholic.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-abingtons-dalton",
+    "name": "Our Lady of the Abingtons",
+    "town": "Dalton",
+    "region": "Scranton",
+    "address": "207 Seminary Rd, Dalton, PA 18414",
+    "lat": 41.5431,
+    "lon": -75.7636,
+    "website": "https://nepacatholic.com/",
+    "source": "https://nepacatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "visitation-of-the-blessed-virgin-mary-dickson-city",
+    "name": "Visitation of the Blessed Virgin Mary",
+    "town": "Dickson City",
+    "region": "Scranton",
+    "address": "1090 Carmalt St, Dickson City, PA 18519",
+    "lat": 41.4673,
+    "lon": -75.6193,
+    "website": "http://www.vbvm.org/",
+    "source": "http://www.vbvm.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-paul-ii-st-anthony-of-padua-church-dunmore",
+    "name": "St. John Paul II (St. Anthony of Padua Church)",
+    "town": "Dunmore",
+    "region": "Scranton",
+    "address": "208 Smith St, Dunmore, PA 18512",
+    "lat": 41.4177,
+    "lon": -75.6223,
+    "website": "https://www.sjp2parish.com/",
+    "source": "https://www.sjp2parish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:30",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-paul-ii-st-mary-of-mount-carmel-church-dunmore",
+    "name": "St. John Paul II (St. Mary of Mount Carmel Church)",
+    "town": "Dunmore",
+    "region": "Scranton",
+    "address": "322 Chestnut St, Dunmore, PA 18512",
+    "lat": 41.4173,
+    "lon": -75.6294,
+    "website": "https://www.sjp2parish.com/",
+    "source": "https://www.sjp2parish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "queen-of-angels-st-michael-church-jessup",
+    "name": "Queen of Angels (St. Michael Church)",
+    "town": "Jessup",
+    "region": "Scranton",
+    "address": "322 1st Ave, Jessup, PA 18434",
+    "lat": 41.4744,
+    "lon": -75.5676,
+    "website": "https://queenofangelsjessup.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-catherine-of-siena-moscow",
+    "name": "St. Catherine of Siena",
+    "town": "Moscow",
+    "region": "Scranton",
+    "address": "220 Church St, Moscow, PA 18444",
+    "lat": 41.3371,
+    "lon": -75.5217,
+    "osm": ["node-299467960"],
+    "website": "https://scscmoscow.com/",
+    "source": "https://scscmoscow.com/?page_id=2925",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "prince-of-peace-st-mary-of-the-assumption-church-old-forge",
+    "name": "Prince of Peace (St. Mary of the Assumption Church)",
+    "town": "Old Forge",
+    "region": "Scranton",
+    "address": "123 Grace St, Old Forge, PA 18518",
+    "lat": 41.3678,
+    "lon": -75.7384,
+    "website": "https://www.dioceseofscranton.org/find-a-parish/prince-of-peace-parish-old-forge",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-carlo-acutis-st-patrick-church-olyphant",
+    "name": "St. Carlo Acutis (St. Patrick Church)",
+    "town": "Olyphant",
+    "region": "Scranton",
+    "address": "200 Delaware Ave, Olyphant, PA 18447",
+    "lat": 41.4699,
+    "lon": -75.6021,
+    "website": "https://www.saintcarloacutispa.org/",
+    "source": "https://www.saintcarloacutispa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-carlo-acutis-st-anthony-of-padua-church-throop",
+    "name": "St. Carlo Acutis (St. Anthony of Padua Church)",
+    "town": "Throop",
+    "region": "Scranton",
+    "address": "215 Rebecca St, Throop, PA 18512",
+    "lat": 41.4493,
+    "lon": -75.6287,
+    "website": "https://www.saintcarloacutispa.org/",
+    "source": "https://www.saintcarloacutispa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-of-jesus-peckville",
+    "name": "Sacred Heart of Jesus",
+    "town": "Peckville",
+    "region": "Scranton",
+    "address": "1101 Willow St, Peckville, PA 18452",
+    "lat": 41.4777,
+    "lon": -75.5905,
+    "website": "https://www.sacredheartpeckville.org/",
+    "source": "https://www.sacredheartpeckville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-eulalia-roaring-brook-township",
+    "name": "St. Eulalia",
+    "town": "Roaring Brook Township",
+    "region": "Scranton",
+    "address": "214 Blue Shutters Rd, Roaring Brook Township, PA 18444",
+    "lat": 41.3646,
+    "lon": -75.544,
+    "website": "https://www.sainteulalias.com/",
+    "source": "https://www.sainteulalias.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://www.sainteulalias.com/sacraments"
+  },
+  {
+    "id": "st-john-vianney-corpus-christi-church-scott-township",
+    "name": "St. John Vianney (Corpus Christi Church)",
+    "town": "Scott Township",
+    "region": "Scranton",
+    "address": "704 Montdale Rd, Scott Township, PA 18447",
+    "lat": 41.5559,
+    "lon": -75.6244,
+    "website": "http://www.stjvp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-vianney-st-pius-x-church-royal",
+    "name": "St. John Vianney (St. Pius X Church)",
+    "town": "Royal",
+    "region": "Scranton",
+    "address": "3615 State Route 106, Clifford Township, PA 18413",
+    "lat": 41.666,
+    "lon": -75.6162,
+    "website": "http://www.stjvp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "cathedral-of-st-peter-scranton",
+    "name": "Cathedral of St. Peter",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "315 Wyoming Ave, Scranton, PA 18503",
+    "lat": 41.4102,
+    "lon": -75.6636,
+    "website": "https://www.stpeterscathedral.org/",
+    "source": "https://www.stpeterscathedral.org/services",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:30",
+        "end": "11:30"
+      }
+    ]
+  },
+  {
+    "id": "divine-mercy-st-joseph-church-scranton",
+    "name": "Divine Mercy (St. Joseph Church)",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "312 Davis St, Scranton, PA 18505",
+    "lat": 41.3801,
+    "lon": -75.6965,
+    "website": "http://www.divinemercyparish.us/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-scranton",
+    "name": "Immaculate Conception",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "800 Taylor Ave, Scranton, PA 18510",
+    "lat": 41.4093,
+    "lon": -75.6466,
+    "website": "https://www.iccscranton.org/",
+    "source": "https://www.iccscranton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "at the Cathedral of St. Peter, on Saturdays from 10:30 to 11:30 AM"
+  },
+  {
+    "id": "mary-mother-of-god-holy-rosary-church-scranton",
+    "name": "Mary, Mother of God (Holy Rosary Church)",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "316 William St, Scranton, PA 18508",
+    "lat": 41.4403,
+    "lon": -75.6577,
+    "website": "https://www.marymotherofgodparish.org/",
+    "source": "https://www.marymotherofgodparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ann-basilica-scranton",
+    "name": "St. Ann Basilica",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "1250 St Ann St, Scranton, PA 18504",
+    "lat": 41.4025,
+    "lon": -75.6904,
+    "website": "https://stannsbasilicaparish.org/",
+    "source": "https://stannsbasilicaparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "with the novena"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "with the novena"
+      },
+      {
+        "day": "Monday",
+        "time": "15:30",
+        "vigil": false,
+        "note": "with the novena"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "with the novena"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "13:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "13:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "13:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "13:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ],
+    "confessionNote": "also 45 minutes before each Monday Mass"
+  },
+  {
+    "id": "st-ann-basilica-ss-peter-and-paul-church-scranton",
+    "name": "St. Ann Basilica (SS. Peter and Paul Church)",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "1309 W Locust St, Scranton, PA 18504",
+    "lat": 41.4058,
+    "lon": -75.6908,
+    "website": "https://stannsbasilicaparish.org/",
+    "source": "https://stannsbasilicaparish.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-the-archangel-st-lucy-church-scranton",
+    "name": "St. Michael the Archangel (St. Lucy Church)",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "949 Scranton St, Scranton, PA 18504",
+    "lat": 41.4112,
+    "lon": -75.6795,
+    "website": "https://fsspscranton.wordpress.com/",
+    "source": "https://fsspscranton.wordpress.com/mass-devotions/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45"
+      },
+      {
+        "day": "Monday",
+        "start": "07:10",
+        "end": "07:25"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:10",
+        "end": "07:25"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:10",
+        "end": "07:25"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:10",
+        "end": "07:25"
+      },
+      {
+        "day": "Friday",
+        "start": "17:10",
+        "end": "17:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:10",
+        "end": "08:40"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-scranton",
+    "name": "St. Patrick",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "1403 Jackson St, Scranton, PA 18504",
+    "lat": 41.4141,
+    "lon": -75.6836,
+    "website": "https://www.dioceseofscranton.org/find-a-parish/saint-patrick-parish-scranton",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-scranton",
+    "name": "St. Paul",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "1510 Penn Ave, Scranton, PA 18509",
+    "lat": 41.4258,
+    "lon": -75.6487,
+    "website": "https://www.stpaulscranton.org/",
+    "source": "https://www.stpaulscranton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-teresa-of-calcutta-sacred-hearts-of-jesus-and-mary-church-scranton",
+    "name": "St. Teresa of Calcutta (Sacred Hearts of Jesus and Mary Church)",
+    "town": "Scranton",
+    "region": "Scranton",
+    "address": "1217 Prospect Ave, Scranton, PA 18505",
+    "lat": 41.3929,
+    "lon": -75.6691,
+    "website": "https://www.stcparish.com/",
+    "source": "https://www.stcparish.com/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-leo-ashley",
+    "name": "St. Leo",
+    "town": "Ashley",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "33 Manhattan St, Ashley, PA 18706",
+    "lat": 41.2172,
+    "lon": -75.8992,
+    "osm": ["way-561671427"],
+    "website": "http://www.stleos-holyrosary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "queen-of-the-apostles-st-mary-church-avoca",
+    "name": "Queen of the Apostles (St. Mary Church)",
+    "town": "Avoca",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "715 Hawthorne St, Avoca, PA 18641",
+    "lat": 41.3405,
+    "lon": -75.7416,
+    "osm": ["way-1356104809"],
+    "website": "https://stmaryavoca.com/",
+    "source": "https://stmaryavoca.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-elizabeth-of-hungary-bear-creek",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Bear Creek",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "5700 Bear Creek Blvd, Bear Creek, PA 18602",
+    "lat": 41.1787,
+    "lon": -75.758,
+    "website": "https://www.churchofstelizabethstmark.org/",
+    "source": "https://www.churchofstelizabethstmark.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "half an hour before Masses"
+  },
+  {
+    "id": "st-mark-thornhurst",
+    "name": "St. Mark",
+    "town": "Thornhurst",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "1052 Bear Lake Rd, Thornhurst, PA 18424",
+    "lat": 41.2141,
+    "lon": -75.6466,
+    "website": "https://www.churchofstelizabethstmark.org/",
+    "source": "https://www.churchofstelizabethstmark.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "the diocese lists it for the summer only"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "half an hour before Masses"
+  },
+  {
+    "id": "gate-of-heaven-dallas",
+    "name": "Gate of Heaven",
+    "town": "Dallas",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "40 Machell Ave, Dallas, PA 18612",
+    "lat": 41.3349,
+    "lon": -75.9656,
+    "website": "http://www.goholv.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-of-jesus-dupont",
+    "name": "Sacred Heart of Jesus",
+    "town": "Dupont",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "215 Lackawanna Ave, Dupont, PA 18641",
+    "lat": 41.3237,
+    "lon": -75.7432,
+    "website": "https://sacredheartdupont.com/",
+    "source": "https://sacredheartdupont.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "nativity-of-our-lord-holy-rosary-church-duryea",
+    "name": "Nativity of Our Lord (Holy Rosary Church)",
+    "town": "Duryea",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "127 Stephenson St, Duryea, PA 18642",
+    "lat": 41.3528,
+    "lon": -75.765,
+    "website": "https://www.nativityduryea.org/",
+    "source": "https://www.nativityduryea.org/mass-and-confession-times.html",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "06:40",
+        "end": "06:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:40",
+        "end": "06:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "06:40",
+        "end": "06:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:40",
+        "end": "06:55"
+      },
+      {
+        "day": "Friday",
+        "start": "06:40",
+        "end": "06:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "corpus-christi-st-anthony-of-padua-church-exeter",
+    "name": "Corpus Christi (St. Anthony of Padua Church)",
+    "town": "Exeter",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "212 Memorial Ave, Exeter, PA 18643",
+    "lat": 41.3234,
+    "lon": -75.8094,
+    "osm": ["way-1099477163"],
+    "website": "http://corpuschristinepa.com/",
+    "source": "http://corpuschristinepa.com/mass%20times.htm",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "http://corpuschristinepa.com/sacraments.htm"
+  },
+  {
+    "id": "corpus-christi-church-of-the-holy-redeemer-falls",
+    "name": "Corpus Christi (Church of the Holy Redeemer)",
+    "town": "Falls",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "2435 State Route 92, Falls, PA 18615",
+    "lat": 41.4083,
+    "lon": -75.8361,
+    "website": "http://corpuschristinepa.com/",
+    "source": "http://corpuschristinepa.com/mass%20times.htm",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "corpus-christi-immaculate-conception-church-west-pittston",
+    "name": "Corpus Christi (Immaculate Conception Church)",
+    "town": "West Pittston",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "605 Luzerne Ave, West Pittston, PA 18643",
+    "lat": 41.3332,
+    "lon": -75.8026,
+    "osm": ["way-1275140119"],
+    "website": "http://corpuschristinepa.com/",
+    "source": "http://corpuschristinepa.com/mass%20times.htm",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "exaltation-of-the-holy-cross-hanover-township",
+    "name": "Exaltation of the Holy Cross",
+    "town": "Hanover Township",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "420 Main Rd, Hanover Township, PA 18706",
+    "lat": 41.2216,
+    "lon": -75.9438,
+    "osm": ["node-6071968203"],
+    "website": "https://exhc.org/",
+    "source": "https://exhc.org/mass-times",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-victory-harveys-lake",
+    "name": "Our Lady of Victory",
+    "town": "Harveys Lake",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "16 2nd St, Harveys Lake, PA 18618",
+    "lat": 41.3613,
+    "lon": -76.0327,
+    "website": "http://www.goholv.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-mount-carmel-hunlock-creek",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Hunlock Creek",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "2011 State Route 29, Hunlock Creek, PA 18621",
+    "lat": 41.2675,
+    "lon": -76.0801,
+    "website": "https://www.olmcsilkworth.com/",
+    "source": "https://www.olmcsilkworth.com/masstimes",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mount-carmel-st-martha-church-stillwater",
+    "name": "Our Lady of Mount Carmel (St. Martha Church)",
+    "town": "Stillwater",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "260 Bonnieville Rd, Stillwater, PA 17878",
+    "lat": 41.2178,
+    "lon": -76.2668,
+    "website": "https://www.olmcsilkworth.com/",
+    "source": "https://www.olmcsilkworth.com/masstimes",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "second Sunday of the month, after the 10:30 AM Mass"
+  },
+  {
+    "id": "st-ignatius-loyola-kingston",
+    "name": "St. Ignatius Loyola",
+    "town": "Kingston",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "339 N Maple Ave, Kingston, PA 18704",
+    "lat": 41.2661,
+    "lon": -75.8947,
+    "osm": ["way-470470138"],
+    "website": "https://www.stignatiuspa.com/",
+    "source": "https://www.stignatiuspa.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-maria-goretti-laflin",
+    "name": "St. Maria Goretti",
+    "town": "Laflin",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "42 Redwood Dr, Laflin, PA 18702",
+    "lat": 41.29,
+    "lon": -75.7966,
+    "osm": ["way-642003488"],
+    "website": "http://stmariagoretti-laflin.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-larksville",
+    "name": "St. John the Baptist",
+    "town": "Larksville",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "126 Nesbitt St, Larksville, PA 18651",
+    "lat": 41.2567,
+    "lon": -75.9316,
+    "website": "https://larksvilleplymouthcatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-luzerne",
+    "name": "Holy Family",
+    "town": "Luzerne",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "574 Bennett St, Luzerne, PA 18709",
+    "lat": 41.2848,
+    "lon": -75.894,
+    "osm": ["way-864670370"],
+    "website": "https://www.holyfamilyluzerne.org/",
+    "source": "https://www.holyfamilyluzerne.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.holyfamilyluzerne.org/reconciliation"
+  },
+  {
+    "id": "st-faustina-kowalska-our-lady-of-perpetual-help-church-mocanaqua",
+    "name": "St. Faustina Kowalska (Our Lady of Perpetual Help Church)",
+    "town": "Mocanaqua",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "130 Rectory Rd, Mocanaqua, PA 18655",
+    "lat": 41.1412,
+    "lon": -76.1388,
+    "website": "http://www.nanticokecatholic.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-jude-mountain-top",
+    "name": "St. Jude",
+    "town": "Mountain Top",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "420 S Mountain Blvd, Mountain Top, PA 18707",
+    "lat": 41.1222,
+    "lon": -75.909,
+    "website": "https://www.stjc.org/",
+    "source": "https://www.stjc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "st-faustina-kowalska-holy-trinity-church-nanticoke",
+    "name": "St. Faustina Kowalska (Holy Trinity Church)",
+    "town": "Nanticoke",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "520 S Hanover St, Nanticoke, PA 18634",
+    "lat": 41.1989,
+    "lon": -76.0044,
+    "website": "http://www.nanticokecatholic.com/",
+    "source": "http://www.nanticokecatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "weekday Mass times are in the parish bulletin"
+  },
+  {
+    "id": "communion-of-saints-our-lady-of-mount-carmel-church-pittston",
+    "name": "Communion of Saints (Our Lady of Mount Carmel Church)",
+    "town": "Pittston",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "237 William St, Pittston, PA 18640",
+    "lat": 41.3201,
+    "lon": -75.781,
+    "website": "https://www.cospittston.org/",
+    "source": "https://www.cospittston.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "communion-of-saints-st-john-the-evangelist-church-pittston",
+    "name": "Communion of Saints (St. John the Evangelist Church)",
+    "town": "Pittston",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "35 William St, Pittston, PA 18640",
+    "lat": 41.3228,
+    "lon": -75.7884,
+    "website": "https://www.cospittston.org/",
+    "source": "https://www.cospittston.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "communion-of-saints-st-mary-help-of-christians-church-pittston",
+    "name": "Communion of Saints (St. Mary, Help of Christians Church)",
+    "town": "Pittston",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "535 N Main St, Pittston, PA 18640",
+    "lat": 41.3372,
+    "lon": -75.7865,
+    "website": "https://www.cospittston.org/",
+    "source": "https://www.cospittston.org/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ss-peter-and-paul-plains",
+    "name": "SS. Peter and Paul",
+    "town": "Plains",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "13 Hudson Rd, Plains, PA 18705",
+    "lat": 41.2734,
+    "lon": -75.8435,
+    "website": "https://sspeterandpaulplains.com/",
+    "source": "https://sspeterandpaulplains.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-nativity-of-the-blessed-virgin-mary-church-plymouth-pa",
+    "name": "All Saints (Nativity of the Blessed Virgin Mary Church)",
+    "town": "Plymouth, PA",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "66 Willow St, Plymouth, PA 18651",
+    "lat": 41.2427,
+    "lon": -75.9447,
+    "osm": ["node-5167759089"],
+    "website": "https://larksvilleplymouthcatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-therese-shavertown",
+    "name": "St. Therese",
+    "town": "Shavertown",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "64 Davis St, Shavertown, PA 18708",
+    "lat": 41.3109,
+    "lon": -75.9399,
+    "website": "http://www.stthereses-shavertown.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-holy-trinity-church-swoyersville",
+    "name": "St. Elizabeth Ann Seton (Holy Trinity Church)",
+    "town": "Swoyersville",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "116 Hughes St, Swoyersville, PA 18704",
+    "lat": 41.2964,
+    "lon": -75.8693,
+    "website": "https://www.setonpa.com/",
+    "source": "https://www.setonpa.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-help-of-christians-st-marys-wapwallopen",
+    "name": "Our Lady Help of Christians (St. Mary’s)",
+    "town": "Wapwallopen",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "3529 St Marys Rd, Wapwallopen, PA 18660",
+    "lat": 41.0898,
+    "lon": -76.0624,
+    "website": "https://www.stmarydorrance.org/",
+    "source": "https://www.stmarydorrance.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-monica-our-lady-of-sorrows-church-west-wyoming",
+    "name": "St. Monica (Our Lady of Sorrows Church)",
+    "town": "West Wyoming",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "363 W 8th St, West Wyoming, PA 18644",
+    "lat": 41.3178,
+    "lon": -75.8432,
+    "osm": ["node-1432195076"],
+    "website": "http://www.stmonicanepa.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-hope-maternity-of-the-blessed-virgin-mary-church-wilkes-barre",
+    "name": "Our Lady of Hope (Maternity of the Blessed Virgin Mary Church)",
+    "town": "Wilkes-Barre",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "40 Park Ave, Wilkes-Barre, PA 18702",
+    "lat": 41.2382,
+    "lon": -75.8808,
+    "osm": ["node-6097186879"],
+    "website": "https://ourladyofhope.us/",
+    "source": "https://ourladyofhope.us/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-st-patrick-church-wilkes-barre",
+    "name": "St. Andrew (St. Patrick Church)",
+    "town": "Wilkes-Barre",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "316 Parrish St, Wilkes-Barre, PA 18702",
+    "lat": 41.229,
+    "lon": -75.893,
+    "osm": ["node-6091272284"],
+    "website": "https://www.standrewwilkesbarre.org/",
+    "source": "https://www.standrewwilkesbarre.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:25"
+      }
+    ]
+  },
+  {
+    "id": "st-nicholas-wilkes-barre",
+    "name": "St. Nicholas",
+    "town": "Wilkes-Barre",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "226 S Washington St, Wilkes-Barre, PA 18701",
+    "lat": 41.2406,
+    "lon": -75.8873,
+    "osm": ["way-487083307"],
+    "website": "https://www.parishwb.com/",
+    "source": "https://www.parishwb.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-robert-bellarmine-st-aloysius-church-wilkes-barre",
+    "name": "St. Robert Bellarmine (St. Aloysius Church)",
+    "town": "Wilkes-Barre",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "143 W Division St, Wilkes-Barre, PA 18706",
+    "lat": 41.2331,
+    "lon": -75.9141,
+    "website": "https://www.stalschurchwb.com/",
+    "source": "https://www.stalschurchwb.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-frances-xavier-cabrini-wyoming-pa",
+    "name": "St. Frances Xavier Cabrini",
+    "town": "Wyoming, PA",
+    "region": "Wilkes-Barre and Pittston",
+    "address": "585 Mount Olivet Rd, Wyoming, PA 18644",
+    "lat": 41.3484,
+    "lon": -75.8907,
+    "website": "https://sfcbsp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "good-shepherd-drums",
+    "name": "Good Shepherd",
+    "town": "Drums",
+    "region": "Hazleton",
+    "address": "87 S Hunter Hwy, Drums, PA 18222",
+    "lat": 41.0156,
+    "lon": -75.9665,
+    "osm": ["way-656068048"],
+    "website": "https://sites.google.com/view/good-shepherd-church-drums-pa/home",
+    "source": "https://sites.google.com/view/good-shepherd-church-drums-pa/home/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-immaculate-conception-st-ann-church-freeland-pa",
+    "name": "Our Lady of the Immaculate Conception (St. Ann Church)",
+    "town": "Freeland, PA",
+    "region": "Hazleton",
+    "address": "898 Centre St, Freeland, PA 18224",
+    "lat": 41.0202,
+    "lon": -75.8977,
+    "website": "https://sites.google.com/view/olichome-freeland-pa/home",
+    "source": "https://sites.google.com/view/olichome-freeland-pa/home/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "06:00",
+        "end": "06:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:00",
+        "end": "06:50"
+      },
+      {
+        "day": "Friday",
+        "start": "06:00",
+        "end": "06:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-immaculate-conception-st-patrick-church-white-haven",
+    "name": "Our Lady of the Immaculate Conception (St. Patrick Church)",
+    "town": "White Haven",
+    "region": "Hazleton",
+    "address": "411 Allegheny St, White Haven, PA 18661",
+    "lat": 41.0586,
+    "lon": -75.7754,
+    "website": "https://sites.google.com/view/olichome-freeland-pa/home",
+    "source": "https://sites.google.com/view/olichome-freeland-pa/home/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-rosary-hazleton",
+    "name": "Holy Rosary",
+    "town": "Hazleton",
+    "region": "Hazleton",
+    "address": "240 S Poplar St, Hazleton, PA 18201",
+    "lat": 40.947,
+    "lon": -75.9728,
+    "osm": ["way-420922902"],
+    "website": "https://www.holyrosaryhaz.com/",
+    "source": "https://www.holyrosaryhaz.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-peace-most-precious-blood-church-hazleton",
+    "name": "Our Lady of Peace (Most Precious Blood Church)",
+    "town": "Hazleton",
+    "region": "Hazleton",
+    "address": "131 E 4th St, Hazleton, PA 18201",
+    "lat": 40.9632,
+    "lon": -75.9691,
+    "website": "https://www.olpphazleton.org/",
+    "source": "https://www.olpphazleton.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:15",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "ss-cyril-and-methodius-st-joseph-church-hazleton",
+    "name": "SS. Cyril and Methodius (St. Joseph Church)",
+    "town": "Hazleton",
+    "region": "Hazleton",
+    "address": "604 N Laurel St, Hazleton, PA 18201",
+    "lat": 40.9635,
+    "lon": -75.9737,
+    "website": "https://www.sscmparish.com/",
+    "source": "https://www.sscmparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.sscmparish.com/mass-schedule"
+  },
+  {
+    "id": "st-pius-of-pietrelcina-st-gabriel-church-hazleton",
+    "name": "St. Pius of Pietrelcina (St. Gabriel Church)",
+    "town": "Hazleton",
+    "region": "Hazleton",
+    "address": "122 S Wyoming St, Hazleton, PA 18201",
+    "lat": 40.9509,
+    "lon": -75.9756,
+    "website": "https://www.sscmparish.com/",
+    "source": "https://www.sscmparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "note": "from the shared schedule of the Hazleton parishes, linked on that page"
+  },
+  {
+    "id": "holy-annunciation-transfiguration-church-west-hazleton",
+    "name": "Holy Annunciation (Transfiguration Church)",
+    "town": "West Hazleton",
+    "region": "Hazleton",
+    "address": "213 W Green St, West Hazleton, PA 18202",
+    "lat": 40.9596,
+    "lon": -75.9975,
+    "website": "https://www.sscmparish.com/",
+    "source": "https://www.sscmparish.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "from the shared schedule of the Hazleton parishes, linked on that page"
+  },
+  {
+    "id": "st-john-bosco-conyngham",
+    "name": "St. John Bosco",
+    "town": "Conyngham",
+    "region": "Hazleton",
+    "address": "573 State Route 93, Sugarloaf, PA 18249",
+    "lat": 40.9902,
+    "lon": -76.0662,
+    "website": "https://sites.google.com/view/stjohnboscochurchconyngham/home",
+    "source": "https://sites.google.com/view/stjohnboscochurchconyngham/home",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "at 11:00 AM from Memorial Day to Labor Day"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionNote": "also on Mondays from 6:00 to 7:00 PM in Advent and Lent"
+  },
+  {
+    "id": "st-john-bosco-sacred-heart-of-jesus-church-weston-pa",
+    "name": "St. John Bosco (Sacred Heart of Jesus Church)",
+    "town": "Weston, PA",
+    "region": "Hazleton",
+    "address": "554 Main St, Weston, PA 18256",
+    "lat": 40.9406,
+    "lon": -76.1424,
+    "website": "https://sites.google.com/view/stjohnboscochurchconyngham/home",
+    "source": "https://sites.google.com/view/stjohnboscochurchconyngham/home",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-queen-of-peace-brodheadsville",
+    "name": "Our Lady Queen of Peace",
+    "town": "Brodheadsville",
+    "region": "The Poconos",
+    "address": "1402 Route 209, Brodheadsville, PA 18322",
+    "lat": 40.9151,
+    "lon": -75.424,
+    "osm": ["way-1426469306"],
+    "website": "https://qopchurch.org/",
+    "source": "https://qopchurch.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "at 4:00 PM in winter"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30",
+        "note": "2:30–3:30 PM in winter"
+      }
+    ]
+  },
+  {
+    "id": "most-holy-trinity-cresco",
+    "name": "Most Holy Trinity",
+    "town": "Cresco",
+    "region": "The Poconos",
+    "address": "212 Route 390, Cresco, PA 18326",
+    "lat": 41.1345,
+    "lon": -75.297,
+    "osm": ["way-806864500"],
+    "website": "https://www.mht-poconos.org/",
+    "source": "https://www.mht-poconos.org/mass-schedules",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "in the day chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-east-stroudsburg",
+    "name": "St. John",
+    "town": "East Stroudsburg",
+    "region": "The Poconos",
+    "address": "5171 Milford Rd, East Stroudsburg, PA 18302",
+    "lat": 41.0593,
+    "lon": -75.0846,
+    "osm": ["node-6470821812"],
+    "website": "https://www.churchofstjohn.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthew-east-stroudsburg",
+    "name": "St. Matthew",
+    "town": "East Stroudsburg",
+    "region": "The Poconos",
+    "address": "78 Ridgeway St, East Stroudsburg, PA 18301",
+    "lat": 40.9946,
+    "lon": -75.1798,
+    "osm": ["way-806108307"],
+    "website": "https://www.stmatthewspa.org/",
+    "source": "https://www.stmatthewspa.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "18:15",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "also on Saturdays after the 8:00 AM Mass"
+  },
+  {
+    "id": "st-rita-gouldsboro",
+    "name": "St. Rita",
+    "town": "Gouldsboro",
+    "region": "The Poconos",
+    "address": "512 Main St, Gouldsboro, PA 18424",
+    "lat": 41.2445,
+    "lon": -75.4564,
+    "osm": ["way-1466102626"],
+    "website": "http://www.stritaspa.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-veronica-greentown",
+    "name": "St. Veronica",
+    "town": "Greentown",
+    "region": "The Poconos",
+    "address": "122 Shiny Mountain Rd, Greentown, PA 18426",
+    "lat": 41.3831,
+    "lon": -75.2396,
+    "website": "http://www.queenofpeacehawley.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-neumann-lords-valley",
+    "name": "St. John Neumann",
+    "town": "Lords Valley",
+    "region": "The Poconos",
+    "address": "705 Route 739, Hawley, PA 18428",
+    "lat": 41.3449,
+    "lon": -75.042,
+    "website": "https://www.sjneumannchurch.com/",
+    "source": "https://www.sjneumannchurch.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-matamoras",
+    "name": "St. Joseph",
+    "town": "Matamoras",
+    "region": "The Poconos",
+    "address": "309 Avenue F, Matamoras, PA 18336",
+    "lat": 41.371,
+    "lon": -74.7043,
+    "website": "https://www.stjosephsmatamoras.com/",
+    "source": "https://www.stjosephsmatamoras.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-milford-pa",
+    "name": "St. Patrick",
+    "town": "Milford, PA",
+    "region": "The Poconos",
+    "address": "200 E High St, Milford, PA 18337",
+    "lat": 41.323,
+    "lon": -74.7985,
+    "website": "https://saintpatricksmilford.com/",
+    "source": "https://saintpatricksmilford.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:30"
+      }
+    ],
+    "confessionNote": "also on Tuesdays and Wednesdays after the noon Mass"
+  },
+  {
+    "id": "st-vincent-de-paul-milford-pa",
+    "name": "St. Vincent de Paul",
+    "town": "Milford, PA",
+    "region": "The Poconos",
+    "address": "101 St Vincent Dr, Milford, PA 18337",
+    "lat": 41.3036,
+    "lon": -74.973,
+    "website": "https://www.stvdepaulchurch.org/",
+    "source": "https://www.stvdepaulchurch.org/mass-times-popup",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-maximilian-kolbe-our-lady-of-the-lake-church-pocono-pines",
+    "name": "St. Maximilian Kolbe (Our Lady of the Lake Church)",
+    "town": "Pocono Pines",
+    "region": "The Poconos",
+    "address": "5112 Pocono Crest Rd, Pocono Pines, PA 18350",
+    "lat": 41.1044,
+    "lon": -75.4682,
+    "website": "https://www.stmaxkolbepoconos.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-shohola",
+    "name": "St. Ann",
+    "town": "Shohola",
+    "region": "The Poconos",
+    "address": "121 Richardson Ave, Shohola, PA 18458",
+    "lat": 41.4734,
+    "lon": -74.9171,
+    "website": "https://www.stannshohola.org/",
+    "source": "https://www.stannshohola.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true,
+        "note": "at St. Mary’s, Lackawaxen, from May to Columbus Day weekend"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-stroudsburg",
+    "name": "St. Luke",
+    "town": "Stroudsburg",
+    "region": "The Poconos",
+    "address": "818 Main St, Stroudsburg, PA 18360",
+    "lat": 40.9849,
+    "lon": -75.1976,
+    "osm": ["way-791085814"],
+    "website": "https://www.churchofsaintluke.org/",
+    "source": "https://www.churchofsaintluke.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-victory-tannersville",
+    "name": "Our Lady of Victory",
+    "town": "Tannersville",
+    "region": "The Poconos",
+    "address": "327 Cherry Lane Rd, Tannersville, PA 18372",
+    "lat": 41.0354,
+    "lon": -75.2816,
+    "osm": ["way-564946608"],
+    "website": "https://olvchurch.com/",
+    "source": "https://olvchurch.com/mass-schedule/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "also on weekdays after the 8:00 AM Mass"
+  },
+  {
+    "id": "st-john-the-evangelist-st-bernard-church-beach-lake",
+    "name": "St. John the Evangelist (St. Bernard Church)",
+    "town": "Beach Lake",
+    "region": "Honesdale and Montrose",
+    "address": "300 Catholic Church Rd, Beach Lake, PA 18405",
+    "lat": 41.598,
+    "lon": -75.1502,
+    "website": "https://honesdalecatholic.com/",
+    "source": "https://honesdalecatholic.com/st-bernard/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-st-joseph-church-rileyville",
+    "name": "St. John the Evangelist (St. Joseph Church)",
+    "town": "Rileyville",
+    "region": "Honesdale and Montrose",
+    "address": "2270 Hancock Hwy, Equinunk, PA 18417",
+    "lat": 41.7201,
+    "lon": -75.2149,
+    "website": "https://honesdalecatholic.com/",
+    "source": "https://honesdalecatholic.com/st-joseph-church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-honesdale",
+    "name": "St. John the Evangelist",
+    "town": "Honesdale",
+    "region": "Honesdale and Montrose",
+    "address": "150 Terrace St, Honesdale, PA 18431",
+    "lat": 41.5687,
+    "lon": -75.2555,
+    "website": "https://honesdalecatholic.com/",
+    "source": "https://honesdalecatholic.com/st-john-the-evangelist-church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-the-evangelist-st-mary-magdalen-church-honesdale",
+    "name": "St. John the Evangelist (St. Mary Magdalen Church)",
+    "town": "Honesdale",
+    "region": "Honesdale and Montrose",
+    "address": "416 Church St, Honesdale, PA 18431",
+    "lat": 41.5689,
+    "lon": -75.2527,
+    "website": "https://honesdalecatholic.com/",
+    "source": "https://honesdalecatholic.com/st-mary-magdalen-church/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:25",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:25",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:25",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:25",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:25",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:30",
+        "end": "12:00"
+      }
+    ],
+    "confessionNote": "also 15 minutes before weekday Masses"
+  },
+  {
+    "id": "st-brigid-st-augustine-church-brackney",
+    "name": "St. Brigid (St. Augustine Church)",
+    "town": "Brackney",
+    "region": "Honesdale and Montrose",
+    "address": "295 Church Rd, Brackney, PA 18812",
+    "lat": 41.965,
+    "lon": -75.9539,
+    "website": "http://www.tiogaweb.com/church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-brigid-st-francis-xavier-church-friendsville",
+    "name": "St. Brigid (St. Francis Xavier Church)",
+    "town": "Friendsville",
+    "region": "Honesdale and Montrose",
+    "address": "17 Cottage St, Friendsville, PA 18818",
+    "lat": 41.9187,
+    "lon": -76.0473,
+    "website": "http://www.tiogaweb.com/church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ascension-st-joseph-church-forest-city",
+    "name": "Ascension (St. Joseph Church)",
+    "town": "Forest City",
+    "region": "Honesdale and Montrose",
+    "address": "741 Delaware St, Forest City, PA 18421",
+    "lat": 41.6526,
+    "lon": -75.4674,
+    "website": "https://apskdp.org/",
+    "source": "https://apskdp.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-katharine-drexel-st-james-church-pleasant-mount",
+    "name": "St. Katharine Drexel (St. James Church)",
+    "town": "Pleasant Mount",
+    "region": "Honesdale and Montrose",
+    "address": "361 Great Bend Tpke, Pleasant Mount, PA 18453",
+    "lat": 41.7401,
+    "lon": -75.435,
+    "website": "https://apskdp.org/",
+    "source": "https://apskdp.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-katharine-drexel-st-juliana-church-rock-lake",
+    "name": "St. Katharine Drexel (St. Juliana Church)",
+    "town": "Rock Lake",
+    "region": "Honesdale and Montrose",
+    "address": "2048 Creamton Dr, Pleasant Mount, PA 18453",
+    "lat": 41.7814,
+    "lon": -75.3439,
+    "website": "https://apskdp.org/",
+    "source": "https://apskdp.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "most-holy-trinity-st-lawrence-church-great-bend",
+    "name": "Most Holy Trinity (St. Lawrence Church)",
+    "town": "Great Bend",
+    "region": "Honesdale and Montrose",
+    "address": "380 Franklin St, Great Bend, PA 18821",
+    "lat": 41.975,
+    "lon": -75.7444,
+    "osm": ["way-971892605"],
+    "website": "https://sites.google.com/view/mostholytrinitynepa/home",
+    "source": "https://sites.google.com/view/mostholytrinitynepa/home",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "most-holy-trinity-st-martin-of-tours-church-jackson-pa",
+    "name": "Most Holy Trinity (St. Martin of Tours Church)",
+    "town": "Jackson, PA",
+    "region": "Honesdale and Montrose",
+    "address": "8175 State Route 492, Jackson, PA 18825",
+    "lat": 41.8381,
+    "lon": -75.5915,
+    "website": "https://sites.google.com/view/mostholytrinitynepa/home",
+    "source": "https://sites.google.com/view/mostholytrinitynepa/home",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after Mass"
+  },
+  {
+    "id": "most-holy-trinity-st-john-the-evangelist-church-susquehanna",
+    "name": "Most Holy Trinity (St. John the Evangelist Church)",
+    "town": "Susquehanna",
+    "region": "Honesdale and Montrose",
+    "address": "15 E Church St, Susquehanna, PA 18847",
+    "lat": 41.9478,
+    "lon": -75.5999,
+    "website": "https://sites.google.com/view/mostholytrinitynepa/home",
+    "source": "https://sites.google.com/view/mostholytrinitynepa/home",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "blessed-virgin-mary-queen-of-peace-hawley",
+    "name": "Blessed Virgin Mary, Queen of Peace",
+    "town": "Hawley",
+    "region": "Honesdale and Montrose",
+    "address": "314 Chestnut Ave, Hawley, PA 18428",
+    "lat": 41.4754,
+    "lon": -75.1853,
+    "website": "http://www.queenofpeacehawley.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-more-lake-ariel",
+    "name": "St. Thomas More",
+    "town": "Lake Ariel",
+    "region": "Honesdale and Montrose",
+    "address": "105 Gravity Rd, Lake Ariel, PA 18436",
+    "lat": 41.4538,
+    "lon": -75.3836,
+    "website": "https://stthomas-stmary.com/",
+    "source": "https://stthomas-stmary.com/liturgy/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:30",
+        "end": "17:45"
+      }
+    ],
+    "confessionSource": "https://stthomas-stmary.com/reconciliation/"
+  },
+  {
+    "id": "st-mary-ledgedale",
+    "name": "St. Mary",
+    "town": "Ledgedale",
+    "region": "Honesdale and Montrose",
+    "address": "334 St Mary Church Rd, Lake Ariel, PA 18436",
+    "lat": 41.3684,
+    "lon": -75.3201,
+    "website": "https://stthomas-stmary.com/",
+    "source": "https://stthomas-stmary.com/liturgy/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://stthomas-stmary.com/reconciliation/"
+  },
+  {
+    "id": "st-mary-of-the-lake-lake-winola",
+    "name": "St. Mary of the Lake",
+    "town": "Lake Winola",
+    "region": "Honesdale and Montrose",
+    "address": "1872 Dalton Rd, Lake Winola, PA 18625",
+    "lat": 41.5195,
+    "lon": -75.8443,
+    "website": "https://nepacatholic.com/",
+    "source": "https://nepacatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "nativity-of-the-blessed-virgin-mary-st-joachim-church-meshoppen",
+    "name": "Nativity of the Blessed Virgin Mary (St. Joachim Church)",
+    "town": "Meshoppen",
+    "region": "Honesdale and Montrose",
+    "address": "Sterling St, Meshoppen, PA 18630",
+    "lat": 41.6118,
+    "lon": -76.0466,
+    "website": "https://nativitybvmparish.com/",
+    "source": "https://nativitybvmparish.com/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "15:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "1st and 3rd of the month"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "nativity-of-the-blessed-virgin-mary-tunkhannock",
+    "name": "Nativity of the Blessed Virgin Mary",
+    "town": "Tunkhannock",
+    "region": "Honesdale and Montrose",
+    "address": "99 E Tioga St, Tunkhannock, PA 18657",
+    "lat": 41.5384,
+    "lon": -75.944,
+    "website": "https://nativitybvmparish.com/",
+    "source": "https://nativitybvmparish.com/mass-schedule",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-name-of-mary-montrose-pa",
+    "name": "Holy Name of Mary",
+    "town": "Montrose, PA",
+    "region": "Honesdale and Montrose",
+    "address": "278 S Main St, Montrose, PA 18801",
+    "lat": 41.8297,
+    "lon": -75.8807,
+    "website": "https://holynameofmary.com/",
+    "source": "https://holynameofmary.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after every Mass"
+  },
+  {
+    "id": "st-patrick-nicholson",
+    "name": "St. Patrick",
+    "town": "Nicholson",
+    "region": "Honesdale and Montrose",
+    "address": "205 Main St, Nicholson, PA 18446",
+    "lat": 41.6253,
+    "lon": -75.7806,
+    "website": "https://nepacatholic.com/",
+    "source": "https://nepacatholic.com/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-waymart",
+    "name": "St. Mary",
+    "town": "Waymart",
+    "region": "Honesdale and Montrose",
+    "address": "242 Carbondale Rd, Waymart, PA 18472",
+    "lat": 41.5825,
+    "lon": -75.4097,
+    "website": "https://stmaryswaymart.com/",
+    "source": "https://stmaryswaymart.com/our-story-1",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-jersey-shore",
+    "name": "St. Luke",
+    "town": "Jersey Shore",
+    "region": "Williamsport",
+    "address": "118 Kendall Ave, Jersey Shore, PA 17740",
+    "lat": 41.2037,
+    "lon": -77.2658,
+    "website": "https://www.icslchurch.net/",
+    "source": "https://www.icslchurch.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "19:00",
+        "end": "19:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-montoursville",
+    "name": "Our Lady of Lourdes",
+    "town": "Montoursville",
+    "region": "Williamsport",
+    "address": "800 Mulberry St, Montoursville, PA 17754",
+    "lat": 41.2505,
+    "lon": -76.9152,
+    "website": "https://www.ourladyoflourdesmontoursville.org/",
+    "source": "https://www.ourladyoflourdesmontoursville.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "resurrection-muncy",
+    "name": "Resurrection",
+    "town": "Muncy",
+    "region": "Williamsport",
+    "address": "75 Musser Ln, Muncy, PA 17756",
+    "lat": 41.1917,
+    "lon": -76.786,
+    "osm": ["way-754055003"],
+    "website": "https://www.resurrectiononline.net/",
+    "source": "https://www.resurrectiononline.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "10:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-st-aloysius-church-ralston",
+    "name": "St. Michael (St. Aloysius Church)",
+    "town": "Ralston",
+    "region": "Williamsport",
+    "address": "10969 Route 14, Ralston, PA 17763",
+    "lat": 41.5054,
+    "lon": -76.9548,
+    "website": "https://stmichaelscanton.com/",
+    "source": "https://stmichaelscanton.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-lawrence-south-williamsport",
+    "name": "St. Lawrence",
+    "town": "South Williamsport",
+    "region": "Williamsport",
+    "address": "800 W Central Ave, South Williamsport, PA 17702",
+    "lat": 41.2286,
+    "lon": -77.002,
+    "website": "https://www.stannrcc.org/",
+    "source": "https://www.stannrcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "09:30",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-williamsport",
+    "name": "Immaculate Conception",
+    "town": "Williamsport",
+    "region": "Williamsport",
+    "address": "5973 Jacks Hollow Rd, Williamsport, PA 17702",
+    "lat": 41.1769,
+    "lon": -77.1254,
+    "website": "https://www.icslchurch.net/",
+    "source": "https://www.icslchurch.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-williamsport",
+    "name": "St. Ann",
+    "town": "Williamsport",
+    "region": "Williamsport",
+    "address": "1305 Northway Rd, Williamsport, PA 17701",
+    "lat": 41.2542,
+    "lon": -76.9711,
+    "osm": ["node-357322593"],
+    "website": "https://www.stannrcc.org/",
+    "source": "https://www.stannrcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface-williamsport",
+    "name": "St. Boniface",
+    "town": "Williamsport",
+    "region": "Williamsport",
+    "address": "326 Washington Blvd, Williamsport, PA 17701",
+    "lat": 41.247,
+    "lon": -76.9971,
+    "osm": ["way-731762296"],
+    "website": "https://www.stannrcc.org/",
+    "source": "https://www.stannrcc.org/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:30",
+        "end": "19:00"
+      }
+    ],
+    "note": "from the site of St. Ann, Williamsport, which gives both parishes’ times"
+  },
+  {
+    "id": "st-joseph-the-worker-annunciation-church-williamsport",
+    "name": "St. Joseph the Worker (Annunciation Church)",
+    "town": "Williamsport",
+    "region": "Williamsport",
+    "address": "702 W 4th St, Williamsport, PA 17701",
+    "lat": 41.2399,
+    "lon": -77.014,
+    "website": "https://sjwparish.com/",
+    "source": "https://sjwparish.com/worship-the-lord-all-you-people/mass-times-2/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Holy Family Chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Holy Family Chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Holy Family Chapel"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Holy Family Chapel"
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false,
+        "note": "in the Holy Family Chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:30"
+      }
+    ],
+    "confessionNote": "also on Saturdays after the 9:00 AM Mass"
+  },
+  {
+    "id": "holy-child-st-mary-of-czestochowa-church-blossburg",
+    "name": "Holy Child (St. Mary of Czestochowa Church)",
+    "town": "Blossburg",
+    "region": "Towanda and Wellsboro",
+    "address": "144 St Mary St, Blossburg, PA 16912",
+    "lat": 41.6737,
+    "lon": -77.0618,
+    "website": "https://holychildparish.com/",
+    "source": "https://holychildparish.com/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "holy-child-mansfield-pa",
+    "name": "Holy Child",
+    "town": "Mansfield, PA",
+    "region": "Towanda and Wellsboro",
+    "address": "240 S Main St, Mansfield, PA 16933",
+    "lat": 41.8006,
+    "lon": -77.077,
+    "osm": ["node-2550056748"],
+    "website": "https://holychildparish.com/",
+    "source": "https://holychildparish.com/about-us/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "9:30 AM on the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "09:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-canton-pa",
+    "name": "St. Michael",
+    "town": "Canton, PA",
+    "region": "Towanda and Wellsboro",
+    "address": "106 N Washington St, Canton, PA 17724",
+    "lat": 41.656,
+    "lon": -76.8486,
+    "website": "https://stmichaelscanton.com/",
+    "source": "https://stmichaelscanton.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-st-john-nepomucene-church-troy-pa",
+    "name": "St. Michael (St. John Nepomucene Church)",
+    "town": "Troy, PA",
+    "region": "Towanda and Wellsboro",
+    "address": "133 Exchange St, Troy, PA 16947",
+    "lat": 41.7884,
+    "lon": -76.7884,
+    "website": "https://stmichaelscanton.com/",
+    "source": "https://stmichaelscanton.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-heart-of-mary-st-basil-church-dushore",
+    "name": "Immaculate Heart of Mary (St. Basil Church)",
+    "town": "Dushore",
+    "region": "Towanda and Wellsboro",
+    "address": "123 Churchill St, Dushore, PA 18614",
+    "lat": 41.5256,
+    "lon": -76.4025,
+    "osm": ["way-374150778"],
+    "website": "http://www.ihmdushore.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-heart-of-mary-st-francis-of-assisi-church-mildred",
+    "name": "Immaculate Heart of Mary (St. Francis of Assisi Church)",
+    "town": "Mildred",
+    "region": "Towanda and Wellsboro",
+    "address": "Mildred, PA 18632",
+    "lat": 41.4781,
+    "lon": -76.3783,
+    "website": "http://www.ihmdushore.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-the-apostle-elkland",
+    "name": "St. Thomas the Apostle",
+    "town": "Elkland",
+    "region": "Towanda and Wellsboro",
+    "address": "111 1st St, Elkland, PA 16920",
+    "lat": 41.9881,
+    "lon": -77.3136,
+    "website": "http://www.stpeterswellsboro.com/",
+    "source": "http://www.stpeterswellsboro.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "from the site of St. Peter, Wellsboro, which gives both parishes’ times"
+  },
+  {
+    "id": "st-thomas-the-apostle-st-catherine-of-siena-church-westfield-pa",
+    "name": "St. Thomas the Apostle (St. Catherine of Siena Church)",
+    "town": "Westfield, PA",
+    "region": "Towanda and Wellsboro",
+    "address": "146 Lincoln St, Westfield, PA 16950",
+    "lat": 41.9194,
+    "lon": -77.5435,
+    "website": "http://www.stpeterswellsboro.com/",
+    "source": "http://www.stpeterswellsboro.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "note": "at 4:00 PM on the first Sunday from January to May"
+      }
+    ],
+    "confessions": [],
+    "note": "from the site of St. Peter, Wellsboro, which gives both parishes’ times"
+  },
+  {
+    "id": "st-peter-wellsboro",
+    "name": "St. Peter",
+    "town": "Wellsboro",
+    "region": "Towanda and Wellsboro",
+    "address": "47 Central Ave, Wellsboro, PA 16901",
+    "lat": 41.7447,
+    "lon": -77.298,
+    "website": "http://www.stpeterswellsboro.com/",
+    "source": "http://www.stpeterswellsboro.com/mass-times/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "epiphany-our-lady-of-perpetual-help-church-milan-pa",
+    "name": "Epiphany (Our Lady of Perpetual Help Church)",
+    "town": "Milan, PA",
+    "region": "Towanda and Wellsboro",
+    "address": "Chapel Rd, Milan, PA 18831",
+    "lat": 41.9076,
+    "lon": -76.5236,
+    "website": "https://www.thechurchoftheepiphany.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "epiphany-sayre",
+    "name": "Epiphany",
+    "town": "Sayre",
+    "region": "Towanda and Wellsboro",
+    "address": "304 S Elmer Ave, Sayre, PA 18840",
+    "lat": 41.9791,
+    "lon": -76.5173,
+    "website": "https://www.thechurchoftheepiphany.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-peter-and-paul-towanda",
+    "name": "SS. Peter and Paul",
+    "town": "Towanda",
+    "region": "Towanda and Wellsboro",
+    "address": "106 3rd St, Towanda, PA 18848",
+    "lat": 41.7705,
+    "lon": -76.4454,
+    "osm": ["way-130707287"],
+    "website": "https://sspeterandpaulchurch.net/",
+    "source": "https://sspeterandpaulchurch.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-perpetual-help-st-mary-of-the-assumption-church-wyalusing",
+    "name": "Our Lady of Perpetual Help (St. Mary of the Assumption Church)",
+    "town": "Wyalusing",
+    "region": "Towanda and Wellsboro",
+    "address": "245 State St, Wyalusing, PA 18853",
+    "lat": 41.6674,
+    "lon": -76.2663,
+    "osm": ["way-254445638"],
+    "website": "https://sspeterandpaulchurch.net/",
+    "source": "https://sspeterandpaulchurch.net/",
+    "checked": "2026-12-31",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "10:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30",
+        "end": "17:45"
+      }
+    ],
+    "note": "from the site of SS. Peter and Paul, Towanda, which gives both parishes’ times"
+  }
+]
