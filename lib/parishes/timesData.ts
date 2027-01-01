@@ -48,6 +48,8 @@ const FILES: Record<DioceseSlug, () => Promise<{ default: unknown }>> = {
   belleville: () => import('@/data/times/belleville.json'),
   rockford: () => import('@/data/times/rockford.json'),
   'springfield-il': () => import('@/data/times/springfield-il.json'),
+  milwaukee: () => import('@/data/times/milwaukee.json'),
+  'la-crosse': () => import('@/data/times/la-crosse.json'),
 }
 
 export const churchesOf = async (diocese: DioceseSlug): Promise<TimesChurch[]> =>

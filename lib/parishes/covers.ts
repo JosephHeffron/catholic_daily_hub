@@ -325,4 +325,54 @@ export const COVERS: Record<Region, string> = {
     'Alton, Godfrey, Bethalto, Wood River, Jerseyville, Grafton, Hardin, Brussels, Carrollton, White Hall and nearby, in Central Time',
   'Edwardsville and Highland':
     'Edwardsville, Glen Carbon, Maryville, Collinsville, Granite City, Troy, Marine, Highland, Greenville and nearby, in Central Time',
+  'Milwaukee North Side':
+    'Milwaukee north of Interstate 94, from downtown and the East Side to Brown Deer, with Shorewood, Whitefish Bay and Fox Point, in Central Time',
+  'Milwaukee South Side':
+    'Milwaukee south of Interstate 94, Bay View, Cudahy, St. Francis, South Milwaukee and Oak Creek, in Central Time',
+  'West Allis and Wauwatosa':
+    'West Allis, Wauwatosa, Greenfield, Greendale, Hales Corners and Franklin, in Central Time',
+  'Waukesha and Brookfield':
+    'Waukesha, Brookfield, Elm Grove, New Berlin, Muskego, Big Bend, Mukwonago, Genesee and Eagle, in Central Time',
+  'Pewaukee and Oconomowoc':
+    'Pewaukee, Oconomowoc, Hartland, North Lake, Monches, Nashotah, Dousman, Menomonee Falls and Butler, in Central Time',
+  'West Bend and Hartford':
+    'West Bend, Hartford, Slinger, Hubertus, Germantown, Allenton, Kewaskum, Newburg and nearby, in Central Time',
+  'Cedarburg and Mequon':
+    'Cedarburg, Mequon, Grafton, Port Washington, Saukville, Belgium and Fredonia, in Central Time',
+  'Beaver Dam and Mayville':
+    'Beaver Dam, Mayville, Horicon, Lomira, Theresa, Fox Lake, Reeseville, Clyman, Neosho and nearby, in Central Time',
+  'Fond du Lac and Ripon':
+    'Fond du Lac, North Fond du Lac, Ripon, Waupun, Campbellsport, Oakfield, Mount Calvary, St. Cloud and nearby, in Central Time',
+  'Sheboygan and Plymouth':
+    'Sheboygan, Kohler, Sheboygan Falls, Plymouth, Elkhart Lake and Random Lake, in Central Time',
+  'Racine and Burlington':
+    'Racine, Caledonia, Mount Pleasant, Sturtevant, Union Grove, Kansasville, Waterford, Wind Lake, Burlington and nearby, in Central Time',
+  'Kenosha and Twin Lakes':
+    'Kenosha, Pleasant Prairie, Bristol, Twin Lakes, Wilmot and New Munster, in Central Time',
+  'Lake Geneva and Whitewater':
+    'Lake Geneva, Delavan, Elkhorn, Fontana, East Troy and Whitewater, in Central Time',
+  'La Crosse and Onalaska':
+    'La Crosse, Onalaska, Holmen, West Salem, St. Joseph Ridge, Coon Valley, Genoa and nearby, in Central Time',
+  'Tomah and Sparta':
+    'Tomah, Sparta, Cashton, Norwalk, Wilton, Kendall, Camp Douglas, Warrens, Black River Falls, Melrose and nearby, in Central Time',
+  'Mauston and Necedah':
+    'Mauston, Necedah, New Lisbon, Lyndon Station, Friendship, Elroy, Wonewoc, Hillsboro, Cazenovia and nearby, in Central Time',
+  'Viroqua and Richland Center':
+    'Viroqua, Richland Center, Prairie du Chien, Gays Mills, Seneca, Eastman, Wauzeka, Lone Rock and nearby, in Central Time',
+  'Arcadia and Galesville':
+    'Arcadia, Galesville, Trempealeau, Ettrick, Blair, Whitehall, Independence, Fountain City, Alma, Alma Center and nearby, in Central Time',
+  'Eau Claire and Menomonie':
+    'Eau Claire, Altoona, Fall Creek, Menomonie, Elk Mound, Boyceville and Rock Falls, in Central Time',
+  'Chippewa Falls and Stanley':
+    'Chippewa Falls, Bloomer, Cadott, Boyd, Stanley, Thorp, Owen, Cornell, Jim Falls and nearby, in Central Time',
+  'Durand and Ellsworth':
+    'Durand, Mondovi, Arkansaw, Plum City, Ellsworth, Elmwood, Spring Valley, Prescott and nearby, in Central Time',
+  'Marshfield and Neillsville':
+    'Marshfield, Spencer, Stratford, Auburndale, Colby, Abbotsford, Dorchester, Loyal, Greenwood, Willard, Neillsville and nearby, in Central Time',
+  'Wausau and Mosinee':
+    'Wausau, Rothschild, Schofield, Weston, Mosinee, Marathon, Edgar, Athens, Hatley and nearby, in Central Time',
+  'Stevens Point and Plover':
+    'Stevens Point, Plover, Custer, Polonia, Rosholt, Amherst, Almond, Junction City, Milladore and nearby, in Central Time',
+  'Wisconsin Rapids':
+    'Wisconsin Rapids, Port Edwards, Nekoosa, Rudolph, Vesper and Pittsville, in Central Time',
 }

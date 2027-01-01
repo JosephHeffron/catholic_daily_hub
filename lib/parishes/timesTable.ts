@@ -22,6 +22,7 @@ export const STATES = [
   { slug: 'michigan', name: 'Michigan' },
   { slug: 'pennsylvania', name: 'Pennsylvania' },
   { slug: 'illinois', name: 'Illinois' },
+  { slug: 'wisconsin', name: 'Wisconsin' },
 ] as const
 export type State = (typeof STATES)[number]
 export type StateSlug = State['slug']
@@ -402,6 +403,45 @@ export const DIOCESES = [
       'Litchfield and Carlinville',
       'Alton and Jerseyville',
       'Edwardsville and Highland',
+    ],
+  },
+  {
+    name: 'Archdiocese of Milwaukee',
+    slug: 'milwaukee',
+    state: 'wisconsin',
+    regions: [
+      'Milwaukee North Side',
+      'Milwaukee South Side',
+      'West Allis and Wauwatosa',
+      'Waukesha and Brookfield',
+      'Pewaukee and Oconomowoc',
+      'West Bend and Hartford',
+      'Cedarburg and Mequon',
+      'Beaver Dam and Mayville',
+      'Fond du Lac and Ripon',
+      'Sheboygan and Plymouth',
+      'Racine and Burlington',
+      'Kenosha and Twin Lakes',
+      'Lake Geneva and Whitewater',
+    ],
+  },
+  {
+    name: 'Diocese of La Crosse',
+    slug: 'la-crosse',
+    state: 'wisconsin',
+    regions: [
+      'La Crosse and Onalaska',
+      'Tomah and Sparta',
+      'Mauston and Necedah',
+      'Viroqua and Richland Center',
+      'Arcadia and Galesville',
+      'Eau Claire and Menomonie',
+      'Chippewa Falls and Stanley',
+      'Durand and Ellsworth',
+      'Marshfield and Neillsville',
+      'Wausau and Mosinee',
+      'Stevens Point and Plover',
+      'Wisconsin Rapids',
     ],
   },
 ] as const
