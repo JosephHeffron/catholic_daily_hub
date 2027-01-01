@@ -221,4 +221,18 @@ export const COVERS: Record<Region, string> = {
     'Williamsport, South Williamsport, Montoursville, Muncy, Jersey Shore, Ralston and nearby',
   'Towanda and Wellsboro':
     'Towanda, Sayre, Wyalusing, Canton, Troy, Dushore, Mansfield, Wellsboro, Elkland and nearby',
+  'Center City and South Philadelphia':
+    'Philadelphia from the cathedral, Old City and Spring Garden south to the stadiums',
+  'Northeast Philadelphia':
+    'Philadelphia from Fishtown, Kensington and Port Richmond to Mayfair, Fox Chase and Somerton',
+  'North and West Philadelphia':
+    'Philadelphia from Northern Liberties to Germantown, Chestnut Hill and Roxborough, and west of the Schuylkill River',
+  'Bucks County':
+    'Bensalem, Bristol, Levittown, Morrisville, Yardley, Newtown, Warminster, Doylestown, New Hope, Quakertown and nearby',
+  'Montgomery County':
+    'Norristown, King of Prussia, Conshohocken, Ardmore, Jenkintown, Ambler, Lansdale, Collegeville, Pottstown and nearby',
+  'Chester County':
+    'West Chester, Exton, Downingtown, Coatesville, Malvern, Paoli, Phoenixville, Kennett Square, Oxford and nearby',
+  'Delaware County':
+    'Chester, Media, Springfield, Havertown, Upper Darby, Drexel Hill, Darby, Broomall, Newtown Square and nearby',
 }
