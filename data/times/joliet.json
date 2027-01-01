@@ -1,0 +1,5997 @@
+[
+  {
+    "id": "st-joseph-addison",
+    "name": "St. Joseph",
+    "town": "Addison",
+    "region": "Elmhurst and Lombard",
+    "address": "330 E Fullerton Ave, Addison, IL 60101",
+    "lat": 41.9207,
+    "lon": -87.9804,
+    "osm": ["way-1424447508"],
+    "website": "https://www.stjoeaddison.com/",
+    "source": "https://www.stjoeaddison.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-philip-the-apostle-addison",
+    "name": "St. Philip the Apostle",
+    "town": "Addison",
+    "region": "Elmhurst and Lombard",
+    "address": "1223 W Holtz Ave, Addison, IL 60101",
+    "lat": 41.9394,
+    "lon": -88.0178,
+    "website": "https://www.st-phil.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-alexis-bensenville",
+    "name": "St. Alexis",
+    "town": "Bensenville",
+    "region": "Elmhurst and Lombard",
+    "address": "400 W Wood St, Bensenville, IL 60106",
+    "lat": 41.9528,
+    "lon": -87.9462,
+    "osm": ["node-354264956"],
+    "website": "https://www.stalexisparish.org/",
+    "source": "https://www.stalexisparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:00"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-elmhurst",
+    "name": "Immaculate Conception",
+    "town": "Elmhurst",
+    "region": "Elmhurst and Lombard",
+    "address": "134 Arthur St, Elmhurst, IL 60126",
+    "lat": 41.8956,
+    "lon": -87.9405,
+    "osm": ["way-231824807"],
+    "website": "https://www.icelmhurst.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "mary-queen-of-heaven-elmhurst",
+    "name": "Mary, Queen of Heaven",
+    "town": "Elmhurst",
+    "region": "Elmhurst and Lombard",
+    "address": "426 N West Ave, Elmhurst, IL 60126",
+    "lat": 41.9106,
+    "lon": -87.959,
+    "website": "https://www.mqhelmhurst.org/",
+    "source": "https://www.mqhelmhurst.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "visitation-elmhurst",
+    "name": "Visitation",
+    "town": "Elmhurst",
+    "region": "Elmhurst and Lombard",
+    "address": "779 S York St, Elmhurst, IL 60126",
+    "lat": 41.8758,
+    "lon": -87.9362,
+    "osm": ["way-231773981"],
+    "website": "https://www.visitationparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-lombard",
+    "name": "Christ the King",
+    "town": "Lombard",
+    "region": "Elmhurst and Lombard",
+    "address": "1501 S Main St, Lombard, IL 60148",
+    "lat": 41.8539,
+    "lon": -88.0168,
+    "website": "https://www.ctklombard.org/",
+    "source": "https://www.ctklombard.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "divine-mercy-lombard",
+    "name": "Divine Mercy",
+    "town": "Lombard",
+    "region": "Elmhurst and Lombard",
+    "address": "21W411 Sunset Ave, Lombard, IL 60148",
+    "lat": 41.9002,
+    "lon": -88.0414,
+    "website": "https://milosierdzie.us/",
+    "source": "https://milosierdzie.us/nabozenstwa/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "15:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish",
+        "note": "8:00 PM from the second Sunday of June through August"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Polish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Monday",
+        "start": "18:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "15:00",
+        "end": "20:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "start": "18:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "08:00"
+      }
+    ],
+    "confessionNote": "also during every Sunday Mass"
+  },
+  {
+    "id": "sacred-heart-lombard",
+    "name": "Sacred Heart",
+    "town": "Lombard",
+    "region": "Elmhurst and Lombard",
+    "address": "114 S Elizabeth St, Lombard, IL 60148",
+    "lat": 41.8846,
+    "lon": -88.024,
+    "website": "https://www.sacredheartlombard.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-pius-x-lombard",
+    "name": "St. Pius X",
+    "town": "Lombard",
+    "region": "Elmhurst and Lombard",
+    "address": "1025 E Madison St, Lombard, IL 60148",
+    "lat": 41.8751,
+    "lon": -87.992,
+    "website": "https://www.stpiuslombard.org/",
+    "source": "https://www.stpiuslombard.org/our-parish/mass-times-directions",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-alexander-villa-park",
+    "name": "St. Alexander",
+    "town": "Villa Park",
+    "region": "Elmhurst and Lombard",
+    "address": "300 S Cornell Ave, Villa Park, IL 60181",
+    "lat": 41.8844,
+    "lon": -87.9778,
+    "osm": ["way-236510757"],
+    "website": "https://stalexanderparish.org/",
+    "source": "https://stalexanderparish.org/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "17:00"
+      },
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ],
+    "confessionSource": "https://stalexanderparish.org/reconciliation/"
+  },
+  {
+    "id": "ascension-of-our-lord-oakbrook-terrace",
+    "name": "Ascension of Our Lord",
+    "town": "Oakbrook Terrace",
+    "region": "Elmhurst and Lombard",
+    "address": "1S314 Summit Ave, Oakbrook Terrace, IL 60181",
+    "lat": 41.8549,
+    "lon": -87.9728,
+    "website": "https://www.ascensionofourlord.net/",
+    "source": "https://www.ascensionofourlord.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-kim-itasca",
+    "name": "St. Andrew Kim",
+    "town": "Itasca",
+    "region": "Elmhurst and Lombard",
+    "address": "1275 N Arlington Heights Rd, Itasca, IL 60143",
+    "lat": 41.9898,
+    "lon": -88.0029,
+    "osm": ["way-1486423740"],
+    "website": "https://standrewkimchicago.org/",
+    "source": "https://standrewkimchicago.org/about-us/info/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "not on the last Sunday of the month"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:30",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Thursday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Friday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Saturday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Korean",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Korean"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-the-apostle-itasca",
+    "name": "St. Peter the Apostle",
+    "town": "Itasca",
+    "region": "Elmhurst and Lombard",
+    "address": "551 N Rush St, Itasca, IL 60143",
+    "lat": 41.977,
+    "lon": -88.0092,
+    "osm": ["node-354260888"],
+    "website": "https://www.stpeteritasca.com/",
+    "source": "https://www.stpeteritasca.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-ghost-wood-dale",
+    "name": "Holy Ghost",
+    "town": "Wood Dale",
+    "region": "Elmhurst and Lombard",
+    "address": "254 Wood Dale Rd, Wood Dale, IL 60191",
+    "lat": 41.9616,
+    "lon": -87.9789,
+    "website": "https://www.holyghostparish.org/",
+    "source": "https://www.holyghostparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-isidore-bloomingdale",
+    "name": "St. Isidore",
+    "town": "Bloomingdale",
+    "region": "Wheaton and Carol Stream",
+    "address": "427 W Army Trail Rd, Bloomingdale, IL 60108",
+    "lat": 41.94,
+    "lon": -88.1197,
+    "osm": ["node-5576948573", "way-259278623", "way-443054741", "way-259278626"],
+    "website": "https://stisidoreparish.org/",
+    "source": "https://stisidoreparish.org/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "corpus-christi-carol-stream",
+    "name": "Corpus Christi",
+    "town": "Carol Stream",
+    "region": "Wheaton and Carol Stream",
+    "address": "1415 W Lies Rd, Carol Stream, IL 60188",
+    "lat": 41.9306,
+    "lon": -88.1739,
+    "website": "https://corpuschristics.org/",
+    "source": "https://corpuschristics.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "queenship-of-mary-glen-ellyn",
+    "name": "Queenship of Mary",
+    "town": "Glen Ellyn",
+    "region": "Wheaton and Carol Stream",
+    "address": "219 Armitage Ave, Glen Ellyn, IL 60137",
+    "lat": 41.9101,
+    "lon": -88.0811,
+    "website": "https://trinhvuong-joliet.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-the-apostle-glen-ellyn",
+    "name": "St. James the Apostle",
+    "town": "Glen Ellyn",
+    "region": "Wheaton and Carol Stream",
+    "address": "480 S Park Blvd, Glen Ellyn, IL 60137",
+    "lat": 41.8441,
+    "lon": -88.0635,
+    "osm": ["node-354222404"],
+    "website": "https://stjamesge.org/",
+    "source": "https://stjamesge.org/mass-schedule/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-petronille-glen-ellyn",
+    "name": "St. Petronille",
+    "town": "Glen Ellyn",
+    "region": "Wheaton and Carol Stream",
+    "address": "420 Glenwood Ave, Glen Ellyn, IL 60137",
+    "lat": 41.8745,
+    "lon": -88.0691,
+    "osm": ["way-306840891"],
+    "website": "https://www.stpetschurch.org/",
+    "source": "https://www.stpetschurch.org/calendar/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-matthew-glendale-heights",
+    "name": "St. Matthew",
+    "town": "Glendale Heights",
+    "region": "Wheaton and Carol Stream",
+    "address": "1555 Glen Ellyn Rd, Glendale Heights, IL 60139",
+    "lat": 41.9155,
+    "lon": -88.0619,
+    "website": "https://stmatthewchurch.org/",
+    "source": "https://stmatthewchurch.org/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false,
+        "note": "not in summer"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:40"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-walter-roselle",
+    "name": "St. Walter",
+    "town": "Roselle",
+    "region": "Wheaton and Carol Stream",
+    "address": "130 W Pine St, Roselle, IL 60172",
+    "lat": 41.98,
+    "lon": -88.0848,
+    "osm": ["node-354281164"],
+    "website": "https://www.stwalterchurch.com/",
+    "source": "https://www.stwalterchurch.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-irene-warrenville",
+    "name": "St. Irene",
+    "town": "Warrenville",
+    "region": "Wheaton and Carol Stream",
+    "address": "28W441 Warrenville Rd, Warrenville, IL 60555",
+    "lat": 41.8177,
+    "lon": -88.1764,
+    "osm": ["node-354209175"],
+    "website": "https://www.st-irene.org/",
+    "source": "https://www.st-irene.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "resurrection-wayne-il",
+    "name": "Resurrection",
+    "town": "Wayne, IL",
+    "region": "Wheaton and Carol Stream",
+    "address": "30W350 Army Trail Rd, Wayne, IL 60184",
+    "lat": 41.9477,
+    "lon": -88.2132,
+    "osm": ["node-354221840"],
+    "website": "https://rescatholic.org/",
+    "source": "https://rescatholic.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-west-chicago",
+    "name": "St. Mary",
+    "town": "West Chicago",
+    "region": "Wheaton and Carol Stream",
+    "address": "140 N Oakwood Ave, West Chicago, IL 60185",
+    "lat": 41.8857,
+    "lon": -88.1994,
+    "website": "https://stmarywc.org/",
+    "source": "https://stmarywc.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "in the chapel"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "14:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://stmarywc.org/sacramental-information/"
+  },
+  {
+    "id": "st-daniel-the-prophet-wheaton",
+    "name": "St. Daniel the Prophet",
+    "town": "Wheaton",
+    "region": "Wheaton and Carol Stream",
+    "address": "101 W Loop Rd, Wheaton, IL 60189",
+    "lat": 41.8337,
+    "lon": -88.1086,
+    "osm": ["way-128801152"],
+    "website": "https://stdaniel.org/",
+    "source": "https://stdaniel.org/prayer/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mark-wheaton",
+    "name": "St. Mark",
+    "town": "Wheaton",
+    "region": "Wheaton and Carol Stream",
+    "address": "303 E Parkway Dr, Wheaton, IL 60187",
+    "lat": 41.8831,
+    "lon": -88.104,
+    "osm": ["node-354216770"],
+    "website": "https://www.stmarkwheaton.org/",
+    "source": "https://www.stmarkwheaton.org/mass-schedule/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "10:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-wheaton",
+    "name": "St. Michael",
+    "town": "Wheaton",
+    "region": "Wheaton and Carol Stream",
+    "address": "310 S Wheaton Ave, Wheaton, IL 60187",
+    "lat": 41.8626,
+    "lon": -88.1107,
+    "osm": ["way-304623236"],
+    "website": "https://www.stmichaelcommunity.org/",
+    "source": "https://www.stmichaelcommunity.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false,
+        "note": "first Sunday"
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-winfield-il",
+    "name": "St. John the Baptist",
+    "town": "Winfield, IL",
+    "region": "Wheaton and Carol Stream",
+    "address": "0S233 Church St, Winfield, IL 60190",
+    "lat": 41.8674,
+    "lon": -88.1569,
+    "website": "https://www.stjohnwinfield.org/",
+    "source": "https://www.stjohnwinfield.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "also on Saturdays after the 8:00 AM Mass"
+  },
+  {
+    "id": "our-lady-of-mercy-aurora-il",
+    "name": "Our Lady of Mercy",
+    "town": "Aurora, IL",
+    "region": "Naperville and Downers Grove",
+    "address": "701 S Eola Rd, Aurora, IL 60504",
+    "lat": 41.7433,
+    "lon": -88.2492,
+    "osm": ["way-178410896"],
+    "website": "https://olmercy.com/",
+    "source": "https://olmercy.com/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "12:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:30",
+        "end": "20:30",
+        "note": "last Wednesday"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:00"
+      },
+      {
+        "day": "Friday",
+        "start": "12:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "13:30",
+        "end": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "st-dominic-bolingbrook",
+    "name": "St. Dominic",
+    "town": "Bolingbrook",
+    "region": "Naperville and Downers Grove",
+    "address": "440 E Briarcliff Rd, Bolingbrook, IL 60440",
+    "lat": 41.6989,
+    "lon": -88.0523,
+    "website": "https://www.stdominiccc.org/",
+    "source": "https://www.stdominiccc.org/sacrament",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:30",
+        "note": "first Wednesday"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "start": "18:30",
+        "end": "20:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-bolingbrook",
+    "name": "St. Francis of Assisi",
+    "town": "Bolingbrook",
+    "region": "Naperville and Downers Grove",
+    "address": "1501 W Boughton Rd, Bolingbrook, IL 60490",
+    "lat": 41.6993,
+    "lon": -88.139,
+    "osm": ["way-453610422"],
+    "website": "https://www.stfrancisbb.org/",
+    "source": "https://www.stfrancisbb.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "also after the 9:00 AM weekday Masses"
+  },
+  {
+    "id": "notre-dame-clarendon-hills",
+    "name": "Notre Dame",
+    "town": "Clarendon Hills",
+    "region": "Naperville and Downers Grove",
+    "address": "64 Norfolk Ave, Clarendon Hills, IL 60514",
+    "lat": 41.8026,
+    "lon": -87.9506,
+    "osm": ["way-227407200"],
+    "website": "https://notredameparish.org/",
+    "source": "https://notredameparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mount-carmel-darien",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Darien",
+    "region": "Naperville and Downers Grove",
+    "address": "8404 Cass Ave, Darien, IL 60561",
+    "lat": 41.7359,
+    "lon": -87.9749,
+    "osm": ["way-469484667"],
+    "website": "https://www.ourladyofmtcarmel.org/",
+    "source": "https://www.ourladyofmtcarmel.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-peace-darien",
+    "name": "Our Lady of Peace",
+    "town": "Darien",
+    "region": "Naperville and Downers Grove",
+    "address": "701 Plainfield Rd, Darien, IL 60561",
+    "lat": 41.7527,
+    "lon": -87.9616,
+    "osm": ["way-228465393"],
+    "website": "https://olopdarien.org/",
+    "source": "https://olopdarien.org/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:45"
+      }
+    ]
+  },
+  {
+    "id": "divine-savior-downers-grove",
+    "name": "Divine Savior",
+    "town": "Downers Grove",
+    "region": "Naperville and Downers Grove",
+    "address": "6700 Main St, Downers Grove, IL 60516",
+    "lat": 41.7653,
+    "lon": -88.0113,
+    "osm": ["way-201664715"],
+    "website": "https://www.divinesaviorparish.net/",
+    "source": "https://www.divinesaviorparish.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-downers-grove",
+    "name": "St. Joseph",
+    "town": "Downers Grove",
+    "region": "Naperville and Downers Grove",
+    "address": "4824 Highland Ave, Downers Grove, IL 60515",
+    "lat": 41.7997,
+    "lon": -88.0103,
+    "osm": ["way-583978444"],
+    "website": "https://www.stjosephdg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-gostyn-downers-grove",
+    "name": "St. Mary of Gostyn",
+    "town": "Downers Grove",
+    "region": "Naperville and Downers Grove",
+    "address": "445 Prairie Ave, Downers Grove, IL 60515",
+    "lat": 41.7999,
+    "lon": -87.9974,
+    "osm": ["way-965445397"],
+    "website": "https://stmarygostyn.org/",
+    "source": "https://stmarygostyn.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ],
+    "confessionSource": "https://stmarygostyn.org/reconciliation/",
+    "confessionNote": "also during the holy hours on Tuesdays at 7:00 PM"
+  },
+  {
+    "id": "st-isaac-jogues-hinsdale",
+    "name": "St. Isaac Jogues",
+    "town": "Hinsdale",
+    "region": "Naperville and Downers Grove",
+    "address": "306 W Fourth St, Hinsdale, IL 60521",
+    "lat": 41.7982,
+    "lon": -87.9346,
+    "osm": ["way-226298463"],
+    "website": "https://sij.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joan-of-arc-lisle",
+    "name": "St. Joan of Arc",
+    "town": "Lisle",
+    "region": "Naperville and Downers Grove",
+    "address": "820 Division St, Lisle, IL 60532",
+    "lat": 41.7968,
+    "lon": -88.0688,
+    "osm": ["way-552947291"],
+    "website": "https://sjalisle.org/",
+    "source": "https://sjalisle.org/mass-and-reconciliation-schedule",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-naperville",
+    "name": "Holy Spirit",
+    "town": "Naperville",
+    "region": "Naperville and Downers Grove",
+    "address": "2003 Hassert Blvd, Naperville, IL 60564",
+    "lat": 41.6815,
+    "lon": -88.1866,
+    "osm": ["way-955565636"],
+    "website": "https://www.hscc.us/",
+    "source": "https://www.hscc.us/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "09:30",
+        "end": "10:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:30",
+        "end": "10:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "saints-peter-and-paul-naperville",
+    "name": "Saints Peter and Paul",
+    "town": "Naperville",
+    "region": "Naperville and Downers Grove",
+    "address": "36 N Ellsworth St, Naperville, IL 60540",
+    "lat": 41.7753,
+    "lon": -88.1447,
+    "osm": ["way-125939850"],
+    "website": "https://www.sspeterandpaul.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-seton-naperville",
+    "name": "St. Elizabeth Seton",
+    "town": "Naperville",
+    "region": "Naperville and Downers Grove",
+    "address": "2220 Lisson Rd, Naperville, IL 60565",
+    "lat": 41.7268,
+    "lon": -88.101,
+    "osm": ["way-61673957"],
+    "website": "https://www.sesnaperville.org/",
+    "source": "https://www.sesnaperville.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-margaret-mary-naperville",
+    "name": "St. Margaret Mary",
+    "town": "Naperville",
+    "region": "Naperville and Downers Grove",
+    "address": "1450 Green Trails Dr, Naperville, IL 60540",
+    "lat": 41.7651,
+    "lon": -88.112,
+    "osm": ["way-190019319", "way-445482920"],
+    "website": "https://smmp.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-raphael-naperville",
+    "name": "St. Raphael",
+    "town": "Naperville",
+    "region": "Naperville and Downers Grove",
+    "address": "1215 Modaff Rd, Naperville, IL 60540",
+    "lat": 41.7514,
+    "lon": -88.1477,
+    "website": "https://st-raphael.com/",
+    "source": "https://st-raphael.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "also on Saturdays after the 8:45 AM Mass"
+  },
+  {
+    "id": "st-thomas-the-apostle-naperville",
+    "name": "St. Thomas the Apostle",
+    "town": "Naperville",
+    "region": "Naperville and Downers Grove",
+    "address": "1500 Brookdale Rd, Naperville, IL 60563",
+    "lat": 41.7841,
+    "lon": -88.1878,
+    "website": "https://www.stapostle.org/",
+    "source": "https://www.stapostle.org/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "not in summer"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "holy-trinity-westmont",
+    "name": "Holy Trinity",
+    "town": "Westmont",
+    "region": "Naperville and Downers Grove",
+    "address": "111 S Cass Ave, Westmont, IL 60559",
+    "lat": 41.7934,
+    "lon": -87.9748,
+    "osm": ["way-606171056"],
+    "website": "https://www.holytrinitywestmont.org/",
+    "source": "https://www.holytrinitywestmont.org/about-us/mass",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "8:00 AM in summer"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "christ-the-servant-woodridge",
+    "name": "Christ the Servant",
+    "town": "Woodridge",
+    "region": "Naperville and Downers Grove",
+    "address": "8700 Havens Dr, Woodridge, IL 60517",
+    "lat": 41.7283,
+    "lon": -88.0242,
+    "osm": ["way-546186754"],
+    "website": "https://www.ctswoodridge.org/",
+    "source": "https://www.ctswoodridge.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:45",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-scholastica-woodridge",
+    "name": "St. Scholastica",
+    "town": "Woodridge",
+    "region": "Naperville and Downers Grove",
+    "address": "7800 Janes Ave, Woodridge, IL 60517",
+    "lat": 41.7446,
+    "lon": -88.0406,
+    "website": "https://stsparish.org/",
+    "source": "https://stsparish.org/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://stsparish.org/reconciliation/"
+  },
+  {
+    "id": "cathedral-of-st-raymond-nonnatus-joliet",
+    "name": "Cathedral of St. Raymond Nonnatus",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "604 N Raynor Ave, Joliet, IL 60435",
+    "lat": 41.5353,
+    "lon": -88.1006,
+    "osm": ["way-536760292"],
+    "website": "https://www.straymond.net/",
+    "source": "https://www.straymond.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-joliet",
+    "name": "Holy Cross",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "901 Elizabeth St, Joliet, IL 60435",
+    "lat": 41.5397,
+    "lon": -88.089,
+    "osm": ["node-354208137"],
+    "website": "https://stmarynativityholycross.com/",
+    "source": "https://stmarynativityholycross.com/mass-schedule/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Polish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mount-carmel-joliet",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "205 E Jackson St, Joliet, IL 60432",
+    "lat": 41.5348,
+    "lon": -88.072,
+    "osm": ["way-1421568136"],
+    "website": "https://www.olmcjoliet.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-perpetual-help-st-mary-magdalene-church-joliet",
+    "name": "Our Lady of Perpetual Help (St. Mary Magdalene Church)",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "201 S Briggs St, Joliet, IL 60433",
+    "lat": 41.5207,
+    "lon": -88.0431,
+    "website": "https://www.olphjoliet.org/",
+    "source": "https://www.olphjoliet.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "queen-of-apostles-east-campus-joliet",
+    "name": "Queen of Apostles (East Campus)",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "710 W Marion St, Joliet, IL 60436",
+    "lat": 41.5214,
+    "lon": -88.0989,
+    "osm": ["node-354228990"],
+    "website": "https://queenofapostlesjoliet.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "queen-of-apostles-main-campus-joliet",
+    "name": "Queen of Apostles (Main Campus)",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "18 N Woodlawn Ave, Joliet, IL 60435",
+    "lat": 41.5245,
+    "lon": -88.1193,
+    "osm": ["way-575172657"],
+    "website": "https://queenofapostlesjoliet.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-xavier-joliet",
+    "name": "St. Francis Xavier",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "2500 Arbeiter Rd, Joliet, IL 60431",
+    "lat": 41.5666,
+    "lon": -88.2965,
+    "website": "https://www.sfxjoliet.org/",
+    "source": "https://www.sfxjoliet.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.sfxjoliet.org/sacraments/reconciliation/",
+    "confessionNote": "also after the 9:15 AM weekday Masses"
+  },
+  {
+    "id": "st-john-the-baptist-joliet",
+    "name": "St. John the Baptist",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "404 N Hickory St, Joliet, IL 60435",
+    "lat": 41.5311,
+    "lon": -88.0888,
+    "osm": ["way-777324685"],
+    "website": "https://www.sjbcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-joliet",
+    "name": "St. Joseph",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "416 N Chicago St, Joliet, IL 60432",
+    "lat": 41.5322,
+    "lon": -88.0813,
+    "osm": ["way-539314687"],
+    "website": "https://www.stjosephjoliet.org/",
+    "source": "https://www.stjosephjoliet.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-nativity-joliet",
+    "name": "St. Mary Nativity",
+    "town": "Joliet",
+    "region": "Joliet and Lockport",
+    "address": "706 N Broadway St, Joliet, IL 60435",
+    "lat": 41.5367,
+    "lon": -88.0853,
+    "osm": ["node-354284358"],
+    "website": "https://stmarynativityholycross.com/",
+    "source": "https://stmarynativityholycross.com/mass-schedule/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-rockdale",
+    "name": "St. Joseph",
+    "town": "Rockdale",
+    "region": "Joliet and Lockport",
+    "address": "1329 Belleview Ave, Rockdale, IL 60436",
+    "lat": 41.5082,
+    "lon": -88.1144,
+    "osm": ["node-354284067"],
+    "website": "https://www.stjosephparishrockdale.org/",
+    "source": "https://www.stjosephparishrockdale.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before the Latin Masses"
+  },
+  {
+    "id": "st-carlo-acutis-crest-hill",
+    "name": "St. Carlo Acutis",
+    "town": "Crest Hill",
+    "region": "Joliet and Lockport",
+    "address": "1705 Burry Circle Dr, Crest Hill, IL 60403",
+    "lat": 41.5696,
+    "lon": -88.1359,
+    "website": "https://www.stcarloacutisparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-shorewood",
+    "name": "Holy Family",
+    "town": "Shorewood",
+    "region": "Joliet and Lockport",
+    "address": "600 Brook Forest Ave, Shorewood, IL 60404",
+    "lat": 41.5327,
+    "lon": -88.1972,
+    "osm": ["way-1340808828"],
+    "website": "https://www.holyfamilyshorewood.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-korean-martyrs-lockport",
+    "name": "Our Lady of Korean Martyrs",
+    "town": "Lockport",
+    "region": "Joliet and Lockport",
+    "address": "224 Bruce Rd, Lockport, IL 60441",
+    "lat": 41.5674,
+    "lon": -88.0686,
+    "website": "https://iloveolkm.wixsite.com/olkm",
+    "source": "https://iloveolkm.wixsite.com/olkm",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Korean",
+        "note": "9:00 AM in July and August"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "15 minutes before Mass"
+  },
+  {
+    "id": "st-dennis-lockport",
+    "name": "St. Dennis",
+    "town": "Lockport",
+    "region": "Joliet and Lockport",
+    "address": "1214 Hamilton St, Lockport, IL 60441",
+    "lat": 41.5856,
+    "lon": -88.0572,
+    "osm": ["way-1078966850"],
+    "website": "https://www.saint-dennis.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-vianney-lockport",
+    "name": "St. John Vianney",
+    "town": "Lockport",
+    "region": "Joliet and Lockport",
+    "address": "401 Brassel St, Lockport, IL 60441",
+    "lat": 41.5651,
+    "lon": -88.0605,
+    "website": "https://sjvianneylockport.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-lockport",
+    "name": "St. Joseph",
+    "town": "Lockport",
+    "region": "Joliet and Lockport",
+    "address": "410 S Jefferson St, Lockport, IL 60441",
+    "lat": 41.592,
+    "lon": -88.0512,
+    "osm": ["node-354284040"],
+    "website": "https://www.stjosephlockport.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-the-apostle-romeoville",
+    "name": "St. Andrew the Apostle",
+    "town": "Romeoville",
+    "region": "Joliet and Lockport",
+    "address": "530 Glen Ave, Romeoville, IL 60446",
+    "lat": 41.6484,
+    "lon": -88.09,
+    "website": "https://www.andrewcc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-immaculate-plainfield-il",
+    "name": "St. Mary Immaculate",
+    "town": "Plainfield, IL",
+    "region": "Joliet and Lockport",
+    "address": "15629 S Route 59, Plainfield, IL 60544",
+    "lat": 41.5983,
+    "lon": -88.2017,
+    "website": "https://smip.org/",
+    "source": "https://smip.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "also in Polish in Cana Hall"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "also in English in Cana Hall"
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:15",
+        "end": "19:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "our-mother-of-good-counsel-homer-glen",
+    "name": "Our Mother of Good Counsel",
+    "town": "Homer Glen",
+    "region": "New Lenox and Frankfort",
+    "address": "16043 S Bell Rd, Homer Glen, IL 60491",
+    "lat": 41.5978,
+    "lon": -87.9251,
+    "website": "https://www.omgccc.org/",
+    "source": "https://www.omgccc.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:30",
+        "vigil": false,
+        "language": "Polish",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-bernard-homer-glen",
+    "name": "St. Bernard",
+    "town": "Homer Glen",
+    "region": "New Lenox and Frankfort",
+    "address": "13030 W 143rd St, Homer Glen, IL 60491",
+    "lat": 41.6312,
+    "lon": -87.9373,
+    "osm": ["way-523887898"],
+    "website": "https://stbernardhg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jude-new-lenox",
+    "name": "St. Jude",
+    "town": "New Lenox",
+    "region": "New Lenox and Frankfort",
+    "address": "241 W Second Ave, New Lenox, IL 60451",
+    "lat": 41.51,
+    "lon": -87.969,
+    "website": "https://stjudes.org/",
+    "source": "https://stjudes.org/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-mokena",
+    "name": "St. Mary",
+    "town": "Mokena",
+    "region": "New Lenox and Frankfort",
+    "address": "19515 S 115th Ave, Mokena, IL 60448",
+    "lat": 41.5338,
+    "lon": -87.8962,
+    "osm": ["way-243467559"],
+    "website": "https://www.stmarymokena.org/",
+    "source": "https://www.stmarymokena.org/mass---confession",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "8:00 AM in summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-frankfort-il",
+    "name": "St. Anthony",
+    "town": "Frankfort, IL",
+    "region": "New Lenox and Frankfort",
+    "address": "7659 W Sauk Trl, Frankfort, IL 60423",
+    "lat": 41.4878,
+    "lon": -87.8063,
+    "osm": ["way-689512869"],
+    "website": "https://www.stanthonyfrankfort.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-manhattan",
+    "name": "St. Joseph",
+    "town": "Manhattan",
+    "region": "New Lenox and Frankfort",
+    "address": "235 W North St, Manhattan, IL 60442",
+    "lat": 41.4253,
+    "lon": -87.9904,
+    "osm": ["way-718422585"],
+    "website": "https://www.sjpmanhattan.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-wilton-center-manhattan",
+    "name": "St. Patrick, Wilton Center",
+    "town": "Manhattan",
+    "region": "New Lenox and Frankfort",
+    "address": "14936 W Wilmington Peotone Rd, Manhattan, IL 60442",
+    "lat": 41.3225,
+    "lon": -87.9726,
+    "osm": ["node-354173991"],
+    "website": "https://www.stpatrickwiltoncenter.org/",
+    "source": "https://www.stpatrickwiltoncenter.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:45",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-paul-the-apostle-peotone",
+    "name": "St. Paul the Apostle",
+    "town": "Peotone",
+    "region": "New Lenox and Frankfort",
+    "address": "511 N Conrad St, Peotone, IL 60468",
+    "lat": 41.3381,
+    "lon": -87.796,
+    "osm": ["way-813586100"],
+    "website": "https://www.stpaulpeotone.org/",
+    "source": "https://www.stpaulpeotone.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:15",
+        "end": "19:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface-monee",
+    "name": "St. Boniface",
+    "town": "Monee",
+    "region": "New Lenox and Frankfort",
+    "address": "5304 W Main St, Monee, IL 60449",
+    "lat": 41.4189,
+    "lon": -87.7404,
+    "website": "https://stbonifacemonee.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-liborius-steger",
+    "name": "St. Liborius",
+    "town": "Steger",
+    "region": "New Lenox and Frankfort",
+    "address": "71 W 35th St, Steger, IL 60475",
+    "lat": 41.4678,
+    "lon": -87.6395,
+    "website": "https://www.stliborius.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-morris-il",
+    "name": "Immaculate Conception",
+    "town": "Morris, IL",
+    "region": "Morris and Yorkville",
+    "address": "516 E Jackson St, Morris, IL 60450",
+    "lat": 41.3606,
+    "lon": -88.4187,
+    "osm": ["node-354209568"],
+    "website": "https://www.icmorris.org/",
+    "source": "https://www.icmorris.org/home-parish",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:35"
+      }
+    ]
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-coal-city",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Coal City",
+    "region": "Morris and Yorkville",
+    "address": "195 S Kankakee St, Coal City, IL 60416",
+    "lat": 41.2853,
+    "lon": -88.2837,
+    "osm": ["node-354266903"],
+    "website": "https://www.stmaryassumptionparish.org/",
+    "source": "https://www.stmaryassumptionparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:20"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:20",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-kinsman-il",
+    "name": "Sacred Heart",
+    "town": "Kinsman, IL",
+    "region": "Morris and Yorkville",
+    "address": "219 Emmett St, Kinsman, IL 60437",
+    "lat": 41.1888,
+    "lon": -88.5692,
+    "website": "https://www.stmaryassumptionparish.org/",
+    "source": "https://www.stmaryassumptionparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after the Wednesday and Sunday Masses"
+  },
+  {
+    "id": "immaculate-conception-braidwood",
+    "name": "Immaculate Conception",
+    "town": "Braidwood",
+    "region": "Morris and Yorkville",
+    "address": "110 S School St, Braidwood, IL 60408",
+    "lat": 41.2642,
+    "lon": -88.2221,
+    "website": "https://www.icparishbraidwood.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-wilmington-il",
+    "name": "St. Rose of Lima",
+    "town": "Wilmington, IL",
+    "region": "Morris and Yorkville",
+    "address": "603 S Main St, Wilmington, IL 60481",
+    "lat": 41.3041,
+    "lon": -88.1435,
+    "website": "https://saintrosewilmington.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lawrence-south-wilmington",
+    "name": "St. Lawrence",
+    "town": "South Wilmington",
+    "region": "Morris and Yorkville",
+    "address": "165 E Rice St, South Wilmington, IL 60474",
+    "lat": 41.1717,
+    "lon": -88.2733,
+    "osm": ["way-1264922357"],
+    "website": "https://swkrcatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-reddick",
+    "name": "St. Mary",
+    "town": "Reddick",
+    "region": "Morris and Yorkville",
+    "address": "216 E Lincoln St, Reddick, IL 60961",
+    "lat": 41.0978,
+    "lon": -88.2477,
+    "website": "https://swkrcatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-channahon",
+    "name": "St. Ann",
+    "town": "Channahon",
+    "region": "Morris and Yorkville",
+    "address": "24500 S Navajo Dr, Channahon, IL 60410",
+    "lat": 41.4381,
+    "lon": -88.2217,
+    "osm": ["way-1313518185"],
+    "website": "https://www.stannchannahon.org/",
+    "source": "https://www.stannchannahon.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-minooka",
+    "name": "St. Mary",
+    "town": "Minooka",
+    "region": "Morris and Yorkville",
+    "address": "303 W St Marys St, Minooka, IL 60447",
+    "lat": 41.4566,
+    "lon": -88.2648,
+    "osm": ["node-12259622611", "way-732805895"],
+    "website": "https://stmarysminooka.com/",
+    "source": "https://stmarysminooka.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:35",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-yorkville-il",
+    "name": "St. Patrick",
+    "town": "Yorkville, IL",
+    "region": "Morris and Yorkville",
+    "address": "406 Walnut St, Yorkville, IL 60560",
+    "lat": 41.6523,
+    "lon": -88.4396,
+    "osm": ["relation-11335901"],
+    "website": "https://stpatrickyorkville.org/",
+    "source": "https://stpatrickyorkville.org/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "16:15",
+        "end": "16:45"
+      },
+      {
+        "day": "Monday",
+        "start": "08:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-plano",
+    "name": "St. Mary",
+    "town": "Plano",
+    "region": "Morris and Yorkville",
+    "address": "901 N Center Ave, Plano, IL 60545",
+    "lat": 41.6713,
+    "lon": -88.5423,
+    "osm": ["way-638256331"],
+    "website": "https://www.saintmaryplano.com/",
+    "source": "https://www.saintmaryplano.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "also after the 8:00 AM Masses, Monday to Saturday, and after the Sunday morning Masses"
+  },
+  {
+    "id": "st-anne-oswego",
+    "name": "St. Anne",
+    "town": "Oswego",
+    "region": "Morris and Yorkville",
+    "address": "551 Boulder Hill Pass, Oswego, IL 60543",
+    "lat": 41.6941,
+    "lon": -88.3367,
+    "website": "https://stanneparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-paul-ii-kankakee",
+    "name": "St. John Paul II",
+    "town": "Kankakee",
+    "region": "Kankakee and Watseka",
+    "address": "956 S 10th Ave, Kankakee, IL 60901",
+    "lat": 41.1114,
+    "lon": -87.881,
+    "osm": ["way-693993625"],
+    "website": "https://jp2kankakee.org/",
+    "source": "https://jp2kankakee.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "15:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-kankakee",
+    "name": "St. Patrick",
+    "town": "Kankakee",
+    "region": "Kankakee and Watseka",
+    "address": "428 S Indiana Ave, Kankakee, IL 60901",
+    "lat": 41.1158,
+    "lon": -87.8615,
+    "osm": ["way-693867028"],
+    "website": "https://www.stpatrickkankakee.com/",
+    "source": "https://www.stpatrickkankakee.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "15:00",
+        "end": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "maternity-of-the-blessed-virgin-mary-bourbonnais",
+    "name": "Maternity of the Blessed Virgin Mary",
+    "town": "Bourbonnais",
+    "region": "Kankakee and Watseka",
+    "address": "308 E Marsile St, Bourbonnais, IL 60914",
+    "lat": 41.1565,
+    "lon": -87.8762,
+    "osm": ["way-615632944"],
+    "website": "https://www.mbvmchurch.org/",
+    "source": "https://www.mbvmchurch.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "st-george-bourbonnais",
+    "name": "St. George",
+    "town": "Bourbonnais",
+    "region": "Kankakee and Watseka",
+    "address": "5272 E 5000N Rd, Bourbonnais, IL 60914",
+    "lat": 41.1923,
+    "lon": -87.7748,
+    "osm": ["node-354256069"],
+    "website": "https://stgeorgeil.com/",
+    "source": "https://stgeorgeil.com/liturgy-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-bradley",
+    "name": "St. Joseph",
+    "town": "Bradley",
+    "region": "Kankakee and Watseka",
+    "address": "211 N Center Ave, Bradley, IL 60915",
+    "lat": 41.1444,
+    "lon": -87.8694,
+    "osm": ["way-694450714"],
+    "website": "https://www.stjosephbradley.org/",
+    "source": "https://www.stjosephbradley.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "also after the 8:30 AM Mass on Saturdays and first Fridays"
+  },
+  {
+    "id": "st-joseph-manteno",
+    "name": "St. Joseph",
+    "town": "Manteno",
+    "region": "Kankakee and Watseka",
+    "address": "207 S Main St, Manteno, IL 60950",
+    "lat": 41.2464,
+    "lon": -87.8367,
+    "website": "https://www.stjosephmanteno.com/",
+    "source": "https://www.stjosephmanteno.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-momence",
+    "name": "St. Patrick",
+    "town": "Momence",
+    "region": "Kankakee and Watseka",
+    "address": "119 N Market St, Momence, IL 60954",
+    "lat": 41.1632,
+    "lon": -87.6673,
+    "website": "https://www.stpatrickmomence.org/",
+    "source": "https://www.stpatrickmomence.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anne",
+    "name": "St. Anne",
+    "town": "St. Anne",
+    "region": "Kankakee and Watseka",
+    "address": "230 N 6th Ave, St. Anne, IL 60964",
+    "lat": 41.0267,
+    "lon": -87.7222,
+    "osm": ["way-1288457290"],
+    "website": "https://www.stpatrickmomence.org/",
+    "source": "https://www.stpatrickmomence.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-hopkins-park",
+    "name": "Sacred Heart",
+    "town": "Hopkins Park",
+    "region": "Kankakee and Watseka",
+    "address": "4375 Walnut St, Hopkins Park, IL 60958",
+    "lat": 41.0619,
+    "lon": -87.5569,
+    "website": "https://www.diojoliet.org/parishes",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-margaret-mary-herscher",
+    "name": "St. Margaret Mary",
+    "town": "Herscher",
+    "region": "Kankakee and Watseka",
+    "address": "207 E 5th St, Herscher, IL 60941",
+    "lat": 41.0545,
+    "lon": -88.0976,
+    "osm": ["node-354208206"],
+    "website": "https://triparishcatholics.org/",
+    "source": "https://triparishcatholics.org/parish-schedule/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-goodrich",
+    "name": "Sacred Heart",
+    "town": "Goodrich",
+    "region": "Kankakee and Watseka",
+    "address": "588 S 10000W Rd, Goodrich, IL 60913",
+    "lat": 41.1087,
+    "lon": -88.0576,
+    "website": "https://triparishcatholics.org/",
+    "source": "https://triparishcatholics.org/parish-schedule/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-james-the-apostle-irwin-il",
+    "name": "St. James the Apostle",
+    "town": "Irwin, IL",
+    "region": "Kankakee and Watseka",
+    "address": "4372 Main St, Irwin, IL 60901",
+    "lat": 41.0544,
+    "lon": -87.9843,
+    "osm": ["node-354208203"],
+    "website": "https://triparishcatholics.org/",
+    "source": "https://triparishcatholics.org/parish-schedule/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-ashkum",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Ashkum",
+    "region": "Kankakee and Watseka",
+    "address": "208 N 2nd St, Ashkum, IL 60911",
+    "lat": 40.8808,
+    "lon": -87.953,
+    "website": "https://www.diojoliet.org/parishes",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "saints-mary-and-joseph-chebanse",
+    "name": "Saints Mary and Joseph",
+    "town": "Chebanse",
+    "region": "Kankakee and Watseka",
+    "address": "525 S Chestnut St, Chebanse, IL 60922",
+    "lat": 40.9977,
+    "lon": -87.9113,
+    "website": "https://www.diojoliet.org/parishes",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-peter-clifton",
+    "name": "St. Peter",
+    "town": "Clifton",
+    "region": "Kankakee and Watseka",
+    "address": "450 E 3rd Ave, Clifton, IL 60927",
+    "lat": 40.9338,
+    "lon": -87.9291,
+    "website": "https://www.diojoliet.org/parishes",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-lerable",
+    "name": "St. John the Baptist",
+    "town": "L’Erable",
+    "region": "Kankakee and Watseka",
+    "address": "1500 E 2710 North Rd, L’Erable, IL 60927",
+    "lat": 40.903,
+    "lon": -87.847,
+    "website": "https://www.diojoliet.org/parishes",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-edmund-watseka",
+    "name": "St. Edmund",
+    "town": "Watseka",
+    "region": "Kankakee and Watseka",
+    "address": "219 E Locust St, Watseka, IL 60970",
+    "lat": 40.774,
+    "lon": -87.7324,
+    "website": "https://www.stedstjoe.org/",
+    "source": "https://www.stedstjoe.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "at the parish center"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "at the parish center"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "at the parish center"
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "at the parish center"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "16:50"
+      }
+    ],
+    "confessionSource": "https://www.stedstjoe.org/uploads/1/3/3/4/133461005/01032027_bulletin.pdf"
+  },
+  {
+    "id": "st-joseph-crescent-city",
+    "name": "St. Joseph",
+    "town": "Crescent City",
+    "region": "Kankakee and Watseka",
+    "address": "307 Union St, Crescent City, IL 60928",
+    "lat": 40.7689,
+    "lon": -87.8593,
+    "website": "https://www.stedstjoe.org/",
+    "source": "https://www.stedstjoe.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-beaverville",
+    "name": "St. Mary",
+    "town": "Beaverville",
+    "region": "Kankakee and Watseka",
+    "address": "308 St Charles St, Beaverville, IL 60912",
+    "lat": 40.9504,
+    "lon": -87.6546,
+    "website": "https://www.stmaryschurchbeaverville.com/",
+    "source": "https://www.stmaryschurchbeaverville.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-gilman",
+    "name": "Immaculate Conception",
+    "town": "Gilman",
+    "region": "Kankakee and Watseka",
+    "address": "231 N Secor St, Gilman, IL 60938",
+    "lat": 40.7689,
+    "lon": -87.9994,
+    "website": "https://icgilman.cc/",
+    "source": "https://icgilman.cc/icgilman.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-piper-city",
+    "name": "St. Peter",
+    "town": "Piper City",
+    "region": "Kankakee and Watseka",
+    "address": "204 N Pine St, Piper City, IL 60959",
+    "lat": 40.7611,
+    "lon": -88.1928,
+    "osm": ["node-354278825"],
+    "website": "https://icgilman.cc/",
+    "source": "https://icgilman.cc/stpeter.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-roberts",
+    "name": "Immaculate Conception",
+    "town": "Roberts",
+    "region": "Kankakee and Watseka",
+    "address": "202 Green St, Roberts, IL 60962",
+    "lat": 40.6134,
+    "lon": -88.18,
+    "osm": ["way-1265917886"],
+    "website": "https://icgilman.cc/",
+    "source": "https://icgilman.cc/icroberts.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-paxton",
+    "name": "St. Mary",
+    "town": "Paxton",
+    "region": "Kankakee and Watseka",
+    "address": "407 W Pells St, Paxton, IL 60957",
+    "lat": 40.4625,
+    "lon": -88.1025,
+    "osm": ["node-354208506"],
+    "website": "https://www.stmarypaxton.org/",
+    "source": "https://www.stmarypaxton.org/mass-times-events",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-loda",
+    "name": "St. Joseph",
+    "town": "Loda",
+    "region": "Kankakee and Watseka",
+    "address": "309 Hickory St, Loda, IL 60948",
+    "lat": 40.5211,
+    "lon": -88.0749,
+    "osm": ["way-1535970888"],
+    "website": "https://www.stmarypaxton.org/",
+    "source": "https://www.stmarypaxton.org/mass-times-events",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-lourdes-gibson-city",
+    "name": "Our Lady of Lourdes",
+    "town": "Gibson City",
+    "region": "Kankakee and Watseka",
+    "address": "534 N Wood St, Gibson City, IL 60936",
+    "lat": 40.4713,
+    "lon": -88.3687,
+    "osm": ["node-354261026"],
+    "website": "https://www.stmarypaxton.org/",
+    "source": "https://www.stmarypaxton.org/mass-times-events",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  }
+]

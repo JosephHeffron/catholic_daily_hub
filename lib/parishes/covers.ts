@@ -257,4 +257,40 @@ export const COVERS: Record<Region, string> = {
     'Oak Lawn, Burbank, Evergreen Park, Summit, Palos Heights, Orland Park, Tinley Park, Oak Forest, Lemont and nearby, in Central Time',
   'Calumet City and Harvey':
     'Calumet City, Lansing, South Holland, Harvey, Blue Island, Homewood, Flossmoor, Chicago Heights and nearby, in Central Time',
+  'Elmhurst and Lombard':
+    'Elmhurst, Lombard, Villa Park, Oakbrook Terrace, Addison, Bensenville, Wood Dale and Itasca, in Central Time',
+  'Wheaton and Carol Stream':
+    'Wheaton, Carol Stream, Glen Ellyn, Glendale Heights, Bloomingdale, Roselle, West Chicago, Winfield and Warrenville, in Central Time',
+  'Naperville and Downers Grove':
+    'Naperville, Lisle, Downers Grove, Woodridge, Darien, Westmont, Clarendon Hills, Hinsdale, Bolingbrook and eastern Aurora, in Central Time',
+  'Joliet and Lockport':
+    'Joliet, Rockdale, Crest Hill, Shorewood, Lockport, Romeoville and Plainfield, in Central Time',
+  'New Lenox and Frankfort':
+    'New Lenox, Frankfort, Mokena, Homer Glen, Manhattan, Monee, Steger and Peotone, in Central Time',
+  'Morris and Yorkville':
+    'Morris, Yorkville, Oswego, Plano, Minooka, Channahon, Wilmington, Braidwood, Coal City and nearby, in Central Time',
+  'Kankakee and Watseka':
+    'Kankakee, Bourbonnais, Bradley, Manteno, Momence, Herscher, Watseka, Gilman, Paxton, Gibson City and nearby, in Central Time',
+  'Peoria and Pekin':
+    'Peoria, East Peoria, Pekin, Morton, Washington, Metamora, Chillicothe, Princeville, Lacon, Canton and nearby, in Central Time',
+  'Bloomington and Pontiac':
+    'Bloomington, Normal, El Paso, Pontiac, Dwight, Fairbury, Lincoln, Clinton, Farmer City and nearby, in Central Time',
+  'Champaign and Danville':
+    'Champaign, Urbana, Rantoul, Mahomet, Monticello, Tolono, Philo, Danville, Hoopeston and nearby, in Central Time',
+  'Rock Island and Moline':
+    'Rock Island, Moline, East Moline, Silvis, Milan, Coal Valley, Geneseo, Kewanee, Galva, Aledo and nearby, in Central Time',
+  'Galesburg and Macomb':
+    'Galesburg, Monmouth, Macomb, Bushnell, Rushville, Carthage, Nauvoo, Warsaw and nearby, in Central Time',
+  'LaSalle and Ottawa':
+    'LaSalle, Peru, Oglesby, Spring Valley, Princeton, Mendota, Ottawa, Marseilles, Streator, Minonk and nearby, in Central Time',
+  'Belleville and East St. Louis':
+    'Belleville, East St. Louis, Cahokia Heights, Fairview Heights, O’Fallon, Shiloh, Mascoutah, Lebanon, Freeburg and nearby, in Central Time',
+  'Waterloo and Red Bud':
+    'Waterloo, Columbia, Valmeyer, Red Bud, Prairie du Rocher, Chester, Sparta and nearby, in Central Time',
+  'Breese and Centralia':
+    'Breese, Carlyle, Trenton, New Baden, Germantown, Centralia, Salem, Nashville, Okawville and nearby, in Central Time',
+  'Carbondale and Marion':
+    'Carbondale, Murphysboro, Marion, Herrin, Benton, Du Quoin, Pinckneyville, Harrisburg, Metropolis, Cairo and nearby, in Central Time',
+  'Mount Vernon and Olney':
+    'Mount Vernon, Fairfield, Flora, Olney, Lawrenceville, Mount Carmel, Carmi and nearby, in Central Time',
 }

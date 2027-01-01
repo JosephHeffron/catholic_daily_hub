@@ -1,0 +1,3045 @@
+[
+  {
+    "id": "blessed-sacrament-belleville-il",
+    "name": "Blessed Sacrament",
+    "town": "Belleville, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "8707 W Main St, Belleville, IL 62223",
+    "lat": 38.5717,
+    "lon": -90.0528,
+    "osm": ["way-1445878044"],
+    "website": "https://bellevillecatholic.com/",
+    "source": "https://bellevillecatholic.com/mass-times-and-seasonal-liturgies/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://bellevillecatholic.com/sacraments/"
+  },
+  {
+    "id": "our-lady-queen-of-peace-belleville-il",
+    "name": "Our Lady Queen of Peace",
+    "town": "Belleville, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "5923 N Belt W, Belleville, IL 62223",
+    "lat": 38.5431,
+    "lon": -90.039,
+    "osm": ["way-1446126708"],
+    "website": "https://bellevillecatholic.com/",
+    "source": "https://bellevillecatholic.com/mass-times-and-seasonal-liturgies/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "cathedral-of-st-peter-belleville-il",
+    "name": "Cathedral of St. Peter",
+    "town": "Belleville, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "200 W Harrison St, Belleville, IL 62220",
+    "lat": 38.5102,
+    "lon": -89.9879,
+    "osm": ["way-1245722759"],
+    "website": "https://cathedralbelle.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-augustine-of-canterbury-belleville-il",
+    "name": "St. Augustine of Canterbury",
+    "town": "Belleville, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "1910 W Belle St, Belleville, IL 62226",
+    "lat": 38.5397,
+    "lon": -90.008,
+    "osm": ["way-1446127953"],
+    "website": "https://www.stasaints.org/",
+    "source": "https://www.stasaints.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-henry-belleville-il",
+    "name": "St. Henry",
+    "town": "Belleville, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "5315 W Main St, Belleville, IL 62226",
+    "lat": 38.5468,
+    "lon": -90.0319,
+    "osm": ["way-1446141531"],
+    "website": "https://www.sthenrybelleville.com/",
+    "source": "https://www.sthenrybelleville.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-belleville-il",
+    "name": "St. Luke",
+    "town": "Belleville, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "301 N Church St, Belleville, IL 62220",
+    "lat": 38.5169,
+    "lon": -89.9806,
+    "osm": ["way-1245733416"],
+    "website": "https://www.stlukebelleville.org/",
+    "source": "https://www.stlukebelleville.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-teresa-of-the-child-jesus-belleville-il",
+    "name": "St. Teresa of the Child Jesus",
+    "town": "Belleville, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "1201 Lebanon Ave, Belleville, IL 62221",
+    "lat": 38.5303,
+    "lon": -89.9716,
+    "osm": ["way-1446145557"],
+    "website": "https://www.stteresabelleville.org/",
+    "source": "https://www.stteresabelleville.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:40"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-belleville-il",
+    "name": "St. Mary",
+    "town": "Belleville, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "1706 W Main St, Belleville, IL 62226",
+    "lat": 38.5181,
+    "lon": -90.0038,
+    "osm": ["way-1446144255"],
+    "website": "https://www.stmaryparishbelleville.org/",
+    "source": "https://www.stmaryparishbelleville.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "corpus-christi-shiloh",
+    "name": "Corpus Christi",
+    "town": "Shiloh",
+    "region": "Belleville and East St. Louis",
+    "address": "205 Rasp St, Shiloh, IL 62269",
+    "lat": 38.5548,
+    "lon": -89.901,
+    "osm": ["way-1380471007"],
+    "website": "https://www.corpuschristishiloh.org/",
+    "source": "https://www.corpuschristishiloh.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-lebanon-il",
+    "name": "St. Joseph",
+    "town": "Lebanon, IL",
+    "region": "Belleville and East St. Louis",
+    "address": "901 N Alton St, Lebanon, IL 62254",
+    "lat": 38.6144,
+    "lon": -89.8158,
+    "osm": ["way-581008787"],
+    "website": "https://www.stjosephlebanon.org/",
+    "source": "https://www.stjosephlebanon.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "4th Monday"
+      }
+    ],
+    "confessionNote": "also after Mass, on request"
+  },
+  {
+    "id": "holy-childhood-of-jesus-mascoutah",
+    "name": "Holy Childhood of Jesus",
+    "town": "Mascoutah",
+    "region": "Belleville and East St. Louis",
+    "address": "104 N Independence St, Mascoutah, IL 62258",
+    "lat": 38.4914,
+    "lon": -89.7918,
+    "osm": ["way-768587298"],
+    "website": "https://www.holychildhoodchurch.com/",
+    "source": "https://www.holychildhoodchurch.com/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "not on the first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-liborius-st-libory",
+    "name": "St. Liborius",
+    "town": "St. Libory",
+    "region": "Belleville and East St. Louis",
+    "address": "911 Sparta St, St. Libory, IL 62282",
+    "lat": 38.3611,
+    "lon": -89.7112,
+    "osm": ["way-580723213"],
+    "website": "https://www.holychildhoodchurch.com/",
+    "source": "https://www.holychildhoodchurch.com/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-family-cahokia-heights",
+    "name": "Holy Family",
+    "town": "Cahokia Heights",
+    "region": "Belleville and East St. Louis",
+    "address": "116 Church St, Cahokia Heights, IL 62206",
+    "lat": 38.5702,
+    "lon": -90.1881,
+    "osm": ["way-509010709"],
+    "website": "https://www.holyfamily1699.org/",
+    "source": "https://www.holyfamily1699.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "in the log church"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-fairmont-city",
+    "name": "Holy Rosary",
+    "town": "Fairmont City",
+    "region": "Belleville and East St. Louis",
+    "address": "2716 N 42nd St, Fairmont City, IL 62201",
+    "lat": 38.6459,
+    "lon": -90.106,
+    "osm": ["way-1453992313"],
+    "website": "https://www.diobelle.org/directory/parishes/holy-rosary-fairmont-city",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-trinity-fairview-heights",
+    "name": "Holy Trinity",
+    "town": "Fairview Heights",
+    "region": "Belleville and East St. Louis",
+    "address": "505 Fountains Pkwy, Fairview Heights, IL 62208",
+    "lat": 38.6059,
+    "lon": -89.9765,
+    "osm": ["way-218798690"],
+    "website": "https://www.holytrinityil.org/",
+    "source": "https://www.holytrinityil.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-chapel-east-st-louis",
+    "name": "Immaculate Conception Chapel",
+    "town": "East St. Louis",
+    "region": "Belleville and East St. Louis",
+    "address": "1509 Baugh Ave, East St. Louis, IL 62205",
+    "lat": 38.6275,
+    "lon": -90.137,
+    "osm": ["way-1092519272"],
+    "website": "https://www.diobelle.org/directory/parishes/immaculate-conception-chapel-east-st-louis",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-augustine-of-hippo-east-st-louis",
+    "name": "St. Augustine of Hippo",
+    "town": "East St. Louis",
+    "region": "Belleville and East St. Louis",
+    "address": "408 Rev Joseph A Brown SJ Blvd, East St. Louis, IL 62205",
+    "lat": 38.6196,
+    "lon": -90.1443,
+    "osm": ["way-464597354"],
+    "website": "https://staugustineeaststlouis.com/",
+    "source": "https://staugustineeaststlouis.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-of-jesus-dupo",
+    "name": "Sacred Heart of Jesus",
+    "town": "Dupo",
+    "region": "Belleville and East St. Louis",
+    "address": "130 S 3rd St, Dupo, IL 62239",
+    "lat": 38.5177,
+    "lon": -90.2087,
+    "osm": ["way-508546372"],
+    "website": "https://www.diobelle.org/directory/parishes/sacred-heart-of-jesus-dupo",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-agatha-new-athens",
+    "name": "St. Agatha",
+    "town": "New Athens",
+    "region": "Belleville and East St. Louis",
+    "address": "205 S Market St, New Athens, IL 62264",
+    "lat": 38.3227,
+    "lon": -89.8754,
+    "osm": ["way-1474892520"],
+    "website": "https://www.stagathaparish.com/",
+    "source": "https://www.stagathaparish.com/stagatha",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:30",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-freeburg",
+    "name": "St. Joseph",
+    "town": "Freeburg",
+    "region": "Belleville and East St. Louis",
+    "address": "6 N Alton St, Freeburg, IL 62243",
+    "lat": 38.4273,
+    "lon": -89.9103,
+    "osm": ["way-1454569157"],
+    "website": "https://www.stjosephfreeburg.org/",
+    "source": "https://www.stjosephfreeburg.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "not on the first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:30",
+        "note": "not on the first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-clare-of-assisi-ofallon",
+    "name": "St. Clare of Assisi",
+    "town": "O’Fallon",
+    "region": "Belleville and East St. Louis",
+    "address": "1411 Cross St, O’Fallon, IL 62269",
+    "lat": 38.5738,
+    "lon": -89.91,
+    "osm": ["way-1494491006"],
+    "website": "https://stclarechurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-nicholas-ofallon",
+    "name": "St. Nicholas",
+    "town": "O’Fallon",
+    "region": "Belleville and East St. Louis",
+    "address": "625 St Nicholas Dr, O’Fallon, IL 62269",
+    "lat": 38.6014,
+    "lon": -89.901,
+    "osm": ["way-200197178"],
+    "website": "https://stnicholasofallon.org/",
+    "source": "https://stnicholasofallon.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-stephen-caseyville",
+    "name": "St. Stephen",
+    "town": "Caseyville",
+    "region": "Belleville and East St. Louis",
+    "address": "901 S Main St, Caseyville, IL 62232",
+    "lat": 38.6307,
+    "lon": -90.0322,
+    "osm": ["way-1447599759"],
+    "website": "https://ststephencaseyville.org/",
+    "source": "https://ststephencaseyville.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Friday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "first Friday"
+      }
+    ]
+  },
+  {
+    "id": "st-james-millstadt",
+    "name": "St. James",
+    "town": "Millstadt",
+    "region": "Belleville and East St. Louis",
+    "address": "405 W Madison St, Millstadt, IL 62260",
+    "lat": 38.4612,
+    "lon": -90.096,
+    "osm": ["way-1461545735"],
+    "website": "https://www.diobelle.org/directory/parishes/st-james-millstadt",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-smithton",
+    "name": "St. John the Baptist",
+    "town": "Smithton",
+    "region": "Belleville and East St. Louis",
+    "address": "115 Stoerger St, Smithton, IL 62285",
+    "lat": 38.4084,
+    "lon": -89.9941,
+    "osm": ["way-790044331"],
+    "website": "https://stjbparish.stjohnsschool.us/",
+    "source": "https://stjbparish.stjohnsschool.us/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:20",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-paderborn",
+    "name": "St. Michael",
+    "town": "Paderborn",
+    "region": "Belleville and East St. Louis",
+    "address": "4576 Buss Branch Rd, Waterloo, IL 62298",
+    "lat": 38.3601,
+    "lon": -90.0433,
+    "osm": ["way-1495932351"],
+    "website": "https://www.stmichaelspaderborn.org/",
+    "source": "https://www.stmichaelspaderborn.org/visit-us",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-columbia-il",
+    "name": "Immaculate Conception",
+    "town": "Columbia, IL",
+    "region": "Waterloo and Red Bud",
+    "address": "411 Palmer Rd, Columbia, IL 62236",
+    "lat": 38.4645,
+    "lon": -90.2116,
+    "website": "https://icc-columbia-il.us/",
+    "source": "https://icc-columbia-il.us/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "saints-peter-and-paul-waterloo-il",
+    "name": "Saints Peter and Paul",
+    "town": "Waterloo, IL",
+    "region": "Waterloo and Red Bud",
+    "address": "204 W Mill St, Waterloo, IL 62298",
+    "lat": 38.3356,
+    "lon": -90.1521,
+    "osm": ["way-489332813"],
+    "website": "https://www.ssppcc.org/",
+    "source": "https://www.ssppcc.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-of-canterbury-hecker",
+    "name": "St. Augustine of Canterbury",
+    "town": "Hecker",
+    "region": "Waterloo and Red Bud",
+    "address": "310 N Main St, Hecker, IL 62248",
+    "lat": 38.3073,
+    "lon": -89.994,
+    "osm": ["way-1460167567"],
+    "website": "https://www.staugustineofcanterburyhecker.com/",
+    "source": "https://www.staugustineofcanterburyhecker.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-valmeyer",
+    "name": "St. Mary",
+    "town": "Valmeyer",
+    "region": "Waterloo and Red Bud",
+    "address": "101 S Meyer Ave, Valmeyer, IL 62295",
+    "lat": 38.3117,
+    "lon": -90.2829,
+    "osm": ["way-601733735"],
+    "website": "https://stmaryvalmeyer.org/",
+    "source": "https://stmaryvalmeyer.org/massSchedule.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "November until Lent"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "Ash Wednesday through October"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-tipton-il",
+    "name": "St. Patrick",
+    "town": "Tipton, IL",
+    "region": "Waterloo and Red Bud",
+    "address": "5675 LL Rd, Waterloo, IL 62298",
+    "lat": 38.2361,
+    "lon": -90.1018,
+    "osm": ["way-1497280085"],
+    "website": "http://stpatrickstipton.org/",
+    "source": "http://stpatrickstipton.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-good-counsel-renault",
+    "name": "Our Lady of Good Counsel",
+    "town": "Renault",
+    "region": "Waterloo and Red Bud",
+    "address": "2038 Washington St, Renault, IL 62279",
+    "lat": 38.1522,
+    "lon": -90.1328,
+    "osm": ["way-1495973824"],
+    "website": "http://stpatrickstipton.org/",
+    "source": "http://stpatrickstipton.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-the-baptist-red-bud",
+    "name": "St. John the Baptist",
+    "town": "Red Bud",
+    "region": "Waterloo and Red Bud",
+    "address": "515 Locust St, Red Bud, IL 62278",
+    "lat": 38.2076,
+    "lon": -89.9959,
+    "osm": ["way-1389046826"],
+    "website": "https://www.sjbcatholicredbud.com/",
+    "source": "https://www.sjbcatholicredbud.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-ruma",
+    "name": "St. Patrick",
+    "town": "Ruma",
+    "region": "Waterloo and Red Bud",
+    "address": "1 Pioneer Ln, Ruma, IL 62278",
+    "lat": 38.1299,
+    "lon": -90.0079,
+    "website": "https://www.diobelle.org/directory/parishes/st-patrick-ruma",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-prairie-du-rocher",
+    "name": "St. Joseph",
+    "town": "Prairie du Rocher",
+    "region": "Waterloo and Red Bud",
+    "address": "802 Middle St, Prairie du Rocher, IL 62277",
+    "lat": 38.0794,
+    "lon": -90.0933,
+    "osm": ["way-1495937422"],
+    "website": "https://www.stjoespdr.org/",
+    "source": "https://www.stjoespdr.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "odd months"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "even months"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-church-of-divine-maternity-ellis-grove",
+    "name": "St. Mary, Church of Divine Maternity",
+    "town": "Ellis Grove",
+    "region": "Waterloo and Red Bud",
+    "address": "7362 Shawneetown Trl, Ellis Grove, IL 62241",
+    "lat": 37.9755,
+    "lon": -89.8824,
+    "osm": ["way-616511567"],
+    "website": "https://www.stjoespdr.org/",
+    "source": "https://www.stjoespdr.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "even months"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "odd months"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-help-of-christians-chester-il",
+    "name": "St. Mary, Help of Christians",
+    "town": "Chester, IL",
+    "region": "Waterloo and Red Bud",
+    "address": "911 Swanwick St, Chester, IL 62233",
+    "lat": 37.9121,
+    "lon": -89.8248,
+    "osm": ["way-1447600816"],
+    "website": "https://www.stjmm.org/",
+    "source": "https://www.stjmm.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-kaskaskia",
+    "name": "Immaculate Conception",
+    "town": "Kaskaskia",
+    "region": "Waterloo and Red Bud",
+    "address": "203 1st St, Kaskaskia, IL 62233",
+    "lat": 37.9221,
+    "lon": -89.915,
+    "osm": ["way-657747695"],
+    "website": "https://www.diobelle.org/directory/parishes/immaculate-conception-kaskaskia",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-lourdes-sparta-il",
+    "name": "Our Lady of Lourdes",
+    "town": "Sparta, IL",
+    "region": "Waterloo and Red Bud",
+    "address": "611 W Broadway St, Sparta, IL 62286",
+    "lat": 38.1223,
+    "lon": -89.712,
+    "osm": ["way-1497224929"],
+    "website": "https://www.diobelle.org/directory/parishes/our-lady-of-lourdes-sparta",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-boniface-evansville-il",
+    "name": "St. Boniface",
+    "town": "Evansville, IL",
+    "region": "Waterloo and Red Bud",
+    "address": "1007 Olive St, Evansville, IL 62242",
+    "lat": 38.0918,
+    "lon": -89.9324,
+    "osm": ["way-1453990013"],
+    "website": "https://www.diobelle.org/directory/parishes/st-boniface-evansville",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-pius-v-walsh",
+    "name": "St. Pius V",
+    "town": "Walsh",
+    "region": "Waterloo and Red Bud",
+    "address": "7681 Walsh Rd, Walsh, IL 62297",
+    "lat": 38.0885,
+    "lon": -89.8505,
+    "osm": ["way-1497561987"],
+    "website": "https://www.diobelle.org/directory/parishes/st-pius-v-walsh",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-augustine-breese",
+    "name": "St. Augustine",
+    "town": "Breese",
+    "region": "Breese and Centralia",
+    "address": "525 S 3rd St, Breese, IL 62230",
+    "lat": 38.6044,
+    "lon": -89.5281,
+    "osm": ["way-1446410837"],
+    "website": "https://saintaugustinebreese.org/",
+    "source": "https://saintaugustinebreese.org/bulletin/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://saintaugustinebreese.org/sacraments/"
+  },
+  {
+    "id": "st-dominic-breese",
+    "name": "St. Dominic",
+    "town": "Breese",
+    "region": "Breese and Centralia",
+    "address": "493 N 2nd St, Breese, IL 62230",
+    "lat": 38.6091,
+    "lon": -89.5291,
+    "osm": ["way-1375935569"],
+    "website": "https://saintdominicbreese.org/",
+    "source": "https://saintdominicbreese.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ],
+    "confessionSource": "https://saintdominicbreese.org/sacraments/"
+  },
+  {
+    "id": "st-anthony-beckemeyer",
+    "name": "St. Anthony",
+    "town": "Beckemeyer",
+    "region": "Breese and Centralia",
+    "address": "451 W 3rd St, Beckemeyer, IL 62219",
+    "lat": 38.6037,
+    "lon": -89.4405,
+    "osm": ["way-580934342"],
+    "website": "https://stanthonybeckemeyer.org/",
+    "source": "https://stanthonybeckemeyer.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bernard-albers",
+    "name": "St. Bernard",
+    "town": "Albers",
+    "region": "Breese and Centralia",
+    "address": "202 N Broadway St, Albers, IL 62215",
+    "lat": 38.5446,
+    "lon": -89.6138,
+    "osm": ["way-1016742600"],
+    "website": "https://www.stbernardandstdamian.org/",
+    "source": "https://www.stbernardandstdamian.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-damian-damiansville",
+    "name": "St. Damian",
+    "town": "Damiansville",
+    "region": "Breese and Centralia",
+    "address": "1 W Main St, Damiansville, IL 62215",
+    "lat": 38.5098,
+    "lon": -89.6236,
+    "osm": ["way-1448101495"],
+    "website": "https://www.stbernardandstdamian.org/",
+    "source": "https://www.stbernardandstdamian.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-boniface-germantown-il",
+    "name": "St. Boniface",
+    "town": "Germantown, IL",
+    "region": "Breese and Centralia",
+    "address": "402 Munster St, Germantown, IL 62245",
+    "lat": 38.5537,
+    "lon": -89.5377,
+    "osm": ["way-1122856282"],
+    "website": "https://www.stbonifacechurch.net/",
+    "source": "https://www.stbonifacechurch.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "even months"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-cecilia-bartelso",
+    "name": "St. Cecilia",
+    "town": "Bartelso",
+    "region": "Breese and Centralia",
+    "address": "304 S Washington St, Bartelso, IL 62218",
+    "lat": 38.5356,
+    "lon": -89.4661,
+    "osm": ["way-1445873553"],
+    "website": "https://www.stbonifacechurch.net/",
+    "source": "https://www.stbonifacechurch.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "odd months"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-felicitas-beaver-prairie",
+    "name": "St. Felicitas",
+    "town": "Beaver Prairie",
+    "region": "Breese and Centralia",
+    "address": "13322 Church Rd, Carlyle, IL 62231",
+    "lat": 38.6963,
+    "lon": -89.4582,
+    "osm": ["way-1445875895"],
+    "website": "https://stfelicitasbeaverprairie.com/",
+    "source": "https://stfelicitasbeaverprairie.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-of-assisi-aviston",
+    "name": "St. Francis of Assisi",
+    "town": "Aviston",
+    "region": "Breese and Centralia",
+    "address": "251 S Clinton St, Aviston, IL 62216",
+    "lat": 38.6062,
+    "lon": -89.6079,
+    "website": "https://www.stfrancisav.org/",
+    "source": "https://www.stfrancisav.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:10"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:40"
+      }
+    ]
+  },
+  {
+    "id": "st-george-new-baden",
+    "name": "St. George",
+    "town": "New Baden",
+    "region": "Breese and Centralia",
+    "address": "200 N 3rd St, New Baden, IL 62265",
+    "lat": 38.5371,
+    "lon": -89.6967,
+    "osm": ["way-1474893024"],
+    "website": "https://www.stgeorgenewbaden.org/",
+    "source": "https://www.stgeorgenewbaden.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-trenton-il",
+    "name": "St. Mary",
+    "town": "Trenton, IL",
+    "region": "Breese and Centralia",
+    "address": "218 W Kentucky St, Trenton, IL 62293",
+    "lat": 38.6023,
+    "lon": -89.685,
+    "osm": ["way-542158597"],
+    "website": "https://www.stgeorgenewbaden.org/",
+    "source": "https://www.stgeorgenewbaden.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-rose-st-rose-il",
+    "name": "St. Rose",
+    "town": "St. Rose, IL",
+    "region": "Breese and Centralia",
+    "address": "18010 St Rose Rd, St. Rose, IL 62230",
+    "lat": 38.6846,
+    "lon": -89.554,
+    "osm": ["way-1495975930"],
+    "website": "https://www.diobelle.org/directory/parishes/st-rose-st-rose",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-carlyle",
+    "name": "St. Mary",
+    "town": "Carlyle",
+    "region": "Breese and Centralia",
+    "address": "1171 Jefferson St, Carlyle, IL 62231",
+    "lat": 38.6125,
+    "lon": -89.3726,
+    "osm": ["way-1446414327"],
+    "website": "https://stmarycarlyle.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-teresa-of-avila-marydale",
+    "name": "St. Teresa of Avila",
+    "town": "Marydale",
+    "region": "Breese and Centralia",
+    "address": "18021 Marydale Rd, Carlyle, IL 62231",
+    "lat": 38.6979,
+    "lon": -89.3708,
+    "osm": ["way-1461533866"],
+    "website": "https://sites.google.com/site/marydalechurch",
+    "source": "https://sites.google.com/site/marydalechurch/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-centralia",
+    "name": "St. Mary",
+    "town": "Centralia",
+    "region": "Breese and Centralia",
+    "address": "424 E Broadway, Centralia, IL 62801",
+    "lat": 38.5281,
+    "lon": -89.1307,
+    "osm": ["way-544804689"],
+    "website": "https://stmarycentralia.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lawrence-sandoval",
+    "name": "St. Lawrence",
+    "town": "Sandoval",
+    "region": "Breese and Centralia",
+    "address": "311 W Missouri Ave, Sandoval, IL 62882",
+    "lat": 38.6165,
+    "lon": -89.1223,
+    "osm": ["way-1497218137"],
+    "website": "https://www.stmarycentralia.org/st-lawrence",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-theresa-of-avila-salem-il",
+    "name": "St. Theresa of Avila",
+    "town": "Salem, IL",
+    "region": "Breese and Centralia",
+    "address": "812 W Main St, Salem, IL 62881",
+    "lat": 38.6273,
+    "lon": -88.9539,
+    "osm": ["way-1495977962"],
+    "website": "https://avilaseton.org/",
+    "source": "https://avilaseton.org/about-us/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-elizabeth-ann-seton-kinmundy",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Kinmundy",
+    "region": "Breese and Centralia",
+    "address": "110 N Madison St, Kinmundy, IL 62854",
+    "lat": 38.7742,
+    "lon": -88.8488,
+    "osm": ["way-1461342575"],
+    "website": "https://avilaseton.org/",
+    "source": "https://avilaseton.org/about-us/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ann-nashville-il",
+    "name": "St. Ann",
+    "town": "Nashville, IL",
+    "region": "Breese and Centralia",
+    "address": "631 S Mill St, Nashville, IL 62263",
+    "lat": 38.3392,
+    "lon": -89.3813,
+    "osm": ["way-1462406102"],
+    "website": "https://www.stannolph.org/",
+    "source": "https://www.stannolph.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-perpetual-help-posen-near-nashville",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Posen, near Nashville",
+    "region": "Breese and Centralia",
+    "address": "19824 Posen Rd, Nashville, IL 62263",
+    "lat": 38.258,
+    "lon": -89.3361,
+    "website": "https://www.stannolph.org/",
+    "source": "https://www.stannolph.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:15"
+      }
+    ]
+  },
+  {
+    "id": "st-barbara-okawville",
+    "name": "St. Barbara",
+    "town": "Okawville",
+    "region": "Breese and Centralia",
+    "address": "305 N Front St, Okawville, IL 62271",
+    "lat": 38.4328,
+    "lon": -89.5511,
+    "osm": ["way-1494492537"],
+    "website": "https://www.diobelle.org/directory/parishes/st-barbara-okawville",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthony-lively-grove",
+    "name": "St. Anthony",
+    "town": "Lively Grove",
+    "region": "Breese and Centralia",
+    "address": "6101 St Anthony Church Rd, Oakdale, IL 62268",
+    "lat": 38.3085,
+    "lon": -89.6167,
+    "osm": ["way-1461531202"],
+    "website": "https://www.diobelle.org/directory/parishes/st-anthony-lively-grove",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-charles-borromeo-dubois-il",
+    "name": "St. Charles Borromeo",
+    "town": "DuBois, IL",
+    "region": "Breese and Centralia",
+    "address": "223 S 3rd St, DuBois, IL 62831",
+    "lat": 38.2223,
+    "lon": -89.2146,
+    "osm": ["way-1448102055"],
+    "website": "https://stcharlesdubois.org/",
+    "source": "https://stcharlesdubois.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "through March"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-the-archangel-radom",
+    "name": "St. Michael the Archangel",
+    "town": "Radom",
+    "region": "Breese and Centralia",
+    "address": "52 S 3rd St, Radom, IL 62876",
+    "lat": 38.2811,
+    "lon": -89.1949,
+    "osm": ["way-1495973123"],
+    "website": "https://stcharlesdubois.org/",
+    "source": "https://stcharlesdubois.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "through March"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "through March"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "09:45"
+      }
+    ]
+  },
+  {
+    "id": "newman-catholic-student-center-carbondale-il",
+    "name": "Newman Catholic Student Center",
+    "town": "Carbondale, IL",
+    "region": "Carbondale and Marion",
+    "address": "715 S Washington St, Carbondale, IL 62901",
+    "lat": 37.7182,
+    "lon": -89.2142,
+    "osm": ["way-834600250"],
+    "website": "https://siucnewman.org/",
+    "source": "https://siucnewman.org/blog/spiritual/mass-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:45",
+        "end": "18:45"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-carbondale-il",
+    "name": "St. Francis Xavier",
+    "town": "Carbondale, IL",
+    "region": "Carbondale and Marion",
+    "address": "303 S Poplar St, Carbondale, IL 62901",
+    "lat": 37.7245,
+    "lon": -89.2214,
+    "osm": ["way-253682189"],
+    "website": "https://www.diobelle.org/directory/parishes/st-francis-xavier-carbondale",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-andrew-murphysboro",
+    "name": "St. Andrew",
+    "town": "Murphysboro",
+    "region": "Carbondale and Marion",
+    "address": "724 Mulberry St, Murphysboro, IL 62966",
+    "lat": 37.7629,
+    "lon": -89.3324,
+    "osm": ["way-580526699"],
+    "website": "https://www.standrewmboro.org/",
+    "source": "https://www.standrewmboro.org/services",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-raddle",
+    "name": "St. Ann",
+    "town": "Raddle",
+    "region": "Carbondale and Marion",
+    "address": "101 Raddle Church Ln, Jacob, IL 62950",
+    "lat": 37.7799,
+    "lon": -89.5886,
+    "osm": ["way-1495972723"],
+    "website": "https://www.standrewmboro.org/",
+    "source": "https://www.standrewmboro.org/services",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-carterville",
+    "name": "Holy Spirit",
+    "town": "Carterville",
+    "region": "Carbondale and Marion",
+    "address": "300 N Pine St, Carterville, IL 62918",
+    "lat": 37.764,
+    "lon": -89.0782,
+    "osm": ["way-1447596373"],
+    "website": "https://www.holyspirit300.com/",
+    "source": "https://www.holyspirit300.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-mount-carmel-herrin",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Herrin",
+    "region": "Carbondale and Marion",
+    "address": "316 W Monroe St, Herrin, IL 62948",
+    "lat": 37.8041,
+    "lon": -89.0308,
+    "osm": ["way-1460170152"],
+    "website": "https://www.olmc-herrin.org/olmc-parish",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-joseph-marion-il",
+    "name": "St. Joseph",
+    "town": "Marion, IL",
+    "region": "Carbondale and Marion",
+    "address": "600 N Russell St, Marion, IL 62959",
+    "lat": 37.7359,
+    "lon": -88.9423,
+    "osm": ["way-1238970530"],
+    "website": "https://www.stjoseph-stpaul.com/",
+    "source": "https://www.stjoseph-stpaul.com/mass-and-reconciliation-times.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-johnston-city",
+    "name": "St. Paul",
+    "town": "Johnston City",
+    "region": "Carbondale and Marion",
+    "address": "1103 Washington Ave, Johnston City, IL 62951",
+    "lat": 37.8211,
+    "lon": -88.9264,
+    "osm": ["way-1461341426"],
+    "website": "https://www.stjoseph-stpaul.com/",
+    "source": "https://www.stjoseph-stpaul.com/mass-and-reconciliation-times.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:50"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-benton-il",
+    "name": "St. Joseph",
+    "town": "Benton, IL",
+    "region": "Carbondale and Marion",
+    "address": "506 W Main St, Benton, IL 62812",
+    "lat": 37.9965,
+    "lon": -88.9254,
+    "osm": ["way-1395996058"],
+    "website": "https://www.catholicchurchesofrendlake.com/",
+    "source": "https://www.catholicchurchesofrendlake.com/mass-schedule",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:20"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-west-frankfort",
+    "name": "St. John the Baptist",
+    "town": "West Frankfort",
+    "region": "Carbondale and Marion",
+    "address": "703 E Main St, West Frankfort, IL 62896",
+    "lat": 37.8983,
+    "lon": -88.92,
+    "osm": ["way-1497565276"],
+    "website": "https://www.diobelle.org/directory/parishes/st-john-the-baptist-west-frankfort",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-aloysius-sacred-heart-royalton",
+    "name": "St. Aloysius–Sacred Heart",
+    "town": "Royalton",
+    "region": "Carbondale and Marion",
+    "address": "212 S Pecan St, Royalton, IL 62983",
+    "lat": 37.8785,
+    "lon": -89.1193,
+    "osm": ["way-1495974886"],
+    "website": "https://www.diobelle.org/directory/parishes/st-aloysius-sacred-heart-royalton-zeigler",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-du-quoin",
+    "name": "Sacred Heart",
+    "town": "Du Quoin",
+    "region": "Carbondale and Marion",
+    "address": "100 W Main St, Du Quoin, IL 62832",
+    "lat": 38.0117,
+    "lon": -89.2419,
+    "osm": ["way-1448103207"],
+    "website": "https://stbrunostmarymagdalen.com/",
+    "source": "https://stbrunostmarymagdalen.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bruno-pinckneyville",
+    "name": "St. Bruno",
+    "town": "Pinckneyville",
+    "region": "Carbondale and Marion",
+    "address": "210 N Gordon St, Pinckneyville, IL 62274",
+    "lat": 38.082,
+    "lon": -89.3797,
+    "osm": ["way-776777555"],
+    "website": "https://stbrunostmarymagdalen.com/",
+    "source": "https://stbrunostmarymagdalen.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-magdalen-todds-mill",
+    "name": "St. Mary Magdalen",
+    "town": "Todds Mill",
+    "region": "Carbondale and Marion",
+    "address": "5047 Todds Mill Rd, Pinckneyville, IL 62274",
+    "lat": 38.2027,
+    "lon": -89.3644,
+    "osm": ["way-776787481"],
+    "website": "https://stbrunostmarymagdalen.com/",
+    "source": "https://stbrunostmarymagdalen.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-tamaroa",
+    "name": "Immaculate Conception",
+    "town": "Tamaroa",
+    "region": "Carbondale and Marion",
+    "address": "533 W 2nd North St, Tamaroa, IL 62888",
+    "lat": 38.1404,
+    "lon": -89.2395,
+    "osm": ["way-1497225771"],
+    "website": "https://stbrunostmarymagdalen.com/",
+    "source": "https://stbrunostmarymagdalen.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-cobden",
+    "name": "St. Joseph",
+    "town": "Cobden",
+    "region": "Carbondale and Marion",
+    "address": "101 N Centennial St, Cobden, IL 62920",
+    "lat": 37.5329,
+    "lon": -89.2577,
+    "osm": ["way-1448098665"],
+    "website": "https://www.stjosephcobden.com/",
+    "source": "https://www.stjosephcobden.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "before Mass, after Mass on Wednesdays and Fridays, and by appointment"
+  },
+  {
+    "id": "st-mary-anna",
+    "name": "St. Mary",
+    "town": "Anna",
+    "region": "Carbondale and Marion",
+    "address": "402 Freeman St, Anna, IL 62906",
+    "lat": 37.4571,
+    "lon": -89.2483,
+    "osm": ["way-1445282933"],
+    "website": "https://www.diobelle.org/directory/parishes/st-mary-anna",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-cairo",
+    "name": "St. Patrick",
+    "town": "Cairo",
+    "region": "Carbondale and Marion",
+    "address": "312 9th St, Cairo, IL 62914",
+    "lat": 37.0001,
+    "lon": -89.1686,
+    "osm": ["way-77214810"],
+    "website": "https://www.stpatrickcairo.com/",
+    "source": "https://www.stpatrickcairo.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "in the lower church"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-rose-of-lima-metropolis",
+    "name": "St. Rose of Lima",
+    "town": "Metropolis",
+    "region": "Carbondale and Marion",
+    "address": "405 E 3rd St, Metropolis, IL 62960",
+    "lat": 37.1468,
+    "lon": -88.7298,
+    "osm": ["way-1461544346"],
+    "website": "https://strosemetropolis.com/",
+    "source": "https://strosemetropolis.com/mass-schedule/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "20 minutes before Mass"
+  },
+  {
+    "id": "st-paul-vienna-il",
+    "name": "St. Paul",
+    "town": "Vienna, IL",
+    "region": "Carbondale and Marion",
+    "address": "2020 State Route 146 E, Vienna, IL 62995",
+    "lat": 37.4121,
+    "lon": -88.8569,
+    "osm": ["way-1370925237"],
+    "website": "http://www.stpaulvienna.org/",
+    "source": "http://www.stpaulvienna.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-harrisburg-il",
+    "name": "St. Mary",
+    "town": "Harrisburg, IL",
+    "region": "Carbondale and Marion",
+    "address": "2000 W Poplar St, Harrisburg, IL 62946",
+    "lat": 37.7397,
+    "lon": -88.5692,
+    "osm": ["way-1134419898"],
+    "website": "https://www.holyfamilycatholics.com/",
+    "source": "https://www.holyfamilycatholics.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass"
+  },
+  {
+    "id": "st-mary-eldorado",
+    "name": "St. Mary",
+    "town": "Eldorado",
+    "region": "Carbondale and Marion",
+    "address": "1158 N 2nd St, Eldorado, IL 62930",
+    "lat": 37.8148,
+    "lon": -88.4416,
+    "osm": ["way-849970221"],
+    "website": "https://www.holyfamilycatholics.com/",
+    "source": "https://www.holyfamilycatholics.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass"
+  },
+  {
+    "id": "st-kateri-tekakwitha-ridgway-il",
+    "name": "St. Kateri Tekakwitha",
+    "town": "Ridgway, IL",
+    "region": "Carbondale and Marion",
+    "address": "211 W Edwards St, Ridgway, IL 62979",
+    "lat": 37.7976,
+    "lon": -88.2629,
+    "osm": ["way-1135335865"],
+    "website": "https://stkateri.net/",
+    "source": "https://stkateri.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-elizabethtown-il",
+    "name": "St. Joseph",
+    "town": "Elizabethtown, IL",
+    "region": "Carbondale and Marion",
+    "address": "15 St Joseph Rd, Elizabethtown, IL 62931",
+    "lat": 37.4625,
+    "lon": -88.381,
+    "website": "https://stkateri.net/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-mary-the-immaculate-conception-mount-vernon-il",
+    "name": "St. Mary, the Immaculate Conception",
+    "town": "Mount Vernon, IL",
+    "region": "Mount Vernon and Olney",
+    "address": "1550 Main St, Mount Vernon, IL 62864",
+    "lat": 38.3177,
+    "lon": -88.9092,
+    "osm": ["way-1462401052"],
+    "website": "https://stmarymtvernon.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-barbara-scheller",
+    "name": "St. Barbara",
+    "town": "Scheller",
+    "region": "Mount Vernon and Olney",
+    "address": "4281 N Scheller Ln, Scheller, IL 62883",
+    "lat": 38.1868,
+    "lon": -89.0958,
+    "osm": ["way-1497218791"],
+    "website": "https://stcharlesdubois.org/",
+    "source": "https://stcharlesdubois.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "through March"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-edward-fairfield-il",
+    "name": "St. Edward",
+    "town": "Fairfield, IL",
+    "region": "Mount Vernon and Olney",
+    "address": "300 NW 5th St, Fairfield, IL 62837",
+    "lat": 38.3824,
+    "lon": -88.3656,
+    "osm": ["way-1453990698"],
+    "website": "https://www.stedwardfairfield.com/",
+    "source": "https://www.stedwardfairfield.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "before the Sunday Mass"
+  },
+  {
+    "id": "st-john-the-baptist-piopolis",
+    "name": "St. John the Baptist",
+    "town": "Piopolis",
+    "region": "Mount Vernon and Olney",
+    "address": "7598 Piopolis Rd, McLeansboro, IL 62859",
+    "lat": 38.1834,
+    "lon": -88.5644,
+    "website": "https://www.hamiltoncountycatholic.org/",
+    "source": "https://www.hamiltoncountycatholic.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-polycarp-carmi",
+    "name": "St. Polycarp",
+    "town": "Carmi",
+    "region": "Mount Vernon and Olney",
+    "address": "209 4th St, Carmi, IL 62821",
+    "lat": 38.0885,
+    "lon": -88.1665,
+    "osm": ["way-1446530071"],
+    "website": "https://www.diobelle.org/directory/parishes/st-polycarp-carmi",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-enfield",
+    "name": "St. Patrick",
+    "town": "Enfield",
+    "region": "Mount Vernon and Olney",
+    "address": "1377 County Rd 25 E, Enfield, IL 62835",
+    "lat": 38.079,
+    "lon": -88.3694,
+    "osm": ["way-1451847060"],
+    "website": "https://www.diobelle.org/directory/parishes/st-patrick-enfield",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-stephen-flora-il",
+    "name": "St. Stephen",
+    "town": "Flora, IL",
+    "region": "Mount Vernon and Olney",
+    "address": "812 N Main St, Flora, IL 62839",
+    "lat": 38.6753,
+    "lon": -88.4883,
+    "osm": ["way-1454568470"],
+    "website": "https://avilaseton.org/",
+    "source": "https://avilaseton.org/about-us/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-olney",
+    "name": "St. Joseph",
+    "town": "Olney",
+    "region": "Mount Vernon and Olney",
+    "address": "220 S Elliott St, Olney, IL 62450",
+    "lat": 38.7297,
+    "lon": -88.0794,
+    "osm": ["way-202356471"],
+    "website": "https://www.stjosephchurcholney.com/",
+    "source": "https://www.stjosephchurcholney.com/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-stringtown",
+    "name": "St. Joseph",
+    "town": "Stringtown",
+    "region": "Mount Vernon and Olney",
+    "address": "6342 N Stringtown Rd, Olney, IL 62450",
+    "lat": 38.8033,
+    "lon": -87.9835,
+    "osm": ["way-209689160"],
+    "website": "https://www.stjosephstringtown.com/",
+    "source": "https://www.stjosephstringtown.com/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-cross-wendelin",
+    "name": "Holy Cross",
+    "town": "Wendelin",
+    "region": "Mount Vernon and Olney",
+    "address": "5782 Ingraham Ln, Newton, IL 62448",
+    "lat": 38.833,
+    "lon": -88.2732,
+    "osm": ["way-1497563977"],
+    "website": "https://www.holycrosswendelin.com/",
+    "source": "https://www.holycrosswendelin.com/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-lawrence-lawrenceville",
+    "name": "St. Lawrence",
+    "town": "Lawrenceville",
+    "region": "Mount Vernon and Olney",
+    "address": "1006 Collins St, Lawrenceville, IL 62439",
+    "lat": 38.7222,
+    "lon": -87.6818,
+    "osm": ["way-1461343165"],
+    "website": "https://www.stjosephchurcholney.com/",
+    "source": "https://www.stjosephchurcholney.com/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-mount-carmel-il",
+    "name": "St. Mary",
+    "town": "Mount Carmel, IL",
+    "region": "Mount Vernon and Olney",
+    "address": "125 W 5th St, Mount Carmel, IL 62863",
+    "lat": 38.4101,
+    "lon": -87.7627,
+    "osm": ["way-1462399518"],
+    "website": "https://stmarysparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-sebastian-st-sebastian-near-mount-carmel",
+    "name": "St. Sebastian",
+    "town": "St. Sebastian, near Mount Carmel",
+    "region": "Mount Vernon and Olney",
+    "address": "4921 N 1400 Blvd, Mount Carmel, IL 62863",
+    "lat": 38.4231,
+    "lon": -87.894,
+    "osm": ["way-1495976832"],
+    "website": "https://saintsebastianparish.wordpress.com/",
+    "source": "https://saintsebastianparish.wordpress.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      }
+    ]
+  }
+]

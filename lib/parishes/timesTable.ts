@@ -335,6 +335,45 @@ export const DIOCESES = [
       'Calumet City and Harvey',
     ],
   },
+  {
+    name: 'Diocese of Joliet',
+    slug: 'joliet',
+    state: 'illinois',
+    regions: [
+      'Elmhurst and Lombard',
+      'Wheaton and Carol Stream',
+      'Naperville and Downers Grove',
+      'Joliet and Lockport',
+      'New Lenox and Frankfort',
+      'Morris and Yorkville',
+      'Kankakee and Watseka',
+    ],
+  },
+  {
+    name: 'Diocese of Peoria',
+    slug: 'peoria',
+    state: 'illinois',
+    regions: [
+      'Peoria and Pekin',
+      'Bloomington and Pontiac',
+      'Champaign and Danville',
+      'Rock Island and Moline',
+      'Galesburg and Macomb',
+      'LaSalle and Ottawa',
+    ],
+  },
+  {
+    name: 'Diocese of Belleville',
+    slug: 'belleville',
+    state: 'illinois',
+    regions: [
+      'Belleville and East St. Louis',
+      'Waterloo and Red Bud',
+      'Breese and Centralia',
+      'Carbondale and Marion',
+      'Mount Vernon and Olney',
+    ],
+  },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)
