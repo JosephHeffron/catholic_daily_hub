@@ -5,6 +5,7 @@
     "churches": 92,
     "withTimes": 57
   },
+  "belleville": { "box": [37.0001, -90.2829, 38.833, -87.6818], "churches": 102, "withTimes": 75 },
   "chicago": { "box": [41.4961, -88.1783, 42.4775, -87.5323], "churches": 305, "withTimes": 213 },
   "cincinnati": {
     "box": [38.7469, -84.7896, 40.6554, -83.3807],
@@ -36,6 +37,7 @@
     "churches": 132,
     "withTimes": 90
   },
+  "joliet": { "box": [40.4625, -88.5692, 41.9898, -87.5569], "churches": 115, "withTimes": 81 },
   "kalamazoo": { "box": [41.7908, -86.7513, 42.7542, -84.7726], "churches": 60, "withTimes": 3 },
   "lafayette-in-indiana": {
     "box": [39.9358, -87.4505, 41.1912, -84.8114],
@@ -47,6 +49,7 @@
   "louisville": { "box": [36.6918, -86.4401, 38.4123, -85.0667], "churches": 107, "withTimes": 57 },
   "marquette": { "box": [45.1081, -90.1645, 47.4665, -83.7384], "churches": 86, "withTimes": 22 },
   "owensboro": { "box": [36.5079, -89.1917, 37.9344, -86.1165], "churches": 78, "withTimes": 46 },
+  "peoria": { "box": [39.9083, -91.4314, 41.5848, -87.6231], "churches": 136, "withTimes": 107 },
   "philadelphia": {
     "box": [39.7929, -75.9784, 40.5968, -74.7777],
     "churches": 235,

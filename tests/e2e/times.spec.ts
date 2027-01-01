@@ -773,7 +773,7 @@ test('shows Illinois, in Central Time', async ({ page }) => {
   await openState(page, 'illinois')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
-  await expect(region.locator('optgroup')).toHaveCount(1)
+  await expect(region.locator('optgroup')).toHaveCount(4)
   for (const [name, count] of [
     ['Chicago’s Loop and West Side', 19],
     ['Chicago’s North Side', 20],
@@ -786,6 +786,24 @@ test('shows Illinois, in Central Time', async ({ page }) => {
     ['Oak Park and Cicero', 18],
     ['Oak Lawn and Orland Park', 19],
     ['Calumet City and Harvey', 9],
+    ['Elmhurst and Lombard', 11],
+    ['Wheaton and Carol Stream', 13],
+    ['Naperville and Downers Grove', 16],
+    ['Joliet and Lockport', 9],
+    ['New Lenox and Frankfort', 5],
+    ['Morris and Yorkville', 7],
+    ['Kankakee and Watseka', 20],
+    ['Peoria and Pekin', 23],
+    ['Bloomington and Pontiac', 16],
+    ['Champaign and Danville', 17],
+    ['Rock Island and Moline', 21],
+    ['Galesburg and Macomb', 7],
+    ['LaSalle and Ottawa', 23],
+    ['Belleville and East St. Louis', 20],
+    ['Waterloo and Red Bud', 10],
+    ['Breese and Centralia', 18],
+    ['Carbondale and Marion', 18],
+    ['Mount Vernon and Olney', 9],
   ] as const) {
     await region.selectOption(name)
     await expect(status).toContainText(`at ${count} church`)

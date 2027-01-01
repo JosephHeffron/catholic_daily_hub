@@ -89,6 +89,12 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Archdiocese of Philadelphia': { lat: 40.1, lon: -75.4, miles: 45 },
     // Near Niles; it runs from Antioch by Wisconsin to Chicago Heights.
     'Archdiocese of Chicago': { lat: 41.98, lon: -87.85, miles: 40 },
+    // Near Wilmington; it runs from Roselle to Gibson City.
+    'Diocese of Joliet': { lat: 41.2, lon: -88.1, miles: 60 },
+    // Near Peoria; it runs from Warsaw by Iowa to Danville by Indiana.
+    'Diocese of Peoria': { lat: 40.75, lon: -89.6, miles: 120 },
+    // Near Pinckneyville; it runs from Lawrenceville by Indiana to Cairo.
+    'Diocese of Belleville': { lat: 38.1, lon: -89.2, miles: 100 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
