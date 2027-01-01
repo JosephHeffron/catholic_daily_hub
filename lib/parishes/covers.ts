@@ -235,4 +235,26 @@ export const COVERS: Record<Region, string> = {
     'West Chester, Exton, Downingtown, Coatesville, Malvern, Paoli, Phoenixville, Kennett Square, Oxford and nearby',
   'Delaware County':
     'Chester, Media, Springfield, Havertown, Upper Darby, Drexel Hill, Darby, Broomall, Newtown Square and nearby',
+  'Chicago’s Loop and West Side':
+    'Chicago from the cathedral and the Loop to Pilsen, Little Village, Ukrainian Village, Garfield Park and Austin, in Central Time',
+  'Chicago’s North Side':
+    'Chicago from Lincoln Park and Lake View to Uptown, Edgewater, Rogers Park, Lincoln Square and Albany Park, in Central Time',
+  'Chicago’s Northwest Side':
+    'Chicago from Bucktown and Logan Square to Belmont Cragin, Portage Park, Jefferson Park and Edison Park, and Harwood Heights, in Central Time',
+  'Chicago’s Southwest Side':
+    'Chicago from Brighton Park and Gage Park to Garfield Ridge, Ashburn, Beverly and Mount Greenwood, in Central Time',
+  'Chicago’s South Side':
+    'Chicago from Bridgeport and Back of the Yards to Hyde Park, South Shore, Roseland, South Chicago and Hegewisch, in Central Time',
+  'Evanston and the North Shore':
+    'Evanston, Skokie, Wilmette, Winnetka, Glenview, Northbrook, Morton Grove, Niles and Park Ridge, in Central Time',
+  'Waukegan and Lake County':
+    'Waukegan, North Chicago, Gurnee, Antioch, Grayslake, Mundelein, Libertyville, Lake Zurich, Lake Forest, Highland Park, Deerfield and nearby, in Central Time',
+  'Des Plaines and Schaumburg':
+    'Des Plaines, Schaumburg, Arlington Heights, Mount Prospect, Palatine, Elk Grove Village, Barrington, Bartlett, Wheeling and nearby, in Central Time',
+  'Oak Park and Cicero':
+    'Oak Park, Cicero, Berwyn, River Forest, Melrose Park, Franklin Park, Westchester, Riverside, Brookfield, La Grange, Western Springs and nearby, in Central Time',
+  'Oak Lawn and Orland Park':
+    'Oak Lawn, Burbank, Evergreen Park, Summit, Palos Heights, Orland Park, Tinley Park, Oak Forest, Lemont and nearby, in Central Time',
+  'Calumet City and Harvey':
+    'Calumet City, Lansing, South Holland, Harvey, Blue Island, Homewood, Flossmoor, Chicago Heights and nearby, in Central Time',
 }
