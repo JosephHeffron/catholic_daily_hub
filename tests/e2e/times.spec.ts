@@ -31,6 +31,7 @@ test('lists the states, and opens one', async ({ page }) => {
     'West Virginia',
     'Michigan',
     'Pennsylvania',
+    'Illinois',
   ])
   await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
     '300 churches, 218 with Mass times',
@@ -764,6 +765,33 @@ test('shows Pennsylvania', async ({ page }) => {
     await region.selectOption(name)
     await expect(status).toContainText(`at ${count} church`)
   }
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows Illinois, in Central Time', async ({ page }) => {
+  await openState(page, 'illinois')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(1)
+  for (const [name, count] of [
+    ['Chicago’s Loop and West Side', 19],
+    ['Chicago’s North Side', 20],
+    ['Chicago’s Northwest Side', 28],
+    ['Chicago’s Southwest Side', 25],
+    ['Chicago’s South Side', 22],
+    ['Evanston and the North Shore', 17],
+    ['Waukegan and Lake County', 15],
+    ['Des Plaines and Schaumburg', 21],
+    ['Oak Park and Cicero', 18],
+    ['Oak Lawn and Orland Park', 19],
+    ['Calumet City and Harvey', 9],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Calumet City and Harvey: .* in Central Time$/)).toBeVisible()
   const { violations } = await new AxeBuilder({ page }).analyze()
   expect(violations.map((v) => v.id)).toEqual([])
 })

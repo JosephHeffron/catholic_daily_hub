@@ -87,6 +87,8 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Scranton': { lat: 41.45, lon: -76.12, miles: 85 },
     // Near King of Prussia; it runs from Oxford by Maryland to Riegelsville and Morrisville.
     'Archdiocese of Philadelphia': { lat: 40.1, lon: -75.4, miles: 45 },
+    // Near Niles; it runs from Antioch by Wisconsin to Chicago Heights.
+    'Archdiocese of Chicago': { lat: 41.98, lon: -87.85, miles: 40 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */

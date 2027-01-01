@@ -21,6 +21,7 @@ export const STATES = [
   { slug: 'west-virginia', name: 'West Virginia' },
   { slug: 'michigan', name: 'Michigan' },
   { slug: 'pennsylvania', name: 'Pennsylvania' },
+  { slug: 'illinois', name: 'Illinois' },
 ] as const
 export type State = (typeof STATES)[number]
 export type StateSlug = State['slug']
@@ -314,6 +315,24 @@ export const DIOCESES = [
       'Montgomery County',
       'Chester County',
       'Delaware County',
+    ],
+  },
+  {
+    name: 'Archdiocese of Chicago',
+    slug: 'chicago',
+    state: 'illinois',
+    regions: [
+      'Chicago’s Loop and West Side',
+      'Chicago’s North Side',
+      'Chicago’s Northwest Side',
+      'Chicago’s Southwest Side',
+      'Chicago’s South Side',
+      'Evanston and the North Shore',
+      'Waukegan and Lake County',
+      'Des Plaines and Schaumburg',
+      'Oak Park and Cicero',
+      'Oak Lawn and Orland Park',
+      'Calumet City and Harvey',
     ],
   },
 ] as const

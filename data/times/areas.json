@@ -5,6 +5,7 @@
     "churches": 92,
     "withTimes": 57
   },
+  "chicago": { "box": [41.4961, -88.1783, 42.4775, -87.5323], "churches": 305, "withTimes": 213 },
   "cincinnati": {
     "box": [38.7469, -84.7896, 40.6554, -83.3807],
     "churches": 202,
