@@ -374,6 +374,36 @@ export const DIOCESES = [
       'Mount Vernon and Olney',
     ],
   },
+  {
+    name: 'Diocese of Rockford',
+    slug: 'rockford',
+    state: 'illinois',
+    regions: [
+      'Rockford and Belvidere',
+      'Crystal Lake and McHenry',
+      'Elgin and Carpentersville',
+      'Aurora and St. Charles',
+      'DeKalb and Sycamore',
+      'Dixon and Sterling',
+      'Freeport and Galena',
+    ],
+  },
+  {
+    name: 'Diocese of Springfield in Illinois',
+    slug: 'springfield-il',
+    state: 'illinois',
+    regions: [
+      'Springfield and Chatham',
+      'Jacksonville and Petersburg',
+      'Quincy and Pittsfield',
+      'Decatur and Taylorville',
+      'Mattoon and Paris',
+      'Effingham and Newton',
+      'Litchfield and Carlinville',
+      'Alton and Jerseyville',
+      'Edwardsville and Highland',
+    ],
+  },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)

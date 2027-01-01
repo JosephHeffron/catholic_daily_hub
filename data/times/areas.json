@@ -56,8 +56,14 @@
     "withTimes": 209
   },
   "pittsburgh": { "box": [39.8963, -80.3486, 41.057, -79.7196], "churches": 68, "withTimes": 5 },
+  "rockford": { "box": [41.6283, -90.6425, 42.505, -88.2393], "churches": 106, "withTimes": 60 },
   "saginaw": { "box": [43.1327, -84.9087, 44.1271, -82.5317], "churches": 78, "withTimes": 78 },
   "scranton": { "box": [40.9151, -77.5435, 41.9881, -74.7043], "churches": 132, "withTimes": 105 },
+  "springfield-il": {
+    "box": [38.6726, -91.4043, 40.0869, -87.6138],
+    "churches": 138,
+    "withTimes": 103
+  },
   "steubenville": {
     "box": [38.4285, -82.6824, 40.7287, -80.6007],
     "churches": 54,

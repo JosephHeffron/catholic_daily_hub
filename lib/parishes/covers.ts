@@ -293,4 +293,36 @@ export const COVERS: Record<Region, string> = {
     'Carbondale, Murphysboro, Marion, Herrin, Benton, Du Quoin, Pinckneyville, Harrisburg, Metropolis, Cairo and nearby, in Central Time',
   'Mount Vernon and Olney':
     'Mount Vernon, Fairfield, Flora, Olney, Lawrenceville, Mount Carmel, Carmi and nearby, in Central Time',
+  'Rockford and Belvidere':
+    'Rockford, Loves Park, Belvidere, Roscoe, South Beloit, Pecatonica, Durand and nearby, in Central Time',
+  'Crystal Lake and McHenry':
+    'Crystal Lake, McHenry, Woodstock, Algonquin, Cary, Huntley, Harvard, Marengo, Richmond and nearby, in Central Time',
+  'Elgin and Carpentersville':
+    'Elgin, Carpentersville, West Dundee, Gilberts and Hampshire, in Central Time',
+  'Aurora and St. Charles':
+    'Aurora, North Aurora, Batavia, Geneva, St. Charles, Elburn, Sugar Grove and nearby, in Central Time',
+  'DeKalb and Sycamore':
+    'DeKalb, Sycamore, Genoa, Maple Park, Sandwich and Somonauk, in Central Time',
+  'Dixon and Sterling':
+    'Dixon, Amboy, Sterling, Rock Falls, Morrison, Fulton, Rochelle, Oregon, Byron, Polo and nearby, in Central Time',
+  'Freeport and Galena':
+    'Freeport, Lena, Galena, East Dubuque, Elizabeth, Stockton, Warren, Savanna, Mount Carroll and nearby, in Central Time',
+  'Springfield and Chatham':
+    'Springfield, Chatham, Sherman, Riverton, Rochester, Auburn, New Berlin and Illiopolis, in Central Time',
+  'Jacksonville and Petersburg':
+    'Jacksonville, Winchester, Waverly, Ashland, Virginia, Beardstown, Petersburg, Athens and nearby, in Central Time',
+  'Quincy and Pittsfield':
+    'Quincy, Liberty, Mendon, Camp Point, Mount Sterling and Pittsfield, in Central Time',
+  'Decatur and Taylorville':
+    'Decatur, Mount Zion, Sullivan, Taylorville, Kincaid, Pana, Shelbyville, Moweaqua and nearby, in Central Time',
+  'Mattoon and Paris':
+    'Mattoon, Charleston, Neoga, Tuscola, Arcola, Villa Grove, Paris, Marshall, Casey, Greenup and nearby, in Central Time',
+  'Effingham and Newton':
+    'Effingham, Teutopolis, Dieterich, Altamont, Sigel, Vandalia, Ramsey, Newton, Robinson, Oblong and nearby, in Central Time',
+  'Litchfield and Carlinville':
+    'Litchfield, Hillsboro, Nokomis, Raymond, Carlinville, Gillespie, Staunton, Virden, Brighton and nearby, in Central Time',
+  'Alton and Jerseyville':
+    'Alton, Godfrey, Bethalto, Wood River, Jerseyville, Grafton, Hardin, Brussels, Carrollton, White Hall and nearby, in Central Time',
+  'Edwardsville and Highland':
+    'Edwardsville, Glen Carbon, Maryville, Collinsville, Granite City, Troy, Marine, Highland, Greenville and nearby, in Central Time',
 }

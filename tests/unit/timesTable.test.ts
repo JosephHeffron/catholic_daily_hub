@@ -95,6 +95,10 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Peoria': { lat: 40.75, lon: -89.6, miles: 120 },
     // Near Pinckneyville; it runs from Lawrenceville by Indiana to Cairo.
     'Diocese of Belleville': { lat: 38.1, lon: -89.2, miles: 100 },
+    // Near Dixon; it runs from East Dubuque by Iowa to Aurora.
+    'Diocese of Rockford': { lat: 42.05, lon: -89.3, miles: 80 },
+    // Near Taylorville; it runs from Quincy by Missouri to Paris by Indiana.
+    'Diocese of Springfield in Illinois': { lat: 39.5, lon: -89.5, miles: 115 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
