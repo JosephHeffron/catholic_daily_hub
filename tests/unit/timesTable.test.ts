@@ -109,6 +109,12 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Madison': { lat: 43.2, lon: -89.8, miles: 75 },
     // Near Winter; it runs from Hudson to Superior and Phelps.
     'Diocese of Superior': { lat: 45.8, lon: -91.0, miles: 105 },
+    // Near Burnsville; it runs from Le Center to Rush City and Goodhue.
+    'Archdiocese of Saint Paul and Minneapolis': { lat: 44.85, lon: -93.3, miles: 70 },
+    // Near Austin; it runs from Pipestone to La Crescent.
+    'Diocese of Winona-Rochester': { lat: 43.8, lon: -93.7, miles: 140 },
+    // Near Redwood Falls; it runs from Graceville to Winsted and North Mankato.
+    'Diocese of New Ulm': { lat: 44.7, lon: -95.2, miles: 90 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -124,6 +130,7 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Diocese of Erie': 'eriercd.org',
   'Archdiocese of Philadelphia': 'archphila.org',
   'Diocese of Green Bay': 'gbdioc.org',
+  'Archdiocese of Saint Paul and Minneapolis': 'archspm.org',
 }
 
 describe('data/times', () => {

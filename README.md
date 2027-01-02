@@ -5,7 +5,7 @@ A free website that gathers each day's Catholic content in one place: **[catholi
 - **Today:** the liturgical day, the Mass readings by citation, the saint, a prayer, sacred art, history and news.
 - **Pray:** the Rosary bead by bead, a guide to Confession, Advent and Lent plans, and Sunday preparation for families.
 - **Read and learn:** the whole Douay–Rheims Bible, Latin prayers and hymns, a Daily Quiz, and quizzes by topic or by book of the Bible.
-- **Parishes:** a church finder, and tables of Mass and confession times, one for each state, for Cincinnati, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, and all of Illinois, Indiana, Kentucky, West Virginia, Michigan, Pennsylvania and Wisconsin.
+- **Parishes:** a church finder, and tables of Mass and confession times, one for each state, for Cincinnati, Columbus, Cleveland, Akron, Canton, Youngstown, Steubenville, Toledo, much of Minnesota, and all of Illinois, Indiana, Kentucky, West Virginia, Michigan, Pennsylvania and Wisconsin.
 - **Tools for parishes:** a widget for a parish website and a printable bulletin insert.
 - **Optional accounts:** quiz stats, a question board, and a page for sending in Mass times and corrections. Everything else works without one.
 

@@ -33,6 +33,7 @@ test('lists the states, and opens one', async ({ page }) => {
     'Pennsylvania',
     'Illinois',
     'Wisconsin',
+    'Minnesota',
   ])
   await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
     '300 churches, 218 with Mass times',
@@ -895,6 +896,45 @@ test('shows Wisconsin, in Central Time', async ({ page }) => {
   }
   await page.getByText('What each region covers').click()
   await expect(page.getByText(/^Wisconsin Rapids: .* in Central Time$/)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows Minnesota, in Central Time', async ({ page }) => {
+  await openState(page, 'minnesota')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(3)
+  for (const [name, count] of [
+    ['Minneapolis, North Side', 11],
+    ['Minneapolis, South Side', 12],
+    ['St. Paul', 17],
+    ['Maplewood and Shoreview', 6],
+    ['Woodbury and Stillwater', 4],
+    ['Blaine and Forest Lake', 9],
+    ['Maple Grove and Plymouth', 4],
+    ['Edina and Bloomington', 11],
+    ['Eagan and Burnsville', 10],
+    ['Buffalo and Delano', 3],
+    ['Chaska and Waconia', 6],
+    ['Shakopee and New Prague', 3],
+    ['Faribault and Northfield', 3],
+    ['Hastings and Red Wing', 12],
+    ['Rochester and Wabasha', 10],
+    ['Winona and Caledonia', 11],
+    ['Austin and Owatonna', 11],
+    ['Mankato and Fairmont', 13],
+    ['Worthington and Pipestone', 13],
+    ['New Ulm and St. Peter', 9],
+    ['Marshall and Redwood Falls', 14],
+    ['Willmar and Montevideo', 15],
+    ['Hutchinson and Litchfield', 9],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Hutchinson and Litchfield: .* in Central Time$/)).toBeVisible()
   const { violations } = await new AxeBuilder({ page }).analyze()
   expect(violations.map((v) => v.id)).toEqual([])
 })
