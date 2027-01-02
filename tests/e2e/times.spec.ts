@@ -835,7 +835,7 @@ test('shows Wisconsin, in Central Time', async ({ page }) => {
   await openState(page, 'wisconsin')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
-  await expect(region.locator('optgroup')).toHaveCount(2)
+  await expect(region.locator('optgroup')).toHaveCount(5)
   for (const [name, count] of [
     ['Milwaukee North Side', 28],
     ['Milwaukee South Side', 22],
@@ -862,6 +862,33 @@ test('shows Wisconsin, in Central Time', async ({ page }) => {
     ['Wausau and Mosinee', 14],
     ['Stevens Point and Plover', 8],
     ['Wisconsin Rapids', 5],
+    ['Green Bay and De Pere', 20],
+    ['Kewaunee and Luxemburg', 14],
+    ['Door County', 8],
+    ['Appleton and Kaukauna', 12],
+    ['Oshkosh and Neenah', 10],
+    ['Manitowoc and Two Rivers', 4],
+    ['Chilton and Kiel', 4],
+    ['Shawano and Clintonville', 3],
+    ['Pulaski and Seymour', 9],
+    ['Waupaca and New London', 7],
+    ['Marinette and Oconto', 12],
+    ['Antigo and Crandon', 5],
+    ['Madison and Janesville', 2],
+    ['Waunakee and Watertown', 4],
+    ['Platteville and Monroe', 6],
+    ['Baraboo and Portage', 4],
+    ['Superior and Solon Springs', 9],
+    ['Ashland and Hurley', 8],
+    ['Bayfield and Iron River', 5],
+    ['Hayward and Spooner', 3],
+    ['Rice Lake and Barron', 4],
+    ['Hudson and River Falls', 4],
+    ['Amery and Osceola', 3],
+    ['Ladysmith and Bruce', 7],
+    ['Medford and Park Falls', 10],
+    ['Rhinelander and Merrill', 7],
+    ['Eagle River and Woodruff', 7],
   ] as const) {
     await region.selectOption(name)
     await expect(status).toContainText(`at ${count} church`)

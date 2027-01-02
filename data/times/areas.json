@@ -30,6 +30,7 @@
     "churches": 90,
     "withTimes": 89
   },
+  "green-bay": { "box": [43.8933, -89.489, 45.9233, -86.9245], "churches": 181, "withTimes": 108 },
   "greensburg": { "box": [39.7396, -79.9014, 40.9928, -78.8273], "churches": 84, "withTimes": 77 },
   "harrisburg": { "box": [39.727, -77.9049, 41.2011, -76.1169], "churches": 99, "withTimes": 64 },
   "indianapolis": {
@@ -48,6 +49,7 @@
   "lansing": { "box": [41.8301, -84.829, 43.1838, -83.5196], "churches": 82, "withTimes": 44 },
   "lexington": { "box": [36.5878, -84.9519, 38.5758, -82.5339], "churches": 60, "withTimes": 60 },
   "louisville": { "box": [36.6918, -86.4401, 38.4123, -85.0667], "churches": 107, "withTimes": 57 },
+  "madison": { "box": [42.4994, -91.0704, 43.9657, -88.5791], "churches": 130, "withTimes": 16 },
   "marquette": { "box": [45.1081, -90.1645, 47.4665, -83.7384], "churches": 86, "withTimes": 22 },
   "milwaukee": { "box": [42.51, -88.9286, 43.9105, -87.7087], "churches": 209, "withTimes": 179 },
   "owensboro": { "box": [36.5079, -89.1917, 37.9344, -86.1165], "churches": 78, "withTimes": 46 },
@@ -71,6 +73,7 @@
     "churches": 54,
     "withTimes": 31
   },
+  "superior": { "box": [44.863, -92.7358, 46.8567, -89.0837], "churches": 101, "withTimes": 67 },
   "toledo": { "box": [40.6903, -84.7668, 41.7168, -82.3635], "churches": 131, "withTimes": 99 },
   "wheeling-charleston": {
     "box": [37.2708, -82.4889, 40.6117, -77.7319],

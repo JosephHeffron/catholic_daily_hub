@@ -1,0 +1,2703 @@
+[
+  {
+    "id": "cathedral-of-christ-the-king-superior",
+    "name": "Cathedral of Christ the King",
+    "town": "Superior",
+    "region": "Superior and Solon Springs",
+    "address": "1410 Baxter Ave, Superior, WI 54880",
+    "lat": 46.7213,
+    "lon": -92.0942,
+    "osm": ["way-286357820"],
+    "website": "https://superiorcatholics.org/",
+    "source": "https://superiorcatholics.org/church-schedules/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-assumption-superior",
+    "name": "Holy Assumption",
+    "town": "Superior",
+    "region": "Superior and Solon Springs",
+    "address": "5601 Tower Ave, Superior, WI 54880",
+    "lat": 46.6719,
+    "lon": -92.1048,
+    "osm": ["way-462987979"],
+    "website": "https://superiorcatholics.org/",
+    "source": "https://superiorcatholics.org/church-schedules/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anthony-superior",
+    "name": "St. Anthony",
+    "town": "Superior",
+    "region": "Superior and Solon Springs",
+    "address": "4315 E Third St, Superior, WI 54880",
+    "lat": 46.6842,
+    "lon": -92.02,
+    "osm": ["way-462987983"],
+    "website": "https://superiorcatholics.org/",
+    "source": "https://superiorcatholics.org/church-schedules/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:50"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-lake-nebagamon",
+    "name": "St. Anthony",
+    "town": "Lake Nebagamon",
+    "region": "Superior and Solon Springs",
+    "address": "11648 E County Rd B, Lake Nebagamon, WI 54849",
+    "lat": 46.5155,
+    "lon": -91.6981,
+    "website": "https://superiorcatholics.org/",
+    "source": "https://superiorcatholics.org/church-schedules/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-william-foxboro",
+    "name": "St. William",
+    "town": "Foxboro",
+    "region": "Superior and Solon Springs",
+    "address": "3095 E County Rd B, Foxboro, WI 54836",
+    "lat": 46.5359,
+    "lon": -92.1464,
+    "osm": ["node-2495711631"],
+    "website": "https://superiorcatholics.org/",
+    "source": "https://superiorcatholics.org/church-schedules/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-xavier-superior",
+    "name": "St. Francis Xavier",
+    "town": "Superior",
+    "region": "Superior and Solon Springs",
+    "address": "2316 E Fourth St, Superior, WI 54880",
+    "lat": 46.7035,
+    "lon": -92.0474,
+    "osm": ["way-195592785"],
+    "website": "https://www.stfrancisxaviersuperior.com/",
+    "source": "https://www.stfrancisxaviersuperior.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "The parish has canceled its weekday Masses until further notice."
+  },
+  {
+    "id": "st-pius-x-solon-springs",
+    "name": "St. Pius X",
+    "town": "Solon Springs",
+    "region": "Superior and Solon Springs",
+    "address": "11651 US Business Hwy 53, Solon Springs, WI 54873",
+    "lat": 46.3438,
+    "lon": -91.8216,
+    "osm": ["way-1131833350"],
+    "website": "https://www.stspiusmaryanthony.com/",
+    "source": "https://www.stspiusmaryanthony.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "from February 11, 2027"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "from February 11, 2027"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass",
+    "note": "There are no weekday Masses in January 2027; they start again on February 11."
+  },
+  {
+    "id": "st-anthony-of-padua-gordon",
+    "name": "St. Anthony of Padua",
+    "town": "Gordon",
+    "region": "Superior and Solon Springs",
+    "address": "9718 County Rd Y, Gordon, WI 54838",
+    "lat": 46.2444,
+    "lon": -91.7967,
+    "osm": ["way-662278838"],
+    "website": "https://www.stspiusmaryanthony.com/",
+    "source": "https://www.stspiusmaryanthony.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "from February 11, 2027"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass",
+    "note": "There are no weekday Masses in January 2027; they start again on February 11."
+  },
+  {
+    "id": "st-mary-minong",
+    "name": "St. Mary",
+    "town": "Minong",
+    "region": "Superior and Solon Springs",
+    "address": "506 Main St, Minong, WI 54859",
+    "lat": 46.0992,
+    "lon": -91.8185,
+    "osm": ["way-217377220"],
+    "website": "https://www.stspiusmaryanthony.com/",
+    "source": "https://www.stspiusmaryanthony.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:30",
+        "vigil": false,
+        "note": "from February 11, 2027"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass on Wednesdays, and after Mass on Sundays",
+    "note": "There are no weekday Masses in January 2027; they start again on February 11."
+  },
+  {
+    "id": "our-lady-of-the-lake-ashland-wi",
+    "name": "Our Lady of the Lake",
+    "town": "Ashland, WI",
+    "region": "Ashland and Hurley",
+    "address": "201 Lake Shore Dr E, Ashland, WI 54806",
+    "lat": 46.5936,
+    "lon": -90.8824,
+    "osm": ["way-671374300"],
+    "website": "https://www.ourladyashland.faith/",
+    "source": "https://www.ourladyashland.faith/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:25",
+        "end": "08:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "16:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:20",
+        "end": "08:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:25",
+        "end": "17:50"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-odanah",
+    "name": "St. Mary",
+    "town": "Odanah",
+    "region": "Ashland and Hurley",
+    "address": "69529 Old Odanah Rd, Ashland, WI 54806",
+    "lat": 46.6087,
+    "lon": -90.6982,
+    "osm": ["way-671350365"],
+    "website": "https://www.ourladyashland.faith/",
+    "source": "https://www.ourladyashland.faith/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "most-holy-rosary-mellen",
+    "name": "Most Holy Rosary",
+    "town": "Mellen",
+    "region": "Ashland and Hurley",
+    "address": "203 N Main St, Mellen, WI 54546",
+    "lat": 46.3284,
+    "lon": -90.6607,
+    "osm": ["way-671340491"],
+    "website": "https://heartofthenorthcatholics.org/",
+    "source": "https://heartofthenorthcatholics.org/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "note": "first Tuesday"
+      }
+    ]
+  },
+  {
+    "id": "most-precious-blood-glidden",
+    "name": "Most Precious Blood",
+    "town": "Glidden",
+    "region": "Ashland and Hurley",
+    "address": "256 E 2nd St, Glidden, WI 54527",
+    "lat": 46.1389,
+    "lon": -90.5736,
+    "osm": ["way-671298614"],
+    "website": "https://heartofthenorthcatholics.org/",
+    "source": "https://heartofthenorthcatholics.org/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-anne-sanborn",
+    "name": "St. Anne",
+    "town": "Sanborn",
+    "region": "Ashland and Hurley",
+    "address": "42070 County Hwy E, Sanborn, WI 54806",
+    "lat": 46.4293,
+    "lon": -90.9074,
+    "website": "https://heartofthenorthcatholics.org/",
+    "source": "https://heartofthenorthcatholics.org/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after Mass on the second Sunday"
+  },
+  {
+    "id": "st-anthony-highbridge",
+    "name": "St. Anthony",
+    "town": "Highbridge",
+    "region": "Ashland and Hurley",
+    "address": "39221 State Hwy 13, Highbridge, WI 54846",
+    "lat": 46.3888,
+    "lon": -90.734,
+    "osm": ["way-671342745"],
+    "website": "https://heartofthenorthcatholics.org/",
+    "source": "https://heartofthenorthcatholics.org/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after Mass on the first Thursday"
+  },
+  {
+    "id": "st-george-chapel-clam-lake",
+    "name": "St. George Chapel",
+    "town": "Clam Lake",
+    "region": "Ashland and Hurley",
+    "address": "Near 5111 State Hwy 77, Clam Lake, WI 54517",
+    "lat": 46.1387,
+    "lon": -90.9339,
+    "website": "https://heartofthenorthcatholics.org/",
+    "source": "https://heartofthenorthcatholics.org/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "Memorial Day to Labor Day"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-of-the-seven-dolors-hurley",
+    "name": "St. Mary of the Seven Dolors",
+    "town": "Hurley",
+    "region": "Ashland and Hurley",
+    "address": "404 Iron St, Hurley, WI 54534",
+    "lat": 46.4483,
+    "lon": -90.1858,
+    "osm": ["node-2491847114"],
+    "website": "https://www.stmaryshurley.org/",
+    "source": "https://www.stmaryshurley.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-saxon",
+    "name": "St. Ann",
+    "town": "Saxon",
+    "region": "Ashland and Hurley",
+    "address": "14233 N Church St, Saxon, WI 54559",
+    "lat": 46.4908,
+    "lon": -90.4146,
+    "osm": ["way-966858719"],
+    "website": "https://www.catholicdos.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-family-bayfield",
+    "name": "Holy Family",
+    "town": "Bayfield",
+    "region": "Bayfield and Iron River",
+    "address": "232 N First St, Bayfield, WI 54814",
+    "lat": 46.8146,
+    "lon": -90.8143,
+    "osm": ["way-672148175"],
+    "website": "https://www.bayfieldcatholicchurches.org/",
+    "source": "https://www.bayfieldcatholicchurches.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-louis-washburn",
+    "name": "St. Louis",
+    "town": "Washburn",
+    "region": "Bayfield and Iron River",
+    "address": "707 Washington Ave, Washburn, WI 54891",
+    "lat": 46.6764,
+    "lon": -90.8954,
+    "osm": ["way-672120520"],
+    "website": "https://www.bayfieldcatholicchurches.org/",
+    "source": "https://www.bayfieldcatholicchurches.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-red-cliff",
+    "name": "St. Francis",
+    "town": "Red Cliff",
+    "region": "Bayfield and Iron River",
+    "address": "88735 Church Rd, Bayfield, WI 54814",
+    "lat": 46.8567,
+    "lon": -90.7876,
+    "website": "https://www.bayfieldcatholicchurches.org/",
+    "source": "https://www.bayfieldcatholicchurches.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ann-cornucopia",
+    "name": "St. Ann",
+    "town": "Cornucopia",
+    "region": "Bayfield and Iron River",
+    "address": "88350 Superior Ave, Cornucopia, WI 54827",
+    "lat": 46.8515,
+    "lon": -91.1032,
+    "osm": ["way-672159085"],
+    "website": "https://www.bayfieldcatholicchurches.org/",
+    "source": "https://www.bayfieldcatholicchurches.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-la-pointe",
+    "name": "St. Joseph",
+    "town": "La Pointe",
+    "region": "Bayfield and Iron River",
+    "address": "266 Airport Rd, La Pointe, WI 54850",
+    "lat": 46.7825,
+    "lon": -90.7873,
+    "osm": ["way-432577310"],
+    "website": "https://www.bayfieldcatholicchurches.org/",
+    "source": "https://www.bayfieldcatholicchurches.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:15",
+        "vigil": true,
+        "note": "Memorial Day to Labor Day"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-iron-river-wi",
+    "name": "St. Michael",
+    "town": "Iron River, WI",
+    "region": "Bayfield and Iron River",
+    "address": "68105 S George St, Iron River, WI 54847",
+    "lat": 46.5618,
+    "lon": -91.4162,
+    "osm": ["way-672175669"],
+    "website": "https://northwoodscatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-hayward",
+    "name": "St. Joseph",
+    "town": "Hayward",
+    "region": "Hayward and Spooner",
+    "address": "10586 Dakota Ave, Hayward, WI 54843",
+    "lat": 46.0158,
+    "lon": -91.4876,
+    "osm": ["way-99278125"],
+    "website": "https://haywardcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-cable",
+    "name": "St. Ann",
+    "town": "Cable",
+    "region": "Hayward and Spooner",
+    "address": "13645 County Hwy M, Cable, WI 54821",
+    "lat": 46.2081,
+    "lon": -91.2875,
+    "osm": ["way-671906864"],
+    "website": "https://www.cablecatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-solanus-reserve",
+    "name": "St. Francis Solanus",
+    "town": "Reserve",
+    "region": "Hayward and Spooner",
+    "address": "13891 W Mission Rd, Stone Lake, WI 54876",
+    "lat": 45.8894,
+    "lon": -91.3874,
+    "website": "https://stfrancismission.org/",
+    "source": "https://stfrancismission.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-philip-stone-lake",
+    "name": "St. Philip",
+    "town": "Stone Lake",
+    "region": "Hayward and Spooner",
+    "address": "5750 Frost Ave, Stone Lake, WI 54876",
+    "lat": 45.8431,
+    "lon": -91.5376,
+    "osm": ["way-447290305"],
+    "website": "https://stfrancismission.org/",
+    "source": "https://stfrancismission.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ignatius-new-post",
+    "name": "St. Ignatius",
+    "town": "New Post",
+    "region": "Hayward and Spooner",
+    "address": "New Post, WI 54843",
+    "lat": 45.8973,
+    "lon": -91.1849,
+    "website": "https://stfrancismission.org/",
+    "source": "https://stfrancismission.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-winter",
+    "name": "St. Peter",
+    "town": "Winter",
+    "region": "Hayward and Spooner",
+    "address": "5106 N Main St, Winter, WI 54896",
+    "lat": 45.8199,
+    "lon": -91.0111,
+    "osm": ["way-470435283"],
+    "website": "https://www.catholicdos.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-francis-de-sales-spooner",
+    "name": "St. Francis de Sales",
+    "town": "Spooner",
+    "region": "Hayward and Spooner",
+    "address": "409 Summit St, Spooner, WI 54801",
+    "lat": 45.8267,
+    "lon": -91.8905,
+    "osm": ["way-442064958"],
+    "website": "https://sfdsspooner.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-shell-lake",
+    "name": "St. Joseph",
+    "town": "Shell Lake",
+    "region": "Hayward and Spooner",
+    "address": "502 Second St, Shell Lake, WI 54871",
+    "lat": 45.7431,
+    "lon": -91.9272,
+    "website": "https://sfdsspooner.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-catherine-sarona",
+    "name": "St. Catherine",
+    "town": "Sarona",
+    "region": "Hayward and Spooner",
+    "address": "W5262 Catholic Ln, Sarona, WI 54870",
+    "lat": 45.7111,
+    "lon": -91.8044,
+    "osm": ["way-440216576"],
+    "website": "https://sfdsspooner.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-webster",
+    "name": "St. John the Baptist",
+    "town": "Webster",
+    "region": "Hayward and Spooner",
+    "address": "26455 Muskey Ave S, Webster, WI 54893",
+    "lat": 45.8761,
+    "lon": -92.3658,
+    "website": "https://websterwicatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-perpetual-help-danbury",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Danbury",
+    "region": "Hayward and Spooner",
+    "address": "7586 Main St E, Danbury, WI 54830",
+    "lat": 46.007,
+    "lon": -92.3723,
+    "website": "https://websterwicatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-hearts-of-jesus-and-mary-crescent-lake",
+    "name": "Sacred Hearts of Jesus and Mary",
+    "town": "Crescent Lake",
+    "region": "Hayward and Spooner",
+    "address": "28460 County Rd H, Webster, WI 54893",
+    "lat": 45.9517,
+    "lon": -92.1038,
+    "osm": ["way-440090852"],
+    "website": "https://websterwicatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-rice-lake",
+    "name": "St. Joseph",
+    "town": "Rice Lake",
+    "region": "Rice Lake and Barron",
+    "address": "111 W Marshall St, Rice Lake, WI 54868",
+    "lat": 45.5044,
+    "lon": -91.7365,
+    "website": "https://4parishes1faith.org/",
+    "source": "https://4parishes1faith.org/parish-info/mass-confession-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "third Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:15",
+        "note": "third Sunday, in Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-dobie",
+    "name": "Our Lady of Lourdes",
+    "town": "Dobie",
+    "region": "Rice Lake and Barron",
+    "address": "2411 23rd St, Rice Lake, WI 54868",
+    "lat": 45.5538,
+    "lon": -91.6827,
+    "osm": ["way-361432598"],
+    "website": "https://4parishes1faith.org/",
+    "source": "https://4parishes1faith.org/parish-info/mass-confession-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-trinity-haugen",
+    "name": "Holy Trinity",
+    "town": "Haugen",
+    "region": "Rice Lake and Barron",
+    "address": "317 W Fifth St, Haugen, WI 54841",
+    "lat": 45.6105,
+    "lon": -91.7792,
+    "osm": ["way-441264177"],
+    "website": "https://4parishes1faith.org/",
+    "source": "https://4parishes1faith.org/parish-info/mass-confession-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-the-evangelist-birchwood",
+    "name": "St. John the Evangelist",
+    "town": "Birchwood",
+    "region": "Rice Lake and Barron",
+    "address": "408 S Main St, Birchwood, WI 54817",
+    "lat": 45.6531,
+    "lon": -91.5562,
+    "osm": ["way-441858356"],
+    "website": "https://4parishes1faith.org/",
+    "source": "https://4parishes1faith.org/parish-info/mass-confession-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-barron",
+    "name": "St. Joseph",
+    "town": "Barron",
+    "region": "Rice Lake and Barron",
+    "address": "827 E La Salle Ave, Barron, WI 54812",
+    "lat": 45.4001,
+    "lon": -91.8469,
+    "osm": ["way-359838482"],
+    "website": "https://sspbandj.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-cameron",
+    "name": "St. Peter",
+    "town": "Cameron",
+    "region": "Rice Lake and Barron",
+    "address": "1618 20th St, Cameron, WI 54822",
+    "lat": 45.397,
+    "lon": -91.7467,
+    "osm": ["way-359842058"],
+    "website": "https://sspbandj.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-boniface-chetek",
+    "name": "St. Boniface",
+    "town": "Chetek",
+    "region": "Rice Lake and Barron",
+    "address": "419 Third St, Chetek, WI 54728",
+    "lat": 45.3134,
+    "lon": -91.6531,
+    "osm": ["way-1324097892"],
+    "website": "https://sspbandj.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-strickland",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "Strickland",
+    "region": "Rice Lake and Barron",
+    "address": "W16431 Old Hwy 14, Rice Lake, WI 54868",
+    "lat": 45.4359,
+    "lon": -91.5177,
+    "website": "https://sspbandj.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-the-abbot-cumberland-wi",
+    "name": "St. Anthony the Abbot",
+    "town": "Cumberland, WI",
+    "region": "Rice Lake and Barron",
+    "address": "925 St. Anthony St, Cumberland, WI 54829",
+    "lat": 45.5176,
+    "lon": -92.0148,
+    "website": "https://actinfaith.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-turtle-lake",
+    "name": "St. Ann",
+    "town": "Turtle Lake",
+    "region": "Rice Lake and Barron",
+    "address": "300 Pine St, Turtle Lake, WI 54889",
+    "lat": 45.393,
+    "lon": -92.1439,
+    "website": "https://actinfaith.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-of-jesus-almena",
+    "name": "Sacred Heart of Jesus",
+    "town": "Almena",
+    "region": "Rice Lake and Barron",
+    "address": "114 Soo Ave, Almena, WI 54805",
+    "lat": 45.4177,
+    "lon": -92.0373,
+    "osm": ["way-304344185"],
+    "website": "https://actinfaith.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-hudson-wi",
+    "name": "St. Patrick",
+    "town": "Hudson, WI",
+    "region": "Hudson and River Falls",
+    "address": "1500 Vine St, Hudson, WI 54016",
+    "lat": 44.9772,
+    "lon": -92.7358,
+    "osm": ["way-176801719"],
+    "website": "https://www.stpatrickofhudson.org/",
+    "source": "https://www.stpatrickofhudson.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-bridget-river-falls",
+    "name": "St. Bridget",
+    "town": "River Falls",
+    "region": "Hudson and River Falls",
+    "address": "211 E Division St, River Falls, WI 54022",
+    "lat": 44.863,
+    "lon": -92.6212,
+    "osm": ["way-356579969"],
+    "website": "https://www.saintbridgets.org/",
+    "source": "https://www.saintbridgets.org/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "not January 3–29, 2027"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "not January 3–29, 2027"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "note": "not January 3–29, 2027"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "08:00",
+        "note": "not January 3–29, 2027"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "note": "From January 3 to 29, 2027, there is no Mass on Tuesdays and Thursdays, and confessions are only on Fridays and Saturdays."
+  },
+  {
+    "id": "immaculate-conception-new-richmond-wi",
+    "name": "Immaculate Conception",
+    "town": "New Richmond, WI",
+    "region": "Hudson and River Falls",
+    "address": "151 S Washington Ave, New Richmond, WI 54017",
+    "lat": 45.1216,
+    "lon": -92.544,
+    "website": "https://icspcatholic.com/",
+    "source": "https://icspcatholic.com/sacraments/reconciliation/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "outside the school year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:45",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-erin-prairie",
+    "name": "St. Patrick",
+    "town": "Erin Prairie",
+    "region": "Hudson and River Falls",
+    "address": "1880 County Rd G, New Richmond, WI 54017",
+    "lat": 45.0793,
+    "lon": -92.4202,
+    "website": "https://icspcatholic.com/",
+    "source": "https://icspcatholic.com/sacraments/reconciliation/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-hammond-wi",
+    "name": "Immaculate Conception",
+    "town": "Hammond, WI",
+    "region": "Hudson and River Falls",
+    "address": "1265 Ridgeway St, Hammond, WI 54015",
+    "lat": 44.9735,
+    "lon": -92.4384,
+    "website": "https://stmaryshammond.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-glenwood-city",
+    "name": "St. John the Baptist",
+    "town": "Glenwood City",
+    "region": "Hudson and River Falls",
+    "address": "761 First St, Glenwood City, WI 54013",
+    "lat": 45.0626,
+    "lon": -92.1745,
+    "website": "https://stmaryshammond.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bridget-wilson",
+    "name": "St. Bridget",
+    "town": "Wilson",
+    "region": "Hudson and River Falls",
+    "address": "120 Depot St, Wilson, WI 54027",
+    "lat": 44.953,
+    "lon": -92.1779,
+    "osm": ["way-1477329002"],
+    "website": "https://stmaryshammond.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anne-somerset-wi",
+    "name": "St. Anne",
+    "town": "Somerset, WI",
+    "region": "Hudson and River Falls",
+    "address": "141 Church Hill Rd, Somerset, WI 54025",
+    "lat": 45.1266,
+    "lon": -92.6723,
+    "website": "https://stannesomerset.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-amery",
+    "name": "St. Joseph",
+    "town": "Amery",
+    "region": "Amery and Osceola",
+    "address": "1050 Keller Ave N, Amery, WI 54001",
+    "lat": 45.3162,
+    "lon": -92.3622,
+    "website": "https://www.catholiclakescluster.org/",
+    "source": "https://www.catholiclakescluster.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-lakes-balsam-lake",
+    "name": "Our Lady of the Lakes",
+    "town": "Balsam Lake",
+    "region": "Amery and Osceola",
+    "address": "507 W Main St, Balsam Lake, WI 54810",
+    "lat": 45.4533,
+    "lon": -92.4585,
+    "website": "https://www.catholiclakescluster.org/",
+    "source": "https://www.catholiclakescluster.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-clear-lake",
+    "name": "St. John the Baptist",
+    "town": "Clear Lake",
+    "region": "Amery and Osceola",
+    "address": "811 Fourth St, Clear Lake, WI 54005",
+    "lat": 45.2464,
+    "lon": -92.2727,
+    "website": "https://www.catholiclakescluster.org/",
+    "source": "https://www.catholiclakescluster.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-osceola",
+    "name": "St. Joseph",
+    "town": "Osceola",
+    "region": "Amery and Osceola",
+    "address": "255 10th Ave, Osceola, WI 54020",
+    "lat": 45.3296,
+    "lon": -92.6947,
+    "osm": ["way-1228085126"],
+    "website": "https://stannesomerset.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "assumption-of-the-blessed-virgin-mary-east-farmington",
+    "name": "Assumption of the Blessed Virgin Mary",
+    "town": "East Farmington",
+    "region": "Amery and Osceola",
+    "address": "265 State Rd 35, Osceola, WI 54020",
+    "lat": 45.2488,
+    "lon": -92.6975,
+    "website": "https://stannesomerset.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-dominic-frederic",
+    "name": "St. Dominic",
+    "town": "Frederic",
+    "region": "Amery and Osceola",
+    "address": "Frederic, WI 54837",
+    "lat": 45.6627,
+    "lon": -92.4667,
+    "osm": ["way-425750959"],
+    "website": "https://sd-ic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-grantsburg",
+    "name": "Immaculate Conception",
+    "town": "Grantsburg",
+    "region": "Amery and Osceola",
+    "address": "411 State Rd 70, Grantsburg, WI 54840",
+    "lat": 45.7724,
+    "lon": -92.6767,
+    "website": "https://sd-ic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-sorrows-ladysmith",
+    "name": "Our Lady of Sorrows",
+    "town": "Ladysmith",
+    "region": "Ladysmith and Bruce",
+    "address": "120 E Corbett Ave, Ladysmith, WI 54848",
+    "lat": 45.4611,
+    "lon": -91.0999,
+    "osm": ["way-359906480"],
+    "website": "https://www.ruskcountycatholiccommunity.org/",
+    "source": "https://www.ruskcountycatholiccommunity.org/mass-schedules.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-de-padua-tony",
+    "name": "St. Anthony de Padua",
+    "town": "Tony",
+    "region": "Ladysmith and Bruce",
+    "address": "N5333 Maple St, Tony, WI 54563",
+    "lat": 45.4808,
+    "lon": -90.9947,
+    "osm": ["way-359908349"],
+    "website": "https://www.ruskcountycatholiccommunity.org/",
+    "source": "https://www.ruskcountycatholiccommunity.org/mass-schedules.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "10:30",
+        "note": "second Wednesday"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-bruce",
+    "name": "St. Mary",
+    "town": "Bruce",
+    "region": "Ladysmith and Bruce",
+    "address": "721 N Second St, Bruce, WI 54819",
+    "lat": 45.4562,
+    "lon": -91.271,
+    "website": "https://www.ruskcountycatholiccommunity.org/",
+    "source": "https://www.ruskcountycatholiccommunity.org/mass-schedules.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ss-peter-and-paul-weyerhaeuser",
+    "name": "SS. Peter and Paul",
+    "town": "Weyerhaeuser",
+    "region": "Ladysmith and Bruce",
+    "address": "N3729 First St, Weyerhaeuser, WI 54895",
+    "lat": 45.4226,
+    "lon": -91.4181,
+    "osm": ["way-220013483"],
+    "website": "https://www.ruskcountycatholiccommunity.org/",
+    "source": "https://www.ruskcountycatholiccommunity.org/mass-schedules.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-of-assisi-holcombe",
+    "name": "St. Francis of Assisi",
+    "town": "Holcombe",
+    "region": "Ladysmith and Bruce",
+    "address": "W10193 Lehman Rd, Holcombe, WI 54745",
+    "lat": 45.3026,
+    "lon": -91.1976,
+    "website": "https://www.ruskcountycatholiccommunity.org/",
+    "source": "https://www.ruskcountycatholiccommunity.org/mass-schedules.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "15:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "before Mass"
+  },
+  {
+    "id": "st-mary-of-czestochowa-hawkins",
+    "name": "St. Mary of Czestochowa",
+    "town": "Hawkins",
+    "region": "Ladysmith and Bruce",
+    "address": "N7386 County Rd M, Hawkins, WI 54530",
+    "lat": 45.5554,
+    "lon": -90.7201,
+    "osm": ["way-451417624"],
+    "website": "https://www.ruskcountycatholiccommunity.org/",
+    "source": "https://www.ruskcountycatholiccommunity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-the-apostle-sheldon",
+    "name": "St. John the Apostle",
+    "town": "Sheldon",
+    "region": "Ladysmith and Bruce",
+    "address": "County Rd VV, Sheldon, WI 54766",
+    "lat": 45.3121,
+    "lon": -90.962,
+    "website": "https://www.fivesaintscluster.com/",
+    "source": "https://www.fivesaintscluster.com/sheldon.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionSource": "https://www.fivesaintscluster.com/",
+    "confessionNote": "after Mass on Sundays"
+  },
+  {
+    "id": "our-lady-of-the-holy-rosary-medford",
+    "name": "Our Lady of the Holy Rosary",
+    "town": "Medford",
+    "region": "Medford and Park Falls",
+    "address": "215 S Washington Ave, Medford, WI 54451",
+    "lat": 45.135,
+    "lon": -90.3501,
+    "osm": ["way-85866530"],
+    "website": "https://hrmedford.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-perpetual-help-whittlesey",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Whittlesey",
+    "region": "Medford and Park Falls",
+    "address": "W5409 Whittlesey Ave, Medford, WI 54451",
+    "lat": 45.2218,
+    "lon": -90.3231,
+    "website": "https://hrmedford.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-stetsonville",
+    "name": "Sacred Heart",
+    "town": "Stetsonville",
+    "region": "Medford and Park Falls",
+    "address": "322 W County Rd A, Stetsonville, WI 54480",
+    "lat": 45.0771,
+    "lon": -90.317,
+    "website": "https://hrmedford.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "good-shepherd-rib-lake",
+    "name": "Good Shepherd",
+    "town": "Rib Lake",
+    "region": "Medford and Park Falls",
+    "address": "513 State Rd, Rib Lake, WI 54470",
+    "lat": 45.3155,
+    "lon": -90.2108,
+    "osm": ["way-1185332819"],
+    "website": "https://goodshepherdriblake.org/",
+    "source": "https://goodshepherdriblake.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:45",
+        "end": "18:15"
+      }
+    ]
+  },
+  {
+    "id": "ss-peter-and-paul-gilman-wi",
+    "name": "SS. Peter and Paul",
+    "town": "Gilman, WI",
+    "region": "Medford and Park Falls",
+    "address": "315 E Davlin St, Gilman, WI 54433",
+    "lat": 45.1689,
+    "lon": -90.8099,
+    "osm": ["node-2490554869"],
+    "website": "https://www.fivesaintscluster.com/",
+    "source": "https://www.fivesaintscluster.com/gilman.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionSource": "https://www.fivesaintscluster.com/",
+    "confessionNote": "45 minutes before the weekend Mass"
+  },
+  {
+    "id": "st-michael-jump-river",
+    "name": "St. Michael",
+    "town": "Jump River",
+    "region": "Medford and Park Falls",
+    "address": "State Hwy 73, Jump River, WI 54434",
+    "lat": 45.3535,
+    "lon": -90.8018,
+    "website": "https://www.fivesaintscluster.com/",
+    "source": "https://www.fivesaintscluster.com/jump-river.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionSource": "https://www.fivesaintscluster.com/",
+    "confessionNote": "45 minutes before the weekend Mass"
+  },
+  {
+    "id": "st-stanislaus-lublin",
+    "name": "St. Stanislaus",
+    "town": "Lublin",
+    "region": "Medford and Park Falls",
+    "address": "W13381 South St, Lublin, WI 54447",
+    "lat": 45.0747,
+    "lon": -90.728,
+    "osm": ["way-995759170"],
+    "website": "https://www.fivesaintscluster.com/",
+    "source": "https://www.fivesaintscluster.com/lublin.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionSource": "https://www.fivesaintscluster.com/",
+    "confessionNote": "45 minutes before the weekend Mass"
+  },
+  {
+    "id": "st-therese-of-lisieux-phillips",
+    "name": "St. Therese of Lisieux",
+    "town": "Phillips",
+    "region": "Medford and Park Falls",
+    "address": "655 S Lake Ave, Phillips, WI 54555",
+    "lat": 45.6814,
+    "lon": -90.3903,
+    "osm": ["way-762269437"],
+    "website": "https://sttheresephillips.weebly.com/",
+    "source": "https://sttheresephillips.weebly.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "15:00",
+        "note": "fourth Tuesday"
+      }
+    ],
+    "confessionNote": "also after Mass on Saturdays",
+    "note": "The cluster’s pages disagree about the Masses from Wednesday to Friday."
+  },
+  {
+    "id": "st-john-the-baptist-prentice",
+    "name": "St. John the Baptist",
+    "town": "Prentice",
+    "region": "Medford and Park Falls",
+    "address": "935 Town St, Prentice, WI 54556",
+    "lat": 45.5449,
+    "lon": -90.2914,
+    "osm": ["way-360135396"],
+    "website": "https://sttheresephillips.weebly.com/",
+    "source": "https://sttheresephillips.weebly.com/st-johns---prentice.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "second Thursday"
+      }
+    ],
+    "confessions": [],
+    "note": "The cluster’s pages disagree about the Masses from Wednesday to Friday."
+  },
+  {
+    "id": "st-paul-the-apostle-catawba",
+    "name": "St. Paul the Apostle",
+    "town": "Catawba",
+    "region": "Medford and Park Falls",
+    "address": "W9485 US Hwy 8, Catawba, WI 54515",
+    "lat": 45.536,
+    "lon": -90.5444,
+    "osm": ["way-360064639"],
+    "website": "https://sttheresephillips.weebly.com/",
+    "source": "https://sttheresephillips.weebly.com/st-pauls--catawba.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "third Wednesday"
+      }
+    ],
+    "confessions": [],
+    "note": "The cluster’s pages disagree about the Masses from Wednesday to Friday."
+  },
+  {
+    "id": "st-anthony-of-padua-park-falls",
+    "name": "St. Anthony of Padua",
+    "town": "Park Falls",
+    "region": "Medford and Park Falls",
+    "address": "276 S Fifth Ave, Park Falls, WI 54552",
+    "lat": 45.9335,
+    "lon": -90.4535,
+    "osm": ["way-1352191551"],
+    "website": "https://www.stanthonysparkfalls.com/",
+    "source": "https://www.stanthonysparkfalls.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "13:00",
+        "end": "14:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-fifield",
+    "name": "St. Francis of Assisi",
+    "town": "Fifield",
+    "region": "Medford and Park Falls",
+    "address": "W7231 Balsam St, Fifield, WI 54524",
+    "lat": 45.8787,
+    "lon": -90.4225,
+    "osm": ["way-1356961482"],
+    "website": "https://www.stanthonysparkfalls.com/",
+    "source": "https://www.stanthonysparkfalls.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-butternut",
+    "name": "Immaculate Conception",
+    "town": "Butternut",
+    "region": "Medford and Park Falls",
+    "address": "410 Michigan St, Butternut, WI 54514",
+    "lat": 46.0134,
+    "lon": -90.497,
+    "osm": ["way-670800328"],
+    "website": "https://www.stanthonysparkfalls.com/",
+    "source": "https://www.stanthonysparkfalls.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-xavier-merrill-wi",
+    "name": "St. Francis Xavier",
+    "town": "Merrill, WI",
+    "region": "Rhinelander and Merrill",
+    "address": "1708 E 10th St, Merrill, WI 54452",
+    "lat": 45.1886,
+    "lon": -89.6761,
+    "website": "https://stfrancismerrill.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-bloomville",
+    "name": "St. John the Baptist",
+    "town": "Bloomville",
+    "region": "Rhinelander and Merrill",
+    "address": "N4887 State Hwy 17, Merrill, WI 54452",
+    "lat": 45.2932,
+    "lon": -89.528,
+    "website": "https://stfrancismerrill.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-tomahawk",
+    "name": "St. Mary",
+    "town": "Tomahawk",
+    "region": "Rhinelander and Merrill",
+    "address": "320 E Washington Ave, Tomahawk, WI 54487",
+    "lat": 45.4727,
+    "lon": -89.7246,
+    "osm": ["way-1355562359"],
+    "website": "https://stmaryschurchtomahawk.com/",
+    "source": "https://stmaryschurchtomahawk.com/mass%2Fservice-schedules",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "Memorial Day to Labor Day"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ],
+    "confessionNote": "also after the 8:45 AM Mass on Fridays"
+  },
+  {
+    "id": "st-augustine-harrison-wi",
+    "name": "St. Augustine",
+    "town": "Harrison, WI",
+    "region": "Rhinelander and Merrill",
+    "address": "N10090 County Rd B, Tomahawk, WI 54487",
+    "lat": 45.4774,
+    "lon": -89.5064,
+    "website": "https://stmaryschurchtomahawk.com/",
+    "source": "https://stmaryschurchtomahawk.com/mass%2Fservice-schedules",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-of-assisi-willow",
+    "name": "St. Francis of Assisi",
+    "town": "Willow",
+    "region": "Rhinelander and Merrill",
+    "address": "Willow, WI 54487",
+    "lat": 45.718,
+    "lon": -89.9808,
+    "website": "https://stmaryschurchtomahawk.com/",
+    "source": "https://stmaryschurchtomahawk.com/mass%2Fservice-schedules",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "nativity-of-our-lord-rhinelander",
+    "name": "Nativity of Our Lord",
+    "town": "Rhinelander",
+    "region": "Rhinelander and Merrill",
+    "address": "125 E King St, Rhinelander, WI 54501",
+    "lat": 45.636,
+    "lon": -89.4102,
+    "website": "https://www.nativityofourlord.net/",
+    "source": "https://www.nativityofourlord.net/mass-times-popup",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-john-pelican-lake",
+    "name": "St. John",
+    "town": "Pelican Lake",
+    "region": "Rhinelander and Merrill",
+    "address": "750 Appleton St, Pelican Lake, WI 54463",
+    "lat": 45.499,
+    "lon": -89.1634,
+    "osm": ["way-879817211"],
+    "website": "https://www.nativityofourlord.net/",
+    "source": "https://www.nativityofourlord.net/about",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-theresa-three-lakes",
+    "name": "St. Theresa",
+    "town": "Three Lakes",
+    "region": "Rhinelander and Merrill",
+    "address": "1701 Superior St, Three Lakes, WI 54562",
+    "lat": 45.7981,
+    "lon": -89.1649,
+    "osm": ["node-2343883548"],
+    "website": "https://www.northernlakescatholics.org/",
+    "source": "https://www.northernlakescatholics.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-kunegunda-of-poland-sugar-camp",
+    "name": "St. Kunegunda of Poland",
+    "town": "Sugar Camp",
+    "region": "Rhinelander and Merrill",
+    "address": "6895 State Hwy 17 N, Rhinelander, WI 54501",
+    "lat": 45.8029,
+    "lon": -89.3207,
+    "osm": ["way-686534340"],
+    "website": "https://www.northernlakescatholics.org/",
+    "source": "https://www.northernlakescatholics.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "Memorial Day to Labor Day"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-the-fisherman-eagle-river",
+    "name": "St. Peter the Fisherman",
+    "town": "Eagle River",
+    "region": "Eagle River and Woodruff",
+    "address": "5001 County Rd G, Eagle River, WI 54521",
+    "lat": 45.942,
+    "lon": -89.2751,
+    "website": "https://www.northernlakescatholics.org/",
+    "source": "https://www.northernlakescatholics.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-albert-the-great-land-o-lakes",
+    "name": "St. Albert the Great",
+    "town": "Land O’ Lakes",
+    "region": "Eagle River and Woodruff",
+    "address": "4351 County Hwy B, Land O’ Lakes, WI 54540",
+    "lat": 46.1601,
+    "lon": -89.2259,
+    "website": "https://www.northernlakescatholics.org/",
+    "source": "https://www.northernlakescatholics.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-phelps",
+    "name": "St. Mary",
+    "town": "Phelps",
+    "region": "Eagle River and Woodruff",
+    "address": "4494 Town Hall Rd, Phelps, WI 54554",
+    "lat": 46.0655,
+    "lon": -89.0837,
+    "website": "https://www.northernlakescatholics.org/",
+    "source": "https://www.northernlakescatholics.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-woodruff",
+    "name": "Holy Family",
+    "town": "Woodruff",
+    "region": "Eagle River and Woodruff",
+    "address": "8950 County Rd J, Woodruff, WI 54568",
+    "lat": 45.8914,
+    "lon": -89.6674,
+    "osm": ["way-683993116"],
+    "website": "https://www.holyfamilywoodruff.org/",
+    "source": "https://www.holyfamilywoodruff.org/worship-and-sacraments",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:45",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-queen-of-peace-manitowish-waters",
+    "name": "Our Lady Queen of Peace",
+    "town": "Manitowish Waters",
+    "region": "Eagle River and Woodruff",
+    "address": "5610 US Hwy 51, Manitowish Waters, WI 54545",
+    "lat": 46.1239,
+    "lon": -89.8687,
+    "osm": ["node-2494462419"],
+    "website": "https://ourladyqueenofpeacemw.org/",
+    "source": "https://ourladyqueenofpeacemw.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Thursday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true,
+        "note": "Memorial Day to Labor Day"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-of-padua-lac-du-flambeau",
+    "name": "St. Anthony of Padua",
+    "town": "Lac du Flambeau",
+    "region": "Eagle River and Woodruff",
+    "address": "650 Old Abe Rd, Lac du Flambeau, WI 54538",
+    "lat": 45.9719,
+    "lon": -89.8982,
+    "osm": ["way-739584719"],
+    "website": "https://stapadua.org/",
+    "source": "https://stapadua.org/worship/mass-and-confession-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-isaac-jogues-and-companions-mercer-wi",
+    "name": "St. Isaac Jogues and Companions",
+    "town": "Mercer, WI",
+    "region": "Eagle River and Woodruff",
+    "address": "5214 N Lakeview Ave, Mercer, WI 54547",
+    "lat": 46.1639,
+    "lon": -90.0634,
+    "osm": ["way-362811830"],
+    "website": "https://stisaacjoguesmercer.org/",
+    "source": "https://stisaacjoguesmercer.org/worship/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after Mass on Tuesdays"
+  },
+  {
+    "id": "st-anne-boulder-junction",
+    "name": "St. Anne",
+    "town": "Boulder Junction",
+    "region": "Eagle River and Woodruff",
+    "address": "10315 Main St, Boulder Junction, WI 54512",
+    "lat": 46.1108,
+    "lon": -89.639,
+    "osm": ["way-856199170"],
+    "website": "https://ncc.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-sayner",
+    "name": "St. Mary",
+    "town": "Sayner",
+    "region": "Eagle River and Woodruff",
+    "address": "8705 County Rd N, Sayner, WI 54560",
+    "lat": 45.9854,
+    "lon": -89.5273,
+    "osm": ["node-2495226203"],
+    "website": "https://ncc.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rita-presque-isle",
+    "name": "St. Rita",
+    "town": "Presque Isle",
+    "region": "Eagle River and Woodruff",
+    "address": "11568 Lake St, Presque Isle, WI 54557",
+    "lat": 46.2463,
+    "lon": -89.7279,
+    "website": "https://ncc.weconnect.com/",
+    "noTimes": "blocked"
+  }
+]

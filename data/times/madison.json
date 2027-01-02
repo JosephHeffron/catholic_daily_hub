@@ -1,0 +1,2384 @@
+[
+  {
+    "id": "our-lady-queen-of-peace-madison-wi",
+    "name": "Our Lady Queen of Peace",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "401 S Owen Dr, Madison, WI 53711",
+    "lat": 43.0602,
+    "lon": -89.4465,
+    "osm": ["way-160185462"],
+    "website": "https://www.qopc.org/",
+    "source": "https://www.qopc.org/worship/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:45",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-pauls-catholic-student-center-madison-wi",
+    "name": "St. Paul’s Catholic Student Center",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "723 State St, Madison, WI 53703",
+    "lat": 43.0747,
+    "lon": -89.3984,
+    "osm": ["way-360719081"],
+    "website": "https://uwcatholic.org/",
+    "source": "https://uwcatholic.org/sacraments/holy-mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "not January 10 or 17, 2027"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:30",
+        "vigil": false,
+        "note": "not January 10 or 17, 2027"
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "20:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before every Mass",
+    "note": "At the University of Wisconsin–Madison. It is closed until January 5, 2027, and on January 10 and 17 only the 9:00 AM and 6:00 PM Sunday Masses are held."
+  },
+  {
+    "id": "st-patrick-madison-wi",
+    "name": "St. Patrick",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "404 E Main St, Madison, WI 53703",
+    "lat": 43.077,
+    "lon": -89.3791,
+    "osm": ["way-641585111"],
+    "website": "https://guadalupemadison.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-redeemer-madison-wi",
+    "name": "Holy Redeemer",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "120 W Johnson St, Madison, WI 53703",
+    "lat": 43.0756,
+    "lon": -89.3894,
+    "osm": ["way-102369232"],
+    "website": "https://guadalupemadison.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-madison-wi",
+    "name": "St. James",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "1128 St. James Ct, Madison, WI 53715",
+    "lat": 43.0661,
+    "lon": -89.4056,
+    "osm": ["way-241508508"],
+    "website": "https://guadalupemadison.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-madison-wi",
+    "name": "St. Joseph",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "1905 W Beltline Hwy, Madison, WI 53713",
+    "lat": 43.0347,
+    "lon": -89.4104,
+    "website": "https://guadalupemadison.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-dennis-madison-wi",
+    "name": "St. Dennis",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "505 Dempsey Rd, Madison, WI 53714",
+    "lat": 43.0905,
+    "lon": -89.3158,
+    "osm": ["node-4988198845"],
+    "website": "https://qoap.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-madison-wi",
+    "name": "St. Peter",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "5001 N Sherman Ave, Madison, WI 53704",
+    "lat": 43.1494,
+    "lon": -89.3622,
+    "osm": ["way-678061459"],
+    "website": "https://qoap.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard-madison-wi",
+    "name": "St. Bernard",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "2438 Atwood Ave, Madison, WI 53704",
+    "lat": 43.0943,
+    "lon": -89.3449,
+    "osm": ["way-585473426"],
+    "website": "https://www.sbmsn.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "blessed-sacrament-madison-wi",
+    "name": "Blessed Sacrament",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "2116 Hollister Ave, Madison, WI 53726",
+    "lat": 43.0667,
+    "lon": -89.4227,
+    "osm": ["way-105821085"],
+    "website": "https://www.blsacrament.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-aquinas-madison-wi",
+    "name": "St. Thomas Aquinas",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "602 Everglade Dr, Madison, WI 53717",
+    "lat": 43.0744,
+    "lon": -89.4998,
+    "osm": ["way-86473065"],
+    "website": "https://stamadison.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-maria-goretti-madison-wi",
+    "name": "St. Maria Goretti",
+    "town": "Madison, WI",
+    "region": "Madison and Janesville",
+    "address": "5313 Flad Ave, Madison, WI 53711",
+    "lat": 43.0345,
+    "lon": -89.4703,
+    "osm": ["way-124299119"],
+    "website": "https://pastorate20.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-waunakee",
+    "name": "St. John the Baptist",
+    "town": "Waunakee",
+    "region": "Waunakee and Watertown",
+    "address": "209 South St, Waunakee, WI 53597",
+    "lat": 43.1897,
+    "lon": -89.4546,
+    "osm": ["relation-10356058"],
+    "website": "https://www.saintmax.org/",
+    "source": "https://www.saintmax.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "18:00",
+        "end": "18:50"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      }
+    ],
+    "confessionSource": "https://www.saintmax.org/confession"
+  },
+  {
+    "id": "st-mary-of-the-lake-westport",
+    "name": "St. Mary of the Lake",
+    "town": "Westport",
+    "region": "Waunakee and Watertown",
+    "address": "5460 Mary Lake Rd, Waunakee, WI 53597",
+    "lat": 43.1545,
+    "lon": -89.4222,
+    "website": "https://www.saintmax.org/",
+    "source": "https://www.saintmax.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:05"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:05"
+      }
+    ],
+    "confessionSource": "https://www.saintmax.org/confession"
+  },
+  {
+    "id": "st-michael-dane",
+    "name": "St. Michael",
+    "town": "Dane",
+    "region": "Waunakee and Watertown",
+    "address": "109 S Military Rd, Dane, WI 53529",
+    "lat": 43.2495,
+    "lon": -89.5014,
+    "osm": ["node-14250270085"],
+    "website": "https://www.saintmax.org/",
+    "source": "https://www.saintmax.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:45"
+      }
+    ],
+    "confessionSource": "https://www.saintmax.org/confession"
+  },
+  {
+    "id": "st-patrick-lodi",
+    "name": "St. Patrick",
+    "town": "Lodi",
+    "region": "Waunakee and Watertown",
+    "address": "521 Fair St, Lodi, WI 53555",
+    "lat": 43.3183,
+    "lon": -89.5274,
+    "osm": ["way-482759867"],
+    "website": "https://www.saintmax.org/",
+    "source": "https://www.saintmax.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:20"
+      }
+    ],
+    "confessionSource": "https://www.saintmax.org/confession"
+  },
+  {
+    "id": "st-bernard-middleton",
+    "name": "St. Bernard",
+    "town": "Middleton",
+    "region": "Waunakee and Watertown",
+    "address": "2015 Parmenter St, Middleton, WI 53562",
+    "lat": 43.0973,
+    "lon": -89.5107,
+    "osm": ["way-97601503"],
+    "website": "https://www.holycrosswi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-ashton",
+    "name": "St. Peter",
+    "town": "Ashton",
+    "region": "Waunakee and Watertown",
+    "address": "7121 County Rd K, Middleton, WI 53562",
+    "lat": 43.1399,
+    "lon": -89.5411,
+    "osm": ["way-677457168"],
+    "website": "https://www.holycrosswi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-xavier-cross-plains",
+    "name": "St. Francis Xavier",
+    "town": "Cross Plains",
+    "region": "Waunakee and Watertown",
+    "address": "2947 Thinnes St, Cross Plains, WI 53528",
+    "lat": 43.1202,
+    "lon": -89.6342,
+    "osm": ["way-47149976"],
+    "website": "https://www.holycrosswi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martin-of-tours-martinsville-wi",
+    "name": "St. Martin of Tours",
+    "town": "Martinsville, WI",
+    "region": "Waunakee and Watertown",
+    "address": "5959 St. Martin Cir, Cross Plains, WI 53528",
+    "lat": 43.1814,
+    "lon": -89.5903,
+    "osm": ["node-3240469084"],
+    "website": "https://www.holycrosswi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-pine-bluff",
+    "name": "St. Mary",
+    "town": "Pine Bluff",
+    "region": "Waunakee and Watertown",
+    "address": "3673 County Rd P, Cross Plains, WI 53528",
+    "lat": 43.121,
+    "lon": -89.6313,
+    "website": "https://www.holycrosswi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-hearts-of-jesus-and-mary-sun-prairie",
+    "name": "Sacred Hearts of Jesus and Mary",
+    "town": "Sun Prairie",
+    "region": "Waunakee and Watertown",
+    "address": "221 Columbus St, Sun Prairie, WI 53590",
+    "lat": 43.1861,
+    "lon": -89.2107,
+    "website": "https://epiphanyparishwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-albert-the-great-sun-prairie",
+    "name": "St. Albert the Great",
+    "town": "Sun Prairie",
+    "region": "Waunakee and Watertown",
+    "address": "2420 St. Albert the Great Dr, Sun Prairie, WI 53590",
+    "lat": 43.1959,
+    "lon": -89.256,
+    "website": "https://epiphanyparishwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-nativity-marshall-wi",
+    "name": "St. Mary of the Nativity",
+    "town": "Marshall, WI",
+    "region": "Waunakee and Watertown",
+    "address": "120 S Beebe St, Marshall, WI 53559",
+    "lat": 43.1674,
+    "lon": -89.0655,
+    "website": "https://epiphanyparishwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-waterloo-wi",
+    "name": "St. Joseph",
+    "town": "Waterloo, WI",
+    "region": "Waunakee and Watertown",
+    "address": "387 S Monroe St, Waterloo, WI 53594",
+    "lat": 43.1807,
+    "lon": -88.9906,
+    "website": "https://epiphanyparishwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-olaf-deforest",
+    "name": "St. Olaf",
+    "town": "DeForest",
+    "region": "Waunakee and Watertown",
+    "address": "615 Jefferson St, DeForest, WI 53532",
+    "lat": 43.2454,
+    "lon": -89.3329,
+    "website": "https://nativitylord.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-east-bristol",
+    "name": "St. Joseph",
+    "town": "East Bristol",
+    "region": "Waunakee and Watertown",
+    "address": "1935 County Hwy V, Sun Prairie, WI 53590",
+    "lat": 43.2678,
+    "lon": -89.1549,
+    "website": "https://nativitylord.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jerome-columbus-wi",
+    "name": "St. Jerome",
+    "town": "Columbus, WI",
+    "region": "Waunakee and Watertown",
+    "address": "1550 Farnham St, Columbus, WI 53925",
+    "lat": 43.3233,
+    "lon": -89.0211,
+    "osm": ["node-4330071931"],
+    "website": "https://nativitylord.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-doylestown-wi",
+    "name": "St. Patrick",
+    "town": "Doylestown, WI",
+    "region": "Waunakee and Watertown",
+    "address": "N4085 Bruce St, Doylestown, WI 53928",
+    "lat": 43.4258,
+    "lon": -89.151,
+    "website": "https://nativitylord.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-the-apostle-poynette",
+    "name": "St. Thomas the Apostle",
+    "town": "Poynette",
+    "region": "Waunakee and Watertown",
+    "address": "655 S Main St, Poynette, WI 53955",
+    "lat": 43.3847,
+    "lon": -89.4026,
+    "website": "https://nativitylord.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-rio",
+    "name": "St. Joseph",
+    "town": "Rio",
+    "region": "Waunakee and Watertown",
+    "address": "514 Lincoln Ave, Rio, WI 53960",
+    "lat": 43.4443,
+    "lon": -89.239,
+    "website": "https://nativitylord.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-heart-of-mary-monona",
+    "name": "Immaculate Heart of Mary",
+    "town": "Monona",
+    "region": "Madison and Janesville",
+    "address": "5101 Schofield St, Monona, WI 53716",
+    "lat": 43.0647,
+    "lon": -89.3302,
+    "osm": ["way-506574636"],
+    "website": "https://stellamarisparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-cottage-grove",
+    "name": "St. Patrick",
+    "town": "Cottage Grove",
+    "region": "Madison and Janesville",
+    "address": "434 N Main St, Cottage Grove, WI 53527",
+    "lat": 43.083,
+    "lon": -89.1995,
+    "website": "https://stellamarisparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-mcfarland",
+    "name": "Christ the King",
+    "town": "McFarland",
+    "region": "Madison and Janesville",
+    "address": "5306 Main St, McFarland, WI 53558",
+    "lat": 43.0217,
+    "lon": -89.2875,
+    "osm": ["way-386584956"],
+    "website": "https://stellamarisparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-stoughton",
+    "name": "St. Ann",
+    "town": "Stoughton",
+    "region": "Madison and Janesville",
+    "address": "323 N Van Buren St, Stoughton, WI 53589",
+    "lat": 42.9206,
+    "lon": -89.2306,
+    "website": "https://stcletuspastorate.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-mother-of-consolation-oregon-wi",
+    "name": "Holy Mother of Consolation",
+    "town": "Oregon, WI",
+    "region": "Madison and Janesville",
+    "address": "651 N Main St, Oregon, WI 53575",
+    "lat": 42.9354,
+    "lon": -89.3835,
+    "website": "https://stcletuspastorate.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-edgerton-wi",
+    "name": "St. Joseph",
+    "town": "Edgerton, WI",
+    "region": "Madison and Janesville",
+    "address": "590 S St. Joseph Cir, Edgerton, WI 53534",
+    "lat": 42.845,
+    "lon": -89.0649,
+    "website": "https://stcletuspastorate.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-evansville-wi",
+    "name": "St. Paul",
+    "town": "Evansville, WI",
+    "region": "Madison and Janesville",
+    "address": "39 Garfield Ave, Evansville, WI 53536",
+    "lat": 42.7819,
+    "lon": -89.301,
+    "osm": ["way-301241601"],
+    "website": "https://stcletuspastorate.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-augustine-footville",
+    "name": "St. Augustine",
+    "town": "Footville",
+    "region": "Madison and Janesville",
+    "address": "280 Haberdale Dr, Footville, WI 53537",
+    "lat": 42.6754,
+    "lon": -89.2048,
+    "website": "https://stcletuspastorate.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-verona-wi",
+    "name": "St. Andrew",
+    "town": "Verona, WI",
+    "region": "Madison and Janesville",
+    "address": "301 N Main St, Verona, WI 53593",
+    "lat": 42.9945,
+    "lon": -89.5328,
+    "osm": ["way-429541979"],
+    "website": "https://pastorate20.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-william-paoli-wi",
+    "name": "St. William",
+    "town": "Paoli, WI",
+    "region": "Madison and Janesville",
+    "address": "1371 County Rd PB, Belleville, WI 53508",
+    "lat": 42.9293,
+    "lon": -89.5276,
+    "osm": ["way-292701228"],
+    "website": "https://pastorate20.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ignatius-mount-horeb",
+    "name": "St. Ignatius",
+    "town": "Mount Horeb",
+    "region": "Madison and Janesville",
+    "address": "107 S Seventh St, Mount Horeb, WI 53572",
+    "lat": 43.0081,
+    "lon": -89.7321,
+    "osm": ["way-89985850"],
+    "website": "https://stfrancisofassisi1226.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-redeemer-perry-wi",
+    "name": "Holy Redeemer",
+    "town": "Perry, WI",
+    "region": "Madison and Janesville",
+    "address": "10070 Spring Valley Rd, Mount Horeb, WI 53572",
+    "lat": 42.9263,
+    "lon": -89.7667,
+    "osm": ["way-113664213"],
+    "website": "https://stfrancisofassisi1226.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-barneveld",
+    "name": "Immaculate Conception",
+    "town": "Barneveld",
+    "region": "Platteville and Monroe",
+    "address": "100 Church St, Barneveld, WI 53507",
+    "lat": 43.0175,
+    "lon": -89.8914,
+    "website": "https://stfrancisofassisi1226.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bridget-ridgeway",
+    "name": "St. Bridget",
+    "town": "Ridgeway",
+    "region": "Platteville and Monroe",
+    "address": "803 Main St, Ridgeway, WI 53582",
+    "lat": 42.9978,
+    "lon": -89.9958,
+    "osm": ["way-517476859"],
+    "website": "https://stfrancisofassisi1226.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-hollandale",
+    "name": "St. Patrick",
+    "town": "Hollandale",
+    "region": "Platteville and Monroe",
+    "address": "601 Grover St, Hollandale, WI 53544",
+    "lat": 42.8758,
+    "lon": -89.9374,
+    "osm": ["way-310742848"],
+    "website": "https://stfrancisofassisi1226.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-blanchardville",
+    "name": "Immaculate Conception",
+    "town": "Blanchardville",
+    "region": "Platteville and Monroe",
+    "address": "604 East St, Blanchardville, WI 53516",
+    "lat": 42.8076,
+    "lon": -89.8606,
+    "osm": ["way-359258478"],
+    "website": "https://stfrancisofassisi1226.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard-watertown",
+    "name": "St. Bernard",
+    "town": "Watertown",
+    "region": "Waunakee and Watertown",
+    "address": "114 S Church St, Watertown, WI 53094",
+    "lat": 43.1946,
+    "lon": -88.7291,
+    "osm": ["way-291684869"],
+    "website": "https://stlwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-henry-watertown",
+    "name": "St. Henry",
+    "town": "Watertown",
+    "region": "Waunakee and Watertown",
+    "address": "412 N Fourth St, Watertown, WI 53094",
+    "lat": 43.1964,
+    "lon": -88.7208,
+    "website": "https://stlwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-xavier-lake-mills",
+    "name": "St. Francis Xavier",
+    "town": "Lake Mills",
+    "region": "Waunakee and Watertown",
+    "address": "606 College St, Lake Mills, WI 53551",
+    "lat": 43.0829,
+    "lon": -88.9201,
+    "website": "https://stlwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-magdalene-johnson-creek",
+    "name": "St. Mary Magdalene",
+    "town": "Johnson Creek",
+    "region": "Waunakee and Watertown",
+    "address": "242 Williams St, Johnson Creek, WI 53038",
+    "lat": 43.0782,
+    "lon": -88.7791,
+    "website": "https://stlwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-jefferson-wi",
+    "name": "St. John the Baptist",
+    "town": "Jefferson, WI",
+    "region": "Waunakee and Watertown",
+    "address": "324 E Church St, Jefferson, WI 53549",
+    "lat": 43.007,
+    "lon": -88.8028,
+    "osm": ["way-1203395006"],
+    "website": "https://pastorate14.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lawrence-jefferson-wi",
+    "name": "St. Lawrence",
+    "town": "Jefferson, WI",
+    "region": "Waunakee and Watertown",
+    "address": "W4875 US Hwy 18, Jefferson, WI 53549",
+    "lat": 43.0047,
+    "lon": -88.7808,
+    "website": "https://pastorate14.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-fort-atkinson",
+    "name": "St. Joseph",
+    "town": "Fort Atkinson",
+    "region": "Waunakee and Watertown",
+    "address": "1660 Endl Blvd, Fort Atkinson, WI 53538",
+    "lat": 42.9039,
+    "lon": -88.8448,
+    "website": "https://pastorate14.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-pius-x-cambridge-wi",
+    "name": "St. Pius X",
+    "town": "Cambridge, WI",
+    "region": "Waunakee and Watertown",
+    "address": "701 W Water St, Cambridge, WI 53523",
+    "lat": 43.0006,
+    "lon": -89.026,
+    "website": "https://pastorate14.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-palmyra-wi",
+    "name": "St. Mary",
+    "town": "Palmyra, WI",
+    "region": "Waunakee and Watertown",
+    "address": "919 W Main St, Palmyra, WI 53156",
+    "lat": 42.8728,
+    "lon": -88.5914,
+    "website": "https://pastorate14.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-help-of-christians-sullivan-wi",
+    "name": "St. Mary Help of Christians",
+    "town": "Sullivan, WI",
+    "region": "Waunakee and Watertown",
+    "address": "W856 US Hwy 18, Sullivan, WI 53178",
+    "lat": 43.019,
+    "lon": -88.5791,
+    "website": "https://pastorate14.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-milton-wi",
+    "name": "St. Mary",
+    "town": "Milton, WI",
+    "region": "Waunakee and Watertown",
+    "address": "837 Parkview Dr, Milton, WI 53563",
+    "lat": 42.7689,
+    "lon": -88.9421,
+    "osm": ["way-773557531"],
+    "website": "https://pastorate14.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-vianney-janesville",
+    "name": "St. John Vianney",
+    "town": "Janesville",
+    "region": "Madison and Janesville",
+    "address": "1245 Clark St, Janesville, WI 53545",
+    "lat": 42.6772,
+    "lon": -89.0082,
+    "website": "https://saintjane.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "nativity-of-mary-janesville",
+    "name": "Nativity of Mary",
+    "town": "Janesville",
+    "region": "Madison and Janesville",
+    "address": "313 E Wall St, Janesville, WI 53545",
+    "lat": 42.6855,
+    "lon": -89.021,
+    "osm": ["way-107603337"],
+    "website": "https://saintjane.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-janesville",
+    "name": "St. Patrick",
+    "town": "Janesville",
+    "region": "Madison and Janesville",
+    "address": "315 Cherry St, Janesville, WI 53548",
+    "lat": 42.6764,
+    "lon": -89.0265,
+    "osm": ["way-448848716"],
+    "website": "https://saintjane.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-william-janesville",
+    "name": "St. William",
+    "town": "Janesville",
+    "region": "Madison and Janesville",
+    "address": "456 N Arch St, Janesville, WI 53548",
+    "lat": 42.6856,
+    "lon": -89.0444,
+    "website": "https://saintjane.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-the-apostle-beloit",
+    "name": "St. Thomas the Apostle",
+    "town": "Beloit",
+    "region": "Madison and Janesville",
+    "address": "822 E Grand Ave, Beloit, WI 53511",
+    "lat": 42.4994,
+    "lon": -89.0279,
+    "osm": ["way-473335840"],
+    "website": "https://queenofmartyrs.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jude-beloit",
+    "name": "St. Jude",
+    "town": "Beloit",
+    "region": "Madison and Janesville",
+    "address": "737 Hackett St, Beloit, WI 53511",
+    "lat": 42.5042,
+    "lon": -89.0514,
+    "website": "https://queenofmartyrs.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-assumption-beloit",
+    "name": "Our Lady of the Assumption",
+    "town": "Beloit",
+    "region": "Madison and Janesville",
+    "address": "2222 Shopiere Rd, Beloit, WI 53511",
+    "lat": 42.5306,
+    "lon": -89.0036,
+    "website": "https://queenofmartyrs.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stephen-clinton-wi",
+    "name": "St. Stephen",
+    "town": "Clinton, WI",
+    "region": "Madison and Janesville",
+    "address": "716 Shu-Lar Ln, Clinton, WI 53525",
+    "lat": 42.5618,
+    "lon": -88.8682,
+    "website": "https://queenofmartyrs.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-victor-monroe-wi",
+    "name": "St. Victor",
+    "town": "Monroe, WI",
+    "region": "Platteville and Monroe",
+    "address": "1760 14th St, Monroe, WI 53566",
+    "lat": 42.5982,
+    "lon": -89.6353,
+    "osm": ["way-292735163"],
+    "website": "https://ctk-p.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-brodhead",
+    "name": "St. Rose of Lima",
+    "town": "Brodhead",
+    "region": "Platteville and Monroe",
+    "address": "1005 W Second Ave, Brodhead, WI 53520",
+    "lat": 42.6208,
+    "lon": -89.3781,
+    "website": "https://ctk-p.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-albany-wi",
+    "name": "St. Patrick",
+    "town": "Albany, WI",
+    "region": "Platteville and Monroe",
+    "address": "410 E State St, Albany, WI 53502",
+    "lat": 42.7045,
+    "lon": -89.4327,
+    "osm": ["way-96779059"],
+    "website": "https://ctk-p.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-belleville-wi",
+    "name": "St. Francis of Assisi",
+    "town": "Belleville, WI",
+    "region": "Platteville and Monroe",
+    "address": "338 S Harrison St, Belleville, WI 53508",
+    "lat": 42.8553,
+    "lon": -89.537,
+    "osm": ["way-300941729"],
+    "website": "https://ctk-p.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-argyle",
+    "name": "St. Joseph",
+    "town": "Argyle",
+    "region": "Platteville and Monroe",
+    "address": "311 N Lafayette St, Argyle, WI 53504",
+    "lat": 42.7039,
+    "lon": -89.8638,
+    "osm": ["way-441628688"],
+    "website": "https://ctk-p.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-rosary-darlington",
+    "name": "Holy Rosary",
+    "town": "Darlington",
+    "region": "Platteville and Monroe",
+    "address": "104 E Harriet St, Darlington, WI 53530",
+    "lat": 42.6831,
+    "lon": -90.1172,
+    "osm": ["way-692369534"],
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-truman",
+    "name": "Immaculate Conception",
+    "town": "Truman",
+    "region": "Platteville and Monroe",
+    "address": "20984 County Rd O, Darlington, WI 53530",
+    "lat": 42.7198,
+    "lon": -90.2297,
+    "osm": ["way-381592015"],
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-hope-seymour-wi",
+    "name": "Our Lady of Hope",
+    "town": "Seymour, WI",
+    "region": "Platteville and Monroe",
+    "address": "10962 County Rd O, Shullsburg, WI 53586",
+    "lat": 42.6529,
+    "lon": -90.2499,
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthew-shullsburg",
+    "name": "St. Matthew",
+    "town": "Shullsburg",
+    "region": "Platteville and Monroe",
+    "address": "344 N Judgement St, Shullsburg, WI 53586",
+    "lat": 42.574,
+    "lon": -90.231,
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-gratiot",
+    "name": "St. Joseph",
+    "town": "Gratiot",
+    "region": "Platteville and Monroe",
+    "address": "5695 Main St, Gratiot, WI 53541",
+    "lat": 42.5765,
+    "lon": -90.0244,
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-apostle-south-wayne",
+    "name": "St. John the Apostle",
+    "town": "South Wayne",
+    "region": "Platteville and Monroe",
+    "address": "202 Varnum St, South Wayne, WI 53587",
+    "lat": 42.5678,
+    "lon": -89.8759,
+    "osm": ["way-470074463"],
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-calamine",
+    "name": "St. Michael",
+    "town": "Calamine",
+    "region": "Platteville and Monroe",
+    "address": "17596 Ridge St, Mineral Point, WI 53565",
+    "lat": 42.7434,
+    "lon": -90.1626,
+    "osm": ["way-400037006"],
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-elk-grove",
+    "name": "St. Peter",
+    "town": "Elk Grove",
+    "region": "Platteville and Monroe",
+    "address": "26203 St. Peter’s Rd, Mineral Point, WI 53565",
+    "lat": 42.6532,
+    "lon": -90.3323,
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-philomena-belmont-wi",
+    "name": "St. Philomena",
+    "town": "Belmont, WI",
+    "region": "Platteville and Monroe",
+    "address": "338 Chestnut St, Belmont, WI 53510",
+    "lat": 42.7348,
+    "lon": -90.3363,
+    "website": "https://stisidorewi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-platteville",
+    "name": "St. Mary",
+    "town": "Platteville",
+    "region": "Platteville and Monroe",
+    "address": "130 W Cedar St, Platteville, WI 53818",
+    "lat": 42.7372,
+    "lon": -90.4785,
+    "osm": ["way-951236673"],
+    "website": "https://stdomparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-augustine-university-parish-platteville",
+    "name": "St. Augustine University Parish",
+    "town": "Platteville",
+    "region": "Platteville and Monroe",
+    "address": "135 S Hickory St, Platteville, WI 53818",
+    "lat": 42.7335,
+    "lon": -90.4841,
+    "osm": ["way-1160331309"],
+    "website": "https://www.pioneercatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-cuba-city",
+    "name": "St. Rose of Lima",
+    "town": "Cuba City",
+    "region": "Platteville and Monroe",
+    "address": "519 W Roosevelt St, Cuba City, WI 53807",
+    "lat": 42.6099,
+    "lon": -90.4368,
+    "osm": ["way-478525188"],
+    "website": "https://stdomparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-ghost-dickeyville",
+    "name": "Holy Ghost",
+    "town": "Dickeyville",
+    "region": "Platteville and Monroe",
+    "address": "305 W Main St, Dickeyville, WI 53808",
+    "lat": 42.6274,
+    "lon": -90.5952,
+    "osm": ["way-444349144"],
+    "website": "https://stdomparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-kieler",
+    "name": "Immaculate Conception",
+    "town": "Kieler",
+    "region": "Platteville and Monroe",
+    "address": "3685 County Rd HHH, Kieler, WI 53812",
+    "lat": 42.5806,
+    "lon": -90.6019,
+    "website": "https://stdomparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-de-sales-hazel-green",
+    "name": "St. Francis de Sales",
+    "town": "Hazel Green",
+    "region": "Platteville and Monroe",
+    "address": "2720 N Percival St, Hazel Green, WI 53811",
+    "lat": 42.5367,
+    "lon": -90.4358,
+    "osm": ["way-331209315"],
+    "website": "https://stdomparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-benton-wi",
+    "name": "St. Patrick",
+    "town": "Benton, WI",
+    "region": "Platteville and Monroe",
+    "address": "237 E Main St, Benton, WI 53803",
+    "lat": 42.5678,
+    "lon": -90.379,
+    "website": "https://stdomparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-sinsinawa",
+    "name": "St. Joseph",
+    "town": "Sinsinawa",
+    "region": "Platteville and Monroe",
+    "address": "780 County Rd Z, Hazel Green, WI 53811",
+    "lat": 42.5305,
+    "lon": -90.5339,
+    "website": "https://stdomparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clement-lancaster-wi",
+    "name": "St. Clement",
+    "town": "Lancaster, WI",
+    "region": "Platteville and Monroe",
+    "address": "135 S Washington St, Lancaster, WI 53813",
+    "lat": 42.8472,
+    "lon": -90.7125,
+    "osm": ["way-478618723"],
+    "website": "https://stjworkerparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-charles-borromeo-cassville",
+    "name": "St. Charles Borromeo",
+    "town": "Cassville",
+    "region": "Platteville and Monroe",
+    "address": "613 E Dewey St, Cassville, WI 53806",
+    "lat": 42.7122,
+    "lon": -90.9838,
+    "osm": ["node-2403017020"],
+    "website": "https://stjworkerparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-help-of-christians-glen-haven",
+    "name": "St. Mary Help of Christians",
+    "town": "Glen Haven",
+    "region": "Platteville and Monroe",
+    "address": "8808 Fourth St, Glen Haven, WI 53810",
+    "lat": 42.8266,
+    "lon": -91.0704,
+    "website": "https://stjworkerparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-bloomington-wi",
+    "name": "St. Mary",
+    "town": "Bloomington, WI",
+    "region": "Platteville and Monroe",
+    "address": "535 Congress St, Bloomington, WI 53804",
+    "lat": 42.8883,
+    "lon": -90.924,
+    "website": "https://stjworkerparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-patch-grove",
+    "name": "St. John",
+    "town": "Patch Grove",
+    "region": "Platteville and Monroe",
+    "address": "231 N Wyalusing St, Patch Grove, WI 53817",
+    "lat": 42.9401,
+    "lon": -90.9741,
+    "website": "https://stjworkerparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-potosi",
+    "name": "St. Thomas",
+    "town": "Potosi",
+    "region": "Platteville and Monroe",
+    "address": "Potosi, WI 53820",
+    "lat": 42.6898,
+    "lon": -90.7119,
+    "website": "https://stjworkerparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-tennyson",
+    "name": "St. Andrew",
+    "town": "Tennyson",
+    "region": "Platteville and Monroe",
+    "address": "Tennyson, WI 53820",
+    "lat": 42.6908,
+    "lon": -90.6816,
+    "osm": ["way-637572856"],
+    "website": "https://stjworkerparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-dodgeville",
+    "name": "St. Joseph",
+    "town": "Dodgeville",
+    "region": "Platteville and Monroe",
+    "address": "305 E Walnut St, Dodgeville, WI 53533",
+    "lat": 42.9577,
+    "lon": -90.1261,
+    "osm": ["way-379991165"],
+    "website": "https://padrepiocatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-mary-and-paul-mineral-point",
+    "name": "SS. Mary and Paul",
+    "town": "Mineral Point",
+    "region": "Platteville and Monroe",
+    "address": "224 Davis St, Mineral Point, WI 53565",
+    "lat": 42.8626,
+    "lon": -90.1802,
+    "osm": ["way-104110170"],
+    "website": "https://padrepiocatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-anthony-and-philip-highland-wi",
+    "name": "SS. Anthony and Philip",
+    "town": "Highland, WI",
+    "region": "Platteville and Monroe",
+    "address": "726 Main St, Highland, WI 53543",
+    "lat": 43.0477,
+    "lon": -90.3792,
+    "osm": ["way-326122172"],
+    "website": "https://padrepiocatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-montfort",
+    "name": "St. Thomas",
+    "town": "Montfort",
+    "region": "Platteville and Monroe",
+    "address": "104 Park St, Montfort, WI 53569",
+    "lat": 42.972,
+    "lon": -90.4323,
+    "osm": ["way-468158219"],
+    "website": "https://padrepiocatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-boscobel",
+    "name": "Immaculate Conception",
+    "town": "Boscobel",
+    "region": "Platteville and Monroe",
+    "address": "405 E Le Grand St, Boscobel, WI 53805",
+    "lat": 43.1378,
+    "lon": -90.7005,
+    "osm": ["node-4657126205"],
+    "website": "https://olmbsparish.com/",
+    "source": "https://olmbsparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "18:00"
+      }
+    ],
+    "confessionNote": "also 30 minutes before every Mass"
+  },
+  {
+    "id": "st-mary-fennimore",
+    "name": "St. Mary",
+    "town": "Fennimore",
+    "region": "Platteville and Monroe",
+    "address": "960 Jefferson St, Fennimore, WI 53809",
+    "lat": 42.983,
+    "lon": -90.6548,
+    "osm": ["way-309784529"],
+    "website": "https://olmbsparish.com/",
+    "source": "https://olmbsparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:05",
+        "end": "09:25"
+      },
+      {
+        "day": "Monday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "17:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "17:15",
+        "end": "17:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-muscoda",
+    "name": "St. John the Baptist",
+    "town": "Muscoda",
+    "region": "Platteville and Monroe",
+    "address": "341 N Wisconsin Ave, Muscoda, WI 53573",
+    "lat": 43.1884,
+    "lon": -90.4432,
+    "website": "https://olmbsparish.com/",
+    "source": "https://olmbsparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "18:00"
+      }
+    ],
+    "confessionNote": "also 30 minutes before every Mass"
+  },
+  {
+    "id": "st-john-nepomuc-castle-rock",
+    "name": "St. John Nepomuc",
+    "town": "Castle Rock",
+    "region": "Platteville and Monroe",
+    "address": "15055 Shemak Rd, Muscoda, WI 53573",
+    "lat": 43.0567,
+    "lon": -90.4965,
+    "website": "https://olmbsparish.com/",
+    "source": "https://olmbsparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:25",
+        "end": "18:55"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-avoca-wi",
+    "name": "St. Joseph",
+    "town": "Avoca, WI",
+    "region": "Platteville and Monroe",
+    "address": "701 E Wisconsin St, Avoca, WI 53506",
+    "lat": 43.1807,
+    "lon": -90.3219,
+    "website": "https://olmbsparish.com/",
+    "source": "https://olmbsparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass"
+  },
+  {
+    "id": "st-lawrence-otoole-mount-hope",
+    "name": "St. Lawrence O’Toole",
+    "town": "Mount Hope",
+    "region": "Platteville and Monroe",
+    "address": "12814 Irish Ridge Rd, Mount Hope, WI 53816",
+    "lat": 42.9932,
+    "lon": -90.819,
+    "website": "https://olmbsparish.com/",
+    "source": "https://olmbsparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:30",
+        "end": "17:55"
+      }
+    ]
+  },
+  {
+    "id": "st-aloysius-sauk-city",
+    "name": "St. Aloysius",
+    "town": "Sauk City",
+    "region": "Baraboo and Portage",
+    "address": "115 Madison St, Sauk City, WI 53583",
+    "lat": 43.2818,
+    "lon": -89.7251,
+    "website": "https://marymom.org/",
+    "source": "https://marymom.org/calendar/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "10:20"
+      },
+      {
+        "day": "Sunday",
+        "start": "12:00",
+        "end": "13:30"
+      },
+      {
+        "day": "Monday",
+        "start": "06:30",
+        "end": "06:50"
+      },
+      {
+        "day": "Monday",
+        "start": "07:00",
+        "end": "08:05"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:30",
+        "end": "06:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:00",
+        "end": "08:05"
+      },
+      {
+        "day": "Wednesday",
+        "start": "06:30",
+        "end": "06:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:00",
+        "end": "08:05"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:30",
+        "end": "06:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:00",
+        "end": "08:05"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "06:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "08:05"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:20"
+      }
+    ]
+  },
+  {
+    "id": "st-norbert-roxbury",
+    "name": "St. Norbert",
+    "town": "Roxbury",
+    "region": "Baraboo and Portage",
+    "address": "8944 County Hwy Y, Sauk City, WI 53583",
+    "lat": 43.2507,
+    "lon": -89.6772,
+    "osm": ["way-677338559"],
+    "website": "https://marymom.org/",
+    "source": "https://marymom.org/calendar/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "20:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:50"
+      },
+      {
+        "day": "Monday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "19:00",
+        "end": "19:50"
+      }
+    ]
+  },
+  {
+    "id": "st-barnabas-mazomanie",
+    "name": "St. Barnabas",
+    "town": "Mazomanie",
+    "region": "Baraboo and Portage",
+    "address": "410 Cramer St, Mazomanie, WI 53560",
+    "lat": 43.1729,
+    "lon": -89.7916,
+    "website": "https://marymom.org/",
+    "source": "https://marymom.org/calendar/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-health-of-the-sick-merrimac",
+    "name": "St. Mary, Health of the Sick",
+    "town": "Merrimac",
+    "region": "Baraboo and Portage",
+    "address": "231 Main St, Merrimac, WI 53561",
+    "lat": 43.3732,
+    "lon": -89.6273,
+    "website": "https://marymom.org/",
+    "source": "https://marymom.org/calendar/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Thursday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "09:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "19:00",
+        "note": "first Thursday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-baraboo",
+    "name": "St. Joseph",
+    "town": "Baraboo",
+    "region": "Baraboo and Portage",
+    "address": "300 East St, Baraboo, WI 53913",
+    "lat": 43.4683,
+    "lon": -89.7386,
+    "osm": ["way-504607154"],
+    "website": "https://stjohnpaul-ii.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-reedsburg",
+    "name": "Sacred Heart",
+    "town": "Reedsburg",
+    "region": "Baraboo and Portage",
+    "address": "634 N Willow St, Reedsburg, WI 53959",
+    "lat": 43.5387,
+    "lon": -89.9993,
+    "osm": ["way-1151274025"],
+    "website": "https://stjohnpaul-ii.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-cecilia-wisconsin-dells",
+    "name": "St. Cecilia",
+    "town": "Wisconsin Dells",
+    "region": "Baraboo and Portage",
+    "address": "603 Oak St, Wisconsin Dells, WI 53965",
+    "lat": 43.6253,
+    "lon": -89.7731,
+    "osm": ["way-1311921229"],
+    "website": "https://stjohnpaul-ii.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-la-valle",
+    "name": "Holy Family",
+    "town": "La Valle",
+    "region": "Baraboo and Portage",
+    "address": "310 Bluff St, La Valle, WI 53941",
+    "lat": 43.5826,
+    "lon": -90.1268,
+    "website": "https://stjohnpaul-ii.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-luke-plain",
+    "name": "St. Luke",
+    "town": "Plain",
+    "region": "Baraboo and Portage",
+    "address": "1240 Nachreiner Ave, Plain, WI 53577",
+    "lat": 43.2766,
+    "lon": -90.0492,
+    "website": "https://pastorate6.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-evangelist-spring-green",
+    "name": "St. John the Evangelist",
+    "town": "Spring Green",
+    "region": "Baraboo and Portage",
+    "address": "253 N Washington St, Spring Green, WI 53588",
+    "lat": 43.1798,
+    "lon": -90.0693,
+    "osm": ["way-619002770"],
+    "website": "https://pastorate6.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-boniface-lime-ridge",
+    "name": "St. Boniface",
+    "town": "Lime Ridge",
+    "region": "Baraboo and Portage",
+    "address": "105 Church St, Lime Ridge, WI 53942",
+    "lat": 43.4663,
+    "lon": -90.1576,
+    "website": "https://pastorate6.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-loreto",
+    "name": "St. Patrick",
+    "town": "Loreto",
+    "region": "Baraboo and Portage",
+    "address": "S8280 County Rd G, Plain, WI 53577",
+    "lat": 43.3455,
+    "lon": -90.1073,
+    "website": "https://pastorate6.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-mill-creek",
+    "name": "St. John the Baptist",
+    "town": "Mill Creek",
+    "region": "Baraboo and Portage",
+    "address": "6494 County Hwy H, Arena, WI 53503",
+    "lat": 43.1274,
+    "lon": -89.9503,
+    "website": "https://pastorate6.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-immaculate-conception-portage-wi",
+    "name": "St. Mary of the Immaculate Conception",
+    "town": "Portage, WI",
+    "region": "Baraboo and Portage",
+    "address": "307 W Cook St, Portage, WI 53901",
+    "lat": 43.539,
+    "lon": -89.464,
+    "osm": ["node-3107369503"],
+    "website": "https://saintjohnhenrynewman.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-most-holy-rosary-pardeeville",
+    "name": "St. Mary of the Most Holy Rosary",
+    "town": "Pardeeville",
+    "region": "Baraboo and Portage",
+    "address": "318 S Main St, Pardeeville, WI 53954",
+    "lat": 43.5304,
+    "lon": -89.3022,
+    "website": "https://saintjohnhenrynewman.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-help-of-christians-briggsville",
+    "name": "St. Mary Help of Christians",
+    "town": "Briggsville",
+    "region": "Baraboo and Portage",
+    "address": "N565 County Rd A, Briggsville, WI 53920",
+    "lat": 43.6591,
+    "lon": -89.5872,
+    "website": "https://saintjohnhenrynewman.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-montello",
+    "name": "St. John the Baptist",
+    "town": "Montello",
+    "region": "Baraboo and Portage",
+    "address": "277 E Montello St, Montello, WI 53949",
+    "lat": 43.7914,
+    "lon": -89.3206,
+    "website": "https://saintjohnhenrynewman.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-buffalo-township",
+    "name": "St. Andrew",
+    "town": "Buffalo Township",
+    "region": "Baraboo and Portage",
+    "address": "N117 State Rd 22, Montello, WI 53949",
+    "lat": 43.6447,
+    "lon": -89.3053,
+    "website": "https://saintjohnhenrynewman.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "good-shepherd-westfield-wi",
+    "name": "Good Shepherd",
+    "town": "Westfield, WI",
+    "region": "Baraboo and Portage",
+    "address": "241 E Sixth St, Westfield, WI 53964",
+    "lat": 43.8813,
+    "lon": -89.49,
+    "website": "https://saintjohnhenrynewman.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "all-saints-berlin",
+    "name": "All Saints",
+    "town": "Berlin",
+    "region": "Baraboo and Portage",
+    "address": "N8566 State Rd 49, Berlin, WI 54923",
+    "lat": 43.9441,
+    "lon": -88.9501,
+    "website": "https://materdeiwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-lake-green-lake",
+    "name": "Our Lady of the Lake",
+    "town": "Green Lake",
+    "region": "Baraboo and Portage",
+    "address": "530 Ruth St, Green Lake, WI 54941",
+    "lat": 43.8395,
+    "lon": -88.9576,
+    "website": "https://materdeiwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-princeton-wi",
+    "name": "St. John the Baptist",
+    "town": "Princeton, WI",
+    "region": "Baraboo and Portage",
+    "address": "125 Church St, Princeton, WI 54968",
+    "lat": 43.8519,
+    "lon": -89.1423,
+    "osm": ["way-474722611"],
+    "website": "https://materdeiwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-neshkoro",
+    "name": "St. James",
+    "town": "Neshkoro",
+    "region": "Baraboo and Portage",
+    "address": "315 N Main St, Neshkoro, WI 54960",
+    "lat": 43.9657,
+    "lon": -89.2187,
+    "website": "https://materdeiwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-markesan",
+    "name": "St. Joseph",
+    "town": "Markesan",
+    "region": "Baraboo and Portage",
+    "address": "41 St. Joseph St, Markesan, WI 53946",
+    "lat": 43.7105,
+    "lon": -88.988,
+    "website": "https://materdeiwi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-kingston-wi",
+    "name": "St. Mary",
+    "town": "Kingston, WI",
+    "region": "Baraboo and Portage",
+    "address": "Kingston, WI 53939",
+    "lat": 43.6949,
+    "lon": -89.1278,
+    "website": "https://materdeiwi.org/",
+    "noTimes": "blocked"
+  }
+]

@@ -375,4 +375,57 @@ export const COVERS: Record<Region, string> = {
     'Stevens Point, Plover, Custer, Polonia, Rosholt, Amherst, Almond, Junction City, Milladore and nearby, in Central Time',
   'Wisconsin Rapids':
     'Wisconsin Rapids, Port Edwards, Nekoosa, Rudolph, Vesper and Pittsville, in Central Time',
+  'Green Bay and De Pere':
+    'Green Bay, De Pere, Ashwaubenon, Howard, Bellevue, Ledgeview and Bay Settlement, in Central Time',
+  'Kewaunee and Luxemburg':
+    'Kewaunee, Algoma, Luxemburg, Casco, Denmark, Champion, Dyckesville, New Franken, Tisch Mills and nearby, in Central Time',
+  'Door County':
+    'Sturgeon Bay, Brussels, Jacksonport, Baileys Harbor, Egg Harbor, Fish Creek, Sister Bay and Washington Island, in Central Time',
+  'Appleton and Kaukauna':
+    'Appleton, Kaukauna, Kimberly, Little Chute, Combined Locks, Greenville, Hortonville, Freedom, Wrightstown, Greenleaf and nearby, in Central Time',
+  'Oshkosh and Neenah': 'Oshkosh, Neenah, Menasha, Winneconne and Omro, in Central Time',
+  'Manitowoc and Two Rivers':
+    'Manitowoc, Two Rivers, Mishicot, Francis Creek, Whitelaw, Clarks Mills, St. Nazianz and nearby, in Central Time',
+  'Chilton and Kiel':
+    'Chilton, Kiel, New Holstein, Brillion, Hilbert, Stockbridge, Sherwood and St. Anna, in Central Time',
+  'Shawano and Clintonville':
+    'Shawano, Clintonville, Keshena, Neopit, Gresham, Cecil, Marion, Bear Creek, Tigerton, Wittenberg, Birnamwood and nearby, in Central Time',
+  'Pulaski and Seymour':
+    'Pulaski, Seymour, Oneida, Krakow, Sobieski, Little Suamico, Suamico, Black Creek and Shiocton, in Central Time',
+  'Waupaca and New London':
+    'Waupaca, New London, Weyauwega, Manawa, Wautoma, Plainfield, Redgranite and Poy Sippi, in Central Time',
+  'Marinette and Oconto':
+    'Marinette, Peshtigo, Crivitz, Wausaukee, Niagara, Coleman, Oconto, Oconto Falls, Gillett, Suring, Lakewood and nearby, in Central Time',
+  'Antigo and Crandon':
+    'Antigo, Crandon, Elcho, White Lake, Laona, Wabeno, Goodman, Armstrong Creek, Florence and nearby, in Central Time',
+  'Madison and Janesville':
+    'Madison, Monona, Verona, Mount Horeb, Cottage Grove, McFarland, Stoughton, Oregon, Evansville, Edgerton, Janesville, Beloit and nearby, in Central Time',
+  'Waunakee and Watertown':
+    'Waunakee, Middleton, Cross Plains, Lodi, DeForest, Sun Prairie, Columbus, Watertown, Lake Mills, Jefferson, Fort Atkinson, Milton and nearby, in Central Time',
+  'Platteville and Monroe':
+    'Platteville, Monroe, Lancaster, Boscobel, Fennimore, Dodgeville, Mineral Point, Darlington, Shullsburg, Cuba City, Cassville and nearby, in Central Time',
+  'Baraboo and Portage':
+    'Baraboo, Portage, Sauk City, Reedsburg, Wisconsin Dells, Spring Green, Montello, Princeton, Green Lake, Berlin and nearby, in Central Time',
+  'Superior and Solon Springs':
+    'Superior, Foxboro, Lake Nebagamon, Solon Springs, Gordon and Minong, in Central Time',
+  'Ashland and Hurley':
+    'Ashland, Odanah, Sanborn, Highbridge, Mellen, Glidden, Clam Lake, Saxon and Hurley, in Central Time',
+  'Bayfield and Iron River':
+    'Bayfield, Red Cliff, La Pointe on Madeline Island, Washburn, Cornucopia and Iron River, in Central Time',
+  'Hayward and Spooner':
+    'Hayward, Cable, Reserve, New Post, Stone Lake, Winter, Spooner, Shell Lake, Sarona, Webster and Danbury, in Central Time',
+  'Rice Lake and Barron':
+    'Rice Lake, Barron, Cameron, Chetek, Cumberland, Turtle Lake, Almena, Haugen, Birchwood and nearby, in Central Time',
+  'Hudson and River Falls':
+    'Hudson, River Falls, New Richmond, Erin Prairie, Somerset, Hammond, Glenwood City and Wilson, in Central Time',
+  'Amery and Osceola':
+    'Amery, Osceola, East Farmington, Balsam Lake, Clear Lake, Frederic and Grantsburg, in Central Time',
+  'Ladysmith and Bruce':
+    'Ladysmith, Bruce, Weyerhaeuser, Tony, Hawkins, Sheldon and Holcombe, in Central Time',
+  'Medford and Park Falls':
+    'Medford, Stetsonville, Rib Lake, Gilman, Jump River, Lublin, Phillips, Prentice, Catawba, Park Falls, Fifield and Butternut, in Central Time',
+  'Rhinelander and Merrill':
+    'Rhinelander, Merrill, Tomahawk, Harrison, Pelican Lake, Three Lakes, Sugar Camp and nearby, in Central Time',
+  'Eagle River and Woodruff':
+    'Eagle River, Woodruff, Mercer, Lac du Flambeau, Manitowish Waters, Boulder Junction, Sayner, Phelps and Land O’ Lakes, in Central Time',
 }
