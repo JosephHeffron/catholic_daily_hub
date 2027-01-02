@@ -907,12 +907,12 @@ test('shows Minnesota, in Central Time', async ({ page }) => {
   await expect(region.locator('optgroup')).toHaveCount(3)
   for (const [name, count] of [
     ['Minneapolis, North Side', 11],
-    ['Minneapolis, South Side', 13],
+    ['Minneapolis, South Side', 12],
     ['St. Paul', 17],
     ['Maplewood and Shoreview', 6],
     ['Woodbury and Stillwater', 4],
     ['Blaine and Forest Lake', 9],
-    ['Maple Grove and Plymouth', 5],
+    ['Maple Grove and Plymouth', 4],
     ['Edina and Bloomington', 11],
     ['Eagan and Burnsville', 10],
     ['Buffalo and Delano', 3],

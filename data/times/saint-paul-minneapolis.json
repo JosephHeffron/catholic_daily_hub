@@ -275,7 +275,33 @@
         "vigil": true
       }
     ],
-    "confessions": []
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
   },
   {
     "id": "st-frances-cabrini-minneapolis",
@@ -1300,16 +1326,7 @@
     "lon": -93.2648,
     "osm": ["node-1102910008"],
     "website": "https://www.katerimpls.org/",
-    "source": "https://www.katerimpls.org/",
-    "checked": "2027-01-02",
-    "masses": [
-      {
-        "day": "Sunday",
-        "time": "11:00",
-        "vigil": false
-      }
-    ],
-    "confessions": []
+    "noTimes": "blocked"
   },
   {
     "id": "basilica-of-st-mary-minneapolis",
@@ -1994,6 +2011,11 @@
     ],
     "confessions": [
       {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
         "day": "Tuesday",
         "start": "09:30",
         "end": "10:00"
@@ -2104,11 +2126,21 @@
       },
       {
         "day": "Sunday",
-        "start": "11:00"
+        "start": "11:00",
+        "note": "in Polish"
       },
       {
         "day": "Sunday",
         "start": "17:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "note": "first Saturday"
       }
     ]
   },
@@ -2143,8 +2175,8 @@
     ],
     "confessions": [
       {
-        "day": "Sunday",
-        "start": "09:30"
+        "day": "Saturday",
+        "start": "14:45"
       }
     ]
   },
@@ -2437,7 +2469,18 @@
         "note": "first Saturday"
       }
     ],
-    "confessions": []
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:20",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Wednesday",
+        "start": "09:30"
+      }
+    ]
   },
   {
     "id": "sacred-heart-st-paul",
@@ -2989,62 +3032,7 @@
     "lon": -93.5148,
     "osm": ["way-545146974"],
     "website": "https://www.sjbdayton.org/",
-    "source": "https://www.sjbdayton.org/index.php/sacraments-and-worship/worship-schedule",
-    "checked": "2027-01-02",
-    "masses": [
-      {
-        "day": "Sunday",
-        "time": "07:30",
-        "vigil": false
-      },
-      {
-        "day": "Sunday",
-        "time": "09:00",
-        "vigil": false
-      },
-      {
-        "day": "Tuesday",
-        "time": "18:30",
-        "vigil": false
-      },
-      {
-        "day": "Wednesday",
-        "time": "08:00",
-        "vigil": false
-      },
-      {
-        "day": "Thursday",
-        "time": "08:00",
-        "vigil": false
-      },
-      {
-        "day": "Friday",
-        "time": "08:00",
-        "vigil": false
-      },
-      {
-        "day": "Saturday",
-        "time": "17:00",
-        "vigil": true
-      }
-    ],
-    "confessions": [
-      {
-        "day": "Sunday",
-        "start": "08:00",
-        "end": "08:40"
-      },
-      {
-        "day": "Friday",
-        "start": "07:30",
-        "end": "07:50"
-      },
-      {
-        "day": "Saturday",
-        "start": "16:00",
-        "end": "16:30"
-      }
-    ]
+    "noTimes": "blocked"
   },
   {
     "id": "st-john-the-baptist-jordan",
@@ -3331,7 +3319,8 @@
     "confessions": [
       {
         "day": "Thursday",
-        "start": "19:15"
+        "start": "19:15",
+        "note": "in Spanish"
       },
       {
         "day": "Saturday",
@@ -5562,7 +5551,8 @@
       {
         "day": "Sunday",
         "start": "11:45",
-        "end": "12:20"
+        "end": "12:20",
+        "note": "in English and Spanish"
       },
       {
         "day": "Saturday",
