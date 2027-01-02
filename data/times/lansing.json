@@ -2677,7 +2677,7 @@
     "osm": ["node-459413386"],
     "website": "https://saintjohnjackson.org/",
     "source": "https://saintjohnjackson.org/mass-and-confession-times/",
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "masses": [
       {
         "day": "Sunday",
@@ -2716,6 +2716,12 @@
       }
     ],
     "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "19:30",
+        "note": "first Thursday"
+      },
       {
         "day": "Saturday",
         "start": "15:00",

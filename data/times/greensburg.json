@@ -1673,20 +1673,8 @@
         "vigil": true
       }
     ],
-    "confessions": [
-      {
-        "day": "Tuesday",
-        "start": "17:15",
-        "end": "18:15"
-      },
-      {
-        "day": "Saturday",
-        "start": "09:00",
-        "end": "10:00",
-        "note": "except the first Saturday"
-      }
-    ],
-    "confessionSource": "https://www.icirwin.org/sacraments/reconciliation/"
+    "confessions": [],
+    "confessionNote": "On Tuesday evening, and on Saturday morning except the first Saturday; the parish’s pages give different times, so ask the parish."
   },
   {
     "id": "st-margaret-mary-lower-burrell",

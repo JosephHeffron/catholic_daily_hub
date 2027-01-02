@@ -1184,7 +1184,8 @@
     "confessions": [
       {
         "day": "Thursday",
-        "start": "18:00"
+        "start": "18:00",
+        "note": "in English and Spanish"
       }
     ],
     "note": "The basilica is closed for restoration: weekday Masses are in this chapel, and weekend Masses are at Most Holy Trinity. The schedule changes often"
@@ -4135,7 +4136,7 @@
     "lon": -83.294,
     "website": "https://terrasanctaministries.net/",
     "source": "https://terrasanctaministries.net/schedule/",
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "masses": [
       {
         "day": "Monday",
@@ -4167,6 +4168,12 @@
     ],
     "confessions": [
       {
+        "day": "Monday",
+        "start": "17:30",
+        "end": "17:55",
+        "note": "third Monday"
+      },
+      {
         "day": "Wednesday",
         "start": "11:00"
       },
@@ -4176,7 +4183,20 @@
       },
       {
         "day": "Saturday",
-        "start": "11:00"
+        "start": "08:30",
+        "end": "08:55",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:15",
+        "end": "11:55",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "note": "except the first Saturday"
       }
     ]
   },
