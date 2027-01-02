@@ -989,7 +989,7 @@ test('shows Kansas City and northwest Missouri', async ({ page }) => {
   await expect(region.locator('optgroup')).toHaveCount(1)
   for (const [name, count] of [
     ['Kansas City, Missouri', 28],
-    ["Lee's Summit and Clinton", 9],
+    ['Lee’s Summit and Clinton', 9],
     ['St. Joseph and Chillicothe', 15],
   ] as const) {
     await region.selectOption(name)

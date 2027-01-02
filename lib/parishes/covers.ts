@@ -523,8 +523,8 @@ export const COVERS: Record<Region, string> = {
     'Sioux City, Le Mars, Sioux Center, Sheldon, Spirit Lake, Spencer, Estherville, Algona, Storm Lake, Fort Dodge, Boone, Carroll, Denison, Onawa and nearby, in Central Time',
   'Kansas City, Missouri':
     'Kansas City, Gladstone, Grandview, Liberty, Kearney, Excelsior Springs, Smithville, Platte City and Weston, in Central Time',
-  "Lee's Summit and Clinton":
-    "Independence, Blue Springs, Lee's Summit, Belton, Harrisonville, Pleasant Hill, Higginsville, Lexington, Warrensburg, Holden, Clinton, Butler, Nevada and nearby, in Central Time",
+  'Lee’s Summit and Clinton':
+    'Independence, Blue Springs, Lee’s Summit, Belton, Harrisonville, Pleasant Hill, Higginsville, Lexington, Warrensburg, Holden, Clinton, Butler, Nevada and nearby, in Central Time',
   'St. Joseph and Chillicothe':
     'St. Joseph, Savannah, Maryville, Tarkio, Stanberry, Bethany, Princeton, Trenton, Gallatin, Cameron, Plattsburg, Chillicothe, Carrollton, Richmond and nearby, in Central Time',
 }

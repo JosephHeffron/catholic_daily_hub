@@ -600,7 +600,7 @@ export const DIOCESES = [
     name: 'Diocese of Kansas City-Saint Joseph',
     slug: 'kansas-city',
     state: 'missouri',
-    regions: ['Kansas City, Missouri', "Lee's Summit and Clinton", 'St. Joseph and Chillicothe'],
+    regions: ['Kansas City, Missouri', 'Lee’s Summit and Clinton', 'St. Joseph and Chillicothe'],
   },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
