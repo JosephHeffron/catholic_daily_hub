@@ -3414,7 +3414,7 @@
     "osm": ["way-609768272"],
     "website": "https://stjoemish.com/",
     "source": "https://stjoemish.com/",
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "masses": [
       {
         "day": "Sunday",
@@ -3432,13 +3432,86 @@
         "vigil": false
       },
       {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
         "day": "Saturday",
         "time": "16:30",
         "vigil": true
       }
     ],
-    "confessions": [],
-    "note": "Its website gives only the weekend Masses."
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:15"
+      }
+    ]
   },
   {
     "id": "st-jude-south-bend",
@@ -4311,15 +4384,17 @@
       {
         "day": "Saturday",
         "start": "09:00",
-        "end": "10:00"
+        "end": "10:00",
+        "note": "in English"
       },
       {
         "day": "Saturday",
         "start": "15:00",
-        "end": "16:00"
+        "end": "16:00",
+        "note": "in English and Spanish"
       }
     ],
-    "confessionNote": "Also on Thursday after the 6:00 PM Mass."
+    "confessionNote": "Also on Thursday after the 6:00 PM Mass, in English and Spanish."
   },
   {
     "id": "st-augustine-south-bend",

@@ -1999,7 +1999,7 @@
     "osm": ["way-374048105"],
     "website": "https://www.sjvcc.com/",
     "source": "https://www.sjvcc.com/",
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "masses": [
       {
         "day": "Sunday",
@@ -2030,6 +2030,12 @@
         "day": "Friday",
         "time": "08:00",
         "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "first Saturday"
       },
       {
         "day": "Saturday",

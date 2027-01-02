@@ -26,7 +26,7 @@ paths:
 **The reading tools (`scripts/times/`, Phase 15).** Each starts with `node --import ./scripts/times/register.mjs scripts/times/<script>.ts`, and its first lines say what it takes. They visit a website under the site's own name, only where its robots.txt lets both us and Claude in, and wait between pages (`web.ts`). No script picks out a time: a person or Claude reads every page.
 
 1. `visit.ts <sites.json> <folder>` saves the text of each site's home page and of the pages likely to give its times.
-2. Write down what they say in an entries file (`entries.ts` explains the short form, such as `'Sun 8 10:30; Sat 4:30p'`).
+2. Write down what they say in an entries file (`entries.ts` explains the short form, such as `'Sun 8 10:30; Sat 4:30p'`). A confession’s language goes in its note, `{in Spanish}`: `entries.ts` refuses `~es` there, because a saved confession time has nowhere else to keep it.
 3. `place.ts <entries.ts> <folder>` finds each address and its church on OpenStreetMap, and lists the ones to look at by hand (`hand.json`).
 4. `build.ts <entries.ts> <folder>` writes `data/times/<diocese>.json`; then `node scripts/times/areas.mjs`.
 5. `check.ts <report.json> [diocese …]` opens each saved source page again and lists the churches with a time that is no longer there (`find.ts`), to read again by hand. Use it on a new diocese, and on the older ones twice a year. It can't see a Mass that moved to another day at the same hour, so read a few of the churches it passes too. A page that keeps its times in a picture or a PDF is always listed.

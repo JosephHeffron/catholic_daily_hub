@@ -336,12 +336,14 @@
     "confessions": [
       {
         "day": "Wednesday",
-        "start": "18:00"
+        "start": "18:00",
+        "note": "in English and Spanish"
       },
       {
         "day": "Saturday",
         "start": "15:30",
-        "end": "16:15"
+        "end": "16:15",
+        "note": "in English"
       }
     ]
   },
@@ -1037,7 +1039,8 @@
       {
         "day": "Thursday",
         "start": "17:00",
-        "end": "18:00"
+        "end": "18:00",
+        "note": "in Spanish"
       },
       {
         "day": "Saturday",
@@ -1429,7 +1432,8 @@
     "confessions": [
       {
         "day": "Wednesday",
-        "start": "17:30"
+        "start": "17:30",
+        "note": "in Spanish"
       },
       {
         "day": "Thursday",
@@ -1767,12 +1771,14 @@
       {
         "day": "Wednesday",
         "start": "16:00",
-        "end": "17:00"
+        "end": "17:00",
+        "note": "in Spanish"
       },
       {
         "day": "Thursday",
         "start": "16:00",
-        "end": "17:00"
+        "end": "17:00",
+        "note": "in Spanish"
       },
       {
         "day": "Saturday",
@@ -1786,7 +1792,8 @@
       {
         "day": "Saturday",
         "start": "17:30",
-        "end": "18:25"
+        "end": "18:25",
+        "note": "in Spanish"
       }
     ]
   },
@@ -3109,17 +3116,20 @@
       {
         "day": "Wednesday",
         "start": "08:00",
-        "end": "10:00"
+        "end": "10:00",
+        "note": "in English and Spanish"
       },
       {
         "day": "Wednesday",
         "start": "15:00",
-        "end": "17:00"
+        "end": "17:00",
+        "note": "in English and Spanish"
       },
       {
         "day": "Saturday",
         "start": "15:00",
-        "end": "16:00"
+        "end": "16:00",
+        "note": "in English and Spanish"
       }
     ]
   },
@@ -4013,7 +4023,8 @@
       },
       {
         "day": "Friday",
-        "start": "08:00"
+        "start": "08:00",
+        "note": "in Spanish"
       },
       {
         "day": "Saturday",
@@ -4021,7 +4032,8 @@
       },
       {
         "day": "Saturday",
-        "start": "17:00"
+        "start": "17:00",
+        "note": "in Spanish"
       }
     ],
     "confessionSource": "https://www.stcatherinegenoa.org/confession-times"
@@ -4871,7 +4883,8 @@
       },
       {
         "day": "Thursday",
-        "start": "18:00"
+        "start": "18:00",
+        "note": "in Spanish"
       },
       {
         "day": "Saturday",

@@ -3865,7 +3865,8 @@
         "vigil": true
       }
     ],
-    "confessions": []
+    "confessions": [],
+    "confessionNote": "Tuesdays from 3:00 to 4:00 PM, by appointment."
   },
   {
     "id": "st-athanasius-st-benedict-church-philadelphia",
@@ -4693,7 +4694,7 @@
     "osm": ["way-973999518"],
     "website": "https://www.stmalachyphilly.org/",
     "source": "https://www.stmalachyphilly.org/",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "masses": [
       {
         "day": "Sunday",
@@ -4711,8 +4712,18 @@
         "vigil": false
       }
     ],
-    "confessions": [],
-    "confessionNote": "before both Sunday Masses"
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "18:00",
+        "end": "19:00"
+      }
+    ]
   },
   {
     "id": "st-martin-de-porres-philadelphia",
@@ -5277,7 +5288,8 @@
     "confessions": [
       {
         "day": "Sunday",
-        "start": "10:30"
+        "start": "10:30",
+        "note": "in Spanish"
       },
       {
         "day": "Monday",

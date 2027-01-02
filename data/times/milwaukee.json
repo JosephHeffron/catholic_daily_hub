@@ -165,7 +165,8 @@
       {
         "day": "Saturday",
         "start": "09:30",
-        "end": "11:00"
+        "end": "11:00",
+        "note": "in English and Spanish"
       }
     ]
   },
@@ -2695,7 +2696,8 @@
       {
         "day": "Sunday",
         "start": "11:15",
-        "end": "11:45"
+        "end": "11:45",
+        "note": "in English and Spanish"
       },
       {
         "day": "Saturday",
@@ -2804,7 +2806,8 @@
       {
         "day": "Thursday",
         "start": "18:00",
-        "end": "18:45"
+        "end": "18:45",
+        "note": "in English and Spanish"
       }
     ]
   },
@@ -3283,7 +3286,8 @@
       {
         "day": "Thursday",
         "start": "18:00",
-        "end": "18:30"
+        "end": "18:30",
+        "note": "in English and Spanish"
       },
       {
         "day": "Saturday",
@@ -4130,7 +4134,8 @@
     "confessions": [
       {
         "day": "Friday",
-        "start": "18:00"
+        "start": "18:00",
+        "note": "in Spanish"
       }
     ]
   },
@@ -4338,7 +4343,8 @@
       {
         "day": "Monday",
         "start": "16:30",
-        "end": "17:00"
+        "end": "17:00",
+        "note": "in English and Spanish"
       },
       {
         "day": "Tuesday",
@@ -4348,16 +4354,19 @@
       {
         "day": "Wednesday",
         "start": "16:30",
-        "end": "17:00"
+        "end": "17:00",
+        "note": "in English and Spanish"
       },
       {
         "day": "Thursday",
         "start": "16:30",
-        "end": "17:00"
+        "end": "17:00",
+        "note": "in English and Spanish"
       },
       {
         "day": "Thursday",
-        "start": "18:00"
+        "start": "18:00",
+        "note": "in English and Spanish"
       }
     ],
     "confessionNote": "also between the 10:00 AM and 12:00 PM Masses on Sundays, except the first"
@@ -5227,7 +5236,8 @@
       },
       {
         "day": "Sunday",
-        "start": "14:00"
+        "start": "14:00",
+        "note": "in Swahili"
       },
       {
         "day": "Thursday",
@@ -7606,7 +7616,8 @@
       {
         "day": "Wednesday",
         "start": "16:00",
-        "end": "17:30"
+        "end": "17:30",
+        "note": "in Spanish"
       }
     ]
   },

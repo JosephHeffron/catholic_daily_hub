@@ -2886,19 +2886,23 @@
     "confessions": [
       {
         "day": "Tuesday",
-        "start": "17:30"
+        "start": "17:30",
+        "note": "in English and Spanish"
       },
       {
         "day": "Wednesday",
-        "start": "17:30"
+        "start": "17:30",
+        "note": "in English and Spanish"
       },
       {
         "day": "Thursday",
-        "start": "17:30"
+        "start": "17:30",
+        "note": "in English and Spanish"
       },
       {
         "day": "Friday",
-        "start": "17:30"
+        "start": "17:30",
+        "note": "in English and Spanish"
       }
     ]
   },
@@ -3130,7 +3134,8 @@
     "confessions": [
       {
         "day": "Sunday",
-        "start": "11:30"
+        "start": "11:30",
+        "note": "in Spanish"
       },
       {
         "day": "Friday",

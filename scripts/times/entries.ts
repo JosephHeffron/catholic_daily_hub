@@ -14,6 +14,7 @@ import type { DioceseSlug, Region, TimesChurch } from '@/lib/parishes/timesTable
 //
 // Times: the days, then each time; a bare number is AM and `p` is PM ("12:05p", "12a" never
 // happens). `~es` gives the language and `{first Friday}` a note, for the days before the next `;`.
+// A confession's language goes in its note: `{in Spanish}`.
 
 const DAY = {
   Sun: 'Sunday',
@@ -97,12 +98,12 @@ export const masses = (text: string): Mass[] =>
   }))
 
 export const confessions = (text: string): Confession[] =>
-  slots(text).map(({ day, from, to, note }) => ({
-    day,
-    start: from,
-    ...(to && { end: to }),
-    ...(note && { note }),
-  }))
+  slots(text).map(({ day, from, to, language, note }) => {
+    // A saved confession time has no language of its own: the note says it.
+    if (language)
+      throw new Error(`Write a confession’s language as {in ${language}}: ${day} ${from}`)
+    return { day, start: from, ...(to && { end: to }), ...(note && { note }) }
+  })
 
 const slug = (text: string) =>
   text

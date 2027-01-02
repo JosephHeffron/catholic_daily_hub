@@ -2431,12 +2431,14 @@
       {
         "day": "Sunday",
         "start": "12:00",
-        "end": "13:00"
+        "end": "13:00",
+        "note": "in Spanish"
       },
       {
         "day": "Saturday",
         "start": "14:00",
-        "end": "15:30"
+        "end": "15:30",
+        "note": "in English and Spanish"
       }
     ]
   },

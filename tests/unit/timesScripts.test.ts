@@ -25,12 +25,17 @@ describe('the short form of the times', () => {
       { day: 'Wednesday', start: '11:30' },
       { day: 'Saturday', start: '15:00', end: '15:45' },
     ])
+    expect(confessions('Wed 5p-6p {in Spanish}')).toEqual([
+      { day: 'Wednesday', start: '17:00', end: '18:00', note: 'in Spanish' },
+    ])
     expect(confessions('')).toEqual([])
   })
 
   it('refuses what it can’t be sure of', () => {
     for (const wrong of ['Sun', 'Sunday 8', 'Sun 8pm', 'Sun 12', 'Sun 25', 'Sun 0', 'Sun 8 ~xx'])
       expect(() => masses(wrong), wrong).toThrow()
+    // Its language goes in the note, or it would be lost.
+    expect(() => confessions('Wed 5p ~es')).toThrow('{in Spanish}')
   })
 
   it('lists churches with full addresses for their pages, and says why some have no times', () => {
