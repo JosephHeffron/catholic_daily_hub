@@ -1,0 +1,3882 @@
+[
+  {
+    "id": "st-marys-cathedral-st-cloud-mn",
+    "name": "St. Mary's Cathedral",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "25 8th Ave S, St. Cloud, MN 56301",
+    "lat": 45.5587,
+    "lon": -94.1614,
+    "osm": ["way-222406258"],
+    "website": "https://www.stmarystcloud.org/",
+    "source": "https://www.stmarystcloud.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "19:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30"
+      },
+      {
+        "day": "Friday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-st-cloud-mn",
+    "name": "Holy Spirit",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "2405 Walden Way, St. Cloud, MN 56301",
+    "lat": 45.5198,
+    "lon": -94.1782,
+    "website": "https://www.spiritandsaints.org/",
+    "source": "https://www.spiritandsaints.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-of-padua-st-cloud-mn",
+    "name": "St. Anthony of Padua",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "2405 1st St N, St. Cloud, MN 56303",
+    "lat": 45.555,
+    "lon": -94.187,
+    "website": "https://www.spiritandsaints.org/",
+    "source": "https://www.spiritandsaints.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "christ-church-newman-center-st-cloud-mn",
+    "name": "Christ Church Newman Center",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "396 1st Ave S, St. Cloud, MN 56301",
+    "lat": 45.5561,
+    "lon": -94.1488,
+    "osm": ["way-683286349"],
+    "website": "https://www.scsucatholic.org/",
+    "source": "https://www.scsucatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-augustine-st-cloud-mn",
+    "name": "St. Augustine",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "442 2nd St SE, St. Cloud, MN 56304",
+    "lat": 45.564,
+    "lon": -94.1494,
+    "osm": ["way-340639117"],
+    "website": "https://staugs.com/",
+    "source": "https://staugs.com/ministry-schedules",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "From the parish’s January 2027 ministry schedule."
+  },
+  {
+    "id": "st-john-cantius-st-cloud-mn",
+    "name": "St. John Cantius",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "1515 3rd St N, St. Cloud, MN 56303",
+    "lat": 45.559,
+    "lon": -94.1731,
+    "osm": ["relation-14620137"],
+    "website": "https://stcdio.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-st-cloud-mn",
+    "name": "St. Paul",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "1125 11th Ave N, St. Cloud, MN 56303",
+    "lat": 45.5688,
+    "lon": -94.1743,
+    "website": "https://mtscparish.com/",
+    "source": "https://mtscparish.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "Traditional Latin Mass"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-st-cloud-mn",
+    "name": "St. Michael",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "1036 County Rd 4, St. Cloud, MN 56303",
+    "lat": 45.577,
+    "lon": -94.2355,
+    "website": "https://mtscparish.com/",
+    "source": "https://mtscparish.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-st-cloud-mn",
+    "name": "St. Peter",
+    "town": "St. Cloud, MN",
+    "region": "St. Cloud",
+    "address": "930 31st Ave N, St. Cloud, MN 56303",
+    "lat": 45.5686,
+    "lon": -94.1954,
+    "website": "https://mtscparish.com/",
+    "source": "https://mtscparish.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-sartell",
+    "name": "St. Francis Xavier",
+    "town": "Sartell",
+    "region": "St. Cloud",
+    "address": "219 2nd St N, Sartell, MN 56377",
+    "lat": 45.6207,
+    "lon": -94.2086,
+    "osm": ["node-481326382"],
+    "website": "https://www.stfrancissartell.org/",
+    "source": "https://www.stfrancissartell.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-sauk-rapids",
+    "name": "Sacred Heart",
+    "town": "Sauk Rapids",
+    "region": "St. Cloud",
+    "address": "2875 10th Ave NE, Sauk Rapids, MN 56379",
+    "lat": 45.6093,
+    "lon": -94.1452,
+    "osm": ["way-771705101"],
+    "website": "https://www.sacredheartsaukrapids.org/",
+    "source": "https://www.sacredheartsaukrapids.org/worship",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.sacredheartsaukrapids.org/reconciliation"
+  },
+  {
+    "id": "annunciation-mayhew-lake",
+    "name": "Annunciation",
+    "town": "Mayhew Lake",
+    "region": "St. Cloud",
+    "address": "9965 Mayhew Lake Rd NE, Sauk Rapids, MN 56379",
+    "lat": 45.7124,
+    "lon": -94.1109,
+    "website": "https://www.stfrancissartell.org/",
+    "source": "https://www.stfrancissartell.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-stephen-st-stephen-mn",
+    "name": "St. Stephen",
+    "town": "St. Stephen, MN",
+    "region": "St. Cloud",
+    "address": "103 Central Ave S, St. Stephen, MN 56375",
+    "lat": 45.7039,
+    "lon": -94.2746,
+    "website": "https://www.stfrancissartell.org/",
+    "source": "https://www.stfrancissartell.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-st-joseph-mn",
+    "name": "St. Joseph",
+    "town": "St. Joseph, MN",
+    "region": "St. Cloud",
+    "address": "12 W Minnesota St, St. Joseph, MN 56374",
+    "lat": 45.5641,
+    "lon": -94.3189,
+    "website": "https://stjosephparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-benedicts-monastery-st-joseph-mn",
+    "name": "St. Benedict's Monastery",
+    "town": "St. Joseph, MN",
+    "region": "St. Cloud",
+    "address": "104 Chapel Ln, St. Joseph, MN 56374",
+    "lat": 45.5631,
+    "lon": -94.3189,
+    "osm": ["way-119117811"],
+    "website": "https://sbm.osb.org/",
+    "source": "https://sbm.osb.org/spirituality/worship-liturgy/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-johns-abbey-collegeville-mn",
+    "name": "St. John's Abbey",
+    "town": "Collegeville, MN",
+    "region": "St. Cloud",
+    "address": "2900 Abbey Plaza, Collegeville, MN 56321",
+    "lat": 45.58,
+    "lon": -94.3923,
+    "osm": ["way-75265806"],
+    "website": "https://saintjohnsabbey.org/",
+    "source": "https://saintjohnsabbey.org/liturgy-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-the-baptist-collegeville-mn",
+    "name": "St. John the Baptist",
+    "town": "Collegeville, MN",
+    "region": "St. Cloud",
+    "address": "14241 Fruit Farm Rd, St. Joseph, MN 56374",
+    "lat": 45.5843,
+    "lon": -94.4023,
+    "website": "https://stjohnthebaptistparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-help-of-christians-st-augusta",
+    "name": "St. Mary Help of Christians",
+    "town": "St. Augusta",
+    "region": "St. Cloud",
+    "address": "24588 County Rd 7, St. Augusta, MN 56301",
+    "lat": 45.4799,
+    "lon": -94.1535,
+    "website": "https://holysaintsmn.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-wendelin-luxemburg-mn",
+    "name": "St. Wendelin",
+    "town": "Luxemburg, MN",
+    "region": "St. Cloud",
+    "address": "22714 State Hwy 15, St. Cloud, MN 56301",
+    "lat": 45.4519,
+    "lon": -94.2463,
+    "website": "https://stwendelinschurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "seven-dolors-albany-mn",
+    "name": "Seven Dolors",
+    "town": "Albany, MN",
+    "region": "Albany and Melrose",
+    "address": "151 2nd St S, Albany, MN 56307",
+    "lat": 45.6285,
+    "lon": -94.5655,
+    "osm": ["node-643380374"],
+    "website": "https://www.transfigurationcatholic.org/",
+    "source": "https://www.transfigurationcatholic.org/masstimes",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.transfigurationcatholic.org/"
+  },
+  {
+    "id": "st-benedict-avon-mn",
+    "name": "St. Benedict",
+    "town": "Avon, MN",
+    "region": "Albany and Melrose",
+    "address": "212 1st St SW, Avon, MN 56310",
+    "lat": 45.6084,
+    "lon": -94.4537,
+    "osm": ["way-292354252"],
+    "website": "https://www.transfigurationcatholic.org/",
+    "source": "https://www.transfigurationcatholic.org/masstimes",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-martin",
+    "name": "St. Martin",
+    "town": "St. Martin",
+    "region": "Albany and Melrose",
+    "address": "119 Maine St, St. Martin, MN 56376",
+    "lat": 45.5003,
+    "lon": -94.6662,
+    "website": "https://www.transfigurationcatholic.org/",
+    "source": "https://www.transfigurationcatholic.org/masstimes",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-melrose-mn",
+    "name": "St. Mary",
+    "town": "Melrose, MN",
+    "region": "Albany and Melrose",
+    "address": "755 Kraft Dr SE, Melrose, MN 56352",
+    "lat": 45.6683,
+    "lon": -94.8022,
+    "website": "https://www.oneinfaith.org/",
+    "source": "https://www.oneinfaith.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-the-baptist-meire-grove",
+    "name": "St. John the Baptist",
+    "town": "Meire Grove",
+    "region": "Albany and Melrose",
+    "address": "20 Hwy 4, Meire Grove, MN 56352",
+    "lat": 45.6294,
+    "lon": -94.8688,
+    "osm": ["way-1529288352"],
+    "website": "https://www.oneinfaith.org/",
+    "source": "https://www.oneinfaith.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-andrew-greenwald",
+    "name": "St. Andrew",
+    "town": "Greenwald",
+    "region": "Albany and Melrose",
+    "address": "211 2nd Ave N, Greenwald, MN 56335",
+    "lat": 45.6028,
+    "lon": -94.8588,
+    "website": "https://www.oneinfaith.org/",
+    "source": "https://www.oneinfaith.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school Mass, September–May"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-spring-hill",
+    "name": "St. Michael",
+    "town": "Spring Hill",
+    "region": "Albany and Melrose",
+    "address": "102 St. Michael Ave N, Spring Hill, MN 56352",
+    "lat": 45.5247,
+    "lon": -94.8278,
+    "website": "https://www.oneinfaith.org/",
+    "source": "https://www.oneinfaith.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "June–August"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-freeport-mn",
+    "name": "Sacred Heart",
+    "town": "Freeport, MN",
+    "region": "Albany and Melrose",
+    "address": "106 3rd Ave NE, Freeport, MN 56331",
+    "lat": 45.6623,
+    "lon": -94.6869,
+    "website": "https://www.sacredheartfreeport.org/",
+    "source": "https://www.sacredheartfreeport.org/mass-and-confession",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:45"
+      }
+    ],
+    "confessionNote": "Also before and after the first Saturday Mass."
+  },
+  {
+    "id": "immaculate-conception-new-munich",
+    "name": "Immaculate Conception",
+    "town": "New Munich",
+    "region": "Albany and Melrose",
+    "address": "650 Main St, New Munich, MN 56356",
+    "lat": 45.6325,
+    "lon": -94.7534,
+    "website": "https://www.sacredheartfreeport.org/",
+    "source": "https://www.sacredheartfreeport.org/mass-and-confession",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-rose-of-lima-st-rosa",
+    "name": "St. Rose of Lima",
+    "town": "St. Rosa",
+    "region": "Albany and Melrose",
+    "address": "28905 County Rd 17, Freeport, MN 56331",
+    "lat": 45.7303,
+    "lon": -94.7141,
+    "website": "https://www.sacredheartfreeport.org/",
+    "source": "https://www.sacredheartfreeport.org/mass-and-confession",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "all-saints-st-mary-holdingford",
+    "name": "All Saints–St. Mary",
+    "town": "Holdingford",
+    "region": "Albany and Melrose",
+    "address": "311 River St, Holdingford, MN 56340",
+    "lat": 45.7312,
+    "lon": -94.4795,
+    "website": "https://tworiverscatholic.com/",
+    "source": "https://tworiverscatholic.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekday Masses are in the bulletin."
+  },
+  {
+    "id": "st-columbkille-st-wendel-mn",
+    "name": "St. Columbkille",
+    "town": "St. Wendel, MN",
+    "region": "Albany and Melrose",
+    "address": "12536 County Rd 4, Avon, MN 56310",
+    "lat": 45.6662,
+    "lon": -94.3678,
+    "website": "https://tworiverscatholic.com/",
+    "source": "https://tworiverscatholic.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Weekday Masses are in the bulletin."
+  },
+  {
+    "id": "immaculate-conception-st-anna-mn",
+    "name": "Immaculate Conception",
+    "town": "St. Anna, MN",
+    "region": "Albany and Melrose",
+    "address": "37186 County Rd 9, Avon, MN 56310",
+    "lat": 45.6644,
+    "lon": -94.4765,
+    "website": "https://tworiverscatholic.com/",
+    "source": "https://tworiverscatholic.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekday Masses are in the bulletin."
+  },
+  {
+    "id": "st-mary-upsala",
+    "name": "St. Mary",
+    "town": "Upsala",
+    "region": "Albany and Melrose",
+    "address": "308 S Main St, Upsala, MN 56384",
+    "lat": 45.8016,
+    "lon": -94.5715,
+    "website": "https://www.238catholic.org/",
+    "source": "https://www.238catholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00"
+      }
+    ]
+  },
+  {
+    "id": "st-edward-elmdale",
+    "name": "St. Edward",
+    "town": "Elmdale",
+    "region": "Albany and Melrose",
+    "address": "8550 MN-238, Bowlus, MN 56314",
+    "lat": 45.8336,
+    "lon": -94.4825,
+    "website": "https://www.238catholic.org/",
+    "source": "https://www.238catholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-st-francis-mn",
+    "name": "St. Francis of Assisi",
+    "town": "St. Francis, MN",
+    "region": "Albany and Melrose",
+    "address": "44055 State Hwy 238, Freeport, MN 56331",
+    "lat": 45.7602,
+    "lon": -94.5856,
+    "website": "https://www.238catholic.org/",
+    "source": "https://www.238catholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface-cold-spring-mn",
+    "name": "St. Boniface",
+    "town": "Cold Spring, MN",
+    "region": "Cold Spring and Paynesville",
+    "address": "501 Main St, Cold Spring, MN 56320",
+    "lat": 45.4559,
+    "lon": -94.4306,
+    "website": "https://christcatholic.com/",
+    "source": "https://christcatholic.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-james-jacobs-prairie",
+    "name": "St. James",
+    "town": "Jacobs Prairie",
+    "region": "Cold Spring and Paynesville",
+    "address": "25042 County Rd 2, Cold Spring, MN 56320",
+    "lat": 45.4859,
+    "lon": -94.3968,
+    "website": "https://christcatholic.com/",
+    "source": "https://christcatholic.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "mary-of-the-immaculate-conception-rockville-mn",
+    "name": "Mary of the Immaculate Conception",
+    "town": "Rockville, MN",
+    "region": "Cold Spring and Paynesville",
+    "address": "113 W Broadway St, Rockville, MN 56369",
+    "lat": 45.4715,
+    "lon": -94.3399,
+    "osm": ["way-1177514633"],
+    "website": "https://christcatholic.com/",
+    "source": "https://christcatholic.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the 8:00 AM Mass on Thursday."
+  },
+  {
+    "id": "sts-peter-and-paul-richmond-mn",
+    "name": "Sts. Peter and Paul",
+    "town": "Richmond, MN",
+    "region": "Cold Spring and Paynesville",
+    "address": "110 Central Ave N, Richmond, MN 56368",
+    "lat": 45.4554,
+    "lon": -94.5181,
+    "osm": ["way-947548910"],
+    "website": "https://christcatholic.com/",
+    "source": "https://christcatholic.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-nicholas",
+    "name": "St. Nicholas",
+    "town": "St. Nicholas",
+    "region": "Cold Spring and Paynesville",
+    "address": "15862 County Rd 165, Watkins, MN 55389",
+    "lat": 45.381,
+    "lon": -94.4358,
+    "website": "https://www.churchofsaintnicholas.com/",
+    "source": "https://www.churchofsaintnicholas.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anne-kimball",
+    "name": "St. Anne",
+    "town": "Kimball",
+    "region": "Cold Spring and Paynesville",
+    "address": "441 Hazel Ave E, Kimball, MN 55353",
+    "lat": 45.3123,
+    "lon": -94.2945,
+    "website": "https://stanneskimball.org/",
+    "source": "https://stanneskimball.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:15",
+        "end": "16:45"
+      },
+      {
+        "day": "Friday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "assumption-eden-valley",
+    "name": "Assumption",
+    "town": "Eden Valley",
+    "region": "Cold Spring and Paynesville",
+    "address": "464 State St N, Eden Valley, MN 55329",
+    "lat": 45.3268,
+    "lon": -94.5464,
+    "website": "https://www.churchoftheassumptionedenvalley.org/",
+    "source": "https://www.churchoftheassumptionedenvalley.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the 7:30 AM Mass on the first Wednesday."
+  },
+  {
+    "id": "st-louis-paynesville",
+    "name": "St. Louis",
+    "town": "Paynesville",
+    "region": "Cold Spring and Paynesville",
+    "address": "505 Burr St, Paynesville, MN 56362",
+    "lat": 45.3771,
+    "lon": -94.7239,
+    "osm": ["node-567425899"],
+    "website": "https://paynesvilleareacatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-lourdes-little-falls",
+    "name": "Our Lady of Lourdes",
+    "town": "Little Falls",
+    "region": "Little Falls and Pierz",
+    "address": "208 W Broadway, Little Falls, MN 56345",
+    "lat": 45.9772,
+    "lon": -94.3717,
+    "website": "https://havenofmercycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-little-falls",
+    "name": "St. Mary",
+    "town": "Little Falls",
+    "region": "Little Falls and Pierz",
+    "address": "305 4th St SE, Little Falls, MN 56345",
+    "lat": 45.9736,
+    "lon": -94.3584,
+    "website": "https://havenofmercycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-belle-prairie",
+    "name": "Holy Family",
+    "town": "Belle Prairie",
+    "region": "Little Falls and Pierz",
+    "address": "18777 Riverwood Dr, Little Falls, MN 56345",
+    "lat": 46.034,
+    "lon": -94.3381,
+    "website": "https://havenofmercycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stanislaus-sobieski-mn",
+    "name": "St. Stanislaus",
+    "town": "Sobieski, MN",
+    "region": "Little Falls and Pierz",
+    "address": "9406 Church Cir, Little Falls, MN 56345",
+    "lat": 45.9222,
+    "lon": -94.465,
+    "website": "https://havenofmercycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-randall",
+    "name": "St. James",
+    "town": "Randall",
+    "region": "Little Falls and Pierz",
+    "address": "403 E Minnesota Ave, Randall, MN 56475",
+    "lat": 46.0904,
+    "lon": -94.4934,
+    "osm": ["node-9996494410"],
+    "website": "https://havenofmercycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-pierz",
+    "name": "St. Joseph",
+    "town": "Pierz",
+    "region": "Little Falls and Pierz",
+    "address": "68 Main St N, Pierz, MN 56364",
+    "lat": 45.9801,
+    "lon": -94.1045,
+    "website": "https://fatherpierzacc.org/",
+    "source": "https://fatherpierzacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionNote": "Also after the 4:30 PM and 10:00 AM Masses on the first weekend of the month."
+  },
+  {
+    "id": "st-michael-buckman",
+    "name": "St. Michael",
+    "town": "Buckman",
+    "region": "Little Falls and Pierz",
+    "address": "9251 Hwy 25, Pierz, MN 56364",
+    "lat": 45.897,
+    "lon": -94.094,
+    "website": "https://fatherpierzacc.org/",
+    "source": "https://fatherpierzacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-rice",
+    "name": "Immaculate Conception",
+    "town": "Rice",
+    "region": "Little Falls and Pierz",
+    "address": "145 2nd Ave NW, Rice, MN 56367",
+    "lat": 45.753,
+    "lon": -94.2223,
+    "website": "https://www.ourladyhc.org/",
+    "source": "https://www.ourladyhc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-trinity-royalton-mn",
+    "name": "Holy Trinity",
+    "town": "Royalton, MN",
+    "region": "Little Falls and Pierz",
+    "address": "216 N 2nd St, Royalton, MN 56373",
+    "lat": 45.8331,
+    "lon": -94.292,
+    "osm": ["way-170292759"],
+    "website": "https://www.ourladyhc.org/",
+    "source": "https://www.ourladyhc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-stanislaus-kostka-bowlus",
+    "name": "St. Stanislaus Kostka",
+    "town": "Bowlus",
+    "region": "Little Falls and Pierz",
+    "address": "428 Main St, Bowlus, MN 56314",
+    "lat": 45.8224,
+    "lon": -94.4095,
+    "osm": ["way-170293701"],
+    "website": "https://www.ourladyhc.org/",
+    "source": "https://www.ourladyhc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-cross-onamia",
+    "name": "Holy Cross",
+    "town": "Onamia",
+    "region": "Mille Lacs and Foley",
+    "address": "102 Crosier Dr N, Onamia, MN 56359",
+    "lat": 46.0705,
+    "lon": -93.6677,
+    "website": "https://www.wohvn-in-faith.org/",
+    "source": "https://www.wohvn-in-faith.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-therese-the-little-flower-vineland",
+    "name": "St. Therese, the Little Flower",
+    "town": "Vineland",
+    "region": "Mille Lacs and Foley",
+    "address": "43600 Hwy 169, Onamia, MN 56359",
+    "lat": 46.1825,
+    "lon": -93.7564,
+    "website": "https://www.wohvn-in-faith.org/",
+    "source": "https://www.wohvn-in-faith.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-wahkon",
+    "name": "Sacred Heart",
+    "town": "Wahkon",
+    "region": "Mille Lacs and Foley",
+    "address": "225 E 2nd St, Wahkon, MN 56386",
+    "lat": 46.1188,
+    "lon": -93.5216,
+    "website": "https://www.wohvn-in-faith.org/",
+    "source": "https://www.wohvn-in-faith.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-rita-hillman-mn",
+    "name": "St. Rita",
+    "town": "Hillman, MN",
+    "region": "Mille Lacs and Foley",
+    "address": "16691 371st Ave, Hillman, MN 56338",
+    "lat": 46.0023,
+    "lon": -93.8917,
+    "website": "https://www.wohvn-in-faith.org/",
+    "source": "https://www.wohvn-in-faith.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-louis-bertrand-foreston",
+    "name": "St. Louis Bertrand",
+    "town": "Foreston",
+    "region": "Mille Lacs and Foley",
+    "address": "187 1st St S, Foreston, MN 56330",
+    "lat": 45.7333,
+    "lon": -93.7122,
+    "website": "https://www.stjosephpillaroffamilies.org/",
+    "source": "https://www.stjosephpillaroffamilies.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionSource": "https://www.stjosephpillaroffamilies.org/confessions"
+  },
+  {
+    "id": "st-mary-milaca",
+    "name": "St. Mary",
+    "town": "Milaca",
+    "region": "Mille Lacs and Foley",
+    "address": "645 3rd Ave SE, Milaca, MN 56353",
+    "lat": 45.7478,
+    "lon": -93.6463,
+    "osm": ["way-1017545446"],
+    "website": "https://www.stjosephpillaroffamilies.org/",
+    "source": "https://www.stjosephpillaroffamilies.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before the 8:00 AM Mass on Sunday.",
+    "confessionSource": "https://www.stjosephpillaroffamilies.org/confessions"
+  },
+  {
+    "id": "st-mary-mora",
+    "name": "St. Mary",
+    "town": "Mora",
+    "region": "Mille Lacs and Foley",
+    "address": "201 E Forest Ave, Mora, MN 55051",
+    "lat": 45.8755,
+    "lon": -93.2955,
+    "website": "https://www.stjosephpillaroffamilies.org/",
+    "source": "https://www.stjosephpillaroffamilies.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionNote": "Also after the 10:00 AM Mass on Sunday, and after the 8:00 AM Mass on the first and third Mondays.",
+    "confessionSource": "https://www.stjosephpillaroffamilies.org/confessions"
+  },
+  {
+    "id": "st-john-the-evangelist-foley-mn",
+    "name": "St. John the Evangelist",
+    "town": "Foley, MN",
+    "region": "Mille Lacs and Foley",
+    "address": "621 Dewey St, Foley, MN 56329",
+    "lat": 45.666,
+    "lon": -93.907,
+    "website": "https://www.stjohnschurchfoley.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sts-peter-and-paul-gilman-mn",
+    "name": "Sts. Peter and Paul",
+    "town": "Gilman, MN",
+    "region": "Mille Lacs and Foley",
+    "address": "10495 Golden Spike Rd NE, Foley, MN 56329",
+    "lat": 45.7365,
+    "lon": -93.9454,
+    "osm": ["way-244499331"],
+    "website": "https://sesjpp.org/",
+    "source": "https://sesjpp.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:20"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-morrill",
+    "name": "St. Joseph",
+    "town": "Morrill",
+    "region": "Mille Lacs and Foley",
+    "address": "33009 Nature Rd, Foley, MN 56329",
+    "lat": 45.8387,
+    "lon": -93.9692,
+    "website": "https://sesjpp.org/",
+    "source": "https://sesjpp.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-of-hungary-brennyville",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Brennyville",
+    "region": "Mille Lacs and Foley",
+    "address": "16454 125th Ave NE, Foley, MN 56329",
+    "lat": 45.8078,
+    "lon": -93.9057,
+    "website": "https://sesjpp.org/",
+    "source": "https://sesjpp.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "09:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:30",
+        "end": "18:50"
+      }
+    ]
+  },
+  {
+    "id": "st-lawrence-duelm",
+    "name": "St. Lawrence",
+    "town": "Duelm",
+    "region": "Mille Lacs and Foley",
+    "address": "10915 Duelm Rd NE, Foley, MN 56329",
+    "lat": 45.5723,
+    "lon": -93.9361,
+    "website": "https://www.stlawrencechurchofduelm.com/",
+    "source": "https://www.stlawrencechurchofduelm.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the 10:00 AM Mass on Sunday."
+  },
+  {
+    "id": "st-andrew-elk-river",
+    "name": "St. Andrew",
+    "town": "Elk River",
+    "region": "Elk River and Cambridge",
+    "address": "566 4th St NW, Elk River, MN 55330",
+    "lat": 45.3063,
+    "lon": -93.5646,
+    "osm": ["way-607794823"],
+    "website": "https://www.saint-andrew.net/",
+    "source": "https://www.saint-andrew.net/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:50",
+        "end": "13:20",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "16:00"
+      }
+    ],
+    "confessionNote": "Also after the 6:00 PM Mass on Tuesday, and after the first Friday and first Saturday Masses."
+  },
+  {
+    "id": "mary-of-the-visitation-becker",
+    "name": "Mary of the Visitation",
+    "town": "Becker",
+    "region": "Elk River and Cambridge",
+    "address": "12100 Sherburne Ave, Becker, MN 55308",
+    "lat": 45.3953,
+    "lon": -93.8712,
+    "osm": ["way-711728678", "way-1024034980"],
+    "website": "https://www.maryofthevisitation.com/",
+    "source": "https://www.maryofthevisitation.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "mary-of-the-visitation-big-lake",
+    "name": "Mary of the Visitation",
+    "town": "Big Lake",
+    "region": "Elk River and Cambridge",
+    "address": "440 Lake St N, Big Lake, MN 55309",
+    "lat": 45.336,
+    "lon": -93.7453,
+    "osm": ["way-260081727"],
+    "website": "https://www.maryofthevisitation.com/",
+    "source": "https://www.maryofthevisitation.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-marcus-clear-lake-mn",
+    "name": "St. Marcus",
+    "town": "Clear Lake, MN",
+    "region": "Elk River and Cambridge",
+    "address": "8701 Main St, Clear Lake, MN 55319",
+    "lat": 45.4439,
+    "lon": -94.0003,
+    "website": "https://www.maryofthevisitation.com/",
+    "source": "https://www.maryofthevisitation.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "christ-our-light-princeton-mn",
+    "name": "Christ Our Light",
+    "town": "Princeton, MN",
+    "region": "Elk River and Cambridge",
+    "address": "11700 293rd Ave NW, Princeton, MN 55371",
+    "lat": 45.5017,
+    "lon": -93.5651,
+    "website": "https://www.christourlightmn.org/",
+    "source": "https://www.christourlightmn.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "except the second Thursday"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.christourlightmn.org/"
+  },
+  {
+    "id": "christ-the-king-cambridge-mn",
+    "name": "Christ the King",
+    "town": "Cambridge, MN",
+    "region": "Elk River and Cambridge",
+    "address": "305 Fern St N, Cambridge, MN 55008",
+    "lat": 45.5748,
+    "lon": -93.2332,
+    "website": "https://www.isantiacc.org/",
+    "source": "https://www.isantiacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-ann-seton-isanti",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Isanti",
+    "region": "Elk River and Cambridge",
+    "address": "207 Whiskey Rd NW, Isanti, MN 55040",
+    "lat": 45.4921,
+    "lon": -93.2587,
+    "website": "https://www.isantiacc.org/",
+    "source": "https://www.isantiacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:20"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-sauk-centre",
+    "name": "St. Paul",
+    "town": "Sauk Centre",
+    "region": "Sauk Centre and Belgrade",
+    "address": "304 Sinclair Lewis Ave, Sauk Centre, MN 56378",
+    "lat": 45.7375,
+    "lon": -94.9496,
+    "osm": ["way-1426697152"],
+    "website": "https://www.parishesontheprairie.org/",
+    "source": "https://www.parishesontheprairie.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-angels-sauk-centre",
+    "name": "Our Lady of the Angels",
+    "town": "Sauk Centre",
+    "region": "Sauk Centre and Belgrade",
+    "address": "207 7th St S, Sauk Centre, MN 56378",
+    "lat": 45.7318,
+    "lon": -94.9474,
+    "osm": ["way-1462190008"],
+    "website": "https://www.parishesontheprairie.org/",
+    "source": "https://www.parishesontheprairie.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "06:45",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:45",
+        "end": "09:00",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "sts-peter-and-paul-elrosa",
+    "name": "Sts. Peter and Paul",
+    "town": "Elrosa",
+    "region": "Sauk Centre and Belgrade",
+    "address": "302 State St, Elrosa, MN 56325",
+    "lat": 45.5618,
+    "lon": -94.9472,
+    "website": "https://www.parishesontheprairie.org/",
+    "source": "https://www.parishesontheprairie.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-alexius-west-union-mn",
+    "name": "St. Alexius",
+    "town": "West Union, MN",
+    "region": "Sauk Centre and Belgrade",
+    "address": "11 Oak St, West Union, MN 56389",
+    "lat": 45.7989,
+    "lon": -95.0839,
+    "website": "https://www.parishesontheprairie.org/",
+    "source": "https://www.parishesontheprairie.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-de-sales-belgrade",
+    "name": "St. Francis de Sales",
+    "town": "Belgrade",
+    "region": "Sauk Centre and Belgrade",
+    "address": "541 Martin Ave, Belgrade, MN 56312",
+    "lat": 45.4517,
+    "lon": -95.0028,
+    "website": "https://www.parishesontheprairie.org/",
+    "source": "https://www.parishesontheprairie.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "except the last Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:35",
+        "note": "first Friday"
+      }
+    ]
+  },
+  {
+    "id": "st-donatus-brooten",
+    "name": "St. Donatus",
+    "town": "Brooten",
+    "region": "Sauk Centre and Belgrade",
+    "address": "301 Eastern Ave S, Brooten, MN 56316",
+    "lat": 45.498,
+    "lon": -95.1224,
+    "website": "https://www.parishesontheprairie.org/",
+    "source": "https://www.parishesontheprairie.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-mount-carmel-long-prairie",
+    "name": "St. Mary of Mount Carmel",
+    "town": "Long Prairie",
+    "region": "Sauk Centre and Belgrade",
+    "address": "409 Central Ave, Long Prairie, MN 56347",
+    "lat": 45.9737,
+    "lon": -94.8582,
+    "osm": ["way-311066263"],
+    "website": "https://www.fivestaracc.org/",
+    "source": "https://www.fivestaracc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:45",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-grey-eagle",
+    "name": "St. Joseph",
+    "town": "Grey Eagle",
+    "region": "Sauk Centre and Belgrade",
+    "address": "118 Minnesota St, Grey Eagle, MN 56336",
+    "lat": 45.8261,
+    "lon": -94.7506,
+    "osm": ["way-1290773310"],
+    "website": "https://www.fivestaracc.org/",
+    "source": "https://www.fivestaracc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-swanville",
+    "name": "St. John the Baptist",
+    "town": "Swanville",
+    "region": "Sauk Centre and Belgrade",
+    "address": "22 1st St W, Swanville, MN 56382",
+    "lat": 45.917,
+    "lon": -94.6429,
+    "osm": ["way-1173387503"],
+    "website": "https://www.fivestaracc.org/",
+    "source": "https://www.fivestaracc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-browerville",
+    "name": "Christ the King",
+    "town": "Browerville",
+    "region": "Sauk Centre and Belgrade",
+    "address": "720 Main St N, Browerville, MN 56438",
+    "lat": 46.0865,
+    "lon": -94.8673,
+    "website": "https://www.fivestaracc.org/",
+    "source": "https://www.fivestaracc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "10:15"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-clarissa",
+    "name": "St. Joseph",
+    "town": "Clarissa",
+    "region": "Sauk Centre and Belgrade",
+    "address": "105 John St S, Clarissa, MN 56440",
+    "lat": 46.1286,
+    "lon": -94.9501,
+    "website": "https://www.fivestaracc.org/",
+    "source": "https://www.fivestaracc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-alexandria-mn",
+    "name": "St. Mary",
+    "town": "Alexandria, MN",
+    "region": "Alexandria and Morris",
+    "address": "420 Irving St, Alexandria, MN 56308",
+    "lat": 45.8879,
+    "lon": -95.3754,
+    "osm": ["way-656368210"],
+    "website": "https://www.stmaryalexandria.org/",
+    "source": "https://www.stmaryalexandria.org/mass-and-prayer/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-nicholas-belle-river",
+    "name": "St. Nicholas",
+    "town": "Belle River",
+    "region": "Alexandria and Morris",
+    "address": "9473 County Rd 3 NE, Carlos, MN 56319",
+    "lat": 45.9911,
+    "lon": -95.2127,
+    "website": "https://www.stmaryalexandria.org/stnicholasbelleriver/",
+    "source": "https://www.stmaryalexandria.org/stnicholasbelleriver/mass-and-prayer/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-osakis",
+    "name": "Immaculate Conception",
+    "town": "Osakis",
+    "region": "Alexandria and Morris",
+    "address": "306 W Oak St, Osakis, MN 56360",
+    "lat": 45.866,
+    "lon": -95.1578,
+    "website": "https://www.icosakis.org/",
+    "source": "https://www.icosakis.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "Also after the 8:30 AM Mass on Friday."
+  },
+  {
+    "id": "our-lady-of-seven-dolors-millerville",
+    "name": "Our Lady of Seven Dolors",
+    "town": "Millerville",
+    "region": "Alexandria and Morris",
+    "address": "16921 County Rd 7 NW, Brandon, MN 56315",
+    "lat": 46.0676,
+    "lon": -95.5622,
+    "website": "https://www.disciplesofthemissionacc.org/",
+    "source": "https://www.disciplesofthemissionacc.org/services",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:00",
+        "end": "07:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-brandon-mn",
+    "name": "St. Ann",
+    "town": "Brandon, MN",
+    "region": "Alexandria and Morris",
+    "address": "402 Nelson Ave N, Brandon, MN 56315",
+    "lat": 45.966,
+    "lon": -95.5941,
+    "website": "https://www.disciplesofthemissionacc.org/",
+    "source": "https://www.disciplesofthemissionacc.org/services",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "07:45",
+        "end": "08:10"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-glenwood-mn",
+    "name": "Sacred Heart",
+    "town": "Glenwood, MN",
+    "region": "Alexandria and Morris",
+    "address": "105 N Franklin St, Glenwood, MN 56334",
+    "lat": 45.6512,
+    "lon": -95.3901,
+    "website": "https://www.sacredheartglenwood.com/",
+    "source": "https://www.sacredheartglenwood.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bartholomew-villard",
+    "name": "St. Bartholomew",
+    "town": "Villard",
+    "region": "Alexandria and Morris",
+    "address": "451 Lincoln Ave, Villard, MN 56385",
+    "lat": 45.7124,
+    "lon": -95.2674,
+    "website": "https://www.sacredheartglenwood.com/",
+    "source": "https://www.sacredheartglenwood.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-nepomuk-lake-reno",
+    "name": "St. John Nepomuk",
+    "town": "Lake Reno",
+    "region": "Alexandria and Morris",
+    "address": "25890 110th St, Lowry, MN 56349",
+    "lat": 45.7448,
+    "lon": -95.4675,
+    "website": "https://www.sacredheartglenwood.com/",
+    "source": "https://www.sacredheartglenwood.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-olaf-elbow-lake",
+    "name": "St. Olaf",
+    "town": "Elbow Lake",
+    "region": "Alexandria and Morris",
+    "address": "518 Division St E, Elbow Lake, MN 56531",
+    "lat": 45.9923,
+    "lon": -95.9699,
+    "website": "https://www.coracc.org/",
+    "source": "https://www.coracc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before weekend Masses."
+  },
+  {
+    "id": "st-charles-herman-mn",
+    "name": "St. Charles",
+    "town": "Herman, MN",
+    "region": "Alexandria and Morris",
+    "address": "61 Berlin Ave S, Herman, MN 56248",
+    "lat": 45.805,
+    "lon": -96.1385,
+    "website": "https://www.coracc.org/",
+    "source": "https://www.coracc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "even months"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "odd months"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before weekend Masses."
+  },
+  {
+    "id": "our-lady-of-the-runestone-kensington-mn",
+    "name": "Our Lady of the Runestone",
+    "town": "Kensington, MN",
+    "region": "Alexandria and Morris",
+    "address": "11 Runestone Dr, Kensington, MN 56343",
+    "lat": 45.7751,
+    "lon": -95.692,
+    "website": "https://www.coracc.org/",
+    "source": "https://www.coracc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "odd months"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "even months"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before weekend Masses."
+  },
+  {
+    "id": "assumption-morris-mn",
+    "name": "Assumption",
+    "town": "Morris, MN",
+    "region": "Alexandria and Morris",
+    "address": "207 E 3rd St, Morris, MN 56267",
+    "lat": 45.5858,
+    "lon": -95.9095,
+    "website": "https://assumptionofmorris.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-chokio",
+    "name": "St. Mary",
+    "town": "Chokio",
+    "region": "Alexandria and Morris",
+    "address": "401 4th St W, Chokio, MN 56221",
+    "lat": 45.5722,
+    "lon": -96.1808,
+    "osm": ["node-6485922284"],
+    "website": "http://stmaryschokio.org/",
+    "source": "http://stmaryschokio.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anthony-browns-valley-mn",
+    "name": "St. Anthony",
+    "town": "Browns Valley, MN",
+    "region": "Alexandria and Morris",
+    "address": "112 2nd St S, Browns Valley, MN 56219",
+    "lat": 45.5941,
+    "lon": -96.831,
+    "website": "http://www.brownsvalleycatholic.org/",
+    "source": "http://www.brownsvalleycatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "ave-maria-wheaton-mn",
+    "name": "Ave Maria",
+    "town": "Wheaton, MN",
+    "region": "Alexandria and Morris",
+    "address": "201 9th St S, Wheaton, MN 56296",
+    "lat": 45.8028,
+    "lon": -96.4955,
+    "website": "https://stcdio.org/parishes/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-victory-fergus-falls",
+    "name": "Our Lady of Victory",
+    "town": "Fergus Falls",
+    "region": "Fergus Falls and Wadena",
+    "address": "207 N Vine St, Fergus Falls, MN 56537",
+    "lat": 46.2851,
+    "lon": -96.0809,
+    "osm": ["way-996467889"],
+    "website": "https://www.ffolvchurch.org/",
+    "source": "https://www.ffolvchurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-elizabeth-elizabeth-mn",
+    "name": "St. Elizabeth",
+    "town": "Elizabeth, MN",
+    "region": "Fergus Falls and Wadena",
+    "address": "706 W Pleasant Ave, Elizabeth, MN 56533",
+    "lat": 46.3806,
+    "lon": -96.1371,
+    "website": "https://www.ffolvchurch.org/",
+    "source": "https://www.ffolvchurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-leonard-pelican-rapids",
+    "name": "St. Leonard",
+    "town": "Pelican Rapids",
+    "region": "Fergus Falls and Wadena",
+    "address": "36 1st Ave NE, Pelican Rapids, MN 56572",
+    "lat": 46.5713,
+    "lon": -96.0829,
+    "website": "https://www.ffolvchurch.org/",
+    "source": "https://www.ffolvchurch.org/st-leonard-parish",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-the-lake-battle-lake",
+    "name": "Our Lady of the Lake",
+    "town": "Battle Lake",
+    "region": "Fergus Falls and Wadena",
+    "address": "407 Lake Ave N, Battle Lake, MN 56515",
+    "lat": 46.2861,
+    "lon": -95.7149,
+    "osm": ["way-1484188503"],
+    "website": "https://www.disciplesofthemissionacc.org/",
+    "source": "https://www.disciplesofthemissionacc.org/services",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-james-maine",
+    "name": "St. James",
+    "town": "Maine",
+    "region": "Fergus Falls and Wadena",
+    "address": "32009 County Hwy 74, Underwood, MN 56586",
+    "lat": 46.4159,
+    "lon": -95.8226,
+    "website": "https://www.disciplesofthemissionacc.org/",
+    "source": "https://www.disciplesofthemissionacc.org/services",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-edward-henning",
+    "name": "St. Edward",
+    "town": "Henning",
+    "region": "Fergus Falls and Wadena",
+    "address": "201 Douglas Ave, Henning, MN 56551",
+    "lat": 46.3253,
+    "lon": -95.4511,
+    "osm": ["way-711393420"],
+    "website": "https://www.disciplesofthemissionacc.org/",
+    "source": "https://www.disciplesofthemissionacc.org/services",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-william-parkers-prairie",
+    "name": "St. William",
+    "town": "Parkers Prairie",
+    "region": "Fergus Falls and Wadena",
+    "address": "209 W Soo St, Parkers Prairie, MN 56361",
+    "lat": 46.1533,
+    "lon": -95.3308,
+    "website": "https://www.disciplesofthemissionacc.org/",
+    "source": "https://www.disciplesofthemissionacc.org/services",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-urbank",
+    "name": "Sacred Heart",
+    "town": "Urbank",
+    "region": "Fergus Falls and Wadena",
+    "address": "60 Central Ave N, Urbank, MN 56361",
+    "lat": 46.1208,
+    "lon": -95.5115,
+    "website": "https://www.disciplesofthemissionacc.org/",
+    "source": "https://www.disciplesofthemissionacc.org/services",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:45",
+        "end": "08:10"
+      }
+    ]
+  },
+  {
+    "id": "st-henry-perham",
+    "name": "St. Henry",
+    "town": "Perham",
+    "region": "Fergus Falls and Wadena",
+    "address": "234 2nd Ave SW, Perham, MN 56573",
+    "lat": 46.594,
+    "lon": -95.5758,
+    "osm": ["way-1591817290"],
+    "website": "https://www.northerncrossacc.com/",
+    "source": "https://www.northerncrossacc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-lawrence-rush-lake",
+    "name": "St. Lawrence",
+    "town": "Rush Lake",
+    "region": "Fergus Falls and Wadena",
+    "address": "46404 County Hwy 14, Perham, MN 56573",
+    "lat": 46.5134,
+    "lon": -95.5254,
+    "website": "https://www.northerncrossacc.com/",
+    "source": "https://www.northerncrossacc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-dent",
+    "name": "Sacred Heart",
+    "town": "Dent",
+    "region": "Fergus Falls and Wadena",
+    "address": "36963 State Hwy 108, Dent, MN 56528",
+    "lat": 46.5571,
+    "lon": -95.7205,
+    "osm": ["way-1364102303"],
+    "website": "https://www.northerncrossacc.com/",
+    "source": "https://www.northerncrossacc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "summer"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-butler-mn",
+    "name": "Holy Cross",
+    "town": "Butler, MN",
+    "region": "Fergus Falls and Wadena",
+    "address": "57189 County Hwy 62, New York Mills, MN 56567",
+    "lat": 46.6799,
+    "lon": -95.3151,
+    "website": "https://www.northerncrossacc.com/",
+    "source": "https://www.northerncrossacc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "third Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-wadena",
+    "name": "St. Ann",
+    "town": "Wadena",
+    "region": "Fergus Falls and Wadena",
+    "address": "514 1st St SE, Wadena, MN 56482",
+    "lat": 46.4364,
+    "lon": -95.1379,
+    "osm": ["way-688490823"],
+    "website": "https://www.marysacc.org/",
+    "source": "https://www.marysacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:30"
+      }
+    ],
+    "confessionSource": "https://www.marysacc.org/weekdays"
+  },
+  {
+    "id": "sacred-heart-staples",
+    "name": "Sacred Heart",
+    "town": "Staples",
+    "region": "Fergus Falls and Wadena",
+    "address": "310 4th St NE, Staples, MN 56479",
+    "lat": 46.3569,
+    "lon": -94.7945,
+    "osm": ["way-338167670"],
+    "website": "https://www.marysacc.org/",
+    "source": "https://www.marysacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:30"
+      }
+    ],
+    "confessionSource": "https://www.marysacc.org/weekdays"
+  },
+  {
+    "id": "st-michael-motley",
+    "name": "St. Michael",
+    "town": "Motley",
+    "region": "Fergus Falls and Wadena",
+    "address": "280 1st Ave S, Motley, MN 56466",
+    "lat": 46.3347,
+    "lon": -94.645,
+    "website": "https://www.marysacc.org/",
+    "source": "https://www.marysacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-bertha",
+    "name": "St. Joseph",
+    "town": "Bertha",
+    "region": "Fergus Falls and Wadena",
+    "address": "201 Cherry St, Bertha, MN 56437",
+    "lat": 46.2714,
+    "lon": -95.0644,
+    "website": "https://www.marysacc.org/",
+    "source": "https://www.marysacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-the-baptist-bluffton-mn",
+    "name": "St. John the Baptist",
+    "town": "Bluffton, MN",
+    "region": "Fergus Falls and Wadena",
+    "address": "310 Main St, Bluffton, MN 56518",
+    "lat": 46.4693,
+    "lon": -95.2315,
+    "osm": ["node-1587786008"],
+    "website": "https://www.marysacc.org/",
+    "source": "https://www.marysacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.marysacc.org/weekdays"
+  },
+  {
+    "id": "st-hubert-bluegrass",
+    "name": "St. Hubert",
+    "town": "Bluegrass",
+    "region": "Fergus Falls and Wadena",
+    "address": "22008 County Rd 23, Sebeka, MN 56477",
+    "lat": 46.543,
+    "lon": -95.0099,
+    "website": "https://www.marysacc.org/",
+    "source": "https://www.marysacc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.marysacc.org/weekdays"
+  },
+  {
+    "id": "st-mary-of-the-presentation-breckenridge",
+    "name": "St. Mary of the Presentation",
+    "town": "Breckenridge",
+    "region": "Fergus Falls and Wadena",
+    "address": "221 4th St N, Breckenridge, MN 56520",
+    "lat": 46.2649,
+    "lon": -96.5894,
+    "website": "https://www.redrivervalleyacc.com/",
+    "source": "https://www.redrivervalleyacc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:40",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-gall-tintah",
+    "name": "St. Gall",
+    "town": "Tintah",
+    "region": "Fergus Falls and Wadena",
+    "address": "110 Minnesota Ave, Tintah, MN 56583",
+    "lat": 46.0087,
+    "lon": -96.319,
+    "website": "https://www.redrivervalleyacc.com/",
+    "source": "https://www.redrivervalleyacc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  }
+]

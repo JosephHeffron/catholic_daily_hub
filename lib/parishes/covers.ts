@@ -472,4 +472,36 @@ export const COVERS: Record<Region, string> = {
     'Willmar, Spicer, Benson, Murdock, Clara City, Montevideo, Granite Falls, Dawson, Madison, Appleton, Ortonville, Graceville, Renville, Olivia, Bird Island and nearby, in Central Time',
   'Hutchinson and Litchfield':
     'Hutchinson, Litchfield, Darwin, Watkins, Glencoe, Silver Lake, Winsted, Stewart, Arlington, Gaylord, Winthrop, Gibbon and Fairfax, in Central Time',
+  'St. Cloud':
+    'St. Cloud, Sartell, Sauk Rapids, St. Stephen, St. Joseph, Collegeville and St. Augusta, in Central Time',
+  'Albany and Melrose':
+    'Albany, Avon, St. Martin, Melrose, Greenwald, Freeport, New Munich, Holdingford, Upsala and nearby, in Central Time',
+  'Cold Spring and Paynesville':
+    'Cold Spring, Rockville, Richmond, Kimball, Eden Valley, Paynesville and nearby, in Central Time',
+  'Little Falls and Pierz':
+    'Little Falls, Randall, Pierz, Buckman, Rice, Royalton and Bowlus, in Central Time',
+  'Mille Lacs and Foley':
+    'Onamia, Wahkon, Hillman, Foreston, Milaca, Mora, Foley, Gilman, Duelm and nearby, in Central Time',
+  'Elk River and Cambridge':
+    'Elk River, Becker, Big Lake, Clear Lake, Princeton, Cambridge and Isanti, in Central Time',
+  'Sauk Centre and Belgrade':
+    'Sauk Centre, Elrosa, Belgrade, Brooten, Long Prairie, Grey Eagle, Swanville, Browerville and Clarissa, in Central Time',
+  'Alexandria and Morris':
+    'Alexandria, Osakis, Brandon, Glenwood, Villard, Elbow Lake, Herman, Kensington, Morris, Chokio, Browns Valley, Wheaton and nearby, in Central Time',
+  'Fergus Falls and Wadena':
+    'Fergus Falls, Pelican Rapids, Battle Lake, Henning, Parkers Prairie, Perham, Dent, Wadena, Staples, Motley, Bertha, Breckenridge and nearby, in Central Time',
+  'Duluth and Pine City':
+    'Duluth, Proctor, Cloquet, Carlton, Moose Lake, Hinckley, Pine City, Two Harbors, Silver Bay, Grand Marais, Grand Portage and nearby, in Central Time',
+  'Iron Range and Ely':
+    'Hibbing, Chisholm, Virginia, Eveleth, Aurora, Ely, Tower, Cook, Nashwauk, Coleraine, International Falls and nearby, in Central Time',
+  'Grand Rapids and Bigfork':
+    'Grand Rapids, Cohasset, Deer River, Bigfork, Squaw Lake, Northome, Cass Lake, Remer, Longville and Floodwood, in Central Time',
+  'Brainerd and Crosslake':
+    'Brainerd, Baxter, Deerwood, Garrison, Crosslake, Emily, Aitkin, McGregor, Nisswa, Pequot Lakes, Pine River, Hackensack, Walker and nearby, in Central Time',
+  'Bemidji and Park Rapids':
+    'Bemidji, Park Rapids, Nevis, Laporte, Bagley, Blackduck, Kelliher, Red Lake and nearby, in Central Time',
+  'Moorhead and Detroit Lakes':
+    'Moorhead, Dilworth, Hawley, Barnesville, Detroit Lakes, Frazee, Mahnomen, White Earth, Waubun, Ada, Twin Valley, Halstad and nearby, in Central Time',
+  'Crookston and Thief River':
+    'Crookston, East Grand Forks, Red Lake Falls, Fosston, Thief River Falls, Warren, Hallock, Roseau, Warroad, Baudette and nearby, in Central Time',
 }

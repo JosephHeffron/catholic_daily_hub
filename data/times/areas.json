@@ -15,7 +15,9 @@
   "cleveland": { "box": [40.6367, -82.3182, 41.7985, -81.0486], "churches": 186, "withTimes": 131 },
   "columbus": { "box": [38.726, -83.82, 40.7724, -81.3363], "churches": 94, "withTimes": 54 },
   "covington": { "box": [38.3909, -85.1793, 39.1149, -83.3274], "churches": 55, "withTimes": 55 },
+  "crookston": { "box": [46.6557, -97.0231, 48.9552, -94.4481], "churches": 53, "withTimes": 21 },
   "detroit": { "box": [41.7674, -83.655, 43.2278, -82.4381], "churches": 213, "withTimes": 117 },
+  "duluth": { "box": [45.8239, -94.6036, 48.6015, -89.6829], "churches": 68, "withTimes": 18 },
   "erie": { "box": [40.7556, -80.4942, 42.2126, -77.8691], "churches": 100, "withTimes": 99 },
   "evansville": { "box": [37.8844, -87.8934, 39.1611, -86.7544], "churches": 60, "withTimes": 60 },
   "fort-wayne-south-bend": {
@@ -63,6 +65,11 @@
   "pittsburgh": { "box": [39.8963, -80.3486, 41.057, -79.7196], "churches": 68, "withTimes": 5 },
   "rockford": { "box": [41.6283, -90.6425, 42.505, -88.2393], "churches": 106, "withTimes": 60 },
   "saginaw": { "box": [43.1327, -84.9087, 44.1271, -82.5317], "churches": 78, "withTimes": 78 },
+  "saint-cloud": {
+    "box": [45.3063, -96.831, 46.6799, -93.2332],
+    "churches": 118,
+    "withTimes": 104
+  },
   "saint-paul-minneapolis": {
     "box": [44.1978, -94.1234, 45.6873, -92.5148],
     "churches": 201,
