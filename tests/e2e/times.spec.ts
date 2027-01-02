@@ -32,6 +32,7 @@ test('lists the states, and opens one', async ({ page }) => {
     'Michigan',
     'Pennsylvania',
     'Illinois',
+    'Wisconsin',
   ])
   await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
     '300 churches, 218 with Mass times',
@@ -826,6 +827,47 @@ test('shows Illinois, in Central Time', async ({ page }) => {
   }
   await page.getByText('What each region covers').click()
   await expect(page.getByText(/^Calumet City and Harvey: .* in Central Time$/)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows Wisconsin, in Central Time', async ({ page }) => {
+  await openState(page, 'wisconsin')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(2)
+  for (const [name, count] of [
+    ['Milwaukee North Side', 28],
+    ['Milwaukee South Side', 22],
+    ['West Allis and Wauwatosa', 13],
+    ['Waukesha and Brookfield', 8],
+    ['Pewaukee and Oconomowoc', 13],
+    ['West Bend and Hartford', 9],
+    ['Cedarburg and Mequon', 8],
+    ['Beaver Dam and Mayville', 10],
+    ['Fond du Lac and Ripon', 19],
+    ['Sheboygan and Plymouth', 11],
+    ['Racine and Burlington', 21],
+    ['Kenosha and Twin Lakes', 11],
+    ['Lake Geneva and Whitewater', 6],
+    ['La Crosse and Onalaska', 13],
+    ['Tomah and Sparta', 9],
+    ['Mauston and Necedah', 7],
+    ['Viroqua and Richland Center', 7],
+    ['Arcadia and Galesville', 12],
+    ['Eau Claire and Menomonie', 5],
+    ['Chippewa Falls and Stanley', 10],
+    ['Durand and Ellsworth', 3],
+    ['Marshfield and Neillsville', 10],
+    ['Wausau and Mosinee', 14],
+    ['Stevens Point and Plover', 8],
+    ['Wisconsin Rapids', 5],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Wisconsin Rapids: .* in Central Time$/)).toBeVisible()
   const { violations } = await new AxeBuilder({ page }).analyze()
   expect(violations.map((v) => v.id)).toEqual([])
 })

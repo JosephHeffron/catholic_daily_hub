@@ -12,16 +12,16 @@ Until an area is read, Find a Parish already covers it: it lists the churches on
 | ----- | --------------------------------------------- | ---------- | ------------ | -------------- |
 | 14    | Ohio                                          | 728        | 0            | 0              |
 | 16    | Ohio’s neighbors                              | 2,230      | 0            | 0              |
-| 17    | The rest of the Midwest                       | 2,940      | 2,110        | 7              |
+| 17    | The rest of the Midwest                       | 2,940      | 1,764        | 6              |
 | 18    | The Northeast                                 | 3,113      | 3,113        | 15             |
 | 19    | The South                                     | 2,051      | 2,051        | 12             |
 | 20    | Texas and the Plains                          | 2,295      | 2,295        | 8              |
 | 21    | The West                                      | 2,502      | 2,502        | 16             |
 | 22    | Eastern Catholic churches and the Ordinariate | 698        | 698          | 2              |
-|       | **Total**                                     | **16,557** | **12,769**   | **60 at most** |
+|       | **Total**                                     | **16,557** | **12,423**   | **59 at most** |
 
 - **Where the numbers come from:** each diocese’s page on [Catholic-Hierarchy](https://www.catholic-hierarchy.org/country/dus.html), mostly for 2023, looked up on 2026-12-30. They are for planning only, and a few may be off (Dodge City’s 18 looks low). Parishes merge every year, so each diocese’s own list of churches is what counts when its turn comes.
-- **A pull request holds up to about 400 parishes**, usually a whole state. Larger states are split by diocese, and small neighbors can share one, so there may be fewer than 60.
+- **A pull request holds up to about 400 parishes**, usually a whole state. Larger states are split by diocese, and small neighbors can share one, so there may be fewer than 59.
 - **Pace so far:** 55 to 100 churches an hour, with the tests, over Units 113–131. The 15,500 or so churches left would take Claude about 160 to 300 hours of work, plus the waits for GitHub’s tests.
 - **What to expect:** 71% of the 1,560 churches listed so far have times. For most of the others, the parish’s website refuses automated visits or doesn’t open. Those stay listed with a link unless a member sends the times in.
 
@@ -74,7 +74,7 @@ Check Saint Cloud’s list again when its turn comes: it plans to go from 131 pa
 | State     | Dioceses and their parishes                                                                               | Parishes | Left to read | Pull requests |
 | --------- | --------------------------------------------------------------------------------------------------------- | -------- | ------------ | ------------- |
 | Illinois  | Chicago 221, Peoria 157, Springfield 129, Joliet 118, Rockford 105, Belleville 100                        | 830      | 0            | 0             |
-| Wisconsin | Milwaukee 189, La Crosse 157, Green Bay 156, Superior 103, Madison 102                                    | 707      | 707          | 2             |
+| Wisconsin | Milwaukee 189, La Crosse 157, Green Bay 156, Superior 103, Madison 102                                    | 707      | 361          | 1             |
 | Minnesota | Saint Paul and Minneapolis 185, Saint Cloud 131, Winona-Rochester 98, Duluth 70, Crookston 66, New Ulm 59 | 609      | 609          | 2             |
 | Iowa      | Dubuque 165, Des Moines 80, Davenport 74, Sioux City 53                                                   | 372      | 372          | 1             |
 | Missouri  | Saint Louis 178, Jefferson City 92, Kansas City-Saint Joseph 86, Springfield-Cape Girardeau 66            | 422      | 422          | 2             |

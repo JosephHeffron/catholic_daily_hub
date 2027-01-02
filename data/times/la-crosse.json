@@ -1,0 +1,5451 @@
+[
+  {
+    "id": "cathedral-of-st-joseph-the-workman-la-crosse-wi",
+    "name": "Cathedral of St. Joseph the Workman",
+    "town": "La Crosse, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "530 Main St, La Crosse, WI 54601",
+    "lat": 43.8111,
+    "lon": -91.2486,
+    "osm": ["way-217558439"],
+    "website": "https://cathedralsjworkman.org/",
+    "source": "https://cathedralsjworkman.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "also after the 8:00 AM Mass on Saturdays"
+  },
+  {
+    "id": "blessed-sacrament-la-crosse-wi",
+    "name": "Blessed Sacrament",
+    "town": "La Crosse, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "130 Losey Blvd S, La Crosse, WI 54601",
+    "lat": 43.8112,
+    "lon": -91.2193,
+    "website": "https://www.bsplacrosse.org/",
+    "source": "https://www.bsplacrosse.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "holy-trinity-la-crosse-wi",
+    "name": "Holy Trinity",
+    "town": "La Crosse, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "1333 13th St S, La Crosse, WI 54601",
+    "lat": 43.797,
+    "lon": -91.2368,
+    "osm": ["way-738588481"],
+    "website": "https://htparishlax.com/",
+    "source": "https://htparishlax.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:45",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "mary-mother-of-the-church-la-crosse-wi",
+    "name": "Mary, Mother of the Church",
+    "town": "La Crosse, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "2006 Weston St, La Crosse, WI 54601",
+    "lat": 43.7903,
+    "lon": -91.2264,
+    "osm": ["way-631945622"],
+    "website": "https://www.mmoclacrosse.org/",
+    "source": "https://www.mmoclacrosse.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "roncalli-newman-center-la-crosse-wi",
+    "name": "Roncalli Newman Center",
+    "town": "La Crosse, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "1732 State St, La Crosse, WI 54601",
+    "lat": 43.8127,
+    "lon": -91.2303,
+    "website": "https://www.roncallinewmancenter.com/",
+    "source": "https://www.roncallinewmancenter.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:30",
+        "vigil": false,
+        "note": "when UW–La Crosse is in session"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "when UW–La Crosse is in session"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before weekday Masses when UW–La Crosse is in session"
+  },
+  {
+    "id": "st-james-the-less-la-crosse-wi",
+    "name": "St. James the Less",
+    "town": "La Crosse, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "1032 Caledonia St, La Crosse, WI 54603",
+    "lat": 43.8394,
+    "lon": -91.2464,
+    "osm": ["way-443096519"],
+    "website": "https://www.saintjameslax.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-st-joseph-ridge",
+    "name": "St. Joseph",
+    "town": "St. Joseph Ridge",
+    "region": "La Crosse and Onalaska",
+    "address": "W2601 State Road 33, La Crosse, WI 54601",
+    "lat": 43.7869,
+    "lon": -91.0361,
+    "osm": ["way-1275384394"],
+    "website": "https://www.saintjosephridgeparish.com/",
+    "source": "https://www.saintjosephridgeparish.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-onalaska",
+    "name": "St. Patrick",
+    "town": "Onalaska",
+    "region": "La Crosse and Onalaska",
+    "address": "1031 Main St, Onalaska, WI 54650",
+    "lat": 43.8848,
+    "lon": -91.2231,
+    "osm": ["way-264407568"],
+    "website": "https://www.stpatsonalaska.com/",
+    "source": "https://www.stpatsonalaska.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after the 8:00 AM Mass on Saturdays"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-holmen",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Holmen",
+    "region": "La Crosse and Onalaska",
+    "address": "515 N Main St, Holmen, WI 54636",
+    "lat": 43.9694,
+    "lon": -91.2615,
+    "osm": ["way-414528309"],
+    "website": "https://www.seasholmen.org/",
+    "source": "https://www.seasholmen.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionNote": "also after Mass on the first Friday and first Saturday"
+  },
+  {
+    "id": "st-teresa-of-kolkata-west-salem-wi",
+    "name": "St. Teresa of Kolkata",
+    "town": "West Salem, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "210 Hamlin St W, West Salem, WI 54669",
+    "lat": 43.9043,
+    "lon": -91.0836,
+    "osm": ["way-414023630"],
+    "website": "https://westsalembangorcatholic.org/",
+    "source": "https://westsalembangorcatholic.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-coon-valley",
+    "name": "St. Mary",
+    "town": "Coon Valley",
+    "region": "La Crosse and Onalaska",
+    "address": "900 Central Ave, Coon Valley, WI 54623",
+    "lat": 43.7022,
+    "lon": -91.0085,
+    "osm": ["node-1623040874"],
+    "website": "https://www.stmaryscv.org/",
+    "source": "https://www.stmaryscv.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-middle-ridge",
+    "name": "St. Peter",
+    "town": "Middle Ridge",
+    "region": "La Crosse and Onalaska",
+    "address": "W697 State Road 33, Rockland, WI 54653",
+    "lat": 43.7972,
+    "lon": -90.9402,
+    "osm": ["way-1275162995"],
+    "website": "https://www.saintpetersparish.org/",
+    "source": "https://www.saintpetersparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "20:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "before Mass on Saturdays"
+  },
+  {
+    "id": "st-charles-borromeo-genoa-wi",
+    "name": "St. Charles Borromeo",
+    "town": "Genoa, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "707 Eagle St, Genoa, WI 54632",
+    "lat": 43.5733,
+    "lon": -91.2251,
+    "osm": ["way-496837272"],
+    "website": "https://stcharlesgenoa.org/",
+    "source": "https://stcharlesgenoa.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "during the school year; 8:00 AM in summer"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:45",
+        "end": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "shrine-of-our-lady-of-guadalupe-la-crosse-wi",
+    "name": "Shrine of Our Lady of Guadalupe",
+    "town": "La Crosse, WI",
+    "region": "La Crosse and Onalaska",
+    "address": "5250 Justin Rd, La Crosse, WI 54601",
+    "lat": 43.751,
+    "lon": -91.1809,
+    "osm": ["way-439623552"],
+    "website": "https://guadalupeshrine.org/",
+    "source": "https://guadalupeshrine.org/mass-schedules/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "12:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "12:30"
+      },
+      {
+        "day": "Monday",
+        "start": "08:00"
+      },
+      {
+        "day": "Monday",
+        "start": "11:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:45"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-sparta-wi",
+    "name": "St. Patrick",
+    "town": "Sparta, WI",
+    "region": "Tomah and Sparta",
+    "address": "118 S K St, Sparta, WI 54656",
+    "lat": 43.9436,
+    "lon": -90.8142,
+    "osm": ["way-414225376"],
+    "website": "https://spartacatholic.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-john-the-baptist-summit-ridge",
+    "name": "St. John the Baptist",
+    "town": "Summit Ridge",
+    "region": "Tomah and Sparta",
+    "address": "16585 Kellogg Ave, Norwalk, WI 54648",
+    "lat": 43.8738,
+    "lon": -90.6566,
+    "website": "https://stjohnthebaptistsummitridgewi.wordpress.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "queen-of-the-apostles-st-mary-church-tomah",
+    "name": "Queen of the Apostles, St. Mary Church",
+    "town": "Tomah",
+    "region": "Tomah and Sparta",
+    "address": "303 W Monroe St, Tomah, WI 54660",
+    "lat": 43.9796,
+    "lon": -90.5073,
+    "website": "https://www.queenoftheapostlestomah.com/",
+    "source": "https://www.queenoftheapostlestomah.com/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "09:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "end": "08:00",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "queen-of-the-apostles-st-andrew-church-warrens",
+    "name": "Queen of the Apostles, St. Andrew Church",
+    "town": "Warrens",
+    "region": "Tomah and Sparta",
+    "address": "203 May St, Warrens, WI 54666",
+    "lat": 44.1311,
+    "lon": -90.5017,
+    "osm": ["node-2503317793"],
+    "website": "https://www.queenoftheapostlestomah.com/",
+    "source": "https://www.queenoftheapostlestomah.com/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-cashton",
+    "name": "Sacred Heart",
+    "town": "Cashton",
+    "region": "Tomah and Sparta",
+    "address": "1205 Front St, Cashton, WI 54619",
+    "lat": 43.7459,
+    "lon": -90.7765,
+    "osm": ["way-423267380"],
+    "website": "https://www.smash3p.org/",
+    "source": "https://www.smash3p.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:35",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "nativity-of-the-blessed-virgin-mary-st-marys-ridge",
+    "name": "Nativity of the Blessed Virgin Mary",
+    "town": "St. Mary’s Ridge",
+    "region": "Tomah and Sparta",
+    "address": "26400 County Highway U, Cashton, WI 54619",
+    "lat": 43.7997,
+    "lon": -90.6844,
+    "website": "https://www.smash3p.org/",
+    "source": "https://www.smash3p.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-of-hippo-norwalk-wi",
+    "name": "St. Augustine of Hippo",
+    "town": "Norwalk, WI",
+    "region": "Tomah and Sparta",
+    "address": "W109 County Highway U, Norwalk, WI 54648",
+    "lat": 43.8274,
+    "lon": -90.6224,
+    "osm": ["way-1275472207"],
+    "website": "https://www.smash3p.org/",
+    "source": "https://www.smash3p.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "09:00",
+        "end": "09:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "st-james-camp-douglas",
+    "name": "St. James",
+    "town": "Camp Douglas",
+    "region": "Tomah and Sparta",
+    "address": "100 Bartell St, Camp Douglas, WI 54618",
+    "lat": 43.9207,
+    "lon": -90.2722,
+    "osm": ["way-422889572"],
+    "website": "https://www.mjpcatholic.org/",
+    "source": "https://www.mjpcatholic.org/mass-times-and-confession",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-indian-creek-wi",
+    "name": "St. Michael",
+    "town": "Indian Creek, WI",
+    "region": "Tomah and Sparta",
+    "address": "18316 County Highway N, Tomah, WI 54660",
+    "lat": 43.9089,
+    "lon": -90.3972,
+    "website": "https://www.mjpcatholic.org/",
+    "source": "https://www.mjpcatholic.org/mass-times-and-confession",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-kendall",
+    "name": "St. Joseph",
+    "town": "Kendall",
+    "region": "Tomah and Sparta",
+    "address": "307 Spring St, Kendall, WI 54638",
+    "lat": 43.7969,
+    "lon": -90.3702,
+    "website": "https://diolc.org/parish/st-joseph-parish-7/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-wilton",
+    "name": "St. John the Baptist",
+    "town": "Wilton",
+    "region": "Tomah and Sparta",
+    "address": "504 Enderby St, Wilton, WI 54670",
+    "lat": 43.8141,
+    "lon": -90.5267,
+    "website": "https://diolc.org/parish/st-john-the-baptist-wilton/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "guardian-angels-st-joseph-church-black-river-falls",
+    "name": "Guardian Angels, St. Joseph Church",
+    "town": "Black River Falls",
+    "region": "Tomah and Sparta",
+    "address": "507 Main St, Black River Falls, WI 54615",
+    "lat": 44.295,
+    "lon": -90.8528,
+    "osm": ["node-2496897348"],
+    "website": "https://www.guardianangelscathparish.org/",
+    "source": "https://www.guardianangelscathparish.org/im-new-here",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "November–April"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "May–October"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "November–April"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "May–October"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.guardianangelscathparish.org/"
+  },
+  {
+    "id": "guardian-angels-st-kevin-church-melrose",
+    "name": "Guardian Angels, St. Kevin Church",
+    "town": "Melrose",
+    "region": "Tomah and Sparta",
+    "address": "813 N Washington St, Melrose, WI 54642",
+    "lat": 44.1364,
+    "lon": -90.9957,
+    "website": "https://www.guardianangelscathparish.org/",
+    "source": "https://www.guardianangelscathparish.org/im-new-here",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "May–October"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "November–April"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:40",
+        "note": "May–October"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:40",
+        "note": "November–April"
+      }
+    ],
+    "confessionSource": "https://www.guardianangelscathparish.org/"
+  },
+  {
+    "id": "st-patrick-mauston",
+    "name": "St. Patrick",
+    "town": "Mauston",
+    "region": "Mauston and Necedah",
+    "address": "401 Mansion St, Mauston, WI 53948",
+    "lat": 43.7968,
+    "lon": -90.0724,
+    "osm": ["node-2501299597"],
+    "website": "https://stpatricksmauston.com/",
+    "source": "https://stpatricksmauston.com/parish/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      }
+    ],
+    "confessionNote": "also after the 5:00 PM Mass on Saturdays and the 10:00 AM Mass on Sundays"
+  },
+  {
+    "id": "st-paul-new-lisbon",
+    "name": "St. Paul",
+    "town": "New Lisbon",
+    "region": "Mauston and Necedah",
+    "address": "408 W River St, New Lisbon, WI 53950",
+    "lat": 43.8808,
+    "lon": -90.1703,
+    "osm": ["way-370362633"],
+    "website": "https://www.mjpcatholic.org/",
+    "source": "https://www.mjpcatholic.org/mass-times-and-confession",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-lyndon-station",
+    "name": "St. Mary",
+    "town": "Lyndon Station",
+    "region": "Mauston and Necedah",
+    "address": "117 N Juneau St, Lyndon Station, WI 53944",
+    "lat": 43.7111,
+    "lon": -89.8994,
+    "website": "https://stmaryparishlyndon.com/",
+    "source": "https://stmaryparishlyndon.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-necedah",
+    "name": "St. Francis of Assisi",
+    "town": "Necedah",
+    "region": "Mauston and Necedah",
+    "address": "2001 S Main St, Necedah, WI 54646",
+    "lat": 43.9974,
+    "lon": -90.0739,
+    "osm": ["way-413228844"],
+    "website": "https://saintfrancisnecedah.org/",
+    "source": "https://saintfrancisnecedah.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "also 30 minutes before every Mass except the 8:45 AM on Sundays"
+  },
+  {
+    "id": "our-lady-of-the-lake-castle-rock-lake",
+    "name": "Our Lady of the Lake",
+    "town": "Castle Rock Lake",
+    "region": "Mauston and Necedah",
+    "address": "6865 Evergreen St, Mauston, WI 53948",
+    "lat": 43.8923,
+    "lon": -89.986,
+    "website": "https://saintfrancisnecedah.org/",
+    "source": "https://saintfrancisnecedah.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass"
+  },
+  {
+    "id": "st-joseph-friendship",
+    "name": "St. Joseph",
+    "town": "Friendship",
+    "region": "Mauston and Necedah",
+    "address": "807 W Lake St, Friendship, WI 53934",
+    "lat": 43.973,
+    "lon": -89.8265,
+    "osm": ["way-182236501"],
+    "website": "https://stjoseph-friendship.org/",
+    "source": "https://stjoseph-friendship.org/mass-time-information/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "from mid-May to mid-September"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "1st/3rd of the month"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "from mid-September to mid-May"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true,
+        "note": "from mid-May to mid-September"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "before Mass"
+  },
+  {
+    "id": "st-patrick-elroy",
+    "name": "St. Patrick",
+    "town": "Elroy",
+    "region": "Mauston and Necedah",
+    "address": "110 Spring St, Elroy, WI 53929",
+    "lat": 43.7368,
+    "lon": -90.2693,
+    "website": "https://diolc.org/parish/st-patrick-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-jerome-wonewoc",
+    "name": "St. Jerome",
+    "town": "Wonewoc",
+    "region": "Mauston and Necedah",
+    "address": "528 Center St, Wonewoc, WI 53968",
+    "lat": 43.6586,
+    "lon": -90.2223,
+    "osm": ["way-423601396"],
+    "website": "https://stjeromewonewoc.org/",
+    "source": "https://stjeromewonewoc.org/home",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:15",
+        "vigil": false,
+        "note": "except the second Wednesday"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "second Wednesday"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ],
+    "note": "the parish changed some Mass times in December: check its latest bulletin"
+  },
+  {
+    "id": "st-aloysius-hillsboro-wi",
+    "name": "St. Aloysius",
+    "town": "Hillsboro, WI",
+    "region": "Mauston and Necedah",
+    "address": "545 Prairie Ave, Hillsboro, WI 54634",
+    "lat": 43.6492,
+    "lon": -90.3434,
+    "website": "https://stjeromewonewoc.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-anthony-de-padua-cazenovia",
+    "name": "St. Anthony de Padua",
+    "town": "Cazenovia",
+    "region": "Mauston and Necedah",
+    "address": "32505 County Highway V, Cazenovia, WI 53924",
+    "lat": 43.5257,
+    "lon": -90.2206,
+    "website": "https://diolc.org/parish/st-anthony-de-padua-parish-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "annunciation-of-the-blessed-virgin-mary-viroqua",
+    "name": "Annunciation of the Blessed Virgin Mary",
+    "town": "Viroqua",
+    "region": "Viroqua and Richland Center",
+    "address": "400 Congress Ave, Viroqua, WI 54665",
+    "lat": 43.5592,
+    "lon": -90.8979,
+    "website": "https://stmaryviroqua.org/",
+    "source": "https://stmaryviroqua.org/mass/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:45",
+        "end": "18:15"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-gays-mills",
+    "name": "St. Mary",
+    "town": "Gays Mills",
+    "region": "Viroqua and Richland Center",
+    "address": "115 School St, Gays Mills, WI 54631",
+    "lat": 43.3145,
+    "lon": -90.845,
+    "website": "https://www.catholicchurchesofncc.com/",
+    "source": "https://www.catholicchurchesofncc.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass"
+  },
+  {
+    "id": "st-philip-rolling-ground",
+    "name": "St. Philip",
+    "town": "Rolling Ground",
+    "region": "Viroqua and Richland Center",
+    "address": "42678 Church Rd, Soldiers Grove, WI 54655",
+    "lat": 43.3283,
+    "lon": -90.72,
+    "website": "https://www.catholicchurchesofncc.com/",
+    "source": "https://www.catholicchurchesofncc.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass"
+  },
+  {
+    "id": "st-patrick-seneca-wi",
+    "name": "St. Patrick",
+    "town": "Seneca, WI",
+    "region": "Viroqua and Richland Center",
+    "address": "21140 State Highway 27, Eastman, WI 54626",
+    "lat": 43.2605,
+    "lon": -90.9635,
+    "website": "https://www.catholicchurchesofncc.com/",
+    "source": "https://www.catholicchurchesofncc.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass"
+  },
+  {
+    "id": "st-wenceslaus-eastman",
+    "name": "St. Wenceslaus",
+    "town": "Eastman",
+    "region": "Viroqua and Richland Center",
+    "address": "57975 Baer Ct, Eastman, WI 54626",
+    "lat": 43.1593,
+    "lon": -91.0225,
+    "website": "https://www.sacredheart-stwenceslaus.org/",
+    "source": "https://www.sacredheart-stwenceslaus.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-of-jesus-wauzeka",
+    "name": "Sacred Heart of Jesus",
+    "town": "Wauzeka",
+    "region": "Viroqua and Richland Center",
+    "address": "711 E Main St, Wauzeka, WI 53826",
+    "lat": 43.0869,
+    "lon": -90.877,
+    "osm": ["node-2503354411"],
+    "website": "https://www.sacredheart-stwenceslaus.org/",
+    "source": "https://www.sacredheart-stwenceslaus.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-st-gabriel-church-prairie-du-chien",
+    "name": "Holy Family, St. Gabriel Church",
+    "town": "Prairie du Chien",
+    "region": "Viroqua and Richland Center",
+    "address": "506 N Beaumont Rd, Prairie du Chien, WI 53821",
+    "lat": 43.0584,
+    "lon": -91.1461,
+    "osm": ["node-2398931792"],
+    "website": "https://prairiecatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-st-john-nepomucene-church-prairie-du-chien",
+    "name": "Holy Family, St. John Nepomucene Church",
+    "town": "Prairie du Chien",
+    "region": "Viroqua and Richland Center",
+    "address": "710 S Wacouta Ave, Prairie du Chien, WI 53821",
+    "lat": 43.0442,
+    "lon": -91.1445,
+    "osm": ["node-2398931793"],
+    "website": "https://prairiecatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-assumption-richland-center",
+    "name": "St. Mary of the Assumption",
+    "town": "Richland Center",
+    "region": "Viroqua and Richland Center",
+    "address": "160 W 4th St, Richland Center, WI 53581",
+    "lat": 43.3413,
+    "lon": -90.3862,
+    "osm": ["way-290670692"],
+    "website": "https://stmarysrc.com/",
+    "source": "https://stmarysrc.com/parish/info-and-announcements",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "nativity-of-the-blessed-virgin-mary-keyesville",
+    "name": "Nativity of the Blessed Virgin Mary",
+    "town": "Keyesville",
+    "region": "Viroqua and Richland Center",
+    "address": "32605 Durst Ln, Richland Center, WI 53581",
+    "lat": 43.3394,
+    "lon": -90.221,
+    "website": "https://diolc.org/parish/nativity-of-the-blessed-virgin-mary-parish-3/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-lone-rock",
+    "name": "Sacred Heart",
+    "town": "Lone Rock",
+    "region": "Viroqua and Richland Center",
+    "address": "417 S Oak St, Lone Rock, WI 53556",
+    "lat": 43.1797,
+    "lon": -90.198,
+    "website": "https://diolc.org/parish/sacred-heart-parish-5/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-family-arcadia",
+    "name": "Holy Family",
+    "town": "Arcadia",
+    "region": "Arcadia and Galesville",
+    "address": "223 Maple St, Arcadia, WI 54612",
+    "lat": 44.2492,
+    "lon": -91.4934,
+    "osm": ["node-2085363698"],
+    "website": "https://www.holyfam.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-peter-and-paul-independence-wi",
+    "name": "SS. Peter and Paul",
+    "town": "Independence, WI",
+    "region": "Arcadia and Galesville",
+    "address": "36028 Osseo Rd, Independence, WI 54747",
+    "lat": 44.3629,
+    "lon": -91.422,
+    "website": "https://www.ssppwi.org/",
+    "source": "https://www.ssppwi.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-apostle-whitehall-wi",
+    "name": "St. John the Apostle",
+    "town": "Whitehall, WI",
+    "region": "Arcadia and Galesville",
+    "address": "35900 Lee St, Whitehall, WI 54773",
+    "lat": 44.3618,
+    "lon": -91.3089,
+    "website": "https://www.ssppwi.org/",
+    "source": "https://www.ssppwi.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ansgar-blair",
+    "name": "St. Ansgar",
+    "town": "Blair",
+    "region": "Arcadia and Galesville",
+    "address": "607 E Olson St, Blair, WI 54616",
+    "lat": 44.2928,
+    "lon": -91.2241,
+    "website": "https://saintbartholomew.net/ettrick-blair/",
+    "source": "https://saintbartholomew.net/ettrick-blair/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "the parish calls this schedule temporary: check its latest bulletin"
+  },
+  {
+    "id": "st-bridget-ettrick",
+    "name": "St. Bridget",
+    "town": "Ettrick",
+    "region": "Arcadia and Galesville",
+    "address": "22650 Washington St, Ettrick, WI 54627",
+    "lat": 44.1667,
+    "lon": -91.2671,
+    "website": "https://saintbartholomew.net/ettrick-blair/",
+    "source": "https://saintbartholomew.net/ettrick-blair/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "the parish calls this schedule temporary: check its latest bulletin"
+  },
+  {
+    "id": "st-mary-galesville",
+    "name": "St. Mary",
+    "town": "Galesville",
+    "region": "Arcadia and Galesville",
+    "address": "20344 W Ridge Ave, Galesville, WI 54630",
+    "lat": 44.0837,
+    "lon": -91.3586,
+    "website": "https://saintbartholomew.net/",
+    "source": "https://saintbartholomew.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bartholomew-trempealeau",
+    "name": "St. Bartholomew",
+    "town": "Trempealeau",
+    "region": "Arcadia and Galesville",
+    "address": "11646 South St, Trempealeau, WI 54661",
+    "lat": 44.008,
+    "lon": -91.4392,
+    "website": "https://saintbartholomew.net/",
+    "source": "https://saintbartholomew.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "most-sacred-heart-pine-creek",
+    "name": "Most Sacred Heart",
+    "town": "Pine Creek",
+    "region": "Arcadia and Galesville",
+    "address": "N20555 County Road G, Dodge, WI 54625",
+    "lat": 44.1346,
+    "lon": -91.5213,
+    "website": "https://sacredheartpc.wixsite.com/sacredheartpc",
+    "source": "https://sacredheartpc.wixsite.com/sacredheartpc",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-fountain-city",
+    "name": "Immaculate Conception",
+    "town": "Fountain City",
+    "region": "Arcadia and Galesville",
+    "address": "2 N Hill St, Fountain City, WI 54629",
+    "lat": 44.1317,
+    "lon": -91.7161,
+    "osm": ["way-292575269"],
+    "website": "http://tresecclesiae.org/",
+    "source": "http://tresecclesiae.org/immaculate-conception",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface-waumandee",
+    "name": "St. Boniface",
+    "town": "Waumandee",
+    "region": "Arcadia and Galesville",
+    "address": "S2022 County Road U, Waumandee, WI 54622",
+    "lat": 44.3018,
+    "lon": -91.7069,
+    "website": "http://tresecclesiae.org/",
+    "source": "http://tresecclesiae.org/saint-boniface",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-lawrence-alma-wi",
+    "name": "St. Lawrence",
+    "town": "Alma, WI",
+    "region": "Arcadia and Galesville",
+    "address": "206 S 2nd St, Alma, WI 54610",
+    "lat": 44.3217,
+    "lon": -91.9144,
+    "website": "http://tresecclesiae.org/",
+    "source": "http://tresecclesiae.org/saint-lawrence",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-alma-center",
+    "name": "Immaculate Conception",
+    "town": "Alma Center",
+    "region": "Arcadia and Galesville",
+    "address": "341 W Main St, Alma Center, WI 54611",
+    "lat": 44.4368,
+    "lon": -90.9181,
+    "osm": ["node-2496878896"],
+    "website": "https://www.catholic-parishes-of-almacenter-fairchild.org/",
+    "source": "https://www.catholic-parishes-of-almacenter-fairchild.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:10"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:20"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-fairview-wi",
+    "name": "St. Joseph",
+    "town": "Fairview, WI",
+    "region": "Arcadia and Galesville",
+    "address": "N13740 Fairview Rd, Fairchild, WI 54741",
+    "lat": 44.5708,
+    "lon": -90.9233,
+    "website": "https://www.catholic-parishes-of-almacenter-fairchild.org/",
+    "source": "https://www.catholic-parishes-of-almacenter-fairchild.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "09:00",
+        "end": "09:20"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-eau-claire",
+    "name": "Immaculate Conception",
+    "town": "Eau Claire",
+    "region": "Eau Claire and Menomonie",
+    "address": "1712 Highland Ave, Eau Claire, WI 54701",
+    "lat": 44.8077,
+    "lon": -91.4763,
+    "osm": ["way-370265837"],
+    "website": "https://www.ic-ec.us/",
+    "source": "https://www.ic-ec.us/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-of-jesus-eau-claire",
+    "name": "Sacred Heart of Jesus",
+    "town": "Eau Claire",
+    "region": "Eau Claire and Menomonie",
+    "address": "416 N Dewey St, Eau Claire, WI 54703",
+    "lat": 44.8176,
+    "lon": -91.4993,
+    "website": "https://www.shspec.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-eau-claire",
+    "name": "St. Patrick",
+    "town": "Eau Claire",
+    "region": "Eau Claire and Menomonie",
+    "address": "316 Fulton St, Eau Claire, WI 54703",
+    "lat": 44.8108,
+    "lon": -91.5088,
+    "website": "https://www.shspec.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-the-greater-eau-claire",
+    "name": "St. James the Greater",
+    "town": "Eau Claire",
+    "region": "Eau Claire and Menomonie",
+    "address": "2502 11th St, Eau Claire, WI 54703",
+    "lat": 44.8241,
+    "lon": -91.5247,
+    "website": "https://stjameseauclaire.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-olaf-eau-claire",
+    "name": "St. Olaf",
+    "town": "Eau Claire",
+    "region": "Eau Claire and Menomonie",
+    "address": "3220 Monroe St, Eau Claire, WI 54703",
+    "lat": 44.8547,
+    "lon": -91.4731,
+    "website": "https://www.saintolafparish.org/",
+    "source": "https://www.saintolafparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "newman-parish-eau-claire",
+    "name": "Newman Parish",
+    "town": "Eau Claire",
+    "region": "Eau Claire and Menomonie",
+    "address": "110 Garfield Ave, Eau Claire, WI 54701",
+    "lat": 44.7991,
+    "lon": -91.5025,
+    "website": "https://www.newmanec.com/",
+    "source": "https://www.newmanec.com/schedule",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "18:30",
+        "end": "19:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "also 45 minutes before daily Mass"
+  },
+  {
+    "id": "st-mary-altoona-wi",
+    "name": "St. Mary",
+    "town": "Altoona, WI",
+    "region": "Eau Claire and Menomonie",
+    "address": "1812 Lynn Ave, Altoona, WI 54720",
+    "lat": 44.8064,
+    "lon": -91.4391,
+    "website": "https://smsrwi.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-raymond-of-penafort-fall-creek",
+    "name": "St. Raymond of Peñafort",
+    "town": "Fall Creek",
+    "region": "Eau Claire and Menomonie",
+    "address": "E10455 Mallard Rd, Fall Creek, WI 54742",
+    "lat": 44.6788,
+    "lon": -91.3219,
+    "osm": ["node-2502378036"],
+    "website": "https://smsrwi.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-elk-mound",
+    "name": "St. Joseph",
+    "town": "Elk Mound",
+    "region": "Eau Claire and Menomonie",
+    "address": "417 W Menomonie St, Elk Mound, WI 54739",
+    "lat": 44.8753,
+    "lon": -91.6982,
+    "osm": ["way-1384224543"],
+    "website": "https://diolc.org/parish/st-joseph-parish-4/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-rock-falls-wi",
+    "name": "St. Joseph",
+    "town": "Rock Falls, WI",
+    "region": "Eau Claire and Menomonie",
+    "address": "E9265 State Road 85, Mondovi, WI 54755",
+    "lat": 44.7188,
+    "lon": -91.6921,
+    "osm": ["way-1500130521"],
+    "website": "https://diolc.org/parish/st-joseph-parish-10/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-menomonie",
+    "name": "St. Joseph",
+    "town": "Menomonie",
+    "region": "Eau Claire and Menomonie",
+    "address": "921 Wilson Ave, Menomonie, WI 54751",
+    "lat": 44.8759,
+    "lon": -91.9187,
+    "osm": ["way-722496493"],
+    "website": "https://www.menomoniecatholic.org/",
+    "source": "https://www.menomoniecatholic.org/mass-schedule",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "when UW–Stout is in session"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "17:15",
+        "note": "when UW–Stout is in session"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-boyceville",
+    "name": "St. Luke",
+    "town": "Boyceville",
+    "region": "Eau Claire and Menomonie",
+    "address": "919 Center St, Boyceville, WI 54725",
+    "lat": 45.0414,
+    "lon": -92.0402,
+    "osm": ["way-1468142067"],
+    "website": "https://www.saintlukebv.org/",
+    "source": "https://www.saintlukebv.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "May–December"
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "January–April"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:20",
+        "note": "May–December"
+      }
+    ]
+  },
+  {
+    "id": "holy-ghost-chippewa-falls",
+    "name": "Holy Ghost",
+    "town": "Chippewa Falls",
+    "region": "Chippewa Falls and Stanley",
+    "address": "412 S Main St, Chippewa Falls, WI 54729",
+    "lat": 44.9232,
+    "lon": -91.3902,
+    "website": "https://www.ourladyofthefalls.org/",
+    "source": "https://www.ourladyofthefalls.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      }
+    ],
+    "confessionSource": "https://www.ourladyofthefalls.org/confession-times"
+  },
+  {
+    "id": "notre-dame-chippewa-falls",
+    "name": "Notre Dame",
+    "town": "Chippewa Falls",
+    "region": "Chippewa Falls and Stanley",
+    "address": "117 Allen St, Chippewa Falls, WI 54729",
+    "lat": 44.9358,
+    "lon": -91.3869,
+    "osm": ["node-2498047070"],
+    "website": "https://www.ourladyofthefalls.org/",
+    "source": "https://www.ourladyofthefalls.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "18:15",
+        "end": "18:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:15",
+        "end": "06:35"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:15",
+        "end": "06:35"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.ourladyofthefalls.org/confession-times"
+  },
+  {
+    "id": "st-charles-borromeo-chippewa-falls",
+    "name": "St. Charles Borromeo",
+    "town": "Chippewa Falls",
+    "region": "Chippewa Falls and Stanley",
+    "address": "810 Pearl St, Chippewa Falls, WI 54729",
+    "lat": 44.9383,
+    "lon": -91.4034,
+    "osm": ["way-717282680"],
+    "website": "https://www.ourladyofthefalls.org/",
+    "source": "https://www.ourladyofthefalls.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://www.ourladyofthefalls.org/confession-times"
+  },
+  {
+    "id": "st-peter-the-apostle-tilden",
+    "name": "St. Peter the Apostle",
+    "town": "Tilden",
+    "region": "Chippewa Falls and Stanley",
+    "address": "11358 County Highway Q, Chippewa Falls, WI 54729",
+    "lat": 45.0057,
+    "lon": -91.4381,
+    "website": "https://www.ourladyofthefalls.org/",
+    "source": "https://www.ourladyofthefalls.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:45",
+        "end": "08:05"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:20"
+      }
+    ],
+    "confessionSource": "https://www.ourladyofthefalls.org/confession-times"
+  },
+  {
+    "id": "st-bridget-springfield-wi",
+    "name": "St. Bridget",
+    "town": "Springfield, WI",
+    "region": "Chippewa Falls and Stanley",
+    "address": "2801 N 110th Ave, Chippewa Falls, WI 54729",
+    "lat": 44.8509,
+    "lon": -91.3063,
+    "website": "https://www.ourladyofthefalls.org/",
+    "source": "https://www.ourladyofthefalls.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-jim-falls",
+    "name": "Sacred Heart",
+    "town": "Jim Falls",
+    "region": "Chippewa Falls and Stanley",
+    "address": "13989 195th St, Jim Falls, WI 54748",
+    "lat": 45.0456,
+    "lon": -91.2746,
+    "website": "https://diolc.org/parish/sacred-heart-parish-4/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-cross-cornell",
+    "name": "Holy Cross",
+    "town": "Cornell",
+    "region": "Chippewa Falls and Stanley",
+    "address": "107 S 8th St, Cornell, WI 54732",
+    "lat": 45.1673,
+    "lon": -91.1415,
+    "website": "https://diolc.org/parish/holy-cross-cornell/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthony-drywood",
+    "name": "St. Anthony",
+    "town": "Drywood",
+    "region": "Chippewa Falls and Stanley",
+    "address": "13981 250th St, Cadott, WI 54727",
+    "lat": 45.0453,
+    "lon": -91.1682,
+    "website": "https://diolc.org/parish/st-anthony-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-bloomer",
+    "name": "St. Paul",
+    "town": "Bloomer",
+    "region": "Chippewa Falls and Stanley",
+    "address": "1222 Main St, Bloomer, WI 54724",
+    "lat": 45.1042,
+    "lon": -91.4887,
+    "website": "https://stpaulsbloomer.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-john-the-baptist-cooks-valley",
+    "name": "St. John the Baptist",
+    "town": "Cooks Valley",
+    "region": "Chippewa Falls and Stanley",
+    "address": "4540 State Highway 40, Bloomer, WI 54724",
+    "lat": 45.0377,
+    "lon": -91.5793,
+    "website": "http://stjohns.bloomertel.net/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "all-saints-holy-family-church-stanley-wi",
+    "name": "All Saints, Holy Family Church",
+    "town": "Stanley, WI",
+    "region": "Chippewa Falls and Stanley",
+    "address": "226 E 3rd Ave, Stanley, WI 54768",
+    "lat": 44.9615,
+    "lon": -90.9345,
+    "website": "https://allsaintscathcom.com/",
+    "source": "https://allsaintscathcom.com/about/mass-confession-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-st-rose-of-lima-church-cadott",
+    "name": "All Saints, St. Rose of Lima Church",
+    "town": "Cadott",
+    "region": "Chippewa Falls and Stanley",
+    "address": "415 N Maple St, Cadott, WI 54727",
+    "lat": 44.9494,
+    "lon": -91.1519,
+    "website": "https://allsaintscathcom.com/",
+    "source": "https://allsaintscathcom.com/about/mass-confession-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:30"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-st-joseph-church-boyd",
+    "name": "All Saints, St. Joseph Church",
+    "town": "Boyd",
+    "region": "Chippewa Falls and Stanley",
+    "address": "719 E Patten St, Boyd, WI 54726",
+    "lat": 44.9501,
+    "lon": -91.0369,
+    "website": "https://allsaintscathcom.com/",
+    "source": "https://allsaintscathcom.com/about/mass-confession-times/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:30"
+      }
+    ]
+  },
+  {
+    "id": "st-bernard-st-hedwig-thorp",
+    "name": "St. Bernard–St. Hedwig",
+    "town": "Thorp",
+    "region": "Chippewa Falls and Stanley",
+    "address": "109 N Church St, Thorp, WI 54771",
+    "lat": 44.9607,
+    "lon": -90.8087,
+    "osm": ["node-2503255648"],
+    "website": "http://stbernardsthedwig.org/",
+    "source": "http://stbernardsthedwig.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-rosary-owen",
+    "name": "Holy Rosary",
+    "town": "Owen",
+    "region": "Chippewa Falls and Stanley",
+    "address": "415 W 3rd St, Owen, WI 54460",
+    "lat": 44.9481,
+    "lon": -90.5703,
+    "website": "http://stbernardsthedwig.org/",
+    "source": "http://stbernardsthedwig.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-marys-assumption-durand-wi",
+    "name": "St. Mary’s Assumption",
+    "town": "Durand, WI",
+    "region": "Durand and Ellsworth",
+    "address": "911 W Prospect St, Durand, WI 54736",
+    "lat": 44.622,
+    "lon": -91.9723,
+    "osm": ["way-106130972"],
+    "website": "https://www.catholictriparish.org/",
+    "source": "https://www.catholictriparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00"
+      }
+    ],
+    "confessionNote": "also 30 minutes before each weekend Mass"
+  },
+  {
+    "id": "sacred-heart-of-jesus-mondovi",
+    "name": "Sacred Heart of Jesus",
+    "town": "Mondovi",
+    "region": "Durand and Ellsworth",
+    "address": "453 W Hudson St, Mondovi, WI 54755",
+    "lat": 44.5666,
+    "lon": -91.6766,
+    "website": "https://www.catholictriparish.org/",
+    "source": "https://www.catholictriparish.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass"
+  },
+  {
+    "id": "holy-rosary-lima-wi",
+    "name": "Holy Rosary",
+    "town": "Lima, WI",
+    "region": "Durand and Ellsworth",
+    "address": "N6235 County Road V, Durand, WI 54736",
+    "lat": 44.635,
+    "lon": -91.8729,
+    "website": "https://www.catholictriparish.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-henry-eau-galle",
+    "name": "St. Henry",
+    "town": "Eau Galle",
+    "region": "Durand and Ellsworth",
+    "address": "N460 County Road D, Eau Galle, WI 54737",
+    "lat": 44.6971,
+    "lon": -92.0203,
+    "osm": ["way-685029144"],
+    "website": "https://diolc.org/parish/st-henry-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-arkansaw",
+    "name": "St. Joseph",
+    "town": "Arkansaw",
+    "region": "Durand and Ellsworth",
+    "address": "W7805 County Road Z, Arkansaw, WI 54721",
+    "lat": 44.6547,
+    "lon": -92.0443,
+    "website": "https://diolc.org/parish/st-joseph-parish-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-plum-city",
+    "name": "St. John the Baptist",
+    "town": "Plum City",
+    "region": "Durand and Ellsworth",
+    "address": "212 Church Rd, Plum City, WI 54761",
+    "lat": 44.6282,
+    "lon": -92.1927,
+    "website": "https://diolc.org/parish/st-john-the-baptist-parish-5/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-elmwood-wi",
+    "name": "Sacred Heart",
+    "town": "Elmwood, WI",
+    "region": "Durand and Ellsworth",
+    "address": "106 W Wilson Ave, Elmwood, WI 54740",
+    "lat": 44.7787,
+    "lon": -92.1468,
+    "website": "https://www.svecatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-spring-valley-wi",
+    "name": "Sacred Heart",
+    "town": "Spring Valley, WI",
+    "region": "Durand and Ellsworth",
+    "address": "S105 Sabin Ave, Spring Valley, WI 54767",
+    "lat": 44.8469,
+    "lon": -92.237,
+    "osm": ["way-678013991"],
+    "website": "https://www.svecatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-ellsworth",
+    "name": "St. Francis of Assisi",
+    "town": "Ellsworth",
+    "region": "Durand and Ellsworth",
+    "address": "231 W Woodworth St, Ellsworth, WI 54011",
+    "lat": 44.7284,
+    "lon": -92.4804,
+    "website": "https://www.stfrancisellsworth.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "nativity-of-the-blessed-virgin-mary-big-river",
+    "name": "Nativity of the Blessed Virgin Mary",
+    "town": "Big River",
+    "region": "Durand and Ellsworth",
+    "address": "W10137 570th Ave, River Falls, WI 54022",
+    "lat": 44.7465,
+    "lon": -92.6408,
+    "website": "https://www.stmarysbigriver.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-prescott",
+    "name": "St. Joseph",
+    "town": "Prescott",
+    "region": "Durand and Ellsworth",
+    "address": "269 Dakota St, Prescott, WI 54021",
+    "lat": 44.747,
+    "lon": -92.7982,
+    "osm": ["node-2502357897"],
+    "website": "https://www.stjosephprescott.com/",
+    "source": "https://www.stjosephprescott.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-peace-marshfield",
+    "name": "Our Lady of Peace",
+    "town": "Marshfield",
+    "region": "Marshfield and Neillsville",
+    "address": "1414 W 5th St, Marshfield, WI 54449",
+    "lat": 44.6657,
+    "lon": -90.1944,
+    "osm": ["way-375020139"],
+    "website": "https://www.marshfieldparishes.org/",
+    "source": "https://www.marshfieldparishes.org/mass-schedule",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-of-jesus-marshfield",
+    "name": "Sacred Heart of Jesus",
+    "town": "Marshfield",
+    "region": "Marshfield and Neillsville",
+    "address": "112 E 11th St, Marshfield, WI 54449",
+    "lat": 44.658,
+    "lon": -90.1794,
+    "website": "https://www.marshfieldparishes.org/",
+    "source": "https://www.marshfieldparishes.org/mass-schedule",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "except the first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "note": "first Friday"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-marshfield",
+    "name": "St. John the Baptist",
+    "town": "Marshfield",
+    "region": "Marshfield and Neillsville",
+    "address": "201 W Blodgett St, Marshfield, WI 54449",
+    "lat": 44.6702,
+    "lon": -90.1731,
+    "website": "https://stjohnsmarshfield.org/",
+    "source": "https://stjohnsmarshfield.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "06:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "06:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:15"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "note": "third Friday"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-spencer-wi",
+    "name": "Christ the King",
+    "town": "Spencer, WI",
+    "region": "Marshfield and Neillsville",
+    "address": "208 S LaSalle St, Spencer, WI 54479",
+    "lat": 44.7564,
+    "lon": -90.2995,
+    "website": "https://www.ctkspencer.net/",
+    "source": "https://www.ctkspencer.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "09:15",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "corpus-christi-bakerville",
+    "name": "Corpus Christi",
+    "town": "Bakerville",
+    "region": "Marshfield and Neillsville",
+    "address": "10075 County Highway BB, Marshfield, WI 54449",
+    "lat": 44.6268,
+    "lon": -90.2172,
+    "website": "https://www.ctkspencer.net/",
+    "source": "https://www.ctkspencer.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-hewitt",
+    "name": "St. Michael",
+    "town": "Hewitt",
+    "region": "Marshfield and Neillsville",
+    "address": "11100 Main St, Hewitt, WI 54441",
+    "lat": 44.6474,
+    "lon": -90.0992,
+    "osm": ["node-2500242337"],
+    "website": "https://diolc.org/parish/st-michael-hewitt/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "nativity-of-the-blessed-virgin-mary-auburndale",
+    "name": "Nativity of the Blessed Virgin Mary",
+    "town": "Auburndale",
+    "region": "Marshfield and Neillsville",
+    "address": "5856 Main St, Auburndale, WI 54412",
+    "lat": 44.6281,
+    "lon": -90.0129,
+    "osm": ["node-610179708"],
+    "website": "https://diolc.org/parish/nativity-of-the-blessed-virgin-mary-auburndale/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-kilian-blenker",
+    "name": "St. Kilian",
+    "town": "Blenker",
+    "region": "Marshfield and Neillsville",
+    "address": "3872 County Road P, Blenker, WI 54415",
+    "lat": 44.6133,
+    "lon": -89.9145,
+    "osm": ["node-2496901715"],
+    "website": "https://diolc.org/parish/st-kilian-blenker/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-stratford",
+    "name": "St. Joseph",
+    "town": "Stratford",
+    "region": "Marshfield and Neillsville",
+    "address": "119200 Larch St, Stratford, WI 54484",
+    "lat": 44.804,
+    "lon": -90.0741,
+    "website": "https://www.stjosephstratford.org/",
+    "source": "https://www.stjosephstratford.org/contact-location/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "09:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-rozellville",
+    "name": "St. Andrew",
+    "town": "Rozellville",
+    "region": "Marshfield and Neillsville",
+    "address": "122726 County Road C, Stratford, WI 54484",
+    "lat": 44.7431,
+    "lon": -90.0282,
+    "website": "https://www.stjosephstratford.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-mary-neillsville",
+    "name": "St. Mary",
+    "town": "Neillsville",
+    "region": "Marshfield and Neillsville",
+    "address": "1813 Black River Rd, Neillsville, WI 54456",
+    "lat": 44.5681,
+    "lon": -90.5913,
+    "website": "https://stmaryneillsville.weebly.com/",
+    "source": "https://stmaryneillsville.weebly.com/mass-times-info.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "except the first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "17:50",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-de-padua-loyal",
+    "name": "St. Anthony de Padua",
+    "town": "Loyal",
+    "region": "Marshfield and Neillsville",
+    "address": "407 N Division St, Loyal, WI 54446",
+    "lat": 44.7393,
+    "lon": -90.4974,
+    "website": "https://stanthonyloyal.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-help-of-christians-greenwood-wi",
+    "name": "St. Mary Help of Christians",
+    "town": "Greenwood, WI",
+    "region": "Marshfield and Neillsville",
+    "address": "121 N Main St, Greenwood, WI 54437",
+    "lat": 44.7673,
+    "lon": -90.5982,
+    "website": "https://stanthonyloyal.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-willard-wi",
+    "name": "Holy Family",
+    "town": "Willard, WI",
+    "region": "Marshfield and Neillsville",
+    "address": "W8170 Main St, Willard, WI 54493",
+    "lat": 44.7342,
+    "lon": -90.7232,
+    "website": "https://stanthonyloyal.org/holy-family-parish",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-help-of-christians-colby",
+    "name": "St. Mary Help of Christians",
+    "town": "Colby",
+    "region": "Marshfield and Neillsville",
+    "address": "205 S 2nd St, Colby, WI 54421",
+    "lat": 44.9079,
+    "lon": -90.3179,
+    "website": "https://stmarycolby.org/",
+    "source": "https://stmarycolby.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:20",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:20",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:20",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-bernard-abbotsford",
+    "name": "St. Bernard",
+    "town": "Abbotsford",
+    "region": "Marshfield and Neillsville",
+    "address": "101 W Cedar St, Abbotsford, WI 54405",
+    "lat": 44.9501,
+    "lon": -90.3226,
+    "website": "https://www.abbydore.org/",
+    "source": "https://www.abbydore.org/?page_id=21",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-louis-dorchester",
+    "name": "St. Louis",
+    "town": "Dorchester",
+    "region": "Marshfield and Neillsville",
+    "address": "335 W Business County Road A, Dorchester, WI 54425",
+    "lat": 45.0035,
+    "lon": -90.3345,
+    "website": "https://www.abbydore.org/",
+    "source": "https://www.abbydore.org/?page_id=21",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-wausau",
+    "name": "St. Michael",
+    "town": "Wausau",
+    "region": "Wausau and Mosinee",
+    "address": "611 Stark St, Wausau, WI 54403",
+    "lat": 44.9678,
+    "lon": -89.6222,
+    "osm": ["way-664860708"],
+    "website": "https://eastsideparishes.org/wausau/",
+    "source": "https://eastsideparishes.org/wausau/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "church-of-the-resurrection-wausau",
+    "name": "Church of the Resurrection",
+    "town": "Wausau",
+    "region": "Wausau and Mosinee",
+    "address": "621 N 2nd St, Wausau, WI 54403",
+    "lat": 44.9618,
+    "lon": -89.6286,
+    "osm": ["way-629072399"],
+    "website": "https://eastsideparishes.org/wausau/",
+    "source": "https://eastsideparishes.org/wausau/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anne-wausau",
+    "name": "St. Anne",
+    "town": "Wausau",
+    "region": "Wausau and Mosinee",
+    "address": "700 W Bridge St, Wausau, WI 54401",
+    "lat": 44.9701,
+    "lon": -89.6433,
+    "website": "https://stanneswausau.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthew-wausau",
+    "name": "St. Matthew",
+    "town": "Wausau",
+    "region": "Wausau and Mosinee",
+    "address": "229 S 28th Ave, Wausau, WI 54401",
+    "lat": 44.961,
+    "lon": -89.6701,
+    "osm": ["way-666467740"],
+    "website": "https://www.stmatthewwausau.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-name-of-jesus-wausau",
+    "name": "Holy Name of Jesus",
+    "town": "Wausau",
+    "region": "Wausau and Mosinee",
+    "address": "1104 S 9th Ave, Wausau, WI 54401",
+    "lat": 44.9472,
+    "lon": -89.647,
+    "osm": ["way-671085831"],
+    "website": "https://holynamewausau.com/site/",
+    "source": "https://holynamewausau.com/site/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "mary-mother-of-good-help-wausau",
+    "name": "Mary, Mother of Good Help",
+    "town": "Wausau",
+    "region": "Wausau and Mosinee",
+    "address": "2221 Grand Ave, Wausau, WI 54403",
+    "lat": 44.9333,
+    "lon": -89.6157,
+    "website": "https://www.marymotherofgoodhelp.org/",
+    "source": "https://www.marymotherofgoodhelp.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-marys-oratory-wausau",
+    "name": "St. Mary’s Oratory",
+    "town": "Wausau",
+    "region": "Wausau and Mosinee",
+    "address": "325 Grand Ave, Wausau, WI 54403",
+    "lat": 44.9538,
+    "lon": -89.6231,
+    "osm": ["way-657076951"],
+    "website": "https://www.institute-christ-king.org/wausau-home",
+    "source": "https://www.institute-christ-king.org/wausau-home",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "note": "first Saturday"
+      }
+    ],
+    "confessionNote": "30 minutes before every Mass except the 7:00 AM on Sundays"
+  },
+  {
+    "id": "st-mark-rothschild",
+    "name": "St. Mark",
+    "town": "Rothschild",
+    "region": "Wausau and Mosinee",
+    "address": "602 Military Rd, Rothschild, WI 54474",
+    "lat": 44.8806,
+    "lon": -89.6163,
+    "osm": ["way-665450093"],
+    "website": "https://www.smproths.org/",
+    "source": "https://www.smproths.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:40"
+      },
+      {
+        "day": "Friday",
+        "start": "07:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-therese-schofield",
+    "name": "St. Therese",
+    "town": "Schofield",
+    "region": "Wausau and Mosinee",
+    "address": "113 W Kort St, Rothschild, WI 54474",
+    "lat": 44.9014,
+    "lon": -89.6155,
+    "osm": ["way-671840104"],
+    "website": "https://www.sttheresecc.org/",
+    "source": "https://www.sttheresecc.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-weston-wi",
+    "name": "St. Agnes",
+    "town": "Weston, WI",
+    "region": "Wausau and Mosinee",
+    "address": "6101 Zinser St, Weston, WI 54476",
+    "lat": 44.9016,
+    "lon": -89.5208,
+    "osm": ["way-800427803"],
+    "website": "https://www.stagnescatholicparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-mosinee",
+    "name": "St. Paul",
+    "town": "Mosinee",
+    "region": "Wausau and Mosinee",
+    "address": "603 4th St, Mosinee, WI 54455",
+    "lat": 44.7908,
+    "lon": -89.7071,
+    "osm": ["way-1316725394"],
+    "website": "https://www.stpaulmosinee.org/",
+    "source": "https://www.stpaulmosinee.org/page/schedules",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "09:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-knowlton",
+    "name": "St. Francis Xavier",
+    "town": "Knowlton",
+    "region": "Wausau and Mosinee",
+    "address": "150051 Mead Ln, Mosinee, WI 54455",
+    "lat": 44.7136,
+    "lon": -89.6817,
+    "website": "https://www.stfrancisxavier-knowlton.org/",
+    "source": "https://www.stfrancisxavier-knowlton.org/mass---confession-schedule",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-halder",
+    "name": "St. Patrick",
+    "town": "Halder",
+    "region": "Wausau and Mosinee",
+    "address": "136058 Halder Dr, Mosinee, WI 54455",
+    "lat": 44.7996,
+    "lon": -89.8586,
+    "website": "https://diolc.org/parish/st-patrick-halder/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-cassel",
+    "name": "Sacred Heart",
+    "town": "Cassel",
+    "region": "Wausau and Mosinee",
+    "address": "222761 County Road S, Marathon, WI 54448",
+    "lat": 44.8898,
+    "lon": -89.8851,
+    "website": "https://diolc.org/parish/sacred-heart-parish-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "nativity-of-the-blessed-virgin-mary-marathon",
+    "name": "Nativity of the Blessed Virgin Mary",
+    "town": "Marathon",
+    "region": "Wausau and Mosinee",
+    "address": "712 Market St, Marathon, WI 54448",
+    "lat": 44.9281,
+    "lon": -89.839,
+    "website": "https://stmarysmarathon.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-edgar",
+    "name": "St. John the Baptist",
+    "town": "Edgar",
+    "region": "Wausau and Mosinee",
+    "address": "103 N 4th Ave, Edgar, WI 54426",
+    "lat": 44.9235,
+    "lon": -89.9655,
+    "website": "https://edgarcatholic.org/stj/",
+    "source": "https://edgarcatholic.org/stj/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-poniatowski",
+    "name": "Holy Family",
+    "town": "Poniatowski",
+    "region": "Wausau and Mosinee",
+    "address": "125074 County Road U, Edgar, WI 54426",
+    "lat": 44.9932,
+    "lon": -89.9941,
+    "website": "https://edgarcatholic.org/hol/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-anthony-de-padua-athens-wi",
+    "name": "St. Anthony de Padua",
+    "town": "Athens, WI",
+    "region": "Wausau and Mosinee",
+    "address": "417 Caroline St, Athens, WI 54411",
+    "lat": 45.0326,
+    "lon": -90.0761,
+    "osm": ["way-657097747"],
+    "website": "https://www.stanthonyathens.com/",
+    "source": "https://www.stanthonyathens.com/mass-confession-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-milan-wi",
+    "name": "St. Thomas",
+    "town": "Milan, WI",
+    "region": "Wausau and Mosinee",
+    "address": "232451 Vilas St, Athens, WI 54411",
+    "lat": 44.9786,
+    "lon": -90.1788,
+    "website": "https://www.stanthonyathens.com/",
+    "source": "https://www.stanthonyathens.com/mass-confession-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-florian-hatley",
+    "name": "St. Florian",
+    "town": "Hatley",
+    "region": "Wausau and Mosinee",
+    "address": "500 Church Ln, Hatley, WI 54440",
+    "lat": 44.8826,
+    "lon": -89.3327,
+    "website": "https://www.stflos.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ladislaus-bevent",
+    "name": "St. Ladislaus",
+    "town": "Bevent",
+    "region": "Wausau and Mosinee",
+    "address": "173141 State Highway 153, Hatley, WI 54440",
+    "lat": 44.7703,
+    "lon": -89.3826,
+    "website": "https://stladislaus.weebly.com/",
+    "source": "https://stladislaus.weebly.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "January–June"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-galloway",
+    "name": "St. Joseph",
+    "town": "Galloway",
+    "region": "Wausau and Mosinee",
+    "address": "182590 County Road C, Wittenberg, WI 54499",
+    "lat": 44.7143,
+    "lon": -89.2719,
+    "website": "https://www.stjosephgalloway.com/",
+    "source": "https://www.stjosephgalloway.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:20"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-stevens-point",
+    "name": "Holy Spirit",
+    "town": "Stevens Point",
+    "region": "Stevens Point and Plover",
+    "address": "2151 Stanley St, Stevens Point, WI 54481",
+    "lat": 44.5274,
+    "lon": -89.5685,
+    "osm": ["way-907906684"],
+    "website": "https://www.holyspiritstevenspoint.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-stevens-point",
+    "name": "St. Joseph",
+    "town": "Stevens Point",
+    "region": "Stevens Point and Plover",
+    "address": "1709 Wyatt Ave, Stevens Point, WI 54481",
+    "lat": 44.5197,
+    "lon": -89.5724,
+    "osm": ["way-613131334"],
+    "website": "https://www.pointcatholicfaith.org/",
+    "source": "https://www.pointcatholicfaith.org/mass",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after the 10:30 AM Mass on Sundays"
+  },
+  {
+    "id": "st-stephen-stevens-point",
+    "name": "St. Stephen",
+    "town": "Stevens Point",
+    "region": "Stevens Point and Plover",
+    "address": "1401 Clark St, Stevens Point, WI 54481",
+    "lat": 44.5221,
+    "lon": -89.5784,
+    "osm": ["way-246371675"],
+    "website": "https://www.pointcatholicfaith.org/",
+    "source": "https://www.pointcatholicfaith.org/mass",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "after the 6:00 PM Mass on Saturdays"
+  },
+  {
+    "id": "st-peter-stevens-point",
+    "name": "St. Peter",
+    "town": "Stevens Point",
+    "region": "Stevens Point and Plover",
+    "address": "800 4th Ave, Stevens Point, WI 54481",
+    "lat": 44.5292,
+    "lon": -89.5862,
+    "osm": ["way-609352131"],
+    "website": "https://www.stpeter.us/",
+    "source": "https://www.stpeter.us/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-casimir-stevens-point",
+    "name": "St. Casimir",
+    "town": "Stevens Point",
+    "region": "Stevens Point and Plover",
+    "address": "203 Casimir Rd, Stevens Point, WI 54481",
+    "lat": 44.5694,
+    "lon": -89.6084,
+    "osm": ["way-220078193"],
+    "website": "https://www.stpeter.us/",
+    "source": "https://www.stpeter.us/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bronislava-plover",
+    "name": "St. Bronislava",
+    "town": "Plover",
+    "region": "Stevens Point and Plover",
+    "address": "3200 Plover Rd, Plover, WI 54467",
+    "lat": 44.4549,
+    "lon": -89.5557,
+    "osm": ["way-651647587"],
+    "website": "https://stbrons.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-immaculate-conception-torun",
+    "name": "St. Mary, Immaculate Conception",
+    "town": "Torun",
+    "region": "Stevens Point and Plover",
+    "address": "5589 Dewey Dr, Stevens Point, WI 54481",
+    "lat": 44.6137,
+    "lon": -89.5101,
+    "website": "https://www.toruncatholic.org/",
+    "source": "https://www.toruncatholic.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday of odd months"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-adalbert-rosholt",
+    "name": "St. Adalbert",
+    "town": "Rosholt",
+    "region": "Stevens Point and Plover",
+    "address": "3315 St. Adalberts Rd, Rosholt, WI 54473",
+    "lat": 44.6246,
+    "lon": -89.3242,
+    "osm": ["way-947213726"],
+    "website": "https://www.rosholtcatholic.org/",
+    "source": "https://www.rosholtcatholic.org/mass-times",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:15",
+        "end": "18:45"
+      }
+    ],
+    "confessionNote": "also after the 8:15 AM Mass on Fridays"
+  },
+  {
+    "id": "sacred-heart-polonia",
+    "name": "Sacred Heart",
+    "town": "Polonia",
+    "region": "Stevens Point and Plover",
+    "address": "7377 Church St, Custer, WI 54423",
+    "lat": 44.5691,
+    "lon": -89.4171,
+    "website": "https://diolc.org/parish/sacred-heart-parish-6/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-immaculate-conception-custer-wi",
+    "name": "St. Mary, Immaculate Conception",
+    "town": "Custer, WI",
+    "region": "Stevens Point and Plover",
+    "address": "7176 Esker Rd, Custer, WI 54423",
+    "lat": 44.5205,
+    "lon": -89.4275,
+    "website": "https://www.stmaryscuster.net/",
+    "source": "https://www.stmaryscuster.net/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-james-amherst-wi",
+    "name": "St. James",
+    "town": "Amherst, WI",
+    "region": "Stevens Point and Plover",
+    "address": "453 S Main St, Amherst, WI 54406",
+    "lat": 44.4466,
+    "lon": -89.2878,
+    "osm": ["way-659594980"],
+    "website": "https://www.sjsmmc.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-mary-of-mount-carmel-fancher",
+    "name": "St. Mary of Mount Carmel",
+    "town": "Fancher",
+    "region": "Stevens Point and Plover",
+    "address": "3995 County Road K, Amherst, WI 54406",
+    "lat": 44.472,
+    "lon": -89.3759,
+    "website": "https://www.sjsmmc.com/",
+    "source": "https://www.sjsmmc.com/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionNote": "also after weekday Masses and the 10:30 AM Mass on Sundays"
+  },
+  {
+    "id": "st-maximilian-kolbe-almond",
+    "name": "St. Maximilian Kolbe",
+    "town": "Almond",
+    "region": "Stevens Point and Plover",
+    "address": "8611 State Road 54, Almond, WI 54909",
+    "lat": 44.3679,
+    "lon": -89.3551,
+    "website": "https://www.stmaxkolbe.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-junction-city-wi",
+    "name": "St. Michael",
+    "town": "Junction City, WI",
+    "region": "Stevens Point and Plover",
+    "address": "324 Main St, Junction City, WI 54443",
+    "lat": 44.5923,
+    "lon": -89.7721,
+    "osm": ["node-2501259471"],
+    "website": "https://diolc.org/parish/st-michael-parish-3/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-bartholomew-mill-creek",
+    "name": "St. Bartholomew",
+    "town": "Mill Creek",
+    "region": "Stevens Point and Plover",
+    "address": "2493 County Road M, Stevens Point, WI 54481",
+    "lat": 44.5399,
+    "lon": -89.6822,
+    "osm": ["way-314731319"],
+    "website": "https://diolc.org/parish/st-bartholomew-parish/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-wenceslaus-milladore",
+    "name": "St. Wenceslaus",
+    "town": "Milladore",
+    "region": "Stevens Point and Plover",
+    "address": "146 Main St, Milladore, WI 54454",
+    "lat": 44.6046,
+    "lon": -89.856,
+    "osm": ["node-2502330145"],
+    "website": "https://diolc.org/parish/st-wenceslaus-parish-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-queen-of-heaven-wisconsin-rapids",
+    "name": "Our Lady Queen of Heaven",
+    "town": "Wisconsin Rapids",
+    "region": "Wisconsin Rapids",
+    "address": "750 10th Ave S, Wisconsin Rapids, WI 54495",
+    "lat": 44.3888,
+    "lon": -89.8359,
+    "website": "https://www.our-lady.org/",
+    "source": "https://www.our-lady.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "during the school year; 8:00 AM in summer"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "18:30",
+        "end": "19:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "ss-peter-and-paul-wisconsin-rapids",
+    "name": "SS. Peter and Paul",
+    "town": "Wisconsin Rapids",
+    "region": "Wisconsin Rapids",
+    "address": "1150 2nd St N, Wisconsin Rapids, WI 54494",
+    "lat": 44.3975,
+    "lon": -89.8178,
+    "osm": ["way-488955832"],
+    "website": "https://www.ssppwisrapids.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lawrence-wisconsin-rapids",
+    "name": "St. Lawrence",
+    "town": "Wisconsin Rapids",
+    "region": "Wisconsin Rapids",
+    "address": "530 10th Ave N, Wisconsin Rapids, WI 54495",
+    "lat": 44.3995,
+    "lon": -89.8353,
+    "website": "https://www.saintlawrencewr.org/",
+    "source": "https://www.saintlawrencewr.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-wisconsin-rapids",
+    "name": "St. Vincent de Paul",
+    "town": "Wisconsin Rapids",
+    "region": "Wisconsin Rapids",
+    "address": "820 13th St S, Wisconsin Rapids, WI 54494",
+    "lat": 44.3837,
+    "lon": -89.8108,
+    "website": "https://rapidscatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-rosary-sigel-wi",
+    "name": "Holy Rosary",
+    "town": "Sigel, WI",
+    "region": "Wisconsin Rapids",
+    "address": "6190 Chapel Rd, Wisconsin Rapids, WI 54495",
+    "lat": 44.4703,
+    "lon": -89.87,
+    "website": "https://saintjoachimpittsville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joachim-pittsville",
+    "name": "St. Joachim",
+    "town": "Pittsville",
+    "region": "Wisconsin Rapids",
+    "address": "5312 3rd Ave, Pittsville, WI 54466",
+    "lat": 44.4396,
+    "lon": -90.1259,
+    "osm": ["node-2502351310"],
+    "website": "https://saintjoachimpittsville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-vesper",
+    "name": "St. James",
+    "town": "Vesper",
+    "region": "Wisconsin Rapids",
+    "address": "6631 Church Ave, Vesper, WI 54489",
+    "lat": 44.4866,
+    "lon": -89.9719,
+    "website": "https://saintjoachimpittsville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-of-jesus-nekoosa",
+    "name": "Sacred Heart of Jesus",
+    "town": "Nekoosa",
+    "region": "Wisconsin Rapids",
+    "address": "711 Prospect Ave, Nekoosa, WI 54457",
+    "lat": 44.3213,
+    "lon": -89.8889,
+    "osm": ["node-2502340506"],
+    "website": "https://www.sh-sa.org/",
+    "source": "https://www.sh-sa.org/mass-times.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.sh-sa.org/confession-times.html"
+  },
+  {
+    "id": "st-alexander-port-edwards",
+    "name": "St. Alexander",
+    "town": "Port Edwards",
+    "region": "Wisconsin Rapids",
+    "address": "880 1st St, Port Edwards, WI 54469",
+    "lat": 44.348,
+    "lon": -89.8588,
+    "website": "https://www.sh-sa.org/",
+    "source": "https://www.sh-sa.org/mass-times.html",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-philip-the-apostle-rudolph",
+    "name": "St. Philip the Apostle",
+    "town": "Rudolph",
+    "region": "Wisconsin Rapids",
+    "address": "6957 Grotto Ave, Rudolph, WI 54475",
+    "lat": 44.4987,
+    "lon": -89.8016,
+    "osm": ["way-488739661"],
+    "website": "https://www.saint-philip.org/",
+    "source": "https://www.saint-philip.org/",
+    "checked": "2027-01-01",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      }
+    ]
+  }
+]
