@@ -97,7 +97,8 @@
       {
         "day": "Sunday",
         "time": "11:00",
-        "vigil": false
+        "vigil": false,
+        "note": "not January 10 or 17, 2027"
       },
       {
         "day": "Sunday",
@@ -107,7 +108,8 @@
       {
         "day": "Sunday",
         "time": "20:30",
-        "vigil": false
+        "vigil": false,
+        "note": "not January 10 or 17, 2027"
       },
       {
         "day": "Monday",
@@ -1777,7 +1779,7 @@
     "lat": 43.2818,
     "lon": -89.7251,
     "website": "https://marymom.org/",
-    "source": "https://marymom.org/worship/",
+    "source": "https://marymom.org/calendar/",
     "checked": "2027-01-02",
     "masses": [
       {
@@ -1833,6 +1835,16 @@
       },
       {
         "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
         "time": "08:15",
         "vigil": false
       },
@@ -1909,6 +1921,16 @@
         "end": "08:05"
       },
       {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "06:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "08:05"
+      },
+      {
         "day": "Saturday",
         "start": "07:00",
         "end": "07:50"
@@ -1918,8 +1940,7 @@
         "start": "15:30",
         "end": "16:20"
       }
-    ],
-    "note": "The parish lists its times week by week. These are from the first week of January 2027, whose Friday was a holy day, so Friday’s usual Masses are left out."
+    ]
   },
   {
     "id": "st-norbert-roxbury",
@@ -1931,7 +1952,7 @@
     "lon": -89.6772,
     "osm": ["way-677338559"],
     "website": "https://marymom.org/",
-    "source": "https://marymom.org/worship/",
+    "source": "https://marymom.org/calendar/",
     "checked": "2027-01-02",
     "masses": [
       {
@@ -1956,6 +1977,11 @@
       },
       {
         "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
         "time": "08:00",
         "vigil": false
       },
@@ -2002,6 +2028,11 @@
         "end": "19:00"
       },
       {
+        "day": "Friday",
+        "start": "07:15",
+        "end": "07:50"
+      },
+      {
         "day": "Saturday",
         "start": "15:00",
         "end": "15:50"
@@ -2011,8 +2042,7 @@
         "start": "19:00",
         "end": "19:50"
       }
-    ],
-    "note": "The parish lists its times week by week. These are from the first week of January 2027, whose Friday was a holy day, so Friday’s usual Masses are left out."
+    ]
   },
   {
     "id": "st-barnabas-mazomanie",
@@ -2023,7 +2053,7 @@
     "lat": 43.1729,
     "lon": -89.7916,
     "website": "https://marymom.org/",
-    "source": "https://marymom.org/worship/",
+    "source": "https://marymom.org/calendar/",
     "checked": "2027-01-02",
     "masses": [
       {
@@ -2040,6 +2070,12 @@
         "day": "Thursday",
         "time": "08:00",
         "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
       }
     ],
     "confessions": [
@@ -2058,8 +2094,7 @@
         "start": "07:30",
         "end": "07:50"
       }
-    ],
-    "note": "The parish lists its times week by week. These are from the first week of January 2027, whose Friday was a holy day, so Friday’s usual Masses are left out."
+    ]
   },
   {
     "id": "st-mary-health-of-the-sick-merrimac",
@@ -2070,7 +2105,7 @@
     "lat": 43.3732,
     "lon": -89.6273,
     "website": "https://marymom.org/",
-    "source": "https://marymom.org/worship/",
+    "source": "https://marymom.org/calendar/",
     "checked": "2027-01-02",
     "masses": [
       {
@@ -2081,7 +2116,8 @@
       {
         "day": "Thursday",
         "time": "19:00",
-        "vigil": false
+        "vigil": false,
+        "note": "first Thursday"
       },
       {
         "day": "Saturday",
@@ -2098,15 +2134,15 @@
       {
         "day": "Thursday",
         "start": "17:30",
-        "end": "19:00"
+        "end": "19:00",
+        "note": "first Thursday"
       },
       {
         "day": "Saturday",
         "start": "15:30",
         "end": "16:15"
       }
-    ],
-    "note": "The parish lists its times week by week. These are from the first week of January 2027, whose Friday was a holy day, so Friday’s usual Masses are left out."
+    ]
   },
   {
     "id": "st-joseph-baraboo",

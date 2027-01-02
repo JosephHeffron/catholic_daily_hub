@@ -218,12 +218,14 @@
       {
         "day": "Tuesday",
         "time": "08:30",
-        "vigil": false
+        "vigil": false,
+        "note": "from February 11, 2027"
       },
       {
         "day": "Friday",
         "time": "08:30",
-        "vigil": false
+        "vigil": false,
+        "note": "from February 11, 2027"
       }
     ],
     "confessions": [],
@@ -246,7 +248,8 @@
       {
         "day": "Thursday",
         "time": "09:00",
-        "vigil": false
+        "vigil": false,
+        "note": "from February 11, 2027"
       },
       {
         "day": "Saturday",
@@ -279,7 +282,8 @@
       {
         "day": "Wednesday",
         "time": "16:30",
-        "vigil": false
+        "vigil": false,
+        "note": "from February 11, 2027"
       }
     ],
     "confessions": [],
@@ -1235,7 +1239,8 @@
       {
         "day": "Tuesday",
         "time": "17:00",
-        "vigil": false
+        "vigil": false,
+        "note": "not January 3–29, 2027"
       },
       {
         "day": "Wednesday",
@@ -1245,7 +1250,8 @@
       {
         "day": "Thursday",
         "time": "08:00",
-        "vigil": false
+        "vigil": false,
+        "note": "not January 3–29, 2027"
       },
       {
         "day": "Friday",
@@ -1261,12 +1267,14 @@
     "confessions": [
       {
         "day": "Tuesday",
-        "start": "16:30"
+        "start": "16:30",
+        "note": "not January 3–29, 2027"
       },
       {
         "day": "Thursday",
         "start": "07:30",
-        "end": "08:00"
+        "end": "08:00",
+        "note": "not January 3–29, 2027"
       },
       {
         "day": "Friday",
