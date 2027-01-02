@@ -1,0 +1,4619 @@
+[
+  {
+    "id": "sacred-heart-cathedral-rochester-ny",
+    "name": "Sacred Heart Cathedral",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "296 Flower City Park, Rochester, NY 14615",
+    "lat": 43.193,
+    "lon": -77.6329,
+    "osm": ["node-661834342"],
+    "website": "https://www.sacredheartrochester.org/",
+    "source": "https://www.sacredheartrochester.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-apostles-rochester-ny",
+    "name": "Holy Apostles",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "530 Lyell Ave, Rochester, NY 14606",
+    "lat": 43.1647,
+    "lon": -77.6436,
+    "website": "https://www.holyapostleschurchfamily.org/",
+    "source": "https://www.holyapostleschurchfamily.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "13:15",
+        "end": "14:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:40"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-and-st-bridget-rochester-ny",
+    "name": "Immaculate Conception and St. Bridget",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "445 Frederick Douglass St, Rochester, NY 14608",
+    "lat": 43.1467,
+    "lon": -77.6167,
+    "osm": ["way-531726249"],
+    "website": "https://www.immaculateconceptionrochester.org/",
+    "source": "https://www.immaculateconceptionrochester.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-victory-and-st-joseph-rochester-ny",
+    "name": "Our Lady of Victory and St. Joseph",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "210 Pleasant St, Rochester, NY 14604",
+    "lat": 43.1589,
+    "lon": -77.6086,
+    "website": "https://www.olvsj.org/",
+    "source": "https://www.olvsj.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:30",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "st-stanislaus-kostka-rochester-ny",
+    "name": "St. Stanislaus Kostka",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "34 St. Stanislaus St, Rochester, NY 14621",
+    "lat": 43.1863,
+    "lon": -77.599,
+    "osm": ["way-1173098040"],
+    "website": "https://www.saintstanislausrochester.org/",
+    "source": "https://www.saintstanislausrochester.org/services/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:40"
+      }
+    ]
+  },
+  {
+    "id": "st-monica-rochester-ny",
+    "name": "St. Monica",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "831 Genesee St, Rochester, NY 14611",
+    "lat": 43.1339,
+    "lon": -77.6361,
+    "website": "https://www.stmonicaofrochester.org/",
+    "source": "https://www.stmonicaofrochester.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "emmanuel-church-of-the-deaf-rochester-ny",
+    "name": "Emmanuel Church of the Deaf",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "34 Monica St, Rochester, NY 14619",
+    "lat": 43.1339,
+    "lon": -77.6372,
+    "website": "https://www.stmonicaofrochester.org/",
+    "source": "https://www.stmonicaofrochester.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "in American Sign Language"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anne-rochester-ny",
+    "name": "St. Anne",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "1600 Mt. Hope Ave, Rochester, NY 14620",
+    "lat": 43.1185,
+    "lon": -77.6198,
+    "osm": ["way-1204964826"],
+    "website": "https://www.ololsa.org/",
+    "source": "https://www.ololsa.org/daily-masses-intentions/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "15:00",
+        "vigil": true,
+        "language": "Korean",
+        "note": "2nd and 4th of the month"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ambrose-rochester-ny",
+    "name": "St. Ambrose",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "25 Empire Blvd, Rochester, NY 14609",
+    "lat": 43.1758,
+    "lon": -77.5571,
+    "osm": ["way-1090191553"],
+    "website": "https://www.peaceofchristparish.org/",
+    "source": "https://www.peaceofchristparish.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://www.peaceofchristparish.org/"
+  },
+  {
+    "id": "st-john-the-evangelist-rochester-ny",
+    "name": "St. John the Evangelist",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "553 Humboldt St, Rochester, NY 14610",
+    "lat": 43.1528,
+    "lon": -77.5534,
+    "osm": ["way-1203263155"],
+    "website": "https://www.peaceofchristparish.org/",
+    "source": "https://www.peaceofchristparish.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:45"
+      }
+    ],
+    "confessionSource": "https://www.peaceofchristparish.org/"
+  },
+  {
+    "id": "church-of-the-annunciation-st-frances-xavier-cabrini-rochester-ny",
+    "name": "Church of the Annunciation (St. Frances Xavier Cabrini)",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "1760 Norton St, Rochester, NY 14609",
+    "lat": 43.1877,
+    "lon": -77.5747,
+    "website": "https://www.cabriniroc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "corpus-christi-st-frances-xavier-cabrini-rochester-ny",
+    "name": "Corpus Christi (St. Frances Xavier Cabrini)",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "864 E Main St, Rochester, NY 14605",
+    "lat": 43.1609,
+    "lon": -77.5896,
+    "website": "https://www.cabriniroc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-st-frances-xavier-cabrini-rochester-ny",
+    "name": "St. Michael (St. Frances Xavier Cabrini)",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "869 N Clinton Ave, Rochester, NY 14605",
+    "lat": 43.1741,
+    "lon": -77.6131,
+    "website": "https://www.cabriniroc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "blessed-sacrament-rochester-ny",
+    "name": "Blessed Sacrament",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "534 Oxford St, Rochester, NY 14607",
+    "lat": 43.1449,
+    "lon": -77.5888,
+    "website": "https://www.southeastrochestercatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-boniface-rochester-ny",
+    "name": "St. Boniface",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "330 Gregory St, Rochester, NY 14620",
+    "lat": 43.1427,
+    "lon": -77.6031,
+    "osm": ["way-903958087"],
+    "website": "https://www.southeastrochestercatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-rochester-ny",
+    "name": "St. Mary",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "15 St. Marys Pl, Rochester, NY 14607",
+    "lat": 43.1532,
+    "lon": -77.6061,
+    "osm": ["way-856834302"],
+    "website": "https://www.southeastrochestercatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "catholic-newman-community-at-the-university-of-rochester-rochester-ny",
+    "name": "Catholic Newman Community at the University of Rochester",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "610 Faculty Rd, Rochester, NY 14627",
+    "lat": 43.1311,
+    "lon": -77.6306,
+    "osm": ["node-13997010260"],
+    "website": "https://www.urnewman.org/",
+    "source": "https://www.urnewman.org/mass-sacraments-prayer/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "21:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "academic year"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "10:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "18:00",
+        "end": "18:45"
+      }
+    ],
+    "confessionSource": "https://www.urnewman.org/mass-sacraments-prayer/reconciliation/",
+    "note": "In the Mack Catholic Center."
+  },
+  {
+    "id": "rit-newman-catholic-community-rochester-ny",
+    "name": "RIT Newman Catholic Community",
+    "town": "Rochester, NY",
+    "region": "Rochester, New York",
+    "address": "40 Lomb Memorial Dr, Rochester, NY 14623",
+    "lat": 43.0854,
+    "lon": -77.6745,
+    "website": "https://www.ritnewman.com/",
+    "source": "https://www.ritnewman.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "academic year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "academic year"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-lourdes-brighton-ny",
+    "name": "Our Lady of Lourdes",
+    "town": "Brighton, NY",
+    "region": "Rochester’s suburbs",
+    "address": "150 Varinna Dr, Rochester, NY 14618",
+    "lat": 43.1323,
+    "lon": -77.5645,
+    "osm": ["way-955056667"],
+    "website": "https://www.ololsa.org/",
+    "source": "https://www.ololsa.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-queen-of-peace-brighton-ny",
+    "name": "Our Lady Queen of Peace",
+    "town": "Brighton, NY",
+    "region": "Rochester’s suburbs",
+    "address": "601 Edgewood Ave, Rochester, NY 14618",
+    "lat": 43.1074,
+    "lon": -77.5624,
+    "website": "https://www.olqpstm.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-more-brighton-ny",
+    "name": "St. Thomas More",
+    "town": "Brighton, NY",
+    "region": "Rochester’s suburbs",
+    "address": "2617 East Ave, Rochester, NY 14610",
+    "lat": 43.1344,
+    "lon": -77.5384,
+    "osm": ["way-1100806712"],
+    "website": "https://www.olqpstm.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-irondequoit",
+    "name": "Christ the King",
+    "town": "Irondequoit",
+    "region": "Rochester’s suburbs",
+    "address": "445 Kings Hwy S, Rochester, NY 14617",
+    "lat": 43.2083,
+    "lon": -77.5805,
+    "osm": ["node-5972393709"],
+    "website": "https://www.kateriirondequoit.org/",
+    "source": "https://www.kateriirondequoit.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-cecilia-irondequoit",
+    "name": "St. Cecilia",
+    "town": "Irondequoit",
+    "region": "Rochester’s suburbs",
+    "address": "2732 Culver Rd, Rochester, NY 14622",
+    "lat": 43.1978,
+    "lon": -77.5606,
+    "osm": ["node-357584105"],
+    "website": "https://www.kateriirondequoit.org/",
+    "source": "https://www.kateriirondequoit.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-margaret-mary-irondequoit",
+    "name": "St. Margaret Mary",
+    "town": "Irondequoit",
+    "region": "Rochester’s suburbs",
+    "address": "401 Rogers Pkwy, Rochester, NY 14617",
+    "lat": 43.2061,
+    "lon": -77.6061,
+    "osm": ["way-549477753"],
+    "website": "https://www.kateriirondequoit.org/",
+    "source": "https://www.kateriirondequoit.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-thomas-the-apostle-latin-mass-community-irondequoit",
+    "name": "St. Thomas the Apostle (Latin Mass Community)",
+    "town": "Irondequoit",
+    "region": "Rochester’s suburbs",
+    "address": "4536 St. Paul Blvd, Rochester, NY 14617",
+    "lat": 43.2392,
+    "lon": -77.5985,
+    "osm": ["node-8786007165"],
+    "website": "https://www.skt-lmc.org/",
+    "source": "https://www.skt-lmc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After both Sunday Masses."
+  },
+  {
+    "id": "st-james-irondequoit",
+    "name": "St. James",
+    "town": "Irondequoit",
+    "region": "Rochester’s suburbs",
+    "address": "130 Brett Rd, Rochester, NY 14609",
+    "lat": 43.1673,
+    "lon": -77.5494,
+    "website": "https://www.peaceofchristparish.org/",
+    "source": "https://www.peaceofchristparish.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.peaceofchristparish.org/"
+  },
+  {
+    "id": "our-mother-of-sorrows-greece",
+    "name": "Our Mother of Sorrows",
+    "town": "Greece",
+    "region": "Rochester’s suburbs",
+    "address": "5000 Mt. Read Blvd, Rochester, NY 14612",
+    "lat": 43.2515,
+    "lon": -77.6582,
+    "osm": ["way-878927382"],
+    "website": "https://www.moshc.org/",
+    "source": "https://www.moshc.org/mass/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "except the first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-rochester-ny",
+    "name": "Holy Cross",
+    "town": "Rochester, NY",
+    "region": "Rochester’s suburbs",
+    "address": "4492 Lake Ave, Rochester, NY 14612",
+    "lat": 43.2528,
+    "lon": -77.612,
+    "osm": ["way-447569247"],
+    "website": "https://www.moshc.org/",
+    "source": "https://www.moshc.org/mass/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-charles-borromeo-greece",
+    "name": "St. Charles Borromeo",
+    "town": "Greece",
+    "region": "Rochester’s suburbs",
+    "address": "3003 Dewey Ave, Rochester, NY 14616",
+    "lat": 43.224,
+    "lon": -77.6419,
+    "website": "https://www.stcharlesgreece.org/",
+    "source": "https://www.stcharlesgreece.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-greece",
+    "name": "St. John the Evangelist",
+    "town": "Greece",
+    "region": "Rochester’s suburbs",
+    "address": "2400 W Ridge Rd, Rochester, NY 14626",
+    "lat": 43.2109,
+    "lon": -77.6914,
+    "osm": ["way-137576347"],
+    "website": "https://www.stjohngreece.org/",
+    "source": "https://www.stjohngreece.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-lawrence-greece",
+    "name": "St. Lawrence",
+    "town": "Greece",
+    "region": "Rochester’s suburbs",
+    "address": "1000 N Greece Rd, Rochester, NY 14626",
+    "lat": 43.2282,
+    "lon": -77.7327,
+    "osm": ["way-1111715497"],
+    "website": "https://www.stlawrencegreeceny.org/",
+    "source": "https://www.stlawrencegreeceny.org/worship/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mark-greece",
+    "name": "St. Mark",
+    "town": "Greece",
+    "region": "Rochester’s suburbs",
+    "address": "54 Kuhn Rd, Rochester, NY 14612",
+    "lat": 43.2798,
+    "lon": -77.7013,
+    "osm": ["node-357585854"],
+    "website": "https://www.stmarksgreece.com/",
+    "source": "https://www.stmarksgreece.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "On Saturday until 4:30 PM, from 3 or 3:30: the parish’s pages disagree."
+  },
+  {
+    "id": "st-pius-the-tenth-chili",
+    "name": "St. Pius the Tenth",
+    "town": "Chili",
+    "region": "Rochester’s suburbs",
+    "address": "3010 Chili Ave, Rochester, NY 14624",
+    "lat": 43.114,
+    "lon": -77.7352,
+    "osm": ["way-1503585834"],
+    "website": "https://www.saintpiustenth.org/",
+    "source": "https://www.saintpiustenth.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false,
+        "note": "first Monday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-christopher-north-chili",
+    "name": "St. Christopher",
+    "town": "North Chili",
+    "region": "Rochester’s suburbs",
+    "address": "3350 Union St, North Chili, NY 14514",
+    "lat": 43.1138,
+    "lon": -77.8027,
+    "osm": ["way-1200023761"],
+    "website": "https://www.stchristophersnchili.org/",
+    "source": "https://www.stchristophersnchili.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-theodore-gates",
+    "name": "St. Theodore",
+    "town": "Gates",
+    "region": "Rochester’s suburbs",
+    "address": "168 Spencerport Rd, Rochester, NY 14606",
+    "lat": 43.1677,
+    "lon": -77.696,
+    "osm": ["way-600393060"],
+    "website": "https://www.sttheodoreschurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jude-parish-of-the-holy-family-gates",
+    "name": "St. Jude (Parish of the Holy Family)",
+    "town": "Gates",
+    "region": "Rochester’s suburbs",
+    "address": "4100 Lyell Rd, Rochester, NY 14606",
+    "lat": 43.1663,
+    "lon": -77.7383,
+    "osm": ["way-767352428"],
+    "website": "https://www.theparishoftheholyfamily.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-marianne-cope-guardian-angels-henrietta",
+    "name": "St. Marianne Cope (Guardian Angels)",
+    "town": "Henrietta",
+    "region": "Rochester’s suburbs",
+    "address": "2061 E Henrietta Rd, Rochester, NY 14623",
+    "lat": 43.0786,
+    "lon": -77.6092,
+    "osm": ["way-384018050"],
+    "website": "https://www.smcrcc.org/",
+    "source": "https://www.smcrcc.org/mass-and-confessions",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "church-of-the-transfiguration-pittsford",
+    "name": "Church of the Transfiguration",
+    "town": "Pittsford",
+    "region": "Rochester’s suburbs",
+    "address": "50 W Bloomfield Rd, Pittsford, NY 14534",
+    "lat": 43.0568,
+    "lon": -77.5231,
+    "website": "https://www.pittsfordmendoncatholic.org/",
+    "source": "https://www.pittsfordmendoncatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.pittsfordmendoncatholic.org/re"
+  },
+  {
+    "id": "st-louis-pittsford",
+    "name": "St. Louis",
+    "town": "Pittsford",
+    "region": "Rochester’s suburbs",
+    "address": "64 S Main St, Pittsford, NY 14534",
+    "lat": 43.0882,
+    "lon": -77.5164,
+    "osm": ["way-449000563"],
+    "website": "https://stlouischurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "carmelite-monastery-pittsford",
+    "name": "Carmelite Monastery",
+    "town": "Pittsford",
+    "region": "Rochester’s suburbs",
+    "address": "1931 W Jefferson Rd, Pittsford, NY 14534",
+    "lat": 43.0868,
+    "lon": -77.5663,
+    "osm": ["way-772551600"],
+    "website": "https://www.carmelitesofrochester.org/",
+    "source": "https://www.carmelitesofrochester.org/contact",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-catherine-of-siena-mendon-ny",
+    "name": "St. Catherine of Siena",
+    "town": "Mendon, NY",
+    "region": "Rochester’s suburbs",
+    "address": "26 Mendon Ionia Rd, Mendon, NY 14506",
+    "lat": 42.9956,
+    "lon": -77.5053,
+    "osm": ["way-1016998140"],
+    "website": "https://www.pittsfordmendoncatholic.org/",
+    "source": "https://www.pittsfordmendoncatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-paul-of-the-cross-honeoye-falls",
+    "name": "St. Paul of the Cross",
+    "town": "Honeoye Falls",
+    "region": "Rochester’s suburbs",
+    "address": "31 Monroe St, Honeoye Falls, NY 14472",
+    "lat": 42.9548,
+    "lon": -77.5932,
+    "osm": ["way-638612716"],
+    "website": "https://www.saintagnespaulrose.org/",
+    "source": "https://www.saintagnespaulrose.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "12:30",
+        "end": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "st-jerome-east-rochester",
+    "name": "St. Jerome",
+    "town": "East Rochester",
+    "region": "Rochester’s suburbs",
+    "address": "207 Garfield St, East Rochester, NY 14445",
+    "lat": 43.114,
+    "lon": -77.4881,
+    "osm": ["way-688657222"],
+    "website": "https://stjeromerochester.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "church-of-the-assumption-fairport",
+    "name": "Church of the Assumption",
+    "town": "Fairport",
+    "region": "Rochester’s suburbs",
+    "address": "20 East Ave, Fairport, NY 14450",
+    "lat": 43.1051,
+    "lon": -77.4405,
+    "osm": ["way-785229476"],
+    "website": "https://www.assumptionresurrection.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "church-of-the-resurrection-fairport",
+    "name": "Church of the Resurrection",
+    "town": "Fairport",
+    "region": "Rochester’s suburbs",
+    "address": "63 Mason Rd, Fairport, NY 14450",
+    "lat": 43.0777,
+    "lon": -77.4107,
+    "osm": ["way-1059653793"],
+    "website": "https://www.assumptionresurrection.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-of-rochester-fairport",
+    "name": "St. John of Rochester",
+    "town": "Fairport",
+    "region": "Rochester’s suburbs",
+    "address": "8 Wickford Way, Fairport, NY 14450",
+    "lat": 43.076,
+    "lon": -77.4764,
+    "osm": ["relation-4271537"],
+    "website": "https://www.stjohnfairport.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-penfield-ny",
+    "name": "St. Joseph",
+    "town": "Penfield, NY",
+    "region": "Rochester’s suburbs",
+    "address": "43 Gebhardt Rd, Penfield, NY 14526",
+    "lat": 43.1357,
+    "lon": -77.478,
+    "osm": ["way-1002192121"],
+    "website": "https://holyspirit-saintjoseph.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "church-of-the-holy-spirit-webster-ny",
+    "name": "Church of the Holy Spirit",
+    "town": "Webster, NY",
+    "region": "Rochester’s suburbs",
+    "address": "1355 Hatch Rd, Webster, NY 14580",
+    "lat": 43.1831,
+    "lon": -77.4856,
+    "osm": ["node-357553839"],
+    "website": "https://holyspirit-saintjoseph.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-webster-ny",
+    "name": "Holy Trinity",
+    "town": "Webster, NY",
+    "region": "Rochester’s suburbs",
+    "address": "1460 Ridge Rd, Webster, NY 14580",
+    "lat": 43.2147,
+    "lon": -77.4147,
+    "osm": ["node-357641678"],
+    "website": "https://ps.dor.org/directory/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-webster-ny",
+    "name": "St. Paul",
+    "town": "Webster, NY",
+    "region": "Rochester’s suburbs",
+    "address": "783 Hard Rd, Webster, NY 14580",
+    "lat": 43.2227,
+    "lon": -77.4632,
+    "osm": ["way-1087496460"],
+    "website": "https://www.stpaulsrcc.org/",
+    "source": "https://www.stpaulsrcc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-rita-webster-ny",
+    "name": "St. Rita",
+    "town": "Webster, NY",
+    "region": "Rochester’s suburbs",
+    "address": "1008 Maple Dr, Webster, NY 14580",
+    "lat": 43.2069,
+    "lon": -77.5074,
+    "website": "https://www.saintritawebster.org/",
+    "source": "https://www.saintritawebster.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:45",
+        "end": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "nativity-of-the-blessed-virgin-mary-brockport",
+    "name": "Nativity of the Blessed Virgin Mary",
+    "town": "Brockport",
+    "region": "Rochester’s suburbs",
+    "address": "152 Main St, Brockport, NY 14420",
+    "lat": 43.2131,
+    "lon": -77.9398,
+    "osm": ["way-1158063849"],
+    "website": "https://www.nativityseas.org/",
+    "source": "https://www.nativityseas.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-ann-seton-hamlin",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Hamlin",
+    "region": "Rochester’s suburbs",
+    "address": "3747 Brick Schoolhouse Rd, Hamlin, NY 14464",
+    "lat": 43.3135,
+    "lon": -77.9221,
+    "website": "https://www.nativityseas.org/",
+    "source": "https://www.nativityseas.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-leo-hilton",
+    "name": "St. Leo",
+    "town": "Hilton",
+    "region": "Rochester’s suburbs",
+    "address": "110 Old Hojack Ln, Hilton, NY 14468",
+    "lat": 43.2917,
+    "lon": -77.7967,
+    "osm": ["way-955159920"],
+    "website": "https://www.stleochurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-evangelist-spencerport",
+    "name": "St. John the Evangelist",
+    "town": "Spencerport",
+    "region": "Rochester’s suburbs",
+    "address": "55 Martha St, Spencerport, NY 14559",
+    "lat": 43.1931,
+    "lon": -77.8033,
+    "osm": ["node-8785802291"],
+    "website": "https://www.stjohnschurchspencerport.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-vincent-de-paul-churchville-ny",
+    "name": "St. Vincent de Paul",
+    "town": "Churchville, NY",
+    "region": "Rochester’s suburbs",
+    "address": "11 N Main St, Churchville, NY 14428",
+    "lat": 43.1048,
+    "lon": -77.8848,
+    "website": "https://www.stmartinrochester.org/",
+    "source": "https://www.stmartinrochester.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-of-the-assumption-scottsville-ny",
+    "name": "St. Mary of the Assumption",
+    "town": "Scottsville, NY",
+    "region": "Rochester’s suburbs",
+    "address": "99 Main St, Scottsville, NY 14546",
+    "lat": 43.0194,
+    "lon": -77.7582,
+    "osm": ["node-2869606211"],
+    "website": "https://www.stmartinrochester.org/",
+    "source": "https://www.stmartinrochester.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15"
+      }
+    ]
+  },
+  {
+    "id": "st-columba-caledonia-ny",
+    "name": "St. Columba",
+    "town": "Caledonia, NY",
+    "region": "Geneseo and Dansville",
+    "address": "198 North St, Caledonia, NY 14423",
+    "lat": 42.9765,
+    "lon": -77.855,
+    "osm": ["node-357646905"],
+    "website": "https://www.stmartinrochester.org/",
+    "source": "https://www.stmartinrochester.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-agnes-avon-ny",
+    "name": "St. Agnes",
+    "town": "Avon, NY",
+    "region": "Geneseo and Dansville",
+    "address": "96 Prospect St, Avon, NY 14414",
+    "lat": 42.9139,
+    "lon": -77.745,
+    "osm": ["way-248273898"],
+    "website": "https://www.saintagnespaulrose.org/",
+    "source": "https://www.saintagnespaulrose.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-rose-lima-ny",
+    "name": "St. Rose",
+    "town": "Lima, NY",
+    "region": "Geneseo and Dansville",
+    "address": "1985 Lake Ave, Lima, NY 14485",
+    "lat": 42.9018,
+    "lon": -77.6111,
+    "osm": ["way-638772740"],
+    "website": "https://www.saintagnespaulrose.org/",
+    "source": "https://www.saintagnespaulrose.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-matthew-livonia-ny",
+    "name": "St. Matthew",
+    "town": "Livonia, NY",
+    "region": "Geneseo and Dansville",
+    "address": "6591 Richmond Mills Rd, Livonia, NY 14487",
+    "lat": 42.8217,
+    "lon": -77.6535,
+    "website": "https://www.stsmaryandmatthew.com/",
+    "source": "https://www.stsmaryandmatthew.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.stsmaryandmatthew.com/reconciliation-sacrement"
+  },
+  {
+    "id": "st-mary-geneseo-ny",
+    "name": "St. Mary",
+    "town": "Geneseo, NY",
+    "region": "Geneseo and Dansville",
+    "address": "4 Avon Rd, Geneseo, NY 14454",
+    "lat": 42.8002,
+    "lon": -77.8148,
+    "osm": ["way-377464843"],
+    "website": "https://www.stlukelivingstoncounty.org/",
+    "source": "https://www.stlukelivingstoncounty.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "st-lucy-retsof",
+    "name": "St. Lucy",
+    "town": "Retsof",
+    "region": "Geneseo and Dansville",
+    "address": "2770 Retsof Ave, Retsof, NY 14539",
+    "lat": 42.8329,
+    "lon": -77.8812,
+    "osm": ["way-471837808"],
+    "website": "https://www.stlukelivingstoncounty.org/",
+    "source": "https://www.stlukelivingstoncounty.org/st-lucy-church",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:35"
+      }
+    ]
+  },
+  {
+    "id": "holy-angels-nunda",
+    "name": "Holy Angels",
+    "town": "Nunda",
+    "region": "Geneseo and Dansville",
+    "address": "45 N Church St, Nunda, NY 14517",
+    "lat": 42.5845,
+    "lon": -77.9398,
+    "website": "https://www.stlukelivingstoncounty.org/",
+    "source": "https://www.stlukelivingstoncounty.org/holy-angels-church",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:45",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-mt-morris",
+    "name": "St. Patrick",
+    "town": "Mt. Morris",
+    "region": "Geneseo and Dansville",
+    "address": "46 Stanley St, Mt. Morris, NY 14510",
+    "lat": 42.724,
+    "lon": -77.8764,
+    "website": "https://www.stlukelivingstoncounty.org/",
+    "source": "https://www.stlukelivingstoncounty.org/st-patrick-church",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-juan-diego-community-leicester",
+    "name": "St. Juan Diego Community",
+    "town": "Leicester",
+    "region": "Geneseo and Dansville",
+    "address": "175 Main St, Leicester, NY 14481",
+    "lat": 42.7723,
+    "lon": -77.8951,
+    "website": "https://www.stlukelivingstoncounty.org/",
+    "source": "https://www.stlukelivingstoncounty.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "abbey-of-the-genesee-piffard",
+    "name": "Abbey of the Genesee",
+    "town": "Piffard",
+    "region": "Geneseo and Dansville",
+    "address": "3258 River Rd, Piffard, NY 14533",
+    "lat": 42.8466,
+    "lon": -77.8594,
+    "website": "https://www.geneseeabbey.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-dansville",
+    "name": "St. Mary",
+    "town": "Dansville",
+    "region": "Geneseo and Dansville",
+    "address": "40 Elizabeth St, Dansville, NY 14437",
+    "lat": 42.5604,
+    "lon": -77.6929,
+    "osm": ["way-556529180"],
+    "website": "https://www.hfccwny.org/",
+    "source": "https://www.hfccwny.org/parish-life/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-wayland-ny",
+    "name": "St. Joseph",
+    "town": "Wayland, NY",
+    "region": "Geneseo and Dansville",
+    "address": "206 Fremont St, Wayland, NY 14572",
+    "lat": 42.5687,
+    "lon": -77.5951,
+    "website": "https://www.hfccwny.org/",
+    "source": "https://www.hfccwny.org/parish-life/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-of-jesus-perkinsville",
+    "name": "Sacred Heart of Jesus",
+    "town": "Perkinsville",
+    "region": "Geneseo and Dansville",
+    "address": "11119 Chapel St, Perkinsville, NY 14529",
+    "lat": 42.5412,
+    "lon": -77.6281,
+    "website": "https://www.hfccwny.org/",
+    "source": "https://www.hfccwny.org/parish-life/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-pius-v-cohocton",
+    "name": "St. Pius V",
+    "town": "Cohocton",
+    "region": "Geneseo and Dansville",
+    "address": "35 Maple Ave, Cohocton, NY 14826",
+    "lat": 42.5006,
+    "lon": -77.4963,
+    "website": "https://www.hfccwny.org/",
+    "source": "https://www.hfccwny.org/parish-life/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-macedon",
+    "name": "St. Patrick",
+    "town": "Macedon",
+    "region": "Wayne County, New York",
+    "address": "52 Main St, Macedon, NY 14502",
+    "lat": 43.0682,
+    "lon": -77.303,
+    "osm": ["way-829001639"],
+    "website": "https://www.catholicparisheswwc.org/",
+    "source": "https://www.catholicparisheswwc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "The parish’s pages give different weekday Mass times: please ask the parish."
+  },
+  {
+    "id": "st-anne-palmyra-ny",
+    "name": "St. Anne",
+    "town": "Palmyra, NY",
+    "region": "Wayne County, New York",
+    "address": "136 Church St, Palmyra, NY 14522",
+    "lat": 43.0647,
+    "lon": -77.233,
+    "osm": ["node-357648997"],
+    "website": "https://www.catholicparisheswwc.org/",
+    "source": "https://www.catholicparisheswwc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-of-the-lake-ontario-ny",
+    "name": "St. Mary of the Lake",
+    "town": "Ontario, NY",
+    "region": "Wayne County, New York",
+    "address": "5823 Walworth Rd, Ontario, NY 14519",
+    "lat": 43.2108,
+    "lon": -77.285,
+    "osm": ["node-357648947"],
+    "website": "https://www.catholicparisheswwc.org/",
+    "source": "https://www.catholicparisheswwc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "church-of-the-epiphany-sodus",
+    "name": "Church of the Epiphany",
+    "town": "Sodus",
+    "region": "Wayne County, New York",
+    "address": "105 W Main St, Sodus, NY 14551",
+    "lat": 43.2361,
+    "lon": -77.0701,
+    "osm": ["node-357649050"],
+    "website": "https://www.catholicparisheswwc.org/",
+    "source": "https://www.catholicparisheswwc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-newark-ny",
+    "name": "St. Michael",
+    "town": "Newark, NY",
+    "region": "Wayne County, New York",
+    "address": "401 S Main St, Newark, NY 14513",
+    "lat": 43.0432,
+    "lon": -77.0958,
+    "osm": ["node-357641897"],
+    "website": "https://www.cpewc.org/",
+    "source": "https://www.cpewc.org/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-lyons-ny",
+    "name": "St. Michael",
+    "town": "Lyons, NY",
+    "region": "Wayne County, New York",
+    "address": "3 Holley St, Lyons, NY 14489",
+    "lat": 43.0672,
+    "lon": -76.9876,
+    "website": "https://www.cpewc.org/",
+    "source": "https://www.cpewc.org/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-clyde-ny",
+    "name": "St. John the Evangelist",
+    "town": "Clyde, NY",
+    "region": "Wayne County, New York",
+    "address": "114 Sodus St, Clyde, NY 14433",
+    "lat": 43.0867,
+    "lon": -76.8706,
+    "osm": ["node-357641234"],
+    "website": "https://www.cpewc.org/",
+    "source": "https://www.cpewc.org/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:20",
+        "end": "17:50"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-magdalene-wolcott",
+    "name": "St. Mary Magdalene",
+    "town": "Wolcott",
+    "region": "Wayne County, New York",
+    "address": "15 Northup Ave, Wolcott, NY 14590",
+    "lat": 43.2188,
+    "lon": -76.816,
+    "osm": ["node-357648900"],
+    "website": "https://www.cpewc.org/",
+    "source": "https://www.cpewc.org/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-red-creek",
+    "name": "St. Thomas",
+    "town": "Red Creek",
+    "region": "Wayne County, New York",
+    "address": "6291 Main St, Red Creek, NY 13143",
+    "lat": 43.2485,
+    "lon": -76.722,
+    "website": "https://www.cpewc.org/",
+    "source": "https://www.cpewc.org/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:20",
+        "end": "07:50"
+      }
+    ],
+    "note": "In summer, from Father’s Day to the second Sunday of September, the Mass is at St. Jude in Fair Haven, at the same time."
+  },
+  {
+    "id": "st-stephen-our-lady-of-peace-geneva-ny",
+    "name": "St. Stephen (Our Lady of Peace)",
+    "town": "Geneva, NY",
+    "region": "Geneva and Canandaigua",
+    "address": "48 Pulteney St, Geneva, NY 14456",
+    "lat": 42.8672,
+    "lon": -76.9889,
+    "osm": ["node-357636830"],
+    "website": "https://www.ourladyofpeacegeneva.org/",
+    "source": "https://www.ourladyofpeacegeneva.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-de-sales-our-lady-of-peace-geneva-ny",
+    "name": "St. Francis de Sales (Our Lady of Peace)",
+    "town": "Geneva, NY",
+    "region": "Geneva and Canandaigua",
+    "address": "130 Exchange St, Geneva, NY 14456",
+    "lat": 42.8733,
+    "lon": -76.9797,
+    "osm": ["node-357636812"],
+    "website": "https://www.ourladyofpeacegeneva.org/",
+    "source": "https://www.ourladyofpeacegeneva.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:45",
+        "end": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:45",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:45",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-johns-chapel-hobart-and-william-smith-colleges-geneva-ny",
+    "name": "St. John’s Chapel (Hobart and William Smith Colleges)",
+    "town": "Geneva, NY",
+    "region": "Geneva and Canandaigua",
+    "address": "630 S Main St, Geneva, NY 14456",
+    "lat": 42.8594,
+    "lon": -76.9824,
+    "website": "https://www.ourladyofpeacegeneva.org/",
+    "source": "https://www.ourladyofpeacegeneva.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false,
+        "note": "academic year"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-st-benedict-parish-canandaigua",
+    "name": "St. Mary (St. Benedict Parish)",
+    "town": "Canandaigua",
+    "region": "Geneva and Canandaigua",
+    "address": "95 N Main St, Canandaigua, NY 14424",
+    "lat": 42.8911,
+    "lon": -77.2831,
+    "osm": ["node-357638751"],
+    "website": "https://stbenedictonline.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bridget-st-benedict-parish-bloomfield-ny",
+    "name": "St. Bridget (St. Benedict Parish)",
+    "town": "Bloomfield, NY",
+    "region": "Geneva and Canandaigua",
+    "address": "15 Church St, Bloomfield, NY 14469",
+    "lat": 42.9001,
+    "lon": -77.4318,
+    "website": "https://stbenedictonline.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-victor-ny",
+    "name": "St. Patrick",
+    "town": "Victor, NY",
+    "region": "Geneva and Canandaigua",
+    "address": "115 Maple Ave, Victor, NY 14564",
+    "lat": 42.9793,
+    "lon": -77.4089,
+    "osm": ["node-357650976"],
+    "website": "https://www.stpatricksvictor.org/",
+    "source": "https://www.stpatricksvictor.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "08:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Monday",
+        "start": "07:15",
+        "end": "08:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:15",
+        "end": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:15",
+        "end": "08:15"
+      },
+      {
+        "day": "Friday",
+        "start": "07:15",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.stpatricksvictor.org/sacraments/penance/"
+  },
+  {
+    "id": "st-dominic-shortsville",
+    "name": "St. Dominic",
+    "town": "Shortsville",
+    "region": "Geneva and Canandaigua",
+    "address": "97 W Main St, Shortsville, NY 14548",
+    "lat": 42.9545,
+    "lon": -77.2293,
+    "osm": ["way-88222851"],
+    "website": "https://www.stpeterparish.us/",
+    "source": "https://www.stpeterparish.us/schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-felix-clifton-springs",
+    "name": "St. Felix",
+    "town": "Clifton Springs",
+    "region": "Geneva and Canandaigua",
+    "address": "12 Hibbard Ave, Clifton Springs, NY 14432",
+    "lat": 42.9653,
+    "lon": -77.1367,
+    "osm": ["node-357641685", "way-226121421"],
+    "website": "https://www.stpeterparish.us/",
+    "source": "https://www.stpeterparish.us/schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-phelps-ny",
+    "name": "St. Francis",
+    "town": "Phelps, NY",
+    "region": "Geneva and Canandaigua",
+    "address": "12 Church St, Phelps, NY 14532",
+    "lat": 42.957,
+    "lon": -77.0585,
+    "osm": ["way-825509939"],
+    "website": "https://www.stpeterparish.us/",
+    "source": "https://www.stpeterparish.us/schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-honeoye",
+    "name": "St. Mary",
+    "town": "Honeoye",
+    "region": "Geneva and Canandaigua",
+    "address": "8959 Main St, Honeoye, NY 14471",
+    "lat": 42.7896,
+    "lon": -77.5313,
+    "website": "https://www.stsmaryandmatthew.com/",
+    "source": "https://www.stsmaryandmatthew.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-penn-yan",
+    "name": "St. Michael",
+    "town": "Penn Yan",
+    "region": "Geneva and Canandaigua",
+    "address": "312 Liberty St, Penn Yan, NY 14527",
+    "lat": 42.6611,
+    "lon": -77.0572,
+    "osm": ["node-357638801"],
+    "website": "https://www.ourladyofthelakescc.org/",
+    "source": "https://www.ourladyofthelakescc.org/spiritual-life/the-mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:20"
+      }
+    ]
+  },
+  {
+    "id": "st-januarius-naples",
+    "name": "St. Januarius",
+    "town": "Naples",
+    "region": "Geneva and Canandaigua",
+    "address": "180 N Main St, Naples, NY 14512",
+    "lat": 42.6239,
+    "lon": -77.3974,
+    "osm": ["node-357644312"],
+    "website": "https://www.ourladyofthelakescc.org/",
+    "source": "https://www.ourladyofthelakescc.org/spiritual-life/the-mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-waterloo-ny",
+    "name": "St. Mary",
+    "town": "Waterloo, NY",
+    "region": "Geneva and Canandaigua",
+    "address": "35 Center St, Waterloo, NY 13165",
+    "lat": 42.9089,
+    "lon": -76.865,
+    "osm": ["node-357633797"],
+    "website": "https://www.sfscrcc.org/",
+    "source": "https://www.sfscrcc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-seneca-falls",
+    "name": "St. Patrick",
+    "town": "Seneca Falls",
+    "region": "Geneva and Canandaigua",
+    "address": "97 W Bayard St, Seneca Falls, NY 13148",
+    "lat": 42.9075,
+    "lon": -76.8056,
+    "osm": ["node-357633833"],
+    "website": "https://www.sfscrcc.org/",
+    "source": "https://www.sfscrcc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-cross-ovid-ny",
+    "name": "Holy Cross",
+    "town": "Ovid, NY",
+    "region": "Geneva and Canandaigua",
+    "address": "7231 Main St, Ovid, NY 14521",
+    "lat": 42.6736,
+    "lon": -76.8231,
+    "osm": ["node-357653650"],
+    "website": "https://www.marymotherofmercy.com/",
+    "source": "https://www.marymotherofmercy.com/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-solanus-interlaken",
+    "name": "St. Francis Solanus",
+    "town": "Interlaken",
+    "region": "Geneva and Canandaigua",
+    "address": "3660 Orchard St, Interlaken, NY 14847",
+    "lat": 42.6162,
+    "lon": -76.7236,
+    "website": "https://www.marymotherofmercy.com/",
+    "source": "https://www.marymotherofmercy.com/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "18:30",
+        "end": "19:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-auburn-ny",
+    "name": "St. Mary",
+    "town": "Auburn, NY",
+    "region": "Auburn and Ithaca",
+    "address": "15 Clark St, Auburn, NY 13021",
+    "lat": 42.9318,
+    "lon": -76.5696,
+    "osm": ["node-357630280"],
+    "website": "https://www.stmaryauburn.org/",
+    "source": "https://www.stmaryauburn.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-auburn-ny",
+    "name": "St. Francis of Assisi",
+    "town": "Auburn, NY",
+    "region": "Auburn and Ithaca",
+    "address": "303 Clark St, Auburn, NY 13021",
+    "lat": 42.9325,
+    "lon": -76.5878,
+    "osm": ["node-357630434"],
+    "website": "https://www.stmaryauburn.org/",
+    "source": "https://www.stmaryauburn.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-hyacinth-auburn-ny",
+    "name": "St. Hyacinth",
+    "town": "Auburn, NY",
+    "region": "Auburn and Ithaca",
+    "address": "63 Pulaski St, Auburn, NY 13021",
+    "lat": 42.9412,
+    "lon": -76.5761,
+    "osm": ["way-793323146"],
+    "website": "https://www.stmaryauburn.org/",
+    "source": "https://www.stmaryauburn.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-auburn-ny",
+    "name": "Sacred Heart",
+    "town": "Auburn, NY",
+    "region": "Auburn and Ithaca",
+    "address": "90 Melrose Rd, Auburn, NY 13021",
+    "lat": 42.9217,
+    "lon": -76.5364,
+    "website": "https://www.sacredheartauburn.org/",
+    "source": "https://www.sacredheartauburn.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-alphonsus-auburn-ny",
+    "name": "St. Alphonsus",
+    "town": "Auburn, NY",
+    "region": "Auburn and Ithaca",
+    "address": "85 E Genesee St, Auburn, NY 13021",
+    "lat": 42.9339,
+    "lon": -76.5556,
+    "osm": ["node-357630331"],
+    "website": "https://www.sacredheartauburn.org/",
+    "source": "https://www.sacredheartauburn.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-owasco",
+    "name": "St. Ann",
+    "town": "Owasco",
+    "region": "Auburn and Ithaca",
+    "address": "4890 Twelve Corners Rd, Auburn, NY 13021",
+    "lat": 42.8547,
+    "lon": -76.4637,
+    "osm": ["way-723824819"],
+    "website": "https://www.sacredheartauburn.org/",
+    "source": "https://www.sacredheartauburn.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-weedsport",
+    "name": "St. Joseph",
+    "town": "Weedsport",
+    "region": "Auburn and Ithaca",
+    "address": "8831 S Seneca St, Weedsport, NY 13166",
+    "lat": 43.0447,
+    "lon": -76.5636,
+    "osm": ["node-357641711"],
+    "website": "https://www.stmaryauburn.org/",
+    "source": "https://www.stmaryauburn.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-cato",
+    "name": "St. Patrick",
+    "town": "Cato",
+    "region": "Auburn and Ithaca",
+    "address": "2576 E Mechanic St, Cato, NY 13033",
+    "lat": 43.1702,
+    "lon": -76.5693,
+    "website": "https://www.stmaryauburn.org/",
+    "source": "https://www.stmaryauburn.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-moravia",
+    "name": "St. Patrick",
+    "town": "Moravia",
+    "region": "Auburn and Ithaca",
+    "address": "51 Grove St, Moravia, NY 13118",
+    "lat": 42.7094,
+    "lon": -76.4242,
+    "osm": ["node-357648760"],
+    "website": "https://thegoodshepherd.cc/",
+    "source": "https://thegoodshepherd.cc/weekly-services/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:15",
+        "end": "08:45"
+      }
+    ],
+    "confessionNote": "Not on the second Tuesday of the month."
+  },
+  {
+    "id": "st-michael-union-springs",
+    "name": "St. Michael",
+    "town": "Union Springs",
+    "region": "Auburn and Ithaca",
+    "address": "162 Cayuga St, Union Springs, NY 13160",
+    "lat": 42.8422,
+    "lon": -76.6919,
+    "website": "https://thegoodshepherd.cc/",
+    "source": "https://thegoodshepherd.cc/weekly-services/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "15:15",
+        "end": "15:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-lake-king-ferry",
+    "name": "Our Lady of the Lake",
+    "town": "King Ferry",
+    "region": "Auburn and Ithaca",
+    "address": "8695 State Route 90, King Ferry, NY 13081",
+    "lat": 42.665,
+    "lon": -76.6226,
+    "website": "https://thegoodshepherd.cc/",
+    "source": "https://thegoodshepherd.cc/weekly-services/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:45",
+        "note": "first Friday"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-aurora-ny",
+    "name": "St. Patrick",
+    "town": "Aurora, NY",
+    "region": "Auburn and Ithaca",
+    "address": "303 Main St, Aurora, NY 13026",
+    "lat": 42.7513,
+    "lon": -76.7016,
+    "website": "https://thegoodshepherd.cc/",
+    "source": "https://thegoodshepherd.cc/weekly-services/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The Sunday Mass is at noon in winter, and moves to 9 AM from Easter.",
+    "confessionNote": "After weekday Masses."
+  },
+  {
+    "id": "immaculate-conception-ithaca-ny",
+    "name": "Immaculate Conception",
+    "town": "Ithaca, NY",
+    "region": "Auburn and Ithaca",
+    "address": "113 N Geneva St, Ithaca, NY 14850",
+    "lat": 42.4402,
+    "lon": -76.5003,
+    "osm": ["way-337107556"],
+    "website": "https://www.immconch.org/",
+    "source": "https://www.immconch.org/abundant-spiritual-opportunities/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionSource": "https://www.immconch.org/sacraments/"
+  },
+  {
+    "id": "st-catherine-of-siena-ithaca-ny",
+    "name": "St. Catherine of Siena",
+    "town": "Ithaca, NY",
+    "region": "Auburn and Ithaca",
+    "address": "309 Siena Dr, Ithaca, NY 14850",
+    "lat": 42.469,
+    "lon": -76.4707,
+    "osm": ["way-539365657"],
+    "website": "https://www.stcathofsiena.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "cornell-catholic-community-ithaca-ny",
+    "name": "Cornell Catholic Community",
+    "town": "Ithaca, NY",
+    "region": "Auburn and Ithaca",
+    "address": "548 College Ave, Ithaca, NY 14853",
+    "lat": 42.4448,
+    "lon": -76.486,
+    "website": "https://www.cornellcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "all-saints-lansing-ny",
+    "name": "All Saints",
+    "town": "Lansing, NY",
+    "region": "Auburn and Ithaca",
+    "address": "347 Ridge Rd, Lansing, NY 14882",
+    "lat": 42.5424,
+    "lon": -76.5388,
+    "osm": ["node-357652622"],
+    "website": "https://www.netcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-cross-freeville",
+    "name": "Holy Cross",
+    "town": "Freeville",
+    "region": "Auburn and Ithaca",
+    "address": "375 George Rd, Freeville, NY 13068",
+    "lat": 42.4922,
+    "lon": -76.3275,
+    "osm": ["node-357652770"],
+    "website": "https://www.netcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-groton",
+    "name": "St. Anthony",
+    "town": "Groton",
+    "region": "Auburn and Ithaca",
+    "address": "312 Locke Rd, Groton, NY 13073",
+    "lat": 42.604,
+    "lon": -76.3726,
+    "osm": ["way-70909822"],
+    "website": "https://www.netcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-the-apostle-trumansburg",
+    "name": "St. James the Apostle",
+    "town": "Trumansburg",
+    "region": "Auburn and Ithaca",
+    "address": "17 Whig St, Trumansburg, NY 14886",
+    "lat": 42.5398,
+    "lon": -76.6595,
+    "website": "https://www.marymotherofmercy.com/",
+    "source": "https://www.marymotherofmercy.com/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-elmira",
+    "name": "St. Mary",
+    "town": "Elmira",
+    "region": "Elmira and Corning",
+    "address": "224 Franklin St, Elmira, NY 14904",
+    "lat": 42.0769,
+    "lon": -76.8061,
+    "osm": ["node-357636907"],
+    "website": "https://www.elmiracatholic.org/",
+    "source": "https://www.elmiracatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-elmira",
+    "name": "St. Patrick",
+    "town": "Elmira",
+    "region": "Elmira and Corning",
+    "address": "604 Park Pl, Elmira, NY 14901",
+    "lat": 42.0941,
+    "lon": -76.8108,
+    "osm": ["way-815689005"],
+    "website": "https://www.elmiracatholic.org/",
+    "source": "https://www.elmiracatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-our-mother-horseheads",
+    "name": "St. Mary Our Mother",
+    "town": "Horseheads",
+    "region": "Elmira and Corning",
+    "address": "816 W Broad St, Horseheads, NY 14845",
+    "lat": 42.1669,
+    "lon": -76.8387,
+    "osm": ["relation-19811307"],
+    "website": "https://stmaryourmother.com/",
+    "source": "https://stmaryourmother.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "mount-saviour-monastery-pine-city-ny",
+    "name": "Mount Saviour Monastery",
+    "town": "Pine City, NY",
+    "region": "Elmira and Corning",
+    "address": "231 Monastery Rd, Pine City, NY 14871",
+    "lat": 42.0863,
+    "lon": -76.937,
+    "website": "https://www.msaviour.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "all-saints-st-mary-corning-ny",
+    "name": "All Saints (St. Mary)",
+    "town": "Corning, NY",
+    "region": "Elmira and Corning",
+    "address": "155 State St, Corning, NY 14830",
+    "lat": 42.1423,
+    "lon": -77.0618,
+    "osm": ["way-822768884"],
+    "website": "https://allsaintsparish.org/",
+    "source": "https://allsaintsparish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:30"
+      }
+    ],
+    "note": "The website sends you to the bulletin for the weekday Masses."
+  },
+  {
+    "id": "st-catherine-of-siena-addison-ny",
+    "name": "St. Catherine of Siena",
+    "town": "Addison, NY",
+    "region": "Elmira and Corning",
+    "address": "51 Maple St, Addison, NY 14801",
+    "lat": 42.1103,
+    "lon": -77.226,
+    "osm": ["way-822764817"],
+    "website": "https://www.simtparish.org/",
+    "source": "https://www.simtparish.org/mass-and-confessions/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-the-carpenter-campbell-ny",
+    "name": "St. Joseph the Carpenter",
+    "town": "Campbell, NY",
+    "region": "Elmira and Corning",
+    "address": "8508 Main St, Campbell, NY 14821",
+    "lat": 42.2328,
+    "lon": -77.1969,
+    "website": "https://www.simtparish.org/",
+    "source": "https://www.simtparish.org/mass-and-confessions/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-stanislaus-bradford-ny",
+    "name": "St. Stanislaus",
+    "town": "Bradford, NY",
+    "region": "Elmira and Corning",
+    "address": "7646 Whitehead Hill Rd, Bradford, NY 14815",
+    "lat": 42.3729,
+    "lon": -77.1116,
+    "website": "https://www.simtparish.org/",
+    "source": "https://www.simtparish.org/mass-and-confessions/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "16:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-bath-ny",
+    "name": "St. Mary",
+    "town": "Bath, NY",
+    "region": "Elmira and Corning",
+    "address": "32 E Morris St, Bath, NY 14810",
+    "lat": 42.3321,
+    "lon": -77.3158,
+    "osm": ["way-222394661"],
+    "website": "https://www.sjvbath.org/",
+    "source": "https://www.sjvbath.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-gabriel-hammondsport",
+    "name": "St. Gabriel",
+    "town": "Hammondsport",
+    "region": "Elmira and Corning",
+    "address": "78 Shethar St, Hammondsport, NY 14840",
+    "lat": 42.4088,
+    "lon": -77.2254,
+    "osm": ["way-481881502"],
+    "website": "https://www.sjvbath.org/",
+    "source": "https://www.sjvbath.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "10:00",
+        "end": "11:00"
+      },
+      {
+        "day": "Friday",
+        "start": "10:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-prattsburgh",
+    "name": "St. Patrick",
+    "town": "Prattsburgh",
+    "region": "Elmira and Corning",
+    "address": "47 N Main St, Prattsburgh, NY 14873",
+    "lat": 42.5274,
+    "lon": -77.2872,
+    "website": "https://www.ourladyofthelakescc.org/",
+    "source": "https://www.ourladyofthelakescc.org/spiritual-life/the-mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "15:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ann-hornell",
+    "name": "St. Ann",
+    "town": "Hornell",
+    "region": "Elmira and Corning",
+    "address": "31 Erie Ave, Hornell, NY 14843",
+    "lat": 42.3242,
+    "lon": -77.6583,
+    "osm": ["node-357636024"],
+    "website": "https://www.olv14843.org/",
+    "source": "https://www.olv14843.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "On Saturday from 3 PM in Advent and Lent."
+  },
+  {
+    "id": "st-mary-rexville",
+    "name": "St. Mary",
+    "town": "Rexville",
+    "region": "Elmira and Corning",
+    "address": "Church St, Rexville, NY 14877",
+    "lat": 42.0826,
+    "lon": -77.6607,
+    "osm": ["node-357586298"],
+    "website": "https://www.olv14843.org/",
+    "source": "https://www.olv14843.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-of-the-lake-watkins-glen",
+    "name": "St. Mary of the Lake",
+    "town": "Watkins Glen",
+    "region": "Elmira and Corning",
+    "address": "905 N Decatur St, Watkins Glen, NY 14891",
+    "lat": 42.3775,
+    "lon": -76.8699,
+    "osm": ["way-600453962"],
+    "website": "https://www.stmarystben.org/",
+    "source": "https://www.stmarystben.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-benedict-odessa-ny",
+    "name": "St. Benedict",
+    "town": "Odessa, NY",
+    "region": "Elmira and Corning",
+    "address": "304 Speedway, Odessa, NY 14869",
+    "lat": 42.3328,
+    "lon": -76.7929,
+    "website": "https://www.stmarystben.org/",
+    "source": "https://www.stmarystben.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-james-waverly-ny",
+    "name": "St. James",
+    "town": "Waverly, NY",
+    "region": "Elmira and Corning",
+    "address": "503 Clark St, Waverly, NY 14892",
+    "lat": 42.0036,
+    "lon": -76.5436,
+    "osm": ["node-357650926"],
+    "website": "https://blessed-trinity-parish.org/",
+    "source": "https://blessed-trinity-parish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Monday",
+        "start": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-owego",
+    "name": "St. Patrick",
+    "town": "Owego",
+    "region": "Elmira and Corning",
+    "address": "309 Front St, Owego, NY 13827",
+    "lat": 42.1058,
+    "lon": -76.2571,
+    "osm": ["way-222896201"],
+    "website": "https://blessed-trinity-parish.org/",
+    "source": "https://blessed-trinity-parish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-newark-valley",
+    "name": "St. John the Evangelist",
+    "town": "Newark Valley",
+    "region": "Elmira and Corning",
+    "address": "24 John St, Newark Valley, NY 13811",
+    "lat": 42.2234,
+    "lon": -76.1917,
+    "website": "https://blessed-trinity-parish.org/",
+    "source": "https://blessed-trinity-parish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "st-margaret-mary-apalachin",
+    "name": "St. Margaret Mary",
+    "town": "Apalachin",
+    "region": "Elmira and Corning",
+    "address": "1110 Pennsylvania Ave, Apalachin, NY 13732",
+    "lat": 42.0586,
+    "lon": -76.1688,
+    "osm": ["way-222084794"],
+    "website": "https://blessed-trinity-parish.org/",
+    "source": "https://blessed-trinity-parish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "06:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:30"
+      }
+    ]
+  }
+]

@@ -7,6 +7,7 @@
   },
   "baltimore": { "box": [38.8476, -79.4056, 39.6999, -76.0937], "churches": 119, "withTimes": 70 },
   "belleville": { "box": [37.0001, -90.2829, 38.833, -87.6818], "churches": 102, "withTimes": 75 },
+  "buffalo": { "box": [42.0752, -79.6977, 43.3261, -77.7755], "churches": 149, "withTimes": 110 },
   "chicago": { "box": [41.4961, -88.1783, 42.4775, -87.5323], "churches": 305, "withTimes": 213 },
   "cincinnati": {
     "box": [38.7469, -84.7896, 40.6554, -83.3807],
@@ -72,6 +73,7 @@
     "withTimes": 209
   },
   "pittsburgh": { "box": [39.8963, -80.3486, 41.057, -79.7196], "churches": 68, "withTimes": 5 },
+  "rochester": { "box": [42.0036, -77.9398, 43.3135, -76.1688], "churches": 134, "withTimes": 105 },
   "rockford": { "box": [41.6283, -90.6425, 42.505, -88.2393], "churches": 106, "withTimes": 60 },
   "saginaw": { "box": [43.1327, -84.9087, 44.1271, -82.5317], "churches": 78, "withTimes": 78 },
   "saint-cloud": {
