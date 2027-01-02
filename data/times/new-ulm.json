@@ -1,0 +1,1941 @@
+[
+  {
+    "id": "cathedral-of-the-holy-trinity-new-ulm",
+    "name": "Cathedral of the Holy Trinity",
+    "town": "New Ulm",
+    "region": "New Ulm and St. Peter",
+    "address": "605 N State St, New Ulm, MN 56073",
+    "lat": 44.318,
+    "lon": -94.4682,
+    "osm": ["way-458396008"],
+    "website": "https://www.holycrossafc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-new-ulm",
+    "name": "St. Mary",
+    "town": "New Ulm",
+    "region": "New Ulm and St. Peter",
+    "address": "417 S Minnesota St, New Ulm, MN 56073",
+    "lat": 44.3089,
+    "lon": -94.4542,
+    "osm": ["way-559878793", "node-4513003419"],
+    "website": "https://www.holycrossafc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-searles",
+    "name": "St. John the Baptist",
+    "town": "Searles",
+    "region": "New Ulm and St. Peter",
+    "address": "18241 1st Ave, New Ulm, MN 56073",
+    "lat": 44.2286,
+    "lon": -94.4348,
+    "website": "https://www.holycrossafc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-george-west-newton-township",
+    "name": "St. George",
+    "town": "West Newton Township",
+    "region": "New Ulm and St. Peter",
+    "address": "63105 Fort Rd, New Ulm, MN 56073",
+    "lat": 44.3894,
+    "lon": -94.5325,
+    "website": "https://www.holycrossafc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-st-peter-mn",
+    "name": "St. Peter",
+    "town": "St. Peter, MN",
+    "region": "New Ulm and St. Peter",
+    "address": "1801 W Broadway Ave, St. Peter, MN 56082",
+    "lat": 44.3321,
+    "lon": -93.9767,
+    "osm": ["way-544872080"],
+    "website": "https://www.apostlespeterandpaulafc.org/",
+    "source": "https://www.apostlespeterandpaulafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-nicollet",
+    "name": "St. Paul",
+    "town": "Nicollet",
+    "region": "New Ulm and St. Peter",
+    "address": "410 5th St, Nicollet, MN 56074",
+    "lat": 44.2741,
+    "lon": -94.1903,
+    "website": "https://www.apostlespeterandpaulafc.org/",
+    "source": "https://www.apostlespeterandpaulafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-north-mankato",
+    "name": "Holy Rosary",
+    "town": "North Mankato",
+    "region": "New Ulm and St. Peter",
+    "address": "525 Grant Ave, North Mankato, MN 56003",
+    "lat": 44.1725,
+    "lon": -94.0158,
+    "osm": ["way-1116120131"],
+    "website": "https://www.apostlespeterandpaulafc.org/",
+    "source": "https://www.apostlespeterandpaulafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-sleepy-eye",
+    "name": "St. Mary",
+    "town": "Sleepy Eye",
+    "region": "New Ulm and St. Peter",
+    "address": "636 1st Ave N, Sleepy Eye, MN 56085",
+    "lat": 44.3037,
+    "lon": -94.7235,
+    "osm": ["way-459469740"],
+    "website": "https://www.divinemercyafc.org/",
+    "source": "https://www.divinemercyafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "japanese-martyrs-leavenworth",
+    "name": "Japanese Martyrs",
+    "town": "Leavenworth",
+    "region": "New Ulm and St. Peter",
+    "address": "30881 County Rd 24, Sleepy Eye, MN 56085",
+    "lat": 44.2222,
+    "lon": -94.8033,
+    "website": "https://www.divinemercyafc.org/",
+    "source": "https://www.divinemercyafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "20:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:00",
+        "end": "11:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "19:30",
+        "end": "19:45"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-morgan",
+    "name": "St. Michael",
+    "town": "Morgan",
+    "region": "New Ulm and St. Peter",
+    "address": "510 W 3rd St, Morgan, MN 56266",
+    "lat": 44.4176,
+    "lon": -94.9263,
+    "website": "https://www.divinemercyafc.org/",
+    "source": "https://www.divinemercyafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "end": "09:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-comfrey",
+    "name": "St. Paul",
+    "town": "Comfrey",
+    "region": "New Ulm and St. Peter",
+    "address": "209 N Field St, Comfrey, MN 56019",
+    "lat": 44.1111,
+    "lon": -94.906,
+    "website": "https://www.divinemercyafc.org/",
+    "source": "https://www.divinemercyafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "09:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "09:30",
+        "end": "10:30",
+        "note": "first Wednesday"
+      }
+    ]
+  },
+  {
+    "id": "st-raphael-springfield-mn",
+    "name": "St. Raphael",
+    "town": "Springfield, MN",
+    "region": "New Ulm and St. Peter",
+    "address": "20 W Van Dusen St, Springfield, MN 56087",
+    "lat": 44.2413,
+    "lon": -94.9776,
+    "osm": ["way-1309105086"],
+    "website": "https://www.vineandbranchesafc.org/",
+    "source": "https://www.vineandbranchesafc.org/contact",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "note": "Weekday Masses are in the bulletin."
+  },
+  {
+    "id": "st-joseph-lamberton",
+    "name": "St. Joseph",
+    "town": "Lamberton",
+    "region": "New Ulm and St. Peter",
+    "address": "400 W 2nd Ave, Lamberton, MN 56152",
+    "lat": 44.2306,
+    "lon": -95.2685,
+    "website": "https://www.vineandbranchesafc.org/",
+    "source": "https://www.vineandbranchesafc.org/contact-1",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:15"
+      }
+    ],
+    "confessionSource": "https://www.vineandbranchesafc.org/contact",
+    "note": "Other weekday Masses are in the bulletin."
+  },
+  {
+    "id": "st-thomas-sanborn-mn",
+    "name": "St. Thomas",
+    "town": "Sanborn, MN",
+    "region": "New Ulm and St. Peter",
+    "address": "301 E Winona St, Sanborn, MN 56083",
+    "lat": 44.2087,
+    "lon": -95.1257,
+    "website": "https://www.dnu.org/sanborn",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-redeemer-marshall-mn",
+    "name": "Holy Redeemer",
+    "town": "Marshall, MN",
+    "region": "Marshall and Redwood Falls",
+    "address": "503 W Lyon St, Marshall, MN 56258",
+    "lat": 44.4502,
+    "lon": -95.792,
+    "osm": ["way-741349699"],
+    "website": "https://www.mmogafc.org/",
+    "source": "https://www.mmogafc.org/mass-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.mmogafc.org/reconciliation.html"
+  },
+  {
+    "id": "st-mary-cottonwood",
+    "name": "St. Mary",
+    "town": "Cottonwood",
+    "region": "Marshall and Redwood Falls",
+    "address": "255 W 4th St S, Cottonwood, MN 56229",
+    "lat": 44.6088,
+    "lon": -95.6742,
+    "website": "https://www.mmogafc.org/",
+    "source": "https://www.mmogafc.org/mass-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15"
+      }
+    ],
+    "confessionSource": "https://www.mmogafc.org/reconciliation.html"
+  },
+  {
+    "id": "st-michael-milroy",
+    "name": "St. Michael",
+    "town": "Milroy",
+    "region": "Marshall and Redwood Falls",
+    "address": "400 Cedar St, Milroy, MN 56263",
+    "lat": 44.4164,
+    "lon": -95.553,
+    "osm": ["way-796370578"],
+    "website": "https://www.mmogafc.org/",
+    "source": "https://www.mmogafc.org/mass-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      }
+    ],
+    "confessionSource": "https://www.mmogafc.org/reconciliation.html"
+  },
+  {
+    "id": "st-mary-tracy",
+    "name": "St. Mary",
+    "town": "Tracy",
+    "region": "Marshall and Redwood Falls",
+    "address": "285 6th St, Tracy, MN 56175",
+    "lat": 44.2359,
+    "lon": -95.6231,
+    "website": "https://www.mmogafc.org/",
+    "source": "https://www.mmogafc.org/mass-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:00"
+      }
+    ],
+    "confessionSource": "https://www.mmogafc.org/reconciliation.html"
+  },
+  {
+    "id": "st-edward-minneota",
+    "name": "St. Edward",
+    "town": "Minneota",
+    "region": "Marshall and Redwood Falls",
+    "address": "409 N Adams St, Minneota, MN 56264",
+    "lat": 44.564,
+    "lon": -95.987,
+    "website": "https://www.goodteacherafc.com/",
+    "source": "https://www.goodteacherafc.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "school Mass"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "10:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-eloi-ghent",
+    "name": "St. Eloi",
+    "town": "Ghent",
+    "region": "Marshall and Redwood Falls",
+    "address": "306 W McQuestion St, Ghent, MN 56239",
+    "lat": 44.5159,
+    "lon": -95.8945,
+    "website": "https://www.goodteacherafc.com/",
+    "source": "https://www.goodteacherafc.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      }
+    ],
+    "note": "There is also a noon Mass from Monday to Saturday at the convent in Ghent."
+  },
+  {
+    "id": "st-catherine-redwood-falls",
+    "name": "St. Catherine",
+    "town": "Redwood Falls",
+    "region": "Marshall and Redwood Falls",
+    "address": "900 E Flynn St, Redwood Falls, MN 56283",
+    "lat": 44.5334,
+    "lon": -95.1061,
+    "osm": ["way-201222110"],
+    "website": "https://www.mohafc.org/",
+    "source": "https://www.mohafc.org/mass-times-popup",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Half an hour before Masses."
+  },
+  {
+    "id": "st-anne-wabasso",
+    "name": "St. Anne",
+    "town": "Wabasso",
+    "region": "Marshall and Redwood Falls",
+    "address": "950 North St, Wabasso, MN 56293",
+    "lat": 44.4027,
+    "lon": -95.2543,
+    "osm": ["way-246341263"],
+    "website": "https://www.mohafc.org/",
+    "source": "https://www.mohafc.org/mass-times-popup",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Half an hour before Masses."
+  },
+  {
+    "id": "st-peter-canby",
+    "name": "St. Peter",
+    "town": "Canby",
+    "region": "Marshall and Redwood Falls",
+    "address": "307 W 4th St, Canby, MN 56220",
+    "lat": 44.7134,
+    "lon": -96.2759,
+    "website": "https://www.christthekingafc.com/",
+    "source": "https://www.christthekingafc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "From July to October 2026 the Saturday Mass was at 5:00 PM. Weekday Masses are from the January 2027 calendar."
+  },
+  {
+    "id": "st-leo",
+    "name": "St. Leo",
+    "town": "St. Leo",
+    "region": "Marshall and Redwood Falls",
+    "address": "202 W Church St, St. Leo, MN 56264",
+    "lat": 44.7173,
+    "lon": -96.0542,
+    "website": "https://www.christthekingafc.com/",
+    "source": "https://www.christthekingafc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "ss-peter-and-paul-ivanhoe",
+    "name": "Ss. Peter and Paul",
+    "town": "Ivanhoe",
+    "region": "Marshall and Redwood Falls",
+    "address": "111 N Sherwood St, Ivanhoe, MN 56142",
+    "lat": 44.4604,
+    "lon": -96.2488,
+    "website": "https://www.christthekingafc.com/",
+    "source": "https://www.christthekingafc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "March, April and June"
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "January and May"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "February"
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend times change each month; these are the parish group’s times to June 2027. Weekday Masses are from its January 2027 calendar."
+  },
+  {
+    "id": "st-dionysius-tyler",
+    "name": "St. Dionysius",
+    "town": "Tyler",
+    "region": "Marshall and Redwood Falls",
+    "address": "203 Linwood St, Tyler, MN 56178",
+    "lat": 44.2786,
+    "lon": -96.1314,
+    "website": "https://www.christthekingafc.com/",
+    "source": "https://www.christthekingafc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "March, April and June"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "February"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "January and May"
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend times change each month; these are the parish group’s times to June 2027. Weekday Masses are from its January 2027 calendar."
+  },
+  {
+    "id": "st-genevieve-lake-benton",
+    "name": "St. Genevieve",
+    "town": "Lake Benton",
+    "region": "Marshall and Redwood Falls",
+    "address": "119 S Sherman St, Lake Benton, MN 56149",
+    "lat": 44.2608,
+    "lon": -96.2909,
+    "website": "https://www.christthekingafc.com/",
+    "source": "https://www.christthekingafc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "January and May"
+      },
+      {
+        "day": "Thursday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "February and April"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "March and June"
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend times change each month; these are the parish group’s times to June 2027. Weekday Masses are from its January 2027 calendar."
+  },
+  {
+    "id": "st-john-cantius-wilno",
+    "name": "St. John Cantius",
+    "town": "Wilno",
+    "region": "Marshall and Redwood Falls",
+    "address": "3069 Kowno St, Ivanhoe, MN 56142",
+    "lat": 44.4991,
+    "lon": -96.2318,
+    "website": "https://www.christthekingafc.com/",
+    "source": "https://www.christthekingafc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "February"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "January and May"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "March and June"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "April"
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend times change each month; these are the parish group’s times to June 2027. Weekday Masses are from its January 2027 calendar."
+  },
+  {
+    "id": "st-mary-willmar",
+    "name": "St. Mary",
+    "town": "Willmar",
+    "region": "Willmar and Montevideo",
+    "address": "713 12th St SW, Willmar, MN 56201",
+    "lat": 45.1151,
+    "lon": -95.0575,
+    "osm": ["way-1184584438"],
+    "website": "https://www.ourlivingwater.org/",
+    "source": "https://www.ourlivingwater.org/mass--sacrament-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-lakes-spicer",
+    "name": "Our Lady of the Lakes",
+    "town": "Spicer",
+    "region": "Willmar and Montevideo",
+    "address": "6680 153rd Ave NE, Spicer, MN 56288",
+    "lat": 45.2721,
+    "lon": -94.9534,
+    "osm": ["node-12648109146"],
+    "website": "https://www.ourlivingwater.org/",
+    "source": "https://www.ourlivingwater.org/mass--sacrament-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-clara-clara-city",
+    "name": "St. Clara",
+    "town": "Clara City",
+    "region": "Willmar and Montevideo",
+    "address": "414 N Main St, Clara City, MN 56222",
+    "lat": 44.9586,
+    "lon": -95.3695,
+    "website": "https://www.ourlivingwater.org/",
+    "source": "https://www.ourlivingwater.org/mass--sacrament-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-montevideo",
+    "name": "St. Joseph",
+    "town": "Montevideo",
+    "region": "Willmar and Montevideo",
+    "address": "512 Black Oak Ave, Montevideo, MN 56265",
+    "lat": 44.9488,
+    "lon": -95.7197,
+    "website": "https://www.holyfamilyarea.org/",
+    "source": "https://www.holyfamilyarea.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "09:45"
+      }
+    ],
+    "note": "Weekday times are from the monthly calendar linked on that page."
+  },
+  {
+    "id": "st-andrew-granite-falls",
+    "name": "St. Andrew",
+    "town": "Granite Falls",
+    "region": "Willmar and Montevideo",
+    "address": "450 11th Ave, Granite Falls, MN 56241",
+    "lat": 44.808,
+    "lon": -95.545,
+    "website": "https://www.holyfamilyarea.org/",
+    "source": "https://www.holyfamilyarea.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15"
+      }
+    ],
+    "note": "Weekday times are from the monthly calendar linked on that page."
+  },
+  {
+    "id": "st-james-dawson",
+    "name": "St. James",
+    "town": "Dawson",
+    "region": "Willmar and Montevideo",
+    "address": "1012 Locust St, Dawson, MN 56232",
+    "lat": 44.9319,
+    "lon": -96.0615,
+    "website": "https://www.holyfamilyarea.org/",
+    "source": "https://www.holyfamilyarea.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:40"
+      }
+    ],
+    "note": "Weekday times are from the monthly calendar linked on that page."
+  },
+  {
+    "id": "st-francis-benson-mn",
+    "name": "St. Francis",
+    "town": "Benson, MN",
+    "region": "Willmar and Montevideo",
+    "address": "508 13th St N, Benson, MN 56215",
+    "lat": 45.3179,
+    "lon": -95.5983,
+    "website": "https://www.stisidorethefarmerafc.org/",
+    "source": "https://www.stisidorethefarmerafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "January–March and October–December"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "July–September"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "April–June"
+      }
+    ],
+    "confessions": [],
+    "note": "From the parish group’s rotation schedule for 2027, linked on that page.",
+    "confessionNote": "Also 30 minutes before every weekend Mass. On Tuesday after the 8:30 AM Mass."
+  },
+  {
+    "id": "sacred-heart-murdock",
+    "name": "Sacred Heart",
+    "town": "Murdock",
+    "region": "Willmar and Montevideo",
+    "address": "201 Orleans St, Murdock, MN 56271",
+    "lat": 45.2256,
+    "lon": -95.3958,
+    "website": "https://www.stisidorethefarmerafc.org/",
+    "source": "https://www.stisidorethefarmerafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "April–June"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "January–March and October–December"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "July–September"
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish",
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [],
+    "note": "From the parish group’s rotation schedule for 2027, linked on that page.",
+    "confessionNote": "Also 30 minutes before every weekend Mass. On Thursday after the 8:30 AM Mass."
+  },
+  {
+    "id": "st-john-appleton-mn",
+    "name": "St. John",
+    "town": "Appleton, MN",
+    "region": "Willmar and Montevideo",
+    "address": "350 S Edquist St, Appleton, MN 56208",
+    "lat": 45.1958,
+    "lon": -96.0122,
+    "osm": ["node-2204145200", "node-2204145309"],
+    "website": "https://www.stisidorethefarmerafc.org/",
+    "source": "https://www.stisidorethefarmerafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "July–September"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "April–June"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "January–March and October–December"
+      }
+    ],
+    "confessions": [],
+    "note": "From the parish group’s rotation schedule for 2027, linked on that page.",
+    "confessionNote": "Also 30 minutes before every weekend Mass."
+  },
+  {
+    "id": "st-john-ortonville-mn",
+    "name": "St. John",
+    "town": "Ortonville, MN",
+    "region": "Willmar and Montevideo",
+    "address": "421 Madison Ave, Ortonville, MN 56278",
+    "lat": 45.3076,
+    "lon": -96.4441,
+    "website": "https://www.spiritoflifeafc.org/",
+    "source": "https://www.spiritoflifeafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "note": "Weekend Mass times change places with the other churches of the group every four months."
+  },
+  {
+    "id": "st-michael-madison-mn",
+    "name": "St. Michael",
+    "town": "Madison, MN",
+    "region": "Willmar and Montevideo",
+    "address": "412 3rd St W, Madison, MN 56256",
+    "lat": 45.0113,
+    "lon": -96.1905,
+    "website": "https://www.spiritoflifeafc.org/",
+    "source": "https://www.spiritoflifeafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:00"
+      }
+    ],
+    "note": "Weekend Mass times change places with the other churches of the group every four months."
+  },
+  {
+    "id": "holy-rosary-graceville",
+    "name": "Holy Rosary",
+    "town": "Graceville",
+    "region": "Willmar and Montevideo",
+    "address": "511 Studdart Ave, Graceville, MN 56240",
+    "lat": 45.5677,
+    "lon": -96.4376,
+    "website": "https://www.spiritoflifeafc.org/",
+    "source": "https://www.spiritoflifeafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:00"
+      }
+    ],
+    "note": "Weekend Mass times change places with the other churches of the group every four months."
+  },
+  {
+    "id": "st-joseph-rosen",
+    "name": "St. Joseph",
+    "town": "Rosen",
+    "region": "Willmar and Montevideo",
+    "address": "1258 340th St, Bellingham, MN 56212",
+    "lat": 45.1535,
+    "lon": -96.4002,
+    "website": "https://www.spiritoflifeafc.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "holy-redeemer-renville",
+    "name": "Holy Redeemer",
+    "town": "Renville",
+    "region": "Willmar and Montevideo",
+    "address": "106 SE 3rd St, Renville, MN 56284",
+    "lat": 44.7891,
+    "lon": -95.2086,
+    "website": "https://www.heartofjesusafc.org/",
+    "source": "https://www.heartofjesusafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      }
+    ],
+    "note": "Weekday Masses are in the Mass calendar linked on that page."
+  },
+  {
+    "id": "st-aloysius-olivia",
+    "name": "St. Aloysius",
+    "town": "Olivia",
+    "region": "Willmar and Montevideo",
+    "address": "302 S 10th St, Olivia, MN 56277",
+    "lat": 44.7743,
+    "lon": -94.9911,
+    "website": "https://www.heartofjesusafc.org/",
+    "source": "https://www.heartofjesusafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "note": "Weekday Masses are in the Mass calendar linked on that page."
+  },
+  {
+    "id": "st-mary-bird-island",
+    "name": "St. Mary",
+    "town": "Bird Island",
+    "region": "Willmar and Montevideo",
+    "address": "220 S 10th St, Bird Island, MN 55310",
+    "lat": 44.7662,
+    "lon": -94.8995,
+    "website": "https://www.heartofjesusafc.org/",
+    "source": "https://www.heartofjesusafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      }
+    ],
+    "note": "Weekday Masses are in the Mass calendar linked on that page."
+  },
+  {
+    "id": "st-anastasia-hutchinson",
+    "name": "St. Anastasia",
+    "town": "Hutchinson",
+    "region": "Hutchinson and Litchfield",
+    "address": "400 Lake St SW, Hutchinson, MN 55350",
+    "lat": 44.8874,
+    "lon": -94.3859,
+    "website": "https://www.stanastasia.net/",
+    "source": "https://www.stanastasia.net/events/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface-stewart",
+    "name": "St. Boniface",
+    "town": "Stewart",
+    "region": "Hutchinson and Litchfield",
+    "address": "551 Main St, Stewart, MN 55385",
+    "lat": 44.7246,
+    "lon": -94.4836,
+    "website": "https://www.stanastasia.net/",
+    "source": "https://www.stanastasia.net/events/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-philip-litchfield-mn",
+    "name": "St. Philip",
+    "town": "Litchfield, MN",
+    "region": "Hutchinson and Litchfield",
+    "address": "821 E 5th St, Litchfield, MN 55355",
+    "lat": 45.1327,
+    "lon": -94.511,
+    "osm": ["way-615664410"],
+    "website": "https://www.shepherdofsouls.org/",
+    "source": "https://www.shepherdofsouls.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "note": "Two pages of the site disagree on the Saturday Mass and confessions, so they are left out."
+  },
+  {
+    "id": "our-lady-manannah",
+    "name": "Our Lady",
+    "town": "Manannah",
+    "region": "Hutchinson and Litchfield",
+    "address": "57482 County Rd 3, Watkins, MN 55389",
+    "lat": 45.2536,
+    "lon": -94.6175,
+    "website": "https://www.shepherdofsouls.org/",
+    "source": "https://www.shepherdofsouls.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anthony-watkins",
+    "name": "St. Anthony",
+    "town": "Watkins",
+    "region": "Hutchinson and Litchfield",
+    "address": "201 Central Ave S, Watkins, MN 55389",
+    "lat": 45.314,
+    "lon": -94.4089,
+    "website": "https://www.shepherdofsouls.org/",
+    "source": "https://www.shepherdofsouls.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-darwin",
+    "name": "St. John",
+    "town": "Darwin",
+    "region": "Hutchinson and Litchfield",
+    "address": "106 N 4th St, Darwin, MN 55324",
+    "lat": 45.0949,
+    "lon": -94.4047,
+    "website": "https://www.shepherdofsouls.org/",
+    "source": "https://www.shepherdofsouls.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-pius-x-glencoe",
+    "name": "St. Pius X",
+    "town": "Glencoe",
+    "region": "Hutchinson and Litchfield",
+    "address": "1014 Knight Ave N, Glencoe, MN 55336",
+    "lat": 44.7697,
+    "lon": -94.1473,
+    "osm": ["way-1137983202"],
+    "website": "https://www.corpuschristiafc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-gaylord-mn",
+    "name": "St. Michael",
+    "town": "Gaylord, MN",
+    "region": "Hutchinson and Litchfield",
+    "address": "411 Court Ave, Gaylord, MN 55334",
+    "lat": 44.5555,
+    "lon": -94.2208,
+    "website": "https://www.corpuschristiafc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-arlington",
+    "name": "St. Mary",
+    "town": "Arlington",
+    "region": "Hutchinson and Litchfield",
+    "address": "504 7th Ave NW, Arlington, MN 55307",
+    "lat": 44.6115,
+    "lon": -94.0856,
+    "website": "https://www.corpuschristiafc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-silver-lake",
+    "name": "Holy Family",
+    "town": "Silver Lake",
+    "region": "Hutchinson and Litchfield",
+    "address": "700 W Main St, Silver Lake, MN 55381",
+    "lat": 44.9032,
+    "lon": -94.2019,
+    "website": "https://jp2afc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-winsted",
+    "name": "Holy Trinity",
+    "town": "Winsted",
+    "region": "Hutchinson and Litchfield",
+    "address": "111 Winsted Ave W, Winsted, MN 55395",
+    "lat": 44.965,
+    "lon": -94.0472,
+    "osm": ["way-404323775"],
+    "website": "https://jp2afc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-fairfax",
+    "name": "St. Andrew",
+    "town": "Fairfax",
+    "region": "Hutchinson and Litchfield",
+    "address": "15 SE 1st St, Fairfax, MN 55332",
+    "lat": 44.5288,
+    "lon": -94.7195,
+    "website": "https://allsaintsafc.org/",
+    "source": "https://allsaintsafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "January–February and July–August"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "May–June and November–December"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "March–April and September–October"
+      }
+    ],
+    "confessions": [],
+    "note": "From the 2026–27 schedule linked on that page. Weekday Masses are in the bulletin."
+  },
+  {
+    "id": "st-willibrord-gibbon",
+    "name": "St. Willibrord",
+    "town": "Gibbon",
+    "region": "Hutchinson and Litchfield",
+    "address": "1032 Ash Ave, Gibbon, MN 55335",
+    "lat": 44.5335,
+    "lon": -94.5282,
+    "website": "https://allsaintsafc.org/",
+    "source": "https://allsaintsafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "March–April and September–October"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "January–February and July–August"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "May–June and November–December"
+      }
+    ],
+    "confessions": [],
+    "note": "From the 2026–27 schedule linked on that page. Weekday Masses are in the bulletin."
+  },
+  {
+    "id": "st-francis-de-sales-winthrop",
+    "name": "St. Francis de Sales",
+    "town": "Winthrop",
+    "region": "Hutchinson and Litchfield",
+    "address": "510 N Brown St, Winthrop, MN 55396",
+    "lat": 44.543,
+    "lon": -94.3664,
+    "website": "https://allsaintsafc.org/",
+    "source": "https://allsaintsafc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "May–June and November–December"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "March–April and September–October"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "January–February and July–August"
+      }
+    ],
+    "confessions": [],
+    "note": "From the 2026–27 schedule linked on that page. Weekday Masses are in the bulletin."
+  }
+]

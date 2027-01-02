@@ -23,6 +23,7 @@ export const STATES = [
   { slug: 'pennsylvania', name: 'Pennsylvania' },
   { slug: 'illinois', name: 'Illinois' },
   { slug: 'wisconsin', name: 'Wisconsin' },
+  { slug: 'minnesota', name: 'Minnesota' },
 ] as const
 export type State = (typeof STATES)[number]
 export type StateSlug = State['slug']
@@ -490,6 +491,50 @@ export const DIOCESES = [
       'Medford and Park Falls',
       'Rhinelander and Merrill',
       'Eagle River and Woodruff',
+    ],
+  },
+  {
+    name: 'Archdiocese of Saint Paul and Minneapolis',
+    slug: 'saint-paul-minneapolis',
+    state: 'minnesota',
+    regions: [
+      'Minneapolis, North Side',
+      'Minneapolis, South Side',
+      'St. Paul',
+      'Maplewood and Shoreview',
+      'Woodbury and Stillwater',
+      'Blaine and Forest Lake',
+      'Maple Grove and Plymouth',
+      'Edina and Bloomington',
+      'Eagan and Burnsville',
+      'Buffalo and Delano',
+      'Chaska and Waconia',
+      'Shakopee and New Prague',
+      'Faribault and Northfield',
+      'Hastings and Red Wing',
+    ],
+  },
+  {
+    name: 'Diocese of Winona-Rochester',
+    slug: 'winona-rochester',
+    state: 'minnesota',
+    regions: [
+      'Rochester and Wabasha',
+      'Winona and Caledonia',
+      'Austin and Owatonna',
+      'Mankato and Fairmont',
+      'Worthington and Pipestone',
+    ],
+  },
+  {
+    name: 'Diocese of New Ulm',
+    slug: 'new-ulm',
+    state: 'minnesota',
+    regions: [
+      'New Ulm and St. Peter',
+      'Marshall and Redwood Falls',
+      'Willmar and Montevideo',
+      'Hutchinson and Litchfield',
     ],
   },
 ] as const

@@ -428,4 +428,48 @@ export const COVERS: Record<Region, string> = {
     'Rhinelander, Merrill, Tomahawk, Harrison, Pelican Lake, Three Lakes, Sugar Camp and nearby, in Central Time',
   'Eagle River and Woodruff':
     'Eagle River, Woodruff, Mercer, Lac du Flambeau, Manitowish Waters, Boulder Junction, Sayner, Phelps and Land O’ Lakes, in Central Time',
+  'Minneapolis, North Side':
+    'Minneapolis north of Interstate 394 and downtown, Northeast Minneapolis and St. Anthony, in Central Time',
+  'Minneapolis, South Side': 'Minneapolis south of Interstate 394 and downtown, in Central Time',
+  'St. Paul': 'St. Paul, in Central Time',
+  'Maplewood and Shoreview':
+    'Maplewood, North St. Paul, Roseville, Little Canada, New Brighton, Shoreview, White Bear Lake and Mahtomedi, in Central Time',
+  'Woodbury and Stillwater':
+    'Woodbury, Oakdale, Cottage Grove, St. Paul Park, Stillwater, Bayport and Lake St. Croix Beach, in Central Time',
+  'Blaine and Forest Lake':
+    'Blaine, Coon Rapids, Anoka, Ramsey, Fridley, Columbia Heights, Ham Lake, Lino Lakes, Hugo, Forest Lake, North Branch, Rush City and nearby, in Central Time',
+  'Maple Grove and Plymouth':
+    'Maple Grove, Plymouth, Brooklyn Park, Brooklyn Center, Robbinsdale, Crystal, New Hope, Golden Valley, Medina, Corcoran, Dayton, Rogers and nearby, in Central Time',
+  'Edina and Bloomington':
+    'Edina, Bloomington, Richfield, St. Louis Park, Hopkins, Minnetonka, Wayzata, Eden Prairie, Excelsior, Mound and nearby, in Central Time',
+  'Eagan and Burnsville':
+    'Eagan, Burnsville, Lakeville, Farmington, Rosemount, Inver Grove Heights, Mendota, West St. Paul and South St. Paul, in Central Time',
+  'Buffalo and Delano':
+    'Buffalo, Delano, Monticello, Albertville, St. Michael, Clearwater, Annandale, Maple Lake and Waverly, in Central Time',
+  'Chaska and Waconia':
+    'Chaska, Chanhassen, Carver, Victoria, Waconia, Cologne, Norwood Young America, Watertown and St. Bonifacius, in Central Time',
+  'Shakopee and New Prague':
+    'Shakopee, Savage, Prior Lake, Elko New Market, Jordan, Belle Plaine, New Prague, Le Sueur, Le Center, Cleveland and nearby, in Central Time',
+  'Faribault and Northfield':
+    'Faribault, Northfield, Lonsdale, Montgomery, Waterville, Elysian, Kenyon and nearby, in Central Time',
+  'Hastings and Red Wing':
+    'Hastings, Red Wing, Cannon Falls, Hampton, Vermillion, Miesville, Goodhue, Zumbrota, Pine Island and nearby, in Central Time',
+  'Rochester and Wabasha':
+    'Rochester, Byron, Kasson, Dodge Center, Stewartville, Eyota, St. Charles, Plainview, Mazeppa, Lake City, Wabasha, Kellogg and nearby, in Central Time',
+  'Winona and Caledonia':
+    'Winona, Rollingstone, Lewiston, Rushford, La Crescent, Hokah, Brownsville, Caledonia, Chatfield, Preston, Canton and Lanesboro, in Central Time',
+  'Austin and Owatonna':
+    'Austin, Owatonna, Medford, Blooming Prairie, Hayfield, Albert Lea, Adams, Lyle, Grand Meadow, LeRoy, Spring Valley and nearby, in Central Time',
+  'Mankato and Fairmont':
+    'Mankato, St. Clair, Madison Lake, Janesville, Waseca, New Richland, Lake Crystal, Mapleton, Wells, Blue Earth, Fairmont, St. James, Madelia and nearby, in Central Time',
+  'Worthington and Pipestone':
+    'Worthington, Adrian, Luverne, Pipestone, Slayton, Fulda, Currie, Westbrook, Windom, Heron Lake, Lakefield, Jackson, Sherburn and nearby, in Central Time',
+  'New Ulm and St. Peter':
+    'New Ulm, St. Peter, Nicollet, North Mankato, Sleepy Eye, Springfield, Lamberton, Sanborn, Comfrey, Morgan and nearby, in Central Time',
+  'Marshall and Redwood Falls':
+    'Marshall, Redwood Falls, Wabasso, Cottonwood, Minneota, Ghent, Canby, Ivanhoe, Tyler, Lake Benton, Tracy, Milroy and nearby, in Central Time',
+  'Willmar and Montevideo':
+    'Willmar, Spicer, Benson, Murdock, Clara City, Montevideo, Granite Falls, Dawson, Madison, Appleton, Ortonville, Graceville, Renville, Olivia, Bird Island and nearby, in Central Time',
+  'Hutchinson and Litchfield':
+    'Hutchinson, Litchfield, Darwin, Watkins, Glencoe, Silver Lake, Winsted, Stewart, Arlington, Gaylord, Winthrop, Gibbon and Fairfax, in Central Time',
 }

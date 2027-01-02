@@ -52,6 +52,7 @@
   "madison": { "box": [42.4994, -91.0704, 43.9657, -88.5791], "churches": 130, "withTimes": 16 },
   "marquette": { "box": [45.1081, -90.1645, 47.4665, -83.7384], "churches": 86, "withTimes": 22 },
   "milwaukee": { "box": [42.51, -88.9286, 43.9105, -87.7087], "churches": 209, "withTimes": 179 },
+  "new-ulm": { "box": [44.1111, -96.4441, 45.5677, -93.9767], "churches": 58, "withTimes": 47 },
   "owensboro": { "box": [36.5079, -89.1917, 37.9344, -86.1165], "churches": 78, "withTimes": 46 },
   "peoria": { "box": [39.9083, -91.4314, 41.5848, -87.6231], "churches": 136, "withTimes": 107 },
   "philadelphia": {
@@ -62,6 +63,11 @@
   "pittsburgh": { "box": [39.8963, -80.3486, 41.057, -79.7196], "churches": 68, "withTimes": 5 },
   "rockford": { "box": [41.6283, -90.6425, 42.505, -88.2393], "churches": 106, "withTimes": 60 },
   "saginaw": { "box": [43.1327, -84.9087, 44.1271, -82.5317], "churches": 78, "withTimes": 78 },
+  "saint-paul-minneapolis": {
+    "box": [44.1978, -94.1234, 45.6873, -92.5148],
+    "churches": 201,
+    "withTimes": 113
+  },
   "scranton": { "box": [40.9151, -77.5435, 41.9881, -74.7043], "churches": 132, "withTimes": 105 },
   "springfield-il": {
     "box": [38.6726, -91.4043, 40.0869, -87.6138],
@@ -79,6 +85,11 @@
     "box": [37.2708, -82.4889, 40.6117, -77.7319],
     "churches": 117,
     "withTimes": 99
+  },
+  "winona-rochester": {
+    "box": [43.5035, -96.3175, 44.4464, -91.2787],
+    "churches": 91,
+    "withTimes": 58
   },
   "youngstown": { "box": [40.6203, -81.5991, 41.9564, -80.5346], "churches": 83, "withTimes": 82 }
 }
