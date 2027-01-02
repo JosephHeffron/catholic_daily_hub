@@ -24,6 +24,8 @@ export const STATES = [
   { slug: 'illinois', name: 'Illinois' },
   { slug: 'wisconsin', name: 'Wisconsin' },
   { slug: 'minnesota', name: 'Minnesota' },
+  { slug: 'iowa', name: 'Iowa' },
+  { slug: 'missouri', name: 'Missouri' },
 ] as const
 export type State = (typeof STATES)[number]
 export type StateSlug = State['slug']
@@ -569,6 +571,36 @@ export const DIOCESES = [
     slug: 'crookston',
     state: 'minnesota',
     regions: ['Bemidji and Park Rapids', 'Moorhead and Detroit Lakes', 'Crookston and Thief River'],
+  },
+  {
+    name: 'Diocese of Des Moines',
+    slug: 'des-moines',
+    state: 'iowa',
+    regions: [
+      'Des Moines',
+      'West Des Moines and Ankeny',
+      'Council Bluffs and Harlan',
+      'Atlantic and Guthrie Center',
+      'Creston and Red Oak',
+    ],
+  },
+  {
+    name: 'Diocese of Davenport',
+    slug: 'davenport',
+    state: 'iowa',
+    regions: ['Davenport and Clinton', 'Iowa City and Grinnell', 'Burlington and Ottumwa'],
+  },
+  {
+    name: 'Diocese of Sioux City',
+    slug: 'sioux-city',
+    state: 'iowa',
+    regions: ['Sioux City and the northwest'],
+  },
+  {
+    name: 'Diocese of Kansas City-Saint Joseph',
+    slug: 'kansas-city',
+    state: 'missouri',
+    regions: ['Kansas City, Missouri', 'Lee’s Summit and Clinton', 'St. Joseph and Chillicothe'],
   },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]

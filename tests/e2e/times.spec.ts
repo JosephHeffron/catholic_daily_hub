@@ -34,6 +34,8 @@ test('lists the states, and opens one', async ({ page }) => {
     'Illinois',
     'Wisconsin',
     'Minnesota',
+    'Iowa',
+    'Missouri',
   ])
   await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
     '300 churches, 218 with Mass times',
@@ -951,6 +953,50 @@ test('shows Minnesota, in Central Time', async ({ page }) => {
   }
   await page.getByText('What each region covers').click()
   await expect(page.getByText(/^Hutchinson and Litchfield: .* in Central Time$/)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows Iowa, apart from Dubuque', async ({ page }) => {
+  await openState(page, 'iowa')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(3)
+  for (const [name, count] of [
+    ['Des Moines', 14],
+    ['West Des Moines and Ankeny', 19],
+    ['Council Bluffs and Harlan', 20],
+    ['Atlantic and Guthrie Center', 13],
+    ['Creston and Red Oak', 17],
+    ['Davenport and Clinton', 19],
+    ['Iowa City and Grinnell', 12],
+    ['Burlington and Ottumwa', 18],
+    ['Sioux City and the northwest', 2],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Burlington and Ottumwa: .* in Central Time$/)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows Kansas City and northwest Missouri', async ({ page }) => {
+  await openState(page, 'missouri')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(1)
+  for (const [name, count] of [
+    ['Kansas City, Missouri', 28],
+    ['Lee’s Summit and Clinton', 9],
+    ['St. Joseph and Chillicothe', 15],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^St\. Joseph and Chillicothe: .* in Central Time$/)).toBeVisible()
   const { violations } = await new AxeBuilder({ page }).analyze()
   expect(violations.map((v) => v.id)).toEqual([])
 })

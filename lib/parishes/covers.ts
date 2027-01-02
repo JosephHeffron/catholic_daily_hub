@@ -504,4 +504,27 @@ export const COVERS: Record<Region, string> = {
     'Moorhead, Dilworth, Hawley, Barnesville, Detroit Lakes, Frazee, Mahnomen, White Earth, Waubun, Ada, Twin Valley, Halstad and nearby, in Central Time',
   'Crookston and Thief River':
     'Crookston, East Grand Forks, Red Lake Falls, Fosston, Thief River Falls, Warren, Hallock, Roseau, Warroad, Baudette and nearby, in Central Time',
+  'Des Moines': 'Des Moines and Urbandale, in Central Time',
+  'West Des Moines and Ankeny':
+    'West Des Moines, Waukee, Adel, Granger, Ankeny, Altoona, Elkhart, Carlisle, Norwalk, Indianola, Milo, Winterset and nearby, in Central Time',
+  'Council Bluffs and Harlan':
+    'Council Bluffs, Carter Lake, Glenwood, Missouri Valley, Logan, Woodbine, Dunlap, Harlan, Earling, Westphalia, Avoca, Neola and nearby, in Central Time',
+  'Atlantic and Guthrie Center':
+    'Atlantic, Anita, Audubon, Exira, Massena, Greenfield, Adair, Stuart, Guthrie Center, Panora, Bayard and Perry, in Central Time',
+  'Creston and Red Oak':
+    'Creston, Corning, Lenox, Mount Ayr, Osceola, Chariton, Leon, Corydon, Red Oak, Clarinda, Shenandoah, Hamburg and nearby, in Central Time',
+  'Davenport and Clinton':
+    'Davenport, Bettendorf, LeClaire, Clinton, Camanche, DeWitt, Tipton, West Branch, Wilton, Muscatine, West Liberty, Columbus Junction and nearby, in Central Time',
+  'Iowa City and Grinnell':
+    'Iowa City, Coralville, Solon, Oxford, Williamsburg, Marengo, Victor, Brooklyn, Grinnell, Colfax, Pella, Knoxville and nearby, in Central Time',
+  'Burlington and Ottumwa':
+    'Burlington, Mount Pleasant, West Point, Fort Madison, Keokuk, Fairfield, Washington, Riverside, Sigourney, Oskaloosa, Ottumwa, Albia, Centerville and nearby, in Central Time',
+  'Sioux City and the northwest':
+    'Sioux City, Le Mars, Sioux Center, Sheldon, Spirit Lake, Spencer, Estherville, Algona, Storm Lake, Fort Dodge, Boone, Carroll, Denison, Onawa and nearby, in Central Time',
+  'Kansas City, Missouri':
+    'Kansas City, Gladstone, Grandview, Liberty, Kearney, Excelsior Springs, Smithville, Platte City and Weston, in Central Time',
+  'Lee’s Summit and Clinton':
+    'Independence, Blue Springs, Lee’s Summit, Belton, Harrisonville, Pleasant Hill, Higginsville, Lexington, Warrensburg, Holden, Clinton, Butler, Nevada and nearby, in Central Time',
+  'St. Joseph and Chillicothe':
+    'St. Joseph, Savannah, Maryville, Tarkio, Stanberry, Bethany, Princeton, Trenton, Gallatin, Cameron, Plattsburg, Chillicothe, Carrollton, Richmond and nearby, in Central Time',
 }
