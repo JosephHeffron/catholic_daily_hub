@@ -103,6 +103,12 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Archdiocese of Milwaukee': { lat: 43.2, lon: -88.3, miles: 75 },
     // Near Neillsville; it runs from Prairie du Chien to Athens and Prescott.
     'Diocese of La Crosse': { lat: 44.2, lon: -90.7, miles: 125 },
+    // Near Shawano; it runs from Oshkosh to Florence and Washington Island.
+    'Diocese of Green Bay': { lat: 44.7, lon: -88.2, miles: 90 },
+    // Near Sauk City; it runs from Beloit to Glen Haven and Berlin.
+    'Diocese of Madison': { lat: 43.2, lon: -89.8, miles: 75 },
+    // Near Winter; it runs from Hudson to Superior and Phelps.
+    'Diocese of Superior': { lat: 45.8, lon: -91.0, miles: 105 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -117,6 +123,7 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Diocese of Saginaw': 'saginaw.org',
   'Diocese of Erie': 'eriercd.org',
   'Archdiocese of Philadelphia': 'archphila.org',
+  'Diocese of Green Bay': 'gbdioc.org',
 }
 
 describe('data/times', () => {
