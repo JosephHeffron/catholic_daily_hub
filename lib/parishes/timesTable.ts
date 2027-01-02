@@ -26,6 +26,9 @@ export const STATES = [
   { slug: 'minnesota', name: 'Minnesota' },
   { slug: 'iowa', name: 'Iowa' },
   { slug: 'missouri', name: 'Missouri' },
+  { slug: 'maryland', name: 'Maryland' },
+  { slug: 'washington-dc', name: 'Washington, DC' },
+  { slug: 'delaware', name: 'Delaware' },
 ] as const
 export type State = (typeof STATES)[number]
 export type StateSlug = State['slug']
@@ -643,6 +646,44 @@ export const DIOCESES = [
       'Salem and West Plains',
       'Cape Girardeau and Jackson',
       'Sikeston and Poplar Bluff',
+    ],
+  },
+  {
+    name: 'Archdiocese of Baltimore',
+    slug: 'baltimore',
+    state: 'maryland',
+    regions: [
+      'Baltimore',
+      'Baltimore’s suburbs',
+      'Annapolis and Glen Burnie',
+      'Columbia and Ellicott City',
+      'Bel Air and Aberdeen',
+      'Frederick and Westminster',
+      'Hagerstown and Cumberland',
+    ],
+  },
+  {
+    name: 'Archdiocese of Washington',
+    slug: 'washington',
+    state: 'washington-dc',
+    regions: [
+      'Northwest DC',
+      'Northeast and Southeast DC',
+      'Bethesda and Rockville',
+      'Silver Spring and Wheaton',
+      'Prince George’s County',
+      'Southern Maryland',
+    ],
+  },
+  {
+    name: 'Diocese of Wilmington',
+    slug: 'wilmington',
+    state: 'delaware',
+    regions: [
+      'Wilmington, Delaware',
+      'Newark and Middletown',
+      'Dover and the beaches',
+      'Maryland’s Eastern Shore',
     ],
   },
 ] as const

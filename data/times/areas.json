@@ -5,6 +5,7 @@
     "churches": 92,
     "withTimes": 57
   },
+  "baltimore": { "box": [38.8476, -79.4056, 39.6999, -76.0937], "churches": 119, "withTimes": 70 },
   "belleville": { "box": [37.0001, -90.2829, 38.833, -87.6818], "churches": 102, "withTimes": 75 },
   "chicago": { "box": [41.4961, -88.1783, 42.4775, -87.5323], "churches": 305, "withTimes": 213 },
   "cincinnati": {
@@ -107,11 +108,13 @@
   },
   "superior": { "box": [44.863, -92.7358, 46.8567, -89.0837], "churches": 101, "withTimes": 67 },
   "toledo": { "box": [40.6903, -84.7668, 41.7168, -82.3635], "churches": 131, "withTimes": 99 },
+  "washington": { "box": [38.1215, -77.407, 39.2829, -76.3669], "churches": 149, "withTimes": 145 },
   "wheeling-charleston": {
     "box": [37.2708, -82.4889, 40.6117, -77.7319],
     "churches": 117,
     "withTimes": 99
   },
+  "wilmington": { "box": [38.0627, -76.2961, 39.8255, -75.0588], "churches": 72, "withTimes": 45 },
   "winona-rochester": {
     "box": [43.5035, -96.3175, 44.4464, -91.2787],
     "churches": 91,

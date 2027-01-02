@@ -1,0 +1,2799 @@
+[
+  {
+    "id": "cathedral-of-st-peter-wilmington-de",
+    "name": "Cathedral of St. Peter",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "500 N West St, Wilmington, DE 19801",
+    "lat": 39.7428,
+    "lon": -75.5533,
+    "osm": ["way-618683594"],
+    "website": "https://www.downtowncatholic.com/",
+    "source": "https://www.downtowncatholic.com/the-cathedral-of-saint-peter.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-the-immaculate-conception-wilmington-de",
+    "name": "St. Mary of the Immaculate Conception",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "600 E 6th St, Wilmington, DE 19801",
+    "lat": 39.7391,
+    "lon": -75.544,
+    "osm": ["way-368340133"],
+    "website": "https://www.downtowncatholic.com/",
+    "source": "https://www.downtowncatholic.com/mass--confession-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The parishes share confession times: see St. Patrick."
+  },
+  {
+    "id": "st-patrick-wilmington-de",
+    "name": "St. Patrick",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "107 E 14th St, Wilmington, DE 19801",
+    "lat": 39.7488,
+    "lon": -75.5444,
+    "website": "https://www.downtowncatholic.com/",
+    "source": "https://www.downtowncatholic.com/saint-patrick-church.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "holy-child-wilmington-de",
+    "name": "Holy Child",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "2500 Naamans Rd, Wilmington, DE 19810",
+    "lat": 39.8255,
+    "lon": -75.5154,
+    "osm": ["way-578671637"],
+    "website": "https://www.chcparish.org/",
+    "source": "https://www.chcparish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-claymont",
+    "name": "Holy Rosary",
+    "town": "Claymont",
+    "region": "Wilmington, Delaware",
+    "address": "3200 Philadelphia Pike, Claymont, DE 19703",
+    "lat": 39.7977,
+    "lon": -75.4627,
+    "osm": ["node-2770784038"],
+    "website": "https://www.hrparish.com/",
+    "source": "https://www.hrparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-heart-of-mary-wilmington-de",
+    "name": "Immaculate Heart of Mary",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "4701 Weldin Rd, Wilmington, DE 19803",
+    "lat": 39.7814,
+    "lon": -75.5196,
+    "website": "https://www.ihm.org/",
+    "source": "https://www.ihm.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30"
+      }
+    ]
+  },
+  {
+    "id": "st-helena-wilmington-de",
+    "name": "St. Helena",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "602 Philadelphia Pike, Wilmington, DE 19809",
+    "lat": 39.7688,
+    "lon": -75.5028,
+    "osm": ["way-108684878"],
+    "website": "https://sainthelenas.org/",
+    "source": "https://sainthelenas.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-the-apostle-wilmington-de",
+    "name": "St. Thomas the Apostle",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "301 N Bancroft Pkwy, Wilmington, DE 19805",
+    "lat": 39.7491,
+    "lon": -75.5745,
+    "website": "https://sainttom.org/",
+    "source": "https://sainttom.org/resources/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "note": "The parish’s pages give different weekday Mass times: please ask the parish."
+  },
+  {
+    "id": "st-anthony-of-padua-wilmington-de",
+    "name": "St. Anthony of Padua",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "901 N Dupont St, Wilmington, DE 19805",
+    "lat": 39.7527,
+    "lon": -75.5668,
+    "osm": ["way-277154700"],
+    "website": "https://sapde.org/",
+    "source": "https://sapde.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-catherine-of-siena-wilmington-de",
+    "name": "St. Catherine of Siena",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "2503 Centerville Rd, Wilmington, DE 19808",
+    "lat": 39.7501,
+    "lon": -75.6244,
+    "website": "https://www.scswilmde.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-john-the-beloved-wilmington-de",
+    "name": "St. John the Beloved",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "907 Milltown Rd, Wilmington, DE 19808",
+    "lat": 39.7356,
+    "lon": -75.6576,
+    "osm": ["way-557538700"],
+    "website": "https://www.sjbde.org/",
+    "source": "https://www.sjbde.org/mass---celebrations",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-hedwig-wilmington-de",
+    "name": "St. Hedwig",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "408 S Harrison St, Wilmington, DE 19805",
+    "lat": 39.7403,
+    "lon": -75.5659,
+    "osm": ["relation-6323463"],
+    "website": "https://www.sthedwigde.org/",
+    "source": "https://www.sthedwigde.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionNote": "Also half an hour before each weekend Mass."
+  },
+  {
+    "id": "corpus-christi-wilmington-de",
+    "name": "Corpus Christi",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "905 New Rd, Wilmington, DE 19805",
+    "lat": 39.7404,
+    "lon": -75.5969,
+    "osm": ["way-552988300"],
+    "website": "https://stmatthewsde.com/",
+    "source": "https://stmatthewsde.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The parishes of Corpus Christi and St. Matthew have confessions on Saturday at 3:15 PM: please ask which church."
+  },
+  {
+    "id": "st-matthew-wilmington-de",
+    "name": "St. Matthew",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "901 E Newport Pike, Wilmington, DE 19804",
+    "lat": 39.7219,
+    "lon": -75.5956,
+    "website": "https://stmatthewsde.com/",
+    "source": "https://stmatthewsde.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The parishes of Corpus Christi and St. Matthew have confessions on Saturday at 3:15 PM: please ask which church."
+  },
+  {
+    "id": "st-ann-wilmington-de",
+    "name": "St. Ann",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "2013 Gilpin Ave, Wilmington, DE 19806",
+    "lat": 39.7614,
+    "lon": -75.5644,
+    "website": "https://www.stannwilmington.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-wilmington-de",
+    "name": "St. Elizabeth",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "1500 Cedar St, Wilmington, DE 19805",
+    "lat": 39.7387,
+    "lon": -75.5729,
+    "osm": ["way-729189333"],
+    "website": "https://www.steparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "resurrection-wilmington-de",
+    "name": "Resurrection",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "3000 Videre Dr, Wilmington, DE 19808",
+    "lat": 39.719,
+    "lon": -75.6911,
+    "website": "https://www.resurrectionde.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-wilmington-de",
+    "name": "St. Joseph",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "1012 N French St, Wilmington, DE 19801",
+    "lat": 39.7451,
+    "lon": -75.5454,
+    "osm": ["way-368304505"],
+    "website": "https://www.stjosephfrenchst.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-on-the-brandywine-greenville-de",
+    "name": "St. Joseph on the Brandywine",
+    "town": "Greenville, DE",
+    "region": "Wilmington, Delaware",
+    "address": "10 Old Church Rd, Greenville, DE 19807",
+    "lat": 39.7721,
+    "lon": -75.5885,
+    "osm": ["way-373709863"],
+    "website": "https://www.stjosephonthebrandywine.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-magdalen-wilmington-de",
+    "name": "St. Mary Magdalen",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "7 Sharpley Rd, Wilmington, DE 19803",
+    "lat": 39.7943,
+    "lon": -75.5478,
+    "osm": ["way-83929607"],
+    "website": "https://www.smmchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-assumption-hockessin",
+    "name": "St. Mary of the Assumption",
+    "town": "Hockessin",
+    "region": "Wilmington, Delaware",
+    "address": "7200 Lancaster Pike, Hockessin, DE 19707",
+    "lat": 39.7836,
+    "lon": -75.6846,
+    "osm": ["node-1196929726"],
+    "website": "https://www.smachurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-paul-wilmington-de",
+    "name": "St. Paul",
+    "town": "Wilmington, DE",
+    "region": "Wilmington, Delaware",
+    "address": "1010 W 4th St, Wilmington, DE 19805",
+    "lat": 39.7443,
+    "lon": -75.561,
+    "website": "https://www.stpaulchurchde.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-newark-de",
+    "name": "Holy Family",
+    "town": "Newark, DE",
+    "region": "Newark and Middletown",
+    "address": "15 Gender Rd, Newark, DE 19713",
+    "lat": 39.6647,
+    "lon": -75.7195,
+    "website": "https://holyfamilynewark.org/",
+    "source": "https://holyfamilynewark.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "note": "Daily Mass is at 8:30 AM; the website does not say on which days."
+  },
+  {
+    "id": "st-thomas-more-oratory-newman-center-newark-de",
+    "name": "St. Thomas More Oratory (Newman Center)",
+    "town": "Newark, DE",
+    "region": "Newark and Middletown",
+    "address": "45 Lovett Ave, Newark, DE 19711",
+    "lat": 39.6793,
+    "lon": -75.7482,
+    "website": "https://www.udcatholic.org/",
+    "source": "https://www.udcatholic.org/prayerliturgy",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "13:15",
+        "end": "14:15"
+      }
+    ],
+    "note": "University of Delaware campus: no Masses on student breaks. They resume in February 2027."
+  },
+  {
+    "id": "st-john-the-baptist-newark-de",
+    "name": "St. John the Baptist",
+    "town": "Newark, DE",
+    "region": "Newark and Middletown",
+    "address": "82 Possum Park Rd, Newark, DE 19711",
+    "lat": 39.6992,
+    "lon": -75.7227,
+    "osm": ["way-559651988"],
+    "website": "https://www.stjohn-holyangels.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-margaret-of-scotland-newark-de",
+    "name": "St. Margaret of Scotland",
+    "town": "Newark, DE",
+    "region": "Newark and Middletown",
+    "address": "2431 Frazer Rd, Newark, DE 19702",
+    "lat": 39.6045,
+    "lon": -75.7744,
+    "website": "https://www.margaretofscotland.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-bear",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Bear",
+    "region": "Newark and Middletown",
+    "address": "345 Bear Christiana Rd, Bear, DE 19701",
+    "lat": 39.6507,
+    "lon": -75.6543,
+    "osm": ["node-11031593727"],
+    "website": "https://setonparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-fatima-new-castle-de",
+    "name": "Our Lady of Fatima",
+    "town": "New Castle, DE",
+    "region": "Newark and Middletown",
+    "address": "801 N Dupont Hwy, New Castle, DE 19720",
+    "lat": 39.686,
+    "lon": -75.5857,
+    "website": "https://olfnewcastle.com/",
+    "source": "https://olfnewcastle.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "note": "in English and Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-the-apostle-new-castle-de",
+    "name": "St. Peter the Apostle",
+    "town": "New Castle, DE",
+    "region": "Newark and Middletown",
+    "address": "521 Harmony St, New Castle, DE 19720",
+    "lat": 39.662,
+    "lon": -75.5646,
+    "osm": ["way-675514815", "way-434344659"],
+    "website": "https://www.sphsnc.org/",
+    "source": "https://www.sphsnc.org/stp-mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-new-castle-de",
+    "name": "Holy Spirit",
+    "town": "New Castle, DE",
+    "region": "Newark and Middletown",
+    "address": "12 Winder Rd, New Castle, DE 19720",
+    "lat": 39.6983,
+    "lon": -75.5549,
+    "website": "https://www.sphsnc.org/",
+    "source": "https://www.sphsnc.org/hs-mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-delaware-city",
+    "name": "St. Paul",
+    "town": "Delaware City",
+    "region": "Newark and Middletown",
+    "address": "209 Washington St, Delaware City, DE 19706",
+    "lat": 39.5762,
+    "lon": -75.5925,
+    "website": "https://www.stpauldc.org/",
+    "source": "https://www.stpauldc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-middletown-de",
+    "name": "St. Joseph",
+    "town": "Middletown, DE",
+    "region": "Newark and Middletown",
+    "address": "319 E Main St, Middletown, DE 19709",
+    "lat": 39.4513,
+    "lon": -75.7056,
+    "osm": ["way-1131703985"],
+    "website": "https://www.stjosephmiddletown.com/",
+    "source": "https://www.stjosephmiddletown.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-dover-de",
+    "name": "Holy Cross",
+    "town": "Dover, DE",
+    "region": "Dover and the beaches",
+    "address": "631 S State St, Dover, DE 19901",
+    "lat": 39.1512,
+    "lon": -75.5222,
+    "website": "https://holycrossdover.org/",
+    "source": "https://holycrossdover.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-polycarp-smyrna",
+    "name": "St. Polycarp",
+    "town": "Smyrna",
+    "region": "Dover and the beaches",
+    "address": "55 Ransom Ln, Smyrna, DE 19977",
+    "lat": 39.2947,
+    "lon": -75.6099,
+    "website": "https://saintpolycarp.org/",
+    "source": "https://saintpolycarp.org/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-apostle-milford-de",
+    "name": "St. John the Apostle",
+    "town": "Milford, DE",
+    "region": "Dover and the beaches",
+    "address": "506 Seabury Ave, Milford, DE 19963",
+    "lat": 38.9037,
+    "lon": -75.4317,
+    "osm": ["way-1444398173"],
+    "website": "https://www.stjohnsmilford.com/",
+    "source": "https://www.stjohnsmilford.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-bernadette-harrington",
+    "name": "St. Bernadette",
+    "town": "Harrington",
+    "region": "Dover and the beaches",
+    "address": "109 Dixon St, Harrington, DE 19952",
+    "lat": 38.925,
+    "lon": -75.5707,
+    "website": "https://www.stjohnsmilford.com/",
+    "source": "https://www.stjohnsmilford.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before the Saturday vigil Mass; the parish’s pages give different times, so please ask."
+  },
+  {
+    "id": "mary-mother-of-peace-millsboro",
+    "name": "Mary Mother of Peace",
+    "town": "Millsboro",
+    "region": "Dover and the beaches",
+    "address": "30839 Mount Joy Rd, Millsboro, DE 19966",
+    "lat": 38.6154,
+    "lon": -75.2037,
+    "website": "https://www.smammop.com/",
+    "source": "https://www.smammop.com/mass-schedulef0423bfb",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-the-archangel-georgetown-de",
+    "name": "St. Michael the Archangel",
+    "town": "Georgetown, DE",
+    "region": "Dover and the beaches",
+    "address": "202 Edward St, Georgetown, DE 19947",
+    "lat": 38.6916,
+    "lon": -75.3916,
+    "website": "https://www.smammop.com/",
+    "source": "https://www.smammop.com/mass-schedulef0423bfb",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "06:15",
+        "end": "06:45",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:15",
+        "end": "11:45",
+        "note": "in Spanish"
+      }
+    ],
+    "confessionNote": "Also on Saturday in Spanish; the parish’s pages give different times, so please ask."
+  },
+  {
+    "id": "our-lady-of-lourdes-seaford",
+    "name": "Our Lady of Lourdes",
+    "town": "Seaford",
+    "region": "Dover and the beaches",
+    "address": "528 E Stein Hwy, Seaford, DE 19973",
+    "lat": 38.6477,
+    "lon": -75.612,
+    "website": "https://ollseaford.org/",
+    "source": "https://ollseaford.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "18:30",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-bethany-beach",
+    "name": "St. Ann",
+    "town": "Bethany Beach",
+    "region": "Dover and the beaches",
+    "address": "691 Garfield Pkwy, Bethany Beach, DE 19930",
+    "lat": 38.54,
+    "lon": -75.0692,
+    "website": "https://stannbb.org/",
+    "source": "https://stannbb.org/about-us/events/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "09:45"
+      }
+    ],
+    "note": "These are the times outside the summer season."
+  },
+  {
+    "id": "our-lady-of-guadalupe-frankford",
+    "name": "Our Lady of Guadalupe",
+    "town": "Frankford",
+    "region": "Dover and the beaches",
+    "address": "35318 Church Rd, Frankford, DE 19945",
+    "lat": 38.5114,
+    "lon": -75.1533,
+    "website": "https://stannbb.org/",
+    "source": "https://stannbb.org/about-us/events/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-edmond-rehoboth-beach",
+    "name": "St. Edmond",
+    "town": "Rehoboth Beach",
+    "region": "Dover and the beaches",
+    "address": "401 King Charles Ave, Rehoboth Beach, DE 19971",
+    "lat": 38.7122,
+    "lon": -75.0783,
+    "website": "https://www.stedmond.org/",
+    "source": "https://www.stedmond.org/mass-times-popup",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:15",
+        "end": "10:00"
+      }
+    ],
+    "confessionSource": "https://www.stedmond.org/sacraments"
+  },
+  {
+    "id": "st-jude-the-apostle-lewes",
+    "name": "St. Jude the Apostle",
+    "town": "Lewes",
+    "region": "Dover and the beaches",
+    "address": "152 Tulip Dr, Lewes, DE 19958",
+    "lat": 38.7499,
+    "lon": -75.1803,
+    "osm": ["way-553383266"],
+    "website": "https://www.stjudelewes.org/",
+    "source": "https://www.stjudelewes.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:45",
+        "end": "09:15"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-elkton",
+    "name": "Immaculate Conception",
+    "town": "Elkton",
+    "region": "Maryland’s Eastern Shore",
+    "address": "454 Bow St, Elkton, MD 21921",
+    "lat": 39.6149,
+    "lon": -75.8315,
+    "osm": ["node-358241290"],
+    "website": "https://www.iccelkton.org/",
+    "source": "https://www.iccelkton.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:15"
+      }
+    ]
+  },
+  {
+    "id": "st-jude-north-east-md",
+    "name": "St. Jude",
+    "town": "North East, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "928 Turkey Point Rd, North East, MD 21901",
+    "lat": 39.5882,
+    "lon": -75.9413,
+    "osm": ["node-358241382"],
+    "website": "https://www.iccelkton.org/",
+    "source": "https://www.iccelkton.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:20",
+        "end": "08:50"
+      }
+    ],
+    "confessionSource": "https://www.iccelkton.org/im-new-here"
+  },
+  {
+    "id": "good-shepherd-perryville-md",
+    "name": "Good Shepherd",
+    "town": "Perryville, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "831 Aiken Ave, Perryville, MD 21903",
+    "lat": 39.5684,
+    "lon": -76.0709,
+    "osm": ["way-779383728"],
+    "website": "https://www.goodshepherdcecilmd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-agnes-rising-sun",
+    "name": "St. Agnes",
+    "town": "Rising Sun",
+    "region": "Maryland’s Eastern Shore",
+    "address": "150 S Queen St, Rising Sun, MD 21911",
+    "lat": 39.6956,
+    "lon": -76.062,
+    "osm": ["way-759897992"],
+    "website": "https://www.goodshepherdcecilmd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-conowingo",
+    "name": "St. Patrick",
+    "town": "Conowingo",
+    "region": "Maryland’s Eastern Shore",
+    "address": "287 Pleasant Grove Rd, Conowingo, MD 21918",
+    "lat": 39.7172,
+    "lon": -76.2016,
+    "website": "https://www.goodshepherdcecilmd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-teresa-of-avila-port-deposit",
+    "name": "St. Teresa of Avila",
+    "town": "Port Deposit",
+    "region": "Maryland’s Eastern Shore",
+    "address": "162 N Main St, Port Deposit, MD 21904",
+    "lat": 39.6097,
+    "lon": -76.1203,
+    "osm": ["way-812641756"],
+    "website": "https://www.goodshepherdcecilmd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-chesapeake-city",
+    "name": "St. Rose of Lima",
+    "town": "Chesapeake City",
+    "region": "Maryland’s Eastern Shore",
+    "address": "301 Lock St, Chesapeake City, MD 21915",
+    "lat": 39.5317,
+    "lon": -75.8103,
+    "osm": ["node-358241387"],
+    "website": "https://www.stjosephmiddletown.com/",
+    "source": "https://www.stjosephmiddletown.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-dennis-galena-md",
+    "name": "St. Dennis",
+    "town": "Galena, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "153 N Main St, Galena, MD 21635",
+    "lat": 39.3447,
+    "lon": -75.8792,
+    "website": "https://www.stdennischurch.org/",
+    "source": "https://www.stdennischurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-chestertown",
+    "name": "Sacred Heart",
+    "town": "Chestertown",
+    "region": "Maryland’s Eastern Shore",
+    "address": "508 High St, Chestertown, MD 21620",
+    "lat": 39.2118,
+    "lon": -76.0705,
+    "osm": ["node-358241826"],
+    "website": "https://www.sacredparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-rock-hall",
+    "name": "St. John",
+    "town": "Rock Hall",
+    "region": "Maryland’s Eastern Shore",
+    "address": "W Main St, Rock Hall, MD 21661",
+    "lat": 39.1343,
+    "lon": -76.2311,
+    "website": "https://www.sacredparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-christopher-chester-md",
+    "name": "St. Christopher",
+    "town": "Chester, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "1861 Harbor Dr, Chester, MD 21619",
+    "lat": 38.973,
+    "lon": -76.2961,
+    "osm": ["way-359238142"],
+    "website": "https://www.stchristopherski.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-mother-of-sorrows-centreville-md",
+    "name": "Our Mother of Sorrows",
+    "town": "Centreville, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "301 Chesterfield Ave, Centreville, MD 21617",
+    "lat": 39.0476,
+    "lon": -76.0687,
+    "osm": ["node-358244375"],
+    "website": "https://www.sorrowsparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-queenstown",
+    "name": "St. Peter",
+    "town": "Queenstown",
+    "region": "Maryland’s Eastern Shore",
+    "address": "5319 Ocean Gateway, Queenstown, MD 21658",
+    "lat": 38.9778,
+    "lon": -76.1336,
+    "osm": ["node-358245692"],
+    "website": "https://www.sorrowsparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-benedict-ridgely",
+    "name": "St. Benedict",
+    "town": "Ridgely",
+    "region": "Maryland’s Eastern Shore",
+    "address": "408 Central Ave, Ridgely, MD 21660",
+    "lat": 38.9439,
+    "lon": -75.8813,
+    "osm": ["way-738095873"],
+    "website": "https://www.beparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-of-hungary-denton",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Denton",
+    "region": "Maryland’s Eastern Shore",
+    "address": "106 S 1st St, Denton, MD 21629",
+    "lat": 38.8853,
+    "lon": -75.8349,
+    "osm": ["way-730416810"],
+    "website": "https://www.beparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-marydel",
+    "name": "Immaculate Conception",
+    "town": "Marydel",
+    "region": "Maryland’s Eastern Shore",
+    "address": "522 Main St, Marydel, MD 21649",
+    "lat": 39.1144,
+    "lon": -75.7493,
+    "osm": ["way-549974060"],
+    "website": "https://www.iccmarydel.org/",
+    "source": "https://www.iccmarydel.org/mass-232324.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "No weekly time at present; the parish suggests Holy Cross in Dover on Saturday morning."
+  },
+  {
+    "id": "ss-peter-and-paul-easton-md",
+    "name": "Ss. Peter and Paul",
+    "town": "Easton, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "1210 S Washington St, Easton, MD 21601",
+    "lat": 38.7444,
+    "lon": -76.0689,
+    "osm": ["way-340444971"],
+    "website": "https://ssppeaston.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-joseph-cordova",
+    "name": "St. Joseph",
+    "town": "Cordova",
+    "region": "Maryland’s Eastern Shore",
+    "address": "13209 Church Ln, Cordova, MD 21625",
+    "lat": 38.9131,
+    "lon": -76.0159,
+    "website": "https://ssppeastonmd.org/st-joseph",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-st-michaels",
+    "name": "St. Michael",
+    "town": "St. Michaels",
+    "region": "Maryland’s Eastern Shore",
+    "address": "109 Lincoln Ave, St. Michaels, MD 21663",
+    "lat": 38.775,
+    "lon": -76.2111,
+    "website": "https://ssppeastonmd.org/st-michael",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-refuge-of-sinners-cambridge-md",
+    "name": "St. Mary Refuge of Sinners",
+    "town": "Cambridge, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "1515 Glasgow St, Cambridge, MD 21613",
+    "lat": 38.582,
+    "lon": -76.0917,
+    "osm": ["node-358257017"],
+    "website": "https://www.stmarycambridgemd.org/",
+    "source": "https://www.stmarycambridgemd.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:45"
+      }
+    ],
+    "note": "St. Mary Star of the Sea in Golden Hill has Mass only from Memorial Day to September."
+  },
+  {
+    "id": "our-lady-of-good-counsel-secretary",
+    "name": "Our Lady of Good Counsel",
+    "town": "Secretary",
+    "region": "Maryland’s Eastern Shore",
+    "address": "115 Main St, Secretary, MD 21664",
+    "lat": 38.6105,
+    "lon": -75.9511,
+    "osm": ["way-737748952"],
+    "website": "https://www.ourladyofgoodcounselchurch.com/",
+    "source": "https://www.ourladyofgoodcounselchurch.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-de-sales-salisbury-md",
+    "name": "St. Francis de Sales",
+    "town": "Salisbury, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "535 Riverside Dr, Salisbury, MD 21801",
+    "lat": 38.3606,
+    "lon": -75.607,
+    "osm": ["way-153866156"],
+    "website": "https://www.visitstfrancis.org/",
+    "source": "https://www.visitstfrancis.org/mass-times-popup",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false,
+        "language": "Haitian Creole"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the Saturday 8:30 AM Mass; in Spanish before the Sunday noon Mass."
+  },
+  {
+    "id": "holy-redeemer-delmar-md",
+    "name": "Holy Redeemer",
+    "town": "Delmar, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "501 E Chestnut St, Delmar, MD 21875",
+    "lat": 38.4535,
+    "lon": -75.5728,
+    "osm": ["node-358256752"],
+    "website": "https://www.visitstfrancis.org/",
+    "source": "https://www.visitstfrancis.org/mass-times-popup",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Korean",
+        "note": "2nd and 4th of the month"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-neumann-berlin-md",
+    "name": "St. John Neumann",
+    "town": "Berlin, MD",
+    "region": "Maryland’s Eastern Shore",
+    "address": "11211 Beauchamp Rd, Berlin, MD 21811",
+    "lat": 38.3903,
+    "lon": -75.1805,
+    "website": "https://stjohnneumannrcc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-luke-ocean-city",
+    "name": "St. Luke",
+    "town": "Ocean City",
+    "region": "Maryland’s Eastern Shore",
+    "address": "9903 Coastal Hwy, Ocean City, MD 21842",
+    "lat": 38.4123,
+    "lon": -75.0588,
+    "osm": ["way-688359079"],
+    "website": "https://www.stlukeoc.com/",
+    "source": "https://www.stlukeoc.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30"
+      }
+    ],
+    "confessionSource": "https://www.stlukeoc.com/reconciliation"
+  },
+  {
+    "id": "holy-savior-ocean-city",
+    "name": "Holy Savior",
+    "town": "Ocean City",
+    "region": "Maryland’s Eastern Shore",
+    "address": "1705 N Philadelphia Ave, Ocean City, MD 21842",
+    "lat": 38.3479,
+    "lon": -75.0797,
+    "osm": ["way-76793337"],
+    "website": "https://stmaryholysavior.com/",
+    "source": "https://stmaryholysavior.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Also Sunday at 8:30 AM from Memorial Day to Labor Day.",
+    "confessionNote": "Saturday afternoon, before the vigil Mass; the parish’s pages give different times, so please ask."
+  },
+  {
+    "id": "st-mary-star-of-the-sea-ocean-city",
+    "name": "St. Mary Star of the Sea",
+    "town": "Ocean City",
+    "region": "Maryland’s Eastern Shore",
+    "address": "200 S Baltimore Ave, Ocean City, MD 21842",
+    "lat": 38.3304,
+    "lon": -75.087,
+    "osm": ["way-76536366"],
+    "website": "https://stmaryholysavior.com/",
+    "source": "https://stmaryholysavior.com/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "holy-name-of-jesus-pocomoke-city",
+    "name": "Holy Name of Jesus",
+    "town": "Pocomoke City",
+    "region": "Maryland’s Eastern Shore",
+    "address": "1913 Old Virginia Rd, Pocomoke City, MD 21851",
+    "lat": 38.0627,
+    "lon": -75.5499,
+    "osm": ["way-1090604696"],
+    "website": "https://www.hnjpocomoke.org/",
+    "source": "https://www.hnjpocomoke.org/mass-confession-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:25",
+        "end": "15:45"
+      }
+    ],
+    "note": "The parish calls its present schedule temporary, as its priest is ill: please check before a weekday Mass."
+  },
+  {
+    "id": "st-elizabeth-westover",
+    "name": "St. Elizabeth",
+    "town": "Westover",
+    "region": "Maryland’s Eastern Shore",
+    "address": "8734 Old Westover Marion Rd, Westover, MD 21871",
+    "lat": 38.1204,
+    "lon": -75.7062,
+    "website": "https://www.hnjpocomoke.org/",
+    "source": "https://www.hnjpocomoke.org/mass-confession-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:25",
+        "end": "07:45"
+      }
+    ],
+    "note": "The parish calls its present schedule temporary, as its priest is ill: please check before a Saturday or weekday Mass."
+  }
+]

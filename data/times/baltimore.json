@@ -1,0 +1,5123 @@
+[
+  {
+    "id": "basilica-of-the-assumption-baltimore",
+    "name": "Basilica of the Assumption",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "409 Cathedral St, Baltimore, MD 21201",
+    "lat": 39.2945,
+    "lon": -76.6161,
+    "osm": ["way-337697161"],
+    "website": "https://americasfirstcathedral.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "cathedral-of-mary-our-queen-baltimore",
+    "name": "Cathedral of Mary Our Queen",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "5200 N Charles St, Baltimore, MD 21210",
+    "lat": 39.3588,
+    "lon": -76.6261,
+    "osm": ["way-336387977"],
+    "website": "https://www.cathedralofmary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-cross-baltimore",
+    "name": "Holy Cross",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "110 E West St, Baltimore, MD 21230",
+    "lat": 39.2763,
+    "lon": -76.6114,
+    "osm": ["way-336356500"],
+    "website": "https://www.southbaltcatholic.org/",
+    "source": "https://www.southbaltcatholic.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.southbaltcatholic.org/reconciliation"
+  },
+  {
+    "id": "our-lady-of-good-counsel-baltimore",
+    "name": "Our Lady of Good Counsel",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "1532 E Fort Ave, Baltimore, MD 21230",
+    "lat": 39.2688,
+    "lon": -76.5925,
+    "osm": ["way-336295706"],
+    "website": "https://www.southbaltcatholic.org/",
+    "source": "https://www.southbaltcatholic.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:00",
+        "end": "12:30"
+      }
+    ],
+    "confessionSource": "https://www.southbaltcatholic.org/reconciliation"
+  },
+  {
+    "id": "holy-rosary-baltimore",
+    "name": "Holy Rosary",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "408 S Chester St, Baltimore, MD 21231",
+    "lat": 39.2866,
+    "lon": -76.5875,
+    "osm": ["way-336277860"],
+    "website": "https://www.shjbaltimore.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-of-jesus-baltimore",
+    "name": "Sacred Heart of Jesus",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "600 S Conkling St, Baltimore, MD 21224",
+    "lat": 39.2851,
+    "lon": -76.5674,
+    "osm": ["way-287653768"],
+    "website": "https://www.shjbaltimore.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "new-all-saints-baltimore",
+    "name": "New All Saints",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "4408 Liberty Heights Ave, Baltimore, MD 21207",
+    "lat": 39.3307,
+    "lon": -76.6915,
+    "osm": ["way-336576868"],
+    "website": "http://www.naschurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-fatima-baltimore",
+    "name": "Our Lady of Fatima",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "6400 E Pratt St, Baltimore, MD 21224",
+    "lat": 39.2911,
+    "lon": -76.5394,
+    "osm": ["way-336171724"],
+    "website": "https://olfmd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ss-philip-and-james-baltimore",
+    "name": "Ss. Philip and James",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "2801 N Charles St, Baltimore, MD 21218",
+    "lat": 39.3226,
+    "lon": -76.6168,
+    "osm": ["way-336374955"],
+    "website": "https://www.philipandjames.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "national-shrine-of-st-alphonsus-liguori-baltimore",
+    "name": "National Shrine of St. Alphonsus Liguori",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "114 W Saratoga St, Baltimore, MD 21201",
+    "lat": 39.2933,
+    "lon": -76.6179,
+    "osm": ["way-336375885"],
+    "website": "https://www.stalphonsusbalt.org/",
+    "source": "https://www.stalphonsusbalt.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [],
+    "note": "Served by the Priestly Fraternity of Saint Peter: the Traditional Latin Mass. Some weekdays also have a 12:10 PM Mass: see the week’s schedule on the website.",
+    "confessionNote": "The church opens about half an hour before Mass; the website has the week’s confession times."
+  },
+  {
+    "id": "st-ambrose-baltimore",
+    "name": "St. Ambrose",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "4502 Park Heights Ave, Baltimore, MD 21215",
+    "lat": 39.3414,
+    "lon": -76.6687,
+    "osm": ["way-336522286"],
+    "website": "https://www.saintambrose.com/",
+    "source": "https://www.saintambrose.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-athanasius-baltimore",
+    "name": "St. Athanasius",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "4708 Prudence St, Baltimore, MD 21226",
+    "lat": 39.2229,
+    "lon": -76.5918,
+    "osm": ["way-336291469"],
+    "website": "https://starl.org/",
+    "source": "https://starl.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:45",
+        "end": "19:00",
+        "note": "in Spanish and English"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-bernardine-baltimore",
+    "name": "St. Bernardine",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "3812 Edmondson Ave, Baltimore, MD 21229",
+    "lat": 39.2943,
+    "lon": -76.6801,
+    "osm": ["way-336551108"],
+    "website": "https://stbernardinechurch.org/",
+    "source": "https://stbernardinechurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-claver-baltimore",
+    "name": "St. Peter Claver",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "1546 N Fremont Ave, Baltimore, MD 21217",
+    "lat": 39.3062,
+    "lon": -76.6387,
+    "osm": ["way-336427314"],
+    "website": "https://stbernardinechurch.org/",
+    "source": "https://stbernardinechurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-casimir-baltimore",
+    "name": "St. Casimir",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "2736 O’Donnell St, Baltimore, MD 21224",
+    "lat": 39.2801,
+    "lon": -76.5775,
+    "osm": ["way-177620354"],
+    "website": "https://stcasimir.org/",
+    "source": "https://stcasimir.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-baltimore",
+    "name": "St. Francis Xavier",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "1501 E Oliver St, Baltimore, MD 21213",
+    "lat": 39.3072,
+    "lon": -76.5977,
+    "osm": ["way-336313938"],
+    "website": "https://www.historicfrancisxavier.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-baltimore",
+    "name": "St. Francis of Assisi",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "3615 Harford Rd, Baltimore, MD 21218",
+    "lat": 39.3308,
+    "lon": -76.5798,
+    "osm": ["way-336256847"],
+    "website": "https://stmatthewbaltimore.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-matthew-baltimore",
+    "name": "St. Matthew",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "5401 Loch Raven Blvd, Baltimore, MD 21239",
+    "lat": 39.3561,
+    "lon": -76.589,
+    "osm": ["way-347002172"],
+    "website": "https://stmatthewbaltimore.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ignatius-baltimore",
+    "name": "St. Ignatius",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "740 N Calvert St, Baltimore, MD 21202",
+    "lat": 39.2985,
+    "lon": -76.6133,
+    "osm": ["way-336362317"],
+    "website": "https://www.st-ignatius.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-josephs-monastery-baltimore",
+    "name": "St. Joseph’s Monastery",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "3801 Old Frederick Rd, Baltimore, MD 21229",
+    "lat": 39.2839,
+    "lon": -76.6798,
+    "website": "https://www.sjmp.org/",
+    "source": "https://www.sjmp.org/our-parish/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-leo-the-great-baltimore",
+    "name": "St. Leo the Great",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "227 S Exeter St, Baltimore, MD 21202",
+    "lat": 39.2873,
+    "lon": -76.6008,
+    "osm": ["way-337284078"],
+    "website": "https://saintleorcc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-vincent-de-paul-baltimore",
+    "name": "St. Vincent de Paul",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "120 N Front St, Baltimore, MD 21202",
+    "lat": 39.2912,
+    "lon": -76.606,
+    "website": "https://www.stvchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-veronica-baltimore",
+    "name": "St. Veronica",
+    "town": "Baltimore",
+    "region": "Baltimore",
+    "address": "806 Cherry Hill Rd, Baltimore, MD 21225",
+    "lat": 39.2494,
+    "lon": -76.6253,
+    "osm": ["way-283619375"],
+    "website": "https://stveronicacherryhill.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ascension-halethorpe",
+    "name": "Ascension",
+    "town": "Halethorpe",
+    "region": "Baltimore’s suburbs",
+    "address": "4603 Poplar Ave, Halethorpe, MD 21227",
+    "lat": 39.2407,
+    "lon": -76.6903,
+    "osm": ["way-345638361"],
+    "website": "https://ccasta.faith/",
+    "source": "https://ccasta.faith/about/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ],
+    "confessionSource": "https://ccasta.faith/sacraments-2/reconciliation/"
+  },
+  {
+    "id": "st-clement-lansdowne-md",
+    "name": "St. Clement",
+    "town": "Lansdowne, MD",
+    "region": "Baltimore’s suburbs",
+    "address": "2700 Washington Ave, Lansdowne, MD 21227",
+    "lat": 39.2441,
+    "lon": -76.6612,
+    "osm": ["way-261710722"],
+    "website": "https://www.stclementandstphilipneripastorate.org/",
+    "source": "https://www.stclementandstphilipneripastorate.org/mass-schedule--directions.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:45",
+        "end": "18:45",
+        "note": "in Spanish"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-victory-arbutus",
+    "name": "Our Lady of Victory",
+    "town": "Arbutus",
+    "region": "Baltimore’s suburbs",
+    "address": "4414 Wilkens Ave, Baltimore, MD 21229",
+    "lat": 39.2672,
+    "lon": -76.6967,
+    "osm": ["way-263113928"],
+    "website": "https://www.sjmp.org/",
+    "source": "https://www.sjmp.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Also a Burmese Mass on Sunday at 2 PM, every other week."
+  },
+  {
+    "id": "st-agnes-catonsville",
+    "name": "St. Agnes",
+    "town": "Catonsville",
+    "region": "Baltimore’s suburbs",
+    "address": "5422 Old Frederick Rd, Catonsville, MD 21229",
+    "lat": 39.2901,
+    "lon": -76.7199,
+    "osm": ["way-251748237"],
+    "website": "https://www.stagnescatholicchurch.org/",
+    "source": "https://www.stagnescatholicchurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "Wednesday confessions are paused until February 2027."
+  },
+  {
+    "id": "st-mark-catonsville",
+    "name": "St. Mark",
+    "town": "Catonsville",
+    "region": "Baltimore’s suburbs",
+    "address": "30 Melvin Ave, Catonsville, MD 21228",
+    "lat": 39.2735,
+    "lon": -76.7375,
+    "osm": ["way-261879163"],
+    "website": "https://www.stmarkchurch-catonsville.org/",
+    "source": "https://www.stmarkchurch-catonsville.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-angels-catonsville",
+    "name": "Our Lady of the Angels",
+    "town": "Catonsville",
+    "region": "Baltimore’s suburbs",
+    "address": "711 Maiden Choice Ln, Catonsville, MD 21228",
+    "lat": 39.2687,
+    "lon": -76.7034,
+    "osm": ["way-111730858"],
+    "website": "https://sulpicians.org/other-ministries/our-lady-of-the-angels-parish/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "holy-korean-martyrs-woodlawn",
+    "name": "Holy Korean Martyrs",
+    "town": "Woodlawn",
+    "region": "Baltimore’s suburbs",
+    "address": "5801 Security Blvd, Woodlawn, MD 21207",
+    "lat": 39.3088,
+    "lon": -76.7162,
+    "osm": ["way-226931380"],
+    "website": "https://www.hkmcc.us/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-gabriel-woodlawn",
+    "name": "St. Gabriel",
+    "town": "Woodlawn",
+    "region": "Baltimore’s suburbs",
+    "address": "6950 Dogwood Rd, Woodlawn, MD 21244",
+    "lat": 39.3213,
+    "lon": -76.7567,
+    "osm": ["relation-2977263"],
+    "website": "https://www.stgabrielch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-randallstown",
+    "name": "Holy Family",
+    "town": "Randallstown",
+    "region": "Baltimore’s suburbs",
+    "address": "9531 Liberty Rd, Randallstown, MD 21133",
+    "lat": 39.3754,
+    "lon": -76.8155,
+    "osm": ["way-299193254"],
+    "website": "https://www.holyfamilyrandallstown.org/",
+    "source": "https://www.holyfamilyrandallstown.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "10:45",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-charles-borromeo-pikesville",
+    "name": "St. Charles Borromeo",
+    "town": "Pikesville",
+    "region": "Baltimore’s suburbs",
+    "address": "101 Church Ln, Pikesville, MD 21208",
+    "lat": 39.3742,
+    "lon": -76.7257,
+    "osm": ["way-105776359"],
+    "website": "https://www.ourstcharles.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-glyndon",
+    "name": "Sacred Heart",
+    "town": "Glyndon",
+    "region": "Baltimore’s suburbs",
+    "address": "65 Sacred Heart Ln, Glyndon, MD 21136",
+    "lat": 39.4706,
+    "lon": -76.8216,
+    "osm": ["way-132863160", "way-1245352609"],
+    "website": "https://shgparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-alphonsus-rodriguez-woodstock-md",
+    "name": "St. Alphonsus Rodriguez",
+    "town": "Woodstock, MD",
+    "region": "Baltimore’s suburbs",
+    "address": "10800 Old Court Rd, Woodstock, MD 21163",
+    "lat": 39.3387,
+    "lon": -76.8609,
+    "osm": ["way-124651216"],
+    "website": "https://www.stalchurch.org/",
+    "source": "https://www.stalchurch.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "09:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-towson",
+    "name": "Immaculate Conception",
+    "town": "Towson",
+    "region": "Baltimore’s suburbs",
+    "address": "200 Ware Ave, Towson, MD 21204",
+    "lat": 39.4037,
+    "lon": -76.606,
+    "osm": ["way-149694620"],
+    "website": "https://www.theimmaculate.org/",
+    "source": "https://www.theimmaculate.org/church/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Monday",
+        "start": "07:15",
+        "end": "08:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:15",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-heart-of-mary-baynesville",
+    "name": "Immaculate Heart of Mary",
+    "town": "Baynesville",
+    "region": "Baltimore’s suburbs",
+    "address": "8501 Loch Raven Blvd, Baynesville, MD 21286",
+    "lat": 39.3925,
+    "lon": -76.5637,
+    "osm": ["way-640425784"],
+    "website": "https://www.ihmchurchmd.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "nativity-timonium",
+    "name": "Nativity",
+    "town": "Timonium",
+    "region": "Baltimore’s suburbs",
+    "address": "20 E Ridgely Rd, Timonium, MD 21093",
+    "lat": 39.4324,
+    "lon": -76.6182,
+    "osm": ["way-164522848"],
+    "website": "https://www.churchnativity.com/",
+    "source": "https://www.churchnativity.com/schedule-directions/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "during the school year"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "12:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-cockeysville",
+    "name": "St. Joseph",
+    "town": "Cockeysville",
+    "region": "Baltimore’s suburbs",
+    "address": "101 Church Ln, Cockeysville, MD 21030",
+    "lat": 39.4631,
+    "lon": -76.6391,
+    "osm": ["way-56047243"],
+    "website": "https://www.sjpmd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-xavier-hunt-valley",
+    "name": "St. Francis Xavier",
+    "town": "Hunt Valley",
+    "region": "Baltimore’s suburbs",
+    "address": "13717 Cuba Rd, Hunt Valley, MD 21030",
+    "lat": 39.5036,
+    "lon": -76.6901,
+    "osm": ["way-298079741"],
+    "website": "https://www.ccsfx.org/",
+    "source": "https://www.ccsfx.org/daily-mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-grace-parkton",
+    "name": "Our Lady of Grace",
+    "town": "Parkton",
+    "region": "Baltimore’s suburbs",
+    "address": "18310 Middletown Rd, Parkton, MD 21120",
+    "lat": 39.6273,
+    "lon": -76.6621,
+    "osm": ["way-227684241"],
+    "website": "https://ourladygrace.org/",
+    "source": "https://ourladygrace.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-hydes",
+    "name": "St. John the Evangelist",
+    "town": "Hydes",
+    "region": "Baltimore’s suburbs",
+    "address": "13305 Long Green Pike, Hydes, MD 21082",
+    "lat": 39.4876,
+    "lon": -76.4766,
+    "osm": ["way-298504088"],
+    "website": "https://www.sjehydes.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stephen-kingsville-md",
+    "name": "St. Stephen",
+    "town": "Kingsville, MD",
+    "region": "Baltimore’s suburbs",
+    "address": "8030 Bradshaw Rd, Kingsville, MD 21087",
+    "lat": 39.4323,
+    "lon": -76.3965,
+    "osm": ["way-298519374"],
+    "website": "https://www.ssparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-isaac-jogues-carney",
+    "name": "St. Isaac Jogues",
+    "town": "Carney",
+    "region": "Baltimore’s suburbs",
+    "address": "9215 Old Harford Rd, Carney, MD 21234",
+    "lat": 39.4052,
+    "lon": -76.5247,
+    "osm": ["way-298679440"],
+    "website": "https://sij.org/",
+    "source": "https://sij.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ursula-parkville",
+    "name": "St. Ursula",
+    "town": "Parkville",
+    "region": "Baltimore’s suburbs",
+    "address": "8801 Harford Rd, Parkville, MD 21234",
+    "lat": 39.3834,
+    "lon": -76.5337,
+    "osm": ["way-299105251"],
+    "website": "https://www.stursulaparish.org/",
+    "source": "https://www.stursulaparish.org/mass-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.stursulaparish.org/confession.html"
+  },
+  {
+    "id": "st-joseph-fullerton",
+    "name": "St. Joseph",
+    "town": "Fullerton",
+    "region": "Baltimore’s suburbs",
+    "address": "8420 Belair Rd, Fullerton, MD 21236",
+    "lat": 39.3871,
+    "lon": -76.4962,
+    "osm": ["way-148594949"],
+    "website": "https://www.stjoefullerton.org/",
+    "source": "https://www.stjoefullerton.org/connect/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "12:00",
+        "end": "13:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Friday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-the-archangel-overlea",
+    "name": "St. Michael the Archangel",
+    "town": "Overlea",
+    "region": "Baltimore’s suburbs",
+    "address": "10 Willow Ave, Overlea, MD 21206",
+    "lat": 39.3578,
+    "lon": -76.5267,
+    "osm": ["way-299101634"],
+    "website": "https://themacpastorate.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clement-mary-hofbauer-rosedale",
+    "name": "St. Clement Mary Hofbauer",
+    "town": "Rosedale",
+    "region": "Baltimore’s suburbs",
+    "address": "1220 Chesaco Ave, Rosedale, MD 21237",
+    "lat": 39.32,
+    "lon": -76.5123,
+    "osm": ["way-298730645"],
+    "website": "https://themacpastorate.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-mount-carmel-essex",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Essex",
+    "region": "Baltimore’s suburbs",
+    "address": "1704 Old Eastern Ave, Essex, MD 21221",
+    "lat": 39.3206,
+    "lon": -76.4485,
+    "osm": ["way-52513849"],
+    "website": "https://www.olmc-stclare.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-queen-of-peace-middle-river-md",
+    "name": "Our Lady Queen of Peace",
+    "town": "Middle River, MD",
+    "region": "Baltimore’s suburbs",
+    "address": "10003 Bird River Rd, Middle River, MD 21220",
+    "lat": 39.3554,
+    "lon": -76.432,
+    "osm": ["way-298906947"],
+    "website": "https://www.olqpmd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-hope-dundalk",
+    "name": "Our Lady of Hope",
+    "town": "Dundalk",
+    "region": "Baltimore’s suburbs",
+    "address": "1727 Lynch Rd, Dundalk, MD 21222",
+    "lat": 39.2691,
+    "lon": -76.4932,
+    "osm": ["way-299154912"],
+    "website": "https://shmstr.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rita-dundalk",
+    "name": "St. Rita",
+    "town": "Dundalk",
+    "region": "Baltimore’s suburbs",
+    "address": "3 Dunmanway, Dundalk, MD 21222",
+    "lat": 39.2562,
+    "lon": -76.5216,
+    "osm": ["way-299147529"],
+    "website": "https://shmstr.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-la-vang-dundalk",
+    "name": "Our Lady of La Vang",
+    "town": "Dundalk",
+    "region": "Baltimore’s suburbs",
+    "address": "335 Sollers Point Rd, Dundalk, MD 21222",
+    "lat": 39.2448,
+    "lon": -76.508,
+    "osm": ["way-299148619"],
+    "website": "https://www.archbalt.org/parishes/all-parishes/our-lady-of-lavang/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-annapolis",
+    "name": "St. Mary",
+    "town": "Annapolis",
+    "region": "Annapolis and Glen Burnie",
+    "address": "109 Duke of Gloucester St, Annapolis, MD 21401",
+    "lat": 38.9748,
+    "lon": -76.4878,
+    "osm": ["way-259004559"],
+    "website": "https://www.stmarysannapolis.org/",
+    "source": "https://www.stmarysannapolis.org/parish/schedules-and-locations",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Saturday afternoon until 4:45 PM; the parish’s pages give different starting times, so please ask."
+  },
+  {
+    "id": "st-john-neumann-annapolis",
+    "name": "St. John Neumann",
+    "town": "Annapolis",
+    "region": "Annapolis and Glen Burnie",
+    "address": "620 Bestgate Rd, Annapolis, MD 21401",
+    "lat": 38.9986,
+    "lon": -76.5215,
+    "osm": ["way-436464685"],
+    "website": "https://www.stmarysannapolis.org/",
+    "source": "https://www.stmarysannapolis.org/parish/schedules-and-locations",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Monday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "note": "Also a Spanish Mass on Saturday evening; the parish’s pages give different times, so please ask."
+  },
+  {
+    "id": "st-andrew-by-the-bay-annapolis",
+    "name": "St. Andrew by the Bay",
+    "town": "Annapolis",
+    "region": "Annapolis and Glen Burnie",
+    "address": "701 College Pkwy, Annapolis, MD 21409",
+    "lat": 39.0306,
+    "lon": -76.4485,
+    "osm": ["way-529751235"],
+    "website": "https://www.standrewbythebay.org/",
+    "source": "https://www.standrewbythebay.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-davidsonville",
+    "name": "Holy Family",
+    "town": "Davidsonville",
+    "region": "Annapolis and Glen Burnie",
+    "address": "826 W Central Ave, Davidsonville, MD 21035",
+    "lat": 38.9231,
+    "lon": -76.6314,
+    "osm": ["way-531730087"],
+    "website": "https://www.holyfamilychurch.com/",
+    "source": "https://www.holyfamilychurch.com/mass-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-perpetual-help-edgewater",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Edgewater",
+    "region": "Annapolis and Glen Burnie",
+    "address": "515 Loch Haven Rd, Edgewater, MD 21037",
+    "lat": 38.9112,
+    "lon": -76.5398,
+    "osm": ["way-531962101"],
+    "website": "https://pastorateofourlady.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-sorrows-west-river",
+    "name": "Our Lady of Sorrows",
+    "town": "West River",
+    "region": "Annapolis and Glen Burnie",
+    "address": "101 Owensville Rd, West River, MD 20778",
+    "lat": 38.8476,
+    "lon": -76.5989,
+    "osm": ["way-531987008"],
+    "website": "https://pastorateofourlady.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-crofton",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Crofton",
+    "region": "Annapolis and Glen Burnie",
+    "address": "1800 Seton Dr, Crofton, MD 21114",
+    "lat": 39.0068,
+    "lon": -76.6756,
+    "osm": ["way-152263370"],
+    "website": "https://www.seaseton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-glen-burnie",
+    "name": "Christ the King",
+    "town": "Glen Burnie",
+    "region": "Annapolis and Glen Burnie",
+    "address": "7436 Baltimore Annapolis Blvd, Glen Burnie, MD 21061",
+    "lat": 39.1668,
+    "lon": -76.6269,
+    "website": "https://ctkandstb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernadette-severn",
+    "name": "St. Bernadette",
+    "town": "Severn",
+    "region": "Annapolis and Glen Burnie",
+    "address": "801 Stevenson Rd, Severn, MD 21144",
+    "lat": 39.1274,
+    "lon": -76.6503,
+    "osm": ["way-954454587"],
+    "website": "https://ctkandstb.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lawrence-martyr-hanover-md",
+    "name": "St. Lawrence Martyr",
+    "town": "Hanover, MD",
+    "region": "Annapolis and Glen Burnie",
+    "address": "7850 Parkside Blvd, Hanover, MD 21076",
+    "lat": 39.1324,
+    "lon": -76.7557,
+    "osm": ["way-725910652"],
+    "website": "https://www.saintlawrencemartyr.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-philip-neri-linthicum-heights",
+    "name": "St. Philip Neri",
+    "town": "Linthicum Heights",
+    "region": "Annapolis and Glen Burnie",
+    "address": "6405 S Orchard Rd, Linthicum Heights, MD 21090",
+    "lat": 39.2024,
+    "lon": -76.6447,
+    "osm": ["way-527178011"],
+    "website": "https://www.stclementandstphilipneripastorate.org/",
+    "source": "https://www.stclementandstphilipneripastorate.org/mass-schedule--directions.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "2nd and 4th of the month"
+      },
+      {
+        "day": "Monday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:15"
+      }
+    ],
+    "note": "The Sunday 5 PM Mass is from September to June."
+  },
+  {
+    "id": "our-lady-of-the-fields-millersville-md",
+    "name": "Our Lady of the Fields",
+    "town": "Millersville, MD",
+    "region": "Annapolis and Glen Burnie",
+    "address": "1070 Cecil Ave S, Millersville, MD 21108",
+    "lat": 39.0506,
+    "lon": -76.6515,
+    "osm": ["way-529295188"],
+    "website": "https://ourladyofthefields.org/",
+    "source": "https://ourladyofthefields.org/mass-times-and-directions/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "confessionSource": "https://ourladyofthefields.org/reconciliation-2/"
+  },
+  {
+    "id": "st-joseph-odenton",
+    "name": "St. Joseph",
+    "town": "Odenton",
+    "region": "Annapolis and Glen Burnie",
+    "address": "1283 Odenton Rd, Odenton, MD 21113",
+    "lat": 39.0808,
+    "lon": -76.6984,
+    "osm": ["way-264998318"],
+    "website": "https://www.stjosephodenton.org/",
+    "source": "https://www.stjosephodenton.org/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-jane-frances-de-chantal-pasadena",
+    "name": "St. Jane Frances de Chantal",
+    "town": "Pasadena",
+    "region": "Annapolis and Glen Burnie",
+    "address": "8499 Virginia Ave, Pasadena, MD 21122",
+    "lat": 39.1611,
+    "lon": -76.5121,
+    "osm": ["way-180118034"],
+    "website": "https://www.stjane.org/",
+    "source": "https://www.stjane.org/worship/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-chesapeake-pasadena",
+    "name": "Our Lady of the Chesapeake",
+    "town": "Pasadena",
+    "region": "Annapolis and Glen Burnie",
+    "address": "8325 Ventnor Rd, Pasadena, MD 21122",
+    "lat": 39.1108,
+    "lon": -76.4538,
+    "osm": ["way-1444020966"],
+    "website": "https://www.stjane.org/",
+    "source": "https://www.stjane.org/worship/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "resurrection-of-our-lord-laurel",
+    "name": "Resurrection of Our Lord",
+    "town": "Laurel",
+    "region": "Annapolis and Glen Burnie",
+    "address": "8402 Brock Bridge Rd, Laurel, MD 20724",
+    "lat": 39.117,
+    "lon": -76.8207,
+    "osm": ["way-115791995"],
+    "website": "https://roollaurel.org/",
+    "source": "https://roollaurel.org/liturgy",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:45",
+        "note": "in Spanish"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-elkridge",
+    "name": "St. Augustine",
+    "town": "Elkridge",
+    "region": "Columbia and Ellicott City",
+    "address": "5976 Old Washington Rd, Elkridge, MD 21075",
+    "lat": 39.2114,
+    "lon": -76.7157,
+    "osm": ["way-156758649"],
+    "website": "https://ccasta.faith/",
+    "source": "https://ccasta.faith/about/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15"
+      }
+    ],
+    "confessionSource": "https://ccasta.faith/sacraments-2/reconciliation/"
+  },
+  {
+    "id": "st-john-the-evangelist-columbia-md",
+    "name": "St. John the Evangelist",
+    "town": "Columbia, MD",
+    "region": "Columbia and Ellicott City",
+    "address": "10431 Twin Rivers Rd, Columbia, MD 21044",
+    "lat": 39.2192,
+    "lon": -76.8726,
+    "osm": ["node-13189545959"],
+    "website": "https://sjcolumbia.org/",
+    "source": "https://sjcolumbia.org/about-us/masses/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "At the Wilde Lake Interfaith Center, which also has Spanish Masses on Sunday at 8 AM and 12:15 PM. The parish also has Mass on Sunday at 11:30 AM at the Oakland Mills Interfaith Center."
+  },
+  {
+    "id": "st-louis-clarksville-md",
+    "name": "St. Louis",
+    "town": "Clarksville, MD",
+    "region": "Columbia and Ellicott City",
+    "address": "12500 Clarksville Pike, Clarksville, MD 21029",
+    "lat": 39.2046,
+    "lon": -76.9442,
+    "osm": ["way-107385353"],
+    "website": "https://www.stlouisparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-fulton-md",
+    "name": "St. Francis of Assisi",
+    "town": "Fulton, MD",
+    "region": "Columbia and Ellicott City",
+    "address": "8300 Old Columbia Rd, Fulton, MD 20759",
+    "lat": 39.1453,
+    "lon": -76.9078,
+    "osm": ["way-51465533"],
+    "website": "https://www.instrumentofpeace.org/",
+    "source": "https://www.instrumentofpeace.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "19:30"
+      }
+    ]
+  },
+  {
+    "id": "resurrection-ellicott-city",
+    "name": "Resurrection",
+    "town": "Ellicott City",
+    "region": "Columbia and Ellicott City",
+    "address": "3175 Paulskirk Dr, Ellicott City, MD 21042",
+    "lat": 39.2818,
+    "lon": -76.8302,
+    "osm": ["way-1036014165"],
+    "website": "https://www.resurrectionmd.org/",
+    "source": "https://www.resurrectionmd.org/worship",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-ellicott-city",
+    "name": "St. Paul",
+    "town": "Ellicott City",
+    "region": "Columbia and Ellicott City",
+    "address": "3755 St. Paul St, Ellicott City, MD 21043",
+    "lat": 39.2667,
+    "lon": -76.796,
+    "osm": ["way-113580196"],
+    "website": "https://www.resurrectionmd.org/",
+    "source": "https://www.resurrectionmd.org/worship",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:30",
+        "note": "first Wednesday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:50"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-perpetual-help-ellicott-city",
+    "name": "Our Lady of Perpetual Help",
+    "town": "Ellicott City",
+    "region": "Columbia and Ellicott City",
+    "address": "4795 Ilchester Rd, Ellicott City, MD 21043",
+    "lat": 39.2384,
+    "lon": -76.7685,
+    "osm": ["way-171057221"],
+    "website": "https://www.olphparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joan-of-arc-aberdeen",
+    "name": "St. Joan of Arc",
+    "town": "Aberdeen",
+    "region": "Bel Air and Aberdeen",
+    "address": "222 Law St, Aberdeen, MD 21001",
+    "lat": 39.5071,
+    "lon": -76.1702,
+    "osm": ["way-478200727"],
+    "website": "https://www.sjaparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-de-sales-abingdon-md",
+    "name": "St. Francis de Sales",
+    "town": "Abingdon, MD",
+    "region": "Bel Air and Aberdeen",
+    "address": "1450 Abingdon Rd, Abingdon, MD 21009",
+    "lat": 39.4647,
+    "lon": -76.2852,
+    "osm": ["way-391851741"],
+    "website": "https://popsfds.org/",
+    "source": "https://popsfds.org/mass-schedule/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "19:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-margaret-bel-air",
+    "name": "St. Margaret",
+    "town": "Bel Air",
+    "region": "Bel Air and Aberdeen",
+    "address": "141 N Hickory Ave, Bel Air, MD 21014",
+    "lat": 39.5399,
+    "lon": -76.3478,
+    "osm": ["way-642444647"],
+    "website": "https://www.stmargaret.org/",
+    "source": "https://www.stmargaret.org/liturgyprayer/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Saturday afternoon, before the vigil Mass; the parish’s pages give different times, so please ask."
+  },
+  {
+    "id": "st-mary-magdalen-bel-air",
+    "name": "St. Mary Magdalen",
+    "town": "Bel Air",
+    "region": "Bel Air and Aberdeen",
+    "address": "1716 Churchville Rd, Bel Air, MD 21015",
+    "lat": 39.5505,
+    "lon": -76.3058,
+    "osm": ["way-691126076"],
+    "website": "https://www.stmargaret.org/",
+    "source": "https://www.stmargaret.org/liturgyprayer/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mark-fallston",
+    "name": "St. Mark",
+    "town": "Fallston",
+    "region": "Bel Air and Aberdeen",
+    "address": "2407 Laurel Brook Rd, Fallston, MD 21047",
+    "lat": 39.509,
+    "lon": -76.4078,
+    "osm": ["relation-19694654"],
+    "website": "https://www.saintmarkfallston.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ignatius-hickory",
+    "name": "St. Ignatius",
+    "town": "Hickory",
+    "region": "Bel Air and Aberdeen",
+    "address": "533 E Jarrettsville Rd, Forest Hill, MD 21050",
+    "lat": 39.5735,
+    "lon": -76.3555,
+    "osm": ["way-461474737"],
+    "website": "https://www.stignatiushickory.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-havre-de-grace",
+    "name": "St. Patrick",
+    "town": "Havre de Grace",
+    "region": "Bel Air and Aberdeen",
+    "address": "615 Congress Ave, Havre de Grace, MD 21078",
+    "lat": 39.5479,
+    "lon": -76.0937,
+    "osm": ["way-572171264"],
+    "website": "https://www.stpatrickhdg.com/",
+    "source": "https://www.stpatrickhdg.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-joppa",
+    "name": "Holy Spirit",
+    "town": "Joppa",
+    "region": "Bel Air and Aberdeen",
+    "address": "540 Joppa Farm Rd, Joppa, MD 21085",
+    "lat": 39.4109,
+    "lon": -76.3518,
+    "osm": ["relation-9370641"],
+    "website": "https://www.holyspiritjoppa.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-assumption-pylesville",
+    "name": "St. Mary of the Assumption",
+    "town": "Pylesville",
+    "region": "Bel Air and Aberdeen",
+    "address": "1021 St. Marys Rd, Pylesville, MD 21132",
+    "lat": 39.6916,
+    "lon": -76.415,
+    "osm": ["way-645979269"],
+    "website": "https://www.stmaryspylesville.org/",
+    "source": "https://www.stmaryspylesville.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Friday",
+        "start": "19:00",
+        "end": "20:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-evangelist-frederick",
+    "name": "St. John the Evangelist",
+    "town": "Frederick",
+    "region": "Frederick and Westminster",
+    "address": "112 E 2nd St, Frederick, MD 21701",
+    "lat": 39.416,
+    "lon": -77.4077,
+    "osm": ["way-334040620"],
+    "website": "https://sjsjfrederick.org/",
+    "source": "https://sjsjfrederick.org/schedules/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:15",
+        "end": "18:45",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Thursday",
+        "start": "15:45",
+        "end": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ],
+    "note": "The schedule does not say which Masses are in Spanish: please ask the parish.",
+    "confessionSource": "https://sjsjfrederick.org/schedules/confession-adoration/"
+  },
+  {
+    "id": "st-joseph-on-carrollton-manor-frederick",
+    "name": "St. Joseph-on-Carrollton Manor",
+    "town": "Frederick",
+    "region": "Frederick and Westminster",
+    "address": "5843 Manor Woods Rd, Frederick, MD 21703",
+    "lat": 39.3306,
+    "lon": -77.4624,
+    "osm": ["way-363604341"],
+    "website": "https://sjsjfrederick.org/",
+    "source": "https://sjsjfrederick.org/schedules/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "08:15",
+        "end": "08:45",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://sjsjfrederick.org/schedules/confession-adoration/"
+  },
+  {
+    "id": "st-katharine-drexel-frederick",
+    "name": "St. Katharine Drexel",
+    "town": "Frederick",
+    "region": "Frederick and Westminster",
+    "address": "8428 Opossumtown Pike, Frederick, MD 21702",
+    "lat": 39.4681,
+    "lon": -77.4153,
+    "osm": ["way-735294125"],
+    "website": "https://www.saintdrexel.org/",
+    "source": "https://www.saintdrexel.org/mass-confession-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ignatius-loyola-ijamsville",
+    "name": "St. Ignatius Loyola",
+    "town": "Ijamsville",
+    "region": "Frederick and Westminster",
+    "address": "4103 Prices Distillery Rd, Ijamsville, MD 21754",
+    "lat": 39.3464,
+    "lon": -77.3092,
+    "osm": ["way-363623723"],
+    "website": "https://stignatiusijamsville.org/",
+    "source": "https://stignatiusijamsville.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "19:00",
+        "end": "20:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:40",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:20"
+      }
+    ],
+    "note": "A Mass for the Deaf community is on Sunday at 10 AM in the country church."
+  },
+  {
+    "id": "holy-family-middletown-md",
+    "name": "Holy Family",
+    "town": "Middletown, MD",
+    "region": "Frederick and Westminster",
+    "address": "7321 Burkittsville Rd, Middletown, MD 21769",
+    "lat": 39.4333,
+    "lon": -77.5493,
+    "osm": ["way-957373680"],
+    "website": "https://www.thepastorate.com/",
+    "source": "https://www.thepastorate.com/schedule-directions",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-mount-carmel-thurmont",
+    "name": "Our Lady of Mount Carmel",
+    "town": "Thurmont",
+    "region": "Frederick and Westminster",
+    "address": "103 N Church St, Thurmont, MD 21788",
+    "lat": 39.6256,
+    "lon": -77.4116,
+    "osm": ["way-956997715"],
+    "website": "https://www.sasolmc.org/",
+    "source": "https://www.sasolmc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "15:00",
+        "end": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30",
+        "note": "third Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-shrine-emmitsburg",
+    "name": "St. Anthony Shrine",
+    "town": "Emmitsburg",
+    "region": "Frederick and Westminster",
+    "address": "16150 St. Anthony Rd, Emmitsburg, MD 21727",
+    "lat": 39.6766,
+    "lon": -77.3568,
+    "osm": ["way-469811784"],
+    "website": "https://www.sasolmc.org/",
+    "source": "https://www.sasolmc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "national-shrine-of-st-elizabeth-ann-seton-emmitsburg",
+    "name": "National Shrine of St. Elizabeth Ann Seton",
+    "town": "Emmitsburg",
+    "region": "Frederick and Westminster",
+    "address": "339 S Seton Ave, Emmitsburg, MD 21727",
+    "lat": 39.699,
+    "lon": -77.3264,
+    "osm": ["way-1251978865", "relation-3781783"],
+    "website": "https://setonshrine.org/",
+    "source": "https://setonshrine.org/mass-and-confession/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "13:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "13:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "13:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "13:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "13:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:15",
+        "end": "13:15"
+      },
+      {
+        "day": "Monday",
+        "start": "12:45",
+        "end": "13:15"
+      },
+      {
+        "day": "Monday",
+        "start": "14:15",
+        "end": "15:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "12:45",
+        "end": "13:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "14:15",
+        "end": "15:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "12:45",
+        "end": "13:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "14:15",
+        "end": "15:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "12:45",
+        "end": "13:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "14:15",
+        "end": "15:00"
+      },
+      {
+        "day": "Friday",
+        "start": "12:45",
+        "end": "13:15"
+      },
+      {
+        "day": "Friday",
+        "start": "14:15",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "national-shrine-grotto-of-our-lady-of-lourdes-emmitsburg",
+    "name": "National Shrine Grotto of Our Lady of Lourdes",
+    "town": "Emmitsburg",
+    "region": "Frederick and Westminster",
+    "address": "16330 Grotto Rd, Emmitsburg, MD 21727",
+    "lat": 39.6826,
+    "lon": -77.3564,
+    "website": "https://www.nsgrotto.org/",
+    "source": "https://www.nsgrotto.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "14:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "12:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:45",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:45",
+        "end": "11:45"
+      }
+    ],
+    "note": "No weekday Masses January 4–8, 2027.",
+    "confessionNote": "Also after the weekday Mass when a priest is free."
+  },
+  {
+    "id": "st-timothy-walkersville",
+    "name": "St. Timothy",
+    "town": "Walkersville",
+    "region": "Frederick and Westminster",
+    "address": "8651 Biggs Ford Rd, Walkersville, MD 21793",
+    "lat": 39.4821,
+    "lon": -77.365,
+    "osm": ["way-414758958"],
+    "website": "https://www.stimothys.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-libertytown",
+    "name": "St. Peter",
+    "town": "Libertytown",
+    "region": "Frederick and Westminster",
+    "address": "9190 Church St, Union Bridge, MD 21791",
+    "lat": 39.4869,
+    "lon": -77.2402,
+    "osm": ["way-584300000"],
+    "website": "https://www.stpeter-libertytown.org/",
+    "source": "https://www.stpeter-libertytown.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-mount-airy",
+    "name": "St. Michael",
+    "town": "Mount Airy",
+    "region": "Frederick and Westminster",
+    "address": "1125 St. Michaels Rd, Mount Airy, MD 21771",
+    "lat": 39.3394,
+    "lon": -77.1053,
+    "osm": ["way-177361316", "way-1341606258"],
+    "website": "https://www.smpschurch.org/",
+    "source": "https://www.smpschurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "The website gives no confession times: please ask the parish."
+  },
+  {
+    "id": "st-joseph-eldersburg",
+    "name": "St. Joseph",
+    "town": "Eldersburg",
+    "region": "Frederick and Westminster",
+    "address": "915 Liberty Rd, Eldersburg, MD 21784",
+    "lat": 39.4066,
+    "lon": -76.9649,
+    "osm": ["way-279027548"],
+    "website": "https://saintjoseph.cc/",
+    "source": "https://saintjoseph.cc/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-westminster",
+    "name": "St. John",
+    "town": "Westminster",
+    "region": "Frederick and Westminster",
+    "address": "43 Monroe St, Westminster, MD 21157",
+    "lat": 39.586,
+    "lon": -76.9929,
+    "osm": ["way-53054431"],
+    "website": "https://www.sjwest.org/",
+    "source": "https://www.sjwest.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "12:30",
+        "end": "13:00",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Sunday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:20",
+        "end": "18:55",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-bartholomew-manchester-md",
+    "name": "St. Bartholomew",
+    "town": "Manchester, MD",
+    "region": "Frederick and Westminster",
+    "address": "2930 Hanover Pike, Manchester, MD 21102",
+    "lat": 39.6547,
+    "lon": -76.8831,
+    "osm": ["way-396333755"],
+    "website": "https://stbartholomewmanchester.org/",
+    "source": "https://stbartholomewmanchester.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-taneytown",
+    "name": "St. Joseph",
+    "town": "Taneytown",
+    "region": "Frederick and Westminster",
+    "address": "44 Frederick St, Taneytown, MD 21787",
+    "lat": 39.6585,
+    "lon": -77.1786,
+    "osm": ["way-201116879"],
+    "website": "https://stjosephtaneytown.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-hagerstown",
+    "name": "St. Mary",
+    "town": "Hagerstown",
+    "region": "Hagerstown and Cumberland",
+    "address": "224 W Washington St, Hagerstown, MD 21740",
+    "lat": 39.6446,
+    "lon": -77.7249,
+    "osm": ["way-956997178"],
+    "website": "https://www.saintmarysonline.org/",
+    "source": "https://www.saintmarysonline.org/masses/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "except the first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-hagerstown",
+    "name": "St. Ann",
+    "town": "Hagerstown",
+    "region": "Hagerstown and Cumberland",
+    "address": "1525 Oak Hill Ave, Hagerstown, MD 21742",
+    "lat": 39.6657,
+    "lon": -77.7053,
+    "osm": ["way-919625540"],
+    "website": "https://www.stannchurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-hagerstown",
+    "name": "St. Joseph",
+    "town": "Hagerstown",
+    "region": "Hagerstown and Cumberland",
+    "address": "17630 Virginia Ave, Hagerstown, MD 21740",
+    "lat": 39.622,
+    "lon": -77.7567,
+    "osm": ["way-955155456"],
+    "website": "https://cpswc.org/st-joseph",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-boonsboro",
+    "name": "St. James",
+    "town": "Boonsboro",
+    "region": "Hagerstown and Cumberland",
+    "address": "121 N Main St, Boonsboro, MD 21713",
+    "lat": 39.5068,
+    "lon": -77.6508,
+    "osm": ["node-358253048"],
+    "website": "https://cpswc.org/st-james",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-augustine-williamsport-md",
+    "name": "St. Augustine",
+    "town": "Williamsport, MD",
+    "region": "Hagerstown and Cumberland",
+    "address": "32 E Potomac St, Williamsport, MD 21795",
+    "lat": 39.6002,
+    "lon": -77.82,
+    "osm": ["way-956996445"],
+    "website": "https://cpswc.org/st-augustine",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-clear-spring",
+    "name": "St. Michael",
+    "town": "Clear Spring",
+    "region": "Hagerstown and Cumberland",
+    "address": "31 S Martin St, Clear Spring, MD 21722",
+    "lat": 39.6545,
+    "lon": -77.9317,
+    "osm": ["way-1431061309"],
+    "website": "https://www.archbalt.org/parishes/all-parishes/st-michael-clear-spring/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-peter-hancock-md",
+    "name": "St. Peter",
+    "town": "Hancock, MD",
+    "region": "Hagerstown and Cumberland",
+    "address": "16 E High St, Hancock, MD 21750",
+    "lat": 39.6999,
+    "lon": -78.1764,
+    "osm": ["way-776307240"],
+    "website": "https://sspeterpatrick.org/",
+    "source": "https://sspeterpatrick.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:30",
+        "end": "12:00"
+      }
+    ],
+    "note": "Weekday Masses change each week: see the website.",
+    "confessionNote": "Also after the Friday 9 AM Mass and before the Sunday Masses."
+  },
+  {
+    "id": "st-patrick-little-orleans",
+    "name": "St. Patrick",
+    "town": "Little Orleans",
+    "region": "Hagerstown and Cumberland",
+    "address": "12517 St. Patrick Rd SE, Little Orleans, MD 21766",
+    "lat": 39.6299,
+    "lon": -78.3905,
+    "osm": ["way-222008359"],
+    "website": "https://sspeterpatrick.org/",
+    "source": "https://sspeterpatrick.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-cumberland-md",
+    "name": "St. Patrick",
+    "town": "Cumberland, MD",
+    "region": "Hagerstown and Cumberland",
+    "address": "201 N Centre St, Cumberland, MD 21502",
+    "lat": 39.6555,
+    "lon": -78.764,
+    "osm": ["way-674423207"],
+    "website": "https://www.olmcumberland.org/",
+    "source": "https://www.olmcumberland.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-cumberland-md",
+    "name": "St. Mary",
+    "town": "Cumberland, MD",
+    "region": "Hagerstown and Cumberland",
+    "address": "300 E Oldtown Rd, Cumberland, MD 21502",
+    "lat": 39.6394,
+    "lon": -78.7582,
+    "osm": ["way-677815625"],
+    "website": "https://www.olmcumberland.org/",
+    "source": "https://www.olmcumberland.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "shrine-of-ss-peter-and-paul-cumberland-md",
+    "name": "Shrine of Ss. Peter and Paul",
+    "town": "Cumberland, MD",
+    "region": "Hagerstown and Cumberland",
+    "address": "127 Fayette St, Cumberland, MD 21502",
+    "lat": 39.6526,
+    "lon": -78.7673,
+    "osm": ["way-674643155"],
+    "website": "https://www.olmcumberland.org/",
+    "source": "https://www.olmcumberland.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "2nd and 4th of the month"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:15",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-frostburg",
+    "name": "St. Michael",
+    "town": "Frostburg",
+    "region": "Hagerstown and Cumberland",
+    "address": "44 E Main St, Frostburg, MD 21532",
+    "lat": 39.6572,
+    "lon": -78.9273,
+    "osm": ["way-1003701337"],
+    "website": "https://divinemercymd.org/",
+    "source": "https://divinemercymd.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-westernport",
+    "name": "St. Peter",
+    "town": "Westernport",
+    "region": "Hagerstown and Cumberland",
+    "address": "127 Church St, Westernport, MD 21562",
+    "lat": 39.4837,
+    "lon": -79.0437,
+    "osm": ["way-866143433"],
+    "website": "https://divinemercymd.org/",
+    "source": "https://divinemercymd.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-midland-md",
+    "name": "St. Joseph",
+    "town": "Midland, MD",
+    "region": "Hagerstown and Cumberland",
+    "address": "19925 Church Hill Rd SW, Midland, MD 21542",
+    "lat": 39.5928,
+    "lon": -78.9502,
+    "osm": ["way-1378804997"],
+    "website": "https://divinemercymd.org/",
+    "source": "https://divinemercymd.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ann-grantsville",
+    "name": "St. Ann",
+    "town": "Grantsville",
+    "region": "Hagerstown and Cumberland",
+    "address": "12814 New Germany Rd, Grantsville, MD 21536",
+    "lat": 39.6947,
+    "lon": -79.1182,
+    "osm": ["way-1109603798"],
+    "website": "https://divinemercymd.org/",
+    "source": "https://divinemercymd.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-gabriel-barton",
+    "name": "St. Gabriel",
+    "town": "Barton",
+    "region": "Hagerstown and Cumberland",
+    "address": "19310 Legislative Rd SW, Barton, MD 21521",
+    "lat": 39.5276,
+    "lon": -79.0169,
+    "website": "https://divinemercymd.org/",
+    "source": "https://divinemercymd.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-the-apostle-oakland",
+    "name": "St. Peter the Apostle",
+    "town": "Oakland",
+    "region": "Hagerstown and Cumberland",
+    "address": "208 S 4th St, Oakland, MD 21550",
+    "lat": 39.4071,
+    "lon": -79.4056,
+    "osm": ["way-446156900"],
+    "website": "https://www.garrettstpeter.com/",
+    "source": "https://www.garrettstpeter.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass.",
+    "note": "Some weekdays have a noon Mass or Communion service: please ask the parish."
+  },
+  {
+    "id": "st-peter-at-the-lake-mchenry-md",
+    "name": "St. Peter at the Lake",
+    "town": "McHenry, MD",
+    "region": "Hagerstown and Cumberland",
+    "address": "1140 Mosser Rd, McHenry, MD 21541",
+    "lat": 39.5593,
+    "lon": -79.3358,
+    "osm": ["way-374116029"],
+    "website": "https://www.garrettstpeter.com/",
+    "source": "https://www.garrettstpeter.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass."
+  }
+]
