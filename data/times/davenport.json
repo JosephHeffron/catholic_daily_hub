@@ -1,0 +1,2605 @@
+[
+  {
+    "id": "sacred-heart-cathedral-davenport",
+    "name": "Sacred Heart Cathedral",
+    "town": "Davenport",
+    "region": "Davenport and Clinton",
+    "address": "422 E 10th St, Davenport, IA 52803",
+    "lat": 41.5305,
+    "lon": -90.5689,
+    "osm": ["way-676684923"],
+    "website": "https://www.shcdavenport.org/",
+    "source": "https://www.shcdavenport.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-davenport",
+    "name": "Holy Family",
+    "town": "Davenport",
+    "region": "Davenport and Clinton",
+    "address": "1923 Fillmore St, Davenport, IA 52804",
+    "lat": 41.539,
+    "lon": -90.5937,
+    "website": "https://holyfamilydavenport.com/",
+    "source": "https://holyfamilydavenport.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "school Mass; 8:00 AM when there is no school"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "13:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-victory-davenport",
+    "name": "Our Lady of Victory",
+    "town": "Davenport",
+    "region": "Davenport and Clinton",
+    "address": "4105 N Division St, Davenport, IA 52806",
+    "lat": 41.5621,
+    "lon": -90.6006,
+    "website": "https://www.olvjfk.com/olv/",
+    "source": "https://www.olvjfk.com/olv/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:10"
+      }
+    ],
+    "confessionNote": "Also on Saturday after the 8:00 AM Mass."
+  },
+  {
+    "id": "st-alphonsus-davenport",
+    "name": "St. Alphonsus",
+    "town": "Davenport",
+    "region": "Davenport and Clinton",
+    "address": "2618 Boies Ave, Davenport, IA 52802",
+    "lat": 41.5139,
+    "lon": -90.6165,
+    "website": "https://www.stalphonsusdav.org/",
+    "source": "https://www.stalphonsusdav.org/mass_times.php",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-davenport",
+    "name": "St. Anthony",
+    "town": "Davenport",
+    "region": "Davenport and Clinton",
+    "address": "417 N Main St, Davenport, IA 52801",
+    "lat": 41.5237,
+    "lon": -90.5755,
+    "website": "https://www.stanthonysdavenportiowa.org/",
+    "source": "https://www.stanthonysdavenportiowa.org/masses.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://www.stanthonysdavenportiowa.org/confession-times.html"
+  },
+  {
+    "id": "st-paul-the-apostle-davenport",
+    "name": "St. Paul the Apostle",
+    "town": "Davenport",
+    "region": "Davenport and Clinton",
+    "address": "916 E Rusholme St, Davenport, IA 52803",
+    "lat": 41.5429,
+    "lon": -90.562,
+    "website": "https://www.stpaulcatholicparish.org/",
+    "source": "https://www.stpaulcatholicparish.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-chapel-st-ambrose-university-davenport",
+    "name": "Christ the King Chapel, St. Ambrose University",
+    "town": "Davenport",
+    "region": "Davenport and Clinton",
+    "address": "518 W Locust St, Davenport, IA 52803",
+    "lat": 41.5383,
+    "lon": -90.5802,
+    "website": "https://sau.edu/",
+    "source": "https://sau.edu/about-sau/campus-location/christ-king-chapel/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:30",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Wednesday",
+        "time": "21:15",
+        "vigil": false,
+        "note": "during the semester"
+      },
+      {
+        "day": "Thursday",
+        "time": "16:30",
+        "vigil": false,
+        "note": "during the semester"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "20:00",
+        "note": "during the semester"
+      },
+      {
+        "day": "Thursday",
+        "start": "20:30",
+        "note": "during the semester"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-bettendorf",
+    "name": "Our Lady of Lourdes",
+    "town": "Bettendorf",
+    "region": "Davenport and Clinton",
+    "address": "1506 Brown St, Bettendorf, IA 52722",
+    "lat": 41.5276,
+    "lon": -90.5115,
+    "osm": ["way-785965145"],
+    "website": "https://sjabett.org/",
+    "source": "https://sjabett.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-vianney-bettendorf",
+    "name": "St. John Vianney",
+    "town": "Bettendorf",
+    "region": "Davenport and Clinton",
+    "address": "4097 18th St, Bettendorf, IA 52722",
+    "lat": 41.5634,
+    "lon": -90.4963,
+    "osm": ["way-342666163"],
+    "website": "https://sjabett.org/",
+    "source": "https://sjabett.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-blue-grass",
+    "name": "St. Andrew",
+    "town": "Blue Grass",
+    "region": "Davenport and Clinton",
+    "address": "333 W Lotte St, Blue Grass, IA 52726",
+    "lat": 41.5148,
+    "lon": -90.769,
+    "website": "https://www.standrewbluegrass.org/",
+    "source": "https://www.standrewbluegrass.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-buffalo-ia",
+    "name": "St. Peter",
+    "town": "Buffalo, IA",
+    "region": "Davenport and Clinton",
+    "address": "406 4th St, Buffalo, IA 52728",
+    "lat": 41.4586,
+    "lon": -90.7222,
+    "osm": ["way-586007293"],
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-the-river-leclaire",
+    "name": "Our Lady of the River",
+    "town": "LeClaire",
+    "region": "Davenport and Clinton",
+    "address": "28200 226th Street Pl, LeClaire, IA 52753",
+    "lat": 41.635,
+    "lon": -90.3507,
+    "website": "https://olotr.org/",
+    "source": "https://olotr.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the Saturday vigil Mass."
+  },
+  {
+    "id": "church-of-the-visitation-camanche",
+    "name": "Church of the Visitation",
+    "town": "Camanche",
+    "region": "Davenport and Clinton",
+    "address": "1028 Middle Rd, Camanche, IA 52730",
+    "lat": 41.7942,
+    "lon": -90.2625,
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-ann-long-grove-ia",
+    "name": "St. Ann",
+    "town": "Long Grove, IA",
+    "region": "Davenport and Clinton",
+    "address": "16550 290th St, Long Grove, IA 52756",
+    "lat": 41.7279,
+    "lon": -90.5793,
+    "website": "https://stannslonggrove.org/",
+    "source": "https://stannslonggrove.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "jesus-christ-prince-of-peace-clinton-ia",
+    "name": "Jesus Christ, Prince of Peace",
+    "town": "Clinton, IA",
+    "region": "Davenport and Clinton",
+    "address": "1105 Lametta Wynn Dr, Clinton, IA 52732",
+    "lat": 41.8648,
+    "lon": -90.2139,
+    "osm": ["way-437231724"],
+    "website": "https://www.jcpop.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-dewitt-ia",
+    "name": "St. Joseph",
+    "town": "DeWitt, IA",
+    "region": "Davenport and Clinton",
+    "address": "417 6th Ave, DeWitt, IA 52742",
+    "lat": 41.8194,
+    "lon": -90.539,
+    "website": "https://stjosephdewitt.org/",
+    "source": "https://stjosephdewitt.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "15:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sts-philip-and-james-grand-mound",
+    "name": "Sts. Philip and James",
+    "town": "Grand Mound",
+    "region": "Davenport and Clinton",
+    "address": "606 Fulton St, Grand Mound, IA 52751",
+    "lat": 41.8234,
+    "lon": -90.65,
+    "osm": ["node-354399974"],
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-delmar",
+    "name": "St. Patrick",
+    "town": "Delmar",
+    "region": "Davenport and Clinton",
+    "address": "405 Delmar Ave, Delmar, IA 52037",
+    "lat": 42.0021,
+    "lon": -90.6058,
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-petersville",
+    "name": "Immaculate Conception",
+    "town": "Petersville",
+    "region": "Davenport and Clinton",
+    "address": "2885 145th St, Charlotte, IA 52731",
+    "lat": 41.9674,
+    "lon": -90.5304,
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "assumption-and-st-patrick-charlotte-ia",
+    "name": "Assumption and St. Patrick",
+    "town": "Charlotte, IA",
+    "region": "Davenport and Clinton",
+    "address": "147 Broadway St, Charlotte, IA 52731",
+    "lat": 41.9667,
+    "lon": -90.469,
+    "osm": ["node-354390832"],
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sts-mary-and-joseph-sugar-creek",
+    "name": "Sts. Mary and Joseph",
+    "town": "Sugar Creek",
+    "region": "Davenport and Clinton",
+    "address": "3218 110th St, Preston, IA 52069",
+    "lat": 42.0146,
+    "lon": -90.4676,
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-lost-nation",
+    "name": "Sacred Heart",
+    "town": "Lost Nation",
+    "region": "Davenport and Clinton",
+    "address": "903 Main St, Lost Nation, IA 52254",
+    "lat": 41.967,
+    "lon": -90.819,
+    "osm": ["node-354399998"],
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-james-toronto-ia",
+    "name": "St. James",
+    "town": "Toronto, IA",
+    "region": "Davenport and Clinton",
+    "address": "670 Mill St, Toronto, IA 52777",
+    "lat": 41.9049,
+    "lon": -90.864,
+    "osm": ["node-354400015"],
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-tipton-ia",
+    "name": "St. Mary",
+    "town": "Tipton, IA",
+    "region": "Davenport and Clinton",
+    "address": "208 Meridian St, Tipton, IA 52772",
+    "lat": 41.7674,
+    "lon": -91.1266,
+    "osm": ["way-517320592"],
+    "website": "https://stmarystipton.com/",
+    "source": "https://stmarystipton.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-mechanicsville-ia",
+    "name": "St. Mary",
+    "town": "Mechanicsville, IA",
+    "region": "Davenport and Clinton",
+    "address": "302 Reeder St, Mechanicsville, IA 52306",
+    "lat": 41.9089,
+    "lon": -91.2568,
+    "osm": ["node-354386379"],
+    "website": "https://stmarystipton.com/",
+    "source": "https://stmarystipton.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bernadette-west-branch-ia",
+    "name": "St. Bernadette",
+    "town": "West Branch, IA",
+    "region": "Davenport and Clinton",
+    "address": "507 E Orange St, West Branch, IA 52358",
+    "lat": 41.6754,
+    "lon": -91.3398,
+    "osm": ["node-354386351"],
+    "website": "https://stmarystipton.com/",
+    "source": "https://stmarystipton.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "November–March"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "April–October"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sts-mary-and-mathias-muscatine",
+    "name": "Sts. Mary and Mathias",
+    "town": "Muscatine",
+    "region": "Davenport and Clinton",
+    "address": "215 W 8th St, Muscatine, IA 52761",
+    "lat": 41.4257,
+    "lon": -91.0528,
+    "osm": ["way-1383050802"],
+    "website": "https://marymathias.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-wilton-ia",
+    "name": "St. Mary",
+    "town": "Wilton, IA",
+    "region": "Davenport and Clinton",
+    "address": "701 E 3rd St, Wilton, IA 52778",
+    "lat": 41.588,
+    "lon": -91.0081,
+    "osm": ["node-354399928"],
+    "website": "https://www.stmarywilton.org/",
+    "source": "https://www.stmarywilton.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-west-liberty-ia",
+    "name": "St. Joseph",
+    "town": "West Liberty, IA",
+    "region": "Davenport and Clinton",
+    "address": "107 W 6th St, West Liberty, IA 52776",
+    "lat": 41.5736,
+    "lon": -91.2645,
+    "osm": ["way-940880714"],
+    "website": "https://stjosephwestliberty.org/",
+    "source": "https://stjosephwestliberty.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-columbus-junction",
+    "name": "St. Joseph",
+    "town": "Columbus Junction",
+    "region": "Davenport and Clinton",
+    "address": "815 2nd St, Columbus Junction, IA 52738",
+    "lat": 41.2722,
+    "lon": -91.3618,
+    "website": "https://stjosephwestliberty.org/",
+    "source": "https://stjosephwestliberty.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-mary-nichols",
+    "name": "St. Mary",
+    "town": "Nichols",
+    "region": "Davenport and Clinton",
+    "address": "201 Short St, Nichols, IA 52766",
+    "lat": 41.4784,
+    "lon": -91.309,
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-lone-tree",
+    "name": "St. Mary",
+    "town": "Lone Tree",
+    "region": "Davenport and Clinton",
+    "address": "216 W Jayne St, Lone Tree, IA 52755",
+    "lat": 41.4876,
+    "lon": -91.4293,
+    "osm": ["way-1116303734"],
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-iowa-city",
+    "name": "St. Patrick",
+    "town": "Iowa City",
+    "region": "Iowa City and Grinnell",
+    "address": "4330 St Patrick Dr, Iowa City, IA 52240",
+    "lat": 41.6645,
+    "lon": -91.472,
+    "website": "https://stpatsic.com/",
+    "source": "https://stpatsic.com/pray/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "19:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:15",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "confessionSource": "https://stpatsic.com/pray/confession-schedule"
+  },
+  {
+    "id": "st-wenceslaus-iowa-city",
+    "name": "St. Wenceslaus",
+    "town": "Iowa City",
+    "region": "Iowa City and Grinnell",
+    "address": "630 E Davenport St, Iowa City, IA 52245",
+    "lat": 41.6658,
+    "lon": -91.5267,
+    "website": "https://stwenc-ic.com/",
+    "source": "https://stwenc-ic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:30",
+        "end": "19:30"
+      },
+      {
+        "day": "Friday",
+        "start": "15:15",
+        "end": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-iowa-city",
+    "name": "St. Mary",
+    "town": "Iowa City",
+    "region": "Iowa City and Grinnell",
+    "address": "228 E Jefferson St, Iowa City, IA 52245",
+    "lat": 41.6628,
+    "lon": -91.5319,
+    "osm": ["way-527873340"],
+    "website": "https://icstmary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "newman-catholic-student-center-iowa-city",
+    "name": "Newman Catholic Student Center",
+    "town": "Iowa City",
+    "region": "Iowa City and Grinnell",
+    "address": "104 E Jefferson St, Iowa City, IA 52245",
+    "lat": 41.6628,
+    "lon": -91.5341,
+    "osm": ["way-263836446"],
+    "website": "https://www.iowacatholic.org/",
+    "source": "https://www.iowacatholic.org/mass--prayer-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "20:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "20:00",
+        "end": "21:00",
+        "note": "for college students"
+      }
+    ],
+    "note": "Fewer Masses when the university is on break."
+  },
+  {
+    "id": "st-thomas-more-coralville",
+    "name": "St. Thomas More",
+    "town": "Coralville",
+    "region": "Iowa City and Grinnell",
+    "address": "3000 12th Ave, Coralville, IA 52241",
+    "lat": 41.7158,
+    "lon": -91.589,
+    "website": "https://www.stmparishfamily.com/",
+    "source": "https://www.stmparishfamily.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-hills",
+    "name": "St. Joseph",
+    "town": "Hills",
+    "region": "Iowa City and Grinnell",
+    "address": "209 Brady St, Hills, IA 52235",
+    "lat": 41.5534,
+    "lon": -91.534,
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-solon-ia",
+    "name": "St. Mary",
+    "town": "Solon, IA",
+    "region": "Iowa City and Grinnell",
+    "address": "1749 Racine Ave NE, Solon, IA 52333",
+    "lat": 41.8058,
+    "lon": -91.5056,
+    "osm": ["way-910293862"],
+    "website": "https://www.solonstmary.org/",
+    "source": "https://www.solonstmary.org/mass-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "18:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-oxford-ia",
+    "name": "St. Mary",
+    "town": "Oxford, IA",
+    "region": "Iowa City and Grinnell",
+    "address": "215 Summit St, Oxford, IA 52322",
+    "lat": 41.7211,
+    "lon": -91.7925,
+    "website": "https://sites.google.com/site/stmaryoxford/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-peter-cosgrove",
+    "name": "St. Peter",
+    "town": "Cosgrove",
+    "region": "Iowa City and Grinnell",
+    "address": "4022 Cosgrove Rd SW, Oxford, IA 52322",
+    "lat": 41.6425,
+    "lon": -91.7355,
+    "osm": ["way-1116324060"],
+    "website": "https://sites.google.com/site/stmaryoxford/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-mary-williamsburg-ia",
+    "name": "St. Mary",
+    "town": "Williamsburg, IA",
+    "region": "Iowa City and Grinnell",
+    "address": "102 E Penn St, Williamsburg, IA 52361",
+    "lat": 41.6594,
+    "lon": -92.0072,
+    "osm": ["node-354380019"],
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-north-english",
+    "name": "St. Joseph",
+    "town": "North English",
+    "region": "Iowa City and Grinnell",
+    "address": "112 N Downey St, North English, IA 52316",
+    "lat": 41.5164,
+    "lon": -92.0882,
+    "osm": ["way-1077348603"],
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-marengo-ia",
+    "name": "St. Patrick",
+    "town": "Marengo, IA",
+    "region": "Iowa City and Grinnell",
+    "address": "957 Western Ave, Marengo, IA 52301",
+    "lat": 41.7983,
+    "lon": -92.0744,
+    "website": "https://www.stpatrick-stbridget.org/",
+    "source": "https://www.stpatrick-stbridget.org/mass-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "No Saturday vigil Mass until May 2027.",
+    "confessionNote": "One hour before every Mass."
+  },
+  {
+    "id": "st-bridget-victor",
+    "name": "St. Bridget",
+    "town": "Victor",
+    "region": "Iowa City and Grinnell",
+    "address": "104 3rd St, Victor, IA 52347",
+    "lat": 41.7313,
+    "lon": -92.2903,
+    "website": "https://www.stpatrick-stbridget.org/",
+    "source": "https://www.stpatrick-stbridget.org/mass-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "One hour before every Mass."
+  },
+  {
+    "id": "st-mary-grinnell",
+    "name": "St. Mary",
+    "town": "Grinnell",
+    "region": "Iowa City and Grinnell",
+    "address": "1002 Broad St, Grinnell, IA 50112",
+    "lat": 41.745,
+    "lon": -92.7239,
+    "osm": ["node-14213441480"],
+    "website": "https://stmarygrinnell.com/",
+    "source": "https://stmarygrinnell.com/join-saint-mary/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "13:45",
+        "end": "14:55"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-brooklyn-ia",
+    "name": "St. Patrick",
+    "town": "Brooklyn, IA",
+    "region": "Iowa City and Grinnell",
+    "address": "215 Jackson St, Brooklyn, IA 52211",
+    "lat": 41.7301,
+    "lon": -92.4454,
+    "website": "https://stmarygrinnell.com/",
+    "source": "https://stmarygrinnell.com/st-patrick-church/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "June–August"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:15",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-pella",
+    "name": "St. Mary",
+    "town": "Pella",
+    "region": "Iowa City and Grinnell",
+    "address": "726 218th Pl, Pella, IA 50219",
+    "lat": 41.4211,
+    "lon": -92.9385,
+    "osm": ["node-3892904631"],
+    "website": "https://stmarypella.org/",
+    "source": "https://stmarypella.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-knoxville-ia",
+    "name": "St. Anthony",
+    "town": "Knoxville, IA",
+    "region": "Iowa City and Grinnell",
+    "address": "1202 Woodland Dr, Knoxville, IA 50138",
+    "lat": 41.3289,
+    "lon": -93.1145,
+    "osm": ["node-354371453"],
+    "website": "https://knoxvillestanthony.com/",
+    "source": "https://knoxvillestanthony.com/become-a-catholic/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "April–September"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "October–March"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Thirty minutes before the Saturday vigil Mass."
+  },
+  {
+    "id": "sacred-heart-melcher-dallas",
+    "name": "Sacred Heart",
+    "town": "Melcher-Dallas",
+    "region": "Iowa City and Grinnell",
+    "address": "204 D St SW, Melcher-Dallas, IA 50163",
+    "lat": 41.219,
+    "lon": -93.2433,
+    "website": "https://www.melchersacredheart.com/",
+    "source": "https://www.melchersacredheart.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "October–March"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "April–September"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "immaculate-conception-colfax",
+    "name": "Immaculate Conception",
+    "town": "Colfax",
+    "region": "Iowa City and Grinnell",
+    "address": "305 E Howard St, Colfax, IA 50054",
+    "lat": 41.6789,
+    "lon": -93.2408,
+    "osm": ["node-354379759"],
+    "website": "http://www.immaculateconceptioncolfax.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-burlington-ia",
+    "name": "St. John the Baptist",
+    "town": "Burlington, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "700 Division St, Burlington, IA 52601",
+    "lat": 40.8078,
+    "lon": -91.109,
+    "osm": ["node-354373392"],
+    "website": "https://dmcountycatholic.org/",
+    "source": "https://dmcountycatholic.org/home/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-paul-burlington-ia",
+    "name": "St. Paul",
+    "town": "Burlington, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "508 N 4th St, Burlington, IA 52601",
+    "lat": 40.812,
+    "lon": -91.103,
+    "osm": ["node-354329129"],
+    "website": "https://dmcountycatholic.org/",
+    "source": "https://dmcountycatholic.org/home/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sts-mary-and-patrick-west-burlington",
+    "name": "Sts. Mary and Patrick",
+    "town": "West Burlington",
+    "region": "Burlington and Ottumwa",
+    "address": "502 W Mt Pleasant St, West Burlington, IA 52655",
+    "lat": 40.8261,
+    "lon": -91.1617,
+    "website": "https://dmcountycatholic.org/",
+    "source": "https://dmcountycatholic.org/home/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://dmcountycatholic.org/sacraments/reconciliation",
+    "confessionNote": "Also on Saturday after the 8:00 AM Mass."
+  },
+  {
+    "id": "st-mary-dodgeville-ia",
+    "name": "St. Mary",
+    "town": "Dodgeville, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "13204 Dodgeville Rd, Sperry, IA 52650",
+    "lat": 40.943,
+    "lon": -91.1842,
+    "website": "https://dmcountycatholic.org/",
+    "source": "https://dmcountycatholic.org/home/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-fort-madison",
+    "name": "Sacred Heart",
+    "town": "Fort Madison",
+    "region": "Burlington and Ottumwa",
+    "address": "2217 Avenue I, Fort Madison, IA 52627",
+    "lat": 40.6296,
+    "lon": -91.3379,
+    "osm": ["node-354376992"],
+    "website": "https://www.holyfamilyfm.com/",
+    "source": "https://www.holyfamilyfm.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionNote": "Also 30 minutes before Mass on Sunday."
+  },
+  {
+    "id": "st-joseph-montrose-ia",
+    "name": "St. Joseph",
+    "town": "Montrose, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "503 Spruce St, Montrose, IA 52639",
+    "lat": 40.5278,
+    "lon": -91.4174,
+    "osm": ["node-354376681"],
+    "website": "https://www.holyfamilyfm.com/",
+    "source": "https://www.holyfamilyfm.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "all-saints-keokuk",
+    "name": "All Saints",
+    "town": "Keokuk",
+    "region": "Burlington and Ottumwa",
+    "address": "310 S 9th St, Keokuk, IA 52632",
+    "lat": 40.3971,
+    "lon": -91.3902,
+    "osm": ["way-1191446435"],
+    "website": "https://www.allsaintskeokuk.org/",
+    "source": "https://www.allsaintskeokuk.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-alphonsus-mount-pleasant-ia",
+    "name": "St. Alphonsus",
+    "town": "Mount Pleasant, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "607 S Jackson St, Mount Pleasant, IA 52641",
+    "lat": 40.961,
+    "lon": -91.5575,
+    "osm": ["way-655837970"],
+    "website": "https://www.mtpstalphonsus.org/",
+    "source": "https://www.mtpstalphonsus.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "second Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "10:00"
+      }
+    ],
+    "confessionSource": "https://www.mtpstalphonsus.org/reconciliation"
+  },
+  {
+    "id": "st-mary-fairfield-ia",
+    "name": "St. Mary",
+    "town": "Fairfield, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "3100 W Madison Ave, Fairfield, IA 52556",
+    "lat": 41.003,
+    "lon": -92.0037,
+    "website": "https://fairfieldstmary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-east-pleasant-plain",
+    "name": "St. Joseph",
+    "town": "East Pleasant Plain",
+    "region": "Burlington and Ottumwa",
+    "address": "1174 Reed St, Pleasant Plain, IA 52540",
+    "lat": 41.1367,
+    "lon": -91.8502,
+    "website": "https://ssjosephandcabriniparish.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-frances-xavier-cabrini-richland-ia",
+    "name": "St. Frances Xavier Cabrini",
+    "town": "Richland, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "308 W Main St, Richland, IA 52585",
+    "lat": 41.1842,
+    "lon": -91.9968,
+    "osm": ["node-354362473"],
+    "website": "https://ssjosephandcabriniparish.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-west-point-ia",
+    "name": "St. Mary",
+    "town": "West Point, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "311 Ave C, West Point, IA 52656",
+    "lat": 40.715,
+    "lon": -91.4543,
+    "osm": ["node-354376569"],
+    "website": "https://togetherinchristparishes.org/",
+    "source": "https://togetherinchristparishes.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:00",
+        "end": "12:00",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-james-the-less-st-paul-ia",
+    "name": "St. James the Less",
+    "town": "St. Paul, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "2044 Locust St, St. Paul, IA 52657",
+    "lat": 40.7692,
+    "lon": -91.5174,
+    "osm": ["node-354376808"],
+    "website": "https://togetherinchristparishes.org/",
+    "source": "https://togetherinchristparishes.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00",
+        "note": "first Saturday of January, March, May, July, September and November"
+      }
+    ]
+  },
+  {
+    "id": "st-john-the-baptist-houghton-ia",
+    "name": "St. John the Baptist",
+    "town": "Houghton, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "105 Main St, Houghton, IA 52631",
+    "lat": 40.7847,
+    "lon": -91.6077,
+    "website": "https://togetherinchristparishes.org/",
+    "source": "https://togetherinchristparishes.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00",
+        "note": "first Saturday of February, April, June, August, October and December"
+      }
+    ]
+  },
+  {
+    "id": "st-boniface-farmington-ia",
+    "name": "St. Boniface",
+    "town": "Farmington, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "609 Washington St, Farmington, IA 52626",
+    "lat": 40.6392,
+    "lon": -91.737,
+    "website": "https://togetherinchristparishes.org/",
+    "source": "https://togetherinchristparishes.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:00",
+        "note": "first Sunday"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-wellman",
+    "name": "St. Joseph",
+    "town": "Wellman",
+    "region": "Burlington and Ottumwa",
+    "address": "210 11th St, Wellman, IA 52356",
+    "lat": 41.4722,
+    "lon": -91.8323,
+    "website": "https://holyfamilyrrw.org/",
+    "source": "https://holyfamilyrrw.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://holyfamilyrrw.org/reconciliation/"
+  },
+  {
+    "id": "holy-trinity-richmond-ia",
+    "name": "Holy Trinity",
+    "town": "Richmond, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "571 Howard St, Kalona, IA 52247",
+    "lat": 41.4494,
+    "lon": -91.69,
+    "website": "https://holyfamilyrrw.org/",
+    "source": "https://holyfamilyrrw.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      }
+    ],
+    "confessionSource": "https://holyfamilyrrw.org/reconciliation/"
+  },
+  {
+    "id": "st-mary-riverside-ia",
+    "name": "St. Mary",
+    "town": "Riverside, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "41 St Mary's St, Riverside, IA 52327",
+    "lat": 41.4829,
+    "lon": -91.5808,
+    "website": "https://holyfamilyrrw.org/",
+    "source": "https://holyfamilyrrw.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "10:00",
+        "note": "except the first Friday"
+      }
+    ],
+    "confessionSource": "https://holyfamilyrrw.org/reconciliation/"
+  },
+  {
+    "id": "st-james-washington-ia",
+    "name": "St. James",
+    "town": "Washington, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "602 W 2nd St, Washington, IA 52353",
+    "lat": 41.3011,
+    "lon": -91.6979,
+    "osm": ["node-354366028"],
+    "website": "https://www.stjameswashington.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-keota",
+    "name": "Holy Trinity",
+    "town": "Keota",
+    "region": "Burlington and Ottumwa",
+    "address": "109 N Lincoln St, Keota, IA 52248",
+    "lat": 41.3646,
+    "lon": -91.9633,
+    "website": "https://www.holytrinity-stmary.org/",
+    "source": "https://www.holytrinity-stmary.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "February and December"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "April, June, August and October"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "One hour before Mass."
+  },
+  {
+    "id": "st-mary-sigourney",
+    "name": "St. Mary",
+    "town": "Sigourney",
+    "region": "Burlington and Ottumwa",
+    "address": "415 E Pleasant Valley St, Sigourney, IA 52591",
+    "lat": 41.33,
+    "lon": -92.2012,
+    "website": "https://www.holytrinity-stmary.org/",
+    "source": "https://www.holytrinity-stmary.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "January, March and November"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "May, July and September"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "One hour before Mass."
+  },
+  {
+    "id": "st-mary-oskaloosa",
+    "name": "St. Mary",
+    "town": "Oskaloosa",
+    "region": "Burlington and Ottumwa",
+    "address": "301 High Ave E, Oskaloosa, IA 52577",
+    "lat": 41.2947,
+    "lon": -92.6418,
+    "osm": ["node-354371371"],
+    "website": "https://stmarysosky.com/",
+    "source": "https://stmarysosky.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "second Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "15:00",
+        "note": "second Sunday"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:30",
+        "end": "11:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-albia",
+    "name": "St. Mary",
+    "town": "Albia",
+    "region": "Burlington and Ottumwa",
+    "address": "730 Benton Ave W, Albia, IA 52531",
+    "lat": 41.0261,
+    "lon": -92.8173,
+    "website": "https://stmarysalbia.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-patrick-georgetown-ia",
+    "name": "St. Patrick",
+    "town": "Georgetown, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "2006 574th Ave, Albia, IA 52531",
+    "lat": 41.0138,
+    "lon": -92.9561,
+    "website": "https://stmarysalbia.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-peter-lovilia",
+    "name": "St. Peter",
+    "town": "Lovilia",
+    "region": "Burlington and Ottumwa",
+    "address": "603 W 6th St, Lovilia, IA 50150",
+    "lat": 41.1287,
+    "lon": -92.9077,
+    "website": "https://stmarysalbia.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-patrick-melrose-ia",
+    "name": "St. Patrick",
+    "town": "Melrose, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "200 Trinity St, Melrose, IA 52569",
+    "lat": 40.9763,
+    "lon": -93.0486,
+    "osm": ["way-1186982358"],
+    "website": "https://stmarysalbia.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-patrick-ottumwa",
+    "name": "St. Patrick",
+    "town": "Ottumwa",
+    "region": "Burlington and Ottumwa",
+    "address": "820 Church St, Ottumwa, IA 52501",
+    "lat": 41.0056,
+    "lon": -92.4231,
+    "osm": ["way-482166424"],
+    "website": "https://stpatrickottumwa.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-the-visitation-ottumwa",
+    "name": "St. Mary of the Visitation",
+    "town": "Ottumwa",
+    "region": "Burlington and Ottumwa",
+    "address": "113 E 4th St, Ottumwa, IA 52501",
+    "lat": 41.0196,
+    "lon": -92.4102,
+    "osm": ["way-483873890"],
+    "website": "https://www.stmaryottumwa.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-magdalen-bloomfield-ia",
+    "name": "St. Mary Magdalen",
+    "town": "Bloomfield, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "108 Weaver Rd, Bloomfield, IA 52537",
+    "lat": 40.7553,
+    "lon": -92.4133,
+    "website": "https://www.davenportdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-centerville-ia",
+    "name": "St. Mary",
+    "town": "Centerville, IA",
+    "region": "Burlington and Ottumwa",
+    "address": "828 S 18th St, Centerville, IA 52544",
+    "lat": 40.7272,
+    "lon": -92.868,
+    "osm": ["node-354363501"],
+    "website": "https://stmaryscenterville.org/",
+    "noTimes": "blocked"
+  }
+]

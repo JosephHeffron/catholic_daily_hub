@@ -16,6 +16,8 @@
   "columbus": { "box": [38.726, -83.82, 40.7724, -81.3363], "churches": 94, "withTimes": 54 },
   "covington": { "box": [38.3909, -85.1793, 39.1149, -83.3274], "churches": 55, "withTimes": 55 },
   "crookston": { "box": [46.6557, -97.0231, 48.9552, -94.4481], "churches": 53, "withTimes": 21 },
+  "davenport": { "box": [40.3971, -93.2433, 42.0146, -90.2139], "churches": 81, "withTimes": 49 },
+  "des-moines": { "box": [40.6061, -96.0208, 41.8542, -93.3087], "churches": 83, "withTimes": 83 },
   "detroit": { "box": [41.7674, -83.655, 43.2278, -82.4381], "churches": 213, "withTimes": 117 },
   "duluth": { "box": [45.8239, -94.6036, 48.6015, -89.6829], "churches": 68, "withTimes": 18 },
   "erie": { "box": [40.7556, -80.4942, 42.2126, -77.8691], "churches": 100, "withTimes": 99 },
@@ -42,6 +44,7 @@
   },
   "joliet": { "box": [40.4625, -88.5692, 41.9898, -87.5569], "churches": 115, "withTimes": 81 },
   "kalamazoo": { "box": [41.7908, -86.7513, 42.7542, -84.7726], "churches": 60, "withTimes": 3 },
+  "kansas-city": { "box": [37.8416, -95.3864, 40.4396, -93.4937], "churches": 91, "withTimes": 52 },
   "la-crosse": { "box": [43.0442, -92.7982, 45.1673, -89.2719], "churches": 164, "withTimes": 103 },
   "lafayette-in-indiana": {
     "box": [39.9358, -87.4505, 41.1912, -84.8114],
@@ -76,6 +79,7 @@
     "withTimes": 111
   },
   "scranton": { "box": [40.9151, -77.5435, 41.9881, -74.7043], "churches": 132, "withTimes": 105 },
+  "sioux-city": { "box": [41.8726, -96.4806, 43.4541, -93.8137], "churches": 68, "withTimes": 2 },
   "springfield-il": {
     "box": [38.6726, -91.4043, 40.0869, -87.6138],
     "churches": 138,

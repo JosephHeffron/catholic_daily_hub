@@ -1,0 +1,893 @@
+[
+  {
+    "id": "st-mary-spirit-lake",
+    "name": "St. Mary",
+    "town": "Spirit Lake",
+    "region": "Sioux City and the northwest",
+    "address": "1005 Hill Ave, Spirit Lake, IA 51360",
+    "lat": 43.43,
+    "lon": -95.1014,
+    "osm": ["node-354345668"],
+    "website": "https://www.thelakescatholic.church/",
+    "source": "https://www.thelakescatholic.church/bulletins",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-milford-ia",
+    "name": "St. Joseph",
+    "town": "Milford, IA",
+    "region": "Sioux City and the northwest",
+    "address": "1305 Okoboji Ave, Milford, IA 51351",
+    "lat": 43.3283,
+    "lon": -95.1506,
+    "osm": ["node-354345774"],
+    "website": "https://www.thelakescatholic.church/",
+    "source": "https://www.thelakescatholic.church/bulletins",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "cathedral-of-the-epiphany-sioux-city",
+    "name": "Cathedral of the Epiphany",
+    "town": "Sioux City",
+    "region": "Sioux City and the northwest",
+    "address": "1000 Douglas St, Sioux City, IA 51105",
+    "lat": 42.5009,
+    "lon": -96.4069,
+    "osm": ["node-354389830"],
+    "website": "https://www.sccathedral.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-sioux-city",
+    "name": "Sacred Heart",
+    "town": "Sioux City",
+    "region": "Sioux City and the northwest",
+    "address": "5000 Military Rd, Sioux City, IA 51103",
+    "lat": 42.5202,
+    "lon": -96.4726,
+    "website": "https://sacredheartsiouxcity.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "blessed-sacrament-sioux-city",
+    "name": "Blessed Sacrament",
+    "town": "Sioux City",
+    "region": "Sioux City and the northwest",
+    "address": "3012 Jackson St, Sioux City, IA 51104",
+    "lat": 42.5223,
+    "lon": -96.4022,
+    "website": "https://holycrosssc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-sioux-city",
+    "name": "St. Michael",
+    "town": "Sioux City",
+    "region": "Sioux City and the northwest",
+    "address": "2223 Indian Hills Dr, Sioux City, IA 51104",
+    "lat": 42.5339,
+    "lon": -96.3804,
+    "website": "https://holycrosssc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-sioux-city",
+    "name": "Immaculate Conception",
+    "town": "Sioux City",
+    "region": "Sioux City and the northwest",
+    "address": "1212 Morningside Ave, Sioux City, IA 51106",
+    "lat": 42.4781,
+    "lon": -96.3609,
+    "website": "https://materdeisc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "nativity-of-our-lord-jesus-christ-sioux-city",
+    "name": "Nativity of Our Lord Jesus Christ",
+    "town": "Sioux City",
+    "region": "Sioux City and the northwest",
+    "address": "4242 Natalia Way, Sioux City, IA 51106",
+    "lat": 42.4524,
+    "lon": -96.3546,
+    "osm": ["way-862726745"],
+    "website": "https://materdeisc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "all-saints-le-mars",
+    "name": "All Saints",
+    "town": "Le Mars",
+    "region": "Sioux City and the northwest",
+    "address": "605 Plymouth St NE, Le Mars, IA 51031",
+    "lat": 42.7931,
+    "lon": -96.1575,
+    "website": "https://www.allsaintslemars.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-remsen",
+    "name": "St. Mary",
+    "town": "Remsen",
+    "region": "Sioux City and the northwest",
+    "address": "121 E 4th St, Remsen, IA 51050",
+    "lat": 42.8133,
+    "lon": -95.9711,
+    "osm": ["node-354338124"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-name-marcus",
+    "name": "Holy Name",
+    "town": "Marcus",
+    "region": "Sioux City and the northwest",
+    "address": "102 S Elm St, Marcus, IA 51035",
+    "lat": 42.8228,
+    "lon": -95.8045,
+    "osm": ["node-354339342"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-michael-kingsley",
+    "name": "St. Michael",
+    "town": "Kingsley",
+    "region": "Sioux City and the northwest",
+    "address": "208 Brandon St, Kingsley, IA 51028",
+    "lat": 42.5884,
+    "lon": -95.9719,
+    "website": "https://westforkcatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-moville",
+    "name": "Immaculate Conception",
+    "town": "Moville",
+    "region": "Sioux City and the northwest",
+    "address": "419 Jones St, Moville, IA 51039",
+    "lat": 42.488,
+    "lon": -96.0699,
+    "osm": ["node-354378791"],
+    "website": "https://westforkcatholiccommunity.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-hawarden",
+    "name": "St. Mary",
+    "town": "Hawarden",
+    "region": "Sioux City and the northwest",
+    "address": "1125 Ave L, Hawarden, IA 51023",
+    "lat": 42.9992,
+    "lon": -96.4806,
+    "osm": ["node-354336672"],
+    "website": "https://ourladyofguadalupeparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-rock-valley",
+    "name": "St. Mary",
+    "town": "Rock Valley",
+    "region": "Sioux City and the northwest",
+    "address": "1821 14th St, Rock Valley, IA 51247",
+    "lat": 43.2045,
+    "lon": -96.2912,
+    "osm": ["way-73107592"],
+    "website": "https://ourladyofguadalupeparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-the-king-sioux-center",
+    "name": "Christ the King",
+    "town": "Sioux Center",
+    "region": "Sioux City and the northwest",
+    "address": "501 2nd Ave SW, Sioux Center, IA 51250",
+    "lat": 43.08,
+    "lon": -96.1738,
+    "osm": ["node-354335433"],
+    "website": "https://ourladyofguadalupeparish.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-alton-ia",
+    "name": "St. Mary",
+    "town": "Alton, IA",
+    "region": "Sioux City and the northwest",
+    "address": "609 10th St, Alton, IA 51003",
+    "lat": 42.9885,
+    "lon": -96.0144,
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-anthony-hospers",
+    "name": "St. Anthony",
+    "town": "Hospers",
+    "region": "Sioux City and the northwest",
+    "address": "500 Elm St, Hospers, IA 51238",
+    "lat": 43.0688,
+    "lon": -95.904,
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-granville-ia",
+    "name": "St. Joseph",
+    "town": "Granville, IA",
+    "region": "Sioux City and the northwest",
+    "address": "528 Elm St, Granville, IA 51022",
+    "lat": 42.9823,
+    "lon": -95.873,
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-larchwood",
+    "name": "St. Mary",
+    "town": "Larchwood",
+    "region": "Sioux City and the northwest",
+    "address": "1030 Blaine St, Larchwood, IA 51241",
+    "lat": 43.4541,
+    "lon": -96.4279,
+    "osm": ["node-354337260"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-name-rock-rapids",
+    "name": "Holy Name",
+    "town": "Rock Rapids",
+    "region": "Sioux City and the northwest",
+    "address": "1108 S Carroll St, Rock Rapids, IA 51246",
+    "lat": 43.4191,
+    "lon": -96.172,
+    "osm": ["node-354337421"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-sheldon-ia",
+    "name": "St. Patrick",
+    "town": "Sheldon, IA",
+    "region": "Sioux City and the northwest",
+    "address": "310 10th St, Sheldon, IA 51201",
+    "lat": 43.1792,
+    "lon": -95.8545,
+    "osm": ["way-215502527"],
+    "website": "https://hwy60catholiccluster.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-andrew-sibley",
+    "name": "St. Andrew",
+    "town": "Sibley",
+    "region": "Sioux City and the northwest",
+    "address": "708 8th St, Sibley, IA 51249",
+    "lat": 43.4,
+    "lon": -95.7445,
+    "website": "https://hwy60catholiccluster.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-ashton-ia",
+    "name": "St. Mary",
+    "town": "Ashton, IA",
+    "region": "Sioux City and the northwest",
+    "address": "643 6th St, Ashton, IA 51232",
+    "lat": 43.3151,
+    "lon": -95.7924,
+    "website": "https://hwy60catholiccluster.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-spencer-ia",
+    "name": "Sacred Heart",
+    "town": "Spencer, IA",
+    "region": "Sioux City and the northwest",
+    "address": "1111 4th Ave W, Spencer, IA 51301",
+    "lat": 43.1499,
+    "lon": -95.1536,
+    "osm": ["node-354351193"],
+    "website": "https://spencersacredheart.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-estherville",
+    "name": "St. Patrick",
+    "town": "Estherville",
+    "region": "Sioux City and the northwest",
+    "address": "903 Central Ave, Estherville, IA 51334",
+    "lat": 43.4021,
+    "lon": -94.8327,
+    "website": "https://www.stpatstmary.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-armstrong-ia",
+    "name": "St. Mary",
+    "town": "Armstrong, IA",
+    "region": "Sioux City and the northwest",
+    "address": "404 5th Ave, Armstrong, IA 50514",
+    "lat": 43.3994,
+    "lon": -94.4829,
+    "website": "https://www.stpatstmary.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-emmetsburg",
+    "name": "Holy Family",
+    "town": "Emmetsburg",
+    "region": "Sioux City and the northwest",
+    "address": "2003 Broadway St, Emmetsburg, IA 50536",
+    "lat": 43.1022,
+    "lon": -94.6803,
+    "osm": ["node-354341679"],
+    "website": "https://holyfamilyemmetsburg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-graettinger",
+    "name": "Immaculate Conception",
+    "town": "Graettinger",
+    "region": "Sioux City and the northwest",
+    "address": "305 N Cameron Ave, Graettinger, IA 51342",
+    "lat": 43.2352,
+    "lon": -94.7558,
+    "website": "https://holyfamilyemmetsburg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-cecelia-algona",
+    "name": "St. Cecelia",
+    "town": "Algona",
+    "region": "Sioux City and the northwest",
+    "address": "715 E North St, Algona, IA 50511",
+    "lat": 43.0716,
+    "lon": -94.228,
+    "osm": ["node-354347105"],
+    "website": "https://my.dmparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-bancroft-ia",
+    "name": "St. John the Baptist",
+    "town": "Bancroft, IA",
+    "region": "Sioux City and the northwest",
+    "address": "204 S Summit St, Bancroft, IA 50517",
+    "lat": 43.2919,
+    "lon": -94.2165,
+    "website": "https://my.dmparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-wesley",
+    "name": "St. Joseph",
+    "town": "Wesley",
+    "region": "Sioux City and the northwest",
+    "address": "405 East St S, Wesley, IA 50483",
+    "lat": 43.0841,
+    "lon": -93.9898,
+    "osm": ["node-354346363"],
+    "website": "https://my.dmparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sts-peter-and-paul-west-bend-ia",
+    "name": "Sts. Peter and Paul",
+    "town": "West Bend, IA",
+    "region": "Sioux City and the northwest",
+    "address": "206 1st Ave NW, West Bend, IA 50597",
+    "lat": 42.9625,
+    "lon": -94.4463,
+    "website": "https://my.dmparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michael-whittemore-ia",
+    "name": "St. Michael",
+    "town": "Whittemore, IA",
+    "region": "Sioux City and the northwest",
+    "address": "609 3rd St, Whittemore, IA 50598",
+    "lat": 43.0603,
+    "lon": -94.4211,
+    "osm": ["node-354346220"],
+    "website": "https://my.dmparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-humboldt-ia",
+    "name": "St. Mary",
+    "town": "Humboldt, IA",
+    "region": "Sioux City and the northwest",
+    "address": "311 4th St N, Humboldt, IA 50548",
+    "lat": 42.7252,
+    "lon": -94.2127,
+    "osm": ["node-354340041"],
+    "website": "https://humboldtareacc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-gilmore-city",
+    "name": "St. John",
+    "town": "Gilmore City",
+    "region": "Sioux City and the northwest",
+    "address": "308 SW E Ave, Gilmore City, IA 50541",
+    "lat": 42.7273,
+    "lon": -94.446,
+    "website": "https://humboldtareacc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-fort-dodge",
+    "name": "Holy Trinity",
+    "town": "Fort Dodge",
+    "region": "Sioux City and the northwest",
+    "address": "2220 4th Ave N, Fort Dodge, IA 50501",
+    "lat": 42.5103,
+    "lon": -94.1675,
+    "website": "https://holytrinitywci.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-lake-city-ia",
+    "name": "St. Mary",
+    "town": "Lake City, IA",
+    "region": "Sioux City and the northwest",
+    "address": "221 N Lloyd St, Lake City, IA 51449",
+    "lat": 42.2689,
+    "lon": -94.7442,
+    "osm": ["node-354389301"],
+    "website": "https://www.olpcatholic.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-rockwell-city",
+    "name": "St. Francis of Assisi",
+    "town": "Rockwell City",
+    "region": "Sioux City and the northwest",
+    "address": "744 Main St, Rockwell City, IA 50579",
+    "lat": 42.3961,
+    "lon": -94.6394,
+    "osm": ["node-354388837"],
+    "website": "https://www.olpcatholic.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-thomas-manson",
+    "name": "St. Thomas",
+    "town": "Manson",
+    "region": "Sioux City and the northwest",
+    "address": "1076 8th St, Manson, IA 50563",
+    "lat": 42.5299,
+    "lon": -94.5408,
+    "osm": ["node-354389551"],
+    "website": "https://www.olpcatholic.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "resurrection-of-our-lord-pocahontas-ia",
+    "name": "Resurrection of Our Lord",
+    "town": "Pocahontas, IA",
+    "region": "Sioux City and the northwest",
+    "address": "16 SW 2nd St, Pocahontas, IA 50574",
+    "lat": 42.732,
+    "lon": -94.6716,
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-good-counsel-fonda",
+    "name": "Our Lady of Good Counsel",
+    "town": "Fonda",
+    "region": "Sioux City and the northwest",
+    "address": "521 N Main St, Fonda, IA 50540",
+    "lat": 42.5847,
+    "lon": -94.8462,
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-storm-lake",
+    "name": "St. Mary",
+    "town": "Storm Lake",
+    "region": "Sioux City and the northwest",
+    "address": "300 E 3rd St, Storm Lake, IA 50588",
+    "lat": 42.6409,
+    "lon": -95.1983,
+    "website": "https://stormlakecatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-sac-city",
+    "name": "St. Mary",
+    "town": "Sac City",
+    "region": "Sioux City and the northwest",
+    "address": "600 S 12th St, Sac City, IA 50583",
+    "lat": 42.4153,
+    "lon": -94.9994,
+    "osm": ["node-354372218"],
+    "website": "https://stjoeswl.weebly.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-joseph-wall-lake",
+    "name": "St. Joseph",
+    "town": "Wall Lake",
+    "region": "Sioux City and the northwest",
+    "address": "102 W 5th St, Wall Lake, IA 51466",
+    "lat": 42.2747,
+    "lon": -95.0911,
+    "osm": ["node-354372247"],
+    "website": "https://stjoeswl.weebly.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-martin-odebolt",
+    "name": "St. Martin",
+    "town": "Odebolt",
+    "region": "Sioux City and the northwest",
+    "address": "400 Hanson Blvd, Odebolt, IA 51458",
+    "lat": 42.3094,
+    "lon": -95.2553,
+    "osm": ["node-354372227"],
+    "website": "https://stjoeswl.weebly.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "immaculate-conception-cherokee-ia",
+    "name": "Immaculate Conception",
+    "town": "Cherokee, IA",
+    "region": "Sioux City and the northwest",
+    "address": "709 W Cedar St, Cherokee, IA 51012",
+    "lat": 42.7517,
+    "lon": -95.5582,
+    "website": "https://cherokeecountycatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-good-counsel-holstein",
+    "name": "Our Lady of Good Counsel",
+    "town": "Holstein",
+    "region": "Sioux City and the northwest",
+    "address": "517 Mueller St, Holstein, IA 51025",
+    "lat": 42.4831,
+    "lon": -95.5383,
+    "website": "https://cherokeecountycatholics.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-ida-grove",
+    "name": "Sacred Heart",
+    "town": "Ida Grove",
+    "region": "Sioux City and the northwest",
+    "address": "800 N Main St, Ida Grove, IA 51445",
+    "lat": 42.3519,
+    "lon": -95.46,
+    "osm": ["node-354372345"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-danbury-ia",
+    "name": "St. Mary",
+    "town": "Danbury, IA",
+    "region": "Sioux City and the northwest",
+    "address": "604 Peach St, Danbury, IA 51019",
+    "lat": 42.2372,
+    "lon": -95.7172,
+    "osm": ["node-354378856"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-mapleton-ia",
+    "name": "St. Mary",
+    "town": "Mapleton, IA",
+    "region": "Sioux City and the northwest",
+    "address": "703 Heisler St, Mapleton, IA 51034",
+    "lat": 42.1675,
+    "lon": -95.7872,
+    "osm": ["node-354368411"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-onawa",
+    "name": "St. John",
+    "town": "Onawa",
+    "region": "Sioux City and the northwest",
+    "address": "1009 13th St, Onawa, IA 51040",
+    "lat": 42.0264,
+    "lon": -96.1006,
+    "osm": ["node-354368300"],
+    "website": "https://stjoesalix.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-salix",
+    "name": "St. Joseph",
+    "town": "Salix",
+    "region": "Sioux City and the northwest",
+    "address": "510 Tipton St, Salix, IA 51052",
+    "lat": 42.3055,
+    "lon": -96.2886,
+    "osm": ["node-354390213"],
+    "website": "https://stjoesalix.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard-blencoe",
+    "name": "St. Bernard",
+    "town": "Blencoe",
+    "region": "Sioux City and the northwest",
+    "address": "201 Main St, Blencoe, IA 51523",
+    "lat": 41.9307,
+    "lon": -96.0841,
+    "osm": ["node-4842069421"],
+    "website": "https://stjoesalix.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-denison",
+    "name": "St. Rose of Lima",
+    "town": "Denison",
+    "region": "Sioux City and the northwest",
+    "address": "916 2nd Ave S, Denison, IA 51442",
+    "lat": 42.015,
+    "lon": -95.3586,
+    "osm": ["node-354383635"],
+    "website": "https://denisoncatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-vail",
+    "name": "St. Ann",
+    "town": "Vail",
+    "region": "Sioux City and the northwest",
+    "address": "102 5th Ave, Vail, IA 51465",
+    "lat": 42.0636,
+    "lon": -95.1985,
+    "osm": ["node-159451514"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-manning",
+    "name": "Sacred Heart",
+    "town": "Manning",
+    "region": "Sioux City and the northwest",
+    "address": "203 Sue St, Manning, IA 51455",
+    "lat": 41.91,
+    "lon": -95.0598,
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-lawrence-carroll-ia",
+    "name": "St. Lawrence",
+    "town": "Carroll, IA",
+    "region": "Sioux City and the northwest",
+    "address": "1607 N West St, Carroll, IA 51401",
+    "lat": 42.0762,
+    "lon": -94.8696,
+    "osm": ["way-298390701"],
+    "website": "https://stjp2carroll.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-spirit-carroll-ia",
+    "name": "Holy Spirit",
+    "town": "Carroll, IA",
+    "region": "Sioux City and the northwest",
+    "address": "421 E Bluff St, Carroll, IA 51401",
+    "lat": 42.0587,
+    "lon": -94.8649,
+    "osm": ["way-293383900"],
+    "website": "https://stjp2carroll.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-seton-glidden-ia",
+    "name": "St. Elizabeth Seton",
+    "town": "Glidden, IA",
+    "region": "Sioux City and the northwest",
+    "address": "226 6th St, Glidden, IA 51443",
+    "lat": 42.0614,
+    "lon": -94.7309,
+    "website": "https://stjp2carroll.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-dedham-ia",
+    "name": "St. Joseph",
+    "town": "Dedham, IA",
+    "region": "Sioux City and the northwest",
+    "address": "502 Main St, Dedham, IA 51440",
+    "lat": 41.9062,
+    "lon": -94.8222,
+    "osm": ["node-354373907"],
+    "website": "https://stjp2carroll.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "annunciation-coon-rapids-ia",
+    "name": "Annunciation",
+    "town": "Coon Rapids, IA",
+    "region": "Sioux City and the northwest",
+    "address": "724 Elm St, Coon Rapids, IA 50058",
+    "lat": 41.8726,
+    "lon": -94.6811,
+    "osm": ["way-1135596185"],
+    "website": "https://stjp2carroll.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bernard-breda",
+    "name": "St. Bernard",
+    "town": "Breda",
+    "region": "Sioux City and the northwest",
+    "address": "206 N 2nd St, Breda, IA 51436",
+    "lat": 42.183,
+    "lon": -94.9772,
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-arcadia-ia",
+    "name": "St. John the Baptist",
+    "town": "Arcadia, IA",
+    "region": "Sioux City and the northwest",
+    "address": "610 S Gault St, Arcadia, IA 51430",
+    "lat": 42.0839,
+    "lon": -95.0467,
+    "osm": ["node-354373833"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-templeton",
+    "name": "Sacred Heart",
+    "town": "Templeton",
+    "region": "Sioux City and the northwest",
+    "address": "202 S 5th Ave, Templeton, IA 51463",
+    "lat": 41.9184,
+    "lon": -94.9459,
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-jefferson-ia",
+    "name": "St. Joseph",
+    "town": "Jefferson, IA",
+    "region": "Sioux City and the northwest",
+    "address": "501 N Locust St, Jefferson, IA 50129",
+    "lat": 42.0195,
+    "lon": -94.373,
+    "osm": ["way-1211335891"],
+    "website": "https://scdiocese.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-boone",
+    "name": "Sacred Heart",
+    "town": "Boone",
+    "region": "Sioux City and the northwest",
+    "address": "915 12th St, Boone, IA 50036",
+    "lat": 42.068,
+    "lon": -93.8786,
+    "osm": ["node-354388553"],
+    "website": "https://ascensionboonecounty.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-malachy-madrid",
+    "name": "St. Malachy",
+    "town": "Madrid",
+    "region": "Sioux City and the northwest",
+    "address": "405 Gerald St, Madrid, IA 50156",
+    "lat": 41.8798,
+    "lon": -93.8137,
+    "osm": ["way-1159735217"],
+    "website": "https://ascensionboonecounty.org/",
+    "noTimes": "blocked"
+  }
+]

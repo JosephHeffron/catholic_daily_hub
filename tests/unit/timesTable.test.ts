@@ -121,6 +121,14 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Duluth': { lat: 47.2, lon: -92.2, miles: 130 },
     // Near Gonvick; it runs from Barnesville to Lancaster and Baudette.
     'Diocese of Crookston': { lat: 47.8, lon: -95.7, miles: 100 },
+    // Near Greenfield; it runs from Carter Lake to Maxwell, Chariton and Hamburg.
+    'Diocese of Des Moines': { lat: 41.3, lon: -94.6, miles: 90 },
+    // Near Washington; it runs from Knoxville to Camanche and Keokuk.
+    'Diocese of Davenport': { lat: 41.3, lon: -91.7, miles: 95 },
+    // Near Storm Lake; it runs from Sioux City to Algona, Boone and Larchwood.
+    'Diocese of Sioux City': { lat: 42.6, lon: -95.2, miles: 90 },
+    // Near Richmond; it runs from Tarkio to Chillicothe and Nevada.
+    'Diocese of Kansas City-Saint Joseph': { lat: 39.3, lon: -94.1, miles: 115 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -137,6 +145,7 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Archdiocese of Philadelphia': 'archphila.org',
   'Diocese of Green Bay': 'gbdioc.org',
   'Archdiocese of Saint Paul and Minneapolis': 'archspm.org',
+  'Diocese of Des Moines': 'dmdiocese.org',
 }
 
 describe('data/times', () => {

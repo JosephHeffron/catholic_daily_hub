@@ -1,0 +1,3440 @@
+[
+  {
+    "id": "cathedral-of-the-immaculate-conception-kansas-city-mo",
+    "name": "Cathedral of the Immaculate Conception",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "416 W 12th St, Kansas City, MO 64105",
+    "lat": 39.1006,
+    "lon": -94.5893,
+    "osm": ["way-195845986"],
+    "website": "https://www.kcgolddome.org/",
+    "source": "https://www.kcgolddome.org/worship/mass-confession-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "14:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:30",
+        "end": "12:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "13:30",
+        "end": "14:15"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-kansas-city-mo",
+    "name": "Christ the King",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "8510 Wornall Rd, Kansas City, MO 64114",
+    "lat": 38.9738,
+    "lon": -94.5956,
+    "osm": ["way-555816148"],
+    "website": "https://www.ctkkcmo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "church-of-the-holy-martyrs-kansas-city-mo",
+    "name": "Church of the Holy Martyrs",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "4101 E 105th Terrace, Kansas City, MO 64137",
+    "lat": 38.9342,
+    "lon": -94.5441,
+    "website": "https://www.giaoxukcmo.org/",
+    "source": "https://www.giaoxukcmo.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "The Vietnamese parish of Kansas City."
+  },
+  {
+    "id": "guardian-angels-kansas-city-mo",
+    "name": "Guardian Angels",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "1310 Westport Rd, Kansas City, MO 64111",
+    "lat": 39.0504,
+    "lon": -94.6025,
+    "osm": ["way-500518977"],
+    "website": "https://www.guardianangelskc.org/",
+    "source": "https://www.guardianangelskc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:45",
+        "end": "17:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:45",
+        "end": "17:20"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:45",
+        "end": "17:20"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-kansas-city-mo",
+    "name": "Holy Cross",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "5106 St John Ave, Kansas City, MO 64123",
+    "lat": 39.1129,
+    "lon": -94.522,
+    "osm": ["way-498698778"],
+    "website": "https://www.holycrosskcmo.org/",
+    "source": "https://www.holycrosskcmo.org/masses-confessions",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school Mass, during the school year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:50"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-kansas-city-mo",
+    "name": "Holy Family",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "919 NE 96th St, Kansas City, MO 64155",
+    "lat": 39.2669,
+    "lon": -94.5677,
+    "osm": ["way-195189173"],
+    "website": "https://holyfamily.com/",
+    "source": "https://holyfamily.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "note": "Tuesday to Thursday at noon there is a Mass or a Communion service."
+  },
+  {
+    "id": "holy-rosary-kansas-city-mo",
+    "name": "Holy Rosary",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "911 E Missouri Ave, Kansas City, MO 64106",
+    "lat": 39.1092,
+    "lon": -94.5728,
+    "osm": ["way-438459321"],
+    "website": "https://www.hrkcmo.org/",
+    "source": "https://www.hrkcmo.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Vietnamese"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "oratory-of-old-st-patrick-kansas-city-mo",
+    "name": "Oratory of Old St. Patrick",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "806 Cherry St, Kansas City, MO 64106",
+    "lat": 39.1041,
+    "lon": -94.5764,
+    "osm": ["way-365379059"],
+    "website": "https://institute-christ-king.org/kansascity-home",
+    "source": "https://institute-christ-king.org/kansascity-home",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false,
+        "note": "except the first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The Traditional Latin Mass.",
+    "confessionNote": "Thirty minutes before Mass."
+  },
+  {
+    "id": "our-lady-of-good-counsel-kansas-city-mo",
+    "name": "Our Lady of Good Counsel",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "3934 Washington St, Kansas City, MO 64111",
+    "lat": 39.0557,
+    "lon": -94.5919,
+    "osm": ["way-497290974"],
+    "website": "https://goodcounselkc.org/",
+    "source": "https://goodcounselkc.org/sacraments/mass/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:50"
+      }
+    ],
+    "confessionSource": "https://goodcounselkc.org/sacraments/confession/"
+  },
+  {
+    "id": "our-lady-of-peace-kansas-city-mo",
+    "name": "Our Lady of Peace",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "1029 Bennington Ave, Kansas City, MO 64126",
+    "lat": 39.0989,
+    "lon": -94.505,
+    "osm": ["way-511819560"],
+    "website": "https://www.ourladyofpeacekc.org/",
+    "source": "https://www.ourladyofpeacekc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:55"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-perpetual-help-redemptorist-kansas-city-mo",
+    "name": "Our Lady of Perpetual Help (Redemptorist)",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "3333 Broadway, Kansas City, MO 64111",
+    "lat": 39.0667,
+    "lon": -94.5895,
+    "osm": ["way-496637304"],
+    "website": "https://www.redemptoristkc.org/",
+    "source": "https://www.redemptoristkc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "19:30",
+        "end": "20:00"
+      }
+    ],
+    "confessionNote": "Also after every weekday Mass."
+  },
+  {
+    "id": "our-lady-of-sorrows-kansas-city-mo",
+    "name": "Our Lady of Sorrows",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "2552 Gillham Rd, Kansas City, MO 64108",
+    "lat": 39.0798,
+    "lon": -94.5785,
+    "website": "https://oloskc.org/",
+    "source": "https://oloskc.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:55"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-kansas-city-mo",
+    "name": "Sacred Heart",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "2544 Madison Ave, Kansas City, MO 64108",
+    "lat": 39.0806,
+    "lon": -94.5956,
+    "osm": ["way-448564741"],
+    "website": "https://sacredheartguadalupe.org/",
+    "source": "https://sacredheartguadalupe.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "shrine-of-our-lady-of-guadalupe-kansas-city-mo",
+    "name": "Shrine of Our Lady of Guadalupe",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "901 Avenida Cesar E Chavez, Kansas City, MO 64108",
+    "lat": 39.0856,
+    "lon": -94.5949,
+    "osm": ["way-259422946"],
+    "website": "https://sacredheartguadalupe.org/",
+    "source": "https://sacredheartguadalupe.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-andrew-the-apostle-gladstone-mo",
+    "name": "St. Andrew the Apostle",
+    "town": "Gladstone, MO",
+    "region": "Kansas City, Missouri",
+    "address": "6415 NE Antioch Rd, Gladstone, MO 64119",
+    "lat": 39.2112,
+    "lon": -94.5347,
+    "osm": ["way-196737170"],
+    "website": "https://www.sataps.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-kansas-city-mo",
+    "name": "St. Anthony",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "309 Benton Blvd, Kansas City, MO 64124",
+    "lat": 39.1109,
+    "lon": -94.544,
+    "osm": ["way-501654393"],
+    "website": "https://stanthonykc.org/",
+    "source": "https://stanthonykc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "st-bernadette-kansas-city-mo",
+    "name": "St. Bernadette",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "9020 E 51st Terrace, Kansas City, MO 64133",
+    "lat": 39.0295,
+    "lon": -94.4754,
+    "website": "https://www.stbernadettekcmo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-charles-borromeo-kansas-city-mo",
+    "name": "St. Charles Borromeo",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "900 NE Shady Lane Dr, Kansas City, MO 64118",
+    "lat": 39.2108,
+    "lon": -94.5707,
+    "osm": ["node-358087936"],
+    "website": "https://www.stcharleskc.com/",
+    "source": "https://www.stcharleskc.com/parish-life/mass-confession-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-kansas-city-mo",
+    "name": "St. Elizabeth",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "2 E 75th St, Kansas City, MO 64114",
+    "lat": 38.9925,
+    "lon": -94.5899,
+    "osm": ["way-359628476"],
+    "website": "https://www.stekc.org/",
+    "source": "https://www.stekc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school Mass, during the school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-kansas-city-mo",
+    "name": "St. Francis Xavier",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "1001 E 52nd St, Kansas City, MO 64110",
+    "lat": 39.0322,
+    "lon": -94.5743,
+    "osm": ["way-356613075"],
+    "website": "https://www.sfx-kc.org/",
+    "source": "https://www.sfx-kc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-gabriel-archangel-kansas-city-mo",
+    "name": "St. Gabriel Archangel",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "4737 N Cleveland Ave, Kansas City, MO 64117",
+    "lat": 39.1815,
+    "lon": -94.5332,
+    "osm": ["relation-14208180"],
+    "website": "https://stgabrielskc.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-kansas-city-mo",
+    "name": "St. James",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "3909 Harrison St, Kansas City, MO 64110",
+    "lat": 39.0558,
+    "lon": -94.5729,
+    "osm": ["way-495973676"],
+    "website": "https://stjkc.org/",
+    "source": "https://stjkc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-francis-regis-kansas-city-mo",
+    "name": "St. John Francis Regis",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "8941 James A Reed Rd, Kansas City, MO 64138",
+    "lat": 38.9612,
+    "lon": -94.4929,
+    "osm": ["way-872340299"],
+    "website": "https://www.stregischurch.org/",
+    "source": "https://www.stregischurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "second Sunday"
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "15:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:00"
+      }
+    ]
+  },
+  {
+    "id": "st-monica-kansas-city-mo",
+    "name": "St. Monica",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "1616 The Paseo, Kansas City, MO 64108",
+    "lat": 39.0932,
+    "lon": -94.5651,
+    "osm": ["way-169670915"],
+    "website": "https://www.stmonicakc.org/",
+    "source": "https://www.stmonicakc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Swahili",
+        "note": "second Sunday"
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-kansas-city-mo",
+    "name": "St. Patrick",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "1357 NE 42nd Terrace, Kansas City, MO 64116",
+    "lat": 39.1702,
+    "lon": -94.5623,
+    "osm": ["way-83939466"],
+    "website": "https://www.stpatrickkc.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-peter-kansas-city-mo",
+    "name": "St. Peter",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "815 E Meyer Blvd, Kansas City, MO 64131",
+    "lat": 39.0112,
+    "lon": -94.5789,
+    "osm": ["way-536999506"],
+    "website": "https://www.stpkc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-therese-kansas-city-mo",
+    "name": "St. Therese",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "7207 NW Highway 9, Kansas City, MO 64152",
+    "lat": 39.2192,
+    "lon": -94.6632,
+    "osm": ["way-282842955"],
+    "website": "https://www.sttheresenorth.org/",
+    "source": "https://www.sttheresenorth.org/mass-services",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00",
+        "end": "08:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-therese-little-flower-kansas-city-mo",
+    "name": "St. Therese Little Flower",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "5814 Euclid Ave, Kansas City, MO 64130",
+    "lat": 39.021,
+    "lon": -94.5629,
+    "osm": ["way-531613364"],
+    "website": "https://stlfkc.org/",
+    "source": "https://stlfkc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-thomas-more-kansas-city-mo",
+    "name": "St. Thomas More",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "11822 Holmes Rd, Kansas City, MO 64131",
+    "lat": 38.9126,
+    "lon": -94.5844,
+    "website": "https://www.stmkc.com/",
+    "source": "https://www.stmkc.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:15",
+        "end": "08:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "visitation-kansas-city-mo",
+    "name": "Visitation",
+    "town": "Kansas City, MO",
+    "region": "Kansas City, Missouri",
+    "address": "5141 Main St, Kansas City, MO 64112",
+    "lat": 39.0331,
+    "lon": -94.5869,
+    "osm": ["way-496402631"],
+    "website": "https://www.visitation.org/",
+    "source": "https://www.visitation.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionSource": "https://www.visitation.org/sacrament/reconciliation"
+  },
+  {
+    "id": "coronation-of-our-lady-grandview",
+    "name": "Coronation of Our Lady",
+    "town": "Grandview",
+    "region": "Kansas City, Missouri",
+    "address": "13000 Bennington Ave, Grandview, MO 64030",
+    "lat": 38.8881,
+    "lon": -94.5166,
+    "website": "https://coronationofourlady.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-liberty-mo",
+    "name": "St. James",
+    "town": "Liberty, MO",
+    "region": "Kansas City, Missouri",
+    "address": "309 S Stewart Rd, Liberty, MO 64068",
+    "lat": 39.2397,
+    "lon": -94.4552,
+    "osm": ["way-1456344777"],
+    "website": "https://stjames-liberty.org/",
+    "source": "https://stjames-liberty.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "church-of-the-annunciation-kearney-mo",
+    "name": "Church of the Annunciation",
+    "town": "Kearney, MO",
+    "region": "Kansas City, Missouri",
+    "address": "701 N Jefferson St, Kearney, MO 64060",
+    "lat": 39.3669,
+    "lon": -94.3615,
+    "website": "https://www.annunciationkearney.com/",
+    "source": "https://www.annunciationkearney.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-excelsior-springs",
+    "name": "St. Ann",
+    "town": "Excelsior Springs",
+    "region": "Kansas City, Missouri",
+    "address": "1503 Tracy St, Excelsior Springs, MO 64024",
+    "lat": 39.353,
+    "lon": -94.2451,
+    "website": "https://www.stanncatholicchurch.net/",
+    "source": "https://www.stanncatholicchurch.net/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Thirty minutes before Mass."
+  },
+  {
+    "id": "church-of-the-good-shepherd-smithville-mo",
+    "name": "Church of the Good Shepherd",
+    "town": "Smithville, MO",
+    "region": "Kansas City, Missouri",
+    "address": "18601 N US Highway 169, Smithville, MO 64089",
+    "lat": 39.4319,
+    "lon": -94.5818,
+    "osm": ["way-546947388"],
+    "website": "https://www.gsccmo.org/",
+    "source": "https://www.gsccmo.org/copy-of-home",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "twelve-apostles-platte-city",
+    "name": "Twelve Apostles",
+    "town": "Platte City",
+    "region": "Kansas City, Missouri",
+    "address": "17900 Humphreys Rd, Platte City, MO 64079",
+    "lat": 39.3408,
+    "lon": -94.7871,
+    "osm": ["way-546955538"],
+    "website": "https://www.twelveapostlescatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-weston-mo",
+    "name": "Holy Trinity",
+    "town": "Weston, MO",
+    "region": "Kansas City, Missouri",
+    "address": "407 Cherry St, Weston, MO 64098",
+    "lat": 39.4094,
+    "lon": -94.8992,
+    "osm": ["way-1082787800"],
+    "website": "https://www.holytrinitycatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "nativity-of-mary-independence-mo",
+    "name": "Nativity of Mary",
+    "town": "Independence, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "10017 E 36th Terrace S, Independence, MO 64052",
+    "lat": 39.0554,
+    "lon": -94.4591,
+    "osm": ["way-1352396440"],
+    "website": "https://www.nativityofmary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mark-independence-mo",
+    "name": "St. Mark",
+    "town": "Independence, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "3736 S Lee's Summit Rd, Independence, MO 64055",
+    "lat": 39.0519,
+    "lon": -94.3879,
+    "osm": ["relation-21988096"],
+    "website": "https://www.stmarksparish.com/",
+    "source": "https://www.stmarksparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-independence-mo",
+    "name": "St. Mary",
+    "town": "Independence, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "600 N Liberty St, Independence, MO 64050",
+    "lat": 39.097,
+    "lon": -94.4165,
+    "osm": ["way-498140990"],
+    "website": "https://www.saintmarysparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-lalande-blue-springs",
+    "name": "St. John LaLande",
+    "town": "Blue Springs",
+    "region": "Lee's Summit and Clinton",
+    "address": "805 NW R D Mize Rd, Blue Springs, MO 64015",
+    "lat": 39.0248,
+    "lon": -94.2747,
+    "osm": ["way-498718207"],
+    "website": "https://www.stjohnlalande.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-robert-bellarmine-blue-springs",
+    "name": "St. Robert Bellarmine",
+    "town": "Blue Springs",
+    "region": "Lee's Summit and Clinton",
+    "address": "4313 S Highway 7, Blue Springs, MO 64014",
+    "lat": 38.9782,
+    "lon": -94.2752,
+    "osm": ["way-499432460"],
+    "website": "https://srbcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "church-of-santa-fe-buckner",
+    "name": "Church of Santa Fe",
+    "town": "Buckner",
+    "region": "Lee's Summit and Clinton",
+    "address": "231 S Sibley St, Buckner, MO 64016",
+    "lat": 39.134,
+    "lon": -94.1963,
+    "osm": ["way-543020169"],
+    "website": "https://bucknercatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-jude-the-apostle-oak-grove-mo",
+    "name": "St. Jude the Apostle",
+    "town": "Oak Grove, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "2001 S Broadway, Oak Grove, MO 64075",
+    "lat": 38.9952,
+    "lon": -94.1282,
+    "osm": ["way-846802214"],
+    "website": "https://www.stjudeoakgrove.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-spirit-lees-summit",
+    "name": "Holy Spirit",
+    "town": "Lee's Summit",
+    "region": "Lee's Summit and Clinton",
+    "address": "1800 SW State Route 150, Lee's Summit, MO 64082",
+    "lat": 38.8553,
+    "lon": -94.4138,
+    "osm": ["node-3510825264"],
+    "website": "https://holyspiritmo.org/",
+    "source": "https://holyspiritmo.org/about-us/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-presentation-lees-summit",
+    "name": "Our Lady of the Presentation",
+    "town": "Lee's Summit",
+    "region": "Lee's Summit and Clinton",
+    "address": "130 NW Murray Rd, Lee's Summit, MO 64081",
+    "lat": 38.9163,
+    "lon": -94.404,
+    "website": "https://www.olpls.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-margaret-of-scotland-lees-summit",
+    "name": "St. Margaret of Scotland",
+    "town": "Lee's Summit",
+    "region": "Lee's Summit and Clinton",
+    "address": "777 NE Blackwell Rd, Lee's Summit, MO 64086",
+    "lat": 38.924,
+    "lon": -94.3184,
+    "website": "https://www.stmos.org/",
+    "source": "https://www.stmos.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "10:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-sabina-belton-mo",
+    "name": "St. Sabina",
+    "town": "Belton, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "700 Trevis Ave, Belton, MO 64012",
+    "lat": 38.8163,
+    "lon": -94.5502,
+    "website": "https://www.stsabinaparish.org/",
+    "source": "https://www.stsabinaparish.org/mass-times-and-map/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-harrisonville-mo",
+    "name": "Our Lady of Lourdes",
+    "town": "Harrisonville, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "2700 E Mechanic St, Harrisonville, MO 64701",
+    "lat": 38.66,
+    "lon": -94.3248,
+    "website": "https://www.ourladyoflourdesharrisonville.org/",
+    "source": "https://www.ourladyoflourdesharrisonville.org/about-us/mass-confession-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ],
+    "confessionNote": "Also after Mass on Wednesday, Friday, Saturday and Sunday."
+  },
+  {
+    "id": "holy-trinity-urich",
+    "name": "Holy Trinity",
+    "town": "Urich",
+    "region": "Lee's Summit and Clinton",
+    "address": "1372 NW Graham Rd, Urich, MO 64788",
+    "lat": 38.4644,
+    "lon": -93.9997,
+    "website": "https://www.ourladyoflourdesharrisonville.org/",
+    "source": "https://www.ourladyoflourdesharrisonville.org/about-us/mass-confession-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bridget-pleasant-hill-mo",
+    "name": "St. Bridget",
+    "town": "Pleasant Hill, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "2103 Lexington Rd, Pleasant Hill, MO 64080",
+    "lat": 38.8144,
+    "lon": -94.2552,
+    "website": "https://stbridgetph.weconnect.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-george-odessa-mo",
+    "name": "St. George",
+    "town": "Odessa, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "716 S 3rd St, Odessa, MO 64076",
+    "lat": 38.9889,
+    "lon": -93.9554,
+    "osm": ["way-1472565849"],
+    "website": "https://stgeorgeodessamo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-higginsville",
+    "name": "St. Mary",
+    "town": "Higginsville",
+    "region": "Lee's Summit and Clinton",
+    "address": "401 W Broadway St, Higginsville, MO 64037",
+    "lat": 39.067,
+    "lon": -93.7202,
+    "osm": ["way-571916536"],
+    "website": "https://www.stmarysinhigginsville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-lexington-mo",
+    "name": "Immaculate Conception",
+    "town": "Lexington, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "107 N 18th St, Lexington, MO 64067",
+    "lat": 39.1855,
+    "lon": -93.8738,
+    "osm": ["way-583795483"],
+    "website": "https://kcsjcatholic.org/parish/immaculate-conception-3/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-warrensburg-mo",
+    "name": "Sacred Heart",
+    "town": "Warrensburg, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "300 S Ridgeview Dr, Warrensburg, MO 64093",
+    "lat": 38.7589,
+    "lon": -93.7115,
+    "osm": ["way-718085741"],
+    "website": "https://www.shcatholic.com/",
+    "source": "https://www.shcatholic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45",
+        "end": "08:15"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "17:45",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:45",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "newman-center-university-of-central-missouri-warrensburg-mo",
+    "name": "Newman Center, University of Central Missouri",
+    "town": "Warrensburg, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "307 S Holden St, Warrensburg, MO 64093",
+    "lat": 38.7607,
+    "lon": -93.7404,
+    "website": "https://www.ucmcatholic.com/",
+    "source": "https://www.ucmcatholic.com/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "during the school year"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "17:00",
+        "note": "during the school year"
+      }
+    ],
+    "note": "No Mass during school breaks."
+  },
+  {
+    "id": "st-patrick-holden-mo",
+    "name": "St. Patrick",
+    "town": "Holden, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "703 S Olive St, Holden, MO 64040",
+    "lat": 38.713,
+    "lon": -93.9924,
+    "website": "https://www.stpatrickholden.org/",
+    "source": "https://www.stpatrickholden.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false,
+        "note": "partly in Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "15:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:20",
+        "end": "14:50"
+      }
+    ],
+    "confessionNote": "Also after Mass on the second Sunday."
+  },
+  {
+    "id": "holy-rosary-clinton-mo",
+    "name": "Holy Rosary",
+    "town": "Clinton, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "610 S 4th St, Clinton, MO 64735",
+    "lat": 38.3634,
+    "lon": -93.7698,
+    "osm": ["way-577996947"],
+    "website": "https://trumanlakecatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bartholomew-windsor-mo",
+    "name": "St. Bartholomew",
+    "town": "Windsor, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "504 E Benton St, Windsor, MO 65360",
+    "lat": 38.5292,
+    "lon": -93.5179,
+    "osm": ["way-1296467040"],
+    "website": "https://trumanlakecatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-catherine-osceola-mo",
+    "name": "St. Catherine",
+    "town": "Osceola, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "584 Walnut St, Osceola, MO 64776",
+    "lat": 38.0427,
+    "lon": -93.7022,
+    "website": "https://trumanlakecatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-montrose-mo",
+    "name": "Immaculate Conception",
+    "town": "Montrose, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "606 Kansas Ave, Montrose, MO 64770",
+    "lat": 38.2606,
+    "lon": -93.9829,
+    "website": "https://kcsjcatholic.org/parish/immaculate-conception-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-butler-mo",
+    "name": "St. Patrick",
+    "town": "Butler, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "400 W Nursery St, Butler, MO 64730",
+    "lat": 38.2495,
+    "lon": -94.3377,
+    "website": "https://kcsjcatholic.org/parish/st-patrick-4/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-bridget-rich-hill-mo",
+    "name": "St. Bridget",
+    "town": "Rich Hill, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "E Walnut St and 9th St, Rich Hill, MO 64779",
+    "lat": 38.0973,
+    "lon": -94.3581,
+    "website": "https://kcsjcatholic.org/parish/st-bridget-mission-of-st-mary-nevada/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-nevada-mo",
+    "name": "St. Mary",
+    "town": "Nevada, MO",
+    "region": "Lee's Summit and Clinton",
+    "address": "330 N Main St, Nevada, MO 64772",
+    "lat": 37.8416,
+    "lon": -94.3575,
+    "osm": ["way-1176133235"],
+    "website": "https://kcsjcatholic.org/parish/st-mary-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "cathedral-of-st-joseph-st-joseph-mo",
+    "name": "Cathedral of St. Joseph",
+    "town": "St. Joseph, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "519 N 10th St, St. Joseph, MO 64501",
+    "lat": 39.7708,
+    "lon": -94.8477,
+    "osm": ["way-604445719"],
+    "website": "https://cathedralsj.org/",
+    "source": "https://cathedralsj.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:50",
+        "end": "08:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:20",
+        "end": "17:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:20",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:20",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:50"
+      }
+    ],
+    "confessionNote": "Also half an hour before the Sunday Mass."
+  },
+  {
+    "id": "st-mary-st-joseph-mo",
+    "name": "St. Mary",
+    "town": "St. Joseph, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "1606 N 2nd St, St. Joseph, MO 64505",
+    "lat": 39.7786,
+    "lon": -94.8585,
+    "osm": ["way-611009787"],
+    "website": "https://cathedralsj.org/",
+    "source": "https://cathedralsj.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Half an hour before each Mass."
+  },
+  {
+    "id": "our-lady-of-guadalupe-st-joseph-mo",
+    "name": "Our Lady of Guadalupe",
+    "town": "St. Joseph, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "4503 Frederick Ave, St. Joseph, MO 64506",
+    "lat": 39.7785,
+    "lon": -94.7872,
+    "website": "https://www.olog.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-xavier-st-joseph-mo",
+    "name": "St. Francis Xavier",
+    "town": "St. Joseph, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "2618 Seneca St, St. Joseph, MO 64507",
+    "lat": 39.757,
+    "lon": -94.8275,
+    "osm": ["way-602327910"],
+    "website": "https://www.sfxstjoe.com/",
+    "source": "https://www.sfxstjoe.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Vietnamese",
+        "note": "third Sunday"
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-james-st-joseph-mo",
+    "name": "St. James",
+    "town": "St. Joseph, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "5815 Pryor Ave, St. Joseph, MO 64504",
+    "lat": 39.7156,
+    "lon": -94.8627,
+    "osm": ["way-607865313"],
+    "website": "https://saintjamescatholic.church/",
+    "source": "https://saintjamescatholic.church/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "12:30",
+        "end": "12:50"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "18:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      }
+    ],
+    "confessionNote": "Saturday confessions are at St. Patrick's."
+  },
+  {
+    "id": "st-patrick-st-joseph-mo",
+    "name": "St. Patrick",
+    "town": "St. Joseph, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "1813 S 12th St, St. Joseph, MO 64503",
+    "lat": 39.7506,
+    "lon": -94.8451,
+    "osm": ["way-611287837"],
+    "website": "https://www.stpatrickstj.org/",
+    "source": "https://www.stpatrickstj.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "06:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:25"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "11:00"
+      },
+      {
+        "day": "Sunday",
+        "start": "19:00",
+        "end": "19:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "18:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:15",
+        "end": "06:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "19:00",
+        "end": "19:50",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-rose-of-lima-savannah-mo",
+    "name": "St. Rose of Lima",
+    "town": "Savannah, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "707 S Hall Ave, Savannah, MO 64485",
+    "lat": 39.9342,
+    "lon": -94.8231,
+    "osm": ["way-890105562"],
+    "website": "https://www.saintroseoflima.org/",
+    "source": "https://www.saintroseoflima.org/mass-times-confession",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:50",
+        "end": "10:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:30",
+        "end": "17:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-forest-city-mo",
+    "name": "St. Patrick",
+    "town": "Forest City, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "303 Grand Ave, Forest City, MO 64451",
+    "lat": 39.9824,
+    "lon": -95.1906,
+    "website": "https://www.saintroseoflima.org/",
+    "source": "https://www.saintroseoflima.org/st-patrick-parish",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "note": "second Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-easton-mo",
+    "name": "St. Joseph",
+    "town": "Easton, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "107 S Shortridge St, Easton, MO 64443",
+    "lat": 39.7232,
+    "lon": -94.6399,
+    "osm": ["way-1176700664"],
+    "website": "https://stjosepheaston.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-plattsburg-mo",
+    "name": "St. Ann",
+    "town": "Plattsburg, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "700 W Maple St, Plattsburg, MO 64477",
+    "lat": 39.5668,
+    "lon": -94.4556,
+    "osm": ["way-651646635"],
+    "website": "https://stannplattsburg.org/",
+    "source": "https://stannplattsburg.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-munchin-cameron-mo",
+    "name": "St. Munchin",
+    "town": "Cameron, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "301 N Cedar St, Cameron, MO 64429",
+    "lat": 39.7417,
+    "lon": -94.2422,
+    "osm": ["way-843226369"],
+    "website": "https://www.munchin.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-hamilton-mo",
+    "name": "Sacred Heart",
+    "town": "Hamilton, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "205 E Middle St, Hamilton, MO 64644",
+    "lat": 39.7408,
+    "lon": -93.9969,
+    "osm": ["way-1053490298"],
+    "website": "https://kcsjcatholic.org/parish/sacred-heart-3/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-richmond-mo",
+    "name": "Immaculate Conception",
+    "town": "Richmond, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "602 S Camden St, Richmond, MO 64085",
+    "lat": 39.273,
+    "lon": -93.9795,
+    "osm": ["way-1190290716"],
+    "website": "https://carrollraycatholic.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-carrollton-mo",
+    "name": "St. Mary",
+    "town": "Carrollton, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "211 Shanklin St, Carrollton, MO 64633",
+    "lat": 39.3557,
+    "lon": -93.4937,
+    "osm": ["way-561139665"],
+    "website": "https://carrollraycatholic.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-norborne",
+    "name": "Sacred Heart",
+    "town": "Norborne",
+    "region": "St. Joseph and Chillicothe",
+    "address": "403 S Walnut St, Norborne, MO 64668",
+    "lat": 39.3004,
+    "lon": -93.6743,
+    "osm": ["way-1189282299"],
+    "website": "https://carrollraycatholic.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-columban-chillicothe-mo",
+    "name": "St. Columban",
+    "town": "Chillicothe, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "1111 Trenton St, Chillicothe, MO 64601",
+    "lat": 39.7987,
+    "lon": -93.5491,
+    "osm": ["way-845356466"],
+    "website": "https://www.stcolumbanchurch.com/",
+    "source": "https://www.stcolumbanchurch.com/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "7:30 AM in summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "7:30 AM in summer"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Thirty minutes before every Mass."
+  },
+  {
+    "id": "st-joseph-trenton-mo",
+    "name": "St. Joseph",
+    "town": "Trenton, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "1728 St Joseph St, Trenton, MO 64683",
+    "lat": 40.0851,
+    "lon": -93.6023,
+    "website": "https://www.stjoseph-trenton.org/",
+    "source": "https://www.stjoseph-trenton.org/mass-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "mary-immaculate-gallatin-mo",
+    "name": "Mary Immaculate",
+    "town": "Gallatin, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "409 S Main St, Gallatin, MO 64640",
+    "lat": 39.917,
+    "lon": -93.9614,
+    "website": "https://www.mi-gallatin.org/",
+    "source": "https://www.mi-gallatin.org/mass-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "note": "Memorial Day weekend to Labor Day weekend"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Thirty minutes before the weekend Masses."
+  },
+  {
+    "id": "immaculate-heart-of-mary-princeton-mo",
+    "name": "Immaculate Heart of Mary",
+    "town": "Princeton, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "606 N Broadway St, Princeton, MO 64673",
+    "lat": 40.4018,
+    "lon": -93.5852,
+    "website": "https://www.ihm-princeton.org/",
+    "source": "https://www.ihm-princeton.org/mass-time.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "13:30",
+        "vigil": false,
+        "note": "first and third Sundays"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "13:00",
+        "note": "first and third Sundays"
+      }
+    ]
+  },
+  {
+    "id": "blessed-sacrament-bethany-mo",
+    "name": "Blessed Sacrament",
+    "town": "Bethany, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "1208 S 25th St, Bethany, MO 64424",
+    "lat": 40.2577,
+    "lon": -94.027,
+    "website": "https://www.bs-bethany.org/",
+    "source": "https://www.bs-bethany.org/mass-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-stanberry",
+    "name": "St. Peter",
+    "town": "Stanberry",
+    "region": "St. Joseph and Chillicothe",
+    "address": "614 N Alanthus Ave, Stanberry, MO 64489",
+    "lat": 40.219,
+    "lon": -94.5381,
+    "osm": ["way-1466843108"],
+    "website": "https://stpetersandstpatricks.weebly.com/",
+    "source": "https://stpetersandstpatricks.weebly.com/mass-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Forty-five minutes before Mass."
+  },
+  {
+    "id": "st-patrick-ford-city-mo",
+    "name": "St. Patrick",
+    "town": "Ford City, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "440th St, King City, MO 64463",
+    "lat": 40.1117,
+    "lon": -94.4647,
+    "website": "https://stpetersandstpatricks.weebly.com/",
+    "source": "https://stpetersandstpatricks.weebly.com/mass-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-gregory-barbarigo-maryville-mo",
+    "name": "St. Gregory Barbarigo",
+    "town": "Maryville, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "333 S Davis St, Maryville, MO 64468",
+    "lat": 40.3429,
+    "lon": -94.8654,
+    "osm": ["way-363665201"],
+    "website": "https://stgregorysmaryville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "basilica-of-the-immaculate-conception-conception-abbey-conception-mo",
+    "name": "Basilica of the Immaculate Conception, Conception Abbey",
+    "town": "Conception, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "37174 State Highway VV, Conception, MO 64433",
+    "lat": 40.2409,
+    "lon": -94.6829,
+    "osm": ["way-1165969605"],
+    "website": "https://www.conceptionabbey.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-columba-conception-junction",
+    "name": "St. Columba",
+    "town": "Conception Junction",
+    "region": "St. Joseph and Chillicothe",
+    "address": "311 Roosevelt St, Conception Junction, MO 64434",
+    "lat": 40.2658,
+    "lon": -94.6893,
+    "website": "https://kcsjcatholic.org/parish/st-columba/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-parnell-mo",
+    "name": "St. Joseph",
+    "town": "Parnell, MO",
+    "region": "St. Joseph and Chillicothe",
+    "address": "415 S Main St, Parnell, MO 64475",
+    "lat": 40.4372,
+    "lon": -94.6225,
+    "website": "https://kcsjcatholic.org/parish/st-joseph-2/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-the-apostle-tarkio",
+    "name": "St. Paul the Apostle",
+    "town": "Tarkio",
+    "region": "St. Joseph and Chillicothe",
+    "address": "908 Elm St, Tarkio, MO 64491",
+    "lat": 40.4396,
+    "lon": -95.3864,
+    "website": "https://kcsjcatholic.org/parish/st-paul-the-apostle/",
+    "noTimes": "nosite"
+  }
+]

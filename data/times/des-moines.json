@@ -1,0 +1,4043 @@
+[
+  {
+    "id": "st-ambrose-cathedral-des-moines",
+    "name": "St. Ambrose Cathedral",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "607 High St, Des Moines, IA 50309",
+    "lat": 41.5888,
+    "lon": -93.626,
+    "osm": ["way-106775764"],
+    "website": "https://www.saintambrosecathedral.org/",
+    "source": "https://www.saintambrosecathedral.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "10:30",
+        "end": "11:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-des-moines",
+    "name": "All Saints",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "650 NE 52nd Ave, Des Moines, IA 50313",
+    "lat": 41.656,
+    "lon": -93.6111,
+    "osm": ["way-557558408"],
+    "website": "https://www.dmallsaints.org/",
+    "source": "https://www.dmallsaints.org/masstimes",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00",
+        "note": "first and third Thursdays"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "basilica-of-st-john-des-moines",
+    "name": "Basilica of St. John",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "1915 University Ave, Des Moines, IA 50314",
+    "lat": 41.6009,
+    "lon": -93.6434,
+    "osm": ["way-1002452431"],
+    "website": "https://www.basilicaofstjohn.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "10:45",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:45",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "christ-the-king-des-moines",
+    "name": "Christ the King",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "820 Porter Ave, Des Moines, IA 50315",
+    "lat": 41.5324,
+    "lon": -93.6244,
+    "osm": ["way-160105222"],
+    "website": "https://www.christthekingparish.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "16:30",
+        "end": "17:30"
+      },
+      {
+        "day": "Monday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Friday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "holy-trinity-des-moines",
+    "name": "Holy Trinity",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "2926 Beaver Ave, Des Moines, IA 50310",
+    "lat": 41.6221,
+    "lon": -93.6744,
+    "osm": ["way-105680359"],
+    "website": "https://holytrinitydm.org/",
+    "source": "https://holytrinitydm.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-americas-des-moines",
+    "name": "Our Lady of the Americas",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "1271 E 9th St, Des Moines, IA 50316",
+    "lat": 41.6021,
+    "lon": -93.6062,
+    "osm": ["node-354401325"],
+    "website": "https://oloadsm.com/",
+    "source": "https://oloadsm.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "English and Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "16:15",
+        "end": "17:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:15",
+        "end": "17:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:15",
+        "end": "17:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:15",
+        "end": "17:15"
+      },
+      {
+        "day": "Friday",
+        "start": "16:15",
+        "end": "17:15"
+      }
+    ],
+    "confessionNote": "Also one hour before each weekend Mass."
+  },
+  {
+    "id": "st-anthony-des-moines",
+    "name": "St. Anthony",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "15 Indianola Rd, Des Moines, IA 50315",
+    "lat": 41.5725,
+    "lon": -93.6173,
+    "osm": ["way-1075204888"],
+    "website": "https://www.stanthonydsm.org/",
+    "source": "https://www.stanthonydsm.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "st-augustin-des-moines",
+    "name": "St. Augustin",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "545 42nd St, Des Moines, IA 50312",
+    "lat": 41.5851,
+    "lon": -93.6737,
+    "osm": ["way-298197346"],
+    "website": "https://www.staugustin.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:45",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-catherine-of-siena-des-moines",
+    "name": "St. Catherine of Siena",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "1150 28th St, Des Moines, IA 50311",
+    "lat": 41.5997,
+    "lon": -93.6549,
+    "osm": ["way-903964198"],
+    "website": "https://www.stcatherinedrake.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "when classes are in session"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "21:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "20:30"
+      },
+      {
+        "day": "Friday",
+        "start": "11:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-joseph-des-moines",
+    "name": "St. Joseph",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "3300 Easton Blvd, Des Moines, IA 50317",
+    "lat": 41.6129,
+    "lon": -93.5509,
+    "osm": ["way-415375435"],
+    "website": "https://stjosephcatholicdsm.org/",
+    "source": "https://stjosephcatholicdsm.org/about/mass_times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:15",
+        "end": "09:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:00",
+        "end": "11:45",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-of-nazareth-des-moines",
+    "name": "St. Mary of Nazareth",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "4600 Meredith Dr, Des Moines, IA 50310",
+    "lat": 41.6434,
+    "lon": -93.6815,
+    "osm": ["way-144182604", "way-144182605"],
+    "website": "https://www.stmarysdsm.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-peter-des-moines",
+    "name": "St. Peter",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "618 E 18th St, Des Moines, IA 50316",
+    "lat": 41.597,
+    "lon": -93.5876,
+    "osm": ["way-1250176845"],
+    "website": "https://www.stpeterdesmoines.org/",
+    "source": "https://www.stpeterdesmoines.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Vietnamese"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:00",
+        "end": "18:30"
+      }
+    ]
+  },
+  {
+    "id": "st-theresa-des-moines",
+    "name": "St. Theresa",
+    "town": "Des Moines",
+    "region": "Des Moines",
+    "address": "1230 Merle Hay Rd, Des Moines, IA 50311",
+    "lat": 41.6009,
+    "lon": -93.6986,
+    "osm": ["way-115647201"],
+    "website": "https://sainttheresaiowa.org/",
+    "source": "https://sainttheresaiowa.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "15:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      }
+    ],
+    "note": "From January 4, 2027, Masses are in the parish hall while the church is repaired."
+  },
+  {
+    "id": "st-pius-x-urbandale",
+    "name": "St. Pius X",
+    "town": "Urbandale",
+    "region": "Des Moines",
+    "address": "3663 66th St, Urbandale, IA 50322",
+    "lat": 41.6288,
+    "lon": -93.7068,
+    "osm": ["way-115577327"],
+    "website": "https://saintpiuschurch.org/",
+    "source": "https://saintpiuschurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "09:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-west-des-moines",
+    "name": "Sacred Heart",
+    "town": "West Des Moines",
+    "region": "West Des Moines and Ankeny",
+    "address": "1627 Grand Ave, West Des Moines, IA 50265",
+    "lat": 41.5789,
+    "lon": -93.7265,
+    "osm": ["way-264201050"],
+    "website": "https://www.sacredheartwdm.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-francis-of-assisi-west-des-moines",
+    "name": "St. Francis of Assisi",
+    "town": "West Des Moines",
+    "region": "West Des Moines and Ankeny",
+    "address": "7075 Ashworth Rd, West Des Moines, IA 50266",
+    "lat": 41.5841,
+    "lon": -93.8041,
+    "osm": ["way-264160743"],
+    "website": "https://www.saintfrancischurch.org/",
+    "source": "https://www.saintfrancischurch.org/parish/mass-and-prayer-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "09:00"
+      }
+    ],
+    "confessionNote": "Also 30 minutes before each weekend Mass."
+  },
+  {
+    "id": "st-boniface-waukee",
+    "name": "St. Boniface",
+    "town": "Waukee",
+    "region": "West Des Moines and Ankeny",
+    "address": "1200 S Warrior Ln, Waukee, IA 50263",
+    "lat": 41.5997,
+    "lon": -93.874,
+    "osm": ["way-1186642921"],
+    "website": "https://www.stbonifacechurch.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "our-ladys-immaculate-heart-ankeny",
+    "name": "Our Lady's Immaculate Heart",
+    "town": "Ankeny",
+    "region": "West Des Moines and Ankeny",
+    "address": "510 E 1st St, Ankeny, IA 50021",
+    "lat": 41.7324,
+    "lon": -93.5926,
+    "osm": ["way-34089060"],
+    "website": "https://www.olih.org/",
+    "source": "https://www.olih.org/news/mass-reconciliation-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-luke-the-evangelist-ankeny",
+    "name": "St. Luke the Evangelist",
+    "town": "Ankeny",
+    "region": "West Des Moines and Ankeny",
+    "address": "1102 NW Weigel Dr, Ankeny, IA 50023",
+    "lat": 41.7385,
+    "lon": -93.6536,
+    "website": "https://www.slte.org/",
+    "source": "https://www.slte.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "sts-john-and-paul-altoona-ia",
+    "name": "Sts. John and Paul",
+    "town": "Altoona, IA",
+    "region": "West Des Moines and Ankeny",
+    "address": "1401 1st Ave S, Altoona, IA 50009",
+    "lat": 41.6388,
+    "lon": -93.4636,
+    "osm": ["way-1434651883"],
+    "website": "https://www.ssjohnpaul.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-mary-elkhart-ia",
+    "name": "St. Mary",
+    "town": "Elkhart, IA",
+    "region": "West Des Moines and Ankeny",
+    "address": "460 NW Washington Ave, Elkhart, IA 50073",
+    "lat": 41.795,
+    "lon": -93.5286,
+    "osm": ["way-45812581"],
+    "website": "https://www.saintmaryhc.org/",
+    "source": "https://www.saintmaryhc.org/mass-reconciliation",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "holy-cross-maxwell",
+    "name": "Holy Cross",
+    "town": "Maxwell",
+    "region": "West Des Moines and Ankeny",
+    "address": "12704 NE 98th St, Maxwell, IA 50161",
+    "lat": 41.7938,
+    "lon": -93.4016,
+    "website": "https://www.saintmaryhc.org/",
+    "source": "https://www.saintmaryhc.org/mass-reconciliation",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "assumption-granger-ia",
+    "name": "Assumption",
+    "town": "Granger, IA",
+    "region": "West Des Moines and Ankeny",
+    "address": "1906 Sycamore St, Granger, IA 50109",
+    "lat": 41.7598,
+    "lon": -93.8245,
+    "website": "https://www.assumptiongranger.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-john-adel",
+    "name": "St. John",
+    "town": "Adel",
+    "region": "West Des Moines and Ankeny",
+    "address": "24043 302nd Pl, Adel, IA 50003",
+    "lat": 41.597,
+    "lon": -94.0109,
+    "website": "https://www.stjohnsadel.org/",
+    "source": "https://www.stjohnsadel.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "09:00",
+        "end": "10:00"
+      },
+      {
+        "day": "Friday",
+        "start": "13:30",
+        "end": "14:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-seton-carlisle-ia",
+    "name": "St. Elizabeth Seton",
+    "town": "Carlisle, IA",
+    "region": "West Des Moines and Ankeny",
+    "address": "2566 Scotch Ridge Rd, Carlisle, IA 50047",
+    "lat": 41.4951,
+    "lon": -93.501,
+    "website": "https://stelizabethcarlisle.com/",
+    "source": "https://stelizabethcarlisle.com/about-us/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ],
+    "confessionNote": "Also after the 9 AM Masses on Sunday and Tuesday."
+  },
+  {
+    "id": "st-john-the-apostle-norwalk-ia",
+    "name": "St. John the Apostle",
+    "town": "Norwalk, IA",
+    "region": "West Des Moines and Ankeny",
+    "address": "720 Orchard Hills Dr, Norwalk, IA 50211",
+    "lat": 41.4748,
+    "lon": -93.6945,
+    "osm": ["way-265895407"],
+    "website": "https://www.stjohnsnorwalk.org/",
+    "source": "https://www.stjohnsnorwalk.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "confessionSource": "https://www.stjohnsnorwalk.org/"
+  },
+  {
+    "id": "shrine-of-the-assumption-churchville",
+    "name": "Shrine of the Assumption",
+    "town": "Churchville",
+    "region": "West Des Moines and Ankeny",
+    "address": "897 West St, Churchville, IA 50211",
+    "lat": 41.396,
+    "lon": -93.7544,
+    "website": "https://www.stjohnsnorwalk.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "first Sunday"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-thomas-aquinas-indianola",
+    "name": "St. Thomas Aquinas",
+    "town": "Indianola",
+    "region": "West Des Moines and Ankeny",
+    "address": "210 S Wesley St, Indianola, IA 50125",
+    "lat": 41.3577,
+    "lon": -93.6053,
+    "osm": ["way-661386430"],
+    "website": "https://mysta.org/",
+    "source": "https://mysta.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "note": "Also Sunday at 5 PM at Simpson College when it is in session."
+  },
+  {
+    "id": "st-joseph-winterset",
+    "name": "St. Joseph",
+    "town": "Winterset",
+    "region": "West Des Moines and Ankeny",
+    "address": "1026 N 8th Ave, Winterset, IA 50273",
+    "lat": 41.3434,
+    "lon": -94.0244,
+    "osm": ["way-801816761"],
+    "website": "https://www.saintjosephchurch.net/",
+    "source": "https://www.saintjosephchurch.net/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-irish-settlement",
+    "name": "St. Patrick",
+    "town": "Irish Settlement",
+    "region": "West Des Moines and Ankeny",
+    "address": "3396 155th St, Cumming, IA 50061",
+    "lat": 41.4286,
+    "lon": -93.7932,
+    "website": "https://www.saintjosephchurch.net/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:45",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15"
+      }
+    ],
+    "confessionNote": "Also after any Mass.",
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "immaculate-conception-st-marys-ia",
+    "name": "Immaculate Conception",
+    "town": "St. Marys, IA",
+    "region": "West Des Moines and Ankeny",
+    "address": "101 St James St, St Marys, IA 50241",
+    "lat": 41.309,
+    "lon": -93.7315,
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:40"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-mary-of-the-assumption-lacona",
+    "name": "St. Mary of the Assumption",
+    "town": "Lacona",
+    "region": "West Des Moines and Ankeny",
+    "address": "304 N Washington Ave, Lacona, IA 50139",
+    "lat": 41.1914,
+    "lon": -93.3843,
+    "osm": ["node-354365220"],
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-augustine-milo",
+    "name": "St. Augustine",
+    "town": "Milo",
+    "region": "West Des Moines and Ankeny",
+    "address": "111 E Belmont St, Milo, IA 50166",
+    "lat": 41.2921,
+    "lon": -93.4377,
+    "osm": ["way-1207908862"],
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "corpus-christi-queen-of-apostles-council-bluffs",
+    "name": "Corpus Christi: Queen of Apostles",
+    "town": "Council Bluffs",
+    "region": "Council Bluffs and Harlan",
+    "address": "3304 4th Ave, Council Bluffs, IA 51501",
+    "lat": 41.2581,
+    "lon": -95.8977,
+    "website": "https://www.corpuschristiparishiowa.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Monday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "corpus-christi-our-lady-of-carter-lake",
+    "name": "Corpus Christi: Our Lady of Carter Lake",
+    "town": "Carter Lake",
+    "region": "Council Bluffs and Harlan",
+    "address": "3501 N 9th St, Carter Lake, IA 51510",
+    "lat": 41.2893,
+    "lon": -95.918,
+    "website": "https://www.corpuschristiparishiowa.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-patrick-council-bluffs",
+    "name": "St. Patrick",
+    "town": "Council Bluffs",
+    "region": "Council Bluffs and Harlan",
+    "address": "4 Valley View Dr, Council Bluffs, IA 51503",
+    "lat": 41.268,
+    "lon": -95.803,
+    "website": "https://www.stpatrickcb.org/",
+    "source": "https://www.stpatrickcb.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-council-bluffs",
+    "name": "St. Peter",
+    "town": "Council Bluffs",
+    "region": "Council Bluffs and Harlan",
+    "address": "1 Bluff St, Council Bluffs, IA 51503",
+    "lat": 41.2604,
+    "lon": -95.8477,
+    "website": "https://www.saintpeterscb.org/",
+    "source": "https://www.saintpeterscb.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:45"
+      }
+    ],
+    "confessionNote": "Also after the 8 AM Mass on Saturday and the 12 PM Mass on Tuesday."
+  },
+  {
+    "id": "our-lady-of-the-holy-rosary-glenwood-ia",
+    "name": "Our Lady of the Holy Rosary",
+    "town": "Glenwood, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "24116 Marian Ave, Glenwood, IA 51534",
+    "lat": 41.0507,
+    "lon": -95.7261,
+    "website": "https://www.holyrosaryglenwood.org/",
+    "source": "https://www.holyrosaryglenwood.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-neola",
+    "name": "St. Patrick",
+    "town": "Neola",
+    "region": "Council Bluffs and Harlan",
+    "address": "311 3rd St, Neola, IA 51559",
+    "lat": 41.4506,
+    "lon": -95.6183,
+    "osm": ["node-354353276"],
+    "website": "https://stpatricksneola.com/",
+    "source": "https://stpatricksneola.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "October–March"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true,
+        "note": "April–September"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45",
+        "note": "first Saturday, winter"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:15",
+        "note": "first Saturday, summer"
+      }
+    ],
+    "note": "Weekday Masses are in the parish’s bulletin."
+  },
+  {
+    "id": "st-columbanus-weston-ia",
+    "name": "St. Columbanus",
+    "town": "Weston, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "22720 Weston Ave, Underwood, IA 51576",
+    "lat": 41.3419,
+    "lon": -95.7413,
+    "website": "https://stpatricksneola.com/",
+    "source": "https://stpatricksneola.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-missouri-valley",
+    "name": "St. Patrick",
+    "town": "Missouri Valley",
+    "region": "Council Bluffs and Harlan",
+    "address": "215 N 7th St, Missouri Valley, IA 51555",
+    "lat": 41.5576,
+    "lon": -95.8866,
+    "website": "https://www.stpatrickparishmv.com/",
+    "source": "https://www.stpatrickparishmv.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-anne-logan-ia",
+    "name": "St. Anne",
+    "town": "Logan, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "104 W 3rd St, Logan, IA 51546",
+    "lat": 41.6474,
+    "lon": -95.7902,
+    "osm": ["node-354367714"],
+    "website": "https://www.stanneschurchlogan.com/",
+    "source": "https://www.stanneschurchlogan.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "14:00",
+        "end": "15:00",
+        "note": "second Saturday"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-mondamin",
+    "name": "Holy Family",
+    "town": "Mondamin",
+    "region": "Council Bluffs and Harlan",
+    "address": "307 Mulberry St, Mondamin, IA 51557",
+    "lat": 41.7074,
+    "lon": -96.0208,
+    "osm": ["way-1167450598"],
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-patrick-dunlap",
+    "name": "St. Patrick",
+    "town": "Dunlap",
+    "region": "Council Bluffs and Harlan",
+    "address": "509 S 3rd St, Dunlap, IA 51529",
+    "lat": 41.8506,
+    "lon": -95.6035,
+    "osm": ["way-1177750955"],
+    "website": "https://stpatrickchurchdunlap.com/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "sacred-heart-woodbine",
+    "name": "Sacred Heart",
+    "town": "Woodbine",
+    "region": "Council Bluffs and Harlan",
+    "address": "33 7th St, Woodbine, IA 51579",
+    "lat": 41.7394,
+    "lon": -95.7078,
+    "osm": ["node-354367612"],
+    "website": "https://stpatrickchurchdunlap.com/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-michael-harlan-ia",
+    "name": "St. Michael",
+    "town": "Harlan, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "2001 College Pl, Harlan, IA 51537",
+    "lat": 41.6494,
+    "lon": -95.3316,
+    "osm": ["way-1062543658"],
+    "website": "https://www.stmichaelparish.com/",
+    "source": "https://www.stmichaelparish.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-defiance-ia",
+    "name": "St. Peter",
+    "town": "Defiance, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "501 5th St, Defiance, IA 51527",
+    "lat": 41.8269,
+    "lon": -95.3444,
+    "osm": ["node-354369926"],
+    "website": "https://www.defianceearlingcatholic.com/",
+    "source": "https://www.defianceearlingcatholic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend Masses move between the five churches of the group every three months; see its website.",
+    "confessionNote": "Before Saturday evening Masses."
+  },
+  {
+    "id": "st-joseph-earling",
+    "name": "St. Joseph",
+    "town": "Earling",
+    "region": "Council Bluffs and Harlan",
+    "address": "212 2nd St, Earling, IA 51530",
+    "lat": 41.7756,
+    "lon": -95.4173,
+    "website": "https://www.defianceearlingcatholic.com/",
+    "source": "https://www.defianceearlingcatholic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend Masses move between the five churches of the group every three months; see its website.",
+    "confessionNote": "Before Saturday evening Masses."
+  },
+  {
+    "id": "st-mary-of-the-assumption-panama",
+    "name": "St. Mary of the Assumption",
+    "town": "Panama",
+    "region": "Council Bluffs and Harlan",
+    "address": "200 N 2nd St, Panama, IA 51562",
+    "lat": 41.727,
+    "lon": -95.4739,
+    "osm": ["way-1045973292"],
+    "website": "https://www.defianceearlingcatholic.com/",
+    "source": "https://www.defianceearlingcatholic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend Masses move between the five churches of the group every three months; see its website.",
+    "confessionNote": "Before Saturday evening Masses."
+  },
+  {
+    "id": "st-mary-our-lady-of-fatima-portsmouth-ia",
+    "name": "St. Mary, Our Lady of Fatima",
+    "town": "Portsmouth, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "502 4th St, Portsmouth, IA 51565",
+    "lat": 41.6501,
+    "lon": -95.5215,
+    "osm": ["node-354370197"],
+    "website": "https://www.defianceearlingcatholic.com/",
+    "source": "https://www.defianceearlingcatholic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend Masses move between the five churches of the group every three months; see its website.",
+    "confessionNote": "Before Saturday evening Masses."
+  },
+  {
+    "id": "st-boniface-westphalia-ia",
+    "name": "St. Boniface",
+    "town": "Westphalia, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "207 Duren St, Westphalia, IA 51578",
+    "lat": 41.7208,
+    "lon": -95.3952,
+    "osm": ["way-608499419"],
+    "website": "https://www.defianceearlingcatholic.com/",
+    "source": "https://www.defianceearlingcatholic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "Weekend Masses move between the five churches of the group every three months; see its website.",
+    "confessionNote": "Before Saturday evening Masses."
+  },
+  {
+    "id": "st-mary-avoca-ia",
+    "name": "St. Mary",
+    "town": "Avoca, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "113 N Maple St, Avoca, IA 51521",
+    "lat": 41.4767,
+    "lon": -95.3381,
+    "osm": ["node-354353148"],
+    "website": "https://stmarysavoca.wordpress.com/",
+    "source": "https://stmarysavoca.wordpress.com/about/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first, third and fifth Sundays"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "second and fourth Sundays; 10 in summer"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-patrick-walnut-ia",
+    "name": "St. Patrick",
+    "town": "Walnut, IA",
+    "region": "Council Bluffs and Harlan",
+    "address": "718 Antique City Dr, Walnut, IA 51577",
+    "lat": 41.4833,
+    "lon": -95.2225,
+    "osm": ["node-354353462"],
+    "website": "https://stmarysavoca.wordpress.com/",
+    "source": "https://stmarysavoca.wordpress.com/about/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "second and fourth Sundays"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "first, third and fifth Sundays; 10 in summer"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sts-peter-and-paul-atlantic",
+    "name": "Sts. Peter and Paul",
+    "town": "Atlantic",
+    "region": "Atlantic and Guthrie Center",
+    "address": "106 W 6th St, Atlantic, IA 50022",
+    "lat": 41.4053,
+    "lon": -95.0155,
+    "osm": ["node-354359508"],
+    "website": "https://www.sspeterpaulandmary.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:15",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:20",
+        "note": "first Saturday"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-mary-anita",
+    "name": "St. Mary",
+    "town": "Anita",
+    "region": "Atlantic and Guthrie Center",
+    "address": "302 Chestnut St, Anita, IA 50020",
+    "lat": 41.4458,
+    "lon": -94.7661,
+    "osm": ["node-354359211"],
+    "website": "https://www.sspeterpaulandmary.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The weekend Mass changes from month to month between Anita and St. Timothy in Reno.",
+    "confessionNote": "45 minutes before the weekend Mass.",
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-timothy-reno-ia",
+    "name": "St. Timothy",
+    "town": "Reno, IA",
+    "region": "Atlantic and Guthrie Center",
+    "address": "68150 Wichita Rd, Cumberland, IA 50843",
+    "lat": 41.201,
+    "lon": -94.8885,
+    "website": "https://www.sspeterpaulandmary.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "The weekend Mass changes from month to month between Reno and St. Mary in Anita.",
+    "confessionNote": "45 minutes before the weekend Mass.",
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-patrick-audubon",
+    "name": "St. Patrick",
+    "town": "Audubon",
+    "region": "Atlantic and Guthrie Center",
+    "address": "116 E Division St, Audubon, IA 50025",
+    "lat": 41.7229,
+    "lon": -94.9272,
+    "osm": ["way-691124747", "node-354376460"],
+    "website": "https://www.stpatrickholytrinity.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first, third and fifth Sundays"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "second and fourth Sundays"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "holy-trinity-exira",
+    "name": "Holy Trinity",
+    "town": "Exira",
+    "region": "Atlantic and Guthrie Center",
+    "address": "218 Kilworth St N, Exira, IA 50076",
+    "lat": 41.5941,
+    "lon": -94.8749,
+    "osm": ["node-354375621"],
+    "website": "https://www.stpatrickholytrinity.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "second and fourth Sundays"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "note": "first, third and fifth Sundays"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "all-saints-stuart-ia",
+    "name": "All Saints",
+    "town": "Stuart, IA",
+    "region": "Atlantic and Guthrie Center",
+    "address": "216 All Saints Dr, Stuart, IA 50250",
+    "lat": 41.5033,
+    "lon": -94.3186,
+    "website": "https://www.stuartallsaints.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-john-adair-ia",
+    "name": "St. John",
+    "town": "Adair, IA",
+    "region": "Atlantic and Guthrie Center",
+    "address": "501 Adair St, Adair, IA 50002",
+    "lat": 41.5036,
+    "lon": -94.644,
+    "osm": ["way-1558252552"],
+    "website": "https://www.stuartallsaints.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:50"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-mary-guthrie-center",
+    "name": "St. Mary",
+    "town": "Guthrie Center",
+    "region": "Atlantic and Guthrie Center",
+    "address": "603 Main St, Guthrie Center, IA 50115",
+    "lat": 41.6782,
+    "lon": -94.5012,
+    "website": "https://st-mary-patrick-cecilia.com/",
+    "source": "https://st-mary-patrick-cecilia.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-bayard",
+    "name": "St. Patrick",
+    "town": "Bayard",
+    "region": "Atlantic and Guthrie Center",
+    "address": "214 Prairie St, Bayard, IA 50029",
+    "lat": 41.8542,
+    "lon": -94.561,
+    "website": "https://st-mary-patrick-cecilia.com/",
+    "source": "https://st-mary-patrick-cecilia.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-cecilia-panora",
+    "name": "St. Cecilia",
+    "town": "Panora",
+    "region": "Atlantic and Guthrie Center",
+    "address": "221 N 1st St, Panora, IA 50216",
+    "lat": 41.6936,
+    "lon": -94.3647,
+    "osm": ["node-354388973"],
+    "website": "https://st-mary-patrick-cecilia.com/",
+    "source": "https://st-mary-patrick-cecilia.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-perry-ia",
+    "name": "St. Patrick",
+    "town": "Perry, IA",
+    "region": "Atlantic and Guthrie Center",
+    "address": "1312 3rd St, Perry, IA 50220",
+    "lat": 41.8408,
+    "lon": -94.1033,
+    "osm": ["node-354388689"],
+    "website": "https://www.stpatsperry.com/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-john-greenfield-ia",
+    "name": "St. John",
+    "town": "Greenfield, IA",
+    "region": "Atlantic and Guthrie Center",
+    "address": "303 NE Elm St, Greenfield, IA 50849",
+    "lat": 41.3092,
+    "lon": -94.4578,
+    "osm": ["way-1586788336"],
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "16:45"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-patrick-massena",
+    "name": "St. Patrick",
+    "town": "Massena",
+    "region": "Atlantic and Guthrie Center",
+    "address": "503 Main St, Massena, IA 50853",
+    "lat": 41.256,
+    "lon": -94.769,
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:00"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "holy-spirit-creston",
+    "name": "Holy Spirit",
+    "town": "Creston",
+    "region": "Creston and Red Oak",
+    "address": "107 W Howard St, Creston, IA 50801",
+    "lat": 41.0612,
+    "lon": -94.3624,
+    "osm": ["way-1203387389"],
+    "website": "https://www.holyspiritcreston.com/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-edward-afton-ia",
+    "name": "St. Edward",
+    "town": "Afton, IA",
+    "region": "Creston and Red Oak",
+    "address": "104 W Union St, Afton, IA 50830",
+    "lat": 41.0322,
+    "lon": -94.1979,
+    "osm": ["way-1134348122"],
+    "website": "https://www.saintedwardafton.com/",
+    "source": "https://www.saintedwardafton.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass on the first Sunday of the month."
+  },
+  {
+    "id": "st-patrick-corning-ia",
+    "name": "St. Patrick",
+    "town": "Corning, IA",
+    "region": "Creston and Red Oak",
+    "address": "504 Grove Ave, Corning, IA 50841",
+    "lat": 40.9878,
+    "lon": -94.7374,
+    "osm": ["way-1184729201"],
+    "website": "https://www.stpatrickcorning.com/",
+    "source": "https://www.stpatrickcorning.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-lenox",
+    "name": "St. Patrick",
+    "town": "Lenox",
+    "region": "Creston and Red Oak",
+    "address": "600 W Michigan St, Lenox, IA 50851",
+    "lat": 40.8842,
+    "lon": -94.5677,
+    "osm": ["node-354358014"],
+    "website": "https://www.stpatricklenox.com/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first and third Fridays"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before all Masses.",
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-clare-clarinda",
+    "name": "St. Clare",
+    "town": "Clarinda",
+    "region": "Creston and Red Oak",
+    "address": "300 E Lincoln St, Clarinda, IA 51632",
+    "lat": 40.7417,
+    "lon": -95.0343,
+    "osm": ["way-558047349"],
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:40"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "sacred-heart-bedford-ia",
+    "name": "Sacred Heart",
+    "town": "Bedford, IA",
+    "region": "Creston and Red Oak",
+    "address": "707 Main St, Bedford, IA 50833",
+    "lat": 40.6671,
+    "lon": -94.7227,
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "17:45",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass on the first Saturday of the month.",
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-joseph-villisca",
+    "name": "St. Joseph",
+    "town": "Villisca",
+    "region": "Creston and Red Oak",
+    "address": "131 W High St, Villisca, IA 50864",
+    "lat": 40.9346,
+    "lon": -94.9836,
+    "osm": ["way-1315905125"],
+    "website": "https://www.dmdiocese.org/worship/parishes-and-mass-times",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After Mass on the first Sunday of the month.",
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-mary-red-oak",
+    "name": "St. Mary",
+    "town": "Red Oak",
+    "region": "Creston and Red Oak",
+    "address": "1510 Highland Ave, Red Oak, IA 51566",
+    "lat": 41.018,
+    "lon": -95.2153,
+    "osm": ["node-354358289"],
+    "website": "https://www.stmarysredoak.com/",
+    "source": "https://www.stmarysredoak.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "first, third and fifth Saturdays"
+      }
+    ],
+    "confessions": [],
+    "note": "The 10:30 AM Mass on the second Sunday is in English and Spanish."
+  },
+  {
+    "id": "st-patrick-imogene",
+    "name": "St. Patrick",
+    "town": "Imogene",
+    "region": "Creston and Red Oak",
+    "address": "304 3rd St, Imogene, IA 51645",
+    "lat": 40.8803,
+    "lon": -95.4268,
+    "osm": ["way-754608940"],
+    "website": "https://stpatrickimogene.com/",
+    "source": "https://stpatrickimogene.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "second and fourth Saturdays"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45",
+        "note": "second and fourth Saturdays"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-shenandoah-ia",
+    "name": "St. Mary",
+    "town": "Shenandoah, IA",
+    "region": "Creston and Red Oak",
+    "address": "512 W Thomas Ave, Shenandoah, IA 51601",
+    "lat": 40.7647,
+    "lon": -95.3722,
+    "osm": ["node-354357541"],
+    "website": "https://www.stmaryshenandoah.org/",
+    "source": "https://www.stmaryshenandoah.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-hamburg-ia",
+    "name": "St. Mary",
+    "town": "Hamburg, IA",
+    "region": "Creston and Red Oak",
+    "address": "1306 Washington St, Hamburg, IA 51640",
+    "lat": 40.6061,
+    "lon": -95.6539,
+    "osm": ["node-354354109"],
+    "website": "https://www.stmaryshenandoah.org/",
+    "source": "https://www.dmdiocese.org/filesimages/Communicatons/Diocesan%20Directory/2026-27%20Parish%20Information.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      }
+    ],
+    "directory": "Diocese of Des Moines’ directory of December 2026"
+  },
+  {
+    "id": "st-bernard-osceola-ia",
+    "name": "St. Bernard",
+    "town": "Osceola, IA",
+    "region": "Creston and Red Oak",
+    "address": "222 E Pearl St, Osceola, IA 50213",
+    "lat": 41.0273,
+    "lon": -93.7622,
+    "osm": ["way-530635295"],
+    "website": "https://stbernardiowa.wixsite.com/website",
+    "source": "https://stbernardiowa.wixsite.com/website/st-bernard-parish-mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "12:10",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-mount-ayr-ia",
+    "name": "St. Joseph",
+    "town": "Mount Ayr, IA",
+    "region": "Creston and Red Oak",
+    "address": "100 N Polk St, Mount Ayr, IA 50854",
+    "lat": 40.7144,
+    "lon": -94.2358,
+    "osm": ["node-354364317"],
+    "website": "https://stbernardiowa.wixsite.com/website",
+    "source": "https://stbernardiowa.wixsite.com/website/st-joseph-parish-mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "From May to September the weekend Mass may be at another time."
+  },
+  {
+    "id": "st-patrick-grand-river",
+    "name": "St. Patrick",
+    "town": "Grand River",
+    "region": "Creston and Red Oak",
+    "address": "460 Wabonsy St, Grand River, IA 50108",
+    "lat": 40.821,
+    "lon": -93.9676,
+    "website": "https://stbernardiowa.wixsite.com/website",
+    "source": "https://stbernardiowa.wixsite.com/website/st-patrick-parish-mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "From May to September the weekend Mass may be at another time."
+  },
+  {
+    "id": "sacred-heart-chariton",
+    "name": "Sacred Heart",
+    "town": "Chariton",
+    "region": "Creston and Red Oak",
+    "address": "407 N Main St, Chariton, IA 50049",
+    "lat": 41.0184,
+    "lon": -93.3087,
+    "osm": ["way-1177413455"],
+    "website": "https://www.sacredheartchariton.com/",
+    "source": "https://www.sacredheartchariton.com/worship",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "Also after the 10:30 AM Mass on Sunday."
+  },
+  {
+    "id": "st-francis-corydon-ia",
+    "name": "St. Francis",
+    "town": "Corydon, IA",
+    "region": "Creston and Red Oak",
+    "address": "213 W Jackson St, Corydon, IA 50060",
+    "lat": 40.7585,
+    "lon": -93.3197,
+    "website": "https://www.sacredheartchariton.com/",
+    "source": "https://www.sacredheartchariton.com/worship",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before or after Mass, on request."
+  },
+  {
+    "id": "st-brendan-leon",
+    "name": "St. Brendan",
+    "town": "Leon",
+    "region": "Creston and Red Oak",
+    "address": "1001 NW Church St, Leon, IA 50144",
+    "lat": 40.7468,
+    "lon": -93.7474,
+    "osm": ["way-337500524"],
+    "website": "https://www.sacredheartchariton.com/",
+    "source": "https://www.sacredheartchariton.com/worship",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      }
+    ]
+  }
+]
