@@ -135,6 +135,12 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Jefferson City': { lat: 39.1, lon: -92.1, miles: 115 },
     // Near Mountain Grove; it runs from Noel to Cape Girardeau and Caruthersville.
     'Diocese of Springfield-Cape Girardeau': { lat: 37.1, lon: -92.1, miles: 160 },
+    // Near Frederick; it runs from Oakland to Aberdeen and West River.
+    'Archdiocese of Baltimore': { lat: 39.4, lon: -77.6, miles: 110 },
+    // Near Clinton; it runs from Barnesville to Ridge.
+    'Archdiocese of Washington': { lat: 38.75, lon: -76.95, miles: 60 },
+    // Near Denton; it runs from Claymont to Ocean City and Pocomoke City.
+    'Diocese of Wilmington': { lat: 38.9, lon: -75.7, miles: 75 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -153,6 +159,7 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Archdiocese of Saint Paul and Minneapolis': 'archspm.org',
   'Diocese of Des Moines': 'dmdiocese.org',
   'Diocese of Jefferson City': 'diojeffcity.org',
+  'Archdiocese of Washington': 'adw.org',
 }
 
 describe('data/times', () => {

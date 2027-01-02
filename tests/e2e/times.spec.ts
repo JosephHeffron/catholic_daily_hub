@@ -36,6 +36,9 @@ test('lists the states, and opens one', async ({ page }) => {
     'Minnesota',
     'Iowa',
     'Missouri',
+    'Maryland',
+    'Washington, DC',
+    'Delaware',
   ])
   await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
     '300 churches, 218 with Mass times',
@@ -1019,6 +1022,71 @@ test('shows Missouri', async ({ page }) => {
   }
   await page.getByText('What each region covers').click()
   await expect(page.getByText(/^St\. Joseph and Chillicothe: .* in Central Time$/)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows Maryland', async ({ page }) => {
+  await openState(page, 'maryland')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(1)
+  for (const [name, count] of [
+    ['Baltimore', 9],
+    ['Baltimore’s suburbs', 14],
+    ['Annapolis and Glen Burnie', 10],
+    ['Columbia and Ellicott City', 5],
+    ['Bel Air and Aberdeen', 5],
+    ['Frederick and Westminster', 14],
+    ['Hagerstown and Cumberland', 13],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Hagerstown and Cumberland: .* and Oakland$/)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows Washington, DC, and its Maryland suburbs', async ({ page }) => {
+  await openState(page, 'washington-dc')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(1)
+  for (const [name, count] of [
+    ['Northwest DC', 24],
+    ['Northeast and Southeast DC', 20],
+    ['Bethesda and Rockville', 19],
+    ['Silver Spring and Wheaton', 16],
+    ['Prince George’s County', 35],
+    ['Southern Maryland', 31],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Silver Spring and Wheaton: .*, in Maryland$/)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows Delaware and Maryland’s Eastern Shore', async ({ page }) => {
+  await openState(page, 'delaware')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(1)
+  for (const [name, count] of [
+    ['Wilmington, Delaware', 13],
+    ['Newark and Middletown', 7],
+    ['Dover and the beaches', 11],
+    ['Maryland’s Eastern Shore', 14],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Maryland’s Eastern Shore: .*, in Maryland$/)).toBeVisible()
   const { violations } = await new AxeBuilder({ page }).analyze()
   expect(violations.map((v) => v.id)).toEqual([])
 })

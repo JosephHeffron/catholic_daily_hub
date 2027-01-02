@@ -569,4 +569,33 @@ export const COVERS: Record<Region, string> = {
     'Cape Girardeau, Jackson, Scott City, Kelso, Benton, Chaffee, Oran, Advance, Leopold, Glennon, Fredericktown and Ironton, in Central Time',
   'Sikeston and Poplar Bluff':
     'Sikeston, Charleston, New Madrid, Portageville, Caruthersville, Kennett, Malden, Dexter, Poplar Bluff, Doniphan, Piedmont and Van Buren, in Central Time',
+  Baltimore: 'The city of Baltimore',
+  'Baltimore’s suburbs':
+    'Towson, Timonium, Cockeysville, Hunt Valley, Parkton, Pikesville, Randallstown, Glyndon, Woodstock, Woodlawn, Catonsville, Arbutus, Lansdowne, Dundalk, Essex, Middle River, Rosedale, Parkville, Carney, Fullerton, Kingsville and nearby',
+  'Annapolis and Glen Burnie':
+    'Annapolis, Edgewater, West River, Davidsonville, Crofton, Glen Burnie, Severn, Hanover, Linthicum Heights, Millersville, Odenton, Pasadena and the east side of Laurel',
+  'Columbia and Ellicott City': 'Columbia, Ellicott City, Elkridge, Clarksville and Fulton',
+  'Bel Air and Aberdeen':
+    'Bel Air, Abingdon, Aberdeen, Havre de Grace, Joppa, Fallston, Hickory and Pylesville',
+  'Frederick and Westminster':
+    'Frederick, Ijamsville, Middletown, Walkersville, Thurmont, Emmitsburg, Libertytown, Mount Airy, Eldersburg, Westminster, Taneytown and Manchester',
+  'Hagerstown and Cumberland':
+    'Hagerstown, Williamsport, Boonsboro, Clear Spring, Hancock, Little Orleans, Cumberland, Frostburg, Midland, Barton, Westernport, Grantsville, McHenry and Oakland',
+  'Northwest DC': 'Northwest Washington, Georgetown and its universities',
+  'Northeast and Southeast DC':
+    'Northeast, Southeast and Southwest Washington, Capitol Hill, Brookland and the national shrines',
+  'Bethesda and Rockville':
+    'Bethesda, Garrett Park, Potomac, Rockville, Derwood, Gaithersburg, Germantown, Darnestown, Poolesville, Barnesville and Damascus, in Maryland',
+  'Silver Spring and Wheaton':
+    'Silver Spring, Wheaton, Kensington, Takoma Park, Burtonsville and Olney, in Maryland',
+  'Prince George’s County':
+    'Bowie, Mitchellville, Largo, Upper Marlboro, Laurel, Beltsville, Greenbelt, College Park, Hyattsville, Riverdale Park, Lanham, Cheverly, Suitland, Oxon Hill, Fort Washington, Clinton, Brandywine and nearby, in Maryland',
+  'Southern Maryland':
+    'Waldorf, La Plata, Port Tobacco, Indian Head, Mechanicsville, Leonardtown, Hollywood, Lexington Park, Ridge, Prince Frederick, Owings, North Beach, Solomons and nearby',
+  'Wilmington, Delaware': 'Wilmington, Claymont, Greenville and Hockessin',
+  'Newark and Middletown': 'Newark, Bear, New Castle, Delaware City and Middletown',
+  'Dover and the beaches':
+    'Dover, Smyrna, Harrington, Milford, Georgetown, Millsboro, Seaford, Lewes, Rehoboth Beach, Bethany Beach and Frankford',
+  'Maryland’s Eastern Shore':
+    'Elkton, North East, Perryville, Rising Sun, Chesapeake City, Galena, Chestertown, Centreville, Chester, Easton, St. Michaels, Cambridge, Salisbury, Berlin, Ocean City, Pocomoke City and nearby, in Maryland',
 }
