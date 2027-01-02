@@ -13,12 +13,12 @@ Until an area is read, Find a Parish already covers it: it lists the churches on
 | 14    | Ohio                                          | 728        | 0            | 0              |
 | 16    | Ohio’s neighbors                              | 2,230      | 0            | 0              |
 | 17    | The rest of the Midwest                       | 2,940      | 165          | 1              |
-| 18    | The Northeast                                 | 3,113      | 2,781        | 12             |
+| 18    | The Northeast                                 | 3,113      | 2,535        | 12             |
 | 19    | The South                                     | 2,051      | 2,051        | 12             |
 | 20    | Texas and the Plains                          | 2,295      | 2,295        | 8              |
 | 21    | The West                                      | 2,502      | 2,502        | 16             |
 | 22    | Eastern Catholic churches and the Ordinariate | 698        | 698          | 2              |
-|       | **Total**                                     | **16,557** | **10,492**   | **51 at most** |
+|       | **Total**                                     | **16,557** | **10,246**   | **51 at most** |
 
 - **Where the numbers come from:** each diocese’s page on [Catholic-Hierarchy](https://www.catholic-hierarchy.org/country/dus.html), mostly for 2023, looked up on 2026-12-30. They are for planning only, and a few may be off (Dodge City’s 18 looks low). Parishes merge every year, so each diocese’s own list of churches is what counts when its turn comes.
 - **A pull request holds up to about 400 parishes**, usually a whole state. Larger states are split by diocese, and small neighbors can share one, so there may be fewer than 51.
@@ -85,7 +85,7 @@ The Archdiocese of Washington also covers five counties of Maryland, and Wilming
 
 | State          | Dioceses and their parishes                                                                                          | Parishes | Left to read | Pull requests |
 | -------------- | -------------------------------------------------------------------------------------------------------------------- | -------- | ------------ | ------------- |
-| New York       | New York 287, Brooklyn 176, Buffalo 160, Rockville Centre 132, Albany 126, Syracuse 115, Rochester 86, Ogdensburg 80 | 1,162    | 1,162        | 3             |
+| New York       | New York 287, Brooklyn 176, Buffalo 160, Rockville Centre 132, Albany 126, Syracuse 115, Rochester 86, Ogdensburg 80 | 1,162    | 916          | 3             |
 | New Jersey     | Newark 212, Paterson 107, Trenton 97, Metuchen 90, Camden 62                                                         | 568      | 568          | 2             |
 | Connecticut    | Hartford 114, Bridgeport 73, Norwich 51                                                                              | 238      | 238          | 1             |
 | Massachusetts  | Boston 253, Worcester 91, Springfield 76, Fall River 70                                                              | 490      | 490          | 2             |

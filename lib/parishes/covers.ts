@@ -598,4 +598,31 @@ export const COVERS: Record<Region, string> = {
     'Dover, Smyrna, Harrington, Milford, Georgetown, Millsboro, Seaford, Lewes, Rehoboth Beach, Bethany Beach and Frankford',
   'Maryland’s Eastern Shore':
     'Elkton, North East, Perryville, Rising Sun, Chesapeake City, Galena, Chestertown, Centreville, Chester, Easton, St. Michaels, Cambridge, Salisbury, Berlin, Ocean City, Pocomoke City and nearby, in Maryland',
+  Buffalo: 'The city of Buffalo',
+  'Buffalo’s northern suburbs':
+    'Amherst, Snyder, Williamsville, Getzville, Swormville, Clarence, Akron, Kenmore, Tonawanda, North Tonawanda and Grand Island',
+  'Cheektowaga and Lancaster': 'Cheektowaga, Sloan, Depew, Lancaster, Bowmansville and Alden',
+  'Buffalo’s southern suburbs':
+    'Lackawanna, West Seneca, Orchard Park, Elma, East Aurora, Hamburg, Lake View, Angola, Eden, Boston, Holland, Springville and nearby',
+  'Niagara Falls and Lockport':
+    'Niagara Falls, Lewiston, Youngstown, Ransomville, Wilson, Newfane, Barker, Lockport and Pendleton',
+  'Batavia and Medina':
+    'Batavia, LeRoy, Bergen, Oakfield, Medina, Albion, Holley, Attica, Varysburg, Warsaw, Pavilion and Arcade',
+  'Jamestown and Dunkirk':
+    'Dunkirk, Fredonia, Silver Creek, Westfield, Mayville, Clymer, Bemus Point, Lakewood and Jamestown',
+  'Olean and Wellsville':
+    'Olean, Allegany, St. Bonaventure, Salamanca, Randolph, Gowanda, Ellicottville, Franklinville, Cuba, Belmont, Belfast, Fillmore, Canaseraga, Alfred and Wellsville',
+  'Rochester, New York': 'The city of Rochester and its universities',
+  'Rochester’s suburbs':
+    'Irondequoit, Greece, Gates, Chili, Brighton, Henrietta, Pittsford, Penfield, Webster, Fairport, East Rochester, Mendon, Honeoye Falls, Scottsville, Churchville, Spencerport, Brockport, Hamlin and Hilton',
+  'Geneseo and Dansville':
+    'Caledonia, Avon, Lima, Livonia, Geneseo, Retsof, Leicester, Piffard, Mt. Morris, Nunda, Dansville, Perkinsville, Wayland and Cohocton',
+  'Wayne County, New York':
+    'Macedon, Palmyra, Newark, Lyons, Clyde, Ontario, Sodus, Wolcott and Red Creek',
+  'Geneva and Canandaigua':
+    'Victor, Canandaigua, Bloomfield, Honeoye, Naples, Shortsville, Clifton Springs, Phelps, Geneva, Penn Yan, Waterloo, Seneca Falls, Ovid and Interlaken',
+  'Auburn and Ithaca':
+    'Auburn, Weedsport, Cato, Moravia, Union Springs, King Ferry, Aurora, Groton, Freeville, Lansing, Ithaca and Trumansburg',
+  'Elmira and Corning':
+    'Elmira, Horseheads, Pine City, Corning, Campbell, Addison, Bradford, Bath, Hammondsport, Prattsburgh, Hornell, Rexville, Watkins Glen, Odessa, Waverly, Owego, Newark Valley and Apalachin',
 }

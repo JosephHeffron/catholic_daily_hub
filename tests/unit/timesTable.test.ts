@@ -141,6 +141,10 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Archdiocese of Washington': { lat: 38.75, lon: -76.95, miles: 60 },
     // Near Denton; it runs from Claymont to Ocean City and Pocomoke City.
     'Diocese of Wilmington': { lat: 38.9, lon: -75.7, miles: 75 },
+    // Near Arcade; it runs from Clymer to Barker, Holley and Canaseraga.
+    'Diocese of Buffalo': { lat: 42.6, lon: -78.7, miles: 75 },
+    // Near Penn Yan; it runs from Hilton to Red Creek, Apalachin and Addison.
+    'Diocese of Rochester': { lat: 42.65, lon: -77.1, miles: 75 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */

@@ -39,6 +39,7 @@ test('lists the states, and opens one', async ({ page }) => {
     'Maryland',
     'Washington, DC',
     'Delaware',
+    'New York',
   ])
   await expect(page.getByRole('listitem').filter({ hasText: 'Kentucky' })).toContainText(
     '300 churches, 218 with Mass times',
@@ -1087,6 +1088,37 @@ test('shows Delaware and Maryland’s Eastern Shore', async ({ page }) => {
   }
   await page.getByText('What each region covers').click()
   await expect(page.getByText(/^Maryland’s Eastern Shore: .*, in Maryland$/)).toBeVisible()
+  const { violations } = await new AxeBuilder({ page }).analyze()
+  expect(violations.map((v) => v.id)).toEqual([])
+})
+
+test('shows western New York', async ({ page }) => {
+  await openState(page, 'new-york')
+  const region = page.getByRole('combobox', { name: 'Region' })
+  const status = page.getByRole('status')
+  await expect(region.locator('optgroup')).toHaveCount(2)
+  for (const [name, count] of [
+    ['Buffalo', 21],
+    ['Buffalo’s northern suburbs', 18],
+    ['Cheektowaga and Lancaster', 12],
+    ['Buffalo’s southern suburbs', 18],
+    ['Niagara Falls and Lockport', 16],
+    ['Batavia and Medina', 11],
+    ['Jamestown and Dunkirk', 12],
+    ['Olean and Wellsville', 2],
+    ['Rochester, New York', 12],
+    ['Rochester’s suburbs', 25],
+    ['Geneseo and Dansville', 13],
+    ['Wayne County, New York', 9],
+    ['Geneva and Canandaigua', 14],
+    ['Auburn and Ithaca', 14],
+    ['Elmira and Corning', 18],
+  ] as const) {
+    await region.selectOption(name)
+    await expect(status).toContainText(`at ${count} church`)
+  }
+  await page.getByText('What each region covers').click()
+  await expect(page.getByText(/^Auburn and Ithaca: .* and Trumansburg$/)).toBeVisible()
   const { violations } = await new AxeBuilder({ page }).analyze()
   expect(violations.map((v) => v.id)).toEqual([])
 })

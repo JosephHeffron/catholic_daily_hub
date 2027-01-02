@@ -29,6 +29,7 @@ export const STATES = [
   { slug: 'maryland', name: 'Maryland' },
   { slug: 'washington-dc', name: 'Washington, DC' },
   { slug: 'delaware', name: 'Delaware' },
+  { slug: 'new-york', name: 'New York' },
 ] as const
 export type State = (typeof STATES)[number]
 export type StateSlug = State['slug']
@@ -684,6 +685,35 @@ export const DIOCESES = [
       'Newark and Middletown',
       'Dover and the beaches',
       'Maryland’s Eastern Shore',
+    ],
+  },
+  {
+    name: 'Diocese of Buffalo',
+    slug: 'buffalo',
+    state: 'new-york',
+    regions: [
+      'Buffalo',
+      'Buffalo’s northern suburbs',
+      'Cheektowaga and Lancaster',
+      'Buffalo’s southern suburbs',
+      'Niagara Falls and Lockport',
+      'Batavia and Medina',
+      'Jamestown and Dunkirk',
+      'Olean and Wellsville',
+    ],
+  },
+  {
+    name: 'Diocese of Rochester',
+    slug: 'rochester',
+    state: 'new-york',
+    regions: [
+      'Rochester, New York',
+      'Rochester’s suburbs',
+      'Geneseo and Dansville',
+      'Wayne County, New York',
+      'Geneva and Canandaigua',
+      'Auburn and Ithaca',
+      'Elmira and Corning',
     ],
   },
 ] as const
