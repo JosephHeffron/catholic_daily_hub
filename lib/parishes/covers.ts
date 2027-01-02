@@ -527,4 +527,46 @@ export const COVERS: Record<Region, string> = {
     'Independence, Blue Springs, Lee’s Summit, Belton, Harrisonville, Pleasant Hill, Higginsville, Lexington, Warrensburg, Holden, Clinton, Butler, Nevada and nearby, in Central Time',
   'St. Joseph and Chillicothe':
     'St. Joseph, Savannah, Maryville, Tarkio, Stanberry, Bethany, Princeton, Trenton, Gallatin, Cameron, Plattsburg, Chillicothe, Carrollton, Richmond and nearby, in Central Time',
+  'St. Louis': 'Churches in the city of St. Louis, in Central Time',
+  'Florissant and Overland':
+    'Florissant, Ferguson, Overland, Normandy and Bissell Hills, in Central Time',
+  'Clayton and Chesterfield':
+    'Clayton, Richmond Heights, Brentwood, Ladue, University City, Creve Coeur, Maryland Heights, Chesterfield, Manchester, Ballwin, Ellisville, Wildwood and Eureka, in Central Time',
+  'Kirkwood and Mehlville':
+    'Kirkwood, Webster Groves, Des Peres, Sunset Hills, Crestwood, Affton, Shrewsbury, Green Park, Lemay, Mattese, Oakville and nearby, in Central Time',
+  'St. Charles and O’Fallon':
+    'St. Charles, St. Peters, Cottleville, O’Fallon, Dardenne Prairie, Lake Saint Louis, Wentzville, Flint Hill, St. Paul, Portage des Sioux, New Melle and Josephville, in Central Time',
+  'Washington and Troy':
+    'Washington, New Haven, Union, St. Clair, Sullivan, Gerald, Pacific, Catawissa, Augusta, Dutzow, Warrenton, Troy, Hawk Point, Old Monroe, Elsberry and nearby, in Central Time',
+  'Festus and Arnold':
+    'Arnold, Imperial, High Ridge, House Springs, Hillsboro, Crystal City, Festus and De Soto, in Central Time',
+  'Farmington and Perryville':
+    'Farmington, Park Hills, Bismarck, Potosi, Old Mines, Bloomsdale, Ste. Genevieve, Zell, Ozora, Perryville, Apple Creek and nearby, in Central Time',
+  'Jefferson City':
+    'Jefferson City, Holts Summit, Taos, Wardsville, St. Martins, Russellville, California, Tipton, St. Thomas, Meta and Osage Bend, in Central Time',
+  'Hermann and Westphalia':
+    'Hermann, Rhineland, Owensville, Belle, Linn, Westphalia, Loose Creek, Freeburg, Rich Fountain, Argyle, Chamois, Morrison and nearby, in Central Time',
+  'Lake of the Ozarks':
+    'Lake Ozark, Camdenton, Laurie, Versailles, Eldon, Mary’s Home, St. Elizabeth, St. Anthony, Climax Springs, Cole Camp, Warsaw and Hermitage, in Central Time',
+  'Rolla and St. Robert':
+    'Rolla, St. James, Rosati, Cuba, Bourbon, Steelville, St. Robert, Richland, Dixon, Crocker, Vienna and Brinktown, in Central Time',
+  'Columbia and Mexico':
+    'Columbia, Centralia, Mexico, Fulton, Mokane, Martinsburg, Laddonia, Vandalia, Montgomery City, Jonesburg, Fayette and Glasgow, in Central Time',
+  'Sedalia and Marshall':
+    'Sedalia, Bahner, Clifton City, Marshall, Slater, Boonville, Pilot Grove, Clear Creek, Salisbury, Brunswick and Wien, in Central Time',
+  'Hannibal and Kirksville':
+    'Hannibal, Palmyra, Monroe City, Canton, Kahoka, Memphis, Edina, Kirksville, Unionville, Milan, Brookfield, Marceline, Macon, Moberly, Paris, Louisiana and nearby, in Central Time',
+  'Springfield, Missouri': 'Springfield, Nixa, Ozark, Billings and Marshfield, in Central Time',
+  'Joplin and Neosho':
+    'Joplin, Webb City, Carthage, Sarcoxie, Neosho, Seneca, Noel, Lamar and Greenfield, in Central Time',
+  'Monett and Branson':
+    'Monett, Pierce City, Verona, Aurora, Mount Vernon, Cassville, Shell Knob, Kimberling City, Branson and Forsyth, in Central Time',
+  'Lebanon and Bolivar':
+    'Lebanon, Conway, Buffalo, Bolivar, Humansville, Stockton and El Dorado Springs, in Central Time',
+  'Salem and West Plains':
+    'Salem, Bunker, Licking, Houston, Cabool, Mountain Grove, Mansfield, Ava, Gainesville, West Plains, Willow Springs, Mountain View, Eminence and Thayer, in Central Time',
+  'Cape Girardeau and Jackson':
+    'Cape Girardeau, Jackson, Scott City, Kelso, Benton, Chaffee, Oran, Advance, Leopold, Glennon, Fredericktown and Ironton, in Central Time',
+  'Sikeston and Poplar Bluff':
+    'Sikeston, Charleston, New Madrid, Portageville, Caruthersville, Kennett, Malden, Dexter, Poplar Bluff, Doniphan, Piedmont and Van Buren, in Central Time',
 }

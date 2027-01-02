@@ -1,0 +1,7002 @@
+[
+  {
+    "id": "all-souls-overland",
+    "name": "All Souls",
+    "town": "Overland",
+    "region": "Florissant and Overland",
+    "address": "9550 Tennyson Ave, St. Louis, MO 63114",
+    "lat": 38.704,
+    "lon": -90.3678,
+    "osm": ["node-358084761"],
+    "website": "https://www.allsoulsoverland.org/",
+    "source": "https://www.allsoulsoverland.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "annunciation-webster-groves",
+    "name": "Annunciation",
+    "town": "Webster Groves",
+    "region": "Kirkwood and Mehlville",
+    "address": "12 W Glendale Rd, Webster Groves, MO 63119",
+    "lat": 38.5763,
+    "lon": -90.3594,
+    "website": "https://www.annolp.org/",
+    "source": "https://www.annolp.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-providence-crestwood-mo",
+    "name": "Our Lady of Providence",
+    "town": "Crestwood, MO",
+    "region": "Kirkwood and Mehlville",
+    "address": "8866 Pardee Rd, St. Louis, MO 63123",
+    "lat": 38.5596,
+    "lon": -90.3586,
+    "osm": ["way-633150453"],
+    "website": "https://www.annolp.org/",
+    "source": "https://www.annolp.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "church-of-the-annunziata-ladue",
+    "name": "Church of the Annunziata",
+    "town": "Ladue",
+    "region": "Clayton and Chesterfield",
+    "address": "9305 Clayton Rd, St. Louis, MO 63124",
+    "lat": 38.6417,
+    "lon": -90.3737,
+    "osm": ["node-358084766"],
+    "website": "https://annunziatachurch.org/",
+    "source": "https://annunziatachurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "Also after every Mass on the last Sunday of the month."
+  },
+  {
+    "id": "cathedral-basilica-of-saint-louis-st-louis-mo",
+    "name": "Cathedral Basilica of Saint Louis",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "4431 Lindell Blvd, St. Louis, MO 63108",
+    "lat": 38.6425,
+    "lon": -90.2547,
+    "osm": ["way-477985197"],
+    "website": "https://cathedralstl.org/",
+    "source": "https://cathedralstl.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:00",
+        "end": "11:50"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:50"
+      }
+    ],
+    "confessionSource": "https://cathedralstl.org/confession"
+  },
+  {
+    "id": "christ-the-king-university-city",
+    "name": "Christ the King",
+    "town": "University City",
+    "region": "Clayton and Chesterfield",
+    "address": "7316 Balson Ave, St. Louis, MO 63130",
+    "lat": 38.6635,
+    "lon": -90.3256,
+    "osm": ["way-635097327"],
+    "website": "https://www.ctkstl.com/",
+    "source": "https://www.ctkstl.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "seven-holy-founders-affton",
+    "name": "Seven Holy Founders",
+    "town": "Affton",
+    "region": "Kirkwood and Mehlville",
+    "address": "6741 S Rockhill Rd, St. Louis, MO 63123",
+    "lat": 38.5518,
+    "lon": -90.3338,
+    "website": "https://www.foundersaffton.org/",
+    "source": "https://www.foundersaffton.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-guadalupe-ferguson",
+    "name": "Our Lady of Guadalupe",
+    "town": "Ferguson",
+    "region": "Florissant and Overland",
+    "address": "1115 S Florissant Rd, St. Louis, MO 63121",
+    "lat": 38.73,
+    "lon": -90.3019,
+    "website": "http://guadalupestl.org/",
+    "source": "http://guadalupestl.org/masses",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:00"
+      }
+    ],
+    "confessionNote": "Also before the Saturday evening Mass."
+  },
+  {
+    "id": "st-francis-borgia-washington-mo",
+    "name": "St. Francis Borgia",
+    "town": "Washington, MO",
+    "region": "Washington and Troy",
+    "address": "115 Cedar St, Washington, MO 63090",
+    "lat": 38.5606,
+    "lon": -91.0139,
+    "osm": ["way-477205769"],
+    "website": "https://www.borgiaparish.org/",
+    "source": "https://www.borgiaparish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ],
+    "confessionNote": "Also after the 7 AM Mass on Sunday and Friday."
+  },
+  {
+    "id": "resurrection-of-our-lord-st-louis-mo",
+    "name": "Resurrection of Our Lord",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3900 Meramec St, St. Louis, MO 63116",
+    "lat": 38.5842,
+    "lon": -90.2518,
+    "osm": ["relation-13396371"],
+    "website": "https://chuaphucsinh.net/",
+    "source": "https://chuaphucsinh.net/wp/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Wednesday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      },
+      {
+        "day": "Saturday",
+        "time": "07:30",
+        "vigil": false,
+        "language": "Vietnamese"
+      }
+    ],
+    "confessions": [],
+    "note": "The Vietnamese parish of St. Louis."
+  },
+  {
+    "id": "holy-family-arnold",
+    "name": "Holy Family",
+    "town": "Arnold",
+    "region": "Festus and Arnold",
+    "address": "2300 Church Rd, Arnold, MO 63010",
+    "lat": 38.4325,
+    "lon": -90.3787,
+    "website": "https://holyfamilyarnold.org/",
+    "source": "https://holyfamilyarnold.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-redeemer-webster-groves",
+    "name": "Holy Redeemer",
+    "town": "Webster Groves",
+    "region": "Kirkwood and Mehlville",
+    "address": "17 Joy Ave, St. Louis, MO 63119",
+    "lat": 38.5922,
+    "lon": -90.3481,
+    "osm": ["way-639236602"],
+    "website": "https://holyr.org/",
+    "source": "https://holyr.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Friday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-warrenton",
+    "name": "Holy Rosary",
+    "town": "Warrenton",
+    "region": "Washington and Troy",
+    "address": "724 E Booneslick Rd, Warrenton, MO 63383",
+    "lat": 38.8133,
+    "lon": -91.1594,
+    "website": "https://www.holyrosarywm.com/",
+    "source": "https://www.holyrosarywm.com/mass-worship-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:00",
+        "end": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-dardenne-prairie",
+    "name": "Immaculate Conception",
+    "town": "Dardenne Prairie",
+    "region": "St. Charles and O’Fallon",
+    "address": "7701 Town Square Ave, Dardenne Prairie, MO 63368",
+    "lat": 38.7701,
+    "lon": -90.7655,
+    "website": "https://www.icdparish.org/",
+    "source": "https://www.icdparish.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "06:00",
+        "end": "06:20"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:00",
+        "end": "06:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "06:00",
+        "end": "06:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:00",
+        "end": "06:20"
+      },
+      {
+        "day": "Friday",
+        "start": "06:00",
+        "end": "06:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-union-mo",
+    "name": "Immaculate Conception",
+    "town": "Union, MO",
+    "region": "Washington and Troy",
+    "address": "100 N Washington Ave, Union, MO 63084",
+    "lat": 38.4466,
+    "lon": -91.0082,
+    "osm": ["way-192778323"],
+    "website": "https://www.icscsjn.com/",
+    "source": "https://www.icscsjn.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-clare-st-clair-mo",
+    "name": "St. Clare",
+    "town": "St. Clair, MO",
+    "region": "Washington and Troy",
+    "address": "165 E Springfield Rd, St. Clair, MO 63077",
+    "lat": 38.3427,
+    "lon": -90.9847,
+    "website": "https://www.icscsjn.com/",
+    "source": "https://www.icscsjn.com/mass-confession---times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-neier",
+    "name": "St. Joseph",
+    "town": "Neier",
+    "region": "Washington and Troy",
+    "address": "2401 Neier Rd, Union, MO 63084",
+    "lat": 38.3901,
+    "lon": -91.1085,
+    "osm": ["node-358047717"],
+    "website": "https://www.icscsjn.com/",
+    "source": "https://www.icscsjn.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:40"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-park-hills-mo",
+    "name": "Immaculate Conception",
+    "town": "Park Hills, MO",
+    "region": "Farmington and Perryville",
+    "address": "1020 W Main St, Park Hills, MO 63601",
+    "lat": 37.8593,
+    "lon": -90.5328,
+    "website": "https://www.icsja.net/",
+    "source": "https://www.icsja.net/mass-schedules",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-heart-of-mary-new-melle",
+    "name": "Immaculate Heart of Mary",
+    "town": "New Melle",
+    "region": "St. Charles and O’Fallon",
+    "address": "8 W Highway D, New Melle, MO 63365",
+    "lat": 38.7103,
+    "lon": -90.8782,
+    "website": "https://ihm-newmelle.org/",
+    "source": "https://ihm-newmelle.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:20"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30"
+      }
+    ],
+    "confessionNote": "Also after the 8 AM Mass on Saturday."
+  },
+  {
+    "id": "immacolata-richmond-heights",
+    "name": "Immacolata",
+    "town": "Richmond Heights",
+    "region": "Clayton and Chesterfield",
+    "address": "8900 Clayton Rd, St. Louis, MO 63117",
+    "lat": 38.6388,
+    "lon": -90.3515,
+    "osm": ["way-521061582"],
+    "website": "https://immacolata.org/",
+    "source": "https://immacolata.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "summer"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "church-of-the-good-shepherd-hillsboro-mo",
+    "name": "Church of the Good Shepherd",
+    "town": "Hillsboro, MO",
+    "region": "Festus and Arnold",
+    "address": "703 Third St, Hillsboro, MO 63050",
+    "lat": 38.2334,
+    "lon": -90.5666,
+    "osm": ["way-1060343643"],
+    "website": "http://mygoodshepherd.com/",
+    "source": "http://mygoodshepherd.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-washington-mo",
+    "name": "Our Lady of Lourdes",
+    "town": "Washington, MO",
+    "region": "Washington and Troy",
+    "address": "1014 Madison Ave, Washington, MO 63090",
+    "lat": 38.5456,
+    "lon": -91.0012,
+    "osm": ["way-480504226"],
+    "website": "http://www.ollwashmo.org/",
+    "source": "http://www.ollwashmo.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-pillar-creve-coeur",
+    "name": "Our Lady of the Pillar",
+    "town": "Creve Coeur",
+    "region": "Clayton and Chesterfield",
+    "address": "401 S Lindbergh Blvd, St. Louis, MO 63131",
+    "lat": 38.6513,
+    "lon": -90.4055,
+    "website": "https://olpillar.com/",
+    "source": "https://olpillar.com/parish",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-agatha-st-louis-mo",
+    "name": "St. Agatha",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3239 S 9th St, St. Louis, MO 63118",
+    "lat": 38.594,
+    "lon": -90.2147,
+    "osm": ["node-358086162"],
+    "website": "https://polishchurchstlouis.org/",
+    "source": "https://polishchurchstlouis.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "vigil": false,
+        "language": "Polish"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "09:50"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:55"
+      },
+      {
+        "day": "Friday",
+        "start": "18:10",
+        "end": "18:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:20"
+      }
+    ]
+  },
+  {
+    "id": "queen-of-all-saints-oakville",
+    "name": "Queen of All Saints",
+    "town": "Oakville",
+    "region": "Kirkwood and Mehlville",
+    "address": "6603 Christopher Dr, St. Louis, MO 63129",
+    "lat": 38.4439,
+    "lon": -90.3072,
+    "osm": ["way-1309185197"],
+    "website": "https://qasstl.org/",
+    "source": "https://qasstl.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionNote": "Also after the morning Masses on Tuesday."
+  },
+  {
+    "id": "most-sacred-heart-eureka",
+    "name": "Most Sacred Heart",
+    "town": "Eureka",
+    "region": "Clayton and Chesterfield",
+    "address": "350 E Fourth St, Eureka, MO 63025",
+    "lat": 38.5052,
+    "lon": -90.6207,
+    "osm": ["way-488494888"],
+    "website": "https://www.sacredhearteureka.org/",
+    "source": "https://www.sacredhearteureka.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-troy-mo",
+    "name": "Sacred Heart",
+    "town": "Troy, MO",
+    "region": "Washington and Troy",
+    "address": "100 Thompson Dr, Troy, MO 63379",
+    "lat": 38.9782,
+    "lon": -90.9623,
+    "website": "https://www.sacredhearttroy.org/",
+    "source": "https://www.sacredhearttroy.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:20",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:20",
+        "end": "09:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://www.sacredhearttroy.org/reconciliation-times"
+  },
+  {
+    "id": "st-cletus-st-charles-mo",
+    "name": "St. Cletus",
+    "town": "St. Charles, MO",
+    "region": "St. Charles and O’Fallon",
+    "address": "2705 Zumbehl Rd, St. Charles, MO 63301",
+    "lat": 38.801,
+    "lon": -90.5361,
+    "osm": ["node-1262672502"],
+    "website": "https://www.saintcletus.org/",
+    "source": "https://www.saintcletus.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-norbert-florissant",
+    "name": "St. Norbert",
+    "town": "Florissant",
+    "region": "Florissant and Overland",
+    "address": "16455 New Halls Ferry Rd, Florissant, MO 63031",
+    "lat": 38.8393,
+    "lon": -90.3194,
+    "osm": ["way-173876394"],
+    "website": "https://www.saintnorbert.com/",
+    "source": "https://www.saintnorbert.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "note": "1st and 3rd of the month: Swahili on the 1st, French on the 3rd"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-theodore-flint-hill",
+    "name": "St. Theodore",
+    "town": "Flint Hill",
+    "region": "St. Charles and O’Fallon",
+    "address": "5085 Highway P, Wentzville, MO 63385",
+    "lat": 38.8548,
+    "lon": -90.8646,
+    "website": "https://www.sainttheodore.org/",
+    "source": "https://www.sainttheodore.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:20"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:40"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://www.sainttheodore.org/confession"
+  },
+  {
+    "id": "st-elizabeth-ann-seton-st-charles-mo",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "St. Charles, MO",
+    "region": "St. Charles and O’Fallon",
+    "address": "2 Seton Ct, St. Charles, MO 63303",
+    "lat": 38.7769,
+    "lon": -90.542,
+    "website": "https://www.setonscene.org/",
+    "source": "https://www.setonscene.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:15"
+      },
+      {
+        "day": "Sunday",
+        "start": "11:00"
+      },
+      {
+        "day": "Monday",
+        "start": "06:45",
+        "end": "07:15"
+      },
+      {
+        "day": "Monday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Tuesday",
+        "start": "06:45",
+        "end": "07:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Wednesday",
+        "start": "06:45",
+        "end": "07:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:45",
+        "end": "07:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Friday",
+        "start": "06:45",
+        "end": "07:15"
+      },
+      {
+        "day": "Friday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:45",
+        "end": "08:10"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-gerard-majella-kirkwood",
+    "name": "St. Gerard Majella",
+    "town": "Kirkwood",
+    "region": "Kirkwood and Mehlville",
+    "address": "1969 Dougherty Ferry Rd, St. Louis, MO 63122",
+    "lat": 38.5851,
+    "lon": -90.4429,
+    "osm": ["way-530094130"],
+    "website": "https://www.sgmparish.org/",
+    "source": "https://www.sgmparish.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30",
+        "end": "11:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "shrine-of-st-joseph-st-louis-mo",
+    "name": "Shrine of St. Joseph",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "1220 N 11th St, St. Louis, MO 63106",
+    "lat": 38.6373,
+    "lon": -90.1926,
+    "osm": ["way-541363872"],
+    "website": "https://www.shrineofstjoseph.org/",
+    "source": "https://www.shrineofstjoseph.org/masses-and-events.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-xavier-college-church-st-louis-mo",
+    "name": "St. Francis Xavier (College Church)",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3628 Lindell Blvd, St. Louis, MO 63108",
+    "lat": 38.6371,
+    "lon": -90.2335,
+    "osm": ["way-202545486"],
+    "website": "https://sfxstl.org/",
+    "source": "https://sfxstl.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Monday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "10:30",
+        "end": "11:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "10:30",
+        "end": "11:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "10:30",
+        "end": "11:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "10:30",
+        "end": "11:45"
+      },
+      {
+        "day": "Friday",
+        "start": "10:30",
+        "end": "11:45"
+      }
+    ],
+    "note": "The 4:30 and 8 PM Sunday Masses resume on January 17, 2027."
+  },
+  {
+    "id": "st-angela-merici-florissant",
+    "name": "St. Angela Merici",
+    "town": "Florissant",
+    "region": "Florissant and Overland",
+    "address": "3860 N Highway 67, Florissant, MO 63034",
+    "lat": 38.8145,
+    "lon": -90.2853,
+    "osm": ["node-3306794384"],
+    "website": "http://www.saintangelamerici.org/",
+    "source": "http://www.saintangelamerici.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "November–March"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45",
+        "note": "November–March"
+      }
+    ],
+    "note": "The Saturday evening Mass is at 4 PM until March 14, 2027; after that, see its website."
+  },
+  {
+    "id": "st-john-the-baptist-gildehaus",
+    "name": "St. John the Baptist",
+    "town": "Gildehaus",
+    "region": "Washington and Troy",
+    "address": "5567 Gildehaus Rd, Villa Ridge, MO 63089",
+    "lat": 38.4845,
+    "lon": -90.9407,
+    "osm": ["node-358047721"],
+    "website": "https://www.sjg-parish.org/",
+    "source": "https://www.sjg-parish.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-imperial-mo",
+    "name": "St. Joseph",
+    "town": "Imperial, MO",
+    "region": "Festus and Arnold",
+    "address": "6020 Old Antonia Rd, Imperial, MO 63052",
+    "lat": 38.3687,
+    "lon": -90.3906,
+    "osm": ["way-565589588"],
+    "website": "https://sjiparish.org/",
+    "source": "https://sjiparish.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "16:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "17:30",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-st-peters",
+    "name": "All Saints",
+    "town": "St. Peters",
+    "region": "St. Charles and O’Fallon",
+    "address": "7 McMenamy Rd, St. Peters, MO 63376",
+    "lat": 38.7976,
+    "lon": -90.6281,
+    "osm": ["way-559642541"],
+    "website": "https://allsaints-stpeters.org/",
+    "source": "https://allsaints-stpeters.org/About/Mass-Confessions-Schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "19:00",
+        "end": "20:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-charles-borromeo-st-charles-mo",
+    "name": "St. Charles Borromeo",
+    "town": "St. Charles, MO",
+    "region": "St. Charles and O’Fallon",
+    "address": "601 N Fourth St, St. Charles, MO 63301",
+    "lat": 38.7871,
+    "lon": -90.4825,
+    "website": "http://stpstc.org/",
+    "source": "http://stpstc.org/About/Mass-Confession-Times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "assumption-ofallon-mo",
+    "name": "Assumption",
+    "town": "O’Fallon, MO",
+    "region": "St. Charles and O’Fallon",
+    "address": "403 N Main St, O’Fallon, MO 63366",
+    "lat": 38.8131,
+    "lon": -90.7004,
+    "osm": ["node-358069821"],
+    "website": "https://www.assumptionbvm.org/",
+    "source": "https://www.assumptionbvm.org/About-Us/Welcome/Mass-Schedule-Devotions",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "08:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-maryland-heights",
+    "name": "Holy Spirit",
+    "town": "Maryland Heights",
+    "region": "Clayton and Chesterfield",
+    "address": "3130 Parkwood Ln, Maryland Heights, MO 63043",
+    "lat": 38.7342,
+    "lon": -90.4327,
+    "osm": ["way-1461270021"],
+    "website": "https://holyspiritstl.org/",
+    "source": "https://holyspiritstl.org/Our-Parish/Liturgy-Schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "little-flower-richmond-heights",
+    "name": "Little Flower",
+    "town": "Richmond Heights",
+    "region": "Clayton and Chesterfield",
+    "address": "1264 Arch Terrace, St. Louis, MO 63117",
+    "lat": 38.6308,
+    "lon": -90.3283,
+    "website": "https://www.littleflowerstl.org/",
+    "source": "https://www.littleflowerstl.org/ScheduleofServices.aspx",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:20"
+      },
+      {
+        "day": "Monday",
+        "start": "06:45",
+        "end": "06:55"
+      },
+      {
+        "day": "Wednesday",
+        "start": "06:45",
+        "end": "06:55"
+      },
+      {
+        "day": "Thursday",
+        "start": "06:45",
+        "end": "06:55"
+      },
+      {
+        "day": "Friday",
+        "start": "06:45",
+        "end": "06:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-ignatius-of-loyola-concord-hill",
+    "name": "St. Ignatius of Loyola",
+    "town": "Concord Hill",
+    "region": "Washington and Troy",
+    "address": "19127 Mill Rd, Marthasville, MO 63357",
+    "lat": 38.65,
+    "lon": -91.1393,
+    "osm": ["node-358047550"],
+    "website": "https://www.saintig.com/",
+    "source": "https://www.saintig.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://www.saintig.com/Our-Faith/Sacraments/Reconciliation"
+  },
+  {
+    "id": "st-catherine-laboure-sappington",
+    "name": "St. Catherine Laboure",
+    "town": "Sappington",
+    "region": "Kirkwood and Mehlville",
+    "address": "9740 Sappington Rd, St. Louis, MO 63128",
+    "lat": 38.528,
+    "lon": -90.3801,
+    "website": "https://sclparish.org/",
+    "source": "https://sclparish.org/Pray/Mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "16:15"
+      }
+    ],
+    "confessionSource": "https://sclparish.org/Pray/Sacraments/Reconciliation"
+  },
+  {
+    "id": "st-peter-st-charles-mo",
+    "name": "St. Peter",
+    "town": "St. Charles, MO",
+    "region": "St. Charles and O’Fallon",
+    "address": "221 First Capitol Dr, St. Charles, MO 63301",
+    "lat": 38.78,
+    "lon": -90.4837,
+    "website": "http://stpstc.org/",
+    "source": "http://stpstc.org/About/Mass-Confession-Times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-of-assisi-portage-des-sioux",
+    "name": "St. Francis of Assisi",
+    "town": "Portage des Sioux",
+    "region": "St. Charles and O’Fallon",
+    "address": "1355 Farnham St, Portage des Sioux, MO 63373",
+    "lat": 38.9256,
+    "lon": -90.3441,
+    "website": "http://stpstc.org/",
+    "source": "http://stpstc.org/About/Mass-Confession-Times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the 8:15 AM Mass on the first Sunday of the month."
+  },
+  {
+    "id": "st-andrew-kim-chesterfield",
+    "name": "St. Andrew Kim",
+    "town": "Chesterfield",
+    "region": "Clayton and Chesterfield",
+    "address": "13996 Olive Blvd, Chesterfield, MO 63017",
+    "lat": 38.6806,
+    "lon": -90.517,
+    "website": "https://www.theparishofstandrewkim.com/",
+    "source": "https://www.theparishofstandrewkim.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Korean"
+      },
+      {
+        "day": "Friday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Korean"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-margaret-mary-alacoque-oakville",
+    "name": "St. Margaret Mary Alacoque",
+    "town": "Oakville",
+    "region": "Kirkwood and Mehlville",
+    "address": "4900 Ringer Rd, St. Louis, MO 63129",
+    "lat": 38.4868,
+    "lon": -90.3306,
+    "osm": ["way-152243119"],
+    "website": "https://www.smmaparish.org/",
+    "source": "https://www.smmaparish.org/mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "Also after the 8 AM Mass on Saturday and on the first Tuesday of the month."
+  },
+  {
+    "id": "st-mary-of-victories-st-louis-mo",
+    "name": "St. Mary of Victories",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "744 S 3rd St, St. Louis, MO 63102",
+    "lat": 38.618,
+    "lon": -90.1904,
+    "osm": ["way-201372541"],
+    "website": "https://www.smov.info/",
+    "source": "https://www.smov.info/pages/mass-times.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "third Sunday"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-alphonsus-liguori-the-rock-st-louis-mo",
+    "name": "St. Alphonsus Liguori (The Rock)",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "1118 N Grand Blvd, St. Louis, MO 63106",
+    "lat": 38.644,
+    "lon": -90.2283,
+    "website": "https://www.stalphonsusrock.org/",
+    "source": "https://www.stalphonsusrock.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-ambrose-st-louis-mo",
+    "name": "St. Ambrose",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "5130 Wilson Ave, St. Louis, MO 63110",
+    "lat": 38.6154,
+    "lon": -90.2724,
+    "osm": ["way-397574152"],
+    "website": "https://www.stambroseonthehill.com/",
+    "source": "https://www.stambroseonthehill.com/about/mass-times.cfm",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "note": "in Italian on the first Sunday"
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Friday",
+        "start": "11:15",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "confessionNote": "Also after the 5:30 PM Mass, Monday to Thursday."
+  },
+  {
+    "id": "st-ann-normandy",
+    "name": "St. Ann",
+    "town": "Normandy",
+    "region": "Florissant and Overland",
+    "address": "7530 Natural Bridge Rd, St. Louis, MO 63121",
+    "lat": 38.7048,
+    "lon": -90.2995,
+    "osm": ["node-358086204"],
+    "website": "https://stannchurch-stl.org/",
+    "source": "https://stannchurch-stl.org/about/schedules/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-presentation-overland",
+    "name": "Our Lady of the Presentation",
+    "town": "Overland",
+    "region": "Florissant and Overland",
+    "address": "8860 Tudor Ave, St. Louis, MO 63114",
+    "lat": 38.7089,
+    "lon": -90.3505,
+    "osm": ["relation-8887926"],
+    "website": "https://stannchurch-stl.org/",
+    "source": "https://stannchurch-stl.org/about/schedules/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anthony-sullivan-mo",
+    "name": "St. Anthony",
+    "town": "Sullivan, MO",
+    "region": "Washington and Troy",
+    "address": "201 W Springfield Rd, Sullivan, MO 63080",
+    "lat": 38.2139,
+    "lon": -91.1628,
+    "website": "https://stanthonysullivan.com/",
+    "source": "https://stanthonysullivan.com/sacraments/mass-reconciliation-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-cecilia-st-louis-mo",
+    "name": "St. Cecilia",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "5418 Louisiana Ave, St. Louis, MO 63111",
+    "lat": 38.5685,
+    "lon": -90.2504,
+    "osm": ["way-627287810"],
+    "website": "https://www.stceciliastl.org/",
+    "source": "https://www.stceciliastl.org/schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00",
+        "note": "in Spanish and English"
+      }
+    ]
+  },
+  {
+    "id": "st-clement-of-rome-des-peres",
+    "name": "St. Clement of Rome",
+    "town": "Des Peres",
+    "region": "Kirkwood and Mehlville",
+    "address": "1510 Bopp Rd, St. Louis, MO 63131",
+    "lat": 38.608,
+    "lon": -90.4344,
+    "website": "https://www.stclementcatholicchurch.org/",
+    "source": "https://www.stclementcatholicchurch.org/apps/pages/mass-and-confession",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "09:00"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "confessionNote": "Also after the 8 AM Mass on Saturday."
+  },
+  {
+    "id": "st-cronan-st-louis-mo",
+    "name": "St. Cronan",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "1202 S Boyle Ave, St. Louis, MO 63110",
+    "lat": 38.6262,
+    "lon": -90.2543,
+    "osm": ["way-627611289"],
+    "website": "https://stcronan.org/",
+    "source": "https://stcronan.org/about/times-directions",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "ste-genevieve-du-bois-warson-woods",
+    "name": "Ste. Genevieve du Bois",
+    "town": "Warson Woods",
+    "region": "Kirkwood and Mehlville",
+    "address": "1575 N Woodlawn Ave, St. Louis, MO 63122",
+    "lat": 38.6105,
+    "lon": -90.3973,
+    "osm": ["way-638613930"],
+    "website": "https://www.stegenevievedubois.org/",
+    "source": "https://www.stegenevievedubois.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:30",
+        "note": "first Wednesday"
+      },
+      {
+        "day": "Friday",
+        "start": "06:30",
+        "end": "07:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "ste-genevieve",
+    "name": "Ste. Genevieve",
+    "town": "Ste. Genevieve",
+    "region": "Farmington and Perryville",
+    "address": "20 N Fourth St, Ste. Genevieve, MO 63670",
+    "lat": 37.9797,
+    "lon": -90.0477,
+    "website": "https://www.stegenevieveparish.com/",
+    "source": "https://www.stegenevieveparish.com/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30"
+      }
+    ],
+    "confessionNote": "Also 30 minutes before each weekend Mass."
+  },
+  {
+    "id": "st-elizabeth-of-hungary-crestwood-mo",
+    "name": "St. Elizabeth of Hungary",
+    "town": "Crestwood, MO",
+    "region": "Kirkwood and Mehlville",
+    "address": "1420 S Sappington Rd, St. Louis, MO 63126",
+    "lat": 38.5608,
+    "lon": -90.3851,
+    "osm": ["node-2564516182"],
+    "website": "https://stelizabethhungary.org/",
+    "source": "https://stelizabethhungary.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:45",
+        "end": "10:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "confessionSource": "https://stelizabethhungary.org/st-elizabeth-parish/mass-schedule"
+  },
+  {
+    "id": "st-gianna-lake-saint-louis",
+    "name": "St. Gianna",
+    "town": "Lake Saint Louis",
+    "region": "St. Charles and O’Fallon",
+    "address": "450 E Highway N, Wentzville, MO 63385",
+    "lat": 38.7672,
+    "lon": -90.8479,
+    "website": "https://stgiannaparish.org/",
+    "source": "https://stgiannaparish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "10:15",
+        "end": "10:50"
+      },
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:50"
+      }
+    ]
+  },
+  {
+    "id": "st-james-potosi-mo",
+    "name": "St. James",
+    "town": "Potosi, MO",
+    "region": "Farmington and Perryville",
+    "address": "201 N Missouri Ave, Potosi, MO 63664",
+    "lat": 37.9373,
+    "lon": -90.7862,
+    "osm": ["way-546711591"],
+    "website": "https://www.stjames-potosi.org/",
+    "source": "https://www.stjames-potosi.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "even months"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "note": "odd months"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "1st and 3rd of the month"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-cottleville",
+    "name": "St. Joseph",
+    "town": "Cottleville",
+    "region": "St. Charles and O’Fallon",
+    "address": "1355 Motherhead Rd, St. Charles, MO 63304",
+    "lat": 38.7434,
+    "lon": -90.6525,
+    "osm": ["node-890627923"],
+    "website": "https://stjoecot.org/",
+    "source": "https://stjoecot.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:00",
+        "end": "17:00"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-john-apostle-and-evangelist-st-louis-mo",
+    "name": "St. John, Apostle and Evangelist",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "15 Plaza Sq, St. Louis, MO 63103",
+    "lat": 38.6295,
+    "lon": -90.2031,
+    "osm": ["way-201971942"],
+    "website": "https://www.stjohnapostleandevangelist.org/",
+    "source": "https://www.stjohnapostleandevangelist.org/schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-josephville",
+    "name": "St. Joseph",
+    "town": "Josephville",
+    "region": "St. Charles and O’Fallon",
+    "address": "1390 Josephville Rd, Wentzville, MO 63385",
+    "lat": 38.8432,
+    "lon": -90.7958,
+    "osm": ["way-1456384534"],
+    "website": "https://stjojo.net/",
+    "source": "https://stjojo.net/schedules/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-justin-martyr-sunset-hills",
+    "name": "St. Justin Martyr",
+    "town": "Sunset Hills",
+    "region": "Kirkwood and Mehlville",
+    "address": "11910 Eddie and Park Rd, St. Louis, MO 63126",
+    "lat": 38.5455,
+    "lon": -90.397,
+    "website": "https://stjustinmartyr.org/",
+    "source": "https://stjustinmartyr.org/services/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-zell",
+    "name": "St. Joseph",
+    "town": "Zell",
+    "region": "Farmington and Perryville",
+    "address": "11824 Zell Rd, Ste. Genevieve, MO 63670",
+    "lat": 37.9518,
+    "lon": -90.1443,
+    "website": "https://stjzell.org/",
+    "source": "https://stjzell.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "ascension-chesterfield",
+    "name": "Ascension",
+    "town": "Chesterfield",
+    "region": "Clayton and Chesterfield",
+    "address": "230 Santa Maria Dr, Chesterfield, MO 63005",
+    "lat": 38.6607,
+    "lon": -90.5796,
+    "website": "https://www.asc.church/",
+    "source": "https://www.asc.church/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "oratory-of-sts-gregory-and-augustine-richmond-heights",
+    "name": "Oratory of Sts. Gregory and Augustine",
+    "town": "Richmond Heights",
+    "region": "Clayton and Chesterfield",
+    "address": "7230 Dale Ave, St. Louis, MO 63117",
+    "lat": 38.6271,
+    "lon": -90.3113,
+    "website": "https://stlouislatinmass.com/",
+    "source": "https://stlouislatinmass.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "not in summer"
+      },
+      {
+        "day": "Monday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "not in summer"
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "not in summer"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "not in summer"
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "not in summer"
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:00"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "12:00"
+      },
+      {
+        "day": "Friday",
+        "start": "17:00",
+        "end": "18:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "end": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-augusta-mo",
+    "name": "Immaculate Conception",
+    "town": "Augusta, MO",
+    "region": "Washington and Troy",
+    "address": "5912 S Highway 94, Augusta, MO 63332",
+    "lat": 38.5832,
+    "lon": -90.9026,
+    "website": "https://sv-ic.org/",
+    "source": "https://sv-ic.org/church/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-dutzow",
+    "name": "St. Vincent de Paul",
+    "town": "Dutzow",
+    "region": "Washington and Troy",
+    "address": "13497 S State Highway 94, Marthasville, MO 63357",
+    "lat": 38.5926,
+    "lon": -90.9846,
+    "osm": ["way-502757769"],
+    "website": "https://sv-ic.org/",
+    "source": "https://sv-ic.org/church/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-perryville-mo",
+    "name": "St. Vincent de Paul",
+    "town": "Perryville, MO",
+    "region": "Farmington and Perryville",
+    "address": "1010 Rosati Ct, Perryville, MO 63775",
+    "lat": 37.7244,
+    "lon": -89.8759,
+    "website": "https://svdepaul.org/",
+    "source": "https://svdepaul.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:10"
+      }
+    ],
+    "confessionNote": "Also after the 8 AM weekday Mass."
+  },
+  {
+    "id": "christ-the-savior-brewer",
+    "name": "Christ the Savior",
+    "town": "Brewer",
+    "region": "Farmington and Perryville",
+    "address": "57 Shady Ln, Perryville, MO 63775",
+    "lat": 37.7807,
+    "lon": -89.9269,
+    "website": "https://svdepaul.org/",
+    "source": "https://svdepaul.org/Christ-The-Savior/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-victory-sereno",
+    "name": "Our Lady of Victory",
+    "town": "Sereno",
+    "region": "Farmington and Perryville",
+    "address": "172 PCR 920, Perryville, MO 63775",
+    "lat": 37.7977,
+    "lon": -89.8514,
+    "website": "https://svdepaul.org/",
+    "source": "https://svdepaul.org/Our-Lady-of-Victory/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-michael-the-archangel-shrewsbury",
+    "name": "St. Michael the Archangel",
+    "town": "Shrewsbury",
+    "region": "Kirkwood and Mehlville",
+    "address": "7622 Sutherland Ave, St. Louis, MO 63119",
+    "lat": 38.594,
+    "lon": -90.3284,
+    "website": "https://www.stmike.org/",
+    "source": "https://www.stmike.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-paul-st-paul-mo",
+    "name": "St. Paul",
+    "town": "St. Paul, MO",
+    "region": "St. Charles and O’Fallon",
+    "address": "1223 Church Rd, O’Fallon, MO 63366",
+    "lat": 38.8614,
+    "lon": -90.7435,
+    "osm": ["node-358069818"],
+    "website": "https://st-paulchurch.org/",
+    "source": "https://st-paulchurch.org/worship/sacraments/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-claver-st-louis-mo",
+    "name": "St. Peter Claver",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "4330 Shreve Ave, St. Louis, MO 63115",
+    "lat": 38.6813,
+    "lon": -90.2397,
+    "osm": ["way-619707671"],
+    "website": "https://www.stpeterclaverstl.org/",
+    "source": "https://www.stpeterclaverstl.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-pius-v-st-louis-mo",
+    "name": "St. Pius V",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3310 S Grand Blvd, St. Louis, MO 63118",
+    "lat": 38.597,
+    "lon": -90.2427,
+    "osm": ["way-584699475"],
+    "website": "https://www.stpiusv.org/",
+    "source": "https://www.stpiusv.org/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "st-rose-of-lima-de-soto",
+    "name": "St. Rose of Lima",
+    "town": "De Soto",
+    "region": "Festus and Arnold",
+    "address": "504 S Third St, De Soto, MO 63020",
+    "lat": 38.135,
+    "lon": -90.5581,
+    "osm": ["way-549425889"],
+    "website": "https://www.stroseparish.info/",
+    "source": "https://www.stroseparish.info/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "end": "09:00",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-vincent-de-paul-st-louis-mo",
+    "name": "St. Vincent de Paul",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "1408 S 10th St, St. Louis, MO 63104",
+    "lat": 38.6134,
+    "lon": -90.2009,
+    "osm": ["way-563083279"],
+    "website": "https://www.stvstl.org/",
+    "source": "https://www.stvstl.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sts-peter-and-paul-st-louis-mo",
+    "name": "Sts. Peter and Paul",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "1919 S 7th St, St. Louis, MO 63104",
+    "lat": 38.6072,
+    "lon": -90.2032,
+    "osm": ["way-563080002"],
+    "website": "https://www.stspeterandpaulstl.org/",
+    "source": "https://www.stspeterandpaulstl.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:05",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-de-sales-oratory-st-louis-mo",
+    "name": "St. Francis de Sales Oratory",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "2653 Ohio Ave, St. Louis, MO 63118",
+    "lat": 38.6042,
+    "lon": -90.2262,
+    "osm": ["way-139761891"],
+    "website": "https://institute-christ-king.org/stlouis-home",
+    "source": "https://institute-christ-king.org/stlouis-home",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      },
+      {
+        "day": "Friday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Latin",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "language": "Latin"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "11:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:30",
+        "end": "19:30"
+      }
+    ],
+    "note": "The traditional Latin Mass. In summer the weekday times change.",
+    "confessionNote": "Also 30 minutes before each Mass."
+  },
+  {
+    "id": "st-john-the-apostle-bismarck",
+    "name": "St. John the Apostle",
+    "town": "Bismarck",
+    "region": "Farmington and Perryville",
+    "address": "821 Maple St, Bismarck, MO 63624",
+    "lat": 37.7659,
+    "lon": -90.6274,
+    "website": "https://www.icsja.net/",
+    "source": "https://www.icsja.net/mass-schedules",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "church-of-the-holy-martyrs-of-japan",
+    "name": "Church of the Holy Martyrs of Japan",
+    "town": "Japan",
+    "region": "Washington and Troy",
+    "address": "8244 Highway AE, Sullivan, MO 63080",
+    "lat": 38.2388,
+    "lon": -91.3121,
+    "osm": ["way-679614718"],
+    "website": "https://stanthonysullivan.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-gerald",
+    "name": "St. Gerald",
+    "town": "Gerald",
+    "region": "Washington and Troy",
+    "address": "404 Highway 50, Gerald, MO 63037",
+    "lat": 38.3998,
+    "lon": -91.3307,
+    "website": "https://stanthonysullivan.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-juan-diego-ofallon-mo",
+    "name": "St. Juan Diego",
+    "town": "O’Fallon, MO",
+    "region": "St. Charles and O’Fallon",
+    "address": "1400 N Main St, O’Fallon, MO 63366",
+    "lat": 38.8299,
+    "lon": -90.6994,
+    "website": "https://www.saintjuandiegostl.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "our-lady-festus",
+    "name": "Our Lady",
+    "town": "Festus",
+    "region": "Festus and Arnold",
+    "address": "1550 St. Marys Ln, Festus, MO 63028",
+    "lat": 38.2267,
+    "lon": -90.4201,
+    "website": "https://www.olparish.org/",
+    "source": "https://www.olparish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-florissant",
+    "name": "Sacred Heart",
+    "town": "Florissant",
+    "region": "Florissant and Overland",
+    "address": "751 N Jefferson St, Florissant, MO 63031",
+    "lat": 38.7949,
+    "lon": -90.3261,
+    "osm": ["way-363412346"],
+    "website": "https://www.sacredheartflorissant.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-joseph-clayton",
+    "name": "St. Joseph",
+    "town": "Clayton",
+    "region": "Clayton and Chesterfield",
+    "address": "106 N Meramec Ave, St. Louis, MO 63105",
+    "lat": 38.652,
+    "lon": -90.339,
+    "osm": ["way-664037353"],
+    "website": "https://stjosephclayton.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "assumption-new-haven-mo",
+    "name": "Assumption",
+    "town": "New Haven, MO",
+    "region": "Washington and Troy",
+    "address": "603 Miller St, New Haven, MO 63068",
+    "lat": 38.6065,
+    "lon": -91.2173,
+    "website": "https://www.archstl.org/parish/assumption-new-haven/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-help-of-christians-weingarten",
+    "name": "Our Lady Help of Christians",
+    "town": "Weingarten",
+    "region": "Farmington and Perryville",
+    "address": "13370 Highway 32, Ste. Genevieve, MO 63670",
+    "lat": 37.8945,
+    "lon": -90.2123,
+    "osm": ["node-358053027"],
+    "website": "https://www.archstl.org/parish/our-lady-help-of-christians-weingarten/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-ozora",
+    "name": "Sacred Heart",
+    "town": "Ozora",
+    "region": "Farmington and Perryville",
+    "address": "17742 State Route N, St. Mary, MO 63673",
+    "lat": 37.8653,
+    "lon": -90.0343,
+    "osm": ["node-358053047"],
+    "website": "https://www.archstl.org/parish/sacred-heart-ozora/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-alphonsus-millwood",
+    "name": "St. Alphonsus",
+    "town": "Millwood",
+    "region": "Washington and Troy",
+    "address": "29 St. Alphonsus Rd, Silex, MO 63377",
+    "lat": 39.1046,
+    "lon": -91.1065,
+    "osm": ["node-358051787"],
+    "website": "https://www.archstl.org/parish/st-alphonsus-millwood/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-hawk-point",
+    "name": "St. Mary",
+    "town": "Hawk Point",
+    "region": "Washington and Troy",
+    "address": "458 Main St, Hawk Point, MO 63349",
+    "lat": 38.9699,
+    "lon": -91.1308,
+    "osm": ["node-358084728"],
+    "website": "https://www.archstl.org/parish/st-mary-hawk-point/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-apple-creek",
+    "name": "St. Joseph",
+    "town": "Apple Creek",
+    "region": "Farmington and Perryville",
+    "address": "138 St. Joseph Ln, Perryville, MO 63775",
+    "lat": 37.6141,
+    "lon": -89.7512,
+    "website": "https://www.archstl.org/parish/st-joseph-apple-creek/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-maurus-biehle",
+    "name": "St. Maurus",
+    "town": "Biehle",
+    "region": "Farmington and Perryville",
+    "address": "10198 Highway B, Perryville, MO 63775",
+    "lat": 37.6051,
+    "lon": -89.8412,
+    "website": "https://www.archstl.org/parish/st-maurus-biehle/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-francis-of-assisi-oakville",
+    "name": "St. Francis of Assisi",
+    "town": "Oakville",
+    "region": "Kirkwood and Mehlville",
+    "address": "4556 Telegraph Rd, St. Louis, MO 63129",
+    "lat": 38.4795,
+    "lon": -90.3035,
+    "osm": ["way-152225072"],
+    "website": "https://www.archstl.org/parish/st-francis-of-assisi-oakville/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-nepomuk-chapel-st-louis-mo",
+    "name": "St. John Nepomuk Chapel",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "1625 S 11th St, St. Louis, MO 63104",
+    "lat": 38.6125,
+    "lon": -90.2055,
+    "osm": ["way-563082383"],
+    "website": "https://www.archstl.org/parish/st-john-nepomuk-chapel-st-louis/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "assumption-mattese",
+    "name": "Assumption",
+    "town": "Mattese",
+    "region": "Kirkwood and Mehlville",
+    "address": "4725 Mattis Rd, St. Louis, MO 63128",
+    "lat": 38.5012,
+    "lon": -90.3606,
+    "osm": ["way-1132093765"],
+    "website": "http://www.assumptionstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "basilica-of-st-louis-king-of-france-st-louis-mo",
+    "name": "Basilica of St. Louis, King of France",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "209 Walnut St, St. Louis, MO 63102",
+    "lat": 38.624,
+    "lon": -90.1882,
+    "website": "http://www.oldcathedralstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "christ-prince-of-peace-manchester-mo",
+    "name": "Christ, Prince of Peace",
+    "town": "Manchester, MO",
+    "region": "Clayton and Chesterfield",
+    "address": "415 Weidman Rd, Manchester, MO 63011",
+    "lat": 38.5998,
+    "lon": -90.494,
+    "osm": ["node-616462313"],
+    "website": "http://www.christprinceofpeace.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "epiphany-of-our-lord-st-louis-mo",
+    "name": "Epiphany of Our Lord",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "6596 Smiley Ave, St. Louis, MO 63139",
+    "lat": 38.6068,
+    "lon": -90.3032,
+    "osm": ["way-627473757"],
+    "website": "http://www.epiphanystl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-port-hudson",
+    "name": "Holy Family",
+    "town": "Port Hudson",
+    "region": "Washington and Troy",
+    "address": "124 Holy Family Church Rd, New Haven, MO 63068",
+    "lat": 38.4965,
+    "lon": -91.2345,
+    "website": "http://www.holyfamilyporthudson.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-infant-ballwin",
+    "name": "Holy Infant",
+    "town": "Ballwin",
+    "region": "Clayton and Chesterfield",
+    "address": "627 Dennison Dr, Ballwin, MO 63021",
+    "lat": 38.5841,
+    "lon": -90.5568,
+    "osm": ["way-432447441"],
+    "website": "http://holyinfantballwin.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-name-of-jesus-bissell-hills",
+    "name": "Holy Name of Jesus",
+    "town": "Bissell Hills",
+    "region": "Florissant and Overland",
+    "address": "10235 Ashbrook Dr, St. Louis, MO 63137",
+    "lat": 38.7562,
+    "lon": -90.2306,
+    "osm": ["node-358086251"],
+    "website": "http://holynamestlouis.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-old-monroe",
+    "name": "Immaculate Conception",
+    "town": "Old Monroe",
+    "region": "Washington and Troy",
+    "address": "110 Maryknoll Rd, Old Monroe, MO 63369",
+    "lat": 38.937,
+    "lon": -90.7793,
+    "osm": ["node-358051834"],
+    "website": "http://www.icomparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-heart-of-mary-st-louis-mo",
+    "name": "Immaculate Heart of Mary",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "4092 Blow St, St. Louis, MO 63116",
+    "lat": 38.563,
+    "lon": -90.2763,
+    "osm": ["way-627457799"],
+    "website": "https://saintstephenstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "incarnate-word-chesterfield",
+    "name": "Incarnate Word",
+    "town": "Chesterfield",
+    "region": "Clayton and Chesterfield",
+    "address": "13416 Olive Blvd, Chesterfield, MO 63017",
+    "lat": 38.6802,
+    "lon": -90.497,
+    "website": "http://www.incarnate-word.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "mary-mother-of-the-church-mattese",
+    "name": "Mary, Mother of the Church",
+    "town": "Mattese",
+    "region": "Kirkwood and Mehlville",
+    "address": "5901 Kerth Rd, St. Louis, MO 63128",
+    "lat": 38.4711,
+    "lon": -90.3733,
+    "website": "http://www.marymother.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "mary-queen-of-peace-webster-groves",
+    "name": "Mary, Queen of Peace",
+    "town": "Webster Groves",
+    "region": "Kirkwood and Mehlville",
+    "address": "676 W Lockwood Ave, St. Louis, MO 63119",
+    "lat": 38.5843,
+    "lon": -90.3764,
+    "website": "http://www.mqpwg.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "most-holy-trinity-st-louis-mo",
+    "name": "Most Holy Trinity",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3519 N 14th St, St. Louis, MO 63107",
+    "lat": 38.6602,
+    "lon": -90.1987,
+    "osm": ["way-238673651"],
+    "website": "http://www.stbakhitastl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-lourdes-university-city",
+    "name": "Our Lady of Lourdes",
+    "town": "University City",
+    "region": "Clayton and Chesterfield",
+    "address": "7148 Forsyth Blvd, St. Louis, MO 63105",
+    "lat": 38.6476,
+    "lon": -90.321,
+    "osm": ["way-335079154"],
+    "website": "http://www.ucitylourdes.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-sorrows-st-louis-mo",
+    "name": "Our Lady of Sorrows",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "5020 Rhodes Ave, St. Louis, MO 63109",
+    "lat": 38.5777,
+    "lon": -90.2833,
+    "osm": ["way-378249802"],
+    "website": "http://saintlucystl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-queen-of-peace-house-springs",
+    "name": "Our Lady, Queen of Peace",
+    "town": "House Springs",
+    "region": "Festus and Arnold",
+    "address": "4696 Notre Dame Ln, House Springs, MO 63051",
+    "lat": 38.406,
+    "lon": -90.5891,
+    "website": "https://www.olqpmo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-crystal-city",
+    "name": "Sacred Heart",
+    "town": "Crystal City",
+    "region": "Festus and Arnold",
+    "address": "555 Bailey Rd, Crystal City, MO 63019",
+    "lat": 38.2194,
+    "lon": -90.388,
+    "website": "http://mygoodshepherd.com/",
+    "source": "http://mygoodshepherd.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Friday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "07:30",
+        "end": "07:45"
+      }
+    ],
+    "note": "It shares a pastor and this website with Good Shepherd in Hillsboro."
+  },
+  {
+    "id": "sacred-heart-elsberry",
+    "name": "Sacred Heart",
+    "town": "Elsberry",
+    "region": "Washington and Troy",
+    "address": "714 Lincoln St, Elsberry, MO 63343",
+    "lat": 39.1639,
+    "lon": -90.7892,
+    "osm": ["node-358084726"],
+    "website": "http://sacredheartelsberry.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-agnes-bloomsdale",
+    "name": "St. Agnes",
+    "town": "Bloomsdale",
+    "region": "Farmington and Perryville",
+    "address": "40 St. Agnes Dr, Bloomsdale, MO 63627",
+    "lat": 38.0067,
+    "lon": -90.2215,
+    "osm": ["node-358053011"],
+    "website": "https://stagnesmo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-alban-roe-wildwood",
+    "name": "St. Alban Roe",
+    "town": "Wildwood",
+    "region": "Clayton and Chesterfield",
+    "address": "2001 Shepard Rd, Wildwood, MO 63038",
+    "lat": 38.5973,
+    "lon": -90.6426,
+    "osm": ["node-2698454603"],
+    "website": "http://www.stalbanroe.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-clover-bottom",
+    "name": "St. Ann",
+    "town": "Clover Bottom",
+    "region": "Washington and Troy",
+    "address": "7851 Highway YY, Washington, MO 63090",
+    "lat": 38.5034,
+    "lon": -91.1185,
+    "osm": ["node-358084605"],
+    "website": "https://stannstgertrudeholyfamily.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anne-french-village",
+    "name": "St. Anne",
+    "town": "French Village",
+    "region": "Farmington and Perryville",
+    "address": "5443 Brickey Rd, French Village, MO 63036",
+    "lat": 37.9735,
+    "lon": -90.3892,
+    "osm": ["node-358070037"],
+    "website": "http://saintjosephchurch.org/st-anne-church",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anselm-creve-coeur",
+    "name": "St. Anselm",
+    "town": "Creve Coeur",
+    "region": "Clayton and Chesterfield",
+    "address": "530 S Mason Rd, St. Louis, MO 63141",
+    "lat": 38.6442,
+    "lon": -90.4788,
+    "osm": ["way-530715850"],
+    "website": "http://www.stanselmstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-of-padua-high-ridge",
+    "name": "St. Anthony of Padua",
+    "town": "High Ridge",
+    "region": "Festus and Arnold",
+    "address": "3009 High Ridge Blvd, High Ridge, MO 63049",
+    "lat": 38.4588,
+    "lon": -90.5365,
+    "osm": ["way-1417406817"],
+    "website": "http://www.saintanthonyhr.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-of-padua-st-louis-mo",
+    "name": "St. Anthony of Padua",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3140 Meramec St, St. Louis, MO 63118",
+    "lat": 38.5798,
+    "lon": -90.2391,
+    "osm": ["way-534330731"],
+    "website": "http://www.stanthonyofpaduastl.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-bridget-of-kildare-pacific",
+    "name": "St. Bridget of Kildare",
+    "town": "Pacific",
+    "region": "Washington and Troy",
+    "address": "111 W Union St, Pacific, MO 63069",
+    "lat": 38.4835,
+    "lon": -90.7423,
+    "osm": ["way-485156193"],
+    "website": "http://www.sbkparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-clare-of-assisi-ellisville",
+    "name": "St. Clare of Assisi",
+    "town": "Ellisville",
+    "region": "Clayton and Chesterfield",
+    "address": "15642 Clayton Rd, Ellisville, MO 63011",
+    "lat": 38.6057,
+    "lon": -90.5739,
+    "osm": ["way-544943164"],
+    "website": "http://www.saintclareofassisi.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ferdinand-florissant",
+    "name": "St. Ferdinand",
+    "town": "Florissant",
+    "region": "Florissant and Overland",
+    "address": "1765 Charbonier Rd, Florissant, MO 63031",
+    "lat": 38.8059,
+    "lon": -90.3538,
+    "website": "http://www.stferdinandstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-gabriel-the-archangel-st-louis-mo",
+    "name": "St. Gabriel the Archangel",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "6303 Nottingham Ave, St. Louis, MO 63109",
+    "lat": 38.5876,
+    "lon": -90.2995,
+    "osm": ["way-620687560"],
+    "website": "http://www.stgabrielstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-gertrude-krakow-mo",
+    "name": "St. Gertrude",
+    "town": "Krakow, MO",
+    "region": "Washington and Troy",
+    "address": "6535 Highway YY, Washington, MO 63090",
+    "lat": 38.4973,
+    "lon": -91.0499,
+    "osm": ["node-358047720"],
+    "website": "https://stannstgertrudeholyfamily.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-catawissa-mo",
+    "name": "St. James",
+    "town": "Catawissa, MO",
+    "region": "Washington and Troy",
+    "address": "1107 Summit Dr, Catawissa, MO 63015",
+    "lat": 38.4278,
+    "lon": -90.7843,
+    "osm": ["way-490682402"],
+    "website": "http://stjamescatawissa.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-the-greater-st-louis-mo",
+    "name": "St. James the Greater",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "6401 Wade Ave, St. Louis, MO 63139",
+    "lat": 38.6258,
+    "lon": -90.2938,
+    "osm": ["way-631703655"],
+    "website": "http://www.stjamesthegreater.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joachim-old-mines",
+    "name": "St. Joachim",
+    "town": "Old Mines",
+    "region": "Farmington and Perryville",
+    "address": "10120 Crest Rd, Cadet, MO 63630",
+    "lat": 38.0162,
+    "lon": -90.7568,
+    "osm": ["node-358052944"],
+    "website": "http://www.stjoachim.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joan-of-arc-st-louis-mo",
+    "name": "St. Joan of Arc",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "5800 Oleatha Ave, St. Louis, MO 63139",
+    "lat": 38.5973,
+    "lon": -90.291,
+    "website": "http://saintlucystl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-baptist-st-louis-mo",
+    "name": "St. John the Baptist",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "4200 Delor St, St. Louis, MO 63116",
+    "lat": 38.5799,
+    "lon": -90.2644,
+    "osm": ["way-627464853"],
+    "website": "http://www.saintstephenstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-beloved-disciple-imperial-mo",
+    "name": "St. John the Beloved Disciple",
+    "town": "Imperial, MO",
+    "region": "Festus and Arnold",
+    "address": "4614 Blue Springs Dr, Imperial, MO 63052",
+    "lat": 38.4142,
+    "lon": -90.492,
+    "website": "http://www.saintjohnimperial.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-croatian-st-louis-mo",
+    "name": "St. Joseph Croatian",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "2112 S 12th St, St. Louis, MO 63104",
+    "lat": 38.6073,
+    "lon": -90.2095,
+    "osm": ["way-563079988"],
+    "website": "http://www.stjosephcroatian.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-farmington-mo",
+    "name": "St. Joseph",
+    "town": "Farmington, MO",
+    "region": "Farmington and Perryville",
+    "address": "10 N Long St, Farmington, MO 63640",
+    "lat": 37.7812,
+    "lon": -90.4213,
+    "website": "https://www.stjosephfarmington.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-manchester-mo",
+    "name": "St. Joseph",
+    "town": "Manchester, MO",
+    "region": "Clayton and Chesterfield",
+    "address": "567 St. Joseph Ln, Manchester, MO 63021",
+    "lat": 38.5874,
+    "lon": -90.5178,
+    "osm": ["node-3234865384"],
+    "website": "http://www.stjoemanchester.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-josephine-bakhita-st-louis-mo",
+    "name": "St. Josephine Bakhita",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "2431 N Grand Blvd, St. Louis, MO 63106",
+    "lat": 38.6517,
+    "lon": -90.2243,
+    "osm": ["way-398191438"],
+    "website": "https://stbakhitastl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-margaret-of-scotland-st-louis-mo",
+    "name": "St. Margaret of Scotland",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3854 Flad Ave, St. Louis, MO 63110",
+    "lat": 38.6116,
+    "lon": -90.2455,
+    "osm": ["way-618376519"],
+    "website": "http://www.stmargaretstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mark-lemay",
+    "name": "St. Mark",
+    "town": "Lemay",
+    "region": "Kirkwood and Mehlville",
+    "address": "4200 Ripa Ave, St. Louis, MO 63125",
+    "lat": 38.5347,
+    "lon": -90.305,
+    "website": "http://www.stmarkstl.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martin-of-tours-lemay",
+    "name": "St. Martin of Tours",
+    "town": "Lemay",
+    "region": "Kirkwood and Mehlville",
+    "address": "610 W Ripa Ave, St. Louis, MO 63125",
+    "lat": 38.5235,
+    "lon": -90.2867,
+    "osm": ["way-634576307"],
+    "website": "https://stmartinoftours.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-magdalen-brentwood",
+    "name": "St. Mary Magdalen",
+    "town": "Brentwood",
+    "region": "Clayton and Chesterfield",
+    "address": "2618 Brentwood Blvd, St. Louis, MO 63144",
+    "lat": 38.6131,
+    "lon": -90.3489,
+    "osm": ["way-374952786"],
+    "website": "http://www.stmmchurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-of-perpetual-help-moselle",
+    "name": "St. Mary of Perpetual Help",
+    "town": "Moselle",
+    "region": "Washington and Troy",
+    "address": "1587 Highway AM, Villa Ridge, MO 63089",
+    "lat": 38.422,
+    "lon": -90.8881,
+    "osm": ["way-542610672"],
+    "website": "http://stmaryofperpetualhelp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-monica-creve-coeur",
+    "name": "St. Monica",
+    "town": "Creve Coeur",
+    "region": "Clayton and Chesterfield",
+    "address": "12136 Olive Blvd, St. Louis, MO 63141",
+    "lat": 38.672,
+    "lon": -90.4517,
+    "osm": ["way-486443062"],
+    "website": "http://www.stmonicastl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-nicholas-st-louis-mo",
+    "name": "St. Nicholas",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "701 N 18th St, St. Louis, MO 63103",
+    "lat": 38.6343,
+    "lon": -90.2048,
+    "osm": ["way-627300543"],
+    "website": "http://www.stbakhitastl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-wentzville",
+    "name": "St. Patrick",
+    "town": "Wentzville",
+    "region": "St. Charles and O’Fallon",
+    "address": "405 S Church St, Wentzville, MO 63385",
+    "lat": 38.8087,
+    "lon": -90.8553,
+    "osm": ["way-1452990862"],
+    "website": "http://www.stpatrickwentzville.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-kirkwood",
+    "name": "St. Peter",
+    "town": "Kirkwood",
+    "region": "Kirkwood and Mehlville",
+    "address": "243 W Argonne Dr, Kirkwood, MO 63122",
+    "lat": 38.5818,
+    "lon": -90.4098,
+    "osm": ["way-638625142"],
+    "website": "http://www.stpeterkirkwood.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-raphael-the-archangel-st-louis-mo",
+    "name": "St. Raphael the Archangel",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "6047 Bishops Pl, St. Louis, MO 63109",
+    "lat": 38.5761,
+    "lon": -90.3021,
+    "osm": ["way-620687634"],
+    "website": "http://www.srastl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-richard-creve-coeur",
+    "name": "St. Richard",
+    "town": "Creve Coeur",
+    "region": "Clayton and Chesterfield",
+    "address": "11223 Schuetz Rd, St. Louis, MO 63146",
+    "lat": 38.6853,
+    "lon": -90.4186,
+    "osm": ["node-358086351"],
+    "website": "http://www.strichardstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-simon-the-apostle-green-park",
+    "name": "St. Simon the Apostle",
+    "town": "Green Park",
+    "region": "Kirkwood and Mehlville",
+    "address": "11011 Mueller Rd, St. Louis, MO 63123",
+    "lat": 38.5239,
+    "lon": -90.3455,
+    "website": "http://www.stsimonchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-stephen-protomartyr-st-louis-mo",
+    "name": "St. Stephen Protomartyr",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3949 Wilmington Ave, St. Louis, MO 63116",
+    "lat": 38.5698,
+    "lon": -90.2632,
+    "osm": ["way-627433305"],
+    "website": "http://www.saintstephenstl.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-wenceslaus-st-louis-mo",
+    "name": "St. Wenceslaus",
+    "town": "St. Louis, MO",
+    "region": "St. Louis",
+    "address": "3014 Oregon Ave, St. Louis, MO 63118",
+    "lat": 38.6012,
+    "lon": -90.2293,
+    "osm": ["way-619003423"],
+    "website": "http://stwenceslaus.website/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sts-joachim-and-ann-st-charles-mo",
+    "name": "Sts. Joachim and Ann",
+    "town": "St. Charles, MO",
+    "region": "St. Charles and O’Fallon",
+    "address": "4112 McClay Rd, St. Charles, MO 63304",
+    "lat": 38.7532,
+    "lon": -90.6037,
+    "website": "http://www.stsja.org/",
+    "noTimes": "blocked"
+  }
+]

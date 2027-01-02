@@ -129,6 +129,12 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Sioux City': { lat: 42.6, lon: -95.2, miles: 90 },
     // Near Richmond; it runs from Tarkio to Chillicothe and Nevada.
     'Diocese of Kansas City-Saint Joseph': { lat: 39.3, lon: -94.1, miles: 115 },
+    // Near De Soto; it runs from Elsberry to Warrenton and Apple Creek.
+    'Archdiocese of Saint Louis': { lat: 38.4, lon: -90.6, miles: 75 },
+    // Near Columbia; it runs from Unionville to Kahoka, Steelville and Warsaw.
+    'Diocese of Jefferson City': { lat: 39.1, lon: -92.1, miles: 115 },
+    // Near Mountain Grove; it runs from Noel to Cape Girardeau and Caruthersville.
+    'Diocese of Springfield-Cape Girardeau': { lat: 37.1, lon: -92.1, miles: 160 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
@@ -146,6 +152,7 @@ const DIRECTORY_HOSTS: Partial<Record<(typeof DIOCESES)[number]['name'], string>
   'Diocese of Green Bay': 'gbdioc.org',
   'Archdiocese of Saint Paul and Minneapolis': 'archspm.org',
   'Diocese of Des Moines': 'dmdiocese.org',
+  'Diocese of Jefferson City': 'diojeffcity.org',
 }
 
 describe('data/times', () => {
