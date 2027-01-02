@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "cathedral-of-st-agnes-springfield-mo",
+    "name": "Cathedral of St. Agnes",
+    "town": "Springfield, MO",
+    "region": "Springfield, Missouri",
+    "address": "533 S Jefferson Ave, Springfield, MO 65806",
+    "lat": 37.2041,
+    "lon": -93.2903,
+    "osm": ["way-373779375"],
+    "website": "https://www.sta-cathedral.org/",
+    "source": "https://www.sta-cathedral.org/church-schedules",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false,
+        "note": "in Vietnamese and English"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "note": "Also open for confession on some weekday afternoons; its pages give different days."
+  },
+  {
+    "id": "immaculate-conception-springfield-mo",
+    "name": "Immaculate Conception",
+    "town": "Springfield, MO",
+    "region": "Springfield, Missouri",
+    "address": "3555 S Fremont Ave, Springfield, MO 65804",
+    "lat": 37.1496,
+    "lon": -93.272,
+    "website": "https://www.ic-parish.org/",
+    "source": "https://www.ic-parish.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:45",
+        "end": "17:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "19:00",
+        "end": "19:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-trinity-springfield-mo",
+    "name": "Holy Trinity",
+    "town": "Springfield, MO",
+    "region": "Springfield, Missouri",
+    "address": "2818 E Bennett St, Springfield, MO 65804",
+    "lat": 37.188,
+    "lon": -93.2376,
+    "website": "https://www.htscatholic.com/",
+    "source": "https://www.htscatholic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-elizabeth-ann-seton-springfield-mo",
+    "name": "St. Elizabeth Ann Seton",
+    "town": "Springfield, MO",
+    "region": "Springfield, Missouri",
+    "address": "2200 W Republic Rd, Springfield, MO 65807",
+    "lat": 37.1365,
+    "lon": -93.3249,
+    "osm": ["way-507613332"],
+    "website": "https://www.seaschurch.org/",
+    "source": "https://www.seaschurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "oreilly-catholic-student-center-springfield-mo",
+    "name": "O’Reilly Catholic Student Center",
+    "town": "Springfield, MO",
+    "region": "Springfield, Missouri",
+    "address": "847 S Holland Ave, Springfield, MO 65806",
+    "lat": 37.1985,
+    "lon": -93.2855,
+    "website": "https://www.ccm847.org/",
+    "source": "https://www.ccm847.org/mass-confession",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "19:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "21:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:45"
+      },
+      {
+        "day": "Sunday",
+        "start": "18:30",
+        "end": "19:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "15:00",
+        "end": "15:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "19:00",
+        "end": "20:45"
+      },
+      {
+        "day": "Friday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ],
+    "note": "Missouri State University; the schedule can change when classes are out."
+  },
+  {
+    "id": "sacred-heart-springfield-mo",
+    "name": "Sacred Heart",
+    "town": "Springfield, MO",
+    "region": "Springfield, Missouri",
+    "address": "1609 N Summit Ave, Springfield, MO 65803",
+    "lat": 37.2277,
+    "lon": -93.2842,
+    "osm": ["way-1391293312"],
+    "website": "https://sacredheartch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-springfield-mo",
+    "name": "St. Joseph",
+    "town": "Springfield, MO",
+    "region": "Springfield, Missouri",
+    "address": "1115 N Campbell Ave, Springfield, MO 65802",
+    "lat": 37.2202,
+    "lon": -93.2939,
+    "website": "https://stjosephspmo.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-nixa",
+    "name": "St. Francis of Assisi",
+    "town": "Nixa",
+    "region": "Springfield, Missouri",
+    "address": "844 S Gregg Rd, Nixa, MO 65714",
+    "lat": 37.0264,
+    "lon": -93.3179,
+    "website": "https://www.stfrancisnixa.org/",
+    "source": "https://www.stfrancisnixa.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "18:00",
+        "end": "18:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:20"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-the-worker-ozark",
+    "name": "St. Joseph the Worker",
+    "town": "Ozark",
+    "region": "Springfield, Missouri",
+    "address": "1796 N State Highway NN, Ozark, MO 65721",
+    "lat": 37.0015,
+    "lon": -93.2565,
+    "website": "https://www.sjwozark.org/",
+    "source": "https://www.sjwozark.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "08:30",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-billings",
+    "name": "St. Joseph",
+    "town": "Billings",
+    "region": "Springfield, Missouri",
+    "address": "320 NW Washington Ave, Billings, MO 65610",
+    "lat": 37.0677,
+    "lon": -93.5555,
+    "website": "https://stjosephbillings.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-trinity-marshfield-mo",
+    "name": "Holy Trinity",
+    "town": "Marshfield, MO",
+    "region": "Springfield, Missouri",
+    "address": "515 E Washington St, Marshfield, MO 65706",
+    "lat": 37.3388,
+    "lon": -92.9002,
+    "osm": ["way-1584672102"],
+    "website": "https://marshfieldcatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-the-apostle-joplin",
+    "name": "St. Peter the Apostle",
+    "town": "Joplin",
+    "region": "Joplin and Neosho",
+    "address": "812 S Pearl Ave, Joplin, MO 64801",
+    "lat": 37.0827,
+    "lon": -94.5173,
+    "osm": ["way-1355513998"],
+    "website": "https://saintpetertheapostlejoplin.com/",
+    "source": "https://saintpetertheapostlejoplin.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:30",
+        "end": "18:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-joplin",
+    "name": "St. Mary",
+    "town": "Joplin",
+    "region": "Joplin and Neosho",
+    "address": "3035 S Central City Rd, Joplin, MO 64804",
+    "lat": 37.0587,
+    "lon": -94.5843,
+    "website": "https://stmaryschurchjoplin.com/",
+    "source": "https://stmaryschurchjoplin.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-webb-city",
+    "name": "Sacred Heart",
+    "town": "Webb City",
+    "region": "Joplin and Neosho",
+    "address": "909 N Madison St, Webb City, MO 64870",
+    "lat": 37.1563,
+    "lon": -94.4741,
+    "website": "https://www.sacredheartwebbcity.org/",
+    "source": "https://www.sacredheartwebbcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Friday",
+        "start": "08:00",
+        "end": "08:25"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:45"
+      }
+    ]
+  },
+  {
+    "id": "st-ann-carthage-mo",
+    "name": "St. Ann",
+    "town": "Carthage, MO",
+    "region": "Joplin and Neosho",
+    "address": "908 Clinton St, Carthage, MO 64836",
+    "lat": 37.1711,
+    "lon": -94.3072,
+    "osm": ["way-437235913"],
+    "website": "https://www.stannscarthage.org/",
+    "source": "https://www.stannscarthage.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "17:00",
+        "end": "17:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "st-canera-neosho-mo",
+    "name": "St. Canera",
+    "town": "Neosho, MO",
+    "region": "Joplin and Neosho",
+    "address": "507 S Wood St, Neosho, MO 64850",
+    "lat": 36.8643,
+    "lon": -94.3687,
+    "website": "https://www.canera.org/",
+    "source": "https://www.canera.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "end": "07:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ],
+    "note": "For weekday Masses, see its website."
+  },
+  {
+    "id": "nativity-of-our-lord-noel",
+    "name": "Nativity of Our Lord",
+    "town": "Noel",
+    "region": "Joplin and Neosho",
+    "address": "227 Sulphur St, Noel, MO 64854",
+    "lat": 36.5434,
+    "lon": -94.4853,
+    "website": "https://dioscg.org/about/find-a-church/nativity-of-our-lord-mission-church-noel-mo/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-seneca-mo",
+    "name": "St. Mary",
+    "town": "Seneca, MO",
+    "region": "Joplin and Neosho",
+    "address": "1205 Wyandotte St, Seneca, MO 64865",
+    "lat": 36.8434,
+    "lon": -94.6071,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-agnes-sarcoxie",
+    "name": "St. Agnes",
+    "town": "Sarcoxie",
+    "region": "Joplin and Neosho",
+    "address": "26952 Cherry Rd, Sarcoxie, MO 64862",
+    "lat": 37.0069,
+    "lon": -94.1537,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-lamar",
+    "name": "St. Mary",
+    "town": "Lamar",
+    "region": "Joplin and Neosho",
+    "address": "200 E 17th St, Lamar, MO 64759",
+    "lat": 37.4884,
+    "lon": -94.2781,
+    "website": "https://www.stmaryslamar.com/",
+    "source": "https://www.stmaryslamar.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-greenfield-mo",
+    "name": "St. Patrick",
+    "town": "Greenfield, MO",
+    "region": "Joplin and Neosho",
+    "address": "51 Highway H North, Greenfield, MO 65661",
+    "lat": 37.4339,
+    "lon": -93.8369,
+    "website": "https://dioscg.org/about/find-a-church/st-patrick-mission-church-greenfield-mo/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-lawrence-monett",
+    "name": "St. Lawrence",
+    "town": "Monett",
+    "region": "Monett and Branson",
+    "address": "405 7th St, Monett, MO 65708",
+    "lat": 36.9238,
+    "lon": -93.9205,
+    "website": "https://stlawrencemonett.com/",
+    "source": "https://stlawrencemonett.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-pierce-city",
+    "name": "St. Mary",
+    "town": "Pierce City",
+    "region": "Monett and Branson",
+    "address": "200 Front St, Pierce City, MO 65723",
+    "lat": 36.9437,
+    "lon": -93.9999,
+    "website": "https://stmaryspcmo.com/",
+    "source": "https://stmaryspcmo.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before Mass except on Sunday."
+  },
+  {
+    "id": "sacred-heart-verona-mo",
+    "name": "Sacred Heart",
+    "town": "Verona, MO",
+    "region": "Monett and Branson",
+    "address": "212 N 2nd St, Verona, MO 65769",
+    "lat": 36.9654,
+    "lon": -93.795,
+    "website": "https://sacredheartverona.org/",
+    "source": "https://sacredheartverona.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15"
+      }
+    ],
+    "confessionSource": "https://sacredheartverona.org/penance"
+  },
+  {
+    "id": "holy-trinity-aurora-mo",
+    "name": "Holy Trinity",
+    "town": "Aurora, MO",
+    "region": "Monett and Branson",
+    "address": "22383 Lawrence 1180, Aurora, MO 65605",
+    "lat": 36.95,
+    "lon": -93.737,
+    "website": "https://dioscg.org/?p=61485",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-susanne-mount-vernon-mo",
+    "name": "St. Susanne",
+    "town": "Mount Vernon, MO",
+    "region": "Monett and Branson",
+    "address": "720 W Sloan St, Mount Vernon, MO 65712",
+    "lat": 37.098,
+    "lon": -93.8281,
+    "website": "https://stsusannemountvernonmo.org/",
+    "source": "https://stsusannemountvernonmo.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before and after the weekday and Saturday Masses, and at 6 PM on Friday."
+  },
+  {
+    "id": "st-edward-cassville-mo",
+    "name": "St. Edward",
+    "town": "Cassville, MO",
+    "region": "Monett and Branson",
+    "address": "107 W 17th St, Cassville, MO 65625",
+    "lat": 36.6881,
+    "lon": -93.8645,
+    "website": "https://stedwardcatholicchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-shell-knob",
+    "name": "Holy Family",
+    "town": "Shell Knob",
+    "region": "Monett and Branson",
+    "address": "24036 Farm Road 1255, Shell Knob, MO 65747",
+    "lat": 36.5858,
+    "lon": -93.5898,
+    "website": "https://holyfamilyskmo.org/",
+    "source": "https://holyfamilyskmo.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "note": "Memorial Day to Labor Day"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-lake-branson",
+    "name": "Our Lady of the Lake",
+    "town": "Branson",
+    "region": "Monett and Branson",
+    "address": "203 Vaughn Dr, Branson, MO 65616",
+    "lat": 36.6422,
+    "lon": -93.2322,
+    "osm": ["way-1559932136"],
+    "website": "https://www.ollbranson.com/",
+    "source": "https://www.ollbranson.com/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-cove-kimberling-city",
+    "name": "Our Lady of the Cove",
+    "town": "Kimberling City",
+    "region": "Monett and Branson",
+    "address": "20 Kimberling Blvd, Kimberling City, MO 65686",
+    "lat": 36.6337,
+    "lon": -93.421,
+    "website": "https://www.ourladyofthecove.org/",
+    "source": "https://www.ourladyofthecove.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-ozarks-forsyth",
+    "name": "Our Lady of the Ozarks",
+    "town": "Forsyth",
+    "region": "Monett and Branson",
+    "address": "951 Swan Valley Dr, Forsyth, MO 65653",
+    "lat": 36.6952,
+    "lon": -93.113,
+    "website": "https://www.ourladyoftheozarks.com/",
+    "source": "https://www.ourladyoftheozarks.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      }
+    ],
+    "confessionNote": "Also after the 9 AM Mass on Wednesday."
+  },
+  {
+    "id": "st-francis-de-sales-lebanon-mo",
+    "name": "St. Francis de Sales",
+    "town": "Lebanon, MO",
+    "region": "Lebanon and Bolivar",
+    "address": "345 Grand Ave, Lebanon, MO 65536",
+    "lat": 37.6814,
+    "lon": -92.6758,
+    "website": "https://www.sfslebanon.org/",
+    "source": "https://www.sfslebanon.org/sacraments",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-conway",
+    "name": "Sacred Heart",
+    "town": "Conway",
+    "region": "Lebanon and Bolivar",
+    "address": "308 Spruce St, Conway, MO 65632",
+    "lat": 37.4982,
+    "lon": -92.8222,
+    "osm": ["node-11704952654"],
+    "website": "https://dioscg.org/?p=62114",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-william-buffalo-mo",
+    "name": "St. William",
+    "town": "Buffalo, MO",
+    "region": "Lebanon and Bolivar",
+    "address": "404 S Locust St, Buffalo, MO 65622",
+    "lat": 37.6415,
+    "lon": -93.0947,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-bolivar-mo",
+    "name": "Sacred Heart",
+    "town": "Bolivar, MO",
+    "region": "Lebanon and Bolivar",
+    "address": "1405 W Fair Play St, Bolivar, MO 65613",
+    "lat": 37.6131,
+    "lon": -93.4264,
+    "osm": ["way-1235966943"],
+    "website": "https://sacredheartbolivar.org/",
+    "source": "https://sacredheartbolivar.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false,
+        "note": "except the first Friday"
+      },
+      {
+        "day": "Friday",
+        "time": "18:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "18:15",
+        "end": "18:45",
+        "note": "2nd and 3rd of the month"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-catherine-of-siena-humansville",
+    "name": "St. Catherine of Siena",
+    "town": "Humansville",
+    "region": "Lebanon and Bolivar",
+    "address": "100 N Jefferson St, Humansville, MO 65674",
+    "lat": 37.7971,
+    "lon": -93.5757,
+    "website": "https://dioscg.org/?p=62171",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-elizabeth-of-hungary-el-dorado-springs",
+    "name": "St. Elizabeth of Hungary",
+    "town": "El Dorado Springs",
+    "region": "Lebanon and Bolivar",
+    "address": "609 S Main St, El Dorado Springs, MO 64744",
+    "lat": 37.8718,
+    "lon": -94.0218,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-peter-the-apostle-stockton-mo",
+    "name": "St. Peter the Apostle",
+    "town": "Stockton, MO",
+    "region": "Lebanon and Bolivar",
+    "address": "222 N Highway J, Stockton, MO 65785",
+    "lat": 37.7005,
+    "lon": -93.7857,
+    "website": "https://dioscg.org/about/find-a-church/st-peter-apostle-mission-church-stockton-mo/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-salem-mo",
+    "name": "Sacred Heart",
+    "town": "Salem, MO",
+    "region": "Salem and West Plains",
+    "address": "602 W Butler St, Salem, MO 65560",
+    "lat": 37.6425,
+    "lon": -91.5408,
+    "osm": ["way-597156089"],
+    "website": "https://sacredheartsalem.com/",
+    "source": "https://sacredheartsalem.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:20",
+        "end": "08:50"
+      },
+      {
+        "day": "Wednesday",
+        "start": "16:45",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:45",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "christ-the-king-bunker",
+    "name": "Christ the King",
+    "town": "Bunker",
+    "region": "Salem and West Plains",
+    "address": "16215 Highway 72, Bunker, MO 63629",
+    "lat": 37.4464,
+    "lon": -91.1996,
+    "website": "https://sacredheartsalem.com/",
+    "source": "https://sacredheartsalem.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Thursday",
+        "start": "16:45",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mark-houston-mo",
+    "name": "St. Mark",
+    "town": "Houston, MO",
+    "region": "Salem and West Plains",
+    "address": "117 E South Oak Crest Dr, Houston, MO 65483",
+    "lat": 37.3197,
+    "lon": -91.957,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-licking",
+    "name": "St. John the Baptist",
+    "town": "Licking",
+    "region": "Salem and West Plains",
+    "address": "222 W State Highway 32, Licking, MO 65542",
+    "lat": 37.4992,
+    "lon": -91.8516,
+    "website": "https://dioscg.org/about/find-a-church/st-john-the-baptist-mission-church-licking-mo/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-mountain-grove",
+    "name": "Sacred Heart",
+    "town": "Mountain Grove",
+    "region": "Salem and West Plains",
+    "address": "302 E State St, Mountain Grove, MO 65711",
+    "lat": 37.1306,
+    "lon": -92.2606,
+    "osm": ["way-1424258424"],
+    "website": "https://dioscg.org/?p=62382",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-michael-cabool",
+    "name": "St. Michael",
+    "town": "Cabool",
+    "region": "Salem and West Plains",
+    "address": "525 Pine St, Cabool, MO 65689",
+    "lat": 37.1234,
+    "lon": -92.1029,
+    "osm": ["way-1384732977"],
+    "website": "https://dioscg.org/?p=61964",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-heart-of-mary-mansfield-mo",
+    "name": "Immaculate Heart of Mary",
+    "town": "Mansfield, MO",
+    "region": "Salem and West Plains",
+    "address": "354 N Roote Ave, Mansfield, MO 65704",
+    "lat": 37.1077,
+    "lon": -92.5754,
+    "website": "https://dioscg.org/?p=62311",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-leo-the-great-ava",
+    "name": "St. Leo the Great",
+    "town": "Ava",
+    "region": "Salem and West Plains",
+    "address": "1798 County Road 201, Ava, MO 65608",
+    "lat": 36.9711,
+    "lon": -92.6581,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-william-gainesville",
+    "name": "St. William",
+    "town": "Gainesville",
+    "region": "Salem and West Plains",
+    "address": "Highway 166, Gainesville, MO 65655",
+    "lat": 36.5997,
+    "lon": -92.4428,
+    "website": "https://dioscg.org/?p=62122",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "assumption-abbey-ava",
+    "name": "Assumption Abbey",
+    "town": "Ava",
+    "region": "Salem and West Plains",
+    "address": "2860 State Highway OO, Ava, MO 65608",
+    "lat": 36.8403,
+    "lon": -92.4671,
+    "osm": ["node-358023207"],
+    "website": "https://www.assumptionabbey.org/",
+    "source": "https://www.assumptionabbey.org/the-hours-of-the-office",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "06:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "note": "A Trappist monastery; Mass is celebrated with Lauds."
+  },
+  {
+    "id": "st-mary-west-plains",
+    "name": "St. Mary",
+    "town": "West Plains",
+    "region": "Salem and West Plains",
+    "address": "1551 Bill Virdon Blvd, West Plains, MO 65775",
+    "lat": 36.7187,
+    "lon": -91.8341,
+    "osm": ["way-522180464"],
+    "website": "https://dioscg.org/?p=62862",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-white-church",
+    "name": "St. Joseph",
+    "town": "White Church",
+    "region": "Salem and West Plains",
+    "address": "7187 County Road 1940, Pomona, MO 65789",
+    "lat": 36.8506,
+    "lon": -91.7865,
+    "website": "https://dioscg.org/?p=62870",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-willow-springs-mo",
+    "name": "Sacred Heart",
+    "town": "Willow Springs, MO",
+    "region": "Salem and West Plains",
+    "address": "1050 W Business Highway 60-63, Willow Springs, MO 65793",
+    "lat": 37.0034,
+    "lon": -91.9773,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-vianney-mountain-view",
+    "name": "St. John Vianney",
+    "town": "Mountain View",
+    "region": "Salem and West Plains",
+    "address": "808 State Route Y, Mountain View, MO 65548",
+    "lat": 37.0199,
+    "lon": -91.725,
+    "website": "https://dioscg.org/about/find-a-church/st-john-vianney-parish-mountain-view-mo/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-sylvester-eminence-mo",
+    "name": "St. Sylvester",
+    "town": "Eminence, MO",
+    "region": "Salem and West Plains",
+    "address": "Highway 19, Eminence, MO 65466",
+    "lat": 37.1317,
+    "lon": -91.3554,
+    "website": "https://dioscg.org/?p=62083",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-thayer",
+    "name": "Sacred Heart",
+    "town": "Thayer",
+    "region": "Salem and West Plains",
+    "address": "3612 Best Cir, Thayer, MO 65791",
+    "lat": 36.5267,
+    "lon": -91.5524,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "cathedral-of-st-mary-of-the-annunciation-cape-girardeau",
+    "name": "Cathedral of St. Mary of the Annunciation",
+    "town": "Cape Girardeau",
+    "region": "Cape Girardeau and Jackson",
+    "address": "615 William St, Cape Girardeau, MO 63703",
+    "lat": 37.3008,
+    "lon": -89.5271,
+    "osm": ["way-1318932793"],
+    "website": "https://www.stmarycathedral.net/",
+    "source": "https://www.stmarycathedral.net/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:15",
+        "end": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "14:30",
+        "end": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "old-st-vincent-cape-girardeau",
+    "name": "Old St. Vincent",
+    "town": "Cape Girardeau",
+    "region": "Cape Girardeau and Jackson",
+    "address": "131 S Main St, Cape Girardeau, MO 63703",
+    "lat": 37.3008,
+    "lon": -89.5196,
+    "osm": ["way-1084143309"],
+    "website": "https://oldstvincents.org/",
+    "source": "https://oldstvincents.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-henry-newman-center-cape-girardeau",
+    "name": "St. John Henry Newman Center",
+    "town": "Cape Girardeau",
+    "region": "Cape Girardeau and Jackson",
+    "address": "512 N Pacific St, Cape Girardeau, MO 63701",
+    "lat": 37.3122,
+    "lon": -89.5285,
+    "osm": ["way-631642121"],
+    "website": "https://www.semocatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "immaculate-conception-jackson-mo",
+    "name": "Immaculate Conception",
+    "town": "Jackson, MO",
+    "region": "Cape Girardeau and Jackson",
+    "address": "208 S Hope St, Jackson, MO 63755",
+    "lat": 37.3813,
+    "lon": -89.6666,
+    "website": "https://www.icjacksonmo.com/",
+    "source": "https://www.icjacksonmo.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:45",
+        "end": "18:15"
+      },
+      {
+        "day": "Friday",
+        "start": "07:00",
+        "end": "07:30",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-john-leopold-mo",
+    "name": "St. John",
+    "town": "Leopold, MO",
+    "region": "Cape Girardeau and Jackson",
+    "address": "103 Main St, Leopold, MO 63760",
+    "lat": 37.2576,
+    "lon": -89.926,
+    "osm": ["way-1315750616"],
+    "website": "https://stjohnchurchleopold.com/",
+    "source": "https://stjohnchurchleopold.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "07:20",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:20",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:20",
+        "end": "07:50"
+      },
+      {
+        "day": "Sunday",
+        "start": "09:30",
+        "end": "09:50"
+      },
+      {
+        "day": "Monday",
+        "start": "06:45",
+        "end": "07:15"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:05",
+        "end": "08:25"
+      },
+      {
+        "day": "Friday",
+        "start": "06:45",
+        "end": "07:15"
+      }
+    ]
+  },
+  {
+    "id": "st-anthony-glennon",
+    "name": "St. Anthony",
+    "town": "Glennon",
+    "region": "Cape Girardeau and Jackson",
+    "address": "Highway AB and County Road T, Glennon, MO 63760",
+    "lat": 37.1889,
+    "lon": -89.9184,
+    "website": "https://stjohnchurchleopold.com/",
+    "source": "https://stjohnchurchleopold.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "17:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-kelso",
+    "name": "St. Augustine",
+    "town": "Kelso",
+    "region": "Cape Girardeau and Jackson",
+    "address": "211 S Messmer St, Kelso, MO 63758",
+    "lat": 37.1885,
+    "lon": -89.5509,
+    "website": "https://staugustinekelso.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-scott-city",
+    "name": "St. Joseph",
+    "town": "Scott City",
+    "region": "Cape Girardeau and Jackson",
+    "address": "604 Sycamore St, Scott City, MO 63780",
+    "lat": 37.2245,
+    "lon": -89.5111,
+    "osm": ["node-5001884319"],
+    "website": "https://stjosephsc.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ambrose-chaffee",
+    "name": "St. Ambrose",
+    "town": "Chaffee",
+    "region": "Cape Girardeau and Jackson",
+    "address": "418 S 3rd St, Chaffee, MO 63740",
+    "lat": 37.1782,
+    "lon": -89.661,
+    "website": "https://www.stambrosechaffee.com/",
+    "source": "https://www.stambrosechaffee.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "guardian-angel-oran",
+    "name": "Guardian Angel",
+    "town": "Oran",
+    "region": "Cape Girardeau and Jackson",
+    "address": "604 Church St, Oran, MO 63771",
+    "lat": 37.0911,
+    "lon": -89.6528,
+    "osm": ["way-1201745769"],
+    "website": "https://guardianangel.eduk12.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-denis-benton-mo",
+    "name": "St. Denis",
+    "town": "Benton, MO",
+    "region": "Cape Girardeau and Jackson",
+    "address": "135 N Winchester St, Benton, MO 63736",
+    "lat": 37.0994,
+    "lon": -89.5626,
+    "website": "https://stdenisbenton.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lawrence-new-hamburg",
+    "name": "St. Lawrence",
+    "town": "New Hamburg",
+    "region": "Cape Girardeau and Jackson",
+    "address": "1001 State Highway A, Benton, MO 63736",
+    "lat": 37.1272,
+    "lon": -89.5935,
+    "website": "https://stlnh.org/",
+    "source": "https://stlnh.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-advance",
+    "name": "St. Joseph",
+    "town": "Advance",
+    "region": "Cape Girardeau and Jackson",
+    "address": "33921 State Highway 91, Advance, MO 63730",
+    "lat": 37.1045,
+    "lon": -89.9106,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-michael-the-archangel-fredericktown-mo",
+    "name": "St. Michael the Archangel",
+    "town": "Fredericktown, MO",
+    "region": "Cape Girardeau and Jackson",
+    "address": "304 W Main St, Fredericktown, MO 63645",
+    "lat": 37.5598,
+    "lon": -90.2977,
+    "website": "https://stmichaelfredericktown.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "ste-marie-du-lac-ironton-mo",
+    "name": "Ste. Marie du Lac",
+    "town": "Ironton, MO",
+    "region": "Cape Girardeau and Jackson",
+    "address": "350 S Main St, Ironton, MO 63650",
+    "lat": 37.5959,
+    "lon": -90.6291,
+    "osm": ["node-4709190085"],
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-francis-xavier-sikeston",
+    "name": "St. Francis Xavier",
+    "town": "Sikeston",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "245 W Front St, Sikeston, MO 63801",
+    "lat": 36.8762,
+    "lon": -89.5914,
+    "website": "https://stfxsikeston.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-henry-charleston-mo",
+    "name": "St. Henry",
+    "town": "Charleston, MO",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "304 E Court St, Charleston, MO 63834",
+    "lat": 36.9242,
+    "lon": -89.3476,
+    "osm": ["way-1464396909"],
+    "website": "https://sthenrychurch.org/",
+    "source": "https://sthenrychurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-new-madrid",
+    "name": "Immaculate Conception",
+    "town": "New Madrid",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "605 Davis St, New Madrid, MO 63869",
+    "lat": 36.5875,
+    "lon": -89.5286,
+    "website": "https://icnewmadrid.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-eustachius-portageville",
+    "name": "St. Eustachius",
+    "town": "Portageville",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "200 W 4th St, Portageville, MO 63873",
+    "lat": 36.4275,
+    "lon": -89.7036,
+    "website": "https://steustachiusparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-cecilia-kennett",
+    "name": "St. Cecilia",
+    "town": "Kennett",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "1226 College Ave, Kennett, MO 63857",
+    "lat": 36.2508,
+    "lon": -90.0553,
+    "osm": ["node-5965248872"],
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-caruthersville",
+    "name": "Sacred Heart",
+    "town": "Caruthersville",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "605 Ward Ave, Caruthersville, MO 63830",
+    "lat": 36.1895,
+    "lon": -89.6562,
+    "osm": ["way-1435383309"],
+    "website": "https://sacredheart-semo.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "sacred-heart-dexter-mo",
+    "name": "Sacred Heart",
+    "town": "Dexter, MO",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "115 E Market St, Dexter, MO 63841",
+    "lat": 36.7966,
+    "lon": -89.956,
+    "osm": ["node-11704969249"],
+    "website": "https://shdexter.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-ann-malden-mo",
+    "name": "St. Ann",
+    "town": "Malden, MO",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "304 N Douglass St, Malden, MO 63863",
+    "lat": 36.5609,
+    "lon": -89.9706,
+    "website": "https://dioscg.org/?p=62303",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-teresa-glennonville",
+    "name": "St. Teresa",
+    "town": "Glennonville",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "40694 State Highway JJ, Campbell, MO 63933",
+    "lat": 36.5809,
+    "lon": -90.1557,
+    "website": "https://dioscg.org/about/find-a-church",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-poplar-bluff",
+    "name": "Sacred Heart",
+    "town": "Poplar Bluff",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "123 N 8th St, Poplar Bluff, MO 63901",
+    "lat": 36.7577,
+    "lon": -90.4001,
+    "website": "https://sacredheartpb.com/",
+    "source": "https://sacredheartpb.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "13:00",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-benedict-doniphan",
+    "name": "St. Benedict",
+    "town": "Doniphan",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "306 Kegler St, Doniphan, MO 63935",
+    "lat": 36.6191,
+    "lon": -90.8187,
+    "website": "https://www.stbenedictdoniphan.com/",
+    "source": "https://www.stbenedictdoniphan.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:30"
+      }
+    ]
+  },
+  {
+    "id": "st-catherine-of-siena-piedmont",
+    "name": "St. Catherine of Siena",
+    "town": "Piedmont",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "109 Piedmont Ave, Piedmont, MO 63957",
+    "lat": 37.1658,
+    "lon": -90.6864,
+    "osm": ["way-1391457148"],
+    "website": "https://www.stcatherineofsiena.us/",
+    "source": "https://www.stcatherineofsiena.us/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "note": "May–September"
+      }
+    ],
+    "confessions": [],
+    "note": "For weekday Masses, see its bulletin.",
+    "confessionNote": "30 minutes before each Mass."
+  },
+  {
+    "id": "st-george-van-buren-mo",
+    "name": "St. George",
+    "town": "Van Buren, MO",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "205 Ash St, Van Buren, MO 63965",
+    "lat": 36.9955,
+    "lon": -91.0155,
+    "website": "https://www.stcatherineofsiena.us/",
+    "source": "https://www.stcatherineofsiena.us/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before each Mass."
+  },
+  {
+    "id": "our-lady-of-sorrows-williamsville",
+    "name": "Our Lady of Sorrows",
+    "town": "Williamsville",
+    "region": "Sikeston and Poplar Bluff",
+    "address": "Highway 49 and Highway A, Williamsville, MO 63967",
+    "lat": 36.9712,
+    "lon": -90.5496,
+    "website": "https://www.stcatherineofsiena.us/",
+    "source": "https://www.stcatherineofsiena.us/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before each Mass."
+  }
+]

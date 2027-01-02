@@ -982,15 +982,37 @@ test('shows Iowa, apart from Dubuque', async ({ page }) => {
   expect(violations.map((v) => v.id)).toEqual([])
 })
 
-test('shows Kansas City and northwest Missouri', async ({ page }) => {
+test('shows Missouri', async ({ page }) => {
   await openState(page, 'missouri')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
-  await expect(region.locator('optgroup')).toHaveCount(1)
+  await expect(region.locator('optgroup')).toHaveCount(4)
   for (const [name, count] of [
     ['Kansas City, Missouri', 28],
     ['Lee’s Summit and Clinton', 9],
     ['St. Joseph and Chillicothe', 15],
+    ['St. Louis', 16],
+    ['Florissant and Overland', 6],
+    ['Clayton and Chesterfield', 10],
+    ['Kirkwood and Mehlville', 13],
+    ['St. Charles and O’Fallon', 14],
+    ['Washington and Troy', 12],
+    ['Festus and Arnold', 6],
+    ['Farmington and Perryville', 8],
+    ['Jefferson City', 13],
+    ['Hermann and Westphalia', 16],
+    ['Lake of the Ozarks', 12],
+    ['Rolla and St. Robert', 11],
+    ['Columbia and Mexico', 13],
+    ['Sedalia and Marshall', 11],
+    ['Hannibal and Kirksville', 24],
+    ['Springfield, Missouri', 7],
+    ['Joplin and Neosho', 6],
+    ['Monett and Branson', 8],
+    ['Lebanon and Bolivar', 2],
+    ['Salem and West Plains', 3],
+    ['Cape Girardeau and Jackson', 7],
+    ['Sikeston and Poplar Bluff', 6],
   ] as const) {
     await region.selectOption(name)
     await expect(status).toContainText(`at ${count} church`)

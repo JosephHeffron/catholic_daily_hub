@@ -1,0 +1,3867 @@
+[
+  {
+    "id": "cathedral-of-st-joseph-jefferson-city",
+    "name": "Cathedral of St. Joseph",
+    "town": "Jefferson City",
+    "region": "Jefferson City",
+    "address": "2305 W Main St, Jefferson City, MO 65109",
+    "lat": 38.5917,
+    "lon": -92.2104,
+    "osm": ["way-1318930798"],
+    "website": "https://cathedral.diojeffcity.org/",
+    "source": "https://cathedral.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "06:00",
+        "end": "06:20"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "17:45"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-jefferson-city",
+    "name": "Immaculate Conception",
+    "town": "Jefferson City",
+    "region": "Jefferson City",
+    "address": "1206 E McCarty St, Jefferson City, MO 65101",
+    "lat": 38.5654,
+    "lon": -92.159,
+    "website": "https://icjeffcity.diojeffcity.org/",
+    "source": "https://icjeffcity.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "13:00",
+        "end": "14:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-jefferson-city",
+    "name": "St. Peter",
+    "town": "Jefferson City",
+    "region": "Jefferson City",
+    "address": "216 Broadway St, Jefferson City, MO 65101",
+    "lat": 38.5795,
+    "lon": -92.1749,
+    "osm": ["way-442672157"],
+    "website": "https://www.saintpeterjc.org/",
+    "source": "https://www.saintpeterjc.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "12:03",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:03",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:03",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:03",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:03",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "11:15",
+        "end": "11:45",
+        "note": "in Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Friday",
+        "start": "11:00",
+        "end": "11:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-holts-summit",
+    "name": "St. Andrew",
+    "town": "Holts Summit",
+    "region": "Jefferson City",
+    "address": "400 St. Andrew Dr, Holts Summit, MO 65043",
+    "lat": 38.6364,
+    "lon": -92.1088,
+    "website": "https://standrew.diojeffcity.org/",
+    "source": "https://standrew.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-francis-xavier-taos",
+    "name": "St. Francis Xavier",
+    "town": "Taos",
+    "region": "Jefferson City",
+    "address": "7319 Route M, Jefferson City, MO 65101",
+    "lat": 38.5078,
+    "lon": -92.0692,
+    "website": "https://sfxtaos.com/",
+    "source": "https://sfxtaos.com/home-church",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-stanislaus-wardsville",
+    "name": "St. Stanislaus",
+    "town": "Wardsville",
+    "region": "Jefferson City",
+    "address": "6418 Route W, Wardsville, MO 65101",
+    "lat": 38.4882,
+    "lon": -92.1756,
+    "website": "https://stmargaret.diojeffcity.org/",
+    "source": "https://stmargaret.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "st-margaret-of-antioch-osage-bend",
+    "name": "St. Margaret of Antioch",
+    "town": "Osage Bend",
+    "region": "Jefferson City",
+    "address": "12025 Route W, Jefferson City, MO 65101",
+    "lat": 38.407,
+    "lon": -92.1424,
+    "website": "https://stmargaret.diojeffcity.org/",
+    "source": "https://stmargaret.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "last Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "08:00",
+        "end": "08:50",
+        "note": "last Saturday"
+      }
+    ]
+  },
+  {
+    "id": "st-martin-st-martins",
+    "name": "St. Martin",
+    "town": "St. Martins",
+    "region": "Jefferson City",
+    "address": "7148 St. Martins Blvd, Jefferson City, MO 65109",
+    "lat": 38.5928,
+    "lon": -92.3349,
+    "website": "https://stmartin.diojeffcity.org/",
+    "source": "https://stmartin.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:15"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:20"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-russellville-mo",
+    "name": "St. Michael",
+    "town": "Russellville, MO",
+    "region": "Jefferson City",
+    "address": "5214 N Hatler St, Russellville, MO 65074",
+    "lat": 38.5113,
+    "lon": -92.4421,
+    "website": "https://stmichael.diojeffcity.org/",
+    "source": "https://stmichael.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Friday after the 9 AM Mass, or by appointment."
+  },
+  {
+    "id": "annunciation-california-mo",
+    "name": "Annunciation",
+    "town": "California, MO",
+    "region": "Jefferson City",
+    "address": "310 S Mill St, California, MO 65018",
+    "lat": 38.6309,
+    "lon": -92.5709,
+    "website": "https://annunciation.diojeffcity.org/",
+    "source": "https://annunciation.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-tipton-mo",
+    "name": "St. Andrew",
+    "town": "Tipton, MO",
+    "region": "Jefferson City",
+    "address": "106 W Cooper St, Tipton, MO 65081",
+    "lat": 38.6539,
+    "lon": -92.7804,
+    "osm": ["way-709386794"],
+    "website": "https://standrewtipton.diojeffcity.org/",
+    "source": "https://standrewtipton.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "18:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-the-apostle-st-thomas-mo",
+    "name": "St. Thomas the Apostle",
+    "town": "St. Thomas, MO",
+    "region": "Jefferson City",
+    "address": "14814 Route B, St. Thomas, MO 65076",
+    "lat": 38.3682,
+    "lon": -92.2165,
+    "website": "https://www.stthomasapostle.net/",
+    "source": "https://www.stthomasapostle.net/weekly-mass-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-cecilia-meta",
+    "name": "St. Cecilia",
+    "town": "Meta",
+    "region": "Jefferson City",
+    "address": "109 E 6th St, Meta, MO 65058",
+    "lat": 38.3146,
+    "lon": -92.1668,
+    "website": "https://www.stceciliameta.net/",
+    "source": "https://www.stceciliameta.net/weekly-schedule.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:00",
+        "end": "07:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "17:00",
+        "end": "18:15"
+      }
+    ]
+  },
+  {
+    "id": "st-george-hermann",
+    "name": "St. George",
+    "town": "Hermann",
+    "region": "Hermann and Westphalia",
+    "address": "128 W 4th St, Hermann, MO 65041",
+    "lat": 38.7043,
+    "lon": -91.4386,
+    "website": "https://stghermann.diojeffcity.org/",
+    "source": "https://stghermann.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "church-of-the-risen-savior-rhineland",
+    "name": "Church of the Risen Savior",
+    "town": "Rhineland",
+    "region": "Hermann and Westphalia",
+    "address": "605 Bluff St, Rhineland, MO 65069",
+    "lat": 38.7178,
+    "lon": -91.5234,
+    "website": "https://risensavior.diojeffcity.org/",
+    "source": "https://risensavior.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Mass, or by appointment."
+  },
+  {
+    "id": "st-joseph-westphalia-mo",
+    "name": "St. Joseph",
+    "town": "Westphalia, MO",
+    "region": "Hermann and Westphalia",
+    "address": "125 E Main St, Westphalia, MO 65085",
+    "lat": 38.4405,
+    "lon": -91.9964,
+    "osm": ["way-507437120"],
+    "website": "https://stjosephwestphalia.org/",
+    "source": "https://stjosephwestphalia.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday of odd months"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "06:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "07:00",
+        "note": "first Saturday of odd months"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionNote": "Also after the 10 AM Mass on Sunday and the 8 AM Mass on Friday."
+  },
+  {
+    "id": "st-anthony-of-padua-folk",
+    "name": "St. Anthony of Padua",
+    "town": "Folk",
+    "region": "Hermann and Westphalia",
+    "address": "255 Highway EE, Westphalia, MO 65085",
+    "lat": 38.4228,
+    "lon": -92.101,
+    "website": "https://stjosephwestphalia.org/",
+    "source": "https://stjosephwestphalia.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-george-linn",
+    "name": "St. George",
+    "town": "Linn",
+    "region": "Hermann and Westphalia",
+    "address": "613 E Main St, Linn, MO 65051",
+    "lat": 38.4875,
+    "lon": -91.8543,
+    "osm": ["node-358057741"],
+    "website": "https://stgeorgelinn.diojeffcity.org/",
+    "source": "https://stgeorgelinn.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday of even months"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "On the first Tuesday of the month the evening Mass is at 6:30 PM."
+  },
+  {
+    "id": "immaculate-conception-loose-creek",
+    "name": "Immaculate Conception",
+    "town": "Loose Creek",
+    "region": "Hermann and Westphalia",
+    "address": "121 County Road 402, Loose Creek, MO 65054",
+    "lat": 38.5095,
+    "lon": -91.9489,
+    "website": "https://icloosecreek.diojeffcity.org/",
+    "source": "https://icloosecreek.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:15",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-louis-of-france-bonnots-mill",
+    "name": "St. Louis of France",
+    "town": "Bonnots Mill",
+    "region": "Hermann and Westphalia",
+    "address": "211 Church Hill St, Bonnots Mill, MO 65016",
+    "lat": 38.5778,
+    "lon": -91.9641,
+    "osm": ["node-358057749"],
+    "website": "https://diojeffcity.org/st-louis-france-bonnotsmill/",
+    "source": "https://diojeffcity.org/st-louis-france-bonnotsmill/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "our-lady-help-of-christians-frankenstein",
+    "name": "Our Lady Help of Christians",
+    "town": "Frankenstein",
+    "region": "Hermann and Westphalia",
+    "address": "1665 Highway C, Bonnots Mill, MO 65016",
+    "lat": 38.5755,
+    "lon": -91.8841,
+    "website": "https://olhoc.diojeffcity.org/",
+    "source": "https://olhoc.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "holy-family-freeburg-mo",
+    "name": "Holy Family",
+    "town": "Freeburg, MO",
+    "region": "Hermann and Westphalia",
+    "address": "104 Oliver St, Freeburg, MO 65035",
+    "lat": 38.3151,
+    "lon": -91.9236,
+    "website": "https://holyfamilyfreeburg.com/",
+    "source": "https://holyfamilyfreeburg.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-rich-fountain",
+    "name": "Sacred Heart",
+    "town": "Rich Fountain",
+    "region": "Hermann and Westphalia",
+    "address": "4277 Highway U, Rich Fountain, MO 65035",
+    "lat": 38.3978,
+    "lon": -91.8812,
+    "website": "https://www.sacredheartrf.com/",
+    "source": "https://www.sacredheartrf.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-aloysius-argyle-mo",
+    "name": "St. Aloysius",
+    "town": "Argyle, MO",
+    "region": "Hermann and Westphalia",
+    "address": "260 Pine St, Argyle, MO 65001",
+    "lat": 38.2952,
+    "lon": -92.0221,
+    "website": "https://sasb.diojeffcity.org/",
+    "source": "https://sasb.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "st-boniface-koeltztown",
+    "name": "St. Boniface",
+    "town": "Koeltztown",
+    "region": "Hermann and Westphalia",
+    "address": "3982 Highway T, Koeltztown, MO 65048",
+    "lat": 38.3254,
+    "lon": -92.0416,
+    "osm": ["way-1378793664"],
+    "website": "https://sasb.diojeffcity.org/",
+    "source": "https://sasb.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "By appointment."
+  },
+  {
+    "id": "most-pure-heart-of-mary-chamois",
+    "name": "Most Pure Heart of Mary",
+    "town": "Chamois",
+    "region": "Hermann and Westphalia",
+    "address": "106 W 2nd St, Chamois, MO 65024",
+    "lat": 38.6737,
+    "lon": -91.7696,
+    "osm": ["node-358057751"],
+    "website": "https://diojeffcity.org/most-pure-heart-mary-chamois/",
+    "source": "https://diojeffcity.org/most-pure-heart-mary-chamois/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "assumption-morrison-mo",
+    "name": "Assumption",
+    "town": "Morrison, MO",
+    "region": "Hermann and Westphalia",
+    "address": "155 Morrison St, Morrison, MO 65061",
+    "lat": 38.6737,
+    "lon": -91.6366,
+    "website": "https://diojeffcity.org/assumption-morrison/",
+    "source": "https://diojeffcity.org/assumption-morrison/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "April–September"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "October–March"
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "immaculate-conception-owensville-mo",
+    "name": "Immaculate Conception",
+    "town": "Owensville, MO",
+    "region": "Hermann and Westphalia",
+    "address": "404 S 1st St, Owensville, MO 65066",
+    "lat": 38.3439,
+    "lon": -91.5004,
+    "website": "https://diojeffcity.org/immaculate-conception-owensville/",
+    "source": "https://diojeffcity.org/immaculate-conception-owensville/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-alexander-belle",
+    "name": "St. Alexander",
+    "town": "Belle",
+    "region": "Hermann and Westphalia",
+    "address": "400 W 3rd St, Belle, MO 65013",
+    "lat": 38.2872,
+    "lon": -91.7255,
+    "osm": ["node-10212543560"],
+    "website": "https://diojeffcity.org/st-alexander-belle/",
+    "source": "https://diojeffcity.org/st-alexander-belle/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-anthony-camdenton",
+    "name": "St. Anthony",
+    "town": "Camdenton",
+    "region": "Lake of the Ozarks",
+    "address": "1874 N Business Route 5, Camdenton, MO 65020",
+    "lat": 38.026,
+    "lon": -92.7668,
+    "osm": ["way-669047199"],
+    "website": "https://camdenton.diojeffcity.org/",
+    "source": "https://camdenton.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before each weekend Mass, and 15 minutes before the weekday Masses except on Tuesday."
+  },
+  {
+    "id": "our-lady-of-the-lake-lake-ozark",
+    "name": "Our Lady of the Lake",
+    "town": "Lake Ozark",
+    "region": "Lake of the Ozarks",
+    "address": "2411 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "lat": 38.1857,
+    "lon": -92.6372,
+    "osm": ["way-866804814"],
+    "website": "https://ourladylake.diojeffcity.org/",
+    "source": "https://ourladylake.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "18:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ],
+    "note": "For Masses on Thursday and Friday, see its website."
+  },
+  {
+    "id": "st-patrick-laurie",
+    "name": "St. Patrick",
+    "town": "Laurie",
+    "region": "Lake of the Ozarks",
+    "address": "176 Marian Dr, Laurie, MO 65037",
+    "lat": 38.2173,
+    "lon": -92.8422,
+    "osm": ["node-358055919"],
+    "website": "https://www.stpatrickcatholicchurch.org/",
+    "source": "https://www.stpatrickcatholicchurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "winter"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:15"
+      }
+    ],
+    "note": "From Memorial Day to Labor Day the weekend Masses are at other times."
+  },
+  {
+    "id": "st-philip-benizi-versailles-mo",
+    "name": "St. Philip Benizi",
+    "town": "Versailles, MO",
+    "region": "Lake of the Ozarks",
+    "address": "17034 Highway D, Versailles, MO 65084",
+    "lat": 38.436,
+    "lon": -92.8663,
+    "website": "https://www.stpatrickcatholicchurch.org/",
+    "source": "https://www.stpatrickcatholicchurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "10:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-eldon",
+    "name": "Sacred Heart",
+    "town": "Eldon",
+    "region": "Lake of the Ozarks",
+    "address": "540 N Mill St, Eldon, MO 65026",
+    "lat": 38.3558,
+    "lon": -92.5779,
+    "website": "https://sacredhearteldon.diojeffcity.org/",
+    "source": "https://sacredhearteldon.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-snows-marys-home",
+    "name": "Our Lady of the Snows",
+    "town": "Mary’s Home",
+    "region": "Lake of the Ozarks",
+    "address": "274 Highway H, Eugene, MO 65032",
+    "lat": 38.3058,
+    "lon": -92.3564,
+    "website": "https://ourladyofthesnows.diojeffcity.org/",
+    "source": "https://ourladyofthesnows.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "st-lawrence-st-elizabeth",
+    "name": "St. Lawrence",
+    "town": "St. Elizabeth",
+    "region": "Lake of the Ozarks",
+    "address": "246 Main St, St. Elizabeth, MO 65075",
+    "lat": 38.2563,
+    "lon": -92.2678,
+    "website": "https://www.stlawrencecatholicchurch.org/",
+    "source": "https://www.stlawrencecatholicchurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "19:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anthony-of-padua-st-anthony-mo",
+    "name": "St. Anthony of Padua",
+    "town": "St. Anthony, MO",
+    "region": "Lake of the Ozarks",
+    "address": "132 Main St, Iberia, MO 65486",
+    "lat": 38.1562,
+    "lon": -92.2743,
+    "website": "https://www.stanthonycatholicchurch.org/",
+    "source": "https://www.stanthonycatholicchurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-bernadette-hermitage-mo",
+    "name": "St. Bernadette",
+    "town": "Hermitage, MO",
+    "region": "Lake of the Ozarks",
+    "address": "24798 Highway 254, Hermitage, MO 65668",
+    "lat": 37.9157,
+    "lon": -93.3066,
+    "website": "https://stbernadette.diojeffcity.org/",
+    "source": "https://stbernadette.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:40"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-the-snows-climax-springs",
+    "name": "Our Lady of the Snows",
+    "town": "Climax Springs",
+    "region": "Lake of the Ozarks",
+    "address": "51 Grace Ln, Climax Springs, MO 65324",
+    "lat": 38.182,
+    "lon": -92.9879,
+    "website": "https://diojeffcity.org/our-lady-snows-climaxsprings/",
+    "source": "https://diojeffcity.org/our-lady-snows-climaxsprings/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "15:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "sts-peter-and-paul-cole-camp",
+    "name": "Sts. Peter and Paul",
+    "town": "Cole Camp",
+    "region": "Lake of the Ozarks",
+    "address": "15042 Chat Ave, Cole Camp, MO 65325",
+    "lat": 38.46,
+    "lon": -93.2027,
+    "website": "https://diojeffcity.org/ss-peter-paul-colecamp/",
+    "source": "https://diojeffcity.org/ss-peter-paul-colecamp/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-ann-warsaw-mo",
+    "name": "St. Ann",
+    "town": "Warsaw, MO",
+    "region": "Lake of the Ozarks",
+    "address": "30455 W Dam Access Rd, Warsaw, MO 65355",
+    "lat": 38.2482,
+    "lon": -93.3976,
+    "website": "https://stannwarsawmo.org/",
+    "source": "https://diojeffcity.org/st-ann-warsaw/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-patrick-rolla",
+    "name": "St. Patrick",
+    "town": "Rolla",
+    "region": "Rolla and St. Robert",
+    "address": "17 St. Patrick Ln, Rolla, MO 65401",
+    "lat": 37.9572,
+    "lon": -91.7747,
+    "osm": ["way-246034732"],
+    "website": "https://stpatsrolla.diojeffcity.org/",
+    "source": "https://stpatsrolla.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:30",
+        "end": "17:15"
+      },
+      {
+        "day": "Wednesday",
+        "start": "19:30",
+        "end": "20:00",
+        "note": "school year"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception-st-james-mo",
+    "name": "Immaculate Conception",
+    "town": "St. James, MO",
+    "region": "Rolla and St. Robert",
+    "address": "316 E Scioto St, St. James, MO 65559",
+    "lat": 37.997,
+    "lon": -91.609,
+    "osm": ["node-358058521"],
+    "website": "https://stpatsrolla.diojeffcity.org/",
+    "source": "https://stpatsrolla.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-anthony-rosati",
+    "name": "St. Anthony",
+    "town": "Rosati",
+    "region": "Rolla and St. Robert",
+    "address": "21670 County Road 3640, Rosati, MO 65559",
+    "lat": 38.0261,
+    "lon": -91.5345,
+    "website": "https://stpatsrolla.diojeffcity.org/",
+    "source": "https://stpatsrolla.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "After the Tuesday Mass."
+  },
+  {
+    "id": "holy-cross-cuba",
+    "name": "Holy Cross",
+    "town": "Cuba",
+    "region": "Rolla and St. Robert",
+    "address": "415 School Ave, Cuba, MO 65453",
+    "lat": 38.0642,
+    "lon": -91.4063,
+    "website": "https://diojeffcity.org/holy-cross-cuba/",
+    "source": "https://diojeffcity.org/holy-cross-cuba/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish",
+        "note": "1st and 3rd of the month"
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-francis-caracciolo-bourbon",
+    "name": "St. Francis Caracciolo",
+    "town": "Bourbon",
+    "region": "Rolla and St. Robert",
+    "address": "1050 Historic US 66, Bourbon, MO 65441",
+    "lat": 38.1402,
+    "lon": -91.2594,
+    "website": "https://diojeffcity.org/st-francis-caracciolo-bourbon/",
+    "source": "https://diojeffcity.org/st-francis-caracciolo-bourbon/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-michael-steelville",
+    "name": "St. Michael",
+    "town": "Steelville",
+    "region": "Rolla and St. Robert",
+    "address": "81 Industrial Dr, Steelville, MO 65565",
+    "lat": 37.9718,
+    "lon": -91.3413,
+    "website": "https://diojeffcity.org/st-michael-steelville/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-robert-bellarmine-st-robert",
+    "name": "St. Robert Bellarmine",
+    "town": "St. Robert",
+    "region": "Rolla and St. Robert",
+    "address": "367 Old Route 66, St. Robert, MO 65584",
+    "lat": 37.8191,
+    "lon": -92.1532,
+    "osm": ["way-772005890"],
+    "website": "https://strobert.diojeffcity.org/",
+    "source": "https://strobert.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "st-jude-richland-mo",
+    "name": "St. Jude",
+    "town": "Richland, MO",
+    "region": "Rolla and St. Robert",
+    "address": "20063 S Highway 7, Richland, MO 65556",
+    "lat": 37.857,
+    "lon": -92.4043,
+    "website": "https://strobert.diojeffcity.org/",
+    "source": "https://strobert.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-theresa-dixon-mo",
+    "name": "St. Theresa",
+    "town": "Dixon, MO",
+    "region": "Rolla and St. Robert",
+    "address": "506 S Oak St, Dixon, MO 65459",
+    "lat": 37.9991,
+    "lon": -92.1015,
+    "website": "https://diojeffcity.org/st-theresa-dixon/",
+    "source": "https://diojeffcity.org/st-theresa-dixon/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false,
+        "note": "every other week"
+      }
+    ],
+    "confessions": [],
+    "note": "The Sunday Mass alternates between Dixon and Crocker.",
+    "directory": "Diocese of Jefferson City’s parish page of August 2026"
+  },
+  {
+    "id": "st-cornelius-crocker",
+    "name": "St. Cornelius",
+    "town": "Crocker",
+    "region": "Rolla and St. Robert",
+    "address": "115 State Highway U, Crocker, MO 65452",
+    "lat": 37.9489,
+    "lon": -92.2638,
+    "website": "https://diojeffcity.org/st-cornelius-crocker/",
+    "source": "https://diojeffcity.org/st-cornelius-crocker/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false,
+        "note": "every other week"
+      }
+    ],
+    "confessions": [],
+    "note": "The Sunday Mass alternates between Crocker and Dixon.",
+    "directory": "Diocese of Jefferson City’s parish page of August 2026"
+  },
+  {
+    "id": "visitation-of-the-blessed-virgin-mary-vienna-mo",
+    "name": "Visitation of the Blessed Virgin Mary",
+    "town": "Vienna, MO",
+    "region": "Rolla and St. Robert",
+    "address": "105 N Main St, Vienna, MO 65582",
+    "lat": 38.1864,
+    "lon": -91.947,
+    "website": "https://visitationhga.diojeffcity.org/",
+    "source": "https://visitationhga.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-guardian-angels-brinktown",
+    "name": "Holy Guardian Angels",
+    "town": "Brinktown",
+    "region": "Rolla and St. Robert",
+    "address": "37515 Highway N, Brinktown, MO 65443",
+    "lat": 38.1267,
+    "lon": -92.0846,
+    "website": "https://visitationhga.diojeffcity.org/",
+    "source": "https://visitationhga.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "our-lady-of-lourdes-columbia-mo",
+    "name": "Our Lady of Lourdes",
+    "town": "Columbia, MO",
+    "region": "Columbia and Mexico",
+    "address": "903 Bernadette Dr, Columbia, MO 65203",
+    "lat": 38.9644,
+    "lon": -92.3686,
+    "osm": ["way-547539573"],
+    "website": "https://ourladyoflourdes.diojeffcity.org/",
+    "source": "https://ourladyoflourdes.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:45",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:00"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-columbia-mo",
+    "name": "Sacred Heart",
+    "town": "Columbia, MO",
+    "region": "Columbia and Mexico",
+    "address": "1115 Locust St, Columbia, MO 65201",
+    "lat": 38.9496,
+    "lon": -92.324,
+    "osm": ["way-522717506"],
+    "website": "https://www.sacredheart-church.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-henry-newman-columbia-mo",
+    "name": "St. John Henry Newman",
+    "town": "Columbia, MO",
+    "region": "Columbia and Mexico",
+    "address": "602 Turner Ave, Columbia, MO 65201",
+    "lat": 38.9432,
+    "lon": -92.3307,
+    "osm": ["way-385712942"],
+    "website": "https://www.comonewman.org/",
+    "source": "https://www.comonewman.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "17:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "20:00",
+        "vigil": false,
+        "note": "school year"
+      },
+      {
+        "day": "Monday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true,
+        "language": "Korean",
+        "note": "third Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ]
+  },
+  {
+    "id": "holy-spirit-centralia-mo",
+    "name": "Holy Spirit",
+    "town": "Centralia, MO",
+    "region": "Columbia and Mexico",
+    "address": "404 S Rollins St, Centralia, MO 65240",
+    "lat": 39.2078,
+    "lon": -92.1383,
+    "osm": ["way-1446359358"],
+    "website": "https://holyspirit.diojeffcity.org/",
+    "source": "https://holyspirit.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15"
+      }
+    ],
+    "note": "For weekday Masses, see its bulletin."
+  },
+  {
+    "id": "st-brendan-mexico",
+    "name": "St. Brendan",
+    "town": "Mexico",
+    "region": "Columbia and Mexico",
+    "address": "615 S Washington St, Mexico, MO 65265",
+    "lat": 39.1674,
+    "lon": -91.8844,
+    "osm": ["way-589350774"],
+    "website": "https://stbrendan.diojeffcity.org/",
+    "source": "https://stbrendan.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      },
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true,
+        "language": "Spanish"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:15",
+        "end": "08:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:45",
+        "end": "17:45"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:40",
+        "end": "07:55"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "st-peter-fulton-mo",
+    "name": "St. Peter",
+    "town": "Fulton, MO",
+    "region": "Columbia and Mexico",
+    "address": "700 State Road Z, Fulton, MO 65251",
+    "lat": 38.8612,
+    "lon": -91.9371,
+    "website": "https://stpeterfulton.diojeffcity.org/",
+    "source": "https://stpeterfulton.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:15",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-jude-thaddeus-mokane",
+    "name": "St. Jude Thaddeus",
+    "town": "Mokane",
+    "region": "Columbia and Mexico",
+    "address": "401 Adams St, Mokane, MO 65059",
+    "lat": 38.675,
+    "lon": -91.8743,
+    "website": "https://stjudemokane.diojeffcity.org/",
+    "source": "https://stjudemokane.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:15",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "On request."
+  },
+  {
+    "id": "st-joseph-martinsburg-mo",
+    "name": "St. Joseph",
+    "town": "Martinsburg, MO",
+    "region": "Columbia and Mexico",
+    "address": "408 E Kellett St, Martinsburg, MO 65264",
+    "lat": 39.1016,
+    "lon": -91.643,
+    "website": "https://stjosephmb.org/",
+    "source": "https://stjosephmb.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-john-laddonia",
+    "name": "St. John",
+    "town": "Laddonia",
+    "region": "Columbia and Mexico",
+    "address": "601 W Elm St, Laddonia, MO 63352",
+    "lat": 39.2391,
+    "lon": -91.6405,
+    "website": "https://diojeffcity.org/st-john-laddonia/",
+    "source": "https://diojeffcity.org/st-john-laddonia/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "sacred-heart-vandalia-mo",
+    "name": "Sacred Heart",
+    "town": "Vandalia, MO",
+    "region": "Columbia and Mexico",
+    "address": "800 S Lindell St, Vandalia, MO 63382",
+    "lat": 39.304,
+    "lon": -91.4847,
+    "website": "https://diojeffcity.org/sacred-heart-vandalia/",
+    "source": "https://diojeffcity.org/sacred-heart-vandalia/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "immaculate-conception-montgomery-city",
+    "name": "Immaculate Conception",
+    "town": "Montgomery City",
+    "region": "Columbia and Mexico",
+    "address": "307 N Walker St, Montgomery City, MO 63361",
+    "lat": 38.9772,
+    "lon": -91.5082,
+    "website": "https://mcicparish.org/",
+    "source": "https://mcicparish.org/liturgies",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:15",
+        "end": "16:45"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-jonesburg",
+    "name": "St. Patrick",
+    "town": "Jonesburg",
+    "region": "Columbia and Mexico",
+    "address": "505 1st St, Jonesburg, MO 63351",
+    "lat": 38.8569,
+    "lon": -91.3049,
+    "website": "https://stpatricksjonesburg.org/",
+    "source": "https://stpatricksjonesburg.org/events/sunday-mass",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-fayette-mo",
+    "name": "St. Joseph",
+    "town": "Fayette, MO",
+    "region": "Columbia and Mexico",
+    "address": "300 S Cleveland St, Fayette, MO 65248",
+    "lat": 39.1419,
+    "lon": -92.689,
+    "website": "https://stjosephfayette.diojeffcity.org/",
+    "source": "https://stjosephfayette.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "17:15",
+        "end": "17:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-glasgow-mo",
+    "name": "St. Mary",
+    "town": "Glasgow, MO",
+    "region": "Columbia and Mexico",
+    "address": "421 3rd St, Glasgow, MO 65254",
+    "lat": 39.2244,
+    "lon": -92.8454,
+    "website": "https://glasgowstmary.diojeffcity.org/",
+    "source": "https://glasgowstmary.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "sacred-heart-sedalia",
+    "name": "Sacred Heart",
+    "town": "Sedalia",
+    "region": "Sedalia and Marshall",
+    "address": "421 W 3rd St, Sedalia, MO 65301",
+    "lat": 38.7086,
+    "lon": -93.2317,
+    "osm": ["way-549535212"],
+    "website": "https://svdpparish.diojeffcity.org/",
+    "source": "https://svdpparish.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "note": "first Sunday"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "st-patrick-sedalia",
+    "name": "St. Patrick",
+    "town": "Sedalia",
+    "region": "Sedalia and Marshall",
+    "address": "415 E 4th St, Sedalia, MO 65301",
+    "lat": 38.7079,
+    "lon": -93.2243,
+    "osm": ["way-549535747"],
+    "website": "https://svdpparish.diojeffcity.org/",
+    "source": "https://svdpparish.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Thursday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "06:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "17:30",
+        "end": "18:20",
+        "note": "in Spanish"
+      }
+    ]
+  },
+  {
+    "id": "st-john-bahner",
+    "name": "St. John",
+    "town": "Bahner",
+    "region": "Sedalia and Marshall",
+    "address": "30628 Highway V, Smithton, MO 65350",
+    "lat": 38.5695,
+    "lon": -93.1285,
+    "website": "https://svdpparish.diojeffcity.org/",
+    "source": "https://svdpparish.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "19:30",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-peter-marshall-mo",
+    "name": "St. Peter",
+    "town": "Marshall, MO",
+    "region": "Sedalia and Marshall",
+    "address": "1801 S Miami Ave, Marshall, MO 65340",
+    "lat": 39.103,
+    "lon": -93.2114,
+    "osm": ["way-572752599"],
+    "website": "https://www.stpeterchurch-marshallmo.org/",
+    "source": "https://www.stpeterchurch-marshallmo.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Monday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "note": "The Thursday Mass is at St. Peter School."
+  },
+  {
+    "id": "st-joseph-slater",
+    "name": "St. Joseph",
+    "town": "Slater",
+    "region": "Sedalia and Marshall",
+    "address": "325 W Emma St, Slater, MO 65349",
+    "lat": 39.2198,
+    "lon": -93.0659,
+    "osm": ["way-1182340182"],
+    "website": "https://stjosephslater.net/",
+    "source": "https://diojeffcity.org/st-joseph-slater/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "sts-peter-and-paul-boonville-mo",
+    "name": "Sts. Peter and Paul",
+    "town": "Boonville, MO",
+    "region": "Sedalia and Marshall",
+    "address": "322 7th St, Boonville, MO 65233",
+    "lat": 38.9769,
+    "lon": -92.7404,
+    "osm": ["way-1183771240"],
+    "website": "https://ssppboonville.diojeffcity.org/",
+    "source": "https://ssppboonville.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "30 minutes before each Mass."
+  },
+  {
+    "id": "st-joseph-pilot-grove",
+    "name": "St. Joseph",
+    "town": "Pilot Grove",
+    "region": "Sedalia and Marshall",
+    "address": "407 Harris St, Pilot Grove, MO 65276",
+    "lat": 38.8721,
+    "lon": -92.9117,
+    "website": "https://diojeffcity.org/st-joseph-pilotgrove/",
+    "source": "https://diojeffcity.org/st-joseph-pilotgrove/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-john-the-baptist-clear-creek",
+    "name": "St. John the Baptist",
+    "town": "Clear Creek",
+    "region": "Sedalia and Marshall",
+    "address": "Twenter Way Dr, Pilot Grove, MO 65276",
+    "lat": 38.8565,
+    "lon": -92.9752,
+    "website": "https://diojeffcity.org/st-john-baptist-clearcreek/",
+    "source": "https://diojeffcity.org/st-john-baptist-clearcreek/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of December 2026"
+  },
+  {
+    "id": "st-joseph-clifton-city",
+    "name": "St. Joseph",
+    "town": "Clifton City",
+    "region": "Sedalia and Marshall",
+    "address": "5489 Highway 135, Clifton City, MO 65348",
+    "lat": 38.765,
+    "lon": -93.0419,
+    "website": "https://diojeffcity.org/st-joseph-cliftoncity/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-salisbury-mo",
+    "name": "St. Joseph",
+    "town": "Salisbury, MO",
+    "region": "Sedalia and Marshall",
+    "address": "301 W Williams St, Salisbury, MO 65281",
+    "lat": 39.4257,
+    "lon": -92.8049,
+    "website": "https://diojeffcity.org/st-joseph-salisbury/",
+    "source": "https://diojeffcity.org/st-joseph-salisbury/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of September 2026"
+  },
+  {
+    "id": "st-boniface-brunswick-mo",
+    "name": "St. Boniface",
+    "town": "Brunswick, MO",
+    "region": "Sedalia and Marshall",
+    "address": "203 E Harrison St, Brunswick, MO 65236",
+    "lat": 39.4239,
+    "lon": -93.1292,
+    "website": "https://diojeffcity.org/st-boniface-brunswick/",
+    "source": "https://diojeffcity.org/st-boniface-brunswick/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "12:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of October 2026"
+  },
+  {
+    "id": "st-mary-of-the-angels-wien",
+    "name": "St. Mary of the Angels",
+    "town": "Wien",
+    "region": "Sedalia and Marshall",
+    "address": "12520 St. Marys Ave, New Cambria, MO 63558",
+    "lat": 39.6609,
+    "lon": -92.7844,
+    "website": "https://diojeffcity.org/st-mary-angels-wien/",
+    "source": "https://diojeffcity.org/st-mary-angels-wien/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "holy-family-hannibal",
+    "name": "Holy Family",
+    "town": "Hannibal",
+    "region": "Hannibal and Kirksville",
+    "address": "218 S Maple Ave, Hannibal, MO 63401",
+    "lat": 39.7063,
+    "lon": -91.367,
+    "website": "https://holyfamily.diojeffcity.org/",
+    "source": "https://holyfamily.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-palmyra-mo",
+    "name": "St. Joseph",
+    "town": "Palmyra, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "400 S Lane St, Palmyra, MO 63461",
+    "lat": 39.7969,
+    "lon": -91.522,
+    "website": "https://sjpalmyra.diojeffcity.org/",
+    "source": "https://sjpalmyra.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "09:00",
+        "end": "09:15"
+      },
+      {
+        "day": "Saturday",
+        "start": "17:00",
+        "end": "17:15"
+      }
+    ]
+  },
+  {
+    "id": "holy-rosary-monroe-city",
+    "name": "Holy Rosary",
+    "town": "Monroe City",
+    "region": "Hannibal and Kirksville",
+    "address": "405 S Main St, Monroe City, MO 63456",
+    "lat": 39.6501,
+    "lon": -91.7348,
+    "website": "https://holyrosary.diojeffcity.org/",
+    "source": "https://holyrosary.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "17:00"
+      }
+    ],
+    "confessionNote": "Also after the 6 PM Mass on Tuesday."
+  },
+  {
+    "id": "st-stephen-indian-creek-mo",
+    "name": "St. Stephen",
+    "town": "Indian Creek, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "27519 Monroe Road 533, Monroe City, MO 63456",
+    "lat": 39.5944,
+    "lon": -91.777,
+    "website": "https://ststephenic.diojeffcity.org/",
+    "source": "https://ststephenic.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:15",
+        "end": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-joseph-canton-mo",
+    "name": "St. Joseph",
+    "town": "Canton, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "812 Lewis St, Canton, MO 63435",
+    "lat": 40.1304,
+    "lon": -91.5253,
+    "website": "https://diojeffcity.org/st-joseph-canton/",
+    "source": "https://diojeffcity.org/st-joseph-canton/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of August 2026"
+  },
+  {
+    "id": "queen-of-peace-ewing",
+    "name": "Queen of Peace",
+    "town": "Ewing",
+    "region": "Hannibal and Kirksville",
+    "address": "310 N Main St, Ewing, MO 63440",
+    "lat": 40.0088,
+    "lon": -91.715,
+    "osm": ["node-8346138327"],
+    "website": "https://diojeffcity.org/queen-peace-ewing/",
+    "source": "https://diojeffcity.org/queen-peace-ewing/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of August 2026"
+  },
+  {
+    "id": "st-joseph-edina-mo",
+    "name": "St. Joseph",
+    "town": "Edina, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "509 N Main St, Edina, MO 63537",
+    "lat": 40.1715,
+    "lon": -92.1733,
+    "osm": ["way-583764514"],
+    "website": "https://diojeffcity.org/st-joseph-edina/",
+    "source": "https://diojeffcity.org/st-joseph-edina/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "16:00",
+        "vigil": false,
+        "note": "winter"
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:00",
+        "vigil": false,
+        "note": "summer time"
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-john-memphis-mo",
+    "name": "St. John",
+    "town": "Memphis, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "547 N Clay St, Memphis, MO 63555",
+    "lat": 40.4657,
+    "lon": -92.1725,
+    "osm": ["way-581426417"],
+    "website": "https://diojeffcity.org/st-john-memphis/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-michael-kahoka",
+    "name": "St. Michael",
+    "town": "Kahoka",
+    "region": "Hannibal and Kirksville",
+    "address": "622 W Exchange St, Kahoka, MO 63445",
+    "lat": 40.4194,
+    "lon": -91.7258,
+    "website": "https://diojeffcity.org/st-michael-kahoka/",
+    "source": "https://diojeffcity.org/st-michael-kahoka/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "shrine-of-st-patrick",
+    "name": "Shrine of St. Patrick",
+    "town": "St. Patrick",
+    "region": "Hannibal and Kirksville",
+    "address": "Erin Circle, St. Patrick, MO 63466",
+    "lat": 40.2645,
+    "lon": -91.6277,
+    "website": "https://saintpatrickshrine.com/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "mary-immaculate-kirksville",
+    "name": "Mary Immaculate",
+    "town": "Kirksville",
+    "region": "Hannibal and Kirksville",
+    "address": "716 E Washington St, Kirksville, MO 63501",
+    "lat": 40.1945,
+    "lon": -92.5762,
+    "osm": ["way-642365836"],
+    "website": "https://www.miparish.org/",
+    "source": "https://diojeffcity.org/mary-immaculate-kirksville/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "immaculate-conception-macon",
+    "name": "Immaculate Conception",
+    "town": "Macon",
+    "region": "Hannibal and Kirksville",
+    "address": "402 N Rollins St, Macon, MO 63552",
+    "lat": 39.7413,
+    "lon": -92.4728,
+    "website": "https://ncmcatholic.diojeffcity.org/",
+    "source": "https://ncmcatholic.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At least 30 minutes before each Mass; on Saturday, from 3:30 PM."
+  },
+  {
+    "id": "sacred-heart-bevier",
+    "name": "Sacred Heart",
+    "town": "Bevier",
+    "region": "Hannibal and Kirksville",
+    "address": "401 N Macon St, Bevier, MO 63532",
+    "lat": 39.75,
+    "lon": -92.5645,
+    "website": "https://ncmcatholic.diojeffcity.org/",
+    "source": "https://ncmcatholic.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "17:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At least 30 minutes before Mass."
+  },
+  {
+    "id": "st-patrick-clarence-mo",
+    "name": "St. Patrick",
+    "town": "Clarence, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "201 Grand St, Clarence, MO 63437",
+    "lat": 39.7415,
+    "lon": -92.2625,
+    "website": "https://ncmcatholic.diojeffcity.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-mary-shelbina",
+    "name": "St. Mary",
+    "town": "Shelbina",
+    "region": "Hannibal and Kirksville",
+    "address": "307 E Chestnut St, Shelbina, MO 63468",
+    "lat": 39.692,
+    "lon": -92.0362,
+    "website": "https://ncmcatholic.diojeffcity.org/",
+    "source": "https://ncmcatholic.diojeffcity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "18:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "At least 30 minutes before each Mass."
+  },
+  {
+    "id": "st-joseph-louisiana",
+    "name": "St. Joseph",
+    "town": "Louisiana",
+    "region": "Hannibal and Kirksville",
+    "address": "508 N 3rd St, Louisiana, MO 63353",
+    "lat": 39.4528,
+    "lon": -91.0499,
+    "website": "https://diojeffcity.org/st-joseph-louisiana/",
+    "source": "https://diojeffcity.org/st-joseph-louisiana/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of July 2026"
+  },
+  {
+    "id": "st-clement-st-clement-mo",
+    "name": "St. Clement",
+    "town": "St. Clement, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "21509 Highway 161, Bowling Green, MO 63334",
+    "lat": 39.2817,
+    "lon": -91.2097,
+    "website": "https://www.stclementmo.org/",
+    "source": "https://diojeffcity.org/st-clement-stclement/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-william-perry-mo",
+    "name": "St. William",
+    "town": "Perry, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "602 E Jefferson St, Perry, MO 63462",
+    "lat": 39.4297,
+    "lon": -91.669,
+    "website": "https://diojeffcity.org/st-william-perry/",
+    "source": "https://diojeffcity.org/st-william-perry/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-frances-cabrini-paris-mo",
+    "name": "St. Frances Cabrini",
+    "town": "Paris, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "25560 Business Highway 24, Paris, MO 65275",
+    "lat": 39.4859,
+    "lon": -92.0111,
+    "website": "https://diojeffcity.org/st-william-perry/",
+    "source": "https://diojeffcity.org/st-william-perry/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-bonaventure-marceline",
+    "name": "St. Bonaventure",
+    "town": "Marceline",
+    "region": "Hannibal and Kirksville",
+    "address": "409 S Kansas Ave, Marceline, MO 64658",
+    "lat": 39.7117,
+    "lon": -92.9534,
+    "website": "https://www.stbonaventure-frmccartan.org/",
+    "source": "https://www.stbonaventure-frmccartan.org/stbonweeklybulletin12-27-26.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "For weekday Masses, see its bulletin.",
+    "confessionNote": "30 minutes before the 4 PM Mass on Saturday."
+  },
+  {
+    "id": "immaculate-conception-brookfield-mo",
+    "name": "Immaculate Conception",
+    "town": "Brookfield, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "313 N Livingston St, Brookfield, MO 64628",
+    "lat": 39.7879,
+    "lon": -93.0769,
+    "osm": ["way-1532828467"],
+    "website": "https://www.stbonaventure-frmccartan.org/",
+    "source": "https://www.stbonaventure-frmccartan.org/stbonweeklybulletin12-27-26.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-raphael-indian-grove",
+    "name": "St. Raphael",
+    "town": "Indian Grove",
+    "region": "Hannibal and Kirksville",
+    "address": "Raphael Rd, Indian Grove, MO 65236",
+    "lat": 39.511,
+    "lon": -93.0317,
+    "website": "https://www.stbonaventure-frmccartan.org/",
+    "source": "https://www.stbonaventure-frmccartan.org/stbonweeklybulletin12-27-26.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "2nd and 4th of the month"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-hurricane-branch",
+    "name": "St. Joseph",
+    "town": "Hurricane Branch",
+    "region": "Hannibal and Kirksville",
+    "address": "St. Joseph Ave, Mendon, MO 64660",
+    "lat": 39.5956,
+    "lon": -92.9927,
+    "website": "https://www.stbonaventure-frmccartan.org/",
+    "source": "https://www.stbonaventure-frmccartan.org/stbonweeklybulletin12-27-26.pdf",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "18:00",
+        "vigil": true,
+        "note": "1st, 3rd and 5th of the month"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "catholic-newman-center-kirksville",
+    "name": "Catholic Newman Center",
+    "town": "Kirksville",
+    "region": "Hannibal and Kirksville",
+    "address": "709 S Davis St, Kirksville, MO 63501",
+    "lat": 40.1898,
+    "lon": -92.578,
+    "website": "https://newmantruman.org/",
+    "source": "https://newmantruman.org/faith/sacraments/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "20:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "19:00"
+      }
+    ],
+    "note": "Truman State University; the schedule can change when classes are out."
+  },
+  {
+    "id": "st-mary-unionville",
+    "name": "St. Mary",
+    "town": "Unionville",
+    "region": "Hannibal and Kirksville",
+    "address": "1118 E Main St, Unionville, MO 63565",
+    "lat": 40.477,
+    "lon": -92.9966,
+    "website": "https://www.stmary.church/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-of-lima-novinger",
+    "name": "St. Rose of Lima",
+    "town": "Novinger",
+    "region": "Hannibal and Kirksville",
+    "address": "911 Rombauer Ave, Novinger, MO 63559",
+    "lat": 40.2371,
+    "lon": -92.7045,
+    "website": "https://www.miparish.org/",
+    "source": "https://diojeffcity.org/st-rose-lima-novinger/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "mary-queen-of-peace-clarksville-mo",
+    "name": "Mary Queen of Peace",
+    "town": "Clarksville, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "S 2nd St, Clarksville, MO 63336",
+    "lat": 39.368,
+    "lon": -90.9027,
+    "website": "https://diojeffcity.org/mary-queen-peace-clarksville/",
+    "source": "https://diojeffcity.org/mary-queen-peace-clarksville/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of July 2026"
+  },
+  {
+    "id": "st-mary-milan-mo",
+    "name": "St. Mary",
+    "town": "Milan, MO",
+    "region": "Hannibal and Kirksville",
+    "address": "101 Baker St, Milan, MO 63556",
+    "lat": 40.2055,
+    "lon": -93.1269,
+    "website": "https://www.stmary.church/",
+    "source": "https://diojeffcity.org/st-mary-milan/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "October–April"
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false,
+        "note": "May–September"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false,
+        "language": "Spanish"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "directory": "Diocese of Jefferson City’s parish page of June 2026"
+  },
+  {
+    "id": "st-pius-x-moberly",
+    "name": "St. Pius X",
+    "town": "Moberly",
+    "region": "Hannibal and Kirksville",
+    "address": "210 S Williams St, Moberly, MO 65270",
+    "lat": 39.4175,
+    "lon": -92.4391,
+    "website": "https://stpiusxmo.org/",
+    "noTimes": "blocked"
+  }
+]

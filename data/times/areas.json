@@ -42,6 +42,11 @@
     "churches": 132,
     "withTimes": 90
   },
+  "jefferson-city": {
+    "box": [37.8191, -93.3976, 40.477, -90.9027],
+    "churches": 108,
+    "withTimes": 100
+  },
   "joliet": { "box": [40.4625, -88.5692, 41.9898, -87.5569], "churches": 115, "withTimes": 81 },
   "kalamazoo": { "box": [41.7908, -86.7513, 42.7542, -84.7726], "churches": 60, "withTimes": 3 },
   "kansas-city": { "box": [37.8416, -95.3864, 40.4396, -93.4937], "churches": 91, "withTimes": 52 },
@@ -73,6 +78,11 @@
     "churches": 118,
     "withTimes": 104
   },
+  "saint-louis": {
+    "box": [37.6051, -91.3307, 39.1639, -89.7512],
+    "churches": 153,
+    "withTimes": 85
+  },
   "saint-paul-minneapolis": {
     "box": [44.1978, -94.1234, 45.6873, -92.5148],
     "churches": 201,
@@ -80,6 +90,11 @@
   },
   "scranton": { "box": [40.9151, -77.5435, 41.9881, -74.7043], "churches": 132, "withTimes": 105 },
   "sioux-city": { "box": [41.8726, -96.4806, 43.4541, -93.8137], "churches": 68, "withTimes": 2 },
+  "springfield-cape-girardeau": {
+    "box": [36.1895, -94.6071, 37.8718, -89.3476],
+    "churches": 83,
+    "withTimes": 39
+  },
   "springfield-il": {
     "box": [38.6726, -91.4043, 40.0869, -87.6138],
     "churches": 138,

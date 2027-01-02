@@ -602,6 +602,49 @@ export const DIOCESES = [
     state: 'missouri',
     regions: ['Kansas City, Missouri', 'Lee’s Summit and Clinton', 'St. Joseph and Chillicothe'],
   },
+  {
+    name: 'Archdiocese of Saint Louis',
+    slug: 'saint-louis',
+    state: 'missouri',
+    regions: [
+      'St. Louis',
+      'Florissant and Overland',
+      'Clayton and Chesterfield',
+      'Kirkwood and Mehlville',
+      'St. Charles and O’Fallon',
+      'Washington and Troy',
+      'Festus and Arnold',
+      'Farmington and Perryville',
+    ],
+  },
+  {
+    name: 'Diocese of Jefferson City',
+    slug: 'jefferson-city',
+    state: 'missouri',
+    regions: [
+      'Jefferson City',
+      'Hermann and Westphalia',
+      'Lake of the Ozarks',
+      'Rolla and St. Robert',
+      'Columbia and Mexico',
+      'Sedalia and Marshall',
+      'Hannibal and Kirksville',
+    ],
+  },
+  {
+    name: 'Diocese of Springfield-Cape Girardeau',
+    slug: 'springfield-cape-girardeau',
+    state: 'missouri',
+    regions: [
+      'Springfield, Missouri',
+      'Joplin and Neosho',
+      'Monett and Branson',
+      'Lebanon and Bolivar',
+      'Salem and West Plains',
+      'Cape Girardeau and Jackson',
+      'Sikeston and Poplar Bluff',
+    ],
+  },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)
