@@ -537,6 +537,39 @@ export const DIOCESES = [
       'Hutchinson and Litchfield',
     ],
   },
+  {
+    name: 'Diocese of Saint Cloud',
+    slug: 'saint-cloud',
+    state: 'minnesota',
+    regions: [
+      'St. Cloud',
+      'Albany and Melrose',
+      'Cold Spring and Paynesville',
+      'Little Falls and Pierz',
+      'Mille Lacs and Foley',
+      'Elk River and Cambridge',
+      'Sauk Centre and Belgrade',
+      'Alexandria and Morris',
+      'Fergus Falls and Wadena',
+    ],
+  },
+  {
+    name: 'Diocese of Duluth',
+    slug: 'duluth',
+    state: 'minnesota',
+    regions: [
+      'Duluth and Pine City',
+      'Iron Range and Ely',
+      'Grand Rapids and Bigfork',
+      'Brainerd and Crosslake',
+    ],
+  },
+  {
+    name: 'Diocese of Crookston',
+    slug: 'crookston',
+    state: 'minnesota',
+    regions: ['Bemidji and Park Rapids', 'Moorhead and Detroit Lakes', 'Crookston and Thief River'],
+  },
 ] as const
 export type Region = (typeof DIOCESES)[number]['regions'][number]
 export const REGIONS: readonly Region[] = DIOCESES.flatMap((d): readonly Region[] => d.regions)

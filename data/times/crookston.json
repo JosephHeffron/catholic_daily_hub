@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "st-philip-bemidji",
+    "name": "St. Philip",
+    "town": "Bemidji",
+    "region": "Bemidji and Park Rapids",
+    "address": "702 Beltrami Ave NW, Bemidji, MN 56601",
+    "lat": 47.4748,
+    "lon": -94.8805,
+    "osm": ["way-673156167"],
+    "website": "https://stphilipsbemidji.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-park-rapids",
+    "name": "St. Peter",
+    "town": "Park Rapids",
+    "region": "Bemidji and Park Rapids",
+    "address": "305 5th St W, Park Rapids, MN 56470",
+    "lat": 46.918,
+    "lon": -95.0624,
+    "website": "https://stpeterpr.org/",
+    "source": "https://stpeterpr.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:30"
+      }
+    ],
+    "note": "Weekday Masses change; see the parish’s weekly schedule."
+  },
+  {
+    "id": "st-mary-two-inlets",
+    "name": "St. Mary",
+    "town": "Two Inlets",
+    "region": "Bemidji and Park Rapids",
+    "address": "55744 County Hwy 44, Park Rapids, MN 56470",
+    "lat": 47.0516,
+    "lon": -95.2163,
+    "osm": ["way-630661115"],
+    "website": "https://stpeterpr.org/",
+    "source": "https://stpeterpr.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "our-lady-of-the-pines-nevis",
+    "name": "Our Lady of the Pines",
+    "town": "Nevis",
+    "region": "Bemidji and Park Rapids",
+    "address": "205 Main St W, Nevis, MN 56467",
+    "lat": 46.9645,
+    "lon": -94.8441,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-theodore-laporte",
+    "name": "St. Theodore",
+    "town": "Laporte",
+    "region": "Bemidji and Park Rapids",
+    "address": "580 County Rd 39, Laporte, MN 56461",
+    "lat": 47.2141,
+    "lon": -94.7534,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-bagley",
+    "name": "St. Joseph",
+    "town": "Bagley",
+    "region": "Bemidji and Park Rapids",
+    "address": "215 Central St W, Bagley, MN 56621",
+    "lat": 47.5218,
+    "lon": -95.4025,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-ann-blackduck",
+    "name": "St. Ann",
+    "town": "Blackduck",
+    "region": "Bemidji and Park Rapids",
+    "address": "388 1st St E, Blackduck, MN 56630",
+    "lat": 47.7323,
+    "lon": -94.5499,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-patrick-kelliher",
+    "name": "St. Patrick",
+    "town": "Kelliher",
+    "region": "Bemidji and Park Rapids",
+    "address": "165 5th St, Kelliher, MN 56650",
+    "lat": 47.945,
+    "lon": -94.4481,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-marys-mission-red-lake",
+    "name": "St. Mary's Mission",
+    "town": "Red Lake",
+    "region": "Bemidji and Park Rapids",
+    "address": "15341 St. Mary's Mission Rd, Red Lake, MN 56671",
+    "lat": 47.8744,
+    "lon": -95.0306,
+    "website": "https://www.stmarysmission.org/",
+    "source": "https://www.stmarysmission.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-francis-de-sales-moorhead",
+    "name": "St. Francis de Sales",
+    "town": "Moorhead",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "601 15th Ave N, Moorhead, MN 56560",
+    "lat": 46.8898,
+    "lon": -96.7691,
+    "osm": ["way-194643353"],
+    "website": "https://stfrancismhd.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-moorhead",
+    "name": "St. Joseph",
+    "town": "Moorhead",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "218 10th St S, Moorhead, MN 56560",
+    "lat": 46.8722,
+    "lon": -96.7641,
+    "osm": ["way-186332763"],
+    "website": "https://stjoesmhd.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-elizabeth-dilworth",
+    "name": "St. Elizabeth",
+    "town": "Dilworth",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "207 Main St N, Dilworth, MN 56529",
+    "lat": 46.879,
+    "lon": -96.7027,
+    "osm": ["way-243657910"],
+    "website": "https://www.stlizdilworth.org/",
+    "source": "https://www.stlizdilworth.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45",
+        "end": "08:15"
+      }
+    ],
+    "confessionSource": "https://www.stlizdilworth.org/announcements/sacraments"
+  },
+  {
+    "id": "st-andrew-hawley-mn",
+    "name": "St. Andrew",
+    "town": "Hawley, MN",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "1418 Main St, Hawley, MN 56549",
+    "lat": 46.8782,
+    "lon": -96.3322,
+    "osm": ["way-597454255"],
+    "website": "https://standrewshawley.org/",
+    "source": "https://standrewshawley.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "assumption-barnesville-mn",
+    "name": "Assumption",
+    "town": "Barnesville, MN",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "307 Front St N, Barnesville, MN 56514",
+    "lat": 46.6557,
+    "lon": -96.4201,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-cecilia-sabin",
+    "name": "St. Cecilia",
+    "town": "Sabin",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "Holloway Ave, Sabin, MN 56580",
+    "lat": 46.7771,
+    "lon": -96.651,
+    "osm": ["way-1533402318"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-the-baptist-georgetown-mn",
+    "name": "St. John the Baptist",
+    "town": "Georgetown, MN",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "Probstfield St and Park St, Georgetown, MN 56546",
+    "lat": 47.079,
+    "lon": -96.7959,
+    "osm": ["way-603124035"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-rosary-detroit-lakes",
+    "name": "Holy Rosary",
+    "town": "Detroit Lakes",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "1043 Lake Ave, Detroit Lakes, MN 56501",
+    "lat": 46.8146,
+    "lon": -95.8462,
+    "osm": ["way-972668835"],
+    "website": "https://holyrosarycc.org/",
+    "source": "https://holyrosarycc.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:00",
+        "end": "10:45"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:45"
+      }
+    ],
+    "confessionSource": "https://holyrosarycc.org/reconciliation-communion/"
+  },
+  {
+    "id": "st-mary-of-the-lakes-detroit-lakes",
+    "name": "St. Mary of the Lakes",
+    "town": "Detroit Lakes",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "20996 County Hwy 20, Detroit Lakes, MN 56501",
+    "lat": 46.7173,
+    "lon": -95.9608,
+    "osm": ["way-1389230021"],
+    "website": "https://stmaryofthelakes.cc/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-xavier-lake-park",
+    "name": "St. Francis Xavier",
+    "town": "Lake Park",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "2066 2nd St, Lake Park, MN 56554",
+    "lat": 46.8801,
+    "lon": -96.0958,
+    "osm": ["way-692844517"],
+    "website": "https://stfrancisxavier.cc/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-frazee",
+    "name": "Sacred Heart",
+    "town": "Frazee",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "202 Maple Ave W, Frazee, MN 56544",
+    "lat": 46.7276,
+    "lon": -95.7039,
+    "osm": ["way-995043626"],
+    "website": "https://www.frazeesacredheart.org/",
+    "source": "https://www.frazeesacredheart.org/bulletins",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "winter"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "summer"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "08:30"
+      },
+      {
+        "day": "Friday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "note": "winter"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30",
+        "note": "summer"
+      }
+    ],
+    "note": "From the parish’s bulletins. Weekday Masses vary."
+  },
+  {
+    "id": "assumption-callaway",
+    "name": "Assumption",
+    "town": "Callaway",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "206 Dakota St, Callaway, MN 56521",
+    "lat": 46.9817,
+    "lon": -95.9048,
+    "osm": ["way-412516112"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-michael-mahnomen",
+    "name": "St. Michael",
+    "town": "Mahnomen",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "120 W Jefferson Ave, Mahnomen, MN 56557",
+    "lat": 47.311,
+    "lon": -95.9691,
+    "osm": ["way-615631411"],
+    "website": "https://www.stmichaelmahnomen.org/",
+    "source": "https://www.stmichaelmahnomen.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "note": "Weekday Masses change from week to week; see the parish’s weekly schedule."
+  },
+  {
+    "id": "st-joseph-beaulieu",
+    "name": "St. Joseph",
+    "town": "Beaulieu",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "2312 222nd Ave, Mahnomen, MN 56557",
+    "lat": 47.3355,
+    "lon": -95.8045,
+    "website": "https://www.stmichaelmahnomen.org/",
+    "source": "https://www.stmichaelmahnomen.org/mass-schedule",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-benedict-white-earth",
+    "name": "St. Benedict",
+    "town": "White Earth",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "36352 County Hwy 21, White Earth, MN 56591",
+    "lat": 47.0983,
+    "lon": -95.8432,
+    "osm": ["way-576881868"],
+    "website": "https://www.whiteearthcatholiccommunity.com/",
+    "source": "https://www.whiteearthcatholiccommunity.com/st-benedict.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Masses."
+  },
+  {
+    "id": "most-holy-redeemer-ogema",
+    "name": "Most Holy Redeemer",
+    "town": "Ogema",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "106 Ontario St, Ogema, MN 56569",
+    "lat": 47.1008,
+    "lon": -95.9221,
+    "website": "https://www.whiteearthcatholiccommunity.com/",
+    "source": "https://www.whiteearthcatholiccommunity.com/most-holy-redeemer.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Masses.",
+    "note": "Weekday Masses are from the parish’s bulletin."
+  },
+  {
+    "id": "st-theodore-ponsford",
+    "name": "St. Theodore",
+    "town": "Ponsford",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "County Hwy 124 and Pow Wow Hwy, Ponsford, MN 56575",
+    "lat": 46.97,
+    "lon": -95.3839,
+    "website": "https://www.whiteearthcatholiccommunity.com/",
+    "source": "https://www.whiteearthcatholiccommunity.com/st-theodore.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true,
+        "note": "winter"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true,
+        "note": "summer"
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Masses."
+  },
+  {
+    "id": "st-ann-waubun",
+    "name": "St. Ann",
+    "town": "Waubun",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "1112 3rd St, Waubun, MN 56589",
+    "lat": 47.1817,
+    "lon": -95.939,
+    "website": "https://www.whiteearthcatholiccommunity.com/",
+    "source": "https://www.whiteearthcatholiccommunity.com/st-ann.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Masses."
+  },
+  {
+    "id": "st-frances-cabrini-big-elbow-lake",
+    "name": "St. Frances Cabrini",
+    "town": "Big Elbow Lake",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "MN-113 and County Rd 35, Waubun, MN 56589",
+    "lat": 47.1467,
+    "lon": -95.552,
+    "website": "https://www.whiteearthcatholiccommunity.com/",
+    "source": "https://www.whiteearthcatholiccommunity.com/st-francis-cabrini.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "19:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Masses."
+  },
+  {
+    "id": "st-anne-naytahwaush",
+    "name": "St. Anne",
+    "town": "Naytahwaush",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "204 County Rd 4, Naytahwaush, MN 56566",
+    "lat": 47.2662,
+    "lon": -95.6265,
+    "website": "https://www.whiteearthcatholiccommunity.com/",
+    "source": "https://www.whiteearthcatholiccommunity.com/st-anne.html",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [],
+    "confessionNote": "Before Masses."
+  },
+  {
+    "id": "st-joseph-ada-mn",
+    "name": "St. Joseph",
+    "town": "Ada, MN",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "405 E Thorpe Ave, Ada, MN 56510",
+    "lat": 47.2962,
+    "lon": -96.5075,
+    "website": "https://nccatholicchurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-william-twin-valley",
+    "name": "St. William",
+    "town": "Twin Valley",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "500 Lincoln Ave NW, Twin Valley, MN 56584",
+    "lat": 47.2624,
+    "lon": -96.2515,
+    "website": "https://nccatholicchurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-halstad",
+    "name": "Holy Family",
+    "town": "Halstad",
+    "region": "Moorhead and Detroit Lakes",
+    "address": "307 5th Ave E, Halstad, MN 56548",
+    "lat": 47.3497,
+    "lon": -96.822,
+    "website": "https://nccatholicchurch.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "cathedral-of-the-immaculate-conception-crookston",
+    "name": "Cathedral of the Immaculate Conception",
+    "town": "Crookston",
+    "region": "Crookston and Thief River",
+    "address": "702 Summit Ave, Crookston, MN 56716",
+    "lat": 47.7748,
+    "lon": -96.5902,
+    "osm": ["way-697020299"],
+    "website": "https://crookstoncathedral.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-peter-gentilly",
+    "name": "St. Peter",
+    "town": "Gentilly",
+    "region": "Crookston and Thief River",
+    "address": "25823 185th Ave SW, Crookston, MN 56716",
+    "lat": 47.7936,
+    "lon": -96.4467,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-east-grand-forks",
+    "name": "Sacred Heart",
+    "town": "East Grand Forks",
+    "region": "Crookston and Thief River",
+    "address": "200 3rd St NW, East Grand Forks, MN 56721",
+    "lat": 47.928,
+    "lon": -97.0231,
+    "osm": ["node-6441588737"],
+    "website": "https://sacredheartegf.net/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-red-lake-falls",
+    "name": "St. Joseph",
+    "town": "Red Lake Falls",
+    "region": "Crookston and Thief River",
+    "address": "112 Edward Ave NE, Red Lake Falls, MN 56750",
+    "lat": 47.8836,
+    "lon": -96.2753,
+    "osm": ["way-308124265"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-brooks",
+    "name": "St. Joseph",
+    "town": "Brooks",
+    "region": "Crookston and Thief River",
+    "address": "305 Minnesota Ave, Brooks, MN 56715",
+    "lat": 47.8144,
+    "lon": -96.0017,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-fertile",
+    "name": "St. Joseph",
+    "town": "Fertile",
+    "region": "Crookston and Thief River",
+    "address": "201 Elm St SE, Fertile, MN 56540",
+    "lat": 47.5329,
+    "lon": -96.2759,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-fosston",
+    "name": "St. Mary",
+    "town": "Fosston",
+    "region": "Crookston and Thief River",
+    "address": "725 6th St NE, Fosston, MN 56542",
+    "lat": 47.5798,
+    "lon": -95.7397,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-lawrence-mentor-mn",
+    "name": "St. Lawrence",
+    "town": "Mentor, MN",
+    "region": "Crookston and Thief River",
+    "address": "16180 336th St SE, Mentor, MN 56736",
+    "lat": 47.6793,
+    "lon": -96.133,
+    "osm": ["way-590527393"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-bernard-thief-river-falls",
+    "name": "St. Bernard",
+    "town": "Thief River Falls",
+    "region": "Crookston and Thief River",
+    "address": "105 Knight Ave N, Thief River Falls, MN 56701",
+    "lat": 48.1171,
+    "lon": -96.1832,
+    "website": "https://www.stbernardscc.org/",
+    "source": "https://www.stbernardscc.org/home-church",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "12:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:50"
+      },
+      {
+        "day": "Tuesday",
+        "start": "16:45",
+        "end": "17:05"
+      },
+      {
+        "day": "Wednesday",
+        "start": "11:45",
+        "end": "12:05"
+      },
+      {
+        "day": "Thursday",
+        "start": "11:45",
+        "end": "12:05"
+      },
+      {
+        "day": "Friday",
+        "start": "11:45",
+        "end": "12:05"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00",
+        "end": "16:50"
+      }
+    ]
+  },
+  {
+    "id": "sts-peter-and-paul-warren-mn",
+    "name": "Sts. Peter and Paul",
+    "town": "Warren, MN",
+    "region": "Crookston and Thief River",
+    "address": "208 N 7th St, Warren, MN 56762",
+    "lat": 48.197,
+    "lon": -96.7617,
+    "website": "https://www.stspeterandpaulchurch.org/",
+    "source": "https://www.stspeterandpaulchurch.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "09:30",
+        "end": "10:30"
+      }
+    ]
+  },
+  {
+    "id": "st-rose-of-lima-argyle-mn",
+    "name": "St. Rose of Lima",
+    "town": "Argyle, MN",
+    "region": "Crookston and Thief River",
+    "address": "501 W 3rd St, Argyle, MN 56713",
+    "lat": 48.3328,
+    "lon": -96.8255,
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-stephen-stephen-mn",
+    "name": "St. Stephen",
+    "town": "Stephen, MN",
+    "region": "Crookston and Thief River",
+    "address": "515 5th St, Stephen, MN 56757",
+    "lat": 48.4495,
+    "lon": -96.8778,
+    "osm": ["node-6820786072"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "assumption-florian",
+    "name": "Assumption",
+    "town": "Florian",
+    "region": "Crookston and Thief River",
+    "address": "26932 390th St NW, Strandquist, MN 56758",
+    "lat": 48.4424,
+    "lon": -96.6273,
+    "osm": ["node-4052099001"],
+    "website": "http://www.wiktel.net/assumption/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "st-patrick-hallock",
+    "name": "St. Patrick",
+    "town": "Hallock",
+    "region": "Crookston and Thief River",
+    "address": "170 5th St S, Hallock, MN 56728",
+    "lat": 48.7719,
+    "lon": -96.9432,
+    "website": "https://www.saintpatrickhallock.com/",
+    "source": "https://www.saintpatrickhallock.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:30"
+      }
+    ],
+    "note": "The regular schedule, which resumes February 6, 2027. Until then there is one weekend Mass and no daily Mass; see the parish’s site."
+  },
+  {
+    "id": "holy-rosary-lancaster-mn",
+    "name": "Holy Rosary",
+    "town": "Lancaster, MN",
+    "region": "Crookston and Thief River",
+    "address": "3843 290th Ave, Lancaster, MN 56735",
+    "lat": 48.9552,
+    "lon": -96.8211,
+    "website": "https://www.saintpatrickhallock.com/",
+    "source": "https://www.saintpatrickhallock.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "11:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "10:30"
+      }
+    ],
+    "note": "The regular schedule, which resumes February 6, 2027."
+  },
+  {
+    "id": "st-edward-karlstad",
+    "name": "St. Edward",
+    "town": "Karlstad",
+    "region": "Crookston and Thief River",
+    "address": "119 Harding St S, Karlstad, MN 56732",
+    "lat": 48.5786,
+    "lon": -96.5146,
+    "osm": ["way-344532464"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-middle-river",
+    "name": "St. Joseph",
+    "town": "Middle River",
+    "region": "Crookston and Thief River",
+    "address": "530 2nd St N, Middle River, MN 56737",
+    "lat": 48.4401,
+    "lon": -96.1652,
+    "osm": ["way-577867822"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "blessed-sacrament-greenbush",
+    "name": "Blessed Sacrament",
+    "town": "Greenbush",
+    "region": "Crookston and Thief River",
+    "address": "342 4th St S, Greenbush, MN 56726",
+    "lat": 48.6975,
+    "lon": -96.1837,
+    "osm": ["node-6574877903"],
+    "website": "https://www.crookston.org/parishfinder",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sacred-heart-roseau",
+    "name": "Sacred Heart",
+    "town": "Roseau",
+    "region": "Crookston and Thief River",
+    "address": "403 Main Ave N, Roseau, MN 56751",
+    "lat": 48.8496,
+    "lon": -95.7628,
+    "website": "https://roseaucatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-warroad",
+    "name": "St. Mary",
+    "town": "Warroad",
+    "region": "Crookston and Thief River",
+    "address": "511 Cedar Ave NW, Warroad, MN 56763",
+    "lat": 48.911,
+    "lon": -95.3321,
+    "osm": ["way-279915333"],
+    "website": "https://sacredheartbaudette.org/",
+    "source": "https://sacredheartbaudette.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "sacred-heart-baudette",
+    "name": "Sacred Heart",
+    "town": "Baudette",
+    "region": "Crookston and Thief River",
+    "address": "104 1st St SW, Baudette, MN 56623",
+    "lat": 48.7115,
+    "lon": -94.6006,
+    "website": "https://sacredheartbaudette.org/",
+    "source": "https://sacredheartbaudette.org/mass-times/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:45",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  }
+]

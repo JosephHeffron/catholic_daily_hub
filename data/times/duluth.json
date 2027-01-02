@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "cathedral-of-our-lady-of-the-rosary-duluth",
+    "name": "Cathedral of Our Lady of the Rosary",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "2801 E 4th St, Duluth, MN 55812",
+    "lat": 46.8166,
+    "lon": -92.0682,
+    "osm": ["way-1318570656"],
+    "website": "https://duluthcathedral.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-star-of-the-sea-duluth",
+    "name": "St. Mary Star of the Sea",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "325 E 3rd St, Duluth, MN 55805",
+    "lat": 46.7928,
+    "lon": -92.097,
+    "osm": ["way-167030650"],
+    "website": "https://duluthcathedral.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-michaels-lakeside-duluth",
+    "name": "St. Michael's, Lakeside",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "4901 E Superior St, Duluth, MN 55804",
+    "lat": 46.8314,
+    "lon": -92.0254,
+    "website": "https://www.stmichaelsduluth.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-duluth",
+    "name": "Holy Family",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "2430 W 3rd St, Duluth, MN 55806",
+    "lat": 46.7652,
+    "lon": -92.1317,
+    "osm": ["way-625311202"],
+    "website": "https://catholicduluth.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-lawrence-duluth",
+    "name": "St. Lawrence",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "2410 Morris Thomas Rd, Duluth, MN 55811",
+    "lat": 46.7779,
+    "lon": -92.1569,
+    "osm": ["way-1453248065"],
+    "website": "https://catholicduluth.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-james-duluth",
+    "name": "St. James",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "721 N 57th Ave W, Duluth, MN 55807",
+    "lat": 46.7439,
+    "lon": -92.1697,
+    "osm": ["node-13201850995"],
+    "website": "https://stjamesparishduluth.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-benedict-duluth",
+    "name": "St. Benedict",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "1419 St. Benedict St, Duluth, MN 55811",
+    "lat": 46.8236,
+    "lon": -92.1007,
+    "website": "https://sbsjjtriparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-john-the-evangelist-duluth",
+    "name": "St. John the Evangelist",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "4230 St. Johns Ave, Duluth, MN 55803",
+    "lat": 46.8526,
+    "lon": -92.0808,
+    "website": "https://sbsjjtriparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-gnesen",
+    "name": "St. Joseph",
+    "town": "Gnesen",
+    "region": "Duluth and Pine City",
+    "address": "6110 Church Rd, Duluth, MN 55803",
+    "lat": 46.9534,
+    "lon": -92.1327,
+    "website": "https://sbsjjtriparish.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-raphael-duluth",
+    "name": "St. Raphael",
+    "town": "Duluth",
+    "region": "Duluth and Pine City",
+    "address": "5779 Seville Rd, Duluth, MN 55811",
+    "lat": 46.851,
+    "lon": -92.2888,
+    "website": "https://straphaelandstrose.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-rose-proctor-mn",
+    "name": "St. Rose",
+    "town": "Proctor, MN",
+    "region": "Duluth and Pine City",
+    "address": "3 6th Ave, Proctor, MN 55810",
+    "lat": 46.742,
+    "lon": -92.2294,
+    "website": "https://straphaelandstrose.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "queen-of-peace-cloquet",
+    "name": "Queen of Peace",
+    "town": "Cloquet",
+    "region": "Duluth and Pine City",
+    "address": "102 4th St, Cloquet, MN 55720",
+    "lat": 46.7192,
+    "lon": -92.459,
+    "osm": ["way-874911768"],
+    "website": "https://qopparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-cloquet",
+    "name": "Holy Family",
+    "town": "Cloquet",
+    "region": "Duluth and Pine City",
+    "address": "280 Reservation Rd, Cloquet, MN 55720",
+    "lat": 46.7469,
+    "lon": -92.4916,
+    "website": "https://qopparish.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-carlton",
+    "name": "St. Francis",
+    "town": "Carlton",
+    "region": "Duluth and Pine City",
+    "address": "509 Sunrise Dr, Carlton, MN 55718",
+    "lat": 46.653,
+    "lon": -92.4192,
+    "osm": ["way-1526820975"],
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "sts-mary-and-joseph-sawyer-mn",
+    "name": "Sts. Mary and Joseph",
+    "town": "Sawyer, MN",
+    "region": "Duluth and Pine City",
+    "address": "1225 Mission Rd, Sawyer, MN 55780",
+    "lat": 46.6763,
+    "lon": -92.6342,
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-angels-moose-lake",
+    "name": "Holy Angels",
+    "town": "Moose Lake",
+    "region": "Duluth and Pine City",
+    "address": "60 Hartman Dr, Moose Lake, MN 55767",
+    "lat": 46.4415,
+    "lon": -92.7681,
+    "website": "https://mooselakecatholiccommunity.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-willow-river",
+    "name": "St. Mary",
+    "town": "Willow River",
+    "region": "Duluth and Pine City",
+    "address": "8118 Lake St, Willow River, MN 55795",
+    "lat": 46.3178,
+    "lon": -92.8349,
+    "osm": ["way-1254705231"],
+    "website": "https://mooselakecatholiccommunity.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-isidore-sturgeon-lake",
+    "name": "St. Isidore",
+    "town": "Sturgeon Lake",
+    "region": "Duluth and Pine City",
+    "address": "9010 Main St, Sturgeon Lake, MN 55783",
+    "lat": 46.3825,
+    "lon": -92.8203,
+    "osm": ["way-1241613382"],
+    "website": "https://mooselakecatholiccommunity.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-patrick-hinckley-mn",
+    "name": "St. Patrick",
+    "town": "Hinckley, MN",
+    "region": "Duluth and Pine City",
+    "address": "203 Lawler Ave S, Hinckley, MN 55037",
+    "lat": 46.0143,
+    "lon": -92.9408,
+    "osm": ["way-1230752211"],
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "immaculate-conception-pine-city",
+    "name": "Immaculate Conception",
+    "town": "Pine City",
+    "region": "Duluth and Pine City",
+    "address": "555 8th St SW, Pine City, MN 55063",
+    "lat": 45.8239,
+    "lon": -92.9733,
+    "website": "https://www.iccpinecity.org/",
+    "source": "https://www.iccpinecity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "16:00"
+      }
+    ],
+    "confessionSource": "https://www.iccpinecity.org/sacrament-of-reconciliation"
+  },
+  {
+    "id": "st-joseph-beroun",
+    "name": "St. Joseph",
+    "town": "Beroun",
+    "region": "Duluth and Pine City",
+    "address": "19390 Praha Ave, Beroun, MN 55063",
+    "lat": 45.9092,
+    "lon": -92.9563,
+    "website": "https://www.iccpinecity.org/",
+    "source": "https://www.iccpinecity.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30"
+      }
+    ],
+    "confessionSource": "https://www.iccpinecity.org/sacrament-of-reconciliation"
+  },
+  {
+    "id": "holy-spirit-two-harbors",
+    "name": "Holy Spirit",
+    "town": "Two Harbors",
+    "region": "Duluth and Pine City",
+    "address": "227 3rd St, Two Harbors, MN 55616",
+    "lat": 47.0215,
+    "lon": -91.6652,
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-mary-silver-bay",
+    "name": "St. Mary",
+    "town": "Silver Bay",
+    "region": "Duluth and Pine City",
+    "address": "57 Horn Blvd, Silver Bay, MN 55614",
+    "lat": 47.2908,
+    "lon": -91.2841,
+    "osm": ["way-842000158"],
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-john-grand-marais",
+    "name": "St. John",
+    "town": "Grand Marais",
+    "region": "Duluth and Pine City",
+    "address": "10 E 5th St, Grand Marais, MN 55604",
+    "lat": 47.7553,
+    "lon": -90.3326,
+    "osm": ["way-294905812"],
+    "website": "https://stjohns-holyrosary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-rosary-grand-portage",
+    "name": "Holy Rosary",
+    "town": "Grand Portage",
+    "region": "Duluth and Pine City",
+    "address": "43 Upper Rd, Grand Portage, MN 55605",
+    "lat": 47.9662,
+    "lon": -89.6829,
+    "osm": ["node-7603072631"],
+    "website": "https://stjohns-holyrosary.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "blessed-sacrament-hibbing",
+    "name": "Blessed Sacrament",
+    "town": "Hibbing",
+    "region": "Iron Range and Ely",
+    "address": "2310 7th Ave E, Hibbing, MN 55746",
+    "lat": 47.4231,
+    "lon": -92.933,
+    "osm": ["way-562581026"],
+    "website": "https://blessedsacramenthibbing.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-chisholm",
+    "name": "St. Joseph",
+    "town": "Chisholm",
+    "region": "Iron Range and Ely",
+    "address": "113 4th St SW, Chisholm, MN 55719",
+    "lat": 47.4852,
+    "lon": -92.8814,
+    "osm": ["way-1207622166"],
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "holy-spirit-virginia-mn",
+    "name": "Holy Spirit",
+    "town": "Virginia, MN",
+    "region": "Iron Range and Ely",
+    "address": "306 2nd St S, Virginia, MN 55792",
+    "lat": 47.5213,
+    "lon": -92.535,
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "resurrection-eveleth",
+    "name": "Resurrection",
+    "town": "Eveleth",
+    "region": "Iron Range and Ely",
+    "address": "301 Adams Ave, Eveleth, MN 55734",
+    "lat": 47.4625,
+    "lon": -92.538,
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-joseph-gilbert",
+    "name": "St. Joseph",
+    "town": "Gilbert",
+    "region": "Iron Range and Ely",
+    "address": "515 Summit St N, Gilbert, MN 55741",
+    "lat": 47.4844,
+    "lon": -92.4741,
+    "osm": ["node-4421463370"],
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "our-lady-of-hope-aurora-mn",
+    "name": "Our Lady of Hope",
+    "town": "Aurora, MN",
+    "region": "Iron Range and Ely",
+    "address": "16 W 5th Ave N, Aurora, MN 55705",
+    "lat": 47.5283,
+    "lon": -92.2454,
+    "website": "https://olhp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-hope-hoyt-lakes",
+    "name": "Our Lady of Hope",
+    "town": "Hoyt Lakes",
+    "region": "Iron Range and Ely",
+    "address": "319 Kennedy Memorial Dr, Hoyt Lakes, MN 55750",
+    "lat": 47.5199,
+    "lon": -92.1378,
+    "website": "https://olhp.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-anthony-ely",
+    "name": "St. Anthony",
+    "town": "Ely",
+    "region": "Iron Range and Ely",
+    "address": "231 E Camp St, Ely, MN 55731",
+    "lat": 47.9044,
+    "lon": -91.8628,
+    "osm": ["way-1205350010"],
+    "website": "https://stanthonysely.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-pius-x-babbitt",
+    "name": "St. Pius X",
+    "town": "Babbitt",
+    "region": "Iron Range and Ely",
+    "address": "15 Ash Blvd, Babbitt, MN 55706",
+    "lat": 47.7092,
+    "lon": -91.9503,
+    "osm": ["way-850255280"],
+    "website": "https://stanthonysely.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-martin-tower",
+    "name": "St. Martin",
+    "town": "Tower",
+    "region": "Iron Range and Ely",
+    "address": "107 N 3rd St, Tower, MN 55790",
+    "lat": 47.8071,
+    "lon": -92.2674,
+    "osm": ["node-3256422995"],
+    "website": "https://stmmhc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-mary-cook",
+    "name": "St. Mary",
+    "town": "Cook",
+    "region": "Iron Range and Ely",
+    "address": "124 5th St SE, Cook, MN 55723",
+    "lat": 47.8524,
+    "lon": -92.6799,
+    "website": "https://stmmhc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-cross-orr",
+    "name": "Holy Cross",
+    "town": "Orr",
+    "region": "Iron Range and Ely",
+    "address": "10696 Shady Grove Ln, Orr, MN 55771",
+    "lat": 48.0498,
+    "lon": -92.8291,
+    "website": "https://stmmhc.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-cecilia-nashwauk",
+    "name": "St. Cecilia",
+    "town": "Nashwauk",
+    "region": "Iron Range and Ely",
+    "address": "326 2nd St, Nashwauk, MN 55769",
+    "lat": 47.3775,
+    "lon": -93.167,
+    "website": "https://www.scmicatholic.com/",
+    "source": "https://www.scmicatholic.com/new-page",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:15",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "17:00",
+        "end": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "16:00"
+      }
+    ]
+  },
+  {
+    "id": "mary-immaculate-coleraine",
+    "name": "Mary Immaculate",
+    "town": "Coleraine",
+    "region": "Iron Range and Ely",
+    "address": "10 Corey St, Coleraine, MN 55722",
+    "lat": 47.2897,
+    "lon": -93.4284,
+    "website": "https://www.scmicatholic.com/",
+    "source": "https://www.scmicatholic.com/new-page",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Friday",
+        "start": "16:00",
+        "end": "17:00",
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00",
+        "end": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-aquinas-international-falls",
+    "name": "St. Thomas Aquinas",
+    "town": "International Falls",
+    "region": "Iron Range and Ely",
+    "address": "415 9th Ave W, International Falls, MN 56649",
+    "lat": 48.6015,
+    "lon": -93.4127,
+    "website": "https://stthomasifalls.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-columban-littlefork",
+    "name": "St. Columban",
+    "town": "Littlefork",
+    "region": "Iron Range and Ely",
+    "address": "1017 4th Ave, Littlefork, MN 56653",
+    "lat": 48.396,
+    "lon": -93.5548,
+    "website": "https://stthomasifalls.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-joseph-grand-rapids-mn",
+    "name": "St. Joseph",
+    "town": "Grand Rapids, MN",
+    "region": "Grand Rapids and Bigfork",
+    "address": "315 SW 21st St, Grand Rapids, MN 55744",
+    "lat": 47.2111,
+    "lon": -93.5357,
+    "osm": ["node-13982285077"],
+    "website": "https://www.itascacatholic.org/",
+    "source": "https://www.itascacatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "September–May"
+      },
+      {
+        "day": "Wednesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "st-augustine-cohasset",
+    "name": "St. Augustine",
+    "town": "Cohasset",
+    "region": "Grand Rapids and Bigfork",
+    "address": "2nd Ave NW, Cohasset, MN 55721",
+    "lat": 47.2655,
+    "lon": -93.6219,
+    "website": "https://www.itascacatholic.org/",
+    "source": "https://www.itascacatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:45"
+      }
+    ]
+  },
+  {
+    "id": "st-mary-deer-river",
+    "name": "St. Mary",
+    "town": "Deer River",
+    "region": "Grand Rapids and Bigfork",
+    "address": "15 1st Ave NE, Deer River, MN 56636",
+    "lat": 47.3338,
+    "lon": -93.7945,
+    "website": "https://www.deerrivercatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-the-snows-bigfork",
+    "name": "Our Lady of the Snows",
+    "town": "Bigfork",
+    "region": "Grand Rapids and Bigfork",
+    "address": "320 Golf Course Ln, Bigfork, MN 56628",
+    "lat": 47.7438,
+    "lon": -93.6454,
+    "website": "https://www.olschurch.us/",
+    "source": "https://www.olschurch.us/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "08:00",
+        "end": "08:45"
+      },
+      {
+        "day": "Tuesday",
+        "start": "08:30",
+        "end": "08:45"
+      },
+      {
+        "day": "Wednesday",
+        "start": "08:30",
+        "end": "08:45"
+      }
+    ]
+  },
+  {
+    "id": "st-catherine-squaw-lake",
+    "name": "St. Catherine",
+    "town": "Squaw Lake",
+    "region": "Grand Rapids and Bigfork",
+    "address": "52265 State Hwy 46, Squaw Lake, MN 56681",
+    "lat": 47.634,
+    "lon": -94.1376,
+    "osm": ["node-8235232104"],
+    "website": "https://www.olschurch.us/",
+    "source": "https://www.olschurch.us/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00",
+        "end": "15:45"
+      }
+    ]
+  },
+  {
+    "id": "st-michael-northome",
+    "name": "St. Michael",
+    "town": "Northome",
+    "region": "Grand Rapids and Bigfork",
+    "address": "12026 Lake St, Northome, MN 56661",
+    "lat": 47.8735,
+    "lon": -94.2775,
+    "website": "https://www.olschurch.us/",
+    "source": "https://www.olschurch.us/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Saturday",
+        "time": "19:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "18:30",
+        "end": "18:45"
+      }
+    ]
+  },
+  {
+    "id": "st-charles-cass-lake",
+    "name": "St. Charles",
+    "town": "Cass Lake",
+    "region": "Grand Rapids and Bigfork",
+    "address": "308 Central Ave NW, Cass Lake, MN 56633",
+    "lat": 47.3808,
+    "lon": -94.6036,
+    "osm": ["way-1076175633"],
+    "website": "https://www.dioceseduluth.org/",
+    "noTimes": "nosite"
+  },
+  {
+    "id": "st-paul-remer",
+    "name": "St. Paul",
+    "town": "Remer",
+    "region": "Grand Rapids and Bigfork",
+    "address": "101 3rd Ave SE, Remer, MN 56672",
+    "lat": 47.0552,
+    "lon": -93.9134,
+    "website": "https://stedwardandstpaul.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-edward-longville",
+    "name": "St. Edward",
+    "town": "Longville",
+    "region": "Grand Rapids and Bigfork",
+    "address": "4905 Hwy 84, Longville, MN 56655",
+    "lat": 46.9821,
+    "lon": -94.21,
+    "osm": ["way-206921373"],
+    "website": "https://stedwardandstpaul.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-louis-floodwood",
+    "name": "St. Louis",
+    "town": "Floodwood",
+    "region": "Grand Rapids and Bigfork",
+    "address": "105 E 4th Ave, Floodwood, MN 55736",
+    "lat": 46.9297,
+    "lon": -92.9145,
+    "website": "https://www.nemncatholic.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-francis-of-assisi-brainerd",
+    "name": "St. Francis of Assisi",
+    "town": "Brainerd",
+    "region": "Brainerd and Crosslake",
+    "address": "404 N 9th St, Brainerd, MN 56401",
+    "lat": 46.3605,
+    "lon": -94.1955,
+    "osm": ["way-1533956700"],
+    "website": "https://brainerdcatholic.org/",
+    "source": "https://brainerdcatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15",
+        "vigil": false
+      },
+      {
+        "day": "Monday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false,
+        "note": "when school is in session"
+      },
+      {
+        "day": "Thursday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:15",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "17:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Monday",
+        "start": "07:30"
+      },
+      {
+        "day": "Thursday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "st-andrew-brainerd",
+    "name": "St. Andrew",
+    "town": "Brainerd",
+    "region": "Brainerd and Crosslake",
+    "address": "1108 Willow St, Brainerd, MN 56401",
+    "lat": 46.3453,
+    "lon": -94.1919,
+    "website": "https://brainerdcatholic.org/",
+    "source": "https://brainerdcatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:00",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:30",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30"
+      }
+    ]
+  },
+  {
+    "id": "all-saints-baxter",
+    "name": "All Saints",
+    "town": "Baxter",
+    "region": "Brainerd and Crosslake",
+    "address": "16898 Carlson Lake Rd NW, Brainerd, MN 56401",
+    "lat": 46.3966,
+    "lon": -94.2968,
+    "website": "https://brainerdcatholic.org/",
+    "source": "https://brainerdcatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "07:30",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-mathias",
+    "name": "St. Mathias",
+    "town": "St. Mathias",
+    "region": "Brainerd and Crosslake",
+    "address": "4529 County Rd 121, Fort Ripley, MN 56449",
+    "lat": 46.2202,
+    "lon": -94.2512,
+    "website": "https://brainerdcatholic.org/",
+    "source": "https://brainerdcatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Sunday",
+        "start": "07:30",
+        "note": "first Sunday"
+      }
+    ]
+  },
+  {
+    "id": "st-thomas-chapel-east-gull-lake",
+    "name": "St. Thomas Chapel",
+    "town": "East Gull Lake",
+    "region": "Brainerd and Crosslake",
+    "address": "Madden's Pine Beach East, East Gull Lake, MN 56401",
+    "lat": 46.3838,
+    "lon": -94.3703,
+    "website": "https://brainerdcatholic.org/",
+    "source": "https://brainerdcatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "Memorial Day to Labor Day"
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-joseph-deerwood",
+    "name": "St. Joseph",
+    "town": "Deerwood",
+    "region": "Brainerd and Crosslake",
+    "address": "22188 Deer Trail Dr, Deerwood, MN 56444",
+    "lat": 46.4899,
+    "lon": -93.9325,
+    "website": "https://www.cuyunacatholic.org/",
+    "source": "https://www.cuyunacatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "07:30",
+        "vigil": false
+      },
+      {
+        "day": "Sunday",
+        "time": "09:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "12:00",
+        "vigil": false
+      },
+      {
+        "day": "Thursday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:00",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "08:00",
+        "vigil": false,
+        "note": "first Saturday"
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "11:30",
+        "end": "11:50"
+      },
+      {
+        "day": "Thursday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Friday",
+        "start": "07:30",
+        "end": "07:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "09:00",
+        "end": "10:00"
+      }
+    ],
+    "confessionNote": "The Sunday times moved with the Masses in December 2026. Ask the parish."
+  },
+  {
+    "id": "our-lady-of-fatima-garrison",
+    "name": "Our Lady of Fatima",
+    "town": "Garrison",
+    "region": "Brainerd and Crosslake",
+    "address": "27332 Central St, Garrison, MN 56450",
+    "lat": 46.2941,
+    "lon": -93.826,
+    "website": "https://www.cuyunacatholic.org/",
+    "source": "https://www.cuyunacatholic.org/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Wednesday",
+        "time": "09:00",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "09:00",
+        "vigil": false,
+        "note": "first Friday"
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Wednesday",
+        "start": "08:30",
+        "end": "08:50"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:30",
+        "end": "15:50"
+      }
+    ]
+  },
+  {
+    "id": "holy-family-hillman-mn",
+    "name": "Holy Family",
+    "town": "Hillman, MN",
+    "region": "Brainerd and Crosslake",
+    "address": "1182 County Hwy 8, Hillman, MN 56338",
+    "lat": 46.1732,
+    "lon": -93.8828,
+    "website": "https://www.cuyunacatholic.org/",
+    "noTimes": "unclear"
+  },
+  {
+    "id": "immaculate-heart-crosslake",
+    "name": "Immaculate Heart",
+    "town": "Crosslake",
+    "region": "Brainerd and Crosslake",
+    "address": "35208 County Rd 37, Crosslake, MN 56442",
+    "lat": 46.6632,
+    "lon": -94.101,
+    "website": "https://www.crosslakecatholic.com/",
+    "source": "https://www.crosslakecatholic.com/",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Tuesday",
+        "time": "17:30",
+        "vigil": false
+      },
+      {
+        "day": "Friday",
+        "time": "08:30",
+        "vigil": false
+      },
+      {
+        "day": "Saturday",
+        "time": "16:00",
+        "vigil": true
+      }
+    ],
+    "confessions": [
+      {
+        "day": "Tuesday",
+        "start": "16:30"
+      },
+      {
+        "day": "Saturday",
+        "start": "15:00"
+      }
+    ]
+  },
+  {
+    "id": "st-emily",
+    "name": "St. Emily",
+    "town": "Emily",
+    "region": "Brainerd and Crosslake",
+    "address": "39922 Lake St, Emily, MN 56447",
+    "lat": 46.7299,
+    "lon": -93.9562,
+    "osm": ["way-1167705920"],
+    "website": "https://www.emilycatholic.com/",
+    "source": "https://www.emilycatholic.com/mass-times",
+    "checked": "2027-01-02",
+    "masses": [
+      {
+        "day": "Sunday",
+        "time": "10:30",
+        "vigil": false
+      },
+      {
+        "day": "Wednesday",
+        "time": "08:30",
+        "vigil": false
+      }
+    ],
+    "confessions": []
+  },
+  {
+    "id": "st-james-aitkin",
+    "name": "St. James",
+    "town": "Aitkin",
+    "region": "Brainerd and Crosslake",
+    "address": "299 Red Oak Dr, Aitkin, MN 56431",
+    "lat": 46.5158,
+    "lon": -93.7126,
+    "website": "https://aitkincatholic.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "holy-family-mcgregor",
+    "name": "Holy Family",
+    "town": "McGregor",
+    "region": "Brainerd and Crosslake",
+    "address": "20 S 1st St, McGregor, MN 55760",
+    "lat": 46.6066,
+    "lon": -93.3075,
+    "website": "https://mcgregorcatholicchurch.org/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-christopher-nisswa",
+    "name": "St. Christopher",
+    "town": "Nisswa",
+    "region": "Brainerd and Crosslake",
+    "address": "25574 Church St, Nisswa, MN 56468",
+    "lat": 46.523,
+    "lon": -94.2866,
+    "osm": ["way-582430479"],
+    "website": "https://ourladylakes.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-alice-pequot-lakes",
+    "name": "St. Alice",
+    "town": "Pequot Lakes",
+    "region": "Brainerd and Crosslake",
+    "address": "30950 Rasmussen Rd, Pequot Lakes, MN 56472",
+    "lat": 46.6017,
+    "lon": -94.3091,
+    "osm": ["node-6571234178"],
+    "website": "https://ourladylakes.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "our-lady-of-lourdes-pine-river",
+    "name": "Our Lady of Lourdes",
+    "town": "Pine River",
+    "region": "Brainerd and Crosslake",
+    "address": "203 2nd St N, Pine River, MN 56474",
+    "lat": 46.7201,
+    "lon": -94.4051,
+    "osm": ["way-1461672624"],
+    "website": "https://ourladylakes.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "sacred-heart-hackensack",
+    "name": "Sacred Heart",
+    "town": "Hackensack",
+    "region": "Brainerd and Crosslake",
+    "address": "230 Hwy 371, Hackensack, MN 56452",
+    "lat": 46.9335,
+    "lon": -94.5206,
+    "osm": ["way-709278866"],
+    "website": "https://stagnesandsacredheart.com/",
+    "noTimes": "blocked"
+  },
+  {
+    "id": "st-agnes-walker",
+    "name": "St. Agnes",
+    "town": "Walker",
+    "region": "Brainerd and Crosslake",
+    "address": "210 Division St S, Walker, MN 56484",
+    "lat": 47.1001,
+    "lon": -94.5766,
+    "osm": ["way-960163704"],
+    "website": "https://stagnesandsacredheart.com/",
+    "noTimes": "blocked"
+  }
+]

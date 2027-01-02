@@ -904,7 +904,7 @@ test('shows Minnesota, in Central Time', async ({ page }) => {
   await openState(page, 'minnesota')
   const region = page.getByRole('combobox', { name: 'Region' })
   const status = page.getByRole('status')
-  await expect(region.locator('optgroup')).toHaveCount(3)
+  await expect(region.locator('optgroup')).toHaveCount(6)
   for (const [name, count] of [
     ['Minneapolis, North Side', 11],
     ['Minneapolis, South Side', 12],
@@ -929,6 +929,22 @@ test('shows Minnesota, in Central Time', async ({ page }) => {
     ['Marshall and Redwood Falls', 14],
     ['Willmar and Montevideo', 15],
     ['Hutchinson and Litchfield', 9],
+    ['St. Cloud', 14],
+    ['Albany and Melrose', 16],
+    ['Cold Spring and Paynesville', 7],
+    ['Little Falls and Pierz', 5],
+    ['Mille Lacs and Foley', 11],
+    ['Elk River and Cambridge', 7],
+    ['Sauk Centre and Belgrade', 11],
+    ['Alexandria and Morris', 13],
+    ['Fergus Falls and Wadena', 20],
+    ['Duluth and Pine City', 2],
+    ['Iron Range and Ely', 2],
+    ['Grand Rapids and Bigfork', 5],
+    ['Brainerd and Crosslake', 9],
+    ['Bemidji and Park Rapids', 3],
+    ['Moorhead and Detroit Lakes', 12],
+    ['Crookston and Thief River', 6],
   ] as const) {
     await region.selectOption(name)
     await expect(status).toContainText(`at ${count} church`)

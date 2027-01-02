@@ -115,6 +115,12 @@ const AREA: Record<(typeof DIOCESES)[number]['name'], { lat: number; lon: number
     'Diocese of Winona-Rochester': { lat: 43.8, lon: -93.7, miles: 140 },
     // Near Redwood Falls; it runs from Graceville to Winsted and North Mankato.
     'Diocese of New Ulm': { lat: 44.7, lon: -95.2, miles: 90 },
+    // Near Long Prairie; it runs from Browns Valley to Cambridge and New York Mills.
+    'Diocese of Saint Cloud': { lat: 46.0, lon: -95.0, miles: 95 },
+    // Near Floodwood; it runs from Pine City to International Falls and Grand Portage.
+    'Diocese of Duluth': { lat: 47.2, lon: -92.2, miles: 130 },
+    // Near Gonvick; it runs from Barnesville to Lancaster and Baudette.
+    'Diocese of Crookston': { lat: 47.8, lon: -95.7, miles: 100 },
   }
 
 /** The dioceses whose own directory we may take times from, and where it is published. */
